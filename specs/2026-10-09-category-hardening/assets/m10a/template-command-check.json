@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "scope": "Exact browser-copied snippet against synthetic local READMEs only; no scaffold/Registry/publisher execution",
+  "command": "cd my-project &&\ncat README.md\n",
+  "success_stdout": "GENERATED PROJECT README\n",
+  "failed_cd_exit": 1,
+  "failed_cd_stdout": ""
+}

@@ -1,0 +1,57 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/packages/ToolActions.test.tsx (10 tests | 6 failed) 301ms
+   × 'skill' offers only its applicable selected-version actions and copyable commands 22ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+   × 'knowledge' offers only its applicable selected-version actions and copyable commands 21ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+   × 'memory' offers only its applicable selected-version actions and copyable commands 19ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+   × 'profile' offers only its applicable selected-version actions and copyable commands 18ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+   × 'loop' offers only its applicable selected-version actions and copyable commands 16ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+   × 'template' offers only its applicable selected-version actions and copyable commands 16ms
+     → expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/packages/ToolActions.test.tsx > 'skill' offers only its applicable selected-version actions and copyable commands
+ FAIL  src/components/packages/ToolActions.test.tsx > 'knowledge' offers only its applicable selected-version actions and copyable commands
+ FAIL  src/components/packages/ToolActions.test.tsx > 'memory' offers only its applicable selected-version actions and copyable commands
+ FAIL  src/components/packages/ToolActions.test.tsx > 'profile' offers only its applicable selected-version actions and copyable commands
+ FAIL  src/components/packages/ToolActions.test.tsx > 'loop' offers only its applicable selected-version actions and copyable commands
+ FAIL  src/components/packages/ToolActions.test.tsx > 'template' offers only its applicable selected-version actions and copyable commands
+AssertionError: expected <h3 class="text-sm font-semibold">…(1)</h3> to be null
+
+- Expected: 
+null
+
++ Received: 
+<h3
+  class="text-sm font-semibold"
+>
+  <span
+    class="mr-2 font-mono text-xs text-indigo-300"
+  >
+    02
+  </span>
+  Run Tool
+</h3>
+
+ ❯ src/components/packages/ToolActions.test.tsx:63:68
+     61|       expect(copy).toHaveBeenLastCalledWith(expect.stringContaining(`a…
+     62|     } else {
+     63|       expect(screen.queryByRole('heading', { name: /Run Tool$/ })).toB…
+       |                                                                    ^
+     64|       expect(screen.queryByRole('button', { name: 'Copy Run' })).toBeN…
+     65|       expect(screen.queryByText('Run directly with the CLI or call fro…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ Test Files  1 failed (1)
+      Tests  6 failed | 4 passed (10)
+   Start at  15:12:08
+   Duration  963ms (transform 88ms, setup 32ms, collect 198ms, tests 301ms, environment 178ms, prepare 31ms)
+

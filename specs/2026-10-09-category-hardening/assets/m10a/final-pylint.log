@@ -1,0 +1,5 @@
+Unable to create file /Users/zackhine/Library/Caches/pylint/test_tools_helpers_1.stats: [Errno 1] Operation not permitted: '/Users/zackhine/Library/Caches/pylint/test_tools_helpers_1.stats'
+
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+

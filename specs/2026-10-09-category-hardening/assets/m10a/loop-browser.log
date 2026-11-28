@@ -1,0 +1,19 @@
+Checking 1440 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview
+Checking 1440 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/phases#loop-contract-phase-respond
+Checking 768 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview
+Checking 768 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/phases#loop-contract-phase-respond
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/phases#loop-contract-phase-respond
+Checking 320 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview
+Checking 320 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/phases#loop-contract-phase-respond
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?minimal
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?legacy
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?unsupported
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?unknown
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?unreachable
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?no-terminal
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview?withheld
+Checking 390 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/readme#readme-usage
+Checking 1440 http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v2.0.0/overview
+PASS Loop responsive workflow, policies, exact source/version, invalid/dense states and keyboard anchors

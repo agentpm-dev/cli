@@ -1,0 +1,126 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/tools/PackageConformance.test.tsx (22 tests) 87ms
+ ✓ src/lib/package-presentation.test.ts (48 tests) 75ms
+ ✓ src/lib/get-agent-inspection.test.ts (13 tests) 177ms
+ ✓ src/components/Shell.test.tsx (6 tests) 154ms
+ ✓ src/components/landing/Trending.test.tsx (4 tests) 167ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (17 tests) 541ms
+ ✓ src/app/agents/[agentId]/[version]/overview/page.test.tsx (8 tests) 446ms
+ ✓ src/components/packages/AgentActions.test.tsx (13 tests) 496ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (7 tests) 627ms
+ ✓ src/components/tools/PackageSecurity.test.tsx (26 tests) 223ms
+ ✓ src/components/packages/PackagePrimitives.test.tsx (38 tests) 626ms
+ ✓ src/app/sitemap.test.ts (9 tests) 21ms
+ ✓ src/app/memory/[memoryId]/[version]/overview/page.test.tsx (2 tests) 39ms
+ ✓ src/lib/seo.test.ts (38 tests) 19ms
+ ✓ src/components/ui/StarRail.test.tsx (8 tests) 201ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 666ms
+ ✓ src/components/packages/PackageExamples.test.tsx (1 test) 42ms
+ ✓ src/components/profile/BillingPanel.test.tsx (9 tests) 163ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (2 tests) 50ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 274ms
+ ✓ src/app/templates/[templateId]/[version]/overview/page.test.tsx (1 test) 81ms
+ ✓ src/components/packages/PhaseBindings.test.tsx (8 tests) 271ms
+ ✓ src/app/loops/[loopId]/[version]/overview/page.test.tsx (1 test) 65ms
+ ✓ src/app/memory/[memoryId]/[version]/contracts/page.test.tsx (2 tests) 51ms
+ ✓ src/lib/flask.test.ts (6 tests) 8ms
+ ✓ src/app/agents/[agentId]/[version]/layout.test.tsx (3 tests) 321ms
+ ✓ src/app/memory/[memoryId]/[version]/lifecycle/page.test.tsx (2 tests) 52ms
+ ✓ src/app/namespaces/[namespaceId]/page.test.tsx (2 tests) 144ms
+ ✓ src/components/GlobalSearchClient.test.tsx (12 tests) 141ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/layout.test.tsx (2 tests) 144ms
+ ✓ src/app/agents/[agentId]/[version]/bindings/page.test.tsx (3 tests) 116ms
+ ✓ src/app/profiles/[profileId]/[version]/layout.test.tsx (2 tests) 132ms
+ ✓ src/components/SearchAnalytics.test.tsx (19 tests) 984ms
+ ✓ src/app/standards/[standardId]/[version]/page.test.tsx (9 tests) 803ms
+   ✓ reference renders frozen text, pinned resources and working chapter/rule anchors without any fetch 439ms
+ ✓ src/app/loops/[loopId]/[version]/layout.test.tsx (2 tests) 98ms
+ ✓ src/lib/tool-starter.test.ts (25 tests) 242ms
+ ✓ src/lib/analytics-proxy.test.ts (4 tests) 6ms
+ ✓ src/lib/analytics.test.tsx (5 tests) 18ms
+ ✓ src/app/profiles/[profileId]/[version]/overview/page.test.tsx (1 test) 32ms
+ ✓ src/components/tools/PackageDefinition.test.tsx (14 tests) 119ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (1 test) 33ms
+ ✓ src/app/packages/[packageId]/[version]/agent.json/route.test.ts (18 tests) 16ms
+ ✓ src/app/memory/[memoryId]/[version]/layout.test.tsx (1 test) 70ms
+ ✓ src/components/Feedback.test.tsx (2 tests) 118ms
+ ✓ src/app/page.test.tsx (2 tests) 67ms
+ ✓ src/app/loops/[loopId]/[version]/phases/page.test.tsx (1 test) 24ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 25ms
+ ✓ src/components/packages/ToolActions.test.tsx (3 tests) 184ms
+ ✓ src/app/explore/ExploreSearchClient.test.tsx (4 tests) 60ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx (3 tests) 62ms
+Browserslist: browsers data (caniuse-lite) is 14 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 165ms
+ ✓ src/components/ui/Pagination.test.tsx (3 tests) 45ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (1 test) 64ms
+ ✓ src/lib/package-latest.test.ts (3 tests) 4ms
+ ✓ src/lib/agent-inspection.test.ts (3 tests) 9ms
+stderr | src/components/ui/CodeBox.test.tsx > format switches and copying preserve exact bytes (inline=false)
+Warning: An update to CodeBox inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at CodeBox (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/CodeBox.tsx:7:3)
+
+stderr | src/components/ui/CodeBox.test.tsx > format switches and copying preserve exact bytes (inline=true)
+Warning: An update to CodeBox inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at CodeBox (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/CodeBox.tsx:7:3)
+
+ ✓ src/components/ui/CodeBox.test.tsx (3 tests) 91ms
+ ✓ src/components/ui/TemplateCard.test.tsx (1 test) 49ms
+ ✓ src/app/metadata.test.ts (3 tests) 2ms
+ ✓ src/lib/explore-search.test.ts (4 tests) 2ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 45ms
+ ✓ src/app/pricing/page.test.tsx (3 tests) 87ms
+ ✓ src/components/search/SearchResultsMessage.test.tsx (2 tests) 21ms
+ ✓ src/components/ui/AgentCard.test.tsx (2 tests) 76ms
+ ✓ src/components/packages/CompositionNavigation.test.tsx (1 test) 248ms
+ ✓ src/components/AnalyticsSession.test.tsx (2 tests) 7ms
+ ✓ src/app/agents/[agentId]/[version]/examples/page.test.tsx (2 tests) 62ms
+ ✓ src/components/Header.test.tsx (3 tests) 68ms
+ ✓ src/components/ui/KnowledgeCard.test.tsx (1 test) 58ms
+ ✓ src/components/ui/ProfileCard.test.tsx (1 test) 61ms
+ ✓ src/lib/tool-python-resolution.test.ts (5 tests) 5ms
+ ✓ src/components/ui/SafeMarkdown.test.tsx (2 tests) 60ms
+ ✓ src/components/ui/MemoryCard.test.tsx (1 test) 79ms
+ ✓ src/components/ui/HeroBand.test.tsx (1 test) 30ms
+ ✓ src/lib/get-knowledge.test.ts (2 tests) 2ms
+ ✓ src/components/ui/SkillCard.test.tsx (1 test) 52ms
+ ✓ src/components/ui/LoopCard.test.tsx (1 test) 47ms
+ ✓ src/lib/date/ago.test.ts (9 tests) 2ms
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 22ms
+ ✓ src/app/tools/[toolId]/[version]/readme/page.test.tsx (2 tests) 41ms
+ ✓ src/components/tools/VersionToggle.test.tsx (1 test) 32ms
+ ✓ src/components/profile/ProfileModal.test.tsx (1 test) 13ms
+ ✓ src/seo-config.test.mjs (1 test) 1ms
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (1 test) 20ms
+
+ Test Files  83 passed (83)
+      Tests  546 passed (546)
+   Start at  11:18:09
+   Duration  6.92s (transform 4.30s, setup 7.61s, collect 21.95s, tests 11.15s, environment 28.62s, prepare 5.95s)
+

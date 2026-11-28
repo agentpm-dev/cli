@@ -1,0 +1,18 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/get-memory-inspection.test.ts (4 tests) 6ms
+ ✓ src/app/memory/[memoryId]/[version]/contracts/page.test.tsx (7 tests) 78ms
+ ✓ src/app/memory/[memoryId]/[version]/lifecycle/page.test.tsx (3 tests) 72ms
+ ✓ src/app/memory/[memoryId]/[version]/readme/page.test.tsx (1 test) 49ms
+ ✓ src/app/memory/[memoryId]/[version]/layout.test.tsx (3 tests) 115ms
+ ✓ src/app/memory/[memoryId]/[version]/overview/page.test.tsx (8 tests) 191ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 140ms
+ ✓ src/lib/seo.test.ts (38 tests) 17ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 464ms
+
+ Test Files  9 passed (9)
+      Tests  99 passed (99)
+   Start at  13:04:27
+   Duration  1.61s (transform 955ms, setup 684ms, collect 3.72s, tests 1.13s, environment 3.02s, prepare 336ms)
+

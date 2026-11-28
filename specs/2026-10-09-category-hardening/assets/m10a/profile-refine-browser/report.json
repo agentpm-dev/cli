@@ -1,0 +1,113 @@
+{
+  "status": "pass",
+  "scope": "Production Profile route/components/styles with explicit synthetic RSC/router/auth adapters; no real Registry authorization, SDK execution or model/provider calls.",
+  "results": [
+    {
+      "width": 1440,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "semantic panels",
+        "collapsed disclosures",
+        "required/preferred intent",
+        "unasserted rows hidden; exact source preserved",
+        "full source",
+        "keyboard",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "semantic panels",
+        "collapsed disclosures",
+        "required/preferred intent",
+        "unasserted rows hidden; exact source preserved",
+        "full source",
+        "keyboard",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "semantic panels",
+        "collapsed disclosures",
+        "required/preferred intent",
+        "unasserted rows hidden; exact source preserved",
+        "full source",
+        "keyboard",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "semantic panels",
+        "collapsed disclosures",
+        "required/preferred intent",
+        "unasserted rows hidden; exact source preserved",
+        "full source",
+        "keyboard",
+        "no overflow"
+      ]
+    },
+    {
+      "mode": "empty",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "private",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "recommended-only",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "false-only",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "readme",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "version-switch",
+      "width": 1440,
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

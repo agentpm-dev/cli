@@ -1,5 +1,13 @@
 # Content handoff
 
+M10A’s first visual checkpoint adapts the Agent page pattern to Tools: a real
+Interface and Runtime & execution view, schema-validated starter input or an
+honest file fallback, neutral output variants and name-only environment copying.
+Tool is visually accepted. The next Skill checkpoint preserves procedural resources,
+Manual/README separation and exact current dependency resolution without implying
+script execution. Skill visual acceptance, other kinds and Agent Bindings are
+pending; do not describe M10A as complete or deployed. See [Tool evidence](m10a-tool-verification.md).
+
 M9B makes authored Examples usable without putting publisher text into shell
 syntax: copy the prompt, save the indicated input file, then use an exact-version
 local Run command after preflight. Setup is shared across the list. CLI publishing
@@ -65,3 +73,58 @@ M8A adds a versioned human-readable APDS reference while keeping the published R
 
 
 M8B.1 consolidates the existing dark shell rather than replacing the product with a mock. A future design/process article could show the distinction between preserving generated package identity, using category marks, and selectively enlarging explanatory prose while retaining compact scan labels and code. [D21](m8b1-d21-adoption.md) records owner-approved decisions, including the explicit hero grid correction; [verification](m8b1-verification.md) separates local evidence from deployment and hosted CI. This is supporting material for a later shipped-product story, not an announcement or public conformance claim.
+
+
+M10A Knowledge checkpoint preserves prepared content and retrieval inspection while
+adopting the shared detail hierarchy. A later shipped-product example could contrast
+recorded build provenance with Registry evidence and local retrieval readiness.
+[Verification](m10a-knowledge-verification.md) is local builder evidence; owner visual
+acceptance, remaining M10A kinds, independent review and hosted CI are pending.
+
+
+The owner-approved Knowledge hierarchy now explains Context documents/usage and
+Vector corpus/retrieval first, retaining the full contract behind disclosure. It is
+a useful example of semantic hierarchy without flattening kinds. File previews
+remain explicitly unavailable until a real authorized reader exists; do not present
+the local sample experiment as a shipped content browser. Final visual acceptance
+and full M10A delivery remain pending.
+
+
+M10A Memory Blueprint checkpoint extends semantic hierarchy to spaces/record contracts
+and lifecycle policies, retaining full contract/governance/build inspection. A later
+article could explain why a portable declaration is distinct from runtime enforcement.
+[Verification](m10a-memory-verification.md) records local builder evidence. Memory is
+visually accepted; remaining M10A work, independent review and hosted CI remain pending.
+
+
+M10A Instruction Profile uses the same hierarchy for authored guidance: identity,
+objectives and communication first, detailed writing/audience and exact source on
+demand. Required/Preferred remain intent, while compatibility hints remain separate
+from permissions and Runner readiness. [Verification](m10a-profile-verification.md)
+is a local checkpoint, pending visual acceptance and full M10A review/CI.
+
+
+M10A Loop explains authored control flow with compact actual outcome destinations,
+keeping detailed phase contracts separate. A later article could contrast reusable
+workflow declarations with a configured Runner's execution, using a branch/backtrack
+example rather than an invented linear pipeline. [Verification](m10a-loop-verification.md)
+is local builder evidence pending owner feedback and complete M10A review/CI.
+
+
+M10A Template explains a scaffold's declared structure and customization while keeping
+creation, dependency installation and execution distinct. The approved folded-corner
+identity and first-command/full-entrypoints interaction show how the shared detail
+pattern can fit project starters. [Verification](m10a-template-verification.md) is
+local builder evidence, pending Template visual acceptance and full M10A review/CI.
+No actual generated project success or runtime readiness is claimed.
+
+
+M10A final builder preparation completes the compact Agent Bindings authored
+inspector and cross-kind audit. All seven specialized-kind designs are owner
+accepted; Bindings visual acceptance, independent review and hosted CI remain
+pending. Production components retain each artifact's technical contract behind
+an approachable hierarchy, with honest unavailable states. Long command blocks
+were checked for full-text scrolling and exact clipboard copies across all eight
+kinds at four widths. No release, live private journey or runtime behavior is
+claimed. See `m10a-verification.md` for current evidence rather than older checkpoint
+totals; full Health presentation remains M10B.

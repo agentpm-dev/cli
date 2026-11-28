@@ -1,0 +1,136 @@
+{
+  "kind": "memory",
+  "name": "conversation-state",
+  "version": "1.0.0",
+  "description": "A Memory Blueprint for conversation history and durable user preferences.",
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "memory": {
+    "scopes": {
+      "user": {
+        "description": "The person whose preferences are retained."
+      },
+      "conversation": {
+        "description": "The current conversation."
+      }
+    },
+    "record_types": {
+      "interaction": {
+        "description": "One observed interaction.",
+        "schema": "schemas/interaction.schema.json",
+        "version": "1.0.0"
+      },
+      "preference": {
+        "description": "A durable preference for the user.",
+        "schema": "schemas/preference.schema.json",
+        "version": "1.0.0"
+      }
+    },
+    "spaces": {
+      "history": {
+        "description": "Recent conversation history.",
+        "model": "sequence",
+        "scope": [
+          "user",
+          "conversation"
+        ],
+        "record_types": [
+          "interaction"
+        ],
+        "retrieval": {
+          "modes": [
+            "chronological"
+          ]
+        },
+        "capacity": {
+          "max_records": 20
+        },
+        "retention": {
+          "ttl": "P7D",
+          "on_expire": "delete"
+        },
+        "constraints": {
+          "append_only": true
+        }
+      },
+      "profile": {
+        "description": "Durable user preferences.",
+        "model": "document",
+        "scope": [
+          "user"
+        ],
+        "record_types": [
+          "preference"
+        ],
+        "retrieval": {
+          "modes": [
+            "key"
+          ]
+        },
+        "constraints": {
+          "append_only": false
+        }
+      }
+    },
+    "operations": {
+      "consolidate_history": {
+        "type": "consolidate",
+        "description": "Consolidate recent interactions into durable preferences.",
+        "inputs": [
+          {
+            "space": "history",
+            "record_type": "interaction"
+          }
+        ],
+        "output": {
+          "space": "profile",
+          "record_type": "preference"
+        },
+        "trigger": {
+          "type": "record_count",
+          "space": "history",
+          "threshold": 10
+        },
+        "source_handling": "retain",
+        "preserve_provenance": true
+      },
+      "refresh_profile": {
+        "type": "transform",
+        "description": "Refresh a stored preference.",
+        "inputs": [
+          {
+            "space": "profile",
+            "record_type": "preference"
+          }
+        ],
+        "output": {
+          "space": "profile",
+          "record_type": "preference"
+        },
+        "output_mode": "replace_input",
+        "trigger": {
+          "type": "interval",
+          "every": "P14D"
+        },
+        "source_handling": "retain",
+        "preserve_provenance": false
+      },
+      "delete_profile": {
+        "type": "delete",
+        "description": "Delete user preferences on external request.",
+        "targets": [
+          {
+            "space": "profile"
+          }
+        ],
+        "trigger": {
+          "type": "external"
+        },
+        "cascade_derived_records": false
+      }
+    }
+  },
+  "readme": "README.md"
+}

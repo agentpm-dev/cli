@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "scope": "Actual Tool route/components/CSS with isolated synthetic data, Next router/link, Clerk and analytics adapters; not live Next/auth/API verification",
+  "blockedMethods": [],
+  "results": [
+    {
+      "width": 1440,
+      "mode": "before"
+    },
+    {
+      "width": 390,
+      "mode": "before"
+    }
+  ]
+}

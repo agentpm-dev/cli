@@ -1,0 +1,662 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/templates/[templateId]/[version]/readme/page.test.tsx (2 tests) 49ms
+ ✓ src/app/templates/[templateId]/[version]/overview/page.test.tsx (9 tests) 163ms
+ ❯ src/app/templates/[templateId]/[version]/layout.test.tsx (3 tests | 1 failed) 136ms
+   × shared Template frame pins selected identity and advisory loading without standalone execution 114ms
+     → Unable to find an element with the text: cd my-project && cat README.md (normalized from 'cd my-project &&
+cat README.md'). This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"min-w-0 scroll-mt-[var(--site-header-height)] py-10 sm:py-16"[39m
+      [33mid[39m=[32m"t"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"package-detail min-w-0"[39m
+        [33mdata-package-detail[39m=[32m"true"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"fixed inset-x-0 top-[var(--site-header-height)] z-30 border-b border-slate-700 bg-slate-950/95 backdrop-blur pointer-events-none invisible"[39m
+          [33mdata-docked[39m=[32m"false"[39m
+          [33mdata-package-identity[39m=[32m"true"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mx-auto flex min-h-14 max-w-7xl items-center gap-3 px-4 py-2"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"Return to @fixture/support-starter header"[39m
+              [33mclass[39m=[32m"flex min-w-0 flex-1 items-center gap-2"[39m
+              [33mhref[39m=[32m"#package-top"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"w-7 shrink-0 [&>*]:!h-7 [&>*]:!w-7 [&>*]:!rounded-md"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"rounded-xl"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mheight[39m=[32m"100%"[39m
+                    [33mstyle[39m=[32m"display: block;"[39m
+                    [33mviewBox[39m=[32m"0 0 100 100"[39m
+                    [33mwidth[39m=[32m"100%"[39m
+                  [36m>[39m
+                    [36m<defs>[39m
+                      [36m<lineargradient[39m
+                        [33mid[39m=[32m"tb-f86ce766"[39m
+                        [33mx1[39m=[32m"0%"[39m
+                        [33mx2[39m=[32m"0%"[39m
+                        [33my1[39m=[32m"0%"[39m
+                        [33my2[39m=[32m"100%"[39m
+                      [36m>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"0%"[39m
+                          [33mstop-color[39m=[32m"hsl(178, 82%, 52%)"[39m
+                        [36m/>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"100%"[39m
+                          [33mstop-color[39m=[32m"hsl(217.42784138955176, 81%, 40%)"[39m
+                        [36m/>[39m
+                      [36m</lineargradient>[39m
+                    [36m</defs>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 20 8 H 62 L 92 38 V 84 Q 92 92 84 92 H 20 Q 12 92 12 84 V 16 Q 12 8 20 8 Z"[39m
+                      [33mfill[39m=[32m"url(#tb-f86ce766)"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"#fff"[39m
+                      [33mfill-opacity[39m=[32m"0.26"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mstroke[39m=[32m"rgba(0,0,0,0.22)"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.8"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"min-w-0"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"hidden text-xs text-slate-400 sm:block"[39m
+                [36m>[39m
+                  [0mPackages / [0m
+                  [0m@fixture[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"block truncate text-sm font-semibold"[39m
+                [36m>[39m
+                  [0m@fixture/support-starter[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</a>[39m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Selected version"[39m
+              [33mclass[39m=[32m"max-w-40 shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-sm"[39m
+              [33mid[39m=[32m"compact-template-version"[39m
+            [36m>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m1.0.0[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"hero-band hero-band--detail"[39m
+          [33mstyle[39m=[32m"--hero-band-top-gap: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"hero-band-background"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"relative"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6 pb-7"[39m
+              [33mid[39m=[32m"package-top"[39m
+              [33mtabindex[39m=[32m"-1"[39m
+            [36m>[39m
+              [36m<nav[39m
+                [33maria-label[39m=[32m"Breadcrumb"[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full text-sm text-slate-400"[39m
+              [36m>[39m
+                [36m<ol[39m
+                  [33mclass[39m=[32m"flex min-w-0 items-center gap-2"[39m
+                [36m>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<a[39m
+                      [33mclass[39m=[32m"whitespace-nowrap transition-colors text-slate-300 block min-w-0 truncate hover:text-slate-200"[39m
+                      [33mhref[39m=[32m"/explore"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mtitle[39m=[32m"Packages"[39m
+                      [36m>[39m
+                        [0mPackages[0m
+                      [36m</span>[39m
+                    [36m</a>[39m
+                  [36m</li>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"shrink-0 text-slate-600"[39m
+                    [36m>[39m
+                      [0m/[0m
+                    [36m</span>[39m
+                    ...
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 174ms
+ ❯ src/components/tools/PackageDetailShell.test.tsx (33 tests | 1 failed) 523ms
+   × 'template' keeps identity stars, latest publish stats, actions and specialized tabs across versions 21ms
+     → Unable to find an element with the text: cd my-project && npm start (normalized from 'cd my-project &&
+npm start'). This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"min-w-0 scroll-mt-[var(--site-header-height)] py-10 sm:py-16"[39m
+      [33mid[39m=[32m"t"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"package-detail min-w-0"[39m
+        [33mdata-package-detail[39m=[32m"true"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"fixed inset-x-0 top-[var(--site-header-height)] z-30 border-b border-slate-700 bg-slate-950/95 backdrop-blur pointer-events-none invisible"[39m
+          [33mdata-docked[39m=[32m"false"[39m
+          [33mdata-package-identity[39m=[32m"true"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mx-auto flex min-h-14 max-w-7xl items-center gap-3 px-4 py-2"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"Return to @example/template header"[39m
+              [33mclass[39m=[32m"flex min-w-0 flex-1 items-center gap-2"[39m
+              [33mhref[39m=[32m"#package-top"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"w-7 shrink-0 [&>*]:!h-7 [&>*]:!w-7 [&>*]:!rounded-md"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"rounded-xl"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mheight[39m=[32m"100%"[39m
+                    [33mstyle[39m=[32m"display: block;"[39m
+                    [33mviewBox[39m=[32m"0 0 100 100"[39m
+                    [33mwidth[39m=[32m"100%"[39m
+                  [36m>[39m
+                    [36m<defs>[39m
+                      [36m<lineargradient[39m
+                        [33mid[39m=[32m"tb-cd8b6822"[39m
+                        [33mx1[39m=[32m"0%"[39m
+                        [33mx2[39m=[32m"0%"[39m
+                        [33my1[39m=[32m"0%"[39m
+                        [33my2[39m=[32m"100%"[39m
+                      [36m>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"0%"[39m
+                          [33mstop-color[39m=[32m"hsl(313, 64%, 56%)"[39m
+                        [36m/>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"100%"[39m
+                          [33mstop-color[39m=[32m"hsl(8.518681965768337, 78%, 44%)"[39m
+                        [36m/>[39m
+                      [36m</lineargradient>[39m
+                    [36m</defs>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 20 8 H 62 L 92 38 V 84 Q 92 92 84 92 H 20 Q 12 92 12 84 V 16 Q 12 8 20 8 Z"[39m
+                      [33mfill[39m=[32m"url(#tb-cd8b6822)"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"#fff"[39m
+                      [33mfill-opacity[39m=[32m"0.26"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mstroke[39m=[32m"rgba(0,0,0,0.22)"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.8"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"min-w-0"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"hidden text-xs text-slate-400 sm:block"[39m
+                [36m>[39m
+                  [0mPackages / [0m
+                  [0m@example[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"block truncate text-sm font-semibold"[39m
+                [36m>[39m
+                  [0m@example/template[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</a>[39m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Selected version"[39m
+              [33mclass[39m=[32m"max-w-40 shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-sm"[39m
+              [33mid[39m=[32m"compact-template-version"[39m
+            [36m>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m0.2.0[0m
+              [36m</option>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m0.1.0[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"hero-band hero-band--detail"[39m
+          [33mstyle[39m=[32m"--hero-band-top-gap: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"hero-band-background"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"relative"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6 pb-7"[39m
+              [33mid[39m=[32m"package-top"[39m
+              [33mtabindex[39m=[32m"-1"[39m
+            [36m>[39m
+              [36m<nav[39m
+                [33maria-label[39m=[32m"Breadcrumb"[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full text-sm text-slate-400"[39m
+              [36m>[39m
+                [36m<ol[39m
+                  [33mclass[39m=[32m"flex min-w-0 items-center gap-2"[39m
+                [36m>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<a[39m
+                      [33mclass[39m=[32m"whitespace-nowrap transition-colors text-slate-300 block min-w-0 truncate hover:text-slate-200"[39m
+                      [33mhref[39m=[32m"/explore"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mtitle[39m=[32m"Packages"[39m
+                      [36m>[39m
+                        [0mPackages[0m
+                      [36m</span>[39m
+                    [36m</a>[39m
+                  [36m</li>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"shrink-0 text-slate-600"[39m
+               ...
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'template' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+TestingLibraryElementError: Unable to find an element with the text: cd my-project && npm start (normalized from 'cd my-project &&
+npm start'). This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"min-w-0 scroll-mt-[var(--site-header-height)] py-10 sm:py-16"[39m
+      [33mid[39m=[32m"t"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"package-detail min-w-0"[39m
+        [33mdata-package-detail[39m=[32m"true"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"fixed inset-x-0 top-[var(--site-header-height)] z-30 border-b border-slate-700 bg-slate-950/95 backdrop-blur pointer-events-none invisible"[39m
+          [33mdata-docked[39m=[32m"false"[39m
+          [33mdata-package-identity[39m=[32m"true"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mx-auto flex min-h-14 max-w-7xl items-center gap-3 px-4 py-2"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"Return to @example/template header"[39m
+              [33mclass[39m=[32m"flex min-w-0 flex-1 items-center gap-2"[39m
+              [33mhref[39m=[32m"#package-top"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"w-7 shrink-0 [&>*]:!h-7 [&>*]:!w-7 [&>*]:!rounded-md"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"rounded-xl"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mheight[39m=[32m"100%"[39m
+                    [33mstyle[39m=[32m"display: block;"[39m
+                    [33mviewBox[39m=[32m"0 0 100 100"[39m
+                    [33mwidth[39m=[32m"100%"[39m
+                  [36m>[39m
+                    [36m<defs>[39m
+                      [36m<lineargradient[39m
+                        [33mid[39m=[32m"tb-cd8b6822"[39m
+                        [33mx1[39m=[32m"0%"[39m
+                        [33mx2[39m=[32m"0%"[39m
+                        [33my1[39m=[32m"0%"[39m
+                        [33my2[39m=[32m"100%"[39m
+                      [36m>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"0%"[39m
+                          [33mstop-color[39m=[32m"hsl(313, 64%, 56%)"[39m
+                        [36m/>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"100%"[39m
+                          [33mstop-color[39m=[32m"hsl(8.518681965768337, 78%, 44%)"[39m
+                        [36m/>[39m
+                      [36m</lineargradient>[39m
+                    [36m</defs>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 20 8 H 62 L 92 38 V 84 Q 92 92 84 92 H 20 Q 12 92 12 84 V 16 Q 12 8 20 8 Z"[39m
+                      [33mfill[39m=[32m"url(#tb-cd8b6822)"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"#fff"[39m
+                      [33mfill-opacity[39m=[32m"0.26"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mstroke[39m=[32m"rgba(0,0,0,0.22)"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.8"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"min-w-0"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"hidden text-xs text-slate-400 sm:block"[39m
+                [36m>[39m
+                  [0mPackages / [0m
+                  [0m@example[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"block truncate text-sm font-semibold"[39m
+                [36m>[39m
+                  [0m@example/template[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</a>[39m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Selected version"[39m
+              [33mclass[39m=[32m"max-w-40 shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-sm"[39m
+              [33mid[39m=[32m"compact-template-version"[39m
+            [36m>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m0.2.0[0m
+              [36m</option>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m0.1.0[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"hero-band hero-band--detail"[39m
+          [33mstyle[39m=[32m"--hero-band-top-gap: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"hero-band-background"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"relative"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6 pb-7"[39m
+              [33mid[39m=[32m"package-top"[39m
+              [33mtabindex[39m=[32m"-1"[39m
+            [36m>[39m
+              [36m<nav[39m
+                [33maria-label[39m=[32m"Breadcrumb"[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full text-sm text-slate-400"[39m
+              [36m>[39m
+                [36m<ol[39m
+                  [33mclass[39m=[32m"flex min-w-0 items-center gap-2"[39m
+                [36m>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<a[39m
+                      [33mclass[39m=[32m"whitespace-nowrap transition-colors text-slate-300 block min-w-0 truncate hover:text-slate-200"[39m
+                      [33mhref[39m=[32m"/explore"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mtitle[39m=[32m"Packages"[39m
+                      [36m>[39m
+                        [0mPackages[0m
+                      [36m</span>[39m
+                    [36m</a>[39m
+                  [36m</li>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"shrink-0 text-slate-600"[39m
+               ...
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/tools/PackageDetailShell.test.tsx:429:21
+    427|       );
+    428|     } else {
+    429|       expect(screen.getByText('cd my-project &&\nnpm start')).toBeInTh…
+       |                     ^
+    430|     }
+    431|     fireEvent.change(screen.getByRole('combobox'), { target: { value: …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/app/templates/[templateId]/[version]/layout.test.tsx > shared Template frame pins selected identity and advisory loading without standalone execution
+TestingLibraryElementError: Unable to find an element with the text: cd my-project && cat README.md (normalized from 'cd my-project &&
+cat README.md'). This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"min-w-0 scroll-mt-[var(--site-header-height)] py-10 sm:py-16"[39m
+      [33mid[39m=[32m"t"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"package-detail min-w-0"[39m
+        [33mdata-package-detail[39m=[32m"true"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"fixed inset-x-0 top-[var(--site-header-height)] z-30 border-b border-slate-700 bg-slate-950/95 backdrop-blur pointer-events-none invisible"[39m
+          [33mdata-docked[39m=[32m"false"[39m
+          [33mdata-package-identity[39m=[32m"true"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mx-auto flex min-h-14 max-w-7xl items-center gap-3 px-4 py-2"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"Return to @fixture/support-starter header"[39m
+              [33mclass[39m=[32m"flex min-w-0 flex-1 items-center gap-2"[39m
+              [33mhref[39m=[32m"#package-top"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"w-7 shrink-0 [&>*]:!h-7 [&>*]:!w-7 [&>*]:!rounded-md"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"rounded-xl"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mheight[39m=[32m"100%"[39m
+                    [33mstyle[39m=[32m"display: block;"[39m
+                    [33mviewBox[39m=[32m"0 0 100 100"[39m
+                    [33mwidth[39m=[32m"100%"[39m
+                  [36m>[39m
+                    [36m<defs>[39m
+                      [36m<lineargradient[39m
+                        [33mid[39m=[32m"tb-f86ce766"[39m
+                        [33mx1[39m=[32m"0%"[39m
+                        [33mx2[39m=[32m"0%"[39m
+                        [33my1[39m=[32m"0%"[39m
+                        [33my2[39m=[32m"100%"[39m
+                      [36m>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"0%"[39m
+                          [33mstop-color[39m=[32m"hsl(178, 82%, 52%)"[39m
+                        [36m/>[39m
+                        [36m<stop[39m
+                          [33moffset[39m=[32m"100%"[39m
+                          [33mstop-color[39m=[32m"hsl(217.42784138955176, 81%, 40%)"[39m
+                        [36m/>[39m
+                      [36m</lineargradient>[39m
+                    [36m</defs>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 20 8 H 62 L 92 38 V 84 Q 92 92 84 92 H 20 Q 12 92 12 84 V 16 Q 12 8 20 8 Z"[39m
+                      [33mfill[39m=[32m"url(#tb-f86ce766)"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"#fff"[39m
+                      [33mfill-opacity[39m=[32m"0.26"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M 62 8 L 92 38 H 70 Q 62 38 62 30 Z"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mstroke[39m=[32m"rgba(0,0,0,0.22)"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.8"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"min-w-0"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"hidden text-xs text-slate-400 sm:block"[39m
+                [36m>[39m
+                  [0mPackages / [0m
+                  [0m@fixture[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"block truncate text-sm font-semibold"[39m
+                [36m>[39m
+                  [0m@fixture/support-starter[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</a>[39m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Selected version"[39m
+              [33mclass[39m=[32m"max-w-40 shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-sm"[39m
+              [33mid[39m=[32m"compact-template-version"[39m
+            [36m>[39m
+              [36m<option>[39m
+                [0mv[0m
+                [0m1.0.0[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"hero-band hero-band--detail"[39m
+          [33mstyle[39m=[32m"--hero-band-top-gap: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"hero-band-background"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"relative"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6 pb-7"[39m
+              [33mid[39m=[32m"package-top"[39m
+              [33mtabindex[39m=[32m"-1"[39m
+            [36m>[39m
+              [36m<nav[39m
+                [33maria-label[39m=[32m"Breadcrumb"[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full text-sm text-slate-400"[39m
+              [36m>[39m
+                [36m<ol[39m
+                  [33mclass[39m=[32m"flex min-w-0 items-center gap-2"[39m
+                [36m>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<a[39m
+                      [33mclass[39m=[32m"whitespace-nowrap transition-colors text-slate-300 block min-w-0 truncate hover:text-slate-200"[39m
+                      [33mhref[39m=[32m"/explore"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mtitle[39m=[32m"Packages"[39m
+                      [36m>[39m
+                        [0mPackages[0m
+                      [36m</span>[39m
+                    [36m</a>[39m
+                  [36m</li>[39m
+                  [36m<li[39m
+                    [33mclass[39m=[32m"flex min-w-0 items-center gap-2 first:shrink-0"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"shrink-0 text-slate-600"[39m
+                    [36m>[39m
+                      [0m/[0m
+                    [36m</span>[39m
+                    ...
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/app/templates/[templateId]/[version]/layout.test.tsx:60:17
+     58|     '/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/overview#t…
+     59|   );
+     60|   expect(screen.getByText('cd my-project &&\ncat README.md')).toBeVisi…
+       |                 ^
+     61|   expect(screen.queryByText('python app.py')).toBeNull();
+     62|   expect(screen.queryByText(/loadTemplate|load_template/)).toBeNull();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  2 failed | 3 passed (5)
+      Tests  2 failed | 47 passed (49)
+   Start at  14:43:13
+   Duration  1.60s (transform 792ms, setup 220ms, collect 2.16s, tests 1.05s, environment 1.15s, prepare 181ms)
+

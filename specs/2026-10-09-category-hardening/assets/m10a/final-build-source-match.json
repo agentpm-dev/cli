@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "files_compared": 445,
+  "mismatches": [],
+  "scope": "Web src byte comparison with final isolated production build source.",
+  "historical_before_action_gate_tests": true,
+  "followup": "ToolActions.test.tsx changed afterward; production inputs remain byte-identical. See action-gates-production-unchanged.json."
+}

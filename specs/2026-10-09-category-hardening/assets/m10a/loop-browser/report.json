@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "scope": "Production Loop route/components/styles with explicit synthetic RSC/router/auth adapters; no real Registry authorization, SDK execution or model/provider calls.",
+  "results": [
+    {
+      "width": 1440,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "real branching/cyclic workflow",
+        "entry-first, not execution sequence",
+        "collapsed access/raw source",
+        "exact selected copy",
+        "lime install accent",
+        "keyboard phase/source focus below both docks",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "phases",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "real branching/cyclic workflow",
+        "entry-first, not execution sequence",
+        "collapsed access/raw source",
+        "exact selected copy",
+        "lime install accent",
+        "keyboard phase/source focus below both docks",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "phases",
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "real branching/cyclic workflow",
+        "entry-first, not execution sequence",
+        "collapsed access/raw source",
+        "exact selected copy",
+        "lime install accent",
+        "keyboard phase/source focus below both docks",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "phases",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "real branching/cyclic workflow",
+        "entry-first, not execution sequence",
+        "collapsed access/raw source",
+        "exact selected copy",
+        "lime install accent",
+        "keyboard phase/source focus below both docks",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "phases",
+      "status": "pass"
+    },
+    {
+      "mode": "minimal",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unreachable",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "no-terminal",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "withheld",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "readme",
+      "status": "pass"
+    },
+    {
+      "mode": "version-switch",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

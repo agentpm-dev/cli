@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/packages/MemoryGovernanceTable.test.tsx (2 tests) 56ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  13:30:13
+   Duration  693ms (transform 42ms, setup 39ms, collect 106ms, tests 56ms, environment 186ms, prepare 34ms)
+

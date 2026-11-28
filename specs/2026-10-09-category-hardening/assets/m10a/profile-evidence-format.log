@@ -1,0 +1,13 @@
+../agentpm/specs/2026-10-09-category-hardening/m10a-profile-verification.md 28ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/analytics.ts 21ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/browser-revision.mjs 43ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/browser.mjs 14ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/clerk.ts 3ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/data.ts 9ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/index.html 18ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/Link.tsx 3ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/main.tsx 4ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/navigation.ts 2ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/seo.ts 1ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-preview/server.mjs 3ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/profile-summary.json 1ms (unchanged)

@@ -1,0 +1,16 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/get-profile-inspection.test.ts (3 tests) 5ms
+ ✓ src/app/profiles/[profileId]/[version]/readme/page.test.tsx (2 tests) 41ms
+ ✓ src/app/profiles/[profileId]/[version]/layout.test.tsx (3 tests) 101ms
+ ✓ src/app/profiles/[profileId]/[version]/overview/page.test.tsx (8 tests) 143ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 136ms
+ ✓ src/lib/seo.test.ts (38 tests) 16ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 459ms
+
+ Test Files  7 passed (7)
+      Tests  89 passed (89)
+   Start at  13:52:39
+   Duration  1.39s (transform 792ms, setup 443ms, collect 2.51s, tests 902ms, environment 1.81s, prepare 256ms)
+

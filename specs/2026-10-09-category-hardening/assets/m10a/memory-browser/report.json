@@ -1,0 +1,111 @@
+{
+  "status": "pass",
+  "scope": "Actual Memory route/components/CSS with synthetic fixture/router/auth/analytics adapters. No live private authorization, storage, lifecycle, SDK or model execution.",
+  "results": [
+    {
+      "width": 1440,
+      "tab": "overview",
+      "status": "pass",
+      "copy": "exact install/full hash + icon/check/reset",
+      "policies": "keyboard accessible"
+    },
+    {
+      "width": 768,
+      "tab": "overview",
+      "status": "pass",
+      "copy": "exact install/full hash + icon/check/reset",
+      "policies": "keyboard accessible"
+    },
+    {
+      "width": 390,
+      "tab": "overview",
+      "status": "pass",
+      "copy": "exact install/full hash + icon/check/reset",
+      "policies": "keyboard accessible"
+    },
+    {
+      "width": 320,
+      "tab": "overview",
+      "status": "pass",
+      "copy": "exact install/full hash + icon/check/reset",
+      "policies": "keyboard accessible"
+    },
+    {
+      "width": 1440,
+      "tab": "lifecycle",
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "tab": "lifecycle",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "tab": "lifecycle",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "tab": "contracts",
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "tab": "contracts",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "tab": "contracts",
+      "status": "pass"
+    },
+    {
+      "mode": "empty",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "private",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "contractFault": "broken",
+      "status": "pass"
+    },
+    {
+      "contractFault": "mismatch",
+      "status": "pass"
+    },
+    {
+      "tab": "readme",
+      "status": "pass"
+    },
+    {
+      "versionSwitch": "2.0.0",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

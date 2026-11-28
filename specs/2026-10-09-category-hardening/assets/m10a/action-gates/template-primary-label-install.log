@@ -1,0 +1,776 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/packages/ToolActions.test.tsx (10 tests | 1 failed) 463ms
+   × 'template' offers only its applicable selected-version actions and copyable commands 21ms
+     → Unable to find an accessible element with the role "heading" and name `/Create project$/`
+
+Here are the accessible roles:
+
+  region:
+
+  Name "Get started":
+  [36m<section[39m
+    [33maria-label[39m=[32m"Get started"[39m
+    [33mclass[39m=[32m"mb-6 border-t border-slate-800 pb-5 pt-6"[39m
+    [33mid[39m=[32m"get-started"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Get started":
+  [36m<h2[39m
+    [33mclass[39m=[32m"text-lg font-semibold"[39m
+  [36m/>[39m
+
+  Name "01 Install":
+  [36m<h3[39m
+    [33mclass[39m=[32m"text-sm font-semibold"[39m
+  [36m/>[39m
+
+  Name "Suggested next steps":
+  [36m<h3[39m
+    [33mclass[39m=[32m"text-sm font-semibold"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-2 break-words text-sm font-medium text-slate-200"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-3 max-w-[80ch]"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-2"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  code:
+
+  Name "":
+  [36m<code />[39m
+
+  Name "":
+  [36m<code />[39m
+
+  Name "":
+  [36m<code />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Copy Create project":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Copy Create project"[39m
+    [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+    [33mtitle[39m=[32m"Copy command"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Copy Next step":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Copy Next step"[39m
+    [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+    [33mtitle[39m=[32m"Copy command"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<span[39m
+    [33mclass[39m=[32m"sr-only"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<span[39m
+    [33mclass[39m=[32m"sr-only"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "View all suggested commands →":
+  [36m<a[39m
+    [33mclass[39m=[32m"mt-3 inline-block text-sm text-emerald-300 hover:underline"[39m
+    [33mhref[39m=[32m"/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v2.3.4/overview#template-entrypoints"[39m
+  [36m/>[39m
+
+  Name "CLI installation and update guide":
+  [36m<a[39m
+    [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+    [33mhref[39m=[32m"/docs/v0.1/cli/install"[39m
+  [36m/>[39m
+
+  Name "publication compatibility requirements":
+  [36m<a[39m
+    [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+    [33mhref[39m=[32m"/docs/v0.1/cli/publish#upgrade-an-older-publisher"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "":
+  [36m<details[39m
+    [33mclass[39m=[32m"mt-5 border-t border-slate-800 pt-3 text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"Get started"[39m
+      [33mclass[39m=[32m"mb-6 border-t border-slate-800 pb-5 pt-6"[39m
+      [33mid[39m=[32m"get-started"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-5 flex flex-wrap items-start justify-between gap-3"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex items-start gap-3"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"rounded-xl border border-sky-700/50 bg-sky-500/15 p-2 text-sky-300"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"h-6 w-6"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 20 20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10 2.5 17 6v8l-7 3.5L3 14V6l7-3.5Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<div>[39m
+            [36m<h2[39m
+              [33mclass[39m=[32m"text-lg font-semibold"[39m
+            [36m>[39m
+              [0mGet started[0m
+            [36m</h2>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"mt-1 text-sm text-slate-300"[39m
+            [36m>[39m
+              [0mCreate a project from this Template.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"grid min-w-0 gap-6 lg:grid-cols-2"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"min-w-0 border-l-2 pl-4 border-emerald-500/70"[39m
+        [36m>[39m
+          [36m<h3[39m
+            [33mclass[39m=[32m"text-sm font-semibold"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mr-2 font-mono text-xs text-emerald-300"[39m
+            [36m>[39m
+              [0m01[0m
+            [36m</span>[39m
+            [0mInstall[0m
+          [36m</h3>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+          [36m>[39m
+            [0mScaffold this selected version into a new directory.[0m
+          [36m</p>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 overflow-hidden rounded-xl border bg-slate-950/80 border-slate-800"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"flex items-start gap-3 px-3 py-2.5"[39m
+            [36m>[39m
+              [36m<pre[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full flex-1 overflow-auto whitespace-pre text-sm leading-relaxed text-slate-100 "[39m
+              [36m>[39m
+                [36m<code>[39m
+                  [0magentpm new @fixture/support-starter@2.3.4 my-project[0m
+                [36m</code>[39m
+              [36m</pre>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"Copy Create project"[39m
+                [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+                [33mtitle[39m=[32m"Copy command"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-width[39m=[32m"1.6"[39m
+                  [33mviewBox[39m=[32m"0 0 16 16"[39m
+                [36m>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"8"[39m
+                    [33mrx[39m=[32m"1.5"[39m
+                    [33mwidth[39m=[32m"8"[39m
+                    [33mx[39m=[32m"5.5"[39m
+                    [33my[39m=[32m"5.5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"sr-only"[39m
+                  [33mrole[39m=[32m"status"[39m
+                [36m>[39m
+                  [0mCopy[0m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"min-w-0 border-l-2 border-slate-600 pl-4"[39m
+        [36m>[39m
+          [36m<h3[39m
+            [33mclass[39m=[32m"text-sm font-semibold"[39m
+          [36m>[39m
+            [0mSuggested next steps[0m
+          [36m</h3>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+          [36m>[39m
+            [0mEnter the generated directory, then run the first suggested command. Uses macOS/Linux or PowerShell 7+ chaining.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-2 break-words text-sm font-medium text-slate-200"[39m
+          [36m>[39m
+            [0mReview the project[0m
+          [36m</p>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 overflow-hidden rounded-xl border bg-slate-950/80 border-slate-800"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"flex items-start gap-3 px-3 py-2.5"[39m
+            [36m>[39m
+              [36m<pre[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full flex-1 overflow-auto whitespace-pre text-sm leading-relaxed text-slate-100 "[39m
+              [36m>[39m
+                [36m<code>[39m
+                  [0mcd my-project &&
+cat README.md[0m
+                [36m</code>[39m
+              [36m</pre>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"Copy Next step"[39m
+                [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+                [33mtitle[39m=[32m"Copy command"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-width[39m=[32m"1.6"[39m
+                  [33mviewBox[39m=[32m"0 0 16 16"[39m
+                [36m>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"8"[39m
+                    [33mrx[39m=[32m"1.5"[39m
+                    [33mwidth[39m=[32m"8"[39m
+                    [33mx[39m=[32m"5.5"[39m
+                    [33my[39m=[32m"5.5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"sr-only"[39m
+                  [33mrole[39m=[32m"status"[39m
+                [36m>[39m
+                  [0mCopy[0m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"mt-3 inline-block text-sm text-emerald-300 hover:underline"[39m
+            [33mhref[39m=[32m"/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v2.3.4/overview#template-entrypoints"[39m
+          [36m>[39m
+            [0mView all suggested commands →[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<details[39m
+        [33mclass[39m=[32m"mt-5 border-t border-slate-800 pt-3 text-sm text-slate-400"[39m
+      [36m>[39m
+        [36m<summary[39m
+          [33mclass[39m=[32m"cursor-pointer text-slate-300"[39m
+        [36m>[39m
+          [0mCLI version & updates[0m
+        [36m</summary>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"mt-3 max-w-[80ch]"[39m
+        [36m>[39m
+          [0mCLI [0m
+          [0m0.1.36[0m
+          [0m+ reads and preserves standard declarations. New publications require an explicit supported standard; use the latest CLI for current authoring checks. Historical releases remain installable as published. This floor does not establish selected-release installation support or Harness readiness.[0m
+        [36m</p>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"mt-2"[39m
+        [36m>[39m
+          [0mCheck [0m
+          [36m<code>[39m
+            [0magentpm --version[0m
+          [36m</code>[39m
+          [0m, then follow the[0m
+          [0m [0m
+          [36m<a[39m
+            [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+            [33mhref[39m=[32m"/docs/v0.1/cli/install"[39m
+          [36m>[39m
+            [0mCLI installation and update guide[0m
+          [36m</a>[39m
+          [0m. See the[0m
+          [0m [0m
+          [36m<a[39m
+            [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+            [33mhref[39m=[32m"/docs/v0.1/cli/publish#upgrade-an-older-publisher"[39m
+          [36m>[39m
+            [0mpublication compatibility requirements[0m
+          [36m</a>[39m
+          [0m.[0m
+        [36m</p>[39m
+      [36m</details>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/packages/ToolActions.test.tsx > 'template' offers only its applicable selected-version actions and copyable commands
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name `/Create project$/`
+
+Here are the accessible roles:
+
+  region:
+
+  Name "Get started":
+  [36m<section[39m
+    [33maria-label[39m=[32m"Get started"[39m
+    [33mclass[39m=[32m"mb-6 border-t border-slate-800 pb-5 pt-6"[39m
+    [33mid[39m=[32m"get-started"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Get started":
+  [36m<h2[39m
+    [33mclass[39m=[32m"text-lg font-semibold"[39m
+  [36m/>[39m
+
+  Name "01 Install":
+  [36m<h3[39m
+    [33mclass[39m=[32m"text-sm font-semibold"[39m
+  [36m/>[39m
+
+  Name "Suggested next steps":
+  [36m<h3[39m
+    [33mclass[39m=[32m"text-sm font-semibold"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mb-2 break-words text-sm font-medium text-slate-200"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-3 max-w-[80ch]"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"mt-2"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  code:
+
+  Name "":
+  [36m<code />[39m
+
+  Name "":
+  [36m<code />[39m
+
+  Name "":
+  [36m<code />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Copy Create project":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Copy Create project"[39m
+    [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+    [33mtitle[39m=[32m"Copy command"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Copy Next step":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Copy Next step"[39m
+    [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+    [33mtitle[39m=[32m"Copy command"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<span[39m
+    [33mclass[39m=[32m"sr-only"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<span[39m
+    [33mclass[39m=[32m"sr-only"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "View all suggested commands →":
+  [36m<a[39m
+    [33mclass[39m=[32m"mt-3 inline-block text-sm text-emerald-300 hover:underline"[39m
+    [33mhref[39m=[32m"/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v2.3.4/overview#template-entrypoints"[39m
+  [36m/>[39m
+
+  Name "CLI installation and update guide":
+  [36m<a[39m
+    [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+    [33mhref[39m=[32m"/docs/v0.1/cli/install"[39m
+  [36m/>[39m
+
+  Name "publication compatibility requirements":
+  [36m<a[39m
+    [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+    [33mhref[39m=[32m"/docs/v0.1/cli/publish#upgrade-an-older-publisher"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "":
+  [36m<details[39m
+    [33mclass[39m=[32m"mt-5 border-t border-slate-800 pt-3 text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"Get started"[39m
+      [33mclass[39m=[32m"mb-6 border-t border-slate-800 pb-5 pt-6"[39m
+      [33mid[39m=[32m"get-started"[39m
+      [33mtabindex[39m=[32m"-1"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-5 flex flex-wrap items-start justify-between gap-3"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex items-start gap-3"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"rounded-xl border border-sky-700/50 bg-sky-500/15 p-2 text-sky-300"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"h-6 w-6"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 20 20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10 2.5 17 6v8l-7 3.5L3 14V6l7-3.5Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<div>[39m
+            [36m<h2[39m
+              [33mclass[39m=[32m"text-lg font-semibold"[39m
+            [36m>[39m
+              [0mGet started[0m
+            [36m</h2>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"mt-1 text-sm text-slate-300"[39m
+            [36m>[39m
+              [0mCreate a project from this Template.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"grid min-w-0 gap-6 lg:grid-cols-2"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"min-w-0 border-l-2 pl-4 border-emerald-500/70"[39m
+        [36m>[39m
+          [36m<h3[39m
+            [33mclass[39m=[32m"text-sm font-semibold"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mr-2 font-mono text-xs text-emerald-300"[39m
+            [36m>[39m
+              [0m01[0m
+            [36m</span>[39m
+            [0mInstall[0m
+          [36m</h3>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+          [36m>[39m
+            [0mScaffold this selected version into a new directory.[0m
+          [36m</p>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 overflow-hidden rounded-xl border bg-slate-950/80 border-slate-800"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"flex items-start gap-3 px-3 py-2.5"[39m
+            [36m>[39m
+              [36m<pre[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full flex-1 overflow-auto whitespace-pre text-sm leading-relaxed text-slate-100 "[39m
+              [36m>[39m
+                [36m<code>[39m
+                  [0magentpm new @fixture/support-starter@2.3.4 my-project[0m
+                [36m</code>[39m
+              [36m</pre>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"Copy Create project"[39m
+                [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+                [33mtitle[39m=[32m"Copy command"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-width[39m=[32m"1.6"[39m
+                  [33mviewBox[39m=[32m"0 0 16 16"[39m
+                [36m>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"8"[39m
+                    [33mrx[39m=[32m"1.5"[39m
+                    [33mwidth[39m=[32m"8"[39m
+                    [33mx[39m=[32m"5.5"[39m
+                    [33my[39m=[32m"5.5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"sr-only"[39m
+                  [33mrole[39m=[32m"status"[39m
+                [36m>[39m
+                  [0mCopy[0m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"min-w-0 border-l-2 border-slate-600 pl-4"[39m
+        [36m>[39m
+          [36m<h3[39m
+            [33mclass[39m=[32m"text-sm font-semibold"[39m
+          [36m>[39m
+            [0mSuggested next steps[0m
+          [36m</h3>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-3 mt-1 text-sm text-slate-300"[39m
+          [36m>[39m
+            [0mEnter the generated directory, then run the first suggested command. Uses macOS/Linux or PowerShell 7+ chaining.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"mb-2 break-words text-sm font-medium text-slate-200"[39m
+          [36m>[39m
+            [0mReview the project[0m
+          [36m</p>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 overflow-hidden rounded-xl border bg-slate-950/80 border-slate-800"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"flex items-start gap-3 px-3 py-2.5"[39m
+            [36m>[39m
+              [36m<pre[39m
+                [33mclass[39m=[32m"min-w-0 max-w-full flex-1 overflow-auto whitespace-pre text-sm leading-relaxed text-slate-100 "[39m
+              [36m>[39m
+                [36m<code>[39m
+                  [0mcd my-project &&
+cat README.md[0m
+                [36m</code>[39m
+              [36m</pre>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"Copy Next step"[39m
+                [33mclass[39m=[32m"shrink-0 rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-800 hover:text-slate-200"[39m
+                [33mtitle[39m=[32m"Copy command"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-width[39m=[32m"1.6"[39m
+                  [33mviewBox[39m=[32m"0 0 16 16"[39m
+                [36m>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"8"[39m
+                    [33mrx[39m=[32m"1.5"[39m
+                    [33mwidth[39m=[32m"8"[39m
+                    [33mx[39m=[32m"5.5"[39m
+                    [33my[39m=[32m"5.5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"sr-only"[39m
+                  [33mrole[39m=[32m"status"[39m
+                [36m>[39m
+                  [0mCopy[0m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"mt-3 inline-block text-sm text-emerald-300 hover:underline"[39m
+            [33mhref[39m=[32m"/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v2.3.4/overview#template-entrypoints"[39m
+          [36m>[39m
+            [0mView all suggested commands →[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<details[39m
+        [33mclass[39m=[32m"mt-5 border-t border-slate-800 pt-3 text-sm text-slate-400"[39m
+      [36m>[39m
+        [36m<summary[39m
+          [33mclass[39m=[32m"cursor-pointer text-slate-300"[39m
+        [36m>[39m
+          [0mCLI version & updates[0m
+        [36m</summary>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"mt-3 max-w-[80ch]"[39m
+        [36m>[39m
+          [0mCLI [0m
+          [0m0.1.36[0m
+          [0m+ reads and preserves standard declarations. New publications require an explicit supported standard; use the latest CLI for current authoring checks. Historical releases remain installable as published. This floor does not establish selected-release installation support or Harness readiness.[0m
+        [36m</p>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"mt-2"[39m
+        [36m>[39m
+          [0mCheck [0m
+          [36m<code>[39m
+            [0magentpm --version[0m
+          [36m</code>[39m
+          [0m, then follow the[0m
+          [0m [0m
+          [36m<a[39m
+            [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+            [33mhref[39m=[32m"/docs/v0.1/cli/install"[39m
+          [36m>[39m
+            [0mCLI installation and update guide[0m
+          [36m</a>[39m
+          [0m. See the[0m
+          [0m [0m
+          [36m<a[39m
+            [33mclass[39m=[32m"text-sky-400 hover:underline"[39m
+            [33mhref[39m=[32m"/docs/v0.1/cli/publish#upgrade-an-older-publisher"[39m
+          [36m>[39m
+            [0mpublication compatibility requirements[0m
+          [36m</a>[39m
+          [0m.[0m
+        [36m</p>[39m
+      [36m</details>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/packages/ToolActions.test.tsx:45:14
+     43|     const primary = kind === 'template' ? 'Create project' : 'Install';
+     44|     expect(
+     45|       screen.getByRole('heading', { level: 3, name: new RegExp(`${prim…
+       |              ^
+     46|     ).toBeVisible();
+     47|     await user.click(screen.getByRole('button', { name: `Copy ${primar…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 passed (10)
+   Start at  15:12:11
+   Duration  1.12s (transform 88ms, setup 33ms, collect 201ms, tests 463ms, environment 176ms, prepare 29ms)
+

@@ -1,0 +1,16 @@
+../agentpm/specs/2026-10-09-category-hardening/m10a-memory-verification.md 28ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/m10a-knowledge-verification.md 9ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/m10a-design-decision.md 19ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-summary.json 16ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/knowledge-summary.json 2ms (unchanged)
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/analytics.ts 16ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/browser-revision.mjs 27ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/browser.mjs 16ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/clerk.ts 3ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/data.ts 10ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/index.html 17ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/Link.tsx 2ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/main.tsx 4ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/navigation.ts 2ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/seo.ts 1ms
+../agentpm/specs/2026-10-09-category-hardening/assets/m10a/memory-preview/server.mjs 3ms

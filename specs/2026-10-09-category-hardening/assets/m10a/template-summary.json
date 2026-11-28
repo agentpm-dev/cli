@@ -1,0 +1,50 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Template",
+  "owner_visual_acceptance": "accepted by owner",
+  "loop_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 672,
+    "web_files": 101,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "build_scope": "Native production build of final source in isolated copy; same dependencies/configuration. No gates bypassed.",
+    "docs_passed": 5,
+    "docs_subtests_passed": 184,
+    "manifest_lint": "Bundled APDS standalone conformant; optional missing-$schema editor warning; Runner not evaluated",
+    "browser_scenarios_passed": 13,
+    "cli_variable_tests_passed": 2
+  },
+  "scope": [
+    "Template layout/Overview/README adopt shared shell with owner-approved seeded folded-corner identity.",
+    "Selected response manifest drives facts/actions/project/variables; authorized complete current dependency graph gates exact links.",
+    "First authored command only in Get Started, linked complete entrypoints auto-opens/focuses below both docks.",
+    "Production components/styles with explicit synthetic browser adapters; not live Registry authorization or scaffold/entrypoint/provider execution.",
+    "No schema, API/backend, CLI/SDK or runtime changes. Agent Bindings remains held; full Health redesign stays M10B."
+  ],
+  "preview": "http://127.0.0.1:3037/templates/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/overview",
+  "remaining": [
+    "Agent Bindings",
+    "independent review",
+    "hosted CI"
+  ],
+  "owner_refinements": {
+    "status": "accepted by owner",
+    "terminology": [
+      "Scaffold overview",
+      "Declared dependencies",
+      "Variables & suggested commands"
+    ],
+    "next_step": "cd to same explicit destination before first authored command, guarded with &&; complete raw commands retained separately",
+    "variables": "destination-derived project_name precedence explained; required/default/needs-value differentiated",
+    "dependency_rows": "matching declared/exact resolution stays one link; differing selectors preserved",
+    "verification": "template-refine-* artifacts current; original Template logs/captures historical baseline"
+  },
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

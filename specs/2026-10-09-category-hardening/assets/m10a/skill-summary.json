@@ -1,0 +1,54 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Skill",
+  "tool_visual_acceptance": "accepted by owner",
+  "skill_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 567,
+    "web_files": 86,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "docs_passed": 5,
+    "docs_subtests_passed": 181,
+    "browser": "passed at 1440/768/390/320"
+  },
+  "scope": [
+    "Skill routes adopted; accepted Tool behavior covered by regression suite.",
+    "Shared PackageEvidence extracted from ToolEvidence; legacy Source button refinement also applies to Tools.",
+    "Browser uses actual route/components/CSS with synthetic data/router/auth/analytics adapters; not a live Registry/private authorization or SDK execution claim.",
+    "No backend code, CLI, SDK, manifest/lock schema or migration changes in Skill checkpoint.",
+    "Other five non-Agent kinds and Agent Bindings remain pending; dedicated Health redesign remains M10B."
+  ],
+  "preview": "http://127.0.0.1:3031/skills/33333333-3333-4333-8333-333333333333/v1.0.0/overview",
+  "owner_visual_refinements": [
+    "Removed redundant Skill caption",
+    "Visible Instructions label retains /manual route",
+    "Compatibility panel below Tools; no Tool panel for absent/empty declarations",
+    "Hide absent/empty compatibility hints; full-width Instructions when both optional panels are absent"
+  ],
+  "follow_up_checks": {
+    "focused_tests_passed": 55,
+    "focused_files": 7,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "docs_passed": 5,
+    "docs_subtests_passed": 181,
+    "browser": "passed",
+    "full_suite_rerun": false,
+    "production_build_rerun": false
+  },
+  "next_authorized_kind": "Knowledge",
+  "optional_panel_follow_up": {
+    "focused_tests_passed": 15,
+    "focused_files": 2,
+    "browser": "passed",
+    "full_suite": "covered by Knowledge checkpoint: 584 passed in 88 files; build passed"
+  },
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

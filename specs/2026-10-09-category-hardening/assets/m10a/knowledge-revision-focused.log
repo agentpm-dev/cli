@@ -1,0 +1,11 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/packages/CopyableHash.test.tsx (2 tests) 46ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (13 tests) 202ms
+
+ Test Files  2 passed (2)
+      Tests  15 passed (15)
+   Start at  12:46:10
+   Duration  966ms (transform 140ms, setup 78ms, collect 337ms, tests 248ms, environment 408ms, prepare 61ms)
+

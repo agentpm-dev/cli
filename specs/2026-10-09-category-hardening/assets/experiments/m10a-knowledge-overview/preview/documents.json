@@ -1,0 +1,3 @@
+{
+  "knowledge/docs/playbook.md": "# Support playbook\n\nA local design sample for inspecting packaged context.\n\n## First response\nAcknowledge the request, collect the relevant facts and explain the next step.\n\n## Escalation\nIf the issue cannot be resolved safely, hand off with the observed facts and open questions."
+}

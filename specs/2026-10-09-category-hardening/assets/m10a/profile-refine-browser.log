@@ -1,0 +1,15 @@
+Checking 1440 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview
+Checking 768 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview
+Checking 320 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?empty
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?legacy
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?unsupported
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?unknown
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?private
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?recommended-only
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview?false-only
+Checking 390 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/readme#readme-usage
+Checking 1440 http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v2.0.0/overview
+PASS Profile responsive disclosures, exact source/version, advisory compatibility and unavailable states

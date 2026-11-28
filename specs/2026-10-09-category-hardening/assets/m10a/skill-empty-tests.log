@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/skills/[skillId]/[version]/overview/page.test.tsx" "src/components/ShellReadability.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (13 tests) 153ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 144ms
+
+ Test Files  2 passed (2)
+      Tests  15 passed (15)
+   Start at  12:00:52
+   Duration  1.10s (transform 136ms, setup 70ms, collect 670ms, tests 298ms, environment 417ms, prepare 85ms)
+

@@ -1,0 +1,12 @@
+Checking 1440 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings
+Checking 768 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings
+Checking 390 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings?empty
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings?unknown
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings?unsupported
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings?unavailable
+Checking 320 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings?dense
+Checking 390 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v2.0.0/bindings
+Checking 390 http://127.0.0.1:3038/agents/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/v1.0.0/bindings#binding-phase-assess
+PASS Bindings responsive, keyboard, source, unavailable and selected-version checks

@@ -1,0 +1,45 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Knowledge",
+  "owner_visual_acceptance": "accepted by owner",
+  "tool_visual_acceptance": "accepted by owner",
+  "skill_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 590,
+    "web_files": 89,
+    "focused_passed": 15,
+    "focused_files": 2,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "docs_passed": 5,
+    "docs_subtests_passed": 182,
+    "browser_scenarios_passed": 18,
+    "browser": "1440/768/390/320; optional index, missing provenance, unavailable/legacy states; actual production components with synthetic adapters"
+  },
+  "scope": "Knowledge and Skill optional-panel refinement; other kinds held. Synthetic browser is not a live auth/Registry or retrieval execution claim. No schema/CLI/SDK/backend changes in this checkpoint.",
+  "preview": "http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview",
+  "remaining": [
+    "Memory Blueprint",
+    "Instruction Profile",
+    "Loop",
+    "Template",
+    "Agent Bindings",
+    "independent review",
+    "hosted CI"
+  ],
+  "hierarchy_revision": {
+    "status": "visually accepted by owner",
+    "record": "../../m10a-knowledge-verification.md",
+    "browser_record": "knowledge-revision-browser/report.json",
+    "copy_control": "icon \u2192 checkmark \u2192 reset; full exact hash retained",
+    "content_reader": "not available through API; explicit unavailable state, no fabricated production preview"
+  },
+  "next_authorized_kind": "Memory Blueprint",
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}
