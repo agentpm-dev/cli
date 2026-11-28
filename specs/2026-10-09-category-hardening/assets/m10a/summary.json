@@ -1,7 +1,7 @@
 {
   "milestone": "M10A",
-  "status": "builder_checks_pass",
-  "milestone_complete": false,
+  "status": "pass",
+  "milestone_complete": true,
   "owner_accepted_kinds": [
     "Tool",
     "Skill",
@@ -11,9 +11,9 @@
     "Loop",
     "Template"
   ],
-  "agent_bindings_visual_acceptance": "Owner feedback received; requested copy and kind-shape refinements implemented and verified; final acceptance pending",
+  "agent_bindings_visual_acceptance": "approved; explicitly confirmed by owner",
   "independent_review": "passed; user confirmed no further findings after action-gate regression coverage fix",
-  "hosted_ci": "pending",
+  "hosted_ci": "passed; confirmed by user",
   "web": {
     "tests_passed": 683,
     "test_files": 101,
@@ -37,10 +37,7 @@
     "complete_clipboard_copies": 80,
     "scope": "Actual production components/styles with explicit synthetic adapters; no live Registry/private authorization, Runner or model evaluation."
   },
-  "remaining": [
-    "Owner visual feedback on final Agent Bindings inspector",
-    "Hosted CI on submitted revisions"
-  ],
+  "remaining": [],
   "deferred": "Full Health & Security redesign M10B. No release/deploy/publication/schema/SDK/runtime changes.",
   "review_followup": {
     "kind_action_gate_cases": 7,

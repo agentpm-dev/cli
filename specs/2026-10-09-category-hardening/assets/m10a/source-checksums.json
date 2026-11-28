@@ -157,8 +157,8 @@
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/03-agent-package-detail-approved.html": "a43e8083bafc99f49ede65db9a42886fab63dfeb04e8aba4d299edae112ff7c1",
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/04-tool-detail-approved.html": "aae05d0b75a93b93fde37dc806e1488cd1642b9a9196e9d3f924efcff588b1f4",
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/AgentPM_Stage2_Web_Design_Decisions_Handoff.md": "7cfd5f0f425625cdd3d873dc91d6c7b34d9c031d2cd3e84d7c66bf255b2c5eba",
-    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "61770311e40e5fe4cc8375fd15ebcbb95fd2981d340f1325d6007038d6715d1c",
-    "agentpm/specs/2026-10-09-category-hardening/m10a-bindings-verification.md": "ceafc8e94cc76b60117aa1ac152af3bda98dd7b7b14fe9ded9faf79b1928806e",
+    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "e89d1d57f88f12d80d5bf16586f6a7a550951051c045b10495e4f29ed80b727d",
+    "agentpm/specs/2026-10-09-category-hardening/m10a-bindings-verification.md": "de75bdb58fc47bc50176081e32410df14ba277eb70ff4dd82e199b613dba8b2c",
     "agentpm/specs/2026-10-09-category-hardening/m10a-design-decision.md": "562b663c0bd4079f65e562f636e780bb2dd583c11120b8edcf801ac8c5e2b6e4",
     "agentpm/specs/2026-10-09-category-hardening/m10a-knowledge-verification.md": "5ca591d91d66abc3ba0e0a4fe053791d4c1f607c5ecd9c4e52720b0efd5b0c23",
     "agentpm/specs/2026-10-09-category-hardening/m10a-loop-verification.md": "42f400a39c78c355a9bbcb2fe85835c438ef9b21bd4069e4d90d42e32db640c0",
@@ -167,10 +167,10 @@
     "agentpm/specs/2026-10-09-category-hardening/m10a-skill-verification.md": "3cbf9b4fc308744bf2da0037356b38c44f947e1b63f7a52ae2730db48f48d843",
     "agentpm/specs/2026-10-09-category-hardening/m10a-template-verification.md": "b6e8ab3bcc3dda6c8eaa2fbb157fe7d6fd8fa6820c4419767a8ebf5131146957",
     "agentpm/specs/2026-10-09-category-hardening/m10a-tool-verification.md": "e35e77db5d316a6e86280f30cc06328aad72f6c248d968e365b2f87face5bf7d",
-    "agentpm/specs/2026-10-09-category-hardening/m10a-verification.md": "efa4f88491515fb39b250aa612667dd3ccbd5b86aadfbb5967d722fdb017c533",
-    "agentpm/specs/2026-10-09-category-hardening/review-checklist.md": "b8f9de620103e3f9c7d5899f4015fb12594a89fe5b07f054e3b745e96b0d1114",
+    "agentpm/specs/2026-10-09-category-hardening/m10a-verification.md": "d5ed7a2d85107f488d959a43f2b5c149e40d3956a6c884636a881a27201f3465",
+    "agentpm/specs/2026-10-09-category-hardening/review-checklist.md": "063fd1dcf0cc215b32aefa2a80b17e782fccea2c8d391f35a9ed0b546507b394",
     "agentpm/specs/2026-10-09-category-hardening/spec.md": "deb925aff4ee9a4a0609fb869e22120ad6731b18f42c67d1dfd9e5c82007d607",
-    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "3fb028a244fcf1637e021236d5747a16744d3cb289af2f15e4ef0b1c8d7cc3b0",
-    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "199e348a5e53e0912bbbbeb4d6b6e54cdcfa6207157e24c15247debe13373154"
+    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "5edf436c852984b6c9ebdbbe2a8fe3b939ef69a4f49834b6ceff81822f8217fb",
+    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "76d6ac94384ebf383e3be153a50bca289ffbab834220d9333486462c6efb4d5a"
   }
 }

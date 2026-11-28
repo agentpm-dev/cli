@@ -1,12 +1,11 @@
 # M10A builder handoff
 
-**2026-11-28 — independent Claude review passed; milestone acceptance remains open.**
+**2026-11-28 — M10A complete. Builder verification, visual acceptance, independent review and hosted CI passed.**
 The owner visually accepted Tool, Skill, Knowledge, Memory Blueprint, Instruction
 Profile, Loop and Template in sequence. Agent Overview/Examples were accepted in
 M9A/M9B. The final Agent Bindings inspector is implemented and builder-verified.
 The user confirmed independent Claude review passed with no further findings after
-the action-gate regression coverage was added. Final Bindings visual acceptance
-and hosted CI remain pending.
+the action-gate regression coverage was added. The owner also confirmed final Bindings visual acceptance. The user confirmed all hosted CI passed.
 
 ## Delivered scope
 
@@ -131,13 +130,12 @@ confirms production inputs are unchanged. That build preceded the added test
 matrix; the new tests were separately typechecked and run. Earlier focused logs
 are historical; current full-suite/type/lint logs and source pins are refreshed.
 
-## Risks and outstanding acceptance
+## Acceptance and retained limitations
 
-- Owner visual feedback on the final Bindings inspector is still needed. All
-  package-kind checkpoints are accepted; this new inspector is not implicitly
-  counted as owner-approved.
+- Owner visual acceptance is complete for all package-kind checkpoints and the
+  final Agent Bindings inspector, as explicitly confirmed by the user.
 - Independent Claude review passed with no remaining findings, as confirmed by
-  the user. Hosted CI on this changeset remains pending.
+  the user. The user also confirmed all hosted CI passed.
 - Browser adapters intentionally do not establish real private access, production
   deployment behavior, local runtime readiness, file-content availability or model
   quality. Existing authorization/withholding unit tests and selected-version
@@ -148,4 +146,4 @@ are historical; current full-suite/type/lint logs and source pins are refreshed.
 
 No additional M10A implementation gap was found in the final cross-kind audit.
 The independent-review gate is satisfied by the user's confirmation, separately
-from builder verification. Final visual acceptance and hosted CI remain open.
+from builder verification. Visual acceptance and hosted CI are complete. **M10A is complete.**

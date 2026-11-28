@@ -128,3 +128,11 @@ were checked for full-text scrolling and exact clipboard copies across all eight
 kinds at four widths. No release, live private journey or runtime behavior is
 claimed. See `m10a-verification.md` for current evidence rather than older checkpoint
 totals; full Health presentation remains M10B.
+
+
+M10A completion update: the user confirmed final Bindings visual acceptance,
+independent Claude review with no remaining findings, and all hosted CI passed.
+M10A is complete. The final seven-kind action matrix catches the reported gate
+mutations; current local verification totals 683 passing web tests. Earlier
+checkpoint notes describe their state at the time. No deployment or release is
+implied by milestone completion; full Health presentation remains M10B.

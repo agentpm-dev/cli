@@ -1,6 +1,6 @@
 # M10A Agent Bindings checkpoint
 
-**Builder checks and independent Claude review pass; final owner visual acceptance pending.**
+**Builder checks, independent Claude review and owner visual acceptance pass. The user confirmed all hosted CI passed. M10A is complete.**
 Read the Agent approved HTML BINDINGS note/inspector alongside the
 [D17 decision](m10a-design-decision.md). The final inspector replaces the older
 nested cards with open sections, fine dividers and kind-colored fields. Phase
