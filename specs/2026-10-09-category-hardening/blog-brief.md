@@ -167,3 +167,16 @@ Potential future content can explain this distinction alongside package-wide
 metrics and publisher-local pins. No actual showcase package, final hero redesign,
 release announcement or public article is part of M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29). Production selection/activation remains in Release Band 4.
 See [D10](m11a-d10-curation.md) and [verification](m11a-verification.md).
+
+## M11B: shareable Agent Package identity (builder handoff)
+
+Potential future Developer-sharing angle: one public image URL can carry actual
+selected package identity, authored component families and an exact install
+command across Markdown, HTML and BBCode, while ordinary package links gain
+kind-specific previews. The web and PNG share one face; a PNG cannot contain real
+copy controls. Latest is a deliberate sharing policy, independent of pinned
+curation. Explain signed versus verified and declared versus evaluated. External
+proxy freshness and historical public-image retention are real limits, not hidden
+implementation trivia. Keep this as planning input: M11B independent Claude review passed with no new findings (user-confirmed
+2026-11-29); hosted CI is pending. This is not a released feature or an authorized
+public announcement.

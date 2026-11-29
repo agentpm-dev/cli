@@ -1,5 +1,7 @@
 # Review Checklist
 
+**M11B builder handoff (2026-11-29):** Review [D09/D16](m11b-d16-card-decision.md), [verification](m11b-verification.md), the shared face and prototype, and anonymous eligibility **before** PNG cache/ETag returns. Challenge latest stable versus exact feature selection, wrong-kind/manifest mismatch suppression, present-kind pills, package-wide live totals and Signed/declaration honesty. All eight kinds need accurate preview metadata. Check render bounds/font ownership and no drawn controls. Owner corrections include hover underline, centered version, no `#t` navigation halo, kind-specific sharing copy and PNG-only branding inside the card. User confirmed independent Claude review passed with no new findings on 2026-11-29, after the limiter-isolation correction. Final owner approval and hosted CI remain pending; live external GitHub/Camo verification belongs to Release Band 4.
+
 **Stage 2: Category-Enabling Hardening — Make the Agent Package Real**  
 **Audience:** Claude Code as independent implementation reviewer, with Codex as implementer.  
 **Primary contract:** [`spec.md`](spec.md); **implementation order:** [`tasks.md`](tasks.md); **required tests/evidence:** [`test-plan.md`](test-plan.md).

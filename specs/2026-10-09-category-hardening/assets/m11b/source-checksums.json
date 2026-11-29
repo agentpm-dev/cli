@@ -1,0 +1,70 @@
+{
+  "agentpm": {
+    "base_revision": "48c9f377b6c1950fe25e01e5578745c94fc6bed4",
+    "files": {
+      "specs/2026-10-09-category-hardening/blog-brief.md": "a39df3316bc2e6f160aa783e886640c5b05f7c055f6c93c0d0e91944c54ac962",
+      "specs/2026-10-09-category-hardening/m11b-d16-card-decision.md": "42655027480edf9a43c28adcfc8140211c5f8a05ceda18fea8756d210643c73d",
+      "specs/2026-10-09-category-hardening/m11b-verification.md": "cb00f0840d593ec7990aca75110ee8b5f660a8c70367134debe0668d82361b09",
+      "specs/2026-10-09-category-hardening/review-checklist.md": "8bf1801b2a9a99bdf6de2da22833bc648e6d79db3e832fd6689e411b494ed841",
+      "specs/2026-10-09-category-hardening/spec.md": "7c475d75c584000882b266643d0d823307152c841a34fc2319a6f37a8d327f2f",
+      "specs/2026-10-09-category-hardening/tasks.md": "b3cfaa787c2cd26879eedb0fcec423afcdf5470bae6ffe775870ef80dfdf48cb",
+      "specs/2026-10-09-category-hardening/test-plan.md": "fbd9250493a5cd23862b837de902cd064f2af4f50c15e1dff38b30d69f6d8048"
+    }
+  },
+  "agentpm-api": {
+    "base_revision": "979655302801be5c97a9ca01e530231e946869a7",
+    "files": {
+      ".github/workflows/release-contract.yml": "206b1ad83b63db61102635348d8c5e7e5f00947b0a109b77d3d187f874aa21aa",
+      "app/tools/application/public_card.py": "e53ea51b2dea5c43ca54da178b663ea59041d3780f74a150445ebee0f06f1e06",
+      "app/tools/tool_routes.py": "fb734526cc131fd98b87b4f7c9465ef0a5f053b3c340cac2e7aa846d0a5a5a90",
+      "docs/v0.1/getting-started/introduction.mdx": "2d445b0faf82afa211d63d021045e3e8db471efa3b479a423f949025613c4c57",
+      "docs/v0.1/getting-started/sharing-agent-packages.mdx": "c693fddef0a78b5ce9c84b1cfc5c48539e0ba83c411dfce2ca3e9e78dfadc071",
+      "tests/fixtures/public-card.json": "d3a4a80f5ee4c9f43f04ae881154182e21d3f08b4449c9094e6def0c096420d8",
+      "tests/test_public_card.py": "f11d3720fc4e3e502a24fa3501c801c94604cdacdd69b5e62dc75c9a15091be4"
+    }
+  },
+  "agentpm-web": {
+    "base_revision": "2b2f294def83a2b7da6daf263955a0d0fc5c7b6a",
+    "files": {
+      "public/fonts/cards/inter-LICENSE.txt": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+      "public/fonts/cards/inter-latin-400-normal.woff": "31656ddbb58d39790f910df827596106a5d91ce80dd4309a6aad91e08a90f9e4",
+      "public/fonts/cards/inter-latin-600-normal.woff": "a96e5ee7ab248008e5e6cc92dd561eceb892d19a10a537aa1b2e64f979351add",
+      "public/fonts/cards/jetbrains-mono-latin-400-normal.woff": "1344bb9acc1eb3f3fd41088bb76d34ae9e1f78cb9e257071e95299dd2141b864",
+      "public/fonts/cards/jetbrains-mono-latin-500-normal.woff": "840f66548eb0378e1958050023e6b843d1e992c1b7cb7811ba2bb2d7d4dfd3a3",
+      "public/fonts/cards/mono-LICENSE.txt": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+      "public/fonts/cards/sources.json": "718c728c0da9471c41f1609228542217115e3947719a6ba6e03628eb198828c0",
+      "src/app/agents/[agentId]/[version]/layout.test.tsx": "e5c2cccd982df822338207b682199a550d0d6f94886c7664dec50c6b08d1e7bc",
+      "src/app/agents/[agentId]/[version]/layout.tsx": "7f0d192384bf39b2427ef0730d6aa226cccb2aa653bdc78bae7f9a29cad75c78",
+      "src/app/metadata.test.ts": "d369c7800debf1a9f107dc3c50af231e33c473d65f893954e32442d44c8dc3e3",
+      "src/app/packages/[packageId]/[version]/card.png/route.test.ts": "9ddd8ea0bbaa02a98cb001d5be9a4981d3568e35a5ace0549f93ec952a579626",
+      "src/app/packages/[packageId]/[version]/card.png/route.ts": "ae87f2f5ac179f0ed8750cc7c42d637d5981717d72376df5385cd732328e36f4",
+      "src/app/page.test.tsx": "250227e6c4da7c774ff0a4aeb25a48787753f5596e6a387679ad4f3e5c5f29c5",
+      "src/app/page.tsx": "bb3589a664e38491a09885c7e5f7ac68e8e141c2f3db6a2f5e85a4dec07d8462",
+      "src/components/landing/AgentHarnessSection.test.tsx": "6addfd03c68090780d4608eb8b6d99d47dad28ca08e363cd17811012a9dee022",
+      "src/components/landing/AgentHarnessSection.tsx": "619d76b5271e4ce36cb8e181801e900136feba01d8930f2e47f5c593733f637e",
+      "src/components/packages/AgentPackageCard.tsx": "7fb139c874d909d7f1661a4befacd144a78acd8bde28e6fe50d89ddc8e8e7c37",
+      "src/components/packages/CardCopy.tsx": "e5173fc35a918e8a54ef27e3e43109236a11ad594f36d25b37f521c8331eb79b",
+      "src/components/packages/PackageCardFace.test.tsx": "96fdcb5206db566c5060613d333b4c034ae4b0d67913d56b87549e88b9038697",
+      "src/components/packages/PackageCardFace.tsx": "f102054561203fd33721e4a5bf776a635918d5c0f84d110bc412409947e5d711",
+      "src/components/packages/README.md": "bdf0b5169fc29ef700a84349025d2d98b8794b2112d7765cd0af469254cfb545",
+      "src/components/packages/ShareAgentCard.tsx": "624249b6ac422a6a4af61b11bbdedadf2331b7fe966735b8e4aa388956334d8a",
+      "src/components/tools/PackageDetailShell.test.tsx": "169231f6683d5a436eb66e2a02bb51062fc38df7f04302c055beb0d4c6aa7adc",
+      "src/components/ui/AgentCard.test.tsx": "00200575f9e5f02eb2f61235abbe7c95bef96c39c5e0bfd8b879b75819b0925f",
+      "src/components/ui/AgentCard.tsx": "d755ec59d9a3b3191c34eb54f4976ab75958df6d5ad5a3fba82e5b9908dcd0e1",
+      "src/components/ui/ToolBox.tsx": "e607fbfbc033d2ca1b43ecba6eaf8adefaa714341bebdb2ad801cb2967b18582",
+      "src/lib/agent-identity.ts": "b2b03ce6afcfbca6d8eb247187620d3b60487c82c49685aa6d11965c640b9189",
+      "src/lib/get-public-card.test.ts": "e3e5c84c92ac2dce386cab4d8dae0141d1ebb4092ad0c744a99ea8cd0ac40475",
+      "src/lib/get-public-card.ts": "9116c573fac2a07c2129bc1c191b5c93d4af743444036a00fa7f5ab04e0e4f96",
+      "src/lib/get-seo.ts": "22dd6f6be72cdf606ec58859c6ed8ac1a1db0e2ecb7633b56ab8cf9b6234cf2e",
+      "src/lib/package-card-cache.test.tsx": "4cc26d8437ef76fd16dfc320169ab0b1c5f5470f139ab65e7a0e096991a3f30c",
+      "src/lib/package-card-links.ts": "7898515b445cdd5ef43b83e05bcf7da09793af6605709f4ba1e645413d3273cd",
+      "src/lib/package-card-renderer.test.tsx": "d62d000a0d6a9d1154869ca03ae93a25240792efb1ad4cb6a768d0380396d647",
+      "src/lib/package-card-renderer.tsx": "7fa447ccde841fea080d91b678a030591daf3daf52c07d1eb78cc4d0f10ba746",
+      "src/lib/package-card.ts": "334d8cff8c738b140a957882d519b3134fcf53831ff80d3d7c9516c00acca0d1",
+      "src/lib/seo.test.ts": "e4b24367c141453371e042b11785a89c5f188342161da6597c24bd216414fa08",
+      "src/lib/seo.ts": "6a9ffe89126ae3ce10a420118e746b12784a4fd76a4a2898ea80776ae6a97dd9",
+      "src/styles/globals.css": "5a5636dcb9965e750b234ac2eb58f5ee91b32e40cf85b51114a47750da7bb618",
+      "src/test-fixtures/m11b/public-card.json": "9a471f96c3f18f28258fcee3635cf8c9b77694ccb83fb80f3f2855b087b5822c"
+    }
+  }
+}
