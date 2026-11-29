@@ -1,0 +1,10 @@
+Checking 1440 https://agentpackagemanager.com/
+Checking 768 https://agentpackagemanager.com/
+Checking 390 https://agentpackagemanager.com/
+Checking 1440 https://agentpackagemanager.com/explore?type=tools&q=github
+Checking 768 https://agentpackagemanager.com/explore?type=tools&q=github
+Checking 390 https://agentpackagemanager.com/explore?type=tools&q=github
+Checking 1440 https://agentpackagemanager.com/standards/agentpm/1.0.0
+Checking 768 https://agentpackagemanager.com/standards/agentpm/1.0.0
+Checking 390 https://agentpackagemanager.com/standards/agentpm/1.0.0
+PASS: 12 production after-captures at desktop/tablet/narrow widths

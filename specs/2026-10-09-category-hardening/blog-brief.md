@@ -152,6 +152,6 @@ Potential future content angle: a practical walkthrough of declaration versus
 validation versus a Registry-observed check versus an independent local install.
 Do not imply platform-wide vulnerability analysis, completed local verification,
 Template strict-signature support, safety certification or a released deployment.
-Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings; hosted CI remains pending.
+Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings and all hosted CI passed. M10B is complete; no release/deployment announcement is authorized.
 See [M10B evidence](m10b-verification.md). Keep this internal until the normal
 content pipeline requests a public brief.

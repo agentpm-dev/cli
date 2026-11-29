@@ -1,0 +1,109 @@
+{
+  "status": "captured",
+  "scope": "Read-only reproduction on public production Template pages",
+  "results": [
+    {
+      "url": "https://agentpackagemanager.com/templates/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/v0.1.1/overview#t",
+      "viewport": 390,
+      "documentWidth": 1363,
+      "commands": [
+        "cp .env.local.example .env.local",
+        "set -a; source .env.local; set +a",
+        "agentpm harness --json",
+        "agentpm harness",
+        "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json"
+      ],
+      "ancestors": [
+        {
+          "tag": "DETAILS",
+          "classes": "scroll-mt-[var(--package-anchor-offset)] border-t border-slate-800 pt-4",
+          "width": 1305.03125,
+          "left": 0,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "space-y-5",
+          "width": 1305.03125,
+          "left": 0,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "min-w-0 rounded-2xl bg-slate-900 border border-slate-800 p-5 sm:p-6",
+          "width": 1347.03125,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "",
+          "width": 1347.03125,
+          "left": -21,
+          "minWidth": "auto",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "grid min-w-0 items-start gap-6 xl:grid-cols-2",
+          "width": 343,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "grid"
+        },
+        {
+          "tag": "DIV",
+          "classes": "min-w-0 space-y-8",
+          "width": 343,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "mt-6 min-w-0",
+          "width": 343,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "package-detail min-w-0",
+          "width": 343,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "min-w-0 scroll-mt-[var(--site-header-height)] py-10 sm:py-16",
+          "width": 343,
+          "left": -21,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "MAIN",
+          "classes": "mx-auto max-w-7xl px-4",
+          "width": 375,
+          "left": -37,
+          "minWidth": "0px",
+          "display": "block"
+        },
+        {
+          "tag": "DIV",
+          "classes": "min-h-screen bg-slate-950 text-slate-100 antialiased",
+          "width": 375,
+          "left": -37,
+          "minWidth": "0px",
+          "display": "block"
+        }
+      ]
+    }
+  ],
+  "blockedMethods": ["POST", "POST"]
+}

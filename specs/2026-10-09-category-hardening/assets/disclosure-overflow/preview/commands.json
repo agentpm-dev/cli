@@ -1,0 +1,7 @@
+[
+  "cp .env.local.example .env.local",
+  "set -a; source .env.local; set +a",
+  "agentpm harness --json",
+  "agentpm harness",
+  "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json"
+]

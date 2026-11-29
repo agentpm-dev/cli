@@ -94,3 +94,15 @@ Independent Claude review has passed, as reported by Zack on 2026-11-26. Zack co
 The standards anchor offset now has a responsive CSS default before hydration: 117px below the existing 1024px header breakpoint, 67px at and above it. HeaderFrame continues to replace that default with its measured height. The incorrect 7rem fallback was removed. Browser assertions cover native hard-load hash positioning with hydration bundles blocked, a normal hydrated hard load, and an actual in-page rule-link click at 1440/1024/1023/768/390/320. Streamed Suspense placeholders can temporarily be shorter than the final header; the pre-hydration assertion checks clearance against the responsive default, and the hydrated assertions check the actual header bottom plus 16px. Combined package identity/tab offsets remain M9A.
 
 Header search again permits empty/whitespace submission to browse the selected category. It starts a fresh Explore URL with default sort, without stale facets or cursor, and emits no text-search event for that browse action. Nonempty submissions explicitly report Relevance and one type parameter (including all): the shared analytics vocabulary counts type as a filter, so the previous computed count was one, not zero. Tests cover both header variants, selected-category browsing, stale URL state and exactly one allowlisted event without query/cursor leakage.
+
+
+## Release Band 3 deployed after-captures — 2026-11-29 UTC
+
+The user confirmed API and web deployment and verification. The deferred
+[production after report](assets/release-band3/production-after/report.json) now
+retains Home, Explore and APDS views at 1440/768/390 plus three footer views.
+The 12 captures use isolated anonymous Chrome with non-GET/HEAD requests blocked;
+one shared header/footer, no page-wide overflow and deployed APDS rule anchors
+were checked. The earlier production/local limitations above are historical.
+The literal production after-capture item is closed. This does not claim a new
+signed-in/private or Runner verification run. [Band completion](release-band3-verification.md).

@@ -1,7 +1,7 @@
 {
   "milestone": "M10B",
-  "status": "review_passed_ci_pending",
-  "milestone_complete": false,
+  "status": "pass",
+  "milestone_complete": true,
   "acceptance": ["S2-AC-10", "S2-AC-12"],
   "decisions": ["D12", "D17"],
   "web": {
@@ -32,7 +32,7 @@
     "older_tool_apds": "Stored well-formed report lacks publication-policy marker; remains unknown, now explained. No stored data changed.",
     "registry_signing_keys": "Local /v1/registry/signing-keys returned 503 registry_keyset_unavailable; local attestation verification cannot be established."
   },
-  "remaining": ["Hosted CI"],
+  "remaining": [],
   "scope": "M10B only: shared Health UI, safe scope finding projection, missing-policy explanation and feature-local docs. No schema, migration, CLI/SDK, publication, release or deployment changes.",
   "scan_alignment_followup": {
     "change": "Use the same 24px horizontal gap for scan and evidence detail grids. No status/data changes.",
@@ -104,5 +104,7 @@
     "changed_source_format_exit": 0,
     "supersedes": "Earlier baseline-only qualifications in individual visual follow-up records"
   },
-  "independent_review": "passed with no findings; confirmed by user"
+  "independent_review": "passed with no findings; confirmed by user",
+  "hosted_ci": "passed; confirmed by user",
+  "release_deployment": "Separate Release Band 3 work; not started or claimed by M10B completion"
 }

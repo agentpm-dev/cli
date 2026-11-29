@@ -137,18 +137,18 @@
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/scan-spacing/report.json": "f655da2c476067b5988a4dbcf490314f96d385fb5d90a0f94ff3cb9dfc476543",
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/scan-spacing/scan-spacing-1440.png": "fbaa473213ab37527af2372e7c72b4502d038d408c0fe6fd2456d6f59e231a08",
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/scan-spacing/scan-spacing-390.png": "dec145109f0c7f59af57f98b9dcdba0c1137517f017a77f76a58d39e2bc544e9",
-    "agentpm/specs/2026-10-09-category-hardening/assets/m10b/summary.json": "c2b4e08d85863fb221f3a0aa8f73eda17b4dd6a90aa576fdf8ac7e482350f41f",
+    "agentpm/specs/2026-10-09-category-hardening/assets/m10b/summary.json": "99233a9465cc153dd53454b69689e1067b66384087e3f0c9c39b26051ac58840",
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/trailing-whitespace-fixer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/typecheck.log": "3454ae1a324749b332705827454510334049bb70bf2d27636f8710c7581187c3",
     "agentpm/specs/2026-10-09-category-hardening/assets/m10b/web-tests.log": "2c1aa5b10458ca1be6cf05776ced0579eaecdeae98cb4fb7a00b4c87df741ee2",
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/03-agent-package-detail-approved.html": "a43e8083bafc99f49ede65db9a42886fab63dfeb04e8aba4d299edae112ff7c1",
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/04-tool-detail-approved.html": "aae05d0b75a93b93fde37dc806e1488cd1642b9a9196e9d3f924efcff588b1f4",
     "agentpm/specs/2026-10-09-category-hardening/assets/mocks/chatpgt-updates/AgentPM_Stage2_Web_Design_Decisions_Handoff.md": "7cfd5f0f425625cdd3d873dc91d6c7b34d9c031d2cd3e84d7c66bf255b2c5eba",
-    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "78ecdb72c3265ed7901cfdf45640263f57e569715c0677d6717152412b81d578",
-    "agentpm/specs/2026-10-09-category-hardening/m10b-design-decision.md": "e8093ebba4bbb0a212998131defe372d3b07846945167bdd8b8d942cf1a589c2",
-    "agentpm/specs/2026-10-09-category-hardening/m10b-verification.md": "866e9adcba2d2d85e89f3dafe4d70666ff3aa423abf05782ca44136f2a8df100",
-    "agentpm/specs/2026-10-09-category-hardening/review-checklist.md": "c5da50513d742c5330588706af7a14cdc565c4ddc3cf4605cb2ac9b5fbb6b473",
-    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "2c59438b2f9fc801d4e1a75129bbbf6bcdec2a51ab0d9ff8fabe7ed3804335cd",
-    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "5861700d0b10c79e2836e9ef2e8ab87077f057441aca2e6b4a0d16dc5cbd9976"
+    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "6131743dc2c09e26279b334364337af3c9a5263009a611593108c4af6e3d858a",
+    "agentpm/specs/2026-10-09-category-hardening/m10b-design-decision.md": "4d8e47921775fe97bbd3b994555e0dcd353d16930f82a774c73a7c62a84d576e",
+    "agentpm/specs/2026-10-09-category-hardening/m10b-verification.md": "78b589a2d6d313bcfc2c93c425246be2e2d06f61c4de806ee14ea16aaab227e4",
+    "agentpm/specs/2026-10-09-category-hardening/review-checklist.md": "c39d0e7570fae6fbbf955bca8f151dcfce5594aa679342a3d4b61e66d8f4e08c",
+    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "5abfab24f0d7c7a6e8398b4c07f4daf6d803e65fdfea2a0d8f3670517b430659",
+    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "9f1abad8dde948b7553ce9d4059d439e7ba8b958c00d4ce17d80c9c293ed18d8"
   }
 }

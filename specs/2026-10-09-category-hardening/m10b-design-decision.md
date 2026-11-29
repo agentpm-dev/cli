@@ -47,7 +47,7 @@ evidence. No all-green score, new badges near identity or duplicated global shel
 M10A already delivered Python resolution serialization/panel; reuse and verify it.
 Full-kind routes, scope/status/privacy/observer mutations, exact version switching,
 copy behavior, keyboard/narrow layouts and browser captures are required. Independent
-review, owner visual acceptance and hosted CI are separate gates. The user has since confirmed visual acceptance and Claude review passed with no findings; hosted CI remains pending.
+review, owner visual acceptance and hosted CI are separate gates. The user has since confirmed visual acceptance and Claude review passed with no findings; the user subsequently confirmed all hosted CI passed. M10B is complete.
 
 ## Owner mid-flight clarifications
 
@@ -121,5 +121,4 @@ also reversed the initial multi-phrase intro emphasis: only the selected version
 is semibold; all other introductory copy has normal weight.
 
 The owner confirmed final visual acceptance after the divider and introduction
-refinements. The user subsequently confirmed Claude review passed with no findings. Hosted CI remains
-pending; no release/deployment or milestone completion is implied by visual approval.
+refinements. The user subsequently confirmed Claude review passed with no findings. The user subsequently confirmed all hosted CI passed, completing M10B. No release/deployment is implied.

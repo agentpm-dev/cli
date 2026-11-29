@@ -1,8 +1,8 @@
 # M10B builder handoff
 
 **2026-11-28 local / 2026-11-29 UTC — builder checks pass.** The owner confirmed final visual
-acceptance. The user confirmed Claude review passed with no findings. Hosted CI remains pending. This record
-does not mark M10B or Release Band 3 complete.
+acceptance. The user confirmed Claude review passed with no findings. The user confirmed all hosted CI passed. **M10B is complete.**
+This does not claim Release Band 3 deployment or release completion.
 
 ## Delivered scope and design decisions
 
@@ -160,7 +160,7 @@ Read-only owner-local observations explain two legitimate Unknown states:
   or a web rendering bug. The server's existing warning provides the exact local
   bootstrap/file/origin/inventory cause. No local secret configuration was changed.
 
-Remaining: **hosted CI**. The user confirmed Claude review passed with no findings. The owner
+Remaining M10B gates: **none**. The user confirmed Claude review passed with no findings and all hosted CI passed. The owner
 confirmed final visual acceptance after the divider and introduction refinements. Live private access and successful local strict install
 were not rerun here. No schema/migration, CLI/SDK, stored-data backfill, publication,
 key renewal, release or deployment is included. No later milestone was started.
@@ -270,11 +270,18 @@ warnings), changed-source Prettier check and the native isolated production buil
 all exit 0. Main logs, summary and source checksums have been refreshed. These
 results supersede the historical baseline qualifications in the visual follow-up
 notes above; no final production/test input is left covered only by an older run.
-The user confirmed Claude review passed with no findings. Hosted CI remains pending. M10B is not marked complete.
+The user confirmed Claude review passed with no findings. The user confirmed all hosted CI passed. M10B is complete.
 
 ## Independent review accepted
 
 The user confirmed Claude review passed with no findings after final visual
 acceptance and the fresh 794-test/type/lint/format/build snapshot. No implementation
-or test changes were required. Hosted CI remains the only open delivery gate;
-this record does not claim CI passed or authorize a release/deployment.
+or test changes were required. The user subsequently confirmed all hosted CI passed, closing the final M10B gate. No release/deployment is authorized or claimed.
+
+## Completion
+
+The user confirmed all CI passed after final visual acceptance and independent
+Claude review with no findings. Builder verification, owner acceptance, review
+and hosted CI are satisfied; **M10B is complete**. CI status is operator-reported,
+not independently fetched. No code or tests changed for this status update.
+Release Band 3 release/deployment work remains separate and was not started.

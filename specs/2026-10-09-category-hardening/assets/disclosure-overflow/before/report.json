@@ -1,0 +1,115 @@
+{
+  "status": "baseline_reproduced",
+  "scope": "Actual production Tool/Template routes/layouts/styles with explicit synthetic fetch/auth/router adapters. Template commands are copied from a public production release. No commands execute.",
+  "results": [
+    {
+      "kind": "template",
+      "query": "",
+      "width": 390,
+      "name": "Suggested commands",
+      "status": "overflow",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 1363,
+      "sectionWidth": 1347.03125,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 1239,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 1239,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 1239,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 1239,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 1239,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete input schema",
+      "status": "overflow",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 4773,
+      "sectionWidth": 4756.78125,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 4713,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete output schema",
+      "status": "overflow",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 4773,
+      "sectionWidth": 4756.78125,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 4713,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "kind": "template",
+      "query": "",
+      "width": 390,
+      "name": "Suggested commands",
+      "documentWidth": 1363,
+      "sectionWidth": 1347.03125
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete input schema",
+      "documentWidth": 4773,
+      "sectionWidth": 4756.78125
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete output schema",
+      "documentWidth": 4773,
+      "sectionWidth": 4756.78125
+    }
+  ],
+  "exactClipboardComparisons": 0,
+  "blockedMethods": []
+}
