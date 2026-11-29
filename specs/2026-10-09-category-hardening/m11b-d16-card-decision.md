@@ -2,7 +2,7 @@
 
 Builder decision recorded before implementation, 2026-11-29. S2-AC-16.
 Independent Claude review passed with no new findings (user-confirmed
-2026-11-29). Final owner visual acceptance and hosted CI remain pending.
+2026-11-29). All hosted CI passed (user-confirmed 2026-11-29). Final owner visual acceptance is not separately recorded.
 
 The current M11B owner additions explicitly require a dynamic, latest-by-default
 shareable Card, one PNG URL across inline surfaces, detail-page copy controls and
@@ -103,7 +103,7 @@ local app at 320/390/768/1440 widths. They do not establish Camo behavior in a l
 GitHub README or represent an authenticated privacy penetration test.
 
 Independent Claude review passed with no new findings (user-confirmed
-2026-11-29). Final owner visual acceptance and hosted CI remain pending. Release Band 4 now contains a concrete operator-owned GitHub preview
+2026-11-29). All hosted CI passed (user-confirmed 2026-11-29). Final owner visual acceptance is not separately recorded. Release Band 4 now contains a concrete operator-owned GitHub preview
 check after API/web deployment. M16A can use the detail page's generated Markdown
 while republishing selected examples; M17B carries this decision into the future
 Developer handoff. No external README was posted by this task.

@@ -1239,7 +1239,7 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Dependencies:** M8B shared primitives; M11A featured data; Stage 1 M7 OG infrastructure.
 > - **Decisions:** D09, D16. **Acceptance:** S2-AC-16.
 
-**Builder evidence — 2026-11-29:** [Verification](m11b-verification.md), [D09/D16 decision](m11b-d16-card-decision.md), [prototype](assets/m11b/prototype.png) and [actual browser report](assets/m11b/browser/report.json). Explicit owner checklist additions authorize the implemented dynamic v1. User confirmed independent Claude review passed with no new findings on 2026-11-29, after the limiter-isolation correction. Final owner acceptance and hosted CI remain pending; live GitHub/Camo verification belongs to Release Band 4. M12 hero/Explore work is unchanged.
+**Builder evidence — 2026-11-29:** [Verification](m11b-verification.md), [D09/D16 decision](m11b-d16-card-decision.md), [prototype](assets/m11b/prototype.png) and [actual browser report](assets/m11b/browser/report.json). Explicit owner checklist additions authorize the implemented dynamic v1. User confirmed independent Claude review passed with no new findings on 2026-11-29, after the limiter-isolation correction. All hosted CI passed (user-confirmed 2026-11-29). Final owner acceptance is not separately recorded; live GitHub/Camo verification and production follow-up belong to Release Band 4. M12 hero/Explore work is unchanged.
 
 **Implementation checklist**
 

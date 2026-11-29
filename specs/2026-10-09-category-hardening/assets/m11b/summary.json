@@ -30,11 +30,10 @@
   "png_dimensions": [1200, 630],
   "claude_review_passed": true,
   "final_operator_signoff": false,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "live_github_camo_verified": false,
   "pending": [
     "Final owner visual acceptance",
-    "Hosted CI",
     "Release Band 4 operator-owned GitHub/Camo preview after deployment"
   ],
   "rate_limit_review_correction": {
@@ -53,5 +52,6 @@
     "configured_python_hooks": "pass",
     "live_github_check_owner": "Release Band 4 only"
   },
-  "claude_review_confirmation": "User confirmed no new findings and review passed, 2026-11-29, after the rate-limiter isolation correction."
+  "claude_review_confirmation": "User confirmed no new findings and review passed, 2026-11-29, after the rate-limiter isolation correction.",
+  "hosted_ci_confirmation": "User confirmed all CI passed, 2026-11-29."
 }

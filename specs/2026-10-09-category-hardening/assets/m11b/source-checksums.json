@@ -2,12 +2,12 @@
   "agentpm": {
     "base_revision": "48c9f377b6c1950fe25e01e5578745c94fc6bed4",
     "files": {
-      "specs/2026-10-09-category-hardening/blog-brief.md": "a39df3316bc2e6f160aa783e886640c5b05f7c055f6c93c0d0e91944c54ac962",
-      "specs/2026-10-09-category-hardening/m11b-d16-card-decision.md": "42655027480edf9a43c28adcfc8140211c5f8a05ceda18fea8756d210643c73d",
-      "specs/2026-10-09-category-hardening/m11b-verification.md": "cb00f0840d593ec7990aca75110ee8b5f660a8c70367134debe0668d82361b09",
-      "specs/2026-10-09-category-hardening/review-checklist.md": "8bf1801b2a9a99bdf6de2da22833bc648e6d79db3e832fd6689e411b494ed841",
-      "specs/2026-10-09-category-hardening/spec.md": "7c475d75c584000882b266643d0d823307152c841a34fc2319a6f37a8d327f2f",
-      "specs/2026-10-09-category-hardening/tasks.md": "b3cfaa787c2cd26879eedb0fcec423afcdf5470bae6ffe775870ef80dfdf48cb",
+      "specs/2026-10-09-category-hardening/blog-brief.md": "11468bb384982e0d9f03f0ac51fec492008a467c796855b8ed225c358a839213",
+      "specs/2026-10-09-category-hardening/m11b-d16-card-decision.md": "2283fcbb1b36f1aa2b73d0c52968b8aafe2ac3fbdb8f1662bcb69648f5cdfb24",
+      "specs/2026-10-09-category-hardening/m11b-verification.md": "053a96dd170081bb1f2e22e021070db63ded25ee6db315dddd1ef1212d164657",
+      "specs/2026-10-09-category-hardening/review-checklist.md": "fd07cc2db575171832ef1e0968ce82e2aeda751400fb311a741f47af52b51262",
+      "specs/2026-10-09-category-hardening/spec.md": "807aedfc8b1280eea9be8f6455f5c475742a5a881ead1d97c9f39dc1a5169895",
+      "specs/2026-10-09-category-hardening/tasks.md": "1021724086551ec5a1487c185ab0015db91624a43f78c3e85f0d228750c6a533",
       "specs/2026-10-09-category-hardening/test-plan.md": "fbd9250493a5cd23862b837de902cd064f2af4f50c15e1dff38b30d69f6d8048"
     }
   },

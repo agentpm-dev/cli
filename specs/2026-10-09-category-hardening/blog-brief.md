@@ -178,5 +178,5 @@ copy controls. Latest is a deliberate sharing policy, independent of pinned
 curation. Explain signed versus verified and declared versus evaluated. External
 proxy freshness and historical public-image retention are real limits, not hidden
 implementation trivia. Keep this as planning input: M11B independent Claude review passed with no new findings (user-confirmed
-2026-11-29); hosted CI is pending. This is not a released feature or an authorized
+2026-11-29); all hosted CI also passed (user-confirmed 2026-11-29). This is not a released feature or an authorized
 public announcement.

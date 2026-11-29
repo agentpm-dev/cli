@@ -2,9 +2,9 @@
 
 Scope: S2-AC-16 contribution, D09/D16, T-WEB-07/08/11 and public/private I9
 boundaries. The user confirmed independent Claude review passed with no new
-findings on 2026-11-29, after the limiter-isolation correction. Hosted CI, final
-owner visual signoff, production deployment and external Camo checks remain
-unreported or pending.
+findings on 2026-11-29, after the limiter-isolation correction. The user also
+confirmed all hosted CI passed on 2026-11-29. Final owner visual signoff is not
+separately recorded; production deployment and external Camo checks remain pending.
 
 ## Changes and source contract
 
@@ -83,8 +83,9 @@ The source checksum snapshot and summary delimit the final delivered tree.
 ## Risks and acceptance still pending
 
 1. Independent Claude review passed with no new findings (user-confirmed
-   2026-11-29). Final owner visual signoff and hosted CI remain unreported; those
-   gates have not been marked passed by the review confirmation.
+   2026-11-29). All hosted CI passed (user-confirmed 2026-11-29). Final owner
+   visual signoff is not separately recorded; the CI confirmation does not
+   imply production deployment or completion of release-band checks.
 2. A live GitHub/Camo preview is not performed; Release Band 4 tracks it explicitly.
    Origin revalidation cannot force an external proxy to refresh or revoke
    previously public pixels. A loaded preview does not poll the Registry.
