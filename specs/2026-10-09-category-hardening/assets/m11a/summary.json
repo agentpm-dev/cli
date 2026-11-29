@@ -1,0 +1,21 @@
+{
+  "status": "local_checks_pass",
+  "milestone": "M11A",
+  "api_tests_passed": 167,
+  "api_subtests_passed": 324,
+  "existing_postgresql_tests_skipped": 6,
+  "web_tests_passed": 812,
+  "web_test_files": 106,
+  "browser_checks": 12,
+  "exact_clipboard_comparisons": 8,
+  "production_selection": null,
+  "independent_review": true,
+  "owner_acceptance": false,
+  "hosted_ci_complete": false,
+  "scope": "Owner-controlled exact landing Agent release; synthetic SQL/DTO/browser fixtures; no production requests, publications, migrations or later card/hero implementation.",
+  "local_override_enabled_only_in_local_config": true,
+  "local_endpoint_verified": true,
+  "publication_timestamp_sql_mutation_killed": true,
+  "publisher_pin_isolation_evidence": "source architecture; no end-to-end publisher-pin update/hero assertion",
+  "independent_review_result": "passed; no remaining findings; user-confirmed 2026-11-29"
+}

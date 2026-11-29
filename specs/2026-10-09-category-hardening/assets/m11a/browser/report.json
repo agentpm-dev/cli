@@ -1,0 +1,80 @@
+{
+  "status": "pass",
+  "scope": "Production component and CSS; explicit synthetic Registry DTO and empty/long fixtures; no production requests or installs.",
+  "results": [
+    {
+      "state": "selected",
+      "width": 320,
+      "scrollWidth": 320,
+      "command": "agentpm install @fixture/reviewed@1.0.0"
+    },
+    {
+      "state": "selected",
+      "width": 390,
+      "scrollWidth": 390,
+      "command": "agentpm install @fixture/reviewed@1.0.0"
+    },
+    {
+      "state": "selected",
+      "width": 768,
+      "scrollWidth": 768,
+      "command": "agentpm install @fixture/reviewed@1.0.0"
+    },
+    {
+      "state": "selected",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "command": "agentpm install @fixture/reviewed@1.0.0"
+    },
+    {
+      "state": "empty",
+      "width": 320,
+      "scrollWidth": 320,
+      "command": null
+    },
+    {
+      "state": "empty",
+      "width": 390,
+      "scrollWidth": 390,
+      "command": null
+    },
+    {
+      "state": "empty",
+      "width": 768,
+      "scrollWidth": 768,
+      "command": null
+    },
+    {
+      "state": "empty",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "command": null
+    },
+    {
+      "state": "long",
+      "width": 320,
+      "scrollWidth": 320,
+      "command": "agentpm install @fixture/long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-@1.0.0"
+    },
+    {
+      "state": "long",
+      "width": 390,
+      "scrollWidth": 390,
+      "command": "agentpm install @fixture/long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-@1.0.0"
+    },
+    {
+      "state": "long",
+      "width": 768,
+      "scrollWidth": 768,
+      "command": "agentpm install @fixture/long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-@1.0.0"
+    },
+    {
+      "state": "long",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "command": "agentpm install @fixture/long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-long-reviewed-agent-@1.0.0"
+    }
+  ],
+  "exactCopies": 8,
+  "blockedMethods": []
+}

@@ -2020,6 +2020,13 @@ because the script was scaffolding. The required behaviors:
   Stage 1 primitives, not full CMS. Eligibility/visibility checks prevent private, missing, unpublished,
   deleted or otherwise unavailable entries leaking; no user-controlled arbitrary references that bypass
   authorization. Seed actual examples later; fixtures/mock data for UI/tests now.
+  **Owner clarification (2026-11-29):** M11A initially supplies only the landing/hero Featured Agent
+  Package shown in the approved ChatGPT mock. Zack explicitly chooses the package and exact version;
+  Trending score, publication age, stars, installs and automatic rotation must not select or replace it.
+  If the configured release is unavailable, use an honest empty/fallback presentation rather than
+  silently promoting another package. Explore does not gain a featured placement/gallery in M11A;
+  its approved default remains populated cross-kind Trending rows with an honest low-activity fallback.
+
 - Namespace pages group Agent Packages/Components/Templates, preserve featured **any-kind** publisher pins,
   search/navigation and Recent Activity, improve signing/namespace accuracy and breadcrumb/footer language.
 - Conditional no-result/empty states may suggest copyable AgentPM Developer prompts **when that Agent
@@ -2203,10 +2210,11 @@ startup AI imagery.
 
 #### Explore and curated discovery mechanics
 
-The no-query Explore experience is **not** simply a search results list with an empty query. It can
-deliberately contain featured Agent Packages, measured Trending, selected Components and Template pathways.
-Search-with-query remains a relevance-driven results view using Stage 1's ranking and cursor behaviors.
-This distinction should be explicit in UX and tests.
+The approved no-query Explore experience uses a **populated cross-kind Trending row list**, with an
+honest low-activity fallback and clear Agent Package/Component/Template pathways. It is not a
+featured-Agent-first gallery. The initial global curated placement belongs to the landing hero.
+Search-with-query remains relevance-driven using Stage 1's ranking and cursor behaviors. This
+distinction should be explicit in UX and tests.
 
 **Two pipelines:**
 
@@ -2692,8 +2700,8 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D07** | Versioned standard web route | **`/standards/agentpm/1.0.0`**, pinned catalog and immutable content. | [M8A builder selection — 2026-11-25](m8a-verification.md): committed trusted bundle, checksum gate before deployment build, static reference with exact-version source links; no author-URI fetch. Current shared shell now; migration explicitly assigned to M8B.1. User confirmed independent Claude review complete with no new findings on 2026-11-25. |
 | **D08** | Homepage design | Problem/value → real Agent Package composition → how management works → components/templates → pathways, layered existing brand. | Layout/copy/animation details; mockups are conceptual and existing design tokens authoritative. |
 | **D09** | Agent Package Card visual architecture | Shared serializable selected-release model and composable React primitives; full/compact cards, fixed direct-kind graph with `+N`, parent-grouped inheritance, pinned install-command floor. | [M8B builder decision — 2026-11-25](m8b-design-decision.md), with [verification](m8b-verification.md): existing panels/identities/tones and static OG budget retained; no second shell or image service. User confirmed Claude approval with no remaining findings on 2026-11-25; all hosted CI user-confirmed passed; M8B complete. |
-| **D10** | Featured package selection | Lightweight **data-driven** curated configuration or Registry-backed curation; no fixed IDs in JSX, fallback on unavailability. | Choose source/edit mechanism; compare reuse of Stage 1 namespace pins vs simple config; verify permissions and ordering. |
-| **D11** | Explore no-query state | Curated/featured + measured Trending sections, clear Component/Template paths, retain query results relevance unchanged. | Section/layout implementation, no new algorithm or invisible ranking changes. |
+| **D10** | Featured package selection | Registry-owned checked-in `config/featured-agent.json`; Zack selects one exact landing/hero Agent release; null means no selection. No ranking/rotation or IDs in JSX. | [Decision and tradeoffs](m11a-d10-curation.md); [verification](m11a-verification.md). Edit data and deploy API; anonymous live visibility and publication checks, no-store reads, no substitution. Namespace pins remain separate. Extra placements and Explore featured gallery are outside M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29). |
+| **D11** | Explore no-query state | Approved populated cross-kind Trending rows with honest low-activity fallback and clear Component/Template paths; retain query relevance. | No featured-Agent-first gallery, new ranking algorithm or invisible rank changes; landing hero is the initial curated placement. |
 | **D12** | Package Health representation | Universal evidence record + kind-specific extensions; concise release summary and deeper detail, reuse Security. | Data type, API envelope, tab/section placement; demonstrate support and correct statuses for all eight kinds. |
 | **D13** | CLI description prompt context | Small reproducible A/B, keep only if meaningful outcomes improve and avoid duplication. | Experimental prompts/metrics/sample selection; report evidence even if decision is no change. |
 | **D14** | First-run Agent Package | Simple useful example with low credentials/cost and reliable Harness loop; not AgentPM Developer. | Existing package vs create new example, exact use case and publishing time; deliver at least one working route. |

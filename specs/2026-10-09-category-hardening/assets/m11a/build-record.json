@@ -1,0 +1,12 @@
+{
+  "command": "pnpm build",
+  "cwd": "/private/tmp/m10a-memory-build-q6wyuf24/agentpm-web",
+  "exit": 0,
+  "result": "Optimized compilation, type/lint checks, 31 static pages and build traces completed; result recorded from the successful builder tool execution.",
+  "production_source_checksums": {
+    "src/app/page.tsx": "079c77477b76bbdcbc81af1ace8d754c507f6e47506e71e8cb6b322dbbe78737",
+    "src/lib/get-featured-agent.ts": "6b6890b3aa13cf969e08b2f371bab0a078b46dabd07f2981f4cccaae85cda3d6",
+    "src/components/landing/AgentHarnessSection.tsx": "8b66b69df4278ea5c236b6932050bd0566c039b992f7579d2fa2869ba2d4dbb2"
+  },
+  "scope": "Isolated build copy; source app dev session untouched; no dependency/environment changes."
+}

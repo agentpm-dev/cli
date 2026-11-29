@@ -155,3 +155,15 @@ Template strict-signature support, safety certification or a released deployment
 Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings and all hosted CI passed. M10B is complete; no release/deployment announcement is authorized.
 See [M10B evidence](m10b-verification.md). Keep this internal until the normal
 content pipeline requests a public brief.
+
+
+## M11A internal note — editorial selection is not popularity
+
+A single reviewed Agent release can be featured predictably without tying the
+choice to metrics or silently promoting a replacement when it disappears.
+Configuration history and live anonymous eligibility are deliberately separate:
+curation chooses the reference; public visibility decides whether it can appear.
+Potential future content can explain this distinction alongside package-wide
+metrics and publisher-local pins. No actual showcase package, final hero redesign,
+release announcement or public article is part of M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29); hosted CI remains pending.
+See [D10](m11a-d10-curation.md) and [verification](m11a-verification.md).

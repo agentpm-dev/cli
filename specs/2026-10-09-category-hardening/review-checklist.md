@@ -398,3 +398,17 @@ Approve | Approve with follow-ups | Changes required | Blocked
 ```
 
 **Final stage sign-off:** Claim “Stage 2 done” only if `S2-AC-01` through `S2-AC-22` are evidenced (including the APDS human-readability gate), `D01`–`D21` have reviewed decisions, every release band's critical path is verified, and the final documentation milestone occurred after Stage 1 completed. Passing unit tests but shipping unreadable normative documentation or misleading category/Health claims is **not** successful Stage 2 completion.
+
+
+### M11A review focus — single owner-controlled placement
+
+- Challenge each live eligibility gate with a stale public search-index row; even
+  an authenticated namespace owner must receive the same empty public feature.
+- Confirm config edits change exact package/version without JSX, while newer
+  releases, metrics, Trending rank and publisher pins cannot change selection.
+- Confirm null/invalid/unavailable selections never produce a substitute or a
+  placeholder command; selected links, copy and description bind to one release.
+- Check D10's deployment tradeoff and operator guide; no migration, public write
+  endpoint, CMS, Explore placement or premature M11B/M12 card/hero work.
+- Check the real SQL/DTO fixture, 12 browser checks and eight clipboard comparisons
+  against [M11A evidence](m11a-verification.md). Builder checks are not review signoff.
