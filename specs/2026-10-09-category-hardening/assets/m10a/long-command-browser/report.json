@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "scope": "Production Get Started and CodeBox components for all eight kinds with long synthetic package names. Chrome clipboard/keyboard/scroll checks; no commands executed or Registry/model requests.",
+  "results": [
+    {
+      "width": 1440,
+      "kinds": 8,
+      "copiedCommands": 20,
+      "horizontallyScrollableBlocks": 19,
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "kinds": 8,
+      "copiedCommands": 20,
+      "horizontallyScrollableBlocks": 19,
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "kinds": 8,
+      "copiedCommands": 20,
+      "horizontallyScrollableBlocks": 19,
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "kinds": 8,
+      "copiedCommands": 20,
+      "horizontallyScrollableBlocks": 19,
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

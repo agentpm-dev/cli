@@ -1,0 +1,109 @@
+{
+  "status": "pass",
+  "scope": "Actual Tool route/components/CSS with isolated synthetic data, Next router/link, Clerk and analytics adapters; not live Next/auth/API verification",
+  "blockedMethods": [],
+  "results": [
+    {
+      "width": 1440,
+      "dimensions": {
+        "canvas": 1425,
+        "body": 1425,
+        "heading": "@fixture/summarize-text"
+      },
+      "jump": {
+        "target": 223.5,
+        "tabs": 180
+      },
+      "keyboardEnvironmentCopy": true
+    },
+    {
+      "width": 768,
+      "dimensions": {
+        "canvas": 753,
+        "body": 753,
+        "heading": "@fixture/summarize-text"
+      },
+      "jump": {
+        "target": 245.25,
+        "tabs": 229
+      },
+      "keyboardEnvironmentCopy": true
+    },
+    {
+      "width": 390,
+      "dimensions": {
+        "canvas": 375,
+        "body": 375,
+        "heading": "@fixture/summarize-text"
+      },
+      "jump": {
+        "target": 245,
+        "tabs": 229
+      },
+      "keyboardEnvironmentCopy": true
+    },
+    {
+      "width": 320,
+      "dimensions": {
+        "canvas": 305,
+        "body": 305,
+        "heading": "@fixture/summarize-text"
+      },
+      "jump": {
+        "target": 259.75,
+        "tabs": 244
+      },
+      "keyboardEnvironmentCopy": true
+    },
+    {
+      "mode": "legacy",
+      "canvas": 375,
+      "body": 375,
+      "hasRun": true,
+      "hasInterface": true,
+      "source": true
+    },
+    {
+      "mode": "unsupported",
+      "canvas": 375,
+      "body": 375,
+      "hasRun": false,
+      "hasInterface": false,
+      "source": true
+    },
+    {
+      "mode": "empty",
+      "canvas": 375,
+      "body": 375,
+      "hasRun": true,
+      "hasInterface": true,
+      "source": true
+    },
+    {
+      "mode": "complex",
+      "canvas": 375,
+      "body": 375,
+      "hasRun": true,
+      "hasInterface": true,
+      "source": true
+    },
+    {
+      "mode": "node",
+      "canvas": 375,
+      "body": 375,
+      "hasRun": true,
+      "hasInterface": true,
+      "source": true
+    },
+    {
+      "versionSwitch": "2.0.0",
+      "status": "pass"
+    },
+    {
+      "readmeJump": {
+        "target": 839,
+        "tabs": 742
+      }
+    }
+  ]
+}

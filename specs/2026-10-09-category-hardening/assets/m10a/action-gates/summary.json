@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "scope": "Temporary Vite transform; production source never edited for mutations. The tests fail on the incorrect action/label, not build/import errors.",
+  "results": [
+    {
+      "mutation": "run-for-every-kind",
+      "exit": 1,
+      "caught_by_contract_test": true
+    },
+    {
+      "mutation": "tool-caption-for-every-kind",
+      "exit": 1,
+      "caught_by_contract_test": true
+    },
+    {
+      "mutation": "template-primary-label-install",
+      "exit": 1,
+      "caught_by_contract_test": true
+    }
+  ]
+}

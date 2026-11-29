@@ -1,0 +1,3 @@
+Checking 1440 http://127.0.0.1:3039/tools/fixture/v1.0.0/security?scan-layout
+Checking 390 http://127.0.0.1:3039/tools/fixture/v1.0.0/security?scan-layout
+PASS: scan/evidence column alignment at desktop and mobile

@@ -1,0 +1,657 @@
+{
+  "status": "pass",
+  "scope": "Actual production Tool/Template routes/layouts/styles with explicit synthetic fetch/auth/router adapters. Template commands are copied from a public production release. No commands execute.",
+  "results": [
+    {
+      "kind": "template",
+      "query": "",
+      "width": 320,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 165,
+          "contentWidth": 270,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 165,
+          "contentWidth": 278,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 165,
+          "contentWidth": 185,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 165,
+          "contentWidth": 165,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 165,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "",
+      "width": 390,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 235,
+          "contentWidth": 270,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 235,
+          "contentWidth": 278,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 235,
+          "contentWidth": 235,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 235,
+          "contentWidth": 235,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 235,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "",
+      "width": 768,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 605,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "",
+      "width": 1440,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 612,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 496,
+          "contentWidth": 496,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 496,
+          "contentWidth": 496,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 496,
+          "contentWidth": 496,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 496,
+          "contentWidth": 496,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 496,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "?dense",
+      "width": 320,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 165,
+          "contentWidth": 270,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 165,
+          "contentWidth": 278,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 165,
+          "contentWidth": 185,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 165,
+          "contentWidth": 165,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 165,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "?dense",
+      "width": 390,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 235,
+          "contentWidth": 270,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 235,
+          "contentWidth": 278,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 235,
+          "contentWidth": 235,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 235,
+          "contentWidth": 235,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 235,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "?dense",
+      "width": 768,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 605,
+          "contentWidth": 605,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 605,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "template",
+      "query": "?dense",
+      "width": 1440,
+      "name": "Suggested commands",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 1248,
+      "pres": [
+        {
+          "text": "cp .env.local.example .env.local",
+          "width": 1132,
+          "contentWidth": 1132,
+          "overflow": "auto"
+        },
+        {
+          "text": "set -a; source .env.local; set +a",
+          "width": 1132,
+          "contentWidth": 1132,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --json",
+          "width": 1132,
+          "contentWidth": 1132,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness",
+          "width": 1132,
+          "contentWidth": 1132,
+          "overflow": "auto"
+        },
+        {
+          "text": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+          "width": 1132,
+          "contentWidth": 1239,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 320,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 229,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 320,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 229,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 299,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 390,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 299,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 768,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 669,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 768,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 669,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 1440,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 612,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 560,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "",
+      "width": 1440,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 612,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 560,
+          "contentWidth": 4713,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 320,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 229,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 320,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 320,
+      "documentWidth": 305,
+      "sectionWidth": 273,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 229,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 390,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 299,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 390,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 390,
+      "documentWidth": 375,
+      "sectionWidth": 343,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 299,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 768,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 669,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 768,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 768,
+      "documentWidth": 753,
+      "sectionWidth": 721,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 669,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 1440,
+      "name": "Complete input schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 1248,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 1196,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    },
+    {
+      "kind": "tool",
+      "query": "?complex",
+      "width": 1440,
+      "name": "Complete output schema",
+      "status": "pass",
+      "opened": true,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "sectionWidth": 1248,
+      "pres": [
+        {
+          "text": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"type\": \"string\",\n      \"default\": \"long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-long-schema-value-\"\n    }\n  }\n}",
+          "width": 1196,
+          "contentWidth": 26170,
+          "overflow": "auto"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "exactClipboardComparisons": 40,
+  "blockedMethods": []
+}

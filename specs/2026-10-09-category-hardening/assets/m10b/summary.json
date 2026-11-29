@@ -1,0 +1,110 @@
+{
+  "milestone": "M10B",
+  "status": "pass",
+  "milestone_complete": true,
+  "acceptance": ["S2-AC-10", "S2-AC-12"],
+  "decisions": ["D12", "D17"],
+  "web": {
+    "tests_passed": 794,
+    "test_files": 104,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "existing_lint_warnings": 6,
+    "production_build_exit": 0,
+    "format_check_exit": 0
+  },
+  "api": {
+    "targeted_tests_passed": 163,
+    "subtests_passed": 199,
+    "canonical_apds_cases": 129,
+    "scoped_static_checks": "pass; cached native hooks; pre-commit executable unavailable",
+    "docs_tests_passed": 5,
+    "docs_subtests_passed": 184,
+    "web_fixture_aggregator_parity": "pass: all eight JSON fixture reports equal current API aggregator output"
+  },
+  "browser": {
+    "scenarios_passed": 44,
+    "kinds": 8,
+    "widths": [1440, 768, 390, 320],
+    "scope": "Actual production routes/layouts/components/CSS with synthetic fetch/router/auth/RSC adapters. No live private authorization, scanner, Runner, install or model evaluation."
+  },
+  "read_only_local_observations": {
+    "older_tool_apds": "Stored well-formed report lacks publication-policy marker; remains unknown, now explained. No stored data changed.",
+    "registry_signing_keys": "Local /v1/registry/signing-keys returned 503 registry_keyset_unavailable; local attestation verification cannot be established."
+  },
+  "remaining": [],
+  "scope": "M10B only: shared Health UI, safe scope finding projection, missing-policy explanation and feature-local docs. No schema, migration, CLI/SDK, publication, release or deployment changes.",
+  "scan_alignment_followup": {
+    "change": "Use the same 24px horizontal gap for scan and evidence detail grids. No status/data changes.",
+    "focused_tests_passed": 80,
+    "format_exit": 0,
+    "lint_exit": 0,
+    "browser_widths": [1440, 390],
+    "columns_aligned": true,
+    "production_build": "Prior build retained; this CSS-only follow-up uses existing compiled Tailwind utilities and was checked in the actual browser layout."
+  },
+  "archive_label_followup": {
+    "display": "Original-format Python Tool: Legacy archive; other original-format kinds/runtimes: Single archive. New-format targets unchanged.",
+    "focused_tests_passed": 90,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "format_exit": 0,
+    "docs_tests_passed": 5,
+    "docs_subtests_passed": 184,
+    "data_changes": false,
+    "baseline": "Prior full-suite/build results retained; follow-up is display terminology with focused per-kind tests."
+  },
+  "scan_disclosure_followup": {
+    "change": "Keep release scan source, progress, result, coverage and times in one initially collapsed disclosure.",
+    "focused_tests_passed": 91,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "format_exit": 0,
+    "docs_tests_passed": 5,
+    "docs_subtests_passed": 184,
+    "data_changes": false
+  },
+  "scan_spacing_followup": {
+    "change": "8px vertical rhythm; full-row coverage; paired Started/Finished on desktop",
+    "focused_tests_passed": 91,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "format_exit": 0,
+    "browser_widths": [1440, 390],
+    "browser_scope": "Read-only actual local public Profile page",
+    "measured_gap_px": 8,
+    "data_changes": false
+  },
+  "scan_divider_followup": {
+    "change": "Remove redundant 12px scan-row bottom padding; retain shared section gap",
+    "browser_widths": [1440, 390],
+    "measured_closed_summary_to_divider_gap_px": 28,
+    "format_exit": 0,
+    "scoped_lint_exit": 0,
+    "data_changes": false
+  },
+  "divider_system_and_intro_followup": {
+    "change": "Group-owned row separators, no trailing artifact border, one major boundary; only selected version emphasized in introduction.",
+    "focused_tests_passed": 91,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "format_exit": 0,
+    "live_browser_cases": 4,
+    "browser_widths": [1440, 390],
+    "paragraph_weight": 400,
+    "version_weight": 600,
+    "data_changes": false
+  },
+  "owner_visual_acceptance": "approved; confirmed by owner after final divider and introduction refinements",
+  "final_visual_snapshot": {
+    "full_current_web_suite": "794 passed, 104 files",
+    "typecheck_exit": 0,
+    "full_lint_exit": 0,
+    "production_build_exit": 0,
+    "changed_source_format_exit": 0,
+    "supersedes": "Earlier baseline-only qualifications in individual visual follow-up records"
+  },
+  "independent_review": "passed with no findings; confirmed by user",
+  "hosted_ci": "passed; confirmed by user",
+  "release_deployment": "Separate Release Band 3 work; not started or claimed by M10B completion"
+}

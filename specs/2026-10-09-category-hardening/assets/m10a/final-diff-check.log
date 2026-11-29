@@ -1,0 +1,3 @@
+agentpm-web: git diff --check exit 0
+agentpm-api: git diff --check exit 0
+agentpm: git diff --check exit 0

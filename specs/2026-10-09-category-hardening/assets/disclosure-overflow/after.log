@@ -1,0 +1,17 @@
+Checking 320 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview
+Checking 390 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview
+Checking 768 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview
+Checking 1440 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview
+Checking 320 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview?dense
+Checking 768 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview?dense
+Checking 1440 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview?dense
+Checking 320 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview
+Checking 390 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview
+Checking 768 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview
+Checking 1440 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview
+Checking 320 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview?complex
+Checking 390 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview?complex
+Checking 768 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview?complex
+Checking 1440 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview?complex
+{"baseline":false,"checks":24,"failures":[],"exactClipboardComparisons":40}

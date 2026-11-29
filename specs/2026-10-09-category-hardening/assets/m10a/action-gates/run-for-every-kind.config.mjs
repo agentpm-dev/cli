@@ -1,0 +1,2 @@
+import base from "/Users/zackhine/projects/agentpm-project/agentpm-web/vitest.config.ts";
+export default {...base,plugins:[{name:"action-gate-mutation",enforce:"pre",transform(code,id){if(id.split("?")[0].endsWith("/ComponentGetStarted.tsx")){const before="supported && kind === 'tool' && (";if(!code.includes(before))throw new Error("Mutation target missing");return code.replace(before,"supported && true && (");}}},...base.plugins]};

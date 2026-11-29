@@ -1,0 +1,89 @@
+{
+  "status": "pass",
+  "scope": "Actual production Skill components and CSS with synthetic data/router/auth/analytics adapters; not live Next/API/auth verification",
+  "results": [
+    {
+      "width": 1440,
+      "dimensions": {
+        "canvas": 1425,
+        "body": 1425
+      },
+      "jump": {
+        "target": 865.25,
+        "tabs": 180
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 768,
+      "dimensions": {
+        "canvas": 753,
+        "body": 753
+      },
+      "jump": {
+        "target": 864.5,
+        "tabs": 229
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 390,
+      "dimensions": {
+        "canvas": 375,
+        "body": 375
+      },
+      "jump": {
+        "target": 819,
+        "tabs": 244
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 320,
+      "dimensions": {
+        "canvas": 305,
+        "body": 305
+      },
+      "jump": {
+        "target": 819,
+        "tabs": 244
+      },
+      "keyboardCopy": true
+    },
+    {
+      "mode": "legacy",
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "status": "pass"
+    },
+    {
+      "mode": "empty",
+      "status": "pass"
+    },
+    {
+      "mode": "private",
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "status": "pass"
+    },
+    {
+      "tab": "manual",
+      "anchor": "readme-checklist",
+      "status": "pass"
+    },
+    {
+      "tab": "readme",
+      "anchor": "readme-usage",
+      "status": "pass"
+    },
+    {
+      "versionSwitch": "2.0.0",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

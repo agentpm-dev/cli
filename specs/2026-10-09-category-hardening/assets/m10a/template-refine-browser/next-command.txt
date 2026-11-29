@@ -1,0 +1,2 @@
+cd my-project &&
+cat README.md

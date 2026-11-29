@@ -1,0 +1,16 @@
+Checking 1440 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview
+Checking 768 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview
+Checking 320 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview
+Checking 1440 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 320 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?legacy
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?unsupported
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?empty
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?private
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?unknown
+Checking 390 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/readme#readme-usage
+Checking 1440 http://127.0.0.1:3032/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview
+PASS Knowledge visual/keyboard/anchor/version checks

@@ -1,0 +1,36 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+
+   ╭───────────────────────────────────────────────────────────────────╮
+   │                                                                   │
+   │                Update available! 9.0.0 → 12.23.0.                 │
+   │   Changelog: https://github.com/pnpm/pnpm/releases/tag/v12.23.0   │
+   │     Run "corepack prepare pnpm@12.23.0 --activate" to update.     │
+   │                                                                   │
+   │      Follow @pnpmjs for updates: https://twitter.com/pnpmjs       │
+   │                                                                   │
+   ╰───────────────────────────────────────────────────────────────────╯
+
+Progress: resolved 842, reused 751, downloaded 4, added 0
+ WARN  2 deprecated subdependencies found: @clerk/clerk-react@5.61.11, @clerk/types@4.101.28
+Packages: +4
+++++
+Progress: resolved 843, reused 752, downloaded 4, added 4, done
+
+dependencies:
++ ajv 8.17.1 (8.20.0 is available)
+
+ WARN  Issues with peer dependencies found
+.
+├─┬ @typescript-eslint/eslint-plugin 7.18.0
+│ ├── ✕ unmet peer eslint@^8.56.0: found 9.35.0
+│ └─┬ @typescript-eslint/type-utils 7.18.0
+│   ├── ✕ unmet peer eslint@^8.56.0: found 9.35.0
+│   └─┬ @typescript-eslint/utils 7.18.0
+│     └── ✕ unmet peer eslint@^8.56.0: found 9.35.0
+├─┬ @typescript-eslint/parser 7.18.0
+│ └── ✕ unmet peer eslint@^8.56.0: found 9.35.0
+└─┬ eslint-config-next 15.5.2
+  └─┬ @typescript-eslint/eslint-plugin 7.18.0
+    └── ✕ unmet peer eslint@^8.56.0: found 9.35.0
+
+Done in 1.5s

@@ -1,0 +1,59 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Memory Blueprint",
+  "owner_visual_acceptance": "accepted by owner",
+  "knowledge_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 615,
+    "web_files": 93,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "build_scope": "Native pnpm build in isolated copy of current source; avoids concurrent Next dev manifest writes. Same dependencies/configuration; no checks bypassed.",
+    "docs_passed": 5,
+    "docs_subtests_passed": 182,
+    "manifest_lint": "bundled APDS standalone conformant; optional $schema editor warning only; Runner not evaluated",
+    "browser_scenarios_passed": 20
+  },
+  "scope": [
+    "Memory Overview, Lifecycle, Record contracts and README adopted; shared shell/Get Started use Memory identity/teal tone.",
+    "Exact selected release shared through request-scoped inspection; contract subject ambiguity/conflict is unavailable.",
+    "Actual production components/styles with synthetic browser adapters; not live private authorization, storage, lifecycle, SDK or model execution.",
+    "Remaining kinds and Agent Bindings held; dedicated Health redesign remains M10B."
+  ],
+  "preview": "http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview",
+  "remaining": [
+    "Instruction Profile",
+    "Loop",
+    "Template",
+    "Agent Bindings",
+    "independent review",
+    "hosted CI"
+  ],
+  "owner_refinements": {
+    "status": "accepted by owner",
+    "content_fields": "first; standard envelope and paths collapsed",
+    "governance": "compact 4-column table, explicit false/unset handling, exact pointers, mobile fit",
+    "triggers": "readable conservative intervals with original literals; no schedule guarantee",
+    "raw_disclosures": "envelope/schema/operation/build/index start closed independently",
+    "verification": {
+      "focused_tests_passed": 30,
+      "full_tests_passed": 615,
+      "full_files": 93,
+      "final_mobile_governance_tests_passed": 2,
+      "typecheck_exit": 0,
+      "lint_exit": 0,
+      "build_exit": 0,
+      "docs_passed": 5,
+      "docs_subtests": 182,
+      "browser": "1440/768/390/320 plus independent raw Overview defaults"
+    }
+  },
+  "next_authorized_kind": "Instruction Profile",
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

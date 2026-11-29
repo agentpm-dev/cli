@@ -1,5 +1,37 @@
 # Content handoff
 
+M10A’s first visual checkpoint adapts the Agent page pattern to Tools: a real
+Interface and Runtime & execution view, schema-validated starter input or an
+honest file fallback, neutral output variants and name-only environment copying.
+Tool is visually accepted. The next Skill checkpoint preserves procedural resources,
+Manual/README separation and exact current dependency resolution without implying
+script execution. Skill visual acceptance, other kinds and Agent Bindings are
+pending; do not describe M10A as complete or deployed. See [Tool evidence](m10a-tool-verification.md).
+
+M9B makes authored Examples usable without putting publisher text into shell
+syntax: copy the prompt, save the indicated input file, then use an exact-version
+local Run command after preflight. Setup is shared across the list. CLI publishing
+compatibility, installed SDK metadata reads and local Runner readiness remain
+separate. [Builder evidence](m9b-verification.md) is available; the user confirmed Claude review passed with no findings and visual acceptance on
+2026-11-27. The user confirmed all hosted CI passed on 2026-11-27; M9B is complete. Do not announce deployment or a successful model Run.
+
+M9A adds a future visual explanation of a whole Agent Package: exact-version
+composition, Skill-inherited Tools, real Loop outcomes and separate portable
+definition versus Runner requirements. The diagram stays at six direct kind nodes
+with large groups disclosed inside their kind cards. Evidence and source remain inspectable; no
+local readiness or historical lock is inferred. Builder checks are complete;
+the user confirmed visual acceptance and independent Claude review passed on 2026-11-26; the user confirmed all hosted CI passed on 2026-11-26. M9A is complete. Do not announce
+this as deployed; M9B action/setup completion is recorded separately above.
+
+M8B adds a useful future illustration: Agent composition remains six direct kind
+nodes at most even with dozens of Tools. Exact selected versions expand below the
+graph; inherited Tools remain under their parent Skill, and Loop is singular.
+The reusable card keeps an independently useful pinned install command without
+claiming local readiness. Builder evidence includes actual local DTOs and explicit
+synthetic density cases. User confirmed Claude review passed with no remaining
+findings on 2026-11-25, and all hosted CI passed. M8B is complete. Deployment and
+page adoption remain later work; do not announce the new cards as a shipped website.
+
 M1A is an internal contract audit; no standalone announcement is recommended.
 
 The [inventory](m1a-contract-inventory.md) can support a later explanation of how authored composition, immutable definition standards, provenance and Runner readiness differ. Wait for the corresponding implementation and independent review before presenting those guarantees as shipped. The current audit does not establish APDS v1.0.0 or prove portability to other Runners.
@@ -31,3 +63,95 @@ M5B makes frozen installation restore the complete pinned Agent/Skill/Component 
 M6A distinguishes a conformant definition from a compatible Harness and configured local runtime. A future article could use the valid no-Loop Agent and missing-provider examples to explain why those are separate claims. [Builder evidence and D20 interface decision](m6a-verification.md) record passing CLI, machine, TUI, workspace and native checks. User confirmed independent Claude review passed with no remaining findings on 2026-11-21. User confirmed all hosted CI passed on 2026-11-21. User supplied the passing 26-result manual audit with four TUI observations on 2026-11-21, completing M6A; the earlier builder recovery is disclosed in verification. The coordinated release and scoped cross-SDK checks were subsequently verified on 2026-11-21; see [release verification](release-band2-verification.md). This does not establish full APDS execution conformance.
 
 M6B ties runtime Component selection to the checked exact Agent graph and exposes Runner-advertised standard identities through both SDK bridges without changing protocol or payload envelopes. A future article could show two Agents executing different versions of the same Tool and explain why correct validation does not suffice if runtime lookup uses workspace-wide names. The description prompt comparison documents added duplication while retaining current behavior; deterministic results do not establish model-quality gains. [Verification](m6b-verification.md) records passing local checks; user confirmed independent Claude review passed with no remaining findings on 2026-11-21. User confirmed all hosted CI passed on 2026-11-21 after the Windows corrections and macOS rerun. User supplied the passing 30-result manual audit and both TUI observations on 2026-11-21; saved evidence was independently rechecked, completing M6B. Release Band 2 subsequently completed on 2026-11-21, with published artifact checks and real Registry install/frozen smoke evidence recorded in [release verification](release-band2-verification.md). The user reports future ambiguity improvements are being planned in Stage 3, outside this milestone. The release does not claim full APDS execution certification.
+
+M7A inventories the real sources behind future Package Health claims. A later article could explain why a declaration, stored signature, verified signature, completed scan and local readiness answer different questions, using the [source matrix](m7a-health-evidence-inventory.md). This slice adds an engineering audit and source tests only; it does not ship a Health API/UI or a safety score. [Verification](m7a-verification.md) records local checks and unavailable evidence. User confirmed independent Claude review passed with no open findings on 2026-11-22; user confirmed hosted CI passed on 2026-11-22, completing M7A. Keep any future article tied to the eventual shipped behavior rather than describing this inventory as a public certification feature.
+
+M7B implements the Registry evidence API behind future Package Health presentation. A later article could contrast a current Registry-attributed signature check with a stored declaration and an independent local install, using the expired-key-set and private inherited-dependency cases. [Verification](m7b-verification.md) records actual crypto, local signed publication/PostgreSQL/HTTP checks, historical timestamp preservation and all eight kind projections. No Health UI or production deployment is claimed. User confirmed independent Claude review passed with no findings on 2026-11-22; user confirmed hosted CI passed on 2026-11-22. The renewed public key set was deployed as a configuration-only change and independently verified from the public endpoint; the user supplied a successful strict signature/attestation install result, completing the renewal task and M7B. M7B code is not production-deployed.
+
+
+M8A adds a versioned human-readable APDS reference while keeping the published README and semantics as the authority. A future article could show the difference between inspecting a selected package manifest, reading its declared contract and examining recorded validation evidence. [Builder verification](m8a-verification.md) records the trusted bundle, selected-version links and current-shell handoff. User confirmed independent Claude review complete with no new findings and all hosted CI passed on 2026-11-25. The user supplied the passing 11-fixture local manual audit the same day; saved responses, observations and pins were independently rechecked, completing M8A. Production deployment remains a Release Band 3 action. Avoid describing this reference as safety, runtime or independent cryptographic certification.
+
+
+M8B.1 consolidates the existing dark shell rather than replacing the product with a mock. A future design/process article could show the distinction between preserving generated package identity, using category marks, and selectively enlarging explanatory prose while retaining compact scan labels and code. [D21](m8b1-d21-adoption.md) records owner-approved decisions, including the explicit hero grid correction; [verification](m8b1-verification.md) separates local evidence from deployment and hosted CI. This is supporting material for a later shipped-product story, not an announcement or public conformance claim.
+
+
+M10A Knowledge checkpoint preserves prepared content and retrieval inspection while
+adopting the shared detail hierarchy. A later shipped-product example could contrast
+recorded build provenance with Registry evidence and local retrieval readiness.
+[Verification](m10a-knowledge-verification.md) is local builder evidence; owner visual
+acceptance, remaining M10A kinds, independent review and hosted CI are pending.
+
+
+The owner-approved Knowledge hierarchy now explains Context documents/usage and
+Vector corpus/retrieval first, retaining the full contract behind disclosure. It is
+a useful example of semantic hierarchy without flattening kinds. File previews
+remain explicitly unavailable until a real authorized reader exists; do not present
+the local sample experiment as a shipped content browser. Final visual acceptance
+and full M10A delivery remain pending.
+
+
+M10A Memory Blueprint checkpoint extends semantic hierarchy to spaces/record contracts
+and lifecycle policies, retaining full contract/governance/build inspection. A later
+article could explain why a portable declaration is distinct from runtime enforcement.
+[Verification](m10a-memory-verification.md) records local builder evidence. Memory is
+visually accepted; remaining M10A work, independent review and hosted CI remain pending.
+
+
+M10A Instruction Profile uses the same hierarchy for authored guidance: identity,
+objectives and communication first, detailed writing/audience and exact source on
+demand. Required/Preferred remain intent, while compatibility hints remain separate
+from permissions and Runner readiness. [Verification](m10a-profile-verification.md)
+is a local checkpoint, pending visual acceptance and full M10A review/CI.
+
+
+M10A Loop explains authored control flow with compact actual outcome destinations,
+keeping detailed phase contracts separate. A later article could contrast reusable
+workflow declarations with a configured Runner's execution, using a branch/backtrack
+example rather than an invented linear pipeline. [Verification](m10a-loop-verification.md)
+is local builder evidence pending owner feedback and complete M10A review/CI.
+
+
+M10A Template explains a scaffold's declared structure and customization while keeping
+creation, dependency installation and execution distinct. The approved folded-corner
+identity and first-command/full-entrypoints interaction show how the shared detail
+pattern can fit project starters. [Verification](m10a-template-verification.md) is
+local builder evidence, pending Template visual acceptance and full M10A review/CI.
+No actual generated project success or runtime readiness is claimed.
+
+
+M10A final builder preparation completes the compact Agent Bindings authored
+inspector and cross-kind audit. All seven specialized-kind designs are owner
+accepted; Bindings visual acceptance, independent review and hosted CI remain
+pending. Production components retain each artifact's technical contract behind
+an approachable hierarchy, with honest unavailable states. Long command blocks
+were checked for full-text scrolling and exact clipboard copies across all eight
+kinds at four widths. No release, live private journey or runtime behavior is
+claimed. See `m10a-verification.md` for current evidence rather than older checkpoint
+totals; full Health presentation remains M10B.
+
+
+M10A completion update: the user confirmed final Bindings visual acceptance,
+independent Claude review with no remaining findings, and all hosted CI passed.
+M10A is complete. The final seven-kind action matrix catches the reported gate
+mutations; current local verification totals 683 passing web tests. Earlier
+checkpoint notes describe their state at the time. No deployment or release is
+implied by milestone completion; full Health presentation remains M10B.
+
+
+## M10B implementation note — not publication approval
+
+The shared Health & Security view now explains selected-release APDS scopes,
+Registry-observed cryptographic checks and per-target scanning without an overall
+score. A missing publication-policy marker or unavailable signing-key set remains
+unknown; old records are not silently re-certified. The owner clarified that
+Overview metadata is not a Health check: sparse sidebars are preferable to
+inventory repetition, and unsupported vulnerability/deprecation checks should not
+be advertised as empty future features. Python resolution links back to Overview.
+
+Potential future content angle: a practical walkthrough of declaration versus
+validation versus a Registry-observed check versus an independent local install.
+Do not imply platform-wide vulnerability analysis, completed local verification,
+Template strict-signature support, safety certification or a released deployment.
+Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings and all hosted CI passed. M10B is complete; no release/deployment announcement is authorized.
+See [M10B evidence](m10b-verification.md). Keep this internal until the normal
+content pipeline requests a public brief.

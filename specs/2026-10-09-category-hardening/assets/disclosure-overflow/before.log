@@ -1,0 +1,3 @@
+Checking 390 http://127.0.0.1:3040/templates/fixture/v1.0.0/overview
+Checking 390 http://127.0.0.1:3040/tools/fixture/v1.0.0/overview
+{"baseline":true,"checks":3,"failures":[{"kind":"template","query":"","width":390,"name":"Suggested commands","documentWidth":1363,"sectionWidth":1347.03125},{"kind":"tool","query":"","width":390,"name":"Complete input schema","documentWidth":4773,"sectionWidth":4756.78125},{"kind":"tool","query":"","width":390,"name":"Complete output schema","documentWidth":4773,"sectionWidth":4756.78125}],"exactClipboardComparisons":0}

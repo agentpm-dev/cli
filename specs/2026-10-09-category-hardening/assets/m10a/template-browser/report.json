@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "scope": "Production Template routes/components/styles with synthetic RSC/router/auth adapters; no live Registry authorization, scaffold/command execution or provider calls.",
+  "results": [
+    {
+      "width": 1440,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "approved identity",
+        "first next step only",
+        "exact selected create/copy",
+        "entrypoint link opens/focuses below both docks",
+        "all command labels retained",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "approved identity",
+        "first next step only",
+        "exact selected create/copy",
+        "entrypoint link opens/focuses below both docks",
+        "all command labels retained",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "approved identity",
+        "first next step only",
+        "exact selected create/copy",
+        "entrypoint link opens/focuses below both docks",
+        "all command labels retained",
+        "no overflow"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "overview",
+      "status": "pass",
+      "checks": [
+        "approved identity",
+        "first next step only",
+        "exact selected create/copy",
+        "entrypoint link opens/focuses below both docks",
+        "all command labels retained",
+        "no overflow"
+      ]
+    },
+    {
+      "mode": "empty",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "incomplete",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "withheld",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "readme",
+      "status": "pass"
+    },
+    {
+      "mode": "version-switch",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

@@ -1,0 +1,17 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/packages/SchemaInspection.test.tsx" "src/app/tools/[toolId]/[version]/overview/page.test.tsx" "src/components/tools/PackageDetailShell.test.tsx" "src/components/ShellReadability.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/packages/SchemaInspection.test.tsx (4 tests) 41ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 169ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 148ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 442ms
+
+ Test Files  4 passed (4)
+      Tests  49 passed (49)
+   Start at  11:25:17
+   Duration  1.32s (transform 410ms, setup 152ms, collect 1.25s, tests 800ms, environment 823ms, prepare 134ms)
+

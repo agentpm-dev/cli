@@ -1,0 +1,14 @@
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&governance
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-refresh_profile
+Checking 768 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 768 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&governance
+Checking 768 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-refresh_profile
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&governance
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-refresh_profile
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&governance
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-refresh_profile
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+PASS refined Memory content-first contracts, compact governance, trigger readability and default-collapsed raw data

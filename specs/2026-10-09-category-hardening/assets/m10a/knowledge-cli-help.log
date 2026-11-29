@@ -1,0 +1,27 @@
+Query a vector-mode Knowledge package
+
+Usage: agentpm knowledge query [OPTIONS] <PATH_OR_PACKAGE> [QUERY_TEXT]
+
+Arguments:
+  <PATH_OR_PACKAGE>  
+  [QUERY_TEXT]       
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: http://api.agentpackagemanager.local]
+      --top-k <TOP_K>
+          
+      --score-threshold <SCORE_THRESHOLD>
+          
+      --json
+          
+      --include-text
+          
+      --include-metadata
+          
+      --vector-json <FILE|->
+          
+      --embedding-command <CMD>
+          
+  -h, --help
+          Print help

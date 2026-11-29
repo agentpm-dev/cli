@@ -1,0 +1,14 @@
+Execute an installed tool with JSON input
+
+Usage: agentpm run [OPTIONS] <SPEC>
+
+Arguments:
+  <SPEC>  Tool spec to execute, e.g. @namespace/name, @namespace/name@0.1.0, @namespace/name@latest
+
+Options:
+      --base-url <BASE_URL>      API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: http://api.agentpackagemanager.local]
+      --input <INPUT>            Inline JSON input payload
+      --input-file <PATH>        Path to a JSON input payload file
+      --timeout-ms <TIMEOUT_MS>  Override the manifest/default timeout for this invocation
+      --machine                  Emit a stable machine-readable JSON result envelope on stdout
+  -h, --help                     Print help

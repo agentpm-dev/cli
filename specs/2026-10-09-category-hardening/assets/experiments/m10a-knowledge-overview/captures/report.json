@@ -1,0 +1,151 @@
+{
+  "status": "pass",
+  "scope": "Design experiment only. Actual shared shell and existing metadata view, synthetic fixtures and explicitly labelled sample document. No live Registry file reader, retrieval execution or production changes.",
+  "results": [
+    {
+      "mode": "context",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "sample document inspection"
+      ]
+    },
+    {
+      "mode": "context",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "sample document inspection"
+      ]
+    },
+    {
+      "mode": "context",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "sample document inspection"
+      ]
+    },
+    {
+      "mode": "context",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "sample document inspection"
+      ]
+    },
+    {
+      "mode": "vector",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "declared corpus organization"
+      ]
+    },
+    {
+      "mode": "vector",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "declared corpus organization"
+      ]
+    },
+    {
+      "mode": "vector",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "declared corpus organization"
+      ]
+    },
+    {
+      "mode": "vector",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "declared corpus organization"
+      ]
+    },
+    {
+      "mode": "dense",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "twenty documents"
+      ]
+    },
+    {
+      "mode": "dense",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "twenty documents"
+      ]
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "twenty documents"
+      ]
+    },
+    {
+      "mode": "dense",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "default hierarchy",
+        "no overflow",
+        "metadata disclosure",
+        "full hash copy",
+        "twenty documents"
+      ]
+    }
+  ],
+  "blockedMethods": []
+}

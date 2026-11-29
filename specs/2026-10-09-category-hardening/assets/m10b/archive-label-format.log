@@ -1,0 +1,4 @@
+src/components/packages/PackageHealthDetail.tsx 304ms
+src/components/packages/PackageHealthDetail.test.tsx 48ms
+Checking formatting...
+All matched files use Prettier code style!

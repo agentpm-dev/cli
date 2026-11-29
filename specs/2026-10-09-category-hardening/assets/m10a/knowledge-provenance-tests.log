@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (9 tests) 127ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  12:11:50
+   Duration  771ms (transform 109ms, setup 32ms, collect 207ms, tests 127ms, environment 181ms, prepare 27ms)
+

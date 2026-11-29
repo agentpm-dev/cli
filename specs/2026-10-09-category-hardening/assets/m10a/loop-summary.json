@@ -1,0 +1,46 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Loop",
+  "owner_visual_acceptance": "accepted by owner",
+  "profile_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 650,
+    "web_files": 97,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "build_scope": "Native production build in isolated current-source copy with same configuration/dependencies; avoids concurrent Next dev manifest writes. No gates bypassed.",
+    "docs_passed": 5,
+    "docs_subtests_passed": 184,
+    "manifest_lint": "Bundled APDS standalone conformant; optional missing-$schema warning; Runner not evaluated",
+    "browser_scenarios_passed": 18
+  },
+  "scope": [
+    "Loop layout/Overview/Phases/README adopted; compact summary distinct from detailed contracts.",
+    "Selected response version shared per request; complete raw source survives malformed/future data.",
+    "Actual production components/styles with synthetic adapters; not live Next/private Registry authorization or execution.",
+    "Loop Install corrected to lime; Template/Agent Bindings held; full Health redesign remains M10B."
+  ],
+  "preview": "http://127.0.0.1:3036/loops/99999999-9999-4999-8999-999999999999/v1.0.0/overview",
+  "remaining": [
+    "Template",
+    "Agent Bindings",
+    "independent review",
+    "hosted CI"
+  ],
+  "owner_refinements": {
+    "status": "accepted by owner",
+    "outcomes": "one row pairs ID/description/destination",
+    "access": "explicit flags only; qualified omission message; raw false/absent distinctions retained",
+    "retries": "additional attempts after initial failure; singular once; explained exhaustion",
+    "selected_data": "regression checks selected raw manifest 3/5/8/1 against deliberately stale decoded projection; no examples imports",
+    "verification": "loop-refine-* logs and captures; earlier Loop logs/captures historical baseline"
+  },
+  "next_authorized_kind": "Template",
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

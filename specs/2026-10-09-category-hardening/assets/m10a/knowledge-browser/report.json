@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "scope": "Actual production Knowledge components and CSS with synthetic data/router/auth/analytics adapters; not live Next/API/auth or query execution verification",
+  "results": [
+    {
+      "width": 1440,
+      "dimensions": {
+        "canvas": 1425,
+        "body": 1425
+      },
+      "jump": {
+        "target": 864.75,
+        "tabs": 180
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 768,
+      "dimensions": {
+        "canvas": 753,
+        "body": 753
+      },
+      "jump": {
+        "target": 865,
+        "tabs": 229
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 390,
+      "dimensions": {
+        "canvas": 375,
+        "body": 375
+      },
+      "jump": {
+        "target": 819,
+        "tabs": 229
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 320,
+      "dimensions": {
+        "canvas": 305,
+        "body": 305
+      },
+      "jump": {
+        "target": 818.5,
+        "tabs": 244
+      },
+      "keyboardCopy": true
+    },
+    {
+      "width": 1440,
+      "mode": "vector",
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "mode": "vector",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "vector",
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "status": "pass"
+    },
+    {
+      "mode": "empty",
+      "status": "pass"
+    },
+    {
+      "mode": "private",
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "status": "pass"
+    },
+    {
+      "tab": "readme",
+      "status": "pass"
+    },
+    {
+      "versionSwitch": "2.0.0",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

@@ -1,0 +1,92 @@
+{
+  "status": "pass",
+  "scope": "Production Agent routes/components/styles with synthetic inspection/router/auth adapters. No Registry, model or execution requests.",
+  "results": [
+    {
+      "width": 1440,
+      "mode": "bindings",
+      "status": "pass",
+      "checks": [
+        "no page overflow",
+        "native keyboard disclosure",
+        "kind-only collapsed summary",
+        "separate Memory channels",
+        "unique exact links",
+        "source opens/focuses below docks"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "bindings",
+      "status": "pass",
+      "checks": [
+        "no page overflow",
+        "native keyboard disclosure",
+        "kind-only collapsed summary",
+        "separate Memory channels",
+        "unique exact links",
+        "source opens/focuses below docks"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "bindings",
+      "status": "pass",
+      "checks": [
+        "no page overflow",
+        "native keyboard disclosure",
+        "kind-only collapsed summary",
+        "separate Memory channels",
+        "unique exact links",
+        "source opens/focuses below docks"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "bindings",
+      "status": "pass",
+      "checks": [
+        "no page overflow",
+        "native keyboard disclosure",
+        "kind-only collapsed summary",
+        "separate Memory channels",
+        "unique exact links",
+        "source opens/focuses below docks"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "empty",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "unknown",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "unsupported",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "unavailable",
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "mode": "dense",
+      "status": "pass"
+    },
+    {
+      "mode": "version-switch",
+      "status": "pass"
+    },
+    {
+      "mode": "source-and-execution-deep-links",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

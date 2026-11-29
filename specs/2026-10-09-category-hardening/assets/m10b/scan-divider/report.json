@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "scope": "Read-only live local Profile page; collapsed scan-to-artifacts divider spacing",
+  "results": [
+    {
+      "width": 1440,
+      "status": "pass",
+      "gap": 28
+    },
+    {
+      "width": 390,
+      "status": "pass",
+      "gap": 28
+    }
+  ]
+}

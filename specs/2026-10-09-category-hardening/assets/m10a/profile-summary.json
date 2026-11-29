@@ -1,0 +1,46 @@
+{
+  "milestone": "M10A",
+  "checkpoint": "Instruction Profile",
+  "owner_visual_acceptance": "accepted by owner",
+  "memory_visual_acceptance": "accepted by owner",
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "milestone_complete": false,
+  "tests": {
+    "web_passed": 630,
+    "web_files": 95,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 6,
+    "build_exit": 0,
+    "build_scope": "Native pnpm build in isolated source copy; same dependencies/configuration, avoids concurrent Next dev manifest writer. No checks bypassed.",
+    "docs_passed": 5,
+    "docs_subtests_passed": 183,
+    "manifest_lint": "bundled APDS standalone conformant; optional $schema editor warning only; Runner not evaluated",
+    "browser_scenarios_passed": 14
+  },
+  "scope": [
+    "Profile layout/Overview/README and shared source/evidence/actions; exact selected response version.",
+    "Production components/styles with explicit synthetic browser adapters; not live private authorization, SDK or model execution.",
+    "No schema, API, SDK, CLI, migration or runtime changes. Internal frontend decoded view is optional when raw definition is unavailable.",
+    "Loop, Template and Agent Bindings remain held; full Health redesign stays M10B."
+  ],
+  "preview": "http://127.0.0.1:3035/profiles/88888888-8888-4888-8888-888888888888/v1.0.0/overview",
+  "remaining": [
+    "Loop",
+    "Template",
+    "Agent Bindings",
+    "independent review",
+    "hosted CI"
+  ],
+  "owner_refinements": {
+    "status": "accepted by owner",
+    "principles": "visible after Objectives and before Communication; long lists disclose",
+    "compatibility": "asserted rows only; exact false values retained in Source; false-only empty panel omitted",
+    "get_started": "lightweight Agent-use documentation link; no third setup block",
+    "evidence": "profile-refine-* logs and captures; initial Profile artifacts historical"
+  },
+  "next_authorized_kind": "Loop",
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

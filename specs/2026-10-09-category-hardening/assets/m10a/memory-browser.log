@@ -1,0 +1,21 @@
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+Checking 768 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-delete_profile
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-delete_profile
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/lifecycle#memory-operation-delete_profile
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 320 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?empty
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?unknown
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?legacy
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?unsupported
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?private
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&broken
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/contracts?contract=profile%3Apreference&mismatch
+Checking 390 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/readme#readme-usage
+Checking 1440 http://127.0.0.1:3034/memory/77777777-7777-4777-8777-777777777777/v1.0.0/overview
+PASS Memory Blueprint responsive/keyboard/contract/policy/version checks

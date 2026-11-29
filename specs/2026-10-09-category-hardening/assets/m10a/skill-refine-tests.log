@@ -1,0 +1,20 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/skills/[skillId]/[version]" "src/components/tools/PackageDetailShell.test.tsx" "src/components/packages/ToolActions.test.tsx" "src/components/ShellReadability.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (2 tests) 46ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 55ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (2 tests) 111ms
+ ✓ src/components/packages/ToolActions.test.tsx (3 tests) 149ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (10 tests) 160ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 167ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 453ms
+
+ Test Files  7 passed (7)
+      Tests  55 passed (55)
+   Start at  11:53:41
+   Duration  1.80s (transform 718ms, setup 529ms, collect 2.92s, tests 1.14s, environment 3.13s, prepare 312ms)
+

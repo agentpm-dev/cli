@@ -1,0 +1,13 @@
+Checking 1440 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?context
+Checking 768 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?context
+Checking 390 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?context
+Checking 320 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?context
+Checking 1440 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 768 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 390 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 320 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?vector
+Checking 1440 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?dense
+Checking 768 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?dense
+Checking 390 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?dense
+Checking 320 http://127.0.0.1:3033/knowledge/66666666-6666-4666-8666-666666666666/v1.0.0/overview?dense
+PASS Knowledge semantic design experiment at 1440/768/390/320

@@ -1,0 +1,11 @@
+Inspect a local or installed Memory Blueprint
+
+Usage: agentpm memory inspect [OPTIONS] <PATH_OR_PACKAGE>
+
+Arguments:
+  <PATH_OR_PACKAGE>  
+
+Options:
+      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: http://api.agentpackagemanager.local]
+      --json                 
+  -h, --help                 Print help

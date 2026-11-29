@@ -1,0 +1,121 @@
+{
+  "status": "pass",
+  "scope": "Actual production Knowledge components/styles with synthetic data/router/auth/analytics adapters; not a live private authorization or file-reader/retrieval test. No fabricated content.",
+  "results": [
+    {
+      "mode": "context",
+      "width": 1440,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "context",
+      "width": 768,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "context",
+      "width": 390,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "context",
+      "width": 320,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "vector",
+      "width": 1440,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "vector",
+      "width": 768,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "vector",
+      "width": 390,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "vector",
+      "width": 320,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "dense",
+      "width": 1440,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "dense",
+      "width": 768,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "dense",
+      "width": 390,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "dense",
+      "width": 320,
+      "status": "pass",
+      "keyboardHashCopy": "full value + copy/check/reset",
+      "fileInspection": "metadata/unavailable only"
+    },
+    {
+      "mode": "vector-no-index",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "no-provenance",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "legacy",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unsupported",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "mode": "private",
+      "width": 390,
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

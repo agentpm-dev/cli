@@ -1,0 +1,39 @@
+{
+  "status": "owner_accepted",
+  "production_deployed": false,
+  "scope": "Post-Release-Band-3 layout fix: expanded Template suggested commands and Tool complete input/output schemas.",
+  "production_reproduction": {
+    "template_viewport": 390,
+    "expanded_document_width": 1363,
+    "source": "Anonymous GET/HEAD-only production Template read"
+  },
+  "local_before": {
+    "checks": 3,
+    "template_document_width": 1363,
+    "tool_input_document_width": 4773,
+    "tool_output_document_width": 4773
+  },
+  "local_after": {
+    "checks_passed": 24,
+    "viewports": [320, 390, 768, 1440],
+    "exact_command_clipboard_comparisons": 40,
+    "cases": [
+      "Template commands",
+      "dense Template commands",
+      "Tool input/output schemas",
+      "complex stacked Tool input/output schemas"
+    ],
+    "scope": "Actual production components/routes/styles with explicit synthetic data/auth/router adapters; commands never execute"
+  },
+  "web": {
+    "focused_tests_passed": 23,
+    "typecheck_exit": 0,
+    "scoped_lint_exit": 0,
+    "format_check_exit": 0
+  },
+  "remaining": [
+    "Web CI/review as applicable",
+    "Web redeployment and production recheck"
+  ],
+  "owner_acceptance": "User confirmed the fix looks good and the overflow is fixed"
+}

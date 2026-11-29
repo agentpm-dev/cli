@@ -1,0 +1,22 @@
+src/app/templates/[templateId]/[version]/tabs-nav.tsx 175ms (unchanged)
+src/app/templates/[templateId]/[version]/layout.tsx 15ms (unchanged)
+src/app/templates/[templateId]/[version]/layout.test.tsx 19ms
+src/app/templates/[templateId]/[version]/security/page.tsx 14ms (unchanged)
+src/app/templates/[templateId]/[version]/readme/page.test.tsx 8ms (unchanged)
+src/app/templates/[templateId]/[version]/readme/page.tsx 10ms (unchanged)
+src/app/templates/[templateId]/[version]/overview/page.test.tsx 12ms
+src/app/templates/[templateId]/[version]/overview/page.tsx 8ms
+src/lib/get-template.ts 16ms (unchanged)
+src/lib/get-template-inspection.ts 4ms (unchanged)
+src/lib/get-template-inspection.test.ts 6ms (unchanged)
+src/lib/template-manifest-data.ts 7ms
+src/lib/template-inspection.ts 14ms
+src/lib/template-inspection.test.ts 6ms
+src/components/packages/TemplateProject.tsx 13ms
+src/components/packages/TemplateCustomization.tsx 6ms
+src/components/packages/ComponentGetStarted.tsx 16ms
+src/components/packages/SpecializedDetailFrame.tsx 17ms
+src/components/ui/ToolBox.tsx 19ms
+src/components/tools/PackageDetailShell.test.tsx 31ms
+src/lib/seo.test.ts 14ms
+src/test-fixtures/m10a/template.ts 7ms

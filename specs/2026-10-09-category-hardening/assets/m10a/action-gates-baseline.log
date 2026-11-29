@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/packages/ToolActions.test.tsx (10 tests) 490ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed (10)
+   Start at  15:11:01
+   Duration  1.18s (transform 97ms, setup 35ms, collect 222ms, tests 490ms, environment 179ms, prepare 31ms)
+

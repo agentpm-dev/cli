@@ -1,0 +1,48 @@
+{
+  "milestone": "M10A",
+  "delivery": "Tool visually accepted; Skill authorized next; stop after Skill",
+  "tool_candidate": "owner visual acceptance passed",
+  "milestone_complete": false,
+  "independent_review": "pending",
+  "hosted_ci": "pending",
+  "owner_tool_visual_acceptance": "accepted",
+  "remaining_kind_work": [
+    "Agent Bindings",
+    "Skill",
+    "Knowledge",
+    "Memory Blueprint",
+    "Instruction Profile",
+    "Loop",
+    "Template"
+  ],
+  "tests": {
+    "web_passed": 546,
+    "web_files": 83,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "lint_preexisting_warnings": 6,
+    "production_build_exit": 0,
+    "docs_passed": 5,
+    "docs_subtests": 181,
+    "api_targeted_passed": 161,
+    "api_targeted_subtests": 196,
+    "python_static_checks_exit": 0
+  },
+  "scope_limits": [
+    "Actual production Tool components and CSS with test-only synthetic data/router/auth/analytics adapters in browser; no live Next/auth/API journey claimed.",
+    "Dedicated Health tab and per-artifact trust/scan redesign remain M10B; owner pulled recorded Python pins and Overview Health summary into Tool checkpoint.",
+    "One nullable read-only Tool API field added; no CLI/SDK/manifest/lock schema or migration changes. No Tool/model execution or Registry publication."
+  ],
+  "preview": "http://127.0.0.1:3030/tools/11111111-1111-4111-8111-111111111111/v1.0.0/overview",
+  "visual_revision": "Owner feedback 2026-11-28: Tool/runtime pills, mock copy, card treatment, Evidence/Source, pinned Python distributions; inline shell selector replaces duplicate disclosure.",
+  "owner_feedback": "Owner confirmed recorded Python resolution is visible on an applicable release; overall visual acceptance still pending.",
+  "follow_up_checks": {
+    "scope": "Plain object presentation and compact Tool mark radius after the full checkpoint",
+    "focused_tests_passed": 49,
+    "focused_files": 4,
+    "lint_exit": 0,
+    "full_suite_rerun": false
+  },
+  "historical_checkpoint": true,
+  "current_handoff": "../../m10a-verification.md"
+}

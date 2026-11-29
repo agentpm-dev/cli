@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "scope": "Actual production Memory components/CSS with synthetic adapters; content/envelope/governance/trigger visual refinement only. No runtime execution or live private Registry claim.",
+  "results": [
+    {
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "content first",
+        "collapsed metadata/envelope/raw schema",
+        "32 governance annotations",
+        "exact pointers",
+        "qualified positive sharing",
+        "human interval with original value",
+        "keyboard/no body overflow"
+      ]
+    },
+    {
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "content first",
+        "collapsed metadata/envelope/raw schema",
+        "32 governance annotations",
+        "exact pointers",
+        "qualified positive sharing",
+        "human interval with original value",
+        "keyboard/no body overflow"
+      ]
+    },
+    {
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "content first",
+        "collapsed metadata/envelope/raw schema",
+        "32 governance annotations",
+        "exact pointers",
+        "qualified positive sharing",
+        "human interval with original value",
+        "keyboard/no body overflow"
+      ]
+    },
+    {
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "content first",
+        "collapsed metadata/envelope/raw schema",
+        "32 governance annotations",
+        "exact pointers",
+        "qualified positive sharing",
+        "human interval with original value",
+        "keyboard/no body overflow"
+      ]
+    },
+    {
+      "tab": "overview",
+      "status": "pass",
+      "checks": [
+        "raw build/index closed independently"
+      ]
+    }
+  ],
+  "blockedMethods": []
+}

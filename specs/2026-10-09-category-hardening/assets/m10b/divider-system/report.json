@@ -1,0 +1,118 @@
+{
+  "status": "pass",
+  "scope": "Read-only actual local public Profile page; shared Health divider ownership",
+  "results": [
+    {
+      "width": 1440,
+      "expanded": false,
+      "emphasis": {
+        "paragraph": "400",
+        "version": "600",
+        "otherEmphasis": 0
+      },
+      "status": "pass",
+      "dividers": {
+        "list": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "lastArtifact": {
+          "top": "0px",
+          "bottom": "0px"
+        },
+        "lastRow": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "metadata": {
+          "top": "1px",
+          "bottom": "0px"
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "expanded": true,
+      "emphasis": {
+        "paragraph": "400",
+        "version": "600",
+        "otherEmphasis": 0
+      },
+      "status": "pass",
+      "dividers": {
+        "list": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "lastArtifact": {
+          "top": "0px",
+          "bottom": "0px"
+        },
+        "lastRow": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "metadata": {
+          "top": "1px",
+          "bottom": "0px"
+        }
+      }
+    },
+    {
+      "width": 390,
+      "expanded": false,
+      "emphasis": {
+        "paragraph": "400",
+        "version": "600",
+        "otherEmphasis": 0
+      },
+      "status": "pass",
+      "dividers": {
+        "list": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "lastArtifact": {
+          "top": "0px",
+          "bottom": "0px"
+        },
+        "lastRow": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "metadata": {
+          "top": "1px",
+          "bottom": "0px"
+        }
+      }
+    },
+    {
+      "width": 390,
+      "expanded": true,
+      "emphasis": {
+        "paragraph": "400",
+        "version": "600",
+        "otherEmphasis": 0
+      },
+      "status": "pass",
+      "dividers": {
+        "list": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "lastArtifact": {
+          "top": "0px",
+          "bottom": "0px"
+        },
+        "lastRow": {
+          "top": "1px",
+          "bottom": "0px"
+        },
+        "metadata": {
+          "top": "1px",
+          "bottom": "0px"
+        }
+      }
+    }
+  ]
+}

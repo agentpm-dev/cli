@@ -1,0 +1,23 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/skills/[skillId]/[version]" "src/lib/skill-inspection.test.ts" "src/lib/get-skill-inspection.test.ts" "src/components/tools/PackageDetailShell.test.tsx" "src/components/packages/ToolActions.test.tsx" "src/app/tools/[toolId]/[version]/overview/page.test.tsx" "src/components/ShellReadability.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/get-skill-inspection.test.ts (2 tests) 2ms
+ ✓ src/lib/skill-inspection.test.ts (5 tests) 7ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 26ms
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (2 tests) 39ms
+ ✓ src/components/packages/ToolActions.test.tsx (3 tests) 128ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (7 tests) 107ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (2 tests) 98ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 186ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 149ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 426ms
+
+ Test Files  10 passed (10)
+      Tests  69 passed (69)
+   Start at  11:35:36
+   Duration  1.54s (transform 631ms, setup 675ms, collect 3.19s, tests 1.17s, environment 3.26s, prepare 459ms)
+
