@@ -1,0 +1,15 @@
+{
+  "src/app/page.tsx": "0547e26ad7d1a8061a4c1da6100ccf948da069f03805b392ed7dab27f9d6c1d6",
+  "src/components/landing/AgentHarnessSection.tsx": "37ab73ba6f82e4a8a50654ab6f74404cf756b00fed02fe3e1a22f34af4783c16",
+  "src/components/landing/AgentThesis.tsx": "ae5ae4187c4d873e8c7e6386fb5dc74570fac64041b033d301318b45904b8d65",
+  "src/components/landing/CompositionReveal.tsx": "9d8ff5f43ac5d2a6878bdb93e4e73f0912ce1471c92ad79857fb2c757d64d5bf",
+  "src/components/landing/Hero.tsx": "2c4c37c23c9603491dc1a4868ac29c34d9ff6f692f14ec8839654e6190a195aa",
+  "src/components/landing/HomeDiscovery.tsx": "a28a510189d014ce4c1986c0ea900895170c75d2c8fe65d94a35c671c2be3c1a",
+  "src/components/landing/ManagementRoles.tsx": "6196defff3a944985ae9262c6ed26b17e6ce93e7422eec325b7396162e66b8a7",
+  "src/components/landing/StarterPaths.tsx": "1b116fb4413d931cfceebaa35a9ad839d4e39df7c579ece56c09d675318e01d9",
+  "src/components/ui/CodeBox.tsx": "8547e16005d63df6f14a73029614e8421554dfabf6a6fc2e1f3d19ccd96591fe",
+  "src/lib/get-landing-packages.ts": "c15c8a4f4340ed5f12f7799b77dd72b19149c050eab4adfabdfad0a74dbd80d7",
+  "src/lib/landing-composition.ts": "5ee5cfd16cf8e2832e63ab237fc6511025004b3dce175ad50e09f18cccb5f4dc",
+  "src/lib/landing-item.ts": "86c5df2b6f8a57dc524ff8f7f5ebd69a0fdddabe7dcc3da194710b93d91e875e",
+  "src/styles/globals.css": "b22d8b426d5e92a5b011d240791578bed2bb921763d9832478e495ff24c581e3"
+}

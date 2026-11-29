@@ -1,0 +1,53 @@
+{
+  "agentpm": {
+    "base_revision": "eb6c6b5dd37ce65bbfc43d2f0b8ae8a4199b8736",
+    "files": {
+      "specs/2026-10-09-category-hardening/blog-brief.md": "27c696be4267fbe9b4c14d9fb94274733f6371d64c873312b8bf585967f9adb8",
+      "specs/2026-10-09-category-hardening/m12a-d08-homepage-decision.md": "d240c1c657f78d44c8c592d66511ab8d8786fb2d4ecb0d8399856b7e62c73d40",
+      "specs/2026-10-09-category-hardening/m12a-verification.md": "01d8e9edb9ae1130c10ad20d8b10853850877d54935e1eeda54e3dd33a6affcf",
+      "specs/2026-10-09-category-hardening/review-checklist.md": "6afc9788a499e28c9fb8d50dfce97026a202cce859866be679fd77d888435136",
+      "specs/2026-10-09-category-hardening/spec.md": "9b1b5158d0b35d349b7bc5a93258f5c9b3900abf89d2487352b1d88b4e622dea",
+      "specs/2026-10-09-category-hardening/tasks.md": "aa0548333d045e55b98b8df52023eb5a32c9ef31fc7c28561169221b25f6214c",
+      "specs/2026-10-09-category-hardening/test-plan.md": "bdcede51f06d166baf257992657bd1c9874997d6bd31394c884ab98e594f31b1"
+    }
+  },
+  "agentpm-api": {
+    "base_revision": "1332cc62e7a7ae083c1cff6cdcdbb5ee8a88da41",
+    "files": {
+      ".github/workflows/release-contract.yml": "c3d58ee04f347ac10404eddf80b5eeaef2d9ced5f4922593e918fc6a2311a416",
+      "app/stats/application/landing.py": "6b6182c60f1d4f5f3da149e19b816b6cc55ca56cdcc4aac0ab49bc27e26d12dd",
+      "app/stats/stats_routes.py": "160e271e263ec71d4dfb27f4bfb9c26ae47026dd6bedf813ab78e6a4b8c46a25",
+      "docs/v0.1/cli/new.mdx": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+      "docs/v0.1/getting-started/introduction.mdx": "ea6af756a79d956f66f52352be43e3f7bbd91ea9ea748c0e19b90ffc518113ff",
+      "tests/fixtures/landing-manifests.json": "c7d7108bd7656b33c7a9e0bf5d1f90739d3eb46ff1e7e09b36c3054dff0585e5",
+      "tests/fixtures/landing-packages.json": "b673b1d222b687a2404873dda2812e12968ec69d5dc20f58b26dde3b0a922716",
+      "tests/test_landing_packages.py": "4b9ea10ee0771141ffe27189e7a9791eebbba530ab362ad8c583e9d235692045"
+    }
+  },
+  "agentpm-web": {
+    "base_revision": "19072a5760634a0f85ac1f81eaf188c8bb1c7e6b",
+    "files": {
+      "src/app/explore/ExploreFiltersRail.test.tsx": "1c2e60efac2bc4a2f560ff00a4af0b5aac00c2e85cd284bd1ac5b64f769ef2c3",
+      "src/app/page.test.tsx": "33b00453ead24dd4e88f635f0c5c0af8355233b06e5c515fdcd8ec05da414400",
+      "src/app/page.tsx": "0547e26ad7d1a8061a4c1da6100ccf948da069f03805b392ed7dab27f9d6c1d6",
+      "src/components/landing/AgentHarnessSection.test.tsx": "3ee8771e70910e467e447e2e0f72aacbafce5a4887f4033358b86df96a9cc759",
+      "src/components/landing/AgentHarnessSection.tsx": "37ab73ba6f82e4a8a50654ab6f74404cf756b00fed02fe3e1a22f34af4783c16",
+      "src/components/landing/AgentThesis.tsx": "ae5ae4187c4d873e8c7e6386fb5dc74570fac64041b033d301318b45904b8d65",
+      "src/components/landing/CompositionReveal.test.tsx": "f5400f4a17b84135f15a0ae24cb7ed71b7cb0609ac20e33115b88e25bf02e521",
+      "src/components/landing/CompositionReveal.tsx": "9d8ff5f43ac5d2a6878bdb93e4e73f0912ce1471c92ad79857fb2c757d64d5bf",
+      "src/components/landing/Hero.tsx": "2c4c37c23c9603491dc1a4868ac29c34d9ff6f692f14ec8839654e6190a195aa",
+      "src/components/landing/HomeDiscovery.tsx": "a28a510189d014ce4c1986c0ea900895170c75d2c8fe65d94a35c671c2be3c1a",
+      "src/components/landing/ManagementRoles.tsx": "6196defff3a944985ae9262c6ed26b17e6ce93e7422eec325b7396162e66b8a7",
+      "src/components/landing/StarterPaths.tsx": "1b116fb4413d931cfceebaa35a9ad839d4e39df7c579ece56c09d675318e01d9",
+      "src/components/ui/CodeBox.tsx": "8547e16005d63df6f14a73029614e8421554dfabf6a6fc2e1f3d19ccd96591fe",
+      "src/lib/get-landing-packages.test.ts": "4ba631a87aecb4f3994a07a82fc7f29b743e78e766c096f111bb679a56592f4d",
+      "src/lib/get-landing-packages.ts": "c15c8a4f4340ed5f12f7799b77dd72b19149c050eab4adfabdfad0a74dbd80d7",
+      "src/lib/landing-composition.test.ts": "6caa8733a34e8c568a7f4bf52ea3e53cfc7dd7f927d9ab3ca00043da2e824f92",
+      "src/lib/landing-composition.ts": "5ee5cfd16cf8e2832e63ab237fc6511025004b3dce175ad50e09f18cccb5f4dc",
+      "src/lib/landing-item.ts": "86c5df2b6f8a57dc524ff8f7f5ebd69a0fdddabe7dcc3da194710b93d91e875e",
+      "src/styles/globals.css": "b22d8b426d5e92a5b011d240791578bed2bb921763d9832478e495ff24c581e3",
+      "src/test-fixtures/m12a-landing.json": "b673b1d222b687a2404873dda2812e12968ec69d5dc20f58b26dde3b0a922716",
+      "src/components/Footer.tsx": "89e1e96b61c882d5869120c48ded27371201fe86573811ec67dc3f3fee0a0caf"
+    }
+  }
+}

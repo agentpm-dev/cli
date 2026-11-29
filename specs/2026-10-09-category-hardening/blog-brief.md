@@ -180,3 +180,17 @@ proxy freshness and historical public-image retention are real limits, not hidde
 implementation trivia. Keep this as planning input: M11B independent Claude review passed with no new findings (user-confirmed
 2026-11-29); all hosted CI also passed (user-confirmed 2026-11-29). This is not a released feature or an authorized
 public announcement.
+
+## M12A: showing the complete authored system first
+
+Future content could contrast scattered project instructions/capabilities with
+one versioned Agent Package, using the same real package in the hero Card and
+readable declaration excerpt. Composition should explain the authored system,
+not claim local execution readiness. Editorial selection and cross-kind discovery
+are distinct: genuine low activity receives a recent-release fallback rather than
+a fabricated balanced ecosystem. A short once-only reveal can explain composition
+while reduced-motion/no-script visitors receive the same complete diagram. This
+is builder handoff material; Zack confirmed visual acceptance on 2026-11-29.
+Zack also confirmed independent Claude review passed with no findings on 2026-11-29.
+CI and production release remain pending. No public
+announcement is authorized here.
