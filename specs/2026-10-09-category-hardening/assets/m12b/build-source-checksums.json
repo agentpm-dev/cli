@@ -1,0 +1,12 @@
+{
+  "web_revision": "6ea52739ccc8def4edd6302506baffbe528f124f",
+  "isolated_build_sources": {
+    "src/app/landing-acceptance.test.tsx": "34211339514f2427c336e04b407668cf668f1e93e74b8beeac504d7739dd94f7",
+    "src/app/packages/[packageId]/[version]/card.png/route.test.ts": "2118eec77796a5d5e906ef908acae4e39a413d24c08838a7c7e07f04dacaeeae",
+    "src/app/packages/[packageId]/[version]/card.png/route.ts": "77e151453e028b15a609e344d96ede5f76213607bb284d14cb66dd3ed3c952c9",
+    "src/components/GlobalSearchClient.tsx": "557eb1334fcb6f736f92e5cfa6a55642e0c102cba1f4dc7a3a4cb3dd8bb5a95b",
+    "src/components/HeaderFrame.tsx": "996d4767464b28fbae071749326633461c8f7a8d5396ca1aa3cc9d36a0b02d53",
+    "src/components/landing/StarterPaths.tsx": "d1ddaa14a150d9d135036ee8a84d36d7cdf9c156831b440811ec8b458be6d5a7",
+    "src/components/packages/PackageCardFace.tsx": "02c13d30a5a7e179eb217109c6f5cd3b6c368d1158338390b08b1abd91a277b0"
+  }
+}

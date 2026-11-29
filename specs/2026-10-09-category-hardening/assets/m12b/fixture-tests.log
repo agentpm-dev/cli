@@ -1,0 +1,14 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/landing-acceptance.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 254ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:54:08
+   Duration  1.16s (transform 175ms, setup 45ms, collect 373ms, tests 254ms, environment 297ms, prepare 32ms)
+

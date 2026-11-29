@@ -195,3 +195,12 @@ Zack also confirmed independent Claude review passed with no findings on 2026-11
 Zack confirmed all hosted CI passed on 2026-11-29, completing M12A. Production
 release remains pending; M12B acceptance is separate. No public
 announcement is authorized here.
+
+## M12B: finishing an already approved homepage
+
+No separate announcement is proposed for this polish pass. [Verification](m12b-verification.md)
+records readable captions, visible keyboard focus and real versus simulated
+account-state acceptance. These can support a future accessibility/process
+example, but do not establish full WCAG certification. Zack confirmed M12B
+independent Claude review passed with no findings on 2026-11-29. CI and production
+release remain pending.

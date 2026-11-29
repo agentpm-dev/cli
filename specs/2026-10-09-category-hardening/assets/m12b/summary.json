@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "recorded_at": "2026-11-29T22:59:47.122923+00:00",
+  "milestone": "12B",
+  "web_tests": 870,
+  "web_test_files": 115,
+  "native_checks": {
+    "test": 0,
+    "typecheck": 0,
+    "lint": 0,
+    "build": 0,
+    "existing_lint_warnings": 5
+  },
+  "browser_states": 20,
+  "sampled_text_nodes": 4316,
+  "focus_steps": 1025,
+  "contrast_failures": 0,
+  "focus_failures": 0,
+  "missing_visible_controls": 0,
+  "operator_keyboard_confirmed": true,
+  "operator_real_signed_in_confirmed": true,
+  "operator_confirmation": "User-confirmed 2026-11-29; real profile/search/featured/starter actions and Tab reachability",
+  "automated_session_scope": "Real Header/HeaderFrame/Landing/Footer with stubbed server-session boundary; no actual login",
+  "browser_scope": "Hydrated anonymous local app plus static component/session fixtures; static focus explicitly scrolled into view",
+  "claude_review_passed": true,
+  "hosted_ci_complete": false,
+  "pending": [
+    "Hosted CI for M12B changes",
+    "M13A populated landing-to-group discovery journeys (explicit transfer)",
+    "Release Band 4 production/external checks"
+  ],
+  "scope": "Homepage accessibility/account-state completion; no ranking/schema/API changes or production writes",
+  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; M12B scope"
+}

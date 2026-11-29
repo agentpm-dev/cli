@@ -1,0 +1,26 @@
+{
+  "agentpm": {
+    "base_revision": "dfce40c5a319d17cb0e9afae570362eaa0ce4e56",
+    "files": {
+      "specs/2026-10-09-category-hardening/blog-brief.md": "3506242825763219d79d7db679d10a251cd3907bf3aa51f927b36d3dd8852ffe",
+      "specs/2026-10-09-category-hardening/m12b-verification.md": "18477444f9d7f351dcbe2c97d6ae79f0d09988413e1a15affebbb972bc09cf39",
+      "specs/2026-10-09-category-hardening/review-checklist.md": "c54cb74afdaa8f4dbe8988cf017f05454c18d13c374281e27bf1fa70e8b21977",
+      "specs/2026-10-09-category-hardening/spec.md": "7615a1f12a27e801109dbdb4f8b85c144021cd7a40505943362c8f494ac87910",
+      "specs/2026-10-09-category-hardening/tasks.md": "dc3a2e6bc06aa0b8bfb2e0a3058fc2d7cfcab6e44031fc14b1ba37abc2d0da8c",
+      "specs/2026-10-09-category-hardening/test-plan.md": "6bfc36ce511181d11f48cc6747937ad3f9547216eb8db5395fc4f1b080285304"
+    }
+  },
+  "agentpm-web": {
+    "base_revision": "6ea52739ccc8def4edd6302506baffbe528f124f",
+    "files": {
+      "src/app/landing-acceptance.test.tsx": "34211339514f2427c336e04b407668cf668f1e93e74b8beeac504d7739dd94f7",
+      "src/app/packages/[packageId]/[version]/card.png/route.test.ts": "2118eec77796a5d5e906ef908acae4e39a413d24c08838a7c7e07f04dacaeeae",
+      "src/app/packages/[packageId]/[version]/card.png/route.ts": "77e151453e028b15a609e344d96ede5f76213607bb284d14cb66dd3ed3c952c9",
+      "src/components/GlobalSearchClient.tsx": "557eb1334fcb6f736f92e5cfa6a55642e0c102cba1f4dc7a3a4cb3dd8bb5a95b",
+      "src/components/HeaderFrame.tsx": "996d4767464b28fbae071749326633461c8f7a8d5396ca1aa3cc9d36a0b02d53",
+      "src/components/landing/StarterPaths.tsx": "d1ddaa14a150d9d135036ee8a84d36d7cdf9c156831b440811ec8b458be6d5a7",
+      "src/components/packages/PackageCardFace.tsx": "02c13d30a5a7e179eb217109c6f5cd3b6c368d1158338390b08b1abd91a277b0"
+    }
+  },
+  "audit_helper_sha256": "938649249fe1678951f6fa6962cc6ecb71e5f9d9c943cbbd1b0a58cb48659ec8"
+}
