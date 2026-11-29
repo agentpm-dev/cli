@@ -23,12 +23,12 @@
   "automated_session_scope": "Real Header/HeaderFrame/Landing/Footer with stubbed server-session boundary; no actual login",
   "browser_scope": "Hydrated anonymous local app plus static component/session fixtures; static focus explicitly scrolled into view",
   "claude_review_passed": true,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "pending": [
-    "Hosted CI for M12B changes",
     "M13A populated landing-to-group discovery journeys (explicit transfer)",
     "Release Band 4 production/external checks"
   ],
   "scope": "Homepage accessibility/account-state completion; no ranking/schema/API changes or production writes",
-  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; M12B scope"
+  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; M12B scope",
+  "hosted_ci_confirmation": "All CI passed, user-confirmed 2026-11-29; M12B complete"
 }

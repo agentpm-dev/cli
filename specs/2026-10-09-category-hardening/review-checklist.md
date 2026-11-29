@@ -1,6 +1,6 @@
 # Review Checklist
 
-**M12B builder handoff (2026-11-29):** Review [verification](m12b-verification.md) and `assets/m12b/after/report.json`. The approved homepage hierarchy/ranking/compact Components link remain. Challenge contrast on the shared Card caption and starter labels, inset search/link indicators, full-label keyboard scrolling at 320px, complete native Tab coverage and sticky-header clearance. Keep the actual anonymous browser, static SSR fixtures (explicitly scrolled for style inspection), simulated server sessions and owner-confirmed real signed-in check distinct. Inspect screenshot geometry/background sampling limitations. Card renderer v2 must replace old ETags while retaining anonymous eligibility before conditional handling. M13A owns populated group journeys. All local native checks pass. Zack confirmed independent M12B Claude review passed with no findings on 2026-11-29; hosted CI remains pending.
+**M12B builder handoff (2026-11-29):** Review [verification](m12b-verification.md) and `assets/m12b/after/report.json`. The approved homepage hierarchy/ranking/compact Components link remain. Challenge contrast on the shared Card caption and starter labels, inset search/link indicators, full-label keyboard scrolling at 320px, complete native Tab coverage and sticky-header clearance. Keep the actual anonymous browser, static SSR fixtures (explicitly scrolled for style inspection), simulated server sessions and owner-confirmed real signed-in check distinct. Inspect screenshot geometry/background sampling limitations. Card renderer v2 must replace old ETags while retaining anonymous eligibility before conditional handling. M13A owns populated group journeys. All local native checks pass. Zack confirmed independent M12B Claude review passed with no findings and all hosted CI passed on 2026-11-29. M12B is complete.
 
 **M12A builder handoff (2026-11-29):** Review [D08](m12a-d08-homepage-decision.md), [verification](m12a-verification.md), the approved landing HTML/comments/handoff and actual before/after captures. Challenge one exact curated release across hero/thesis/preflight; full shared Card, absent-feature fallback, bounded authored families, finite/reduced-motion/no-script rendering, and unchanged global shell. The new anonymous homepage feed must rank globally without kind quotas, use genuine global recency below its documented floor, and exclude live private/unpublished/yanked data. Numeric `trending_score` is install-only and is not described as composite. Check independent score/star/total/UUID ordering guards, real serialized fixture parity, API-before-web rollout, and user-directed JSON/alignment refinements. Zack confirmed homepage visual acceptance on 2026-11-29. M12B remains open; its checklist credits completed M12A work and names partial checks. Independent M12A Claude review passed with no findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29). M12A is complete. M12B’s subsequent accessibility/account-state evidence is recorded separately above.
 
@@ -36,7 +36,7 @@ For each milestone/release band, Claude should return:
 
 1. **Verdict:** approve / approve with nonblocking follow-ups / changes required / blocked by prerequisite.
 2. **Blocking findings first**, each with severity, impacted `S2-AC-xx`, milestone, reproducible file/line/path and failing test or manual reproduction. Explicitly separate spec violation from optional recommendation.
-3. **Implementation discretion review:** which D01–D21 decision records were due, whether preferences were considered, and why the chosen alternatives are better or worse.
+3. **Implementation discretion review:** which D01–D23 decision records were due, whether preferences were considered, and why the chosen alternatives are better or worse.
 4. **Regression/Stage 1 impacts:** all affected interfaces, migrations, feature-flag/cutover and rollout safety.
 5. **Evidence:** executed tests/CI status; fixtures/sample payloads; screenshots/URLs; provenance claims and unavailable checks.
 6. **Final status:** accepted contracts, residual risk, follow-up tasks and whether any issue needs Zack's decision.
@@ -49,7 +49,7 @@ Do not mark a checklist item passed solely because Codex asserted it. Cite code/
 
 ### Reviewer navigation: six numbered release bands, 40 scoped milestones
 
-The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1** and **M15A.1** (40 independently reviewable units), grouped into release bands 1–6. For each milestone review its **scope note**, its **implementation checklist** (the work), its **binding requirements** (the authoritative constraints from `spec.md` that the work must satisfy — reference, not a second task list), its evidence against the shared per-milestone evidence requirements, and its dependencies. Do not treat the broad M1–M17 groupings as single PRs.
+The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**, **M12C**, **M14C** and **M15A.1** (43 independently reviewable units), grouped into release bands 1–6. For each milestone review its **scope note**, its **implementation checklist** (the work), its **binding requirements** (the authoritative constraints from `spec.md` that the work must satisfy — reference, not a second task list), its evidence against the shared per-milestone evidence requirements, and its dependencies. Do not treat the broad M1–M17 groupings as single PRs.
 
 | Band | Milestone focus | Claude must challenge |
 |---|---|---|
@@ -181,7 +181,7 @@ M7A review entrypoint: [source inventory](m7a-health-evidence-inventory.md) and 
 - [ ] Template: scaffold use case, files/variables/stack/dependencies/entrypoints/execution surfaces, bootstrap/next steps preserved; not mislabeled Agent Package.
 - [ ] All kind pages can expose APDS and truthful relevant Health; shared shell and kind-specific views coexist rather than flattening into one generic marketing layout.
 
-### 9. Homepage, Explore, namespaces and visual identity (M11A–M14B)
+### 9. Homepage, Explore, namespaces and visual identity (M11A–M14C)
 
 - [ ] Homepage hierarchy addresses developer problem → complete Agent Package → AgentPM Manager/Registry/Harness role → Components/Templates → get started, with product as hero rather than standards body. Restructures repetitive Feature Inventory content.
 - [ ] One **real, curated Agent Package** near hero explains purpose, composition, version, install/Harness where supported; selection is **data-driven**, not a package ID written into JSX. Missing/invalid featured content has healthy fallback.
@@ -281,13 +281,13 @@ M7A review entrypoint: [source inventory](m7a-health-evidence-inventory.md) and 
 - [ ] Health architecture avoids duplicating Stage 1 release integrity computation and avoids requiring Tool metadata on unrelated kinds.
 - [ ] Site design extends established visual system, not a detached rebrand; mobile diagrams and source availability make sense.
 - [ ] No claim “one command and runnable” for valid no-Loop Agent or a starter without configured provider. Documentation teaches distinctions plainly.
-- [ ] Every **D01–D21** preferred approach considered; if diverged, Codex's rationale and tradeoffs are specific and reviewer-approved. Preferences do not become unreviewed product-scope changes.
+- [ ] Every **D01–D23** preferred approach considered; if diverged, Codex's rationale and tradeoffs are specific and reviewer-approved. Preferences do not become unreviewed product-scope changes.
 
 ---
 
 ## Notes for reviewer
 
-### 16. D01–D21 design-decision review register
+### 16. D01–D23 design-decision review register
 
 Claude should explicitly mark each decision as *documented / evidence adequate / needs changes*. These are design outcomes, not questions to send back to Zack reflexively.
 
@@ -314,6 +314,8 @@ Claude should explicitly mark each decision as *documented / evidence adequate /
 | **D19** | Explicit/inferred provenance and certainty distinct across contracts | API/lock/UI/Runner statuses coherent and backward-compatible? |
 | **D20** | Existing Harness capability/preflight/machine surfaces | No new unnecessary protocol and SDK/TUI/headless parity proven? |
 | **D21** | Explicit adopt/adapt/reject pass over open mockup elements/styling, signed off before the shell is built; per-kind color, generated package identity, copy and displayed values excluded as already settled | Does a signed list exist and predate implementation? Is each call reasoned? Does what shipped match the list rather than the images? Were clearly-better mockup treatments surfaced as conscious choices instead of quietly dropped? |
+| **D22** | Intent-specific global navigation/scroll ownership | Does Back/Forward restore reading position without an old hash or mount effect overriding it? Do direct tab clicks align content, and do first-paint/native Safari gesture traces prove the reported flash is fixed? |
+| **D23** | Applicable WCAG 2.2 A/AA route/state coverage | Are actual backgrounds/states and shared fixes checked? Are manual keyboard/screen-reader, zoom and real-session coverage explicit, with third-party limitations and no inflated certification claim? |
 
 ### 17. Additional reviewer questions
 
@@ -383,7 +385,7 @@ Approve | Approve with follow-ups | Changes required | Blocked
 ## Blocking findings (ordered by severity)
 1. [severity] [AC ID / M ID] path:line — evidence, expected behavior, reproduction, required fix
 
-## D01–D21 decision records
+## D01–D23 decision records
 - Complete/accepted:
 - Incomplete or unjustified:
 
@@ -403,7 +405,7 @@ Approve | Approve with follow-ups | Changes required | Blocked
 - Remaining risks / owner:
 ```
 
-**Final stage sign-off:** Claim “Stage 2 done” only if `S2-AC-01` through `S2-AC-22` are evidenced (including the APDS human-readability gate), `D01`–`D21` have reviewed decisions, every release band's critical path is verified, and the final documentation milestone occurred after Stage 1 completed. Passing unit tests but shipping unreadable normative documentation or misleading category/Health claims is **not** successful Stage 2 completion.
+**Final stage sign-off:** Claim “Stage 2 done” only if `S2-AC-01` through `S2-AC-24` are evidenced (including the APDS human-readability gate), `D01`–`D23` have reviewed decisions, every release band's critical path is verified, and the final documentation milestone occurred after Stage 1 completed. Passing unit tests but shipping unreadable normative documentation or misleading category/Health claims is **not** successful Stage 2 completion.
 
 
 ### M11A review focus — single owner-controlled placement

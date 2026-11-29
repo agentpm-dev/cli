@@ -12,7 +12,7 @@
 
 - **Read `spec.md` first.** It is fully self-contained; do not assume access to its planning chat. Especially read the detailed APDS chapter blueprint and cases A–P before changing schema or validation. The blueprint guides the *authoring* of `semantics.md`; AgentPM implementation notes in that blueprint must not be copied into the normative standard.
 - **APDS is human-first.** The versioned `README.md` must be a short, navigable introduction and `semantics.md` must be precise without becoming dense or repetitive. Short rules, examples when useful, links to schema/fixtures, and a dedicated newcomer editorial review are **required** alongside technical conformance. Do not sacrifice accuracy for brevity or reproduce the entire Stage 2 implementation spec in the published standard.
-- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D21 decisions; escalate only product-semantic or high-impact compatibility conflicts.
+- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D23 decisions; escalate only product-semantic or high-impact compatibility conflicts.
 - Each `Milestone X[A/B/C]` should normally fit a focused PR or review unit. Split again if necessary rather than merging unrelated backend/UI migrations into a giant change. A **Release Band** is a coherent integration/deployment boundary; parallel development within a band is fine with explicit dependencies.
 - **Stage 1 owns** search correctness/facets/ranking/stars/trending, namespace pins/scoped search, shared detail shell, technical SEO, CLI scaffold/lint/output hardening, analytics, Python portability, lockfile v4, multi-artifact publishing, digest/signature/attestation and CI. Review actual landed/in-flight Stage 1 work before any overlapping change; do not implement a competing version.
 - **Ship M1A.1 first, and early.** The old-client tolerance release has no dependencies and no gate: it is one permissive schema field so every already-released CLI can accept and round-trip `standard` before anything emits it. Without it, publishing a package with `standard` makes `agentpm lint` hard-fail (exit 1) on every CLI in the wild, and `agentpm new` fail during scaffolding. Ship it during Stage 1, in parallel.
@@ -44,7 +44,7 @@ Each milestone then closes with its own **Exit gate**, which is the review bound
 | **1 — APDS definition and enforcement** | Old-client tolerance release; versioned contract; Rust/Python conformance; Agent-first authoring; Registry new-release gate | M1A–M4B |
 | **2 — Reproducible install and Runner support** | APDS-aware lock/install/frozen behavior; honest Harness + SDK preflight | M5A–M6B |
 | **3 — Inspectable packages and objective Health** | Health evidence; immutable spec links; **global layout/shell system**; visual composition/Loop pages; specialized detail pages | M7A–M10B |
-| **4 — Product/category website and discovery** | Data-driven featured content/cards; homepage; Explore; namespace; category/pricing/SEO copy | M11A–M14B |
+| **4 — Product/category website and discovery** | Data-driven featured content/cards; homepage; Explore; namespace; category/pricing/SEO copy | M11A–M14C (including M12C) |
 | **5 — CLI/first-use adoption** | Category-first help; republished example/Template versions; beginner example; try/build/template journeys; future Developer handoff | M15A–M16B |
 | **6 — Final docs and overall review** | Full docs/READMEs, command verification and independent approval **after Stage 1** | M17A–M17C |
 
@@ -927,7 +927,7 @@ This gives users exact APDS metadata through resolve/install/lock v4, reproducib
 > - **Detail-route geometry is kind-dependent, not a fixed asymmetric two-column grid** (superseded 2026-11-25). The earlier rule — identity left / get-started panel right, then Composition left / Execution right — is replaced on both halves. Header: a wide **unboxed** package header, identity and metadata left, a quiet **At a Glance** right, **full-width Get Started below**; the two tall side-by-side cards were rejected as uneven and box-heavy. At a Glance carries only facts real for the selected version — **never force exactly three**, invent zeros, or render blank placeholders; one or two meaningful facts is a valid result. Body: geometry follows content density per kind — Agent Composition stacks **above** Execution Architecture on desktop as well as mobile, while a Tool's Interface and Runtime sit side by side and deeply nested JSON Schemas may need full width. The shared primitives must permit both.
 > - Progressive adoption is expected — routes can migrate one at a time. What is not acceptable is a second header/footer/canvas implementation living alongside the first.
 > - **Dependencies:** M8B card primitives; Stage 1 M6 shared detail shell and Stage 1 M7 SEO/SSR structure (the shell must not break server-rendered metadata or canonical behavior).
-> - **Consumed by:** M8A, M9A, M9B, M10A, M10B, M12A, M12B, M13A, M13B, M14A, M14B. Those milestones adopt this shell; they do not fork it.
+> - **Consumed by:** M8A, M9A, M9B, M10A, M10B, M12A, M12B, M12C, M13A, M13B, M14A, M14B, M14C. Those milestones adopt this shell; they do not fork it.
 > - **Decisions:** **D21** (primary — the adoption review gates this milestone), D08, D09, D12, D17. **Acceptance:** S2-AC-11, S2-AC-13, S2-AC-13a, S2-AC-14, S2-AC-17.
 
 **Review corrections — 2026-11-26:** APDS anchors use responsive pre-hydration header-height defaults (117px below lg, 67px from lg) and measured heights afterward; native/hydrated hard-load and in-page rule-link placement are checked at 1440/1024/1023/768/390/320. Header search permits empty-category browsing again, removes the redundant cursor deletion and explicitly reports default-sort/type-filter telemetry for nonempty queries. Local suite: 448 tests; see [verification](m8b1-verification.md#review-corrections-2026-11-26). M9 combined offsets remain deferred.
@@ -1322,7 +1322,7 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Dependencies:** M12A hero; M11A featured; M15B starter later—use safe interim fallback. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
 > - **Decisions:** D08. **Acceptance:** S2-AC-13, S2-AC-19.
 
-**Builder status — 2026-11-29:** [M12B verification](m12b-verification.md) records the scoped contrast/focus fixes, complete native Tab coverage, simulated account-state integration and Zack’s real signed-in confirmation. All 870 web tests, typecheck, lint and an isolated production build pass; the 20-state local browser matrix has no contrast/focus/coverage findings. Zack confirmed independent M12B Claude review passed with no findings on 2026-11-29. Hosted CI for M12B remains pending. M13A owns the transferred populated group-discovery journeys.
+**Builder status — 2026-11-29:** [M12B verification](m12b-verification.md) records the scoped contrast/focus fixes, complete native Tab coverage, simulated account-state integration and Zack’s real signed-in confirmation. All 870 web tests, typecheck, lint and an isolated production build pass; the 20-state local browser matrix has no contrast/focus/coverage findings. Zack confirmed independent M12B Claude review passed with no findings on 2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29. **M12B is complete.** M13A owns the transferred populated group-discovery journeys.
 
 **Implementation checklist**
 
@@ -1342,7 +1342,7 @@ This gives each published Agent Package an intelligible composition and executio
 - [x] Test anonymous, authenticated and absent-featured-data rendering. **Verified in M12B:** four real-component integration cases with a stubbed server-session boundary cover anonymous, signed-in, missing profile details and missing featured selection. Chrome checks the actual anonymous page and corresponding static fixtures. Zack confirmed the real signed-in profile link, search, featured Card and starter commands all work on 2026-11-29; this operator report is distinct from simulated-session tests.
 - [x] Verify the delivered destination/query-state wiring and transfer populated discovery acceptance to M13A. **Owner-directed transfer, 2026-11-29:** existing checks cover selected-release/setup/source links, CLI/docs routes and the actual Components-link-to-filter-rail selection. M13A must wire and test landing browse links against its Agent Packages, Components and Templates group blocks, defaulting to scoped Trending (or a truthful low-activity fallback). This does not claim populated no-query journeys already work.
 - [x] Verify homepage copy against actual standard version and available Runner support. **Verified in M12A:** APDS 1.0.0 reference, qualified portability, Tool `run` versus Agent Harness semantics and supported-standard preflight gating; no invented Developer Agent or named framework support.
-- [x] Capture desktop/tablet/mobile screenshots; Claude review layout and category meaning. M12A captures/visual approval remain; M12B adds representative before/after and focused-control captures plus a passing 20-state browser report under `assets/m12b`. Owner keyboard and real signed-in checks passed. Zack confirmed independent Claude review passed with no findings on 2026-11-29. Hosted CI remains a separate open gate.
+- [x] Capture desktop/tablet/mobile screenshots; Claude review layout and category meaning. M12A captures/visual approval remain; M12B adds representative before/after and focused-control captures plus a passing 20-state browser report under `assets/m12b`. Owner keyboard and real signed-in checks passed. Zack confirmed independent Claude review passed with no findings on 2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29; M12B is complete.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1355,12 +1355,40 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
+## Milestone 12C: Make Global Navigation and Scroll Restoration Predictable
+> **Scope note:** Fix inconsistent arrival positions and application-caused post-arrival jumps across the website, especially mobile Back/Forward gestures. This is a global behavior milestone, not a package-page patch or visual redesign.
+> **Implementation notes:**
+> - **Owner addition, 2026-11-29:** see the [navigation/accessibility plan](website-navigation-accessibility-plan.md). Reproduce and measure the reported pre-existing problem before selecting a solution. No root cause is assumed from source inspection alone.
+> - **Dependencies:** M8B.1 shared shell and existing M9/M10 package anchors; execute after M12B and before M13A. Later route milestones adopt this contract and extend its regression matrix. Preserve Stage 1 search/filter/history/cursor behavior and public/private boundaries.
+> - **Decisions:** D22. **Acceptance:** S2-AC-23.
+
+**Implementation checklist**
+
+- [ ] Inventory scroll owners: Next/native history restoration, AppLink/router push/replace, hash and package-anchor effects, tab/version/query changes, focus scrolling, sticky measurements, browser scroll anchoring and delayed content/layout.
+- [ ] Reproduce the global problem with recorded routes, device/browser, navigation intent, timing and repeat rate. Include mobile swipe-back; distinguish client navigation, full document history and persisted browser-cache returns.
+- [ ] Record D22's navigation policy: new pages start at top; fragment links reveal their targets below sticky surfaces; Back/Forward restores each entry's reading position and relevant UI state, even when the historic URL contains a fragment.
+- [ ] **Owner clarification, 2026-11-29: activating a package-detail tab aligns the start of that tab's content below the global header and applicable sticky identity/tab bars.** Apply to all eight kinds and their available tabs, including reactivating the current tab. A new tab click does not inherit another tab's offset or revive an old offset; Back/Forward between tabs still restores the saved reading position. Preserve explicit fragment/deep-link intent and keyboard focus semantics.
+- [ ] Define and test separate policies for query/filter/pagination and version changes, reload and tab refocus. Do not reset all URL changes indiscriminately or create history entries just to move scroll.
+- [ ] Prefer correcting competing effects and unstable layout within existing Next/native behavior. If custom restoration is necessary, document ownership, entry identity, bounds/cleanup and why it will not override native persisted restores or the user's subsequent scrolling.
+- [ ] Prevent application-controlled wrong-position first paints followed by corrective scroll. Reserve delayed layout where needed and coordinate target availability/restoration without arbitrary timeouts, repeated retries, hidden/blank pages or disabling browser cache.
+- [ ] Preserve anchor disclosure opening, selected-version identity, sticky offsets, accessibility focus, forms and nested code/row scroll containers; do not turn history restoration into forced focus or scrolling inside the wrong container.
+- [ ] Implement navigation/scroll traces and regression journeys on representative landing/catalog/namespace/detail/docs/APDS/account routes. Include revisiting the same URL as distinct entries, long/short pages, cold/warm cache, slow data/fonts/images, missing targets and user scrolling during load.
+- [ ] Verify Chromium, Firefox and WebKit plus real iOS Safari swipe-back/forward, at narrow/tablet/desktop widths. Retain filmstrip/video and coordinate/layout traces from arrival through settling, not just final positions. Record unsupported/unexecuted device cases explicitly.
+- [ ] Update feature-local navigation guidance where behavior changes; carry route-specific adoption/regression tasks into M13/M14 and the Release Band 4 smoke check.
+- [ ] Have Zack verify the original mobile symptom and Claude independently review restoration ownership, race conditions, first-paint evidence and regressions.
+
+**Binding requirements:** `spec.md` global navigation requirement and [the policy table](website-navigation-accessibility-plan.md#m12c-predictable-scroll-and-history). No schema/API/SDK changes, new routing infrastructure or unconditional post-paint scroll reset.
+
+**Verification:** Standard per-milestone evidence plus T-WEB-13/14; native gesture acceptance requires a real device, not mobile viewport emulation.
+
+**Exit gate:** Intent-specific scroll/history behavior and the no-application-jump evidence pass, known browser-owned limitations are explicit, and independent review has passed.
+
 ## Milestone 13A: Reorganize Explore and Enrich Every Kind of Search Card
 > **Scope note:** Make Explore a category-aware discovery experience while leaving Stage 1 search correctness and deterministic ranking intact. Outside this milestone: new relevance algorithm, recursive popularity scoring or AI search.
 > **Implementation notes:**
 > - No-query `/explore` is curated discovery. A text query remains Stage 1 result ranking. Grouping kinds in UI must not alter persisted machine kind or break URLs/cursors.
 > - **Before enabling no-query filtered browse:** Stage 1 M2's faceted filters run JSONB predicates (`jsonb_each`, `jsonb_array_elements_text`, `jsonb_array_length`) inside the `base` CTE with no expression indexes, and today they rely on the required text query narrowing the candidate set first. Removing that requirement makes them scan the full search index. Add expression indexes or denormalized filter columns before turning on no-query browse for these facets — see `TODO(M13A)` in `agentpm-api/app/tools/application/search.py` (`_PACKAGE_FILTER_SQL`).
-> - **Dependencies:** Stage 1 M1–M4 discovery; M11A featured; M8B cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
+> - **Dependencies:** Stage 1 M1–M4 discovery; M11A featured; M8B cards; M12C navigation/history contract. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
 > - **Decisions:** D11. **Acceptance:** S2-AC-14, S2-AC-15.
 
 **Implementation checklist**
@@ -1509,11 +1537,39 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
+## Milestone 14C: Audit and Fix Site-wide Contrast and Accessibility
+> **Scope note:** Extend M12B's scoped homepage checks to the whole website and remediate actual accessibility defects in shared primitives and route-specific interactions. Preserve the approved design and product behavior; this is not a new visual system or a blanket certification claim.
+> **Implementation notes:**
+> - **Owner addition, 2026-11-29:** see the [navigation/accessibility plan](website-navigation-accessibility-plan.md). Run after the M13/M14 page work settles and before Release Band 4.
+> - **Dependencies:** M8B.1 shared shell, M12B measurement lessons, M12C navigation policy and M13A/B–M14A/B route changes. Later web changes inherit the resulting regressions.
+> - **Decisions:** D23. **Acceptance:** S2-AC-24, S2-AC-13a.
+
+**Implementation checklist**
+
+- [ ] Inventory route families, shared controls and states: landing, Explore/namespaces, all eight kinds and tabs, APDS/category/docs/blog/legal/pricing, sign-in/account/management and loading/empty/error/unavailable states. Record third-party ownership and unavailable environments explicitly.
+- [ ] Establish applicable WCAG 2.2 A/AA criteria and route/state coverage in D23; reuse existing primitives and bounded checks instead of adding competing UI or accessibility infrastructure.
+- [ ] Measure actual rendered text/placeholder/code and non-text control/state contrast, including gradients, alpha, hover/focus/selection, kind/status colors and disabled/legitimate exceptions. Use 4.5:1 normal text, 3:1 large text and applicable 3:1 non-text criteria; do not mistake token comparisons for rendered evidence.
+- [ ] Fix shared foreground/state tokens and primitives first, then justified route exceptions, preserving kind meanings and generated identity marks. Ensure information is not conveyed by color alone and do not alter authored package content or evidence claims to make checks pass.
+- [ ] Verify full keyboard operation, focus order/visibility/clearance, scroll-container access, skip/landmark navigation, disclosure/tab/dialog behavior, Escape and focus return; test at least one complete journey per route family without a pointer.
+- [ ] Verify accessible names, labels, descriptions, form validation/errors and status announcements; include icon/copy controls, search/filter changes, tables/images/diagrams and semantic heading structure.
+- [ ] Test narrow reflow, 200% text resizing and 400% zoom/320-CSS-pixel equivalence, touch target requirements and reduced motion. Nested code/data scrolling may remain intentional; the page and controls must remain usable.
+- [ ] Perform screen-reader smoke journeys with named platform/tool combinations, including navigation/search, one package inspection, a disclosure/dialog and an account form. Distinguish real authenticated checks from simulated sessions.
+- [ ] Run repeatable automated route/state checks and manual validation; keep reproductions, criterion/impact, before/after evidence and regression coverage for each actual defect. Do not claim a clean automated scan proves full accessibility.
+- [ ] Recheck M12C history/tab/anchor behavior after focus or layout fixes. Preserve current authorization, query/cursor state, billing and publication behavior; use fixtures/staging for forms rather than modifying production data.
+- [ ] Record remaining limitations, owners and follow-ups; obtain Zack's representative mobile/keyboard acceptance and Claude's independent review of fixes, scope, exceptions and evidence.
+
+**Binding requirements:** `spec.md` site-wide accessibility requirement and [the coverage plan](website-navigation-accessibility-plan.md#m14c-site-wide-contrast-and-accessibility). M12B's passing homepage audit is prior scoped evidence, not proof that other routes conform.
+
+**Verification:** Standard per-milestone evidence plus T-WEB-15/16 and the M12C regression journeys.
+
+**Exit gate:** The declared route/criteria matrix is verified, found defects are fixed or explicitly dispositioned with owner-approved follow-up, no unexecuted checks are claimed, and independent review has passed.
+
 ## Release Band 4: Category-first Website, Curated Discovery and Sharing Foundation
-Covered milestones: 11A–14B.
+Covered milestones: 11A–14C, including global navigation M12C and site-wide accessibility M14C.
 
 This gives visitors a product-first homepage centered on complete Agent Packages, an intentional no-query Explore, richer cards and namespace catalog hierarchy, a deeper category page, accurate pricing/SEO meaning, and lightweight data-driven featured package selection. It also includes an explicit investigation into GitHub README-embeddable cards without requiring a CMS or a new recommendation engine.
 
+- [ ] Review M12C/M14C evidence and perform deployed navigation/accessibility smoke checks, including a real iOS Safari back/forward gesture, package-tab content alignment, critical keyboard paths and representative contrast states. Do not replace the milestone matrices with a final-coordinate or automated-score-only check.
 - [ ] **Choose and activate the production Featured Agent Package.** Zack selects and reviews one exact public, published, unyanked, indexed release. Set its UUID/version in the tracked `agentpm-api/config/featured-agent.json` (not the ignored local override), review/commit the configuration, and deploy the API before the web release. Verify anonymously that production `GET /stats/featured-agent` returns that exact selection; after web deployment, verify the hero Card, detail link and copied install command agree. Record owner approval, selected UUID/version and configuration/deployment revisions in the release evidence. Use the [curation guide](../../../agentpm-api/operations/featured-agent.md); do not select by Trending or follow latest automatically.
 - [ ] **Check live GitHub/Camo README rendering after deployment.** Copy the default Markdown snippet from a chosen public Agent detail page into an operator-owned GitHub draft/preview, inspect the Camo-served 1200×630 image and destination, and repeat with exact-version pinning. Record the URL/revisions and observed cache freshness without claiming immediate proxy refresh. Confirm an inaccessible UUID returns the same generic missing response as an unknown UUID. Publishing or modifying a README requires the operator's authorization. This is a Release Band 4 deployment check; M11B local browser and PNG tests are already retained.
 - [ ] **Review the M14B catalog-crawl capacity evidence and watch the deployed image path.** Before release, record the tested single-client catalog rate, expected throttle/retry behavior and any approved limit change. After deployment, use existing API/web access logs or metrics to review image-request volume, upstream 429s, PNG 503s and latency during the first week, including bursts across many package IDs from shared proxy/crawler client identities where observable. Zack owns this release follow-up and records the observation window/results; no traffic means insufficient evidence to tune, not proof the ceiling is adequate. If legitimate fetching is throttled, open a measured capacity/limit follow-up referencing the M14B probe. Do not stress production or create a separate monitoring platform for this check.
@@ -1792,7 +1848,7 @@ This gives the CLI explicit Agent Package Manager/Management identity, one real 
 >
 > - The release gate spans Rust CLI, Python Registry, Node/Python SDKs, Next website and real starter. Claude reviews before marking Stage 2 complete.
 > - **Dependencies:** M17A/B; entire Stage 1 and Stage 2 completion.
-> - **Decisions:** D01–D21 closure. **Acceptance:** S2-AC-01, S2-AC-02, S2-AC-03, S2-AC-04, S2-AC-05, S2-AC-06, S2-AC-07, S2-AC-08, S2-AC-09, S2-AC-10, S2-AC-11, S2-AC-12, S2-AC-13, S2-AC-14, S2-AC-15, S2-AC-16, S2-AC-17, S2-AC-18, S2-AC-19, S2-AC-20, S2-AC-21, S2-AC-22.
+> - **Decisions:** D01–D23 closure. **Acceptance:** S2-AC-01, S2-AC-02, S2-AC-03, S2-AC-04, S2-AC-05, S2-AC-06, S2-AC-07, S2-AC-08, S2-AC-09, S2-AC-10, S2-AC-11, S2-AC-12, S2-AC-13, S2-AC-14, S2-AC-15, S2-AC-16, S2-AC-17, S2-AC-18, S2-AC-19, S2-AC-20, S2-AC-21, S2-AC-22, S2-AC-23, S2-AC-24.
 
 **Implementation checklist**
 
@@ -1806,7 +1862,7 @@ This gives the CLI explicit Agent Package Manager/Management identity, one real 
 - [ ] Verify Stage 1 search/SEO/lock/provenance regressions remain green.
 - [ ] Capture final screenshots and ensure current brand palette/elevation preserved.
 - [ ] Map all S2-AC criteria to tests/screenshots/report links.
-- [ ] Close all D01–D21 with written reviewed decisions, not ambiguous unresolved choices.
+- [ ] Close all D01–D23 with written reviewed decisions, not ambiguous unresolved choices.
 - [ ] Provide Claude independent review package and resolve blocking findings.
 - [ ] Record legitimate scope deferrals, future Developer handoff and open category-learning questions.
 - [ ] Do not declare Stage 2 complete if Stage 1 hard gate or integration tests are outstanding.
@@ -1829,7 +1885,7 @@ This gives the finished AgentPM ecosystem one accurate Agent Package-first docum
 
 - [ ] Document that Stage 1, including its M18 docs work, was fully complete before M17A began.
 - [ ] Execute actual install/run/build/Template documentation commands, not just link checks.
-- [ ] Map S2-AC-01–22 and D01–D21 to concrete evidence and reviewed decisions.
+- [ ] Map S2-AC-01–24 and D01–D23 to concrete evidence and reviewed decisions.
 - [ ] Resolve blocking Claude findings and record deferred category-market questions and future-stage work.
 
 ---

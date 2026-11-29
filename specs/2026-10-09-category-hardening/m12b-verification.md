@@ -88,7 +88,7 @@ real-session acceptance, separate from the simulated-session tests.
 ## Acceptance and remaining work
 
 Zack confirmed independent Claude review passed with no findings for M12B on
-2026-11-29. Hosted CI for M12B remains pending. Production
+2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29. **M12B is complete.** Production
 activation/external checks remain Release Band 4. The transferred M13A group
 journeys remain open there and are not claimed as working populated discovery.
 The final browser report and current source checksums accompany this handoff.

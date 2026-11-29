@@ -1816,7 +1816,7 @@ signs off on that list before implementation starts. The signed list, not the im
 follows and what review checks against.
 
 **Sequencing requirement.** Milestone 8B.1 owns the shell and the shared layout system. Every page-level
-milestone — M8A, M9A, M9B, M10A, M10B, M12A, M12B, M13A, M13B, M14A, M14B — **consumes** it and MUST NOT
+milestone — M8A, M9A, M9B, M10A, M10B, M12A, M12B, M12C, M13A, M13B, M14A, M14B, M14C — **consumes** it and MUST NOT
 fork its own header, footer, page canvas, section-card or kind-token implementation. Adopting the layout
 progressively, route by route, is expected and fine; shipping two competing shells is not. If a route must
 ship before 8B.1, say so explicitly in its milestone evidence and schedule its migration.
@@ -2521,6 +2521,40 @@ execution uses `agentpm run`, while Harness runs a compatible Agent Package. Pre
 material rather than replacing docs with marketing copy.
 
 
+### 17.1 Global navigation and site-wide accessibility — owner additions
+
+**Added 2026-11-29; implementation belongs to M12C and M14C.** See the
+[policy and coverage plan](website-navigation-accessibility-plan.md). These additions
+address an owner-reported pre-existing global problem and extend M12B's scoped
+checks; they do not reopen the approved homepage design.
+
+- **M12C / D22:** establish intent-specific scroll ownership across shared navigation,
+  package tabs/anchors, query state and browser history. New page links start at top;
+  explicit anchors reveal targets below sticky surfaces; Back/Forward restores each
+  history entry's prior reading position and relevant UI state. An old URL fragment
+  must not override a later reading position restored for that entry.
+- **Package-tab clarification:** direct activation of any package-detail tab, including
+  the active tab, aligns the start of its content below the global header and
+  applicable sticky identity/tab bars. It does not inherit another tab's offset or
+  revive a previous offset for a newly selected tab. Back/Forward between tab entries
+  restores their saved positions; explicit fragment destinations retain their intent.
+- Eliminate application-controlled wrong-position first paints followed by correction,
+  rather than hiding content or adding delayed unconditional scroll resets. Preserve
+  native persisted page restores and user scrolling during delayed content arrival.
+  Choose a solution only after reproducing Next/native/effect/layout interactions.
+  Verify first paint through settling with traces and filmstrip/video, including
+  real iOS Safari swipe-back/forward; emulator-only checks cannot establish that.
+- **M14C / D23:** audit and fix site-wide accessibility after M13/M14 designs settle,
+  using applicable WCAG 2.2 A/AA criteria, actual rendered contrast and interaction
+  states, keyboard/focus/labels/forms, semantics, screen-reader smoke checks,
+  reflow/zoom/touch and reduced motion. Cover shared primitives and every route family,
+  including authenticated and unavailable/error states; name third-party boundaries.
+- Preserve the approved shell, kind meanings, generated identities, source/evidence
+  honesty and current functional/auth/billing contracts. Automated scans and M12B's
+  homepage result are scoped evidence, not site-wide accessibility certification.
+  Record manual coverage, real versus simulated sessions, unexecuted checks and
+  explicit dispositions/owners. M12C and M14C are Release Band 4 acceptance gates.
+
 ### 18. Comprehensive docs and READMEs — LAST, hard gate
 
 After **every Stage 1 milestone is complete**, Stage 2's **final milestone** aligns `docs`
@@ -2620,6 +2654,17 @@ IDs are stable requirement references for `tasks.md`, `test-plan.md`, and review
   pricing/SEO/breadcrumb/footer/product-controlled text use the agreed taxonomy, with no plan, SEO
   canonical or public-access regression.
 
+- **S2-AC-23** — Navigation has a documented and tested scroll/history policy across
+  route families: new-page top, anchor target clearance, direct package-tab content
+  alignment and entry-specific Back/Forward restoration. No application-controlled
+  arrival-then-correction flash in the verified matrix; real mobile Safari gesture
+  evidence and any browser-owned limitation are explicit.
+- **S2-AC-24** — Site-wide route/state accessibility coverage against applicable
+  WCAG 2.2 A/AA criteria is recorded and found defects are fixed or explicitly
+  dispositioned. Rendered contrast, keyboard/focus, accessible semantics/forms,
+  reflow/zoom/touch, reduced motion and manual screen-reader checks are evidenced;
+  unavailable or third-party checks are not silently claimed as passed.
+
 ### CLI, adoption, documentation
 
 - **S2-AC-18** — `agentpm --help` explicitly says Agent Package Manager and Agent Package Management;
@@ -2703,7 +2748,7 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D05** | Registry staged validation and release gate | Validate embedded manifest at finalize, compare metadata, atomic rejection; phased migration of legacy clients. | [Selected 2026-11-17](m4a-verification.md#d05-authoritative-staged-validation-separately-activated): both finalize paths inspect verified actual bytes and applicable scopes; server-owned enforcement defaults off until M4B cutover. Historical dependency inference remains incomplete. User confirmed full Claude review passed with no remaining findings on 2026-11-17; all real-local manual tests passed on 2026-11-18, completing M4A. Production activation/capacity remain M4B. [M4B builder selection 2026-11-18](m4b-verification.md#d05-finalize-time-policy-without-grandfathering-pending-uploads): finalize-time no-grace policy, fleet drain/redeploy boundary, completed receipts preserved; migration/security design approved on local evidence, and full M4B review confirmed complete with no new findings by the user on 2026-11-18; all PR CI confirmed passed on 2026-11-18, with CLI build/four Resolver Contract targets independently verified; post-merge CI and production history/backfill verification are now operator-confirmed (138 inferred versions, zero immutable-reference changes, enforcement false); capacity and separate activation approval remain pending. |
 | **D06** | Lockfile format | **Retain Stage 1 `agent.lock` v4**, carry standard+explicit/inferred provenance with forward-version safeguards. | [Selected 2026-11-15](d06-lockfile-compatibility.md): extended v4 plus minimum-CLI rollout; strict CLI rejection and SDK 0.1.17 field/version asymmetry verified. Concrete reader/writer and migration evidence remain M5A. |
 | **D07** | Versioned standard web route | **`/standards/agentpm/1.0.0`**, pinned catalog and immutable content. | [M8A builder selection — 2026-11-25](m8a-verification.md): committed trusted bundle, checksum gate before deployment build, static reference with exact-version source links; no author-URI fetch. Current shared shell now; migration explicitly assigned to M8B.1. User confirmed independent Claude review complete with no new findings on 2026-11-25. |
-| **D08** | Homepage design | Approved problem-first hero/full shared Card, real selected-release excerpt and once-only composition reveal, plain role/starter explanations and genuine cross-kind discovery with an honest low-activity fallback; preserve the signed D21 shell/tokens. | [M12A decision](m12a-d08-homepage-decision.md) and [verification](m12a-verification.md); M12A owner acceptance, Claude approval and hosted CI are confirmed. Owner retained the compact Components link and existing ranking; M13A owns populated group journeys (2026-11-29). [M12B verification](m12b-verification.md) adds contrast/focus fixes, account-state integration and owner-confirmed signed-in acceptance. M12B independent Claude review passed with no findings (user-confirmed 2026-11-29); hosted CI remains pending. |
+| **D08** | Homepage design | Approved problem-first hero/full shared Card, real selected-release excerpt and once-only composition reveal, plain role/starter explanations and genuine cross-kind discovery with an honest low-activity fallback; preserve the signed D21 shell/tokens. | [M12A decision](m12a-d08-homepage-decision.md) and [verification](m12a-verification.md); M12A owner acceptance, Claude approval and hosted CI are confirmed. Owner retained the compact Components link and existing ranking; M13A owns populated group journeys (2026-11-29). [M12B verification](m12b-verification.md) adds contrast/focus fixes, account-state integration and owner-confirmed signed-in acceptance. M12B independent Claude review passed with no findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29); M12B is complete. |
 | **D09** | Agent Package Card visual architecture | Shared serializable selected-release model and composable React primitives; full/compact cards, fixed direct-kind graph with `+N`, parent-grouped inheritance, pinned install-command floor. | [M8B builder decision — 2026-11-25](m8b-design-decision.md), with [verification](m8b-verification.md): existing panels/identities/tones and static OG budget retained; no second shell or image service. User confirmed Claude approval with no remaining findings on 2026-11-25; all hosted CI user-confirmed passed; M8B complete. [M11B adoption](m11b-d16-card-decision.md) adds a shared interactive/PNG face with presence-only direct-kind pills, qualified package totals and an exact command; original graph inspection remains a separate retained use of the primitive. M11B independent Claude review passed with no new findings and all hosted CI passed (user-confirmed 2026-11-29). |
 | **D10** | Featured package selection | Registry-owned checked-in `config/featured-agent.json`; Zack selects one exact landing/hero Agent release; null means no selection. No ranking/rotation or IDs in JSX. | [Decision and tradeoffs](m11a-d10-curation.md); [verification](m11a-verification.md). Edit data and deploy API; anonymous live visibility and publication checks, no-store reads, no substitution. Namespace pins remain separate. Extra placements and Explore featured gallery are outside M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29). |
 | **D11** | Explore no-query state | Approved populated cross-kind Trending rows with honest low-activity fallback and clear Component/Template paths; retain query relevance. | No featured-Agent-first gallery, new ranking algorithm or invisible rank changes; landing hero is the initial curated placement. |
@@ -2717,6 +2762,8 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D19** | APDS declaration/status schema in Registry/lock/UI | Distinct `declared` vs `legacy_inferred`, conformance level/status, source evidence; avoid conflation. | [Registry selection 2026-11-17](m4a-verification.md#d19-declaration-provenance-and-scoped-evidence): nullable version identity/origin observed even with enforcement off, plus separate scoped validation JSON; historical rows remain null and inferred dependencies are not certified. Resolve/lock/Harness/Health/UI integration remains with its owning milestones. [M4B history policy](m4b-verification.md#d19-observed-declarations-versus-inferred-historical-compatibility): explicit verified-archive observation and atomic missing-metadata backfill; absent declarations are inferred without certification, actual declarations retained, immutable references unchanged. Production history inspection/backfill and unchanged-reference verification were operator-confirmed on 2026-11-19 for 138 inferred versions; capacity and enforcement activation remain pending. User confirmed full Claude review passed with no remaining findings on 2026-11-17 and real-local manual tests passed on 2026-11-18, completing M4A. |
 | **D21** | Mockup adoption scope — what to take from the `-layered` images and what to leave | An explicit **adopt / adapt / reject** pass over every global element and notable styling treatment, decided and signed off **before** the shell is built. Layout and structure are the mockups' strongest contribution; styling is adopted selectively, never by default. Copy, all displayed values, the shipped per-kind color assignment and the generated per-package identity gradient are **excluded from the review** and preserved as-is. | Codex proposes the classification with a one-line reason per element and flags anything where the mockup clearly beats the current treatment; **Zack signs off before implementation**. Claude checks that what shipped matches the signed list, not the images. |
 | **D20** | Runner APDS capability advertisement | Reuse existing Harness machine initialization/preflight and SDK wrappers; don't invent a separate protocol. | Exact surface/serialization; parity tests across TUI/headless/machine SDK and standard-version errors. |
+| **D22** | Global scroll/history ownership | Start with installed Next/native behavior; document new-page, anchor, direct-tab and entry-specific history rules; eliminate races/layout shifts before considering bounded custom restoration. | M12C records a reproduced diagnosis, first-paint/settling traces, native gesture evidence and ownership/limitations; no blanket post-paint reset. |
+| **D23** | Site-wide accessibility coverage and remediation | Reuse the approved shell/primitives; audit applicable WCAG 2.2 A/AA across route/state families, with rendered measurements and manual interaction checks. | M14C records scope/criteria, actual fixes and regressions, third-party/session boundaries and owner-approved dispositions; no unsupported certification claim. |
 
 ### Decisions already settled: do not reopen by default
 
