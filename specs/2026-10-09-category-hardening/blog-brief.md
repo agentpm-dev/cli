@@ -136,3 +136,22 @@ M10A is complete. The final seven-kind action matrix catches the reported gate
 mutations; current local verification totals 683 passing web tests. Earlier
 checkpoint notes describe their state at the time. No deployment or release is
 implied by milestone completion; full Health presentation remains M10B.
+
+
+## M10B implementation note — not publication approval
+
+The shared Health & Security view now explains selected-release APDS scopes,
+Registry-observed cryptographic checks and per-target scanning without an overall
+score. A missing publication-policy marker or unavailable signing-key set remains
+unknown; old records are not silently re-certified. The owner clarified that
+Overview metadata is not a Health check: sparse sidebars are preferable to
+inventory repetition, and unsupported vulnerability/deprecation checks should not
+be advertised as empty future features. Python resolution links back to Overview.
+
+Potential future content angle: a practical walkthrough of declaration versus
+validation versus a Registry-observed check versus an independent local install.
+Do not imply platform-wide vulnerability analysis, completed local verification,
+Template strict-signature support, safety certification or a released deployment.
+Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings; hosted CI remains pending.
+See [M10B evidence](m10b-verification.md). Keep this internal until the normal
+content pipeline requests a public brief.

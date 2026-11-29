@@ -1,0 +1,3 @@
+Checking 1440 http://127.0.0.1:3000/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security
+Checking 390 http://127.0.0.1:3000/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security
+PASS: single section boundary in closed/expanded desktop/mobile views

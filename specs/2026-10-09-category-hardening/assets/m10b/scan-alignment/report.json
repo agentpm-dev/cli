@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "scope": "Focused visual check of actual production evidence/scan grids with synthetic legacy-shaped scan data",
+  "results": [
+    {
+      "width": 1440,
+      "status": "pass",
+      "columns": {
+        "Observer": 540.5,
+        "Evaluated": 540.5,
+        "Result": 540.5,
+        "Finished": 540.5
+      }
+    },
+    {
+      "width": 390,
+      "status": "pass",
+      "columns": {
+        "Observer": 29,
+        "Evaluated": 29,
+        "Result": 29,
+        "Finished": 29
+      }
+    }
+  ]
+}

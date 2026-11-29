@@ -1,0 +1,481 @@
+{
+  "status": "pass",
+  "scope": "Actual production Health routes/layouts/components/styles with explicit synthetic fetch/router/auth/RSC adapters. No live private Registry, scan, model, install or local verification executed.",
+  "results": [
+    {
+      "route": "agents",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "agents",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "agents",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "agents",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "tools",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "tools",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "tools",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "tools",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "skills",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "skills",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "skills",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "skills",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "knowledge",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "knowledge",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "knowledge",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "knowledge",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "memory",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "memory",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "memory",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "memory",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "profiles",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "profiles",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "profiles",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "profiles",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "loops",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "loops",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "loops",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "loops",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "templates",
+      "width": 1440,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "templates",
+      "width": 768,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "templates",
+      "width": 390,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "route": "templates",
+      "width": 320,
+      "status": "pass",
+      "checks": [
+        "shared scopes",
+        "closed disclosure defaults",
+        "keyboard help",
+        "exact verification copy or honest Template limit",
+        "full digest copy",
+        "no page overflow"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "mixed",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "partial",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "failed",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "expired",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "unavailable",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "empty",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "unknown",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "dense",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "long",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "mode": "python-resolution-overview-link",
+      "status": "pass"
+    },
+    {
+      "mode": "selected-version",
+      "status": "pass"
+    }
+  ],
+  "blockedMethods": []
+}

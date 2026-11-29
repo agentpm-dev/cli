@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/packages/PackageHealthDetail.test.tsx (91 tests) 1700ms
+
+ Test Files  1 passed (1)
+      Tests  91 passed (91)
+   Start at  18:56:37
+   Duration  2.92s (transform 159ms, setup 51ms, collect 384ms, tests 1.70s, environment 394ms, prepare 38ms)
+
