@@ -2,7 +2,7 @@
 
 Scope: Milestone 12A only, D08 and S2-AC-13 contribution. Zack confirmed visual
 acceptance and independent Claude review passed with no findings on 2026-11-29;
-hosted CI remains pending. Production
+all hosted CI passed (user-confirmed 2026-11-29). M12A is complete. Production
 activation and external Card/crawler checks remain Release Band 4.
 
 ## Delivered behavior and scope
@@ -31,8 +31,8 @@ init`. The Template command uses a real eligible Template and explicit `.`
   destination, or offers browsing when no Template is in the discovery sample.
 - Repeated per-kind showcases are retired from the homepage in favor of one
   cross-kind grid. Existing modules remain available; Explore and namespace
-  behavior are unchanged. M12B retains the final full-page story, richer six-kind
-  navigation and broader authenticated/accessibility acceptance. Its completed
+  behavior are unchanged. Following the owner decisions below, M12B retains final
+  authenticated/accessibility acceptance and review. Its completed
   implementation items are credited in the carry-forward audit below; the milestone
   remains open.
 
@@ -121,12 +121,13 @@ homepage visually on 2026-11-29.
 
 ## Acceptance remaining
 
-Scoped M12A implementation and local checks pass. The populated Explore CTA
-criterion remains open until M13A enables no-query discovery; M12A provides the
-correct filter URLs and exact featured-detail/setup paths. S2-AC-13's final homepage
+Scoped M12A implementation and local checks pass. The owner transferred populated
+Explore CTA integration and acceptance to M13A on 2026-11-29; M12A provides the
+correct filter URLs and exact featured-detail/setup paths. This handoff does not
+claim no-query discovery already works. S2-AC-13's final homepage
 acceptance also depends on M12B. Owner visual acceptance and independent Claude
-review passed with no findings are user-confirmed on 2026-11-29; hosted CI remains
-pending. The six-active-package floor is documented policy for review;
+review passed with no findings are user-confirmed on 2026-11-29. Zack also
+confirmed all hosted CI passed on 2026-11-29, completing M12A. The six-active-package floor is documented policy for review;
 it is not a claim that a specific amount of popularity means quality. Search-index
 freshness still governs discovery metrics/candidates, while live eligibility
 suppresses withdrawn/private subjects. Capacity at production catalog/crawl volume
@@ -171,14 +172,22 @@ shared design primitives, responsive/code-overflow checks and standard/Runner co
 accuracy. The older separate featured-Agent-row wording is reconciled to the
 owner-approved hero selection plus cross-kind discovery grid.
 
-Six combined or incomplete items remain unchecked: the composite-ranking
-requirement needs explicit reconciliation with the real install-score/tie-break
-contract; six-kind navigation lacks individual meanings; full keyboard/contrast
-and authenticated acceptance remain; populated no-query Explore journeys depend
-on M13A; and final M12B review/acceptance remains. Independent Claude review of
-the delivered M12A page passed with no findings (user-confirmed 2026-11-29).
-Existing captures and anonymous/fallback tests are credited within those partial
-items, without claiming the missing checks ran. This is a documentation audit,
+The initial audit left six combined or incomplete items open. The owner's
+subsequent decisions on 2026-11-29 resolve three through explicit scope changes:
+keep the existing compact Components link (no individual-kind navigation section),
+retain the existing global ranking with star/all-time tie-breakers and the tested
+six-package fallback, and move populated landing-to-Explore group journeys to
+M13A. The approved Explore mock's Agent Packages, Components and Templates blocks
+must share filter/URL state with those browse links and default to scoped Trending
+or a truthful low-activity fallback. Exact release/setup links remain exact.
+M13A now has an explicit implementation and end-to-end test task for the handoff.
+
+M12B therefore has twelve resolved checklist items, including the explicit
+retirement and handoff, and three open: remaining focus-visibility/contrast checks,
+authenticated homepage acceptance, and final M12B review/acceptance. Existing
+captures and anonymous/fallback tests are credited without claiming the missing
+checks ran. Independent Claude review of the delivered M12A page passed with no
+findings (user-confirmed 2026-11-29). This is a documentation/scope reconciliation,
 not additional M12B implementation or a milestone-completion claim.
 
 The owner also requested the shared footer's tagline match the approved landing
@@ -187,3 +196,8 @@ the M12B checklist credit; it does not change footer layout or destinations.
 Scoped Prettier and ESLint checks pass; all six existing Shell tests pass after
 the copy change. The full-suite/build results and browser captures above precede
 this tagline-only follow-up and were not rerun for it.
+
+Zack confirmed every homepage field and link is accessible using Tab on
+2026-11-29. This is operator-reported M12B keyboard-reachability acceptance;
+visible-focus and contrast verification remain open, alongside signed-in
+acceptance and final M12B review. No additional browser audit is claimed.

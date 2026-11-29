@@ -2,13 +2,13 @@
   "agentpm": {
     "base_revision": "eb6c6b5dd37ce65bbfc43d2f0b8ae8a4199b8736",
     "files": {
-      "specs/2026-10-09-category-hardening/blog-brief.md": "27c696be4267fbe9b4c14d9fb94274733f6371d64c873312b8bf585967f9adb8",
-      "specs/2026-10-09-category-hardening/m12a-d08-homepage-decision.md": "d240c1c657f78d44c8c592d66511ab8d8786fb2d4ecb0d8399856b7e62c73d40",
-      "specs/2026-10-09-category-hardening/m12a-verification.md": "01d8e9edb9ae1130c10ad20d8b10853850877d54935e1eeda54e3dd33a6affcf",
-      "specs/2026-10-09-category-hardening/review-checklist.md": "6afc9788a499e28c9fb8d50dfce97026a202cce859866be679fd77d888435136",
-      "specs/2026-10-09-category-hardening/spec.md": "9b1b5158d0b35d349b7bc5a93258f5c9b3900abf89d2487352b1d88b4e622dea",
-      "specs/2026-10-09-category-hardening/tasks.md": "aa0548333d045e55b98b8df52023eb5a32c9ef31fc7c28561169221b25f6214c",
-      "specs/2026-10-09-category-hardening/test-plan.md": "bdcede51f06d166baf257992657bd1c9874997d6bd31394c884ab98e594f31b1"
+      "specs/2026-10-09-category-hardening/blog-brief.md": "2de218417167c61db19df7113757f1867e84102adb1a5842081355973bda87a1",
+      "specs/2026-10-09-category-hardening/m12a-d08-homepage-decision.md": "806a11d705dfb731ac55b1dabd1fc88719cdf87cf0f363f43644442ddb40af4f",
+      "specs/2026-10-09-category-hardening/m12a-verification.md": "163a421005b8d6c41c2437e3782e177dcaee1cb2466bdcade12021015586b744",
+      "specs/2026-10-09-category-hardening/review-checklist.md": "0094d837ba2334a47d88a8ad222386801952ba700686b2d459c93bb3801ce0a9",
+      "specs/2026-10-09-category-hardening/spec.md": "762c6309dc7bfd861c06c45c6a9734a11afa71629516021e248522427b3279e8",
+      "specs/2026-10-09-category-hardening/tasks.md": "f6efb85cbdde3924a4b021f3bd047dccd9e4775de40bcceca85ce14592da1c18",
+      "specs/2026-10-09-category-hardening/test-plan.md": "5e19ff900060a630b5a34c8f66368007baeeabe71cc7f67d97627929259086c5"
     }
   },
   "agentpm-api": {

@@ -2,7 +2,7 @@
 
 Builder scope/decision recorded before implementation, 2026-11-29.
 S2-AC-13; owner visual acceptance and independent Claude review passed with no
-findings are user-confirmed on 2026-11-29. Hosted CI remains pending.
+findings are user-confirmed on 2026-11-29. All hosted CI passed (user-confirmed 2026-11-29); M12A is complete.
 
 The approved `assets/mocks/chatpgt-updates/01-landing-approved.html`, embedded
 comments and adjacent design handoff govern hierarchy and copy. Reuse the signed
@@ -22,7 +22,7 @@ No second header, footer, canvas or image-card implementation is introduced.
   the hero. Reuse its exact manifest/identity in the thesis excerpt and once-only
   composition reveal. No newer release or Trending substitute is chosen.
 - Add the thesis concept panel and minimal four-role / three-path explanations
-  required by M12A bindings. M12B retains final full-page hierarchy, richer six-kind
+  required by M12A bindings. M12B initially retained final full-page hierarchy, richer six-kind
   navigation and broader authenticated/responsive acceptance. Do not check it off.
 
 ## Data and claims
@@ -84,7 +84,7 @@ The owner approved lowering the activity floor from the initial nine to six pack
 No numeric composite/quality score has been introduced. M12B must retain that
 honesty while reviewing the final page; it should consume these foundations, not
 rebuild them. Owner visual acceptance and independent Claude review passed with
-no findings are user-confirmed on 2026-11-29. Hosted CI remains pending. Release Band 4 owns production activation and external checks.
+no findings are user-confirmed on 2026-11-29. All hosted CI passed (user-confirmed 2026-11-29); M12A is complete. Release Band 4 owns production activation and external checks.
 
 The owner also requested the mock's concise Try/Template copy and small path
 labels. The Components link uses existing multi-kind URL state so all six child
@@ -94,3 +94,18 @@ Explore results remain M13A rather than being enabled as a side effect of M12A.
 The owner requested a stable-height hero CLI block when switching OS tabs. Reserve
 two lines plus scrollbar space, keeping the Card vertically stationary; actual
 before/after geometry and render/copy regression evidence are retained.
+
+## Owner scope decisions — 2026-11-29
+
+The owner approved retaining the compact six-kind Components link without a
+separate individual-kind navigation/meaning section, and confirmed the existing
+Trending ranking is acceptable. Stars affect ties after recent installs; they do
+not contribute to a new weighted score. Homepage discovery is one cross-kind API
+request backed by one SQL query, separate from editorial hero selection.
+
+Populated discovery journeys transfer to M13A: homepage browse links must select
+the same Agent Packages, Components or Templates group state as the approved
+Explore mock's top-level blocks and default to Trending within that group, with
+an honest low-activity fallback. Keep exact selected-release/setup actions exact.
+Final M12B work is accessibility, signed-in acceptance and review; no additional
+homepage redesign is required by these decisions.

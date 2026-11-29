@@ -32,9 +32,8 @@
   "exact_clipboard_comparisons": 40,
   "claude_review_passed": true,
   "operator_signoff": true,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "pending": [
-    "Hosted CI",
     "M12B final homepage acceptance",
     "Release Band 4 deployment/external checks",
     "M13A populated no-query Explore CTA integration"
@@ -49,9 +48,12 @@
     "hero_height": "135px both tabs; no Card movement; 11 targeted tests passed",
     "final_captures": "assets/m12a/final-refinements",
     "build": "pass before tagline-only footer follow-up; no rebuild for that copy change",
-    "m12b_checklist_audit": "9 of 15 implementation items credited; 6 partial/combined items remain open",
-    "footer_copy": "Approved mock tagline; scoped Prettier/ESLint and 6 existing Shell tests passed"
+    "m12b_checklist_audit": "12 resolved; 3 open: remaining visible-focus/contrast verification, authenticated acceptance and final review; keyboard reachability owner-confirmed",
+    "footer_copy": "Approved mock tagline; scoped Prettier/ESLint and 6 existing Shell tests passed",
+    "owner_scope_decisions": "2026-11-29: current global ranking and compact Components link approved; populated group-specific Trending journeys assigned to M13A",
+    "m12b_keyboard": "Every homepage field and link accessible using Tab, user-confirmed 2026-11-29; visible-focus/contrast verification remains open"
   },
   "operator_signoff_scope": "M12A homepage visual acceptance, user-confirmed 2026-11-29; M12B remains open",
-  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; delivered M12A scope"
+  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; delivered M12A scope",
+  "hosted_ci_confirmation": "All CI passed, user-confirmed 2026-11-29; M12A complete, M12B remains open"
 }

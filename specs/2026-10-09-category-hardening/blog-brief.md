@@ -192,5 +192,6 @@ a fabricated balanced ecosystem. A short once-only reveal can explain compositio
 while reduced-motion/no-script visitors receive the same complete diagram. This
 is builder handoff material; Zack confirmed visual acceptance on 2026-11-29.
 Zack also confirmed independent Claude review passed with no findings on 2026-11-29.
-CI and production release remain pending. No public
+Zack confirmed all hosted CI passed on 2026-11-29, completing M12A. Production
+release remains pending; M12B acceptance is separate. No public
 announcement is authorized here.
