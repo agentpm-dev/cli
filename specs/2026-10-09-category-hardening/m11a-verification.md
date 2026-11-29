@@ -2,8 +2,8 @@
 
 Builder verification: 2026-11-29. Implementation and local checks pass.
 The user confirmed Claude review passed with no remaining findings on 2026-11-29.
-Owner acceptance and hosted CI remain pending. This is not a production deployment
-record.
+The user confirmed all hosted CI passed on 2026-11-29. Owner acceptance is not
+separately recorded. This is not a production deployment record.
 
 ## Delivered behavior and boundaries
 
@@ -91,8 +91,9 @@ contract workflow now explicitly runs the featured/discovery regression tests.
 - The production configuration is intentionally empty. A permanent release choice
   and deployed smoke check belong to the owner/release workflow, not this task.
 - Claude review passed with no remaining findings, as user-confirmed on 2026-11-29.
-  Owner acceptance and hosted CI remain pending before calling M11A complete. M11B/M12 visual deliverables are not unmet M11A
-  acceptance criteria.
+  All hosted CI passed, as user-confirmed on 2026-11-29. Owner acceptance is not
+  separately recorded; production selection/activation remains in Release Band 4.
+  M11B/M12 visual deliverables are not unmet M11A acceptance criteria.
 
 [Source checksums](assets/m11a/source-checksums.json) bind this local handoff to its
 implementation and tests. Older milestone snapshots are historical and were not

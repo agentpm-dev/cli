@@ -165,5 +165,5 @@ Configuration history and live anonymous eligibility are deliberately separate:
 curation chooses the reference; public visibility decides whether it can appear.
 Potential future content can explain this distinction alongside package-wide
 metrics and publisher-local pins. No actual showcase package, final hero redesign,
-release announcement or public article is part of M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29); hosted CI remains pending.
+release announcement or public article is part of M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29). Production selection/activation remains in Release Band 4.
 See [D10](m11a-d10-curation.md) and [verification](m11a-verification.md).

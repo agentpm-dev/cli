@@ -1,5 +1,5 @@
 {
-  "status": "local_checks_pass",
+  "status": "implementation_review_ci_pass",
   "milestone": "M11A",
   "api_tests_passed": 167,
   "api_subtests_passed": 324,
@@ -11,11 +11,12 @@
   "production_selection": null,
   "independent_review": true,
   "owner_acceptance": false,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "scope": "Owner-controlled exact landing Agent release; synthetic SQL/DTO/browser fixtures; no production requests, publications, migrations or later card/hero implementation.",
   "local_override_enabled_only_in_local_config": true,
   "local_endpoint_verified": true,
   "publication_timestamp_sql_mutation_killed": true,
   "publisher_pin_isolation_evidence": "source architecture; no end-to-end publisher-pin update/hero assertion",
-  "independent_review_result": "passed; no remaining findings; user-confirmed 2026-11-29"
+  "independent_review_result": "passed; no remaining findings; user-confirmed 2026-11-29",
+  "hosted_ci_result": "all CI passed; user-confirmed 2026-11-29"
 }

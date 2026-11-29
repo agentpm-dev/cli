@@ -390,4 +390,4 @@ the server read, a different Trending leader, the selected-version link/command,
 empty/malformed states and unchanged existing discovery. No real showcase package
 has been selected. Six existing PostgreSQL-only search/sitemap checks require
 `AGENTPM_SEARCH_TEST_DATABASE_URI` and were skipped locally; all new M11A tests run.
-Claude review passed with no remaining findings (user-confirmed 2026-11-29). Hosted CI and owner acceptance remain pending.
+Claude review passed with no remaining findings (user-confirmed 2026-11-29). All hosted CI passed (user-confirmed 2026-11-29). Owner acceptance is not separately recorded; production activation remains in Release Band 4.
