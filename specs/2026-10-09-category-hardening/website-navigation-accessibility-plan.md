@@ -6,7 +6,7 @@ milestone is implemented or verified by this planning update.
 
 ## M12C: predictable scroll and history
 
-Builder implementation and final local results are in [M12C verification](m12c-verification.md). Claude’s restoration ownership/race/first-paint review is complete (user-reported 2026-11-29). Native Pixel/iOS acceptance, owner sign-off and hosted CI remain open. M14C remains planned.
+Builder implementation and final local results are in [M12C verification](m12c-verification.md). Claude’s restoration ownership/race/first-paint review is complete (user-reported 2026-11-29). Hosted CI passed (user-confirmed). Post-production native Pixel/iOS acceptance and owner sign-off remain open. M14C remains planned.
 
 Schedule before M13A so Explore adopts a tested navigation contract. The owner
 reports inconsistent landing positions across the site, especially mobile

@@ -1,6 +1,8 @@
 # M12C — native navigation acceptance
 
-Run against the M12C build, not the unchanged production website. Record the web
+Owner-directed sequence: run hosted CI first, then perform these checks after
+the M12C build reaches production. Use the deployed M12C build, not the unchanged
+production website. Record the web
 revision/build ID, URL, device model, OS and actual browser version. Local browser
 automation is recorded separately in [builder evidence](../m12c-verification.md).
 No publication, account mutation or checkout is required.

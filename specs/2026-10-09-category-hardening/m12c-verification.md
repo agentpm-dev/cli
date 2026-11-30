@@ -1,7 +1,7 @@
 # M12C — navigation implementation and verification
 
 Builder record, 2026-11-29. M12C only. **S2-AC-23 and the milestone exit gate
-remain open pending native-device acceptance, owner sign-off and M12C hosted CI.** Previous M12B acceptance/CI is not this milestone's sign-off.
+remain open pending post-production native-device acceptance and owner sign-off. Hosted CI passed (user-confirmed).** Previous M12B acceptance/CI is not this milestone's sign-off.
 
 ## What changed
 
@@ -78,7 +78,7 @@ environment files or private form payloads are recorded.
 Final local outcome: **920 native web tests pass; all 120 repeated round trips
 pass; 107 route-matrix cases pass with zero application failures and one
 independently reproduced WebKit platform limitation.** [Machine-readable summary](assets/m12c/summary.json)
-and [retained run index](assets/m12c/run-index.json). Native/operator/CI acceptance remains open.
+and [retained run index](assets/m12c/run-index.json). Post-production native/operator acceptance remains open; hosted CI passed (user-confirmed).
 
 The source-pinned isolated production build uses the installed Next 15.5.28 and
 the project's unchanged dependencies. The owner's dev server and `.next` remain
@@ -127,7 +127,7 @@ gesture acceptance.
 - Record actual persisted-document coverage from the matrix; a synthetic
   `pageshow` unit test does not establish bfcache acceptance. Verify real signed-in
   account forms, tab refocus and nested scrollers without submitting mutations.
-- Owner acceptance and M12C hosted CI are pending. Claude’s restoration ownership, race-condition and first-paint review is complete (user-reported 2026-11-29).
+- Post-production owner acceptance is pending. All M12C hosted CI passed (user-confirmed). Claude’s restoration ownership, race-condition and first-paint review is complete (user-reported 2026-11-29).
   M13/M14 and site-wide accessibility remain outside this implementation.
 
 ## WebKit reload disposition
@@ -175,7 +175,7 @@ and formatting clean. [Follow-up summary](assets/m12c/review-guards/summary.json
 The original build/source manifest and 120-trip browser snapshot remain unchanged;
 that manifest includes the earlier 918-test snapshot. The follow-up pins the new
 test bytes separately and confirms that all production sources still match the
-original build. Native acceptance and CI gates remain open; Claude’s restoration review is complete.
+original build. Post-production native acceptance remains open; Claude’s restoration review and hosted CI are complete.
 
 ## Independent restoration review — complete
 
@@ -185,4 +185,38 @@ first-paint behavior is supported by the layout-effect construction and retained
 traces. This records that review scope, not a native-device test result.
 
 Zack’s original Pixel verification remains open. The other unexecuted native
-checks, owner acceptance and M12C hosted CI retain their existing status.
+checks and owner acceptance remain open. Hosted CI passed (user-confirmed).
+
+## Owner-directed rollout sequence
+
+The owner confirmed that real-device verification must wait until production.
+Proceed with M12C hosted CI first, then production deployment and native-device
+acceptance. This is an explicit post-deployment Release Band 4 gate, not a
+prerequisite that prevents the deployment needed to perform it. No native result
+is waived or marked passed; final native/owner sign-off remains open. Deployment
+and CI outcomes are not recorded until the owner reports them.
+
+## Subsequent API CI correction
+
+The owner’s CI run exposed an indentation regression in the previously excluded
+`public_card.py` edit. On the owner’s failure report, restored the `standard`
+assignment to its declaration block, outside the Agent-only dependency block.
+This restores declared standards for all eight kinds and avoids uninitialized
+locals for an undeclared legacy Agent. Existing tests reproduce both failure
+paths; no new Card behavior, schema or API contract was added.
+
+[API CI repair evidence](assets/m12c/api-ci-repair/summary.json): all nine Card
+tests and 17 subtests pass; the matching CI group passes 177 tests and 162
+subtests, with five existing skips. Formatting, lint/security hooks and scoped
+mypy pass. The full mypy hook still reports two assignment errors in untouched
+`search.py`, reproduced identically against the pre-repair HEAD source. A missing
+Bandit tooling dependency was repaired only in its temporary hook environment;
+application dependencies are unchanged. The owner subsequently confirmed that all hosted CI, including the repair rerun, passed.
+
+## Hosted CI — passed
+
+The owner confirmed all CI now passes after the API Card projection repair.
+Implementation, local checks, independent restoration review and hosted CI are
+complete. Production deployment has not been reported; the deferred real-device
+checks and final owner acceptance remain open. This is not a native-device pass
+or final M12C sign-off.

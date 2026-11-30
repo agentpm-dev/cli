@@ -52,19 +52,27 @@
   "true_persisted_document_observed": false,
   "operator_signoff": false,
   "independent_review_complete": true,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "recordings_retained": 117,
   "docs_source_sha256": "e1f775d6117c2cc05e625a22c0ae3ba7c38329440465dae8c09cb5492cd92347",
   "remaining_acceptance": [
     "Real Pixel and iOS Safari gesture repetitions and original-versus-equivalent route coverage",
     "Native Safari reload disposition; WebKit automation control also restores zero",
     "Real persisted bfcache and signed-in form/refocus coverage",
-    "Owner acceptance and M12C CI"
+    "Post-deployment owner acceptance"
   ],
   "scope": "M12C local navigation and scroll ownership only; existing API reads; no publications, account mutations, paid operations, deployment, schema or SDK changes",
   "recorded_utc": "2026-11-30T03:45:09.239485+00:00",
   "web_tests_log": "review-guards/web-tests.log",
   "review_guard_followup": "review-guards/summary.json",
   "original_build_test_snapshot_count": 918,
-  "independent_review_scope": "Restoration ownership, documented race fixes and first-paint evidence; Claude completed the review half of item 22, user-reported 2026-11-29."
+  "independent_review_scope": "Restoration ownership, documented race fixes and first-paint evidence; Claude completed the review half of item 22, user-reported 2026-11-29.",
+  "rollout_sequence": [
+    "Hosted CI",
+    "Production deployment",
+    "Deferred real-device acceptance and owner sign-off"
+  ],
+  "native_acceptance_gate": "Deferred by owner to post-production-deployment Release Band 4; not waived or passed.",
+  "api_ci_repair": "api-ci-repair/summary.json",
+  "hosted_ci_evidence": "All CI passed, user-confirmed after the API Card projection repair."
 }

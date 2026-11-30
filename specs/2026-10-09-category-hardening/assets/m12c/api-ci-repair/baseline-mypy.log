@@ -1,0 +1,5 @@
+app/tools/application/search.py:1486: error: Incompatible types in assignment (expression has type "object", variable has type "Literal['strict', 'relaxed'] | None")  [assignment]
+app/tools/application/search.py:1856: error: Incompatible types in assignment (expression has type "object", variable has type "Literal['strict', 'relaxed'] | None")  [assignment]
+app/tools/application/cli.py:2018: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+app/tools/application/cli.py:2196: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+Found 2 errors in 1 file (checked 1 source file)
