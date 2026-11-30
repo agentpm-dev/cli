@@ -1,5 +1,13 @@
 # Content handoff
 
+M12C adds an evidence-led navigation contract: new pages, explicit anchors,
+direct tab selections and per-entry history have different scroll intent.
+Frame traces caught Firefox jumps hidden by final coordinates and a Chromium
+historic-fragment race. This could support a future reliability article after
+real Pixel/iOS gesture acceptance, independent review and deployment; do not
+claim that the original native symptom is fixed from local automation. See
+[M12C evidence](m12c-verification.md).
+
 M10A’s first visual checkpoint adapts the Agent page pattern to Tools: a real
 Interface and Runtime & execution view, schema-validated starter input or an
 honest file fallback, neutral output variants and name-only environment copying.

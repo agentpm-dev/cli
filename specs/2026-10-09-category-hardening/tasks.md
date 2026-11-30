@@ -1364,18 +1364,22 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Implementation checklist**
 
-- [ ] Inventory scroll owners: Next/native history restoration, AppLink/router push/replace, hash and package-anchor effects, tab/version/query changes, focus scrolling, sticky measurements, browser scroll anchoring and delayed content/layout.
-- [ ] Reproduce the global problem with recorded routes, device/browser, navigation intent, timing and repeat rate. Include mobile swipe-back; distinguish client navigation, full document history and persisted browser-cache returns.
-- [ ] Record D22's navigation policy: new pages start at top; fragment links reveal their targets below sticky surfaces; Back/Forward restores each entry's reading position and relevant UI state, even when the historic URL contains a fragment.
-- [ ] **Owner clarification, 2026-11-29: activating a package-detail tab aligns the start of that tab's content below the global header and applicable sticky identity/tab bars.** Apply to all eight kinds and their available tabs, including reactivating the current tab. A new tab click does not inherit another tab's offset or revive an old offset; Back/Forward between tabs still restores the saved reading position. Preserve explicit fragment/deep-link intent and keyboard focus semantics.
-- [ ] Define and test separate policies for query/filter/pagination and version changes, reload and tab refocus. Do not reset all URL changes indiscriminately or create history entries just to move scroll.
-- [ ] Prefer correcting competing effects and unstable layout within existing Next/native behavior. If custom restoration is necessary, document ownership, entry identity, bounds/cleanup and why it will not override native persisted restores or the user's subsequent scrolling.
-- [ ] Prevent application-controlled wrong-position first paints followed by corrective scroll. Reserve delayed layout where needed and coordinate target availability/restoration without arbitrary timeouts, repeated retries, hidden/blank pages or disabling browser cache.
-- [ ] Preserve anchor disclosure opening, selected-version identity, sticky offsets, accessibility focus, forms and nested code/row scroll containers; do not turn history restoration into forced focus or scrolling inside the wrong container.
-- [ ] Implement navigation/scroll traces and regression journeys on representative landing/catalog/namespace/detail/docs/APDS/account routes. Include revisiting the same URL as distinct entries, long/short pages, cold/warm cache, slow data/fonts/images, missing targets and user scrolling during load.
-- [ ] Verify Chromium, Firefox and WebKit plus real iOS Safari swipe-back/forward, at narrow/tablet/desktop widths. Retain filmstrip/video and coordinate/layout traces from arrival through settling, not just final positions. Record unsupported/unexecuted device cases explicitly.
-- [ ] Update feature-local navigation guidance where behavior changes; carry route-specific adoption/regression tasks into M13/M14 and the Release Band 4 smoke check.
-- [ ] Have Zack verify the original mobile symptom and Claude independently review restoration ownership, race conditions, first-paint evidence and regressions.
+- [x] Inventory scroll owners: Next/native history restoration, AppLink/router push/replace, hash and package-anchor effects, tab/version/query changes, focus scrolling, sticky measurements, browser scroll anchoring and delayed content/layout.
+- [ ] Reproduce the global problem with recorded routes, device/browser, navigation intent, timing and repeat rate. **Owner clarification, 2026-11-29:** on a real Pixel, the same link → destination → swipe-back sequence between the same pages can restore correctly once and land far away on the next attempt. Treat this as intermittent; a single successful return is not evidence of a fix. Include mobile swipe-back; distinguish client navigation, full document history and persisted browser-cache returns.
+- [x] Record D22's navigation policy: new pages start at top; fragment links reveal their targets below sticky surfaces; Back/Forward restores each entry's reading position and relevant UI state, even when the historic URL contains a fragment.
+- [x] **Owner clarification, 2026-11-29: activating a package-detail tab aligns the start of that tab's content below the global header and applicable sticky identity/tab bars.** Apply to all eight kinds and their available tabs, including reactivating the current tab. A new tab click does not inherit another tab's offset or revive an old offset; Back/Forward between tabs still restores the saved reading position. Preserve explicit fragment/deep-link intent and keyboard focus semantics.
+- [x] Define and test separate policies for query/filter/pagination and version changes, reload and tab refocus. **Owner clarification during implementation:** Next/Previous should show the start of the new catalog results; browser Back should restore the old reading position. Do not reset all URL changes indiscriminately or create history entries just to move scroll.
+- [x] Prefer correcting competing effects and unstable layout within existing Next/native behavior. If custom restoration is necessary, document ownership, entry identity, bounds/cleanup and why it will not override native persisted restores or the user's subsequent scrolling.
+- [x] Prevent application-controlled wrong-position first paints followed by corrective scroll. Reserve delayed layout where needed and coordinate target availability/restoration without arbitrary timeouts, repeated retries, hidden/blank pages or disabling browser cache.
+- [x] Preserve anchor disclosure opening, selected-version identity, sticky offsets, accessibility focus, forms and nested code/row scroll containers; do not turn history restoration into forced focus or scrolling inside the wrong container.
+- [x] Implement navigation/scroll traces and regression journeys on representative landing/catalog/namespace/detail/docs/APDS/account routes. Include revisiting the same URL as distinct entries, long/short pages, cold/warm cache, slow data/fonts/images, missing targets and user scrolling during load.
+- [ ] Establish a repeated baseline and post-fix reliability run for the original identical page-pair/start-position sequence: at least 30 automated round trips per available browser and at least 10 native gesture round trips on the real Pixel and iOS Safari device. Predeclare any additional counts/variants from the observed failure rate. Keep unchanged cycles separate from controlled cache/timing/history variants; repeat in fresh and reused sessions. Record attempts, failures, per-cycle expected/actual position and first-paint/settling traces; retain failing attempts rather than rerunning until one passes. Zero observed application-controlled restoration failures is required in the declared acceptance runs, without claiming universal proof. Unavailable native-device runs remain explicitly unverified.
+- [ ] Verify Chromium, Firefox and WebKit plus real Pixel/Android and iOS Safari swipe-back/forward, recording the actual device/OS/browser versions, at narrow/tablet/desktop widths. Retain filmstrip/video and coordinate/layout traces from arrival through settling, not just final positions. Record unsupported/unexecuted device cases explicitly.
+- [x] Update feature-local navigation guidance where behavior changes; carry route-specific adoption/regression tasks into M13/M14 and the Release Band 4 smoke check.
+- [x] Have Claude independently review restoration ownership, race conditions, first-paint evidence and regressions. **User-reported 2026-11-29:** Claude confirmed ownership is correctly bounded, the two documented races have correct fixes, and first-paint behavior is supported by layout effects and traces.
+- [ ] Have Zack verify the original mobile symptom on the real Pixel; independent review does not close this acceptance gate.
+
+**Builder evidence:** [D22 ownership and reproduced races](m12c-d22-navigation.md), [verification and remaining acceptance](m12c-verification.md), and [native-device runbook](manual-tests/m12c-navigation.md). Local result: 920 web tests (including the direct-guard review follow-up), 120 repeated round trips and 107 matrix cases pass; one WebKit reload limitation is independently reproduced in script-free HTML and remains a native Safari disposition. Claude’s restoration ownership/race/first-paint review is complete (user-reported 2026-11-29). The original Pixel/iOS gesture gate, owner acceptance and M12C CI remain open.
 
 **Binding requirements:** `spec.md` global navigation requirement and [the policy table](website-navigation-accessibility-plan.md#m12c-predictable-scroll-and-history). No schema/API/SDK changes, new routing infrastructure or unconditional post-paint scroll reset.
 
@@ -1392,6 +1396,9 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Decisions:** D11. **Acceptance:** S2-AC-14, S2-AC-15.
 
 **Implementation checklist**
+
+- [ ] Adopt M12C/D22 scroll intents in the reorganized Explore routes; retain new-query top, filter position, Next/Previous results-start and per-entry Back/Forward. Extend the repeated first-paint regression to the new category blocks.
+
 
 - [ ] Build the Explore package row as a shared component for reuse by namespace catalogs in M13B. Keep exact package/version identity, kind-specific metadata and relationship/evidence semantics in that shared row; route-specific controls remain with each catalog. Owner clarification 2026-11-26: no separate namespace mock is needed to reuse the row treatment.
 
@@ -1443,6 +1450,9 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Decisions:** D11. **Acceptance:** S2-AC-14.
 
 **Implementation checklist**
+
+- [ ] Keep namespace catalog links and controls on M12C/D22 navigation ownership; verify pin/filter/cursor history and reading positions after layout changes.
+
 
 - [ ] Decide namespace catalog density in this milestone against real data. If rows are adopted, reuse M13A’s shared package-row presentation; keep authorization, filters, pins and catalog controls around it rather than forking a namespace row. Owner clarification 2026-11-26: no namespace mock exists yet; the Explore row must be reusable.
 
@@ -1508,6 +1518,9 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Decisions:** D18. **Acceptance:** S2-AC-17.
 
 **Implementation checklist**
+
+- [ ] Carry M12C/D22 navigation intents into changed category/pricing/docs links and extend arrival/Back anchor checks without adding a second scroll effect.
+
 
 - [ ] State public Agent Package and Component publishing/installation is free according to existing plan rules.
 - [ ] Describe paid private namespaces and shared internal Team work accurately.

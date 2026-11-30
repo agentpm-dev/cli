@@ -2543,7 +2543,13 @@ checks; they do not reopen the approved homepage design.
   native persisted page restores and user scrolling during delayed content arrival.
   Choose a solution only after reproducing Next/native/effect/layout interactions.
   Verify first paint through settling with traces and filmstrip/video, including
-  real iOS Safari swipe-back/forward; emulator-only checks cannot establish that.
+  real Pixel/Android and iOS Safari swipe-back/forward; emulator-only checks cannot
+  establish that. The owner reports identical Pixel journeys can alternate between
+  correct restoration and a large displacement. Require repeated baseline/post-fix
+  identical journeys, declared run lengths, attempt/failure counts and retained
+  traces across fresh/reused sessions and controlled timing/cache variants. A
+  single successful return or retry-until-green demonstration does not satisfy
+  S2-AC-23; native-device gaps remain explicitly unverified.
 - **M14C / D23:** audit and fix site-wide accessibility after M13/M14 designs settle,
   using applicable WCAG 2.2 A/AA criteria, actual rendered contrast and interaction
   states, keyboard/focus/labels/forms, semantics, screen-reader smoke checks,
@@ -2657,8 +2663,10 @@ IDs are stable requirement references for `tasks.md`, `test-plan.md`, and review
 - **S2-AC-23** — Navigation has a documented and tested scroll/history policy across
   route families: new-page top, anchor target clearance, direct package-tab content
   alignment and entry-specific Back/Forward restoration. No application-controlled
-  arrival-then-correction flash in the verified matrix; real mobile Safari gesture
-  evidence and any browser-owned limitation are explicit.
+  arrival-then-correction flash in the verified repeated-run matrix; per-condition
+  attempts/failures and real Pixel/Android plus iOS Safari gesture evidence are
+  explicit. One successful repetition does not prove this intermittent defect
+  fixed; record browser-owned limitations and missing native coverage.
 - **S2-AC-24** — Site-wide route/state accessibility coverage against applicable
   WCAG 2.2 A/AA criteria is recorded and found defects are fixed or explicitly
   dispositioned. Rendered contrast, keyboard/focus, accessible semantics/forms,
@@ -2764,6 +2772,8 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D20** | Runner APDS capability advertisement | Reuse existing Harness machine initialization/preflight and SDK wrappers; don't invent a separate protocol. | Exact surface/serialization; parity tests across TUI/headless/machine SDK and standard-version errors. |
 | **D22** | Global scroll/history ownership | Start with installed Next/native behavior; document new-page, anchor, direct-tab and entry-specific history rules; eliminate races/layout shifts before considering bounded custom restoration. | M12C records a reproduced diagnosis, first-paint/settling traces, native gesture evidence and ownership/limitations; no blanket post-paint reset. |
 | **D23** | Site-wide accessibility coverage and remediation | Reuse the approved shell/primitives; audit applicable WCAG 2.2 A/AA across route/state families, with rendered measurements and manual interaction checks. | M14C records scope/criteria, actual fixes and regressions, third-party/session boundaries and owner-approved dispositions; no unsupported certification claim. |
+
+D22 implementation and evidence: [scroll ownership decision](m12c-d22-navigation.md); [M12C verification](m12c-verification.md). Native-device acceptance remains open.
 
 ### Decisions already settled: do not reopen by default
 

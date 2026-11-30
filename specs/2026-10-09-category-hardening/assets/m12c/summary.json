@@ -1,0 +1,70 @@
+{
+  "status": "local_checks_complete_native_acceptance_pending",
+  "milestone": "12C",
+  "milestone_exit_gate_complete": false,
+  "build": {
+    "build_id": "XU8-ntDB68mqJ9JHQXnJN",
+    "next": "15.5.28",
+    "same_production_sources": true,
+    "source_manifest_sha256": "7eaab278221236a6f513f9a5dd23a48e675621a42cd3566707a91422e4c86b66",
+    "source_manifest": "source-checksums.json"
+  },
+  "web_tests_passed": 920,
+  "web_test_files": 119,
+  "typecheck": "pass",
+  "lint": {
+    "errors": 0,
+    "preexisting_warnings": 5
+  },
+  "formatter": "pass",
+  "production_build": "pass",
+  "docs_content": {
+    "tests_passed": 5,
+    "subtests_passed": 187
+  },
+  "identical_round_trips": {
+    "per_browser": 30,
+    "attempts": 90,
+    "failures": 0
+  },
+  "fresh_session_round_trips": {
+    "sessions_per_browser": 5,
+    "cycles_per_session": 2,
+    "attempts": 30,
+    "failures": 0
+  },
+  "route_matrix": {
+    "cases": 108,
+    "passed": 107,
+    "application_failures": 0,
+    "known_platform_limitations": [
+      {
+        "browser": "webkit",
+        "label": "docs-anchor-and-native-reload",
+        "error": "Error: WebKit 27.2 also reloads a script-free native anchor at zero; see diagnostics/static-reload.jsonl. Native Safari acceptance remains open."
+      }
+    ]
+  },
+  "native_gesture_attempts": {
+    "pixel": 0,
+    "ios_safari": 0
+  },
+  "true_persisted_document_observed": false,
+  "operator_signoff": false,
+  "independent_review_complete": true,
+  "hosted_ci_complete": false,
+  "recordings_retained": 117,
+  "docs_source_sha256": "e1f775d6117c2cc05e625a22c0ae3ba7c38329440465dae8c09cb5492cd92347",
+  "remaining_acceptance": [
+    "Real Pixel and iOS Safari gesture repetitions and original-versus-equivalent route coverage",
+    "Native Safari reload disposition; WebKit automation control also restores zero",
+    "Real persisted bfcache and signed-in form/refocus coverage",
+    "Owner acceptance and M12C CI"
+  ],
+  "scope": "M12C local navigation and scroll ownership only; existing API reads; no publications, account mutations, paid operations, deployment, schema or SDK changes",
+  "recorded_utc": "2026-11-30T03:45:09.239485+00:00",
+  "web_tests_log": "review-guards/web-tests.log",
+  "review_guard_followup": "review-guards/summary.json",
+  "original_build_test_snapshot_count": 918,
+  "independent_review_scope": "Restoration ownership, documented race fixes and first-paint evidence; Claude completed the review half of item 22, user-reported 2026-11-29."
+}

@@ -314,7 +314,7 @@ Claude should explicitly mark each decision as *documented / evidence adequate /
 | **D19** | Explicit/inferred provenance and certainty distinct across contracts | API/lock/UI/Runner statuses coherent and backward-compatible? |
 | **D20** | Existing Harness capability/preflight/machine surfaces | No new unnecessary protocol and SDK/TUI/headless parity proven? |
 | **D21** | Explicit adopt/adapt/reject pass over open mockup elements/styling, signed off before the shell is built; per-kind color, generated package identity, copy and displayed values excluded as already settled | Does a signed list exist and predate implementation? Is each call reasoned? Does what shipped match the list rather than the images? Were clearly-better mockup treatments surfaced as conscious choices instead of quietly dropped? |
-| **D22** | Intent-specific global navigation/scroll ownership | Does Back/Forward restore reading position without an old hash or mount effect overriding it? Do direct tab clicks align content, and do first-paint/native Safari gesture traces prove the reported flash is fixed? |
+| **D22** | Intent-specific global navigation/scroll ownership | Does Back/Forward restore reading position without an old hash or mount effect overriding it? Do direct tab clicks align content? Do repeated identical Pixel/Android and iOS Safari gesture journeys retain attempt/failure counts and first-paint/settling traces, rather than accepting a single success or retry-until-green? |
 | **D23** | Applicable WCAG 2.2 A/AA route/state coverage | Are actual backgrounds/states and shared fixes checked? Are manual keyboard/screen-reader, zoom and real-session coverage explicit, with third-party limitations and no inflated certification claim? |
 
 ### 17. Additional reviewer questions
@@ -420,3 +420,20 @@ Approve | Approve with follow-ups | Changes required | Blocked
   endpoint, CMS, Explore placement or premature M11B/M12 card/hero work.
 - Check the real SQL/DTO fixture, 12 browser checks and eight clipboard comparisons
   against [M11A evidence](m11a-verification.md). Builder checks are not review signoff.
+
+
+### M12C review focus — scroll ownership and intermittent history
+
+- Compare the failing and passing first-frame traces, not only final coordinates.
+  Distinguish the owner’s exact Pixel report from local equivalent reproduction.
+- Review the bounded entry mirror, public destination-key ordering and opaque
+  older-browser fallback; preserve framework state and distinct same-URL entries.
+- Limit per-event scroll interception to known, interceptable same-document
+  traversals. Unknown/evicted entries, reloads, full documents and persisted pages
+  keep native behavior. No global manual scrollRestoration or forced focus.
+- Check active-tab selection without another history entry, all-kind sticky
+  clearance, old-hash reading positions and source/destination timing races.
+- Preserve filter/cursor/query/replace semantics, nested scrolling and account
+  boundaries. Explicit target observers must disconnect and yield to user input.
+- Use [M12C evidence](m12c-verification.md) and keep real Pixel/iOS gestures,
+  owner acceptance and this independent review open until actually performed.

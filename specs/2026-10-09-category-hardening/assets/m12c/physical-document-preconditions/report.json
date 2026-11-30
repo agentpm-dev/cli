@@ -1,0 +1,753 @@
+{
+  "status": "findings",
+  "build": {
+    "build_id": "XU8-ntDB68mqJ9JHQXnJN",
+    "next": "15.5.28",
+    "same_production_sources": true,
+    "source_manifest_sha256": "7eaab278221236a6f513f9a5dd23a48e675621a42cd3566707a91422e4c86b66",
+    "source_manifest": "source-checksums.json"
+  },
+  "results": [
+    {
+      "browser": "chromium",
+      "label": "docs-anchor-and-native-reload",
+      "network": "intercepted-GET-HEAD-only",
+      "id": "initialize-an-agent-manifest",
+      "expected": 272,
+      "status": "pass",
+      "url": "http://localhost:3305/docs/v0.1/getting-started/quickstart#initialize-an-agent-manifest",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 272,
+      "frames": [],
+      "events": [],
+      "search": null
+    },
+    {
+      "browser": "chromium",
+      "label": "filter-preserves-position",
+      "network": "intercepted-GET-HEAD-only",
+      "expected": 350,
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=zack&kind=tools",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 307,
+      "frames": [
+        {
+          "t": 386,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 419.3,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 436,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 452.6,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 469.3,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 486,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 502.7,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 519.4,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 536,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 552.7,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 569.4,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 586,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 602.6,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        }
+      ],
+      "events": [
+        {
+          "type": "input",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "navigate-api",
+          "navigationType": "replace",
+          "destination": "http://localhost:3305/explore?q=zack&kind=tools",
+          "sameDocument": true,
+          "canIntercept": true
+        },
+        {
+          "type": "layout-shift",
+          "t": 420.2999999523163,
+          "value": 0.25844328703703706
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "scroll",
+          "t": 436.1999999284744,
+          "y": 307,
+          "url": "http://localhost:3305/explore?q=zack&kind=tools",
+          "modernEntryKeyAvailable": true,
+          "ownFallbackIdPresent": false,
+          "persisted": null
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        }
+      ],
+      "search": {
+        "value": "zack",
+        "disabled": false,
+        "controlledValue": "zack"
+      }
+    },
+    {
+      "browser": "firefox",
+      "label": "docs-anchor-and-native-reload",
+      "network": "intercepted-GET-HEAD-only",
+      "id": "initialize-an-agent-manifest",
+      "expected": 272,
+      "status": "pass",
+      "url": "http://localhost:3305/docs/v0.1/getting-started/quickstart#initialize-an-agent-manifest",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 272,
+      "frames": [],
+      "events": [],
+      "search": null
+    },
+    {
+      "browser": "firefox",
+      "label": "filter-preserves-position",
+      "network": "intercepted-GET-HEAD-only",
+      "expected": 350,
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=zack&kind=tools",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 307,
+      "frames": [
+        {
+          "t": 367.06,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 373.52,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 381.3,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 388.14,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 395.1,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 402.04,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 408.98,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 415.94,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 422.88,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 429.42,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 436.8,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 443.72,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 450.66,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 457.6,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 464.54,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 471.5,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 478.44,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 485.38,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 492.32,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 499.28,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 506.16,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 513.16,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 520.1,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 527.04,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 533.26,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 541.02,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 547.86,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 554.82,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 561.78,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 568.7,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 575.26,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 582.44,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 589.58,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        }
+      ],
+      "events": [
+        {
+          "type": "input",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "navigate-api",
+          "navigationType": "replace",
+          "destination": "http://localhost:3305/explore?q=zack&kind=tools",
+          "sameDocument": true,
+          "canIntercept": true
+        },
+        {
+          "type": "scroll",
+          "t": 392,
+          "y": 307,
+          "url": "http://localhost:3305/explore?q=zack&kind=tools",
+          "modernEntryKeyAvailable": true,
+          "ownFallbackIdPresent": false,
+          "persisted": null
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        }
+      ],
+      "search": {
+        "value": "zack",
+        "disabled": false,
+        "controlledValue": "zack"
+      }
+    },
+    {
+      "browser": "webkit",
+      "label": "docs-anchor-and-native-reload",
+      "network": "intercepted-GET-HEAD-only",
+      "status": "failed",
+      "error": "Error: Reload did not retain anchor",
+      "url": "http://localhost:3305/docs/v0.1/getting-started/quickstart#initialize-an-agent-manifest",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 0,
+      "frames": [],
+      "events": [],
+      "search": null
+    },
+    {
+      "browser": "webkit",
+      "label": "filter-preserves-position",
+      "network": "intercepted-GET-HEAD-only",
+      "expected": 350,
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=zack&kind=tools",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 307,
+      "frames": [
+        {
+          "t": 396,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 406,
+          "y": 350,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 2465
+        },
+        {
+          "t": 424,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 433,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 448,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 461,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 475,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 489,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 503,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 516,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 531,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 545,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 563,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 572,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 586,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 600,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        },
+        {
+          "t": 614,
+          "y": 307,
+          "url": "/explore?q=zack&kind=tools",
+          "detail": false,
+          "height": 1207
+        }
+      ],
+      "events": [
+        {
+          "type": "input",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "zack",
+          "controlledValue": "zack",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "navigate-api",
+          "navigationType": "replace",
+          "destination": "http://localhost:3305/explore?q=zack&kind=tools",
+          "sameDocument": true,
+          "canIntercept": true
+        },
+        {
+          "type": "scroll",
+          "t": 424,
+          "y": 307,
+          "url": "http://localhost:3305/explore?q=zack&kind=tools",
+          "modernEntryKeyAvailable": true,
+          "ownFallbackIdPresent": false,
+          "persisted": null
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?_rsc=XLufF7LhTKheWvHn"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?q=zack&kind=tools&_rsc=N_IBoJ-XLULiCYq6"
+        }
+      ],
+      "search": {
+        "value": "zack",
+        "disabled": false,
+        "controlledValue": "zack"
+      }
+    }
+  ],
+  "failures": [
+    {
+      "browser": "webkit",
+      "label": "docs-anchor-and-native-reload",
+      "error": "Error: Reload did not retain anchor"
+    }
+  ],
+  "limitations": [
+    "Scripted browser actions, not native device gestures",
+    "No authenticated account writes; signed-in account forms and native bfcache acceptance remain manual"
+  ]
+}

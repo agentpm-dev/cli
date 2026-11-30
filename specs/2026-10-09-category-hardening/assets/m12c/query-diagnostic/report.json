@@ -1,0 +1,536 @@
+{
+  "status": "pass",
+  "results": [
+    {
+      "browser": "firefox",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 636.78,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 643.2,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 650.76,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 656.86,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 664.66,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 671.22,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 678.5,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 685.4,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 692.36,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 699.28,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 706.26,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 713.18,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 720.12,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 727.08,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 734.02,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 740.78,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 747.94,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 754.84,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 761.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 768.74,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 775.12,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 781.9,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 788.86,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 795.98,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 803.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 809.94,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 817.36,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 824.28,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 831.08,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 838.16,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 844.76,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 852.12,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 859,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 865.96,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 872.16,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 879.94,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 886.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 893.76,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 900.68,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 907.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 914.26,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "scroll",
+          "t": 636,
+          "y": 214,
+          "url": "http://localhost:3305/explore?q=zack",
+          "persisted": null
+        },
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "value": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "value": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 720,
+          "stack": "window.scrollTo@debugger eval code:13:18\n51176/f/<@http://localhost:3305/_next/static/chunks/app/layout-934ee5799c1fcfec.js:1:2738\nf@http://localhost:3305/_next/static/chunks/app/layout-934ee5799c1fcfec.js:1:3934\no1@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:88957\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94039\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:95993\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94702\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94572\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94572\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94356\niP@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:128306\niz@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:126698\nii@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:112810\niu@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:112163\niX@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:132934\nw@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:2147\nEventHandlerNonNull*1467@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:2526\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\n35698@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:76950\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\n84771@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:114\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\n18708@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:31540\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\n68538@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:133092\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\n33395/<@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:75493\nr@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:5199\nu@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:5538\n33395@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:75471\nr@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:128\ns@http://localhost:3305/_next/static/chunks/main-app-57511de0224da7c1.js:1:510\n@http://localhost:3305/_next/static/chunks/main-app-57511de0224da7c1.js:1:542\nr.O@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:519\nt@http://localhost:3305/_next/static/chunks/webpack-fbbdcf5f1140b4b7.js:1:3381\n@http://localhost:3305/_next/static/chunks/2744-2cafe64342c78fb9.js:1:51\n"
+        },
+        {
+          "type": "scroll",
+          "t": 721,
+          "y": 0,
+          "url": "http://localhost:3305/explore?q=m5b",
+          "persisted": null
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    },
+    {
+      "browser": "webkit",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 606,
+          "y": 0,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 619,
+          "y": 0,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 633,
+          "y": 0,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 650,
+          "y": 0,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 665,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 675,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 689,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 703,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 717,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 732,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 745,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 759,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 776,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 787,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 800,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 814,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 828,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 842,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 855,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "value": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "value": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 654,
+          "stack": "@web-inspector://bootstrap.js:29:27\n@http://localhost:3305/_next/static/chunks/2077-cb1e6e0c55dd5bcc.js:1:1754\np@http://localhost:3305/_next/static/chunks/2077-cb1e6e0c55dd5bcc.js:1:2942\no1@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:88958\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94041\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:95995\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94702\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94572\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94572\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94065\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94028\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94645\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:104216\nui@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:94356\niP@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:128306\niz@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:126700\nii@http://localhost:3305/_next/static/chunks/d6cc948c-10054310df543e4b.js:1:112810"
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Scripted browser actions, not native device gestures",
+    "No authenticated account writes; signed-in account forms and native bfcache acceptance remain manual"
+  ]
+}
