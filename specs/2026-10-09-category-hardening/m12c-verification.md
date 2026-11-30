@@ -1,7 +1,6 @@
 # M12C — navigation implementation and verification
 
-Builder record, 2026-11-29. M12C only. **S2-AC-23 and the milestone exit gate
-remain open pending post-production native-device acceptance and owner sign-off. Hosted CI passed (user-confirmed).** Previous M12B acceptance/CI is not this milestone's sign-off.
+Builder record, 2026-11-29. M12C only. **M12C is complete: implementation, local verification, independent restoration review and hosted CI have passed.** The owner approved carrying unexecuted native-device acceptance into Release Band 4 after production deployment. S2-AC-23’s final native/release acceptance remains open; those checks are not waived or claimed as performed.
 
 ## What changed
 
@@ -218,5 +217,14 @@ application dependencies are unchanged. The owner subsequently confirmed that al
 The owner confirmed all CI now passes after the API Card projection repair.
 Implementation, local checks, independent restoration review and hosted CI are
 complete. Production deployment has not been reported; the deferred real-device
-checks and final owner acceptance remain open. This is not a native-device pass
-or final M12C sign-off.
+checks and final owner acceptance remain open. This is not a native-device pass. M12C implementation is complete under the owner-approved Release Band 4 deferral below.
+
+## Milestone completion and Release Band 4 transfer
+
+M12C is marked complete for implementation, local verification, independent
+restoration review and hosted CI. The owner confirmed the remaining checks will
+be resumed at Release Band 4 after production deployment. The exact Pixel
+journey and repeated native gestures, iOS Safari/reload disposition, persisted
+bfcache and signed-in form/refocus checks remain on that release checklist.
+No native pass or final S2-AC-23 release acceptance is inferred from milestone
+completion.

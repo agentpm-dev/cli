@@ -1,7 +1,7 @@
 {
-  "status": "local_checks_complete_native_acceptance_pending",
+  "status": "milestone_complete_native_release_checks_deferred",
   "milestone": "12C",
-  "milestone_exit_gate_complete": false,
+  "milestone_exit_gate_complete": true,
   "build": {
     "build_id": "XU8-ntDB68mqJ9JHQXnJN",
     "next": "15.5.28",
@@ -74,5 +74,9 @@
   ],
   "native_acceptance_gate": "Deferred by owner to post-production-deployment Release Band 4; not waived or passed.",
   "api_ci_repair": "api-ci-repair/summary.json",
-  "hosted_ci_evidence": "All CI passed, user-confirmed after the API Card projection repair."
+  "hosted_ci_evidence": "All CI passed, user-confirmed after the API Card projection repair.",
+  "milestone_complete": true,
+  "native_release_acceptance_complete": false,
+  "s2_ac_23_final_acceptance_complete": false,
+  "completion_disposition": "Implementation, local verification, independent review and hosted CI complete; owner-approved transfer of unexecuted native acceptance to Release Band 4 after production deployment. No native pass or waiver claimed."
 }
