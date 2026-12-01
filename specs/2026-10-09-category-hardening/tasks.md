@@ -1495,18 +1495,43 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Implementation checklist**
 
-- [ ] Write product-focused explanation of developer reuse problem and common alternatives.
-- [ ] Define Agent Package versus six Component kinds versus Template.
-- [ ] Explain APDS semantics, Manager, Registry and compatible Runner without overpromising support.
-- [ ] Explain why this differs from copying Git repos or packaging individual Tools.
-- [ ] Link to real install/run/build flows and versioned APDS technical page.
-- [ ] Audit top nav, footer, breadcrumbs, category naming and search prompt language.
-- [ ] Replace product-controlled Agents labels with Agent Packages when referring to artifacts.
-- [ ] Retain Agent where referring to acting runtime behavior or machine `kind: agent`.
-- [ ] Avoid inflating unverified claims such as `works in every framework`.
-- [ ] Check meta title, H1/H2 and internal-link labels for category terms.
-- [ ] Capture anonymous reader comprehension feedback and necessary copy changes.
-- [ ] Record D18 route/design/claim rationale and Claude editorial review.
+- [x] Write product-focused explanation of developer reuse problem and common alternatives.
+- [x] Define Agent Package versus six Component kinds versus Template.
+- [x] Explain APDS semantics, Manager, Registry and compatible Runner without overpromising support.
+- [x] Explain why this differs from copying Git repos or packaging individual Tools.
+- [x] Link to real install/run/build flows and versioned APDS technical page.
+- [x] Audit top nav, footer, breadcrumbs, category naming and search prompt language.
+- [x] Replace product-controlled Agents labels with Agent Packages when referring to artifacts.
+- [x] Retain Agent where referring to acting runtime behavior or machine `kind: agent`.
+- [x] Avoid inflating unverified claims such as `works in every framework`.
+- [x] Check meta title, H1/H2 and internal-link labels for category terms.
+- [x] Capture anonymous reader comprehension feedback and necessary copy changes. Completion confirmed by the user on 2026-12-01; copy refinements are recorded in verification.
+- [x] Record D18 route/design/claim rationale and Claude editorial review. User confirmed Claude review passed with no findings on 2026-12-01.
+
+**M14A builder evidence — 2026-12-01:** [Verification and D18 rationale](m14a-verification.md)
+record the `06` HTML/comments/handoff mapping, shared primitives, truthful public
+selected-version example, cross-site terminology/claims audit and scoped docs
+link. The owner requested contextual homepage/Explore/docs links and **About** in
+the Develop footer; no primary-nav destination was added. Web tests pass **1,007
+tests / 129 files**, with typecheck, lint (five existing warnings), production
+build, formatter and MDX/source-link checks. Twelve local production-browser
+cases cover three engines at 320/390/768/1440, matching Landing's top gap and
+checking overflow, anchor clearance and homepage return. D18 rationale is
+recorded. **Claude review passed with no findings and owner visual inspection
+passed**, both user-confirmed on 2026-12-01. The user also confirmed the reader
+comprehension/copy item complete. Only hosted CI remains pending for M14A.
+**M14A's exit gate is not yet closed.** No M14B/M14C checklist item is closed.
+
+**Owner refinement follow-up:** Restore the mock's Problem grid, preferred copy,
+inset handoff visual, execution subtitles/bullets and ecosystem grid. Use the
+selected example's generated identity in both illustrations; simplify the starter
+command treatment; add the passive active-section marker and full-width hero
+divider. Desktop ecosystem cells have equal heights and bottom-aligned example
+links. The compact subtitle and illustration typography follow the owner's
+feedback. Refinement suite: **1,008 tests / 130 files**, plus **16 focused tests**
+after final visual/copy changes. See updated [verification](m14a-verification.md)
+and `assets/m14a/refinement/` for current-source evidence; first-pass evidence is
+retained separately.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1538,6 +1563,7 @@ This gives each published Agent Package an intelligible composition and executio
 - [ ] Use unique descriptive titles/H1/H2 and category-related anchor text.
 - [ ] Check canonical behavior for new routes and parameterized Explore URLs.
 - [ ] Validate OG/social images have truthful public selected-version data.
+- [ ] **Decide whether the `pages` sitemap should still fail whole when the docs API is unavailable.** Noted during M14A review, 2026-12-01; pre-existing, not introduced by that milestone. `agentpm-web/src/lib/sitemap.ts` builds the `pages` child map by first fetching docs versions and each version's sidebar, and throws on either (`Sitemap docs versions unavailable` at line 22, `Sitemap docs sidebar unavailable` at line 26). `src/app/sitemap/[id]/route.ts` awaits `getSitemapEntries` with **no try/catch**, so the throw propagates and `/sitemap/pages.xml` returns **500** rather than a partial map. The blast radius is wider than docs: that one map also carries every static route — `/`, `/agent-package-management`, `/pricing`, `/explore`, `/blog`, `/privacy`, `/terms`, `/status` — plus every `APDS_CATALOG` path including `/standards/agentpm/1.0.0`, and the blog slugs. So a docs-API hiccup makes the category page and the APDS reference undiscoverable for as long as it lasts, and crawlers see an error rather than a shorter list. The `registry-N` maps are unaffected, being served from a separate backend source. Fail-loud is a defensible choice — a silently shrinking sitemap is its own hazard — but it is currently implicit rather than decided. Either keep it and say so in the code, or degrade: emit the static and catalog entries, omit only the section that failed, and surface the failure through logging rather than a 500. Settle it here because this milestone owns sitemap and crawlability, and because the category route added in M14A now depends on that map for discovery.
 - [ ] **Give package routes per-package OG and Twitter images instead of the single site-wide default.** Today `lib/seo.ts` hands every route the same static `/og.png` (74 KB), so pasting any package link into Slack, Discord, LinkedIn or Reddit produces a preview with no package name, version or composition. This benefits every link already shared and is **independent of M11B's Card decision** — if the Card endpoint is built, the two share a renderer; if D16 defers, package-specific previews still ship. Values come from the selected version and carry no verification, conformance or runnability claim.
 - [ ] **Understand that Google Search does not read `og:image`, and wire the separate mechanism it does read.** Social unfurls use `og:image` and Twitter uses `twitter:image`, but Google selects search thumbnails from **page content and structured data**. Add per-package `schema.org` structured data to the package detail routes exposing name, description, version, publisher and an `image`, and set the **`max-image-preview:large`** robots directive — without it Google typically shows a small thumbnail or none, wasting whatever image is supplied. A dynamically generated image is entirely acceptable to Google; what it requires is a stable, crawlable URL returning a real image with the correct content type, which `robots.ts` already permits.
 - [ ] **Verify whether `src/app/head.tsx` is dead code before relying on anything in it.** It holds the only structured data in the codebase — a site-level `WebSite` + `SearchAction` JSON-LD block — but `head.tsx` was a Next 13 beta convention **removed in 13.2** in favour of the Metadata API, this project is on Next 15.5.28, `layout.tsx` uses `export const metadata`, and nothing imports the file. Confirm with a live `view-source` or fetch of the rendered HTML rather than by reading the file. If it is dead, that site-level structured data is currently shipping to nobody and must be reimplemented through the Metadata API or a rendered `<script type="application/ld+json">` before any search-presence claim is made.

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "docs_targets": [
+    "/docs/latest/cli/harness",
+    "/docs/latest/cli/init",
+    "/docs/latest/getting-started/quickstart"
+  ],
+  "updated_mdx_compiles": true
+}

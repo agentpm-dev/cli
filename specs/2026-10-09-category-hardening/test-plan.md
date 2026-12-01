@@ -259,6 +259,22 @@ The `agentpm init` invocation and `agentpm lint` without flags are based on exis
 - **T-WEB-07:** Agent Package Card variants share actual identity/description/version/composition/provenance data; mobile truncation/accessibility/OG dimensions acceptable, no false “production ready”.
 - **T-WEB-08:** APDS reference, category explainer, pricing and existing detail routes: canonical/index/robots/sitemap/OG/social previews and noindex Explore-query boundaries match Stage 1 behavior; no duplicate indexable parameter URLs.
 - **T-WEB-09:** Pricing correctly reflects public packages/Components free, private namespace plans, Team sharing. Checkout/login unchanged and public Explore accessible.
+
+**M14A builder evidence (2026-12-01):** [D18 and S2-AC-17 mapping](m14a-verification.md)
+records the educational route, SSR definitions/reading order, selected public
+release example and missing/sparse cases, contextual links, exact human kind
+labels, canonical/index/social/sitemap contracts and unchanged public/billing
+access. Full web suite: **1,007 tests / 129 files**; typecheck, lint, production
+build and native formatter pass (five existing lint warnings). The changed MDX
+compiles and documentation links resolve to real source pages. Twelve local
+production-browser cases cover Chromium/Firefox/WebKit at 320/390/768/1440:
+layout/prose floor, matching Landing hero gap, direct and clicked anchors, and
+homepage thesis arrival/Back. This is anonymous browser-engine evidence, not
+native gesture, authenticated billing or newcomer comprehension acceptance.
+Claude review passed with no findings and owner visual inspection passed
+(user-confirmed 2026-12-01). The user also confirmed the reader comprehension/copy
+item complete; only hosted CI remains pending for M14A.
+M14B owns the remaining pricing/SEO portions of S2-AC-17.
 - **T-WEB-10:** Visual regression reference from actual current site: brand tokens/elevation/floating cards/icons preserved except where the signed D21 list deliberately adopts or adapts a mockup treatment; mockups never the source for copy or any displayed value; color contrast, keyboard, narrow viewport and text overflow checked.
 - **T-WEB-12:** Global layout and shell (M8B.1). Assert exactly **one** implementation of each global element — header (anonymous and authenticated variants), page canvas, section card, kind tokens, grid primitives, footer — with no competing second implementation anywhere in the codebase. Verify global search in the header does not regress Stage 1 search behavior, query URLs, facets or cursor state. Verify SSR metadata, canonical links and robots behavior from Stage 1 M7 still hold on every migrated route. Confirm the shipped per-kind tone assignment and the generated per-package identity gradient are preserved unchanged (and centralized rather than re-chosen); confirm identity surfaces (Card, Explore results, detail identity, composition nodes) render generated avatars with kind carried by tone/label alongside, while category surfaces (facet rail, kind filters) may use compact glyphs and no glyph stands in for a specific package's identity; confirm the signed **D21** adopt/adapt/reject list exists and predates implementation, and produce a **token-by-token diff annotated against that list** — every adopted treatment named on it, nothing adopted that is not — alongside before/after screenshots of the live production site at desktop, tablet and narrow widths. Check header nav collapse, facet rail behavior, card reflow, keyboard focus order, visible focus states, ARIA labels on icon-only controls, and reduced-motion handling. Confirm the recorded route adoption order matches what actually shipped, and that any route still on the old shell is explicitly named with a migration owner.
 

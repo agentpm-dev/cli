@@ -1,0 +1,488 @@
+{
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 91,
+        "header": 67
+      },
+      "deep": {
+        "top": 91,
+        "header": 67
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 139.75,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.5,
+        "header": 116
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.5,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.625,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.625,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 91,
+        "header": 67
+      },
+      "deep": {
+        "top": 91,
+        "header": 67
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 139.75,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 91,
+        "header": 67
+      },
+      "deep": {
+        "top": 90.5625,
+        "header": 67
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 139.75,
+        "header": 116
+      },
+      "deep": {
+        "top": 140.34375,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.5,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.6875,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.625,
+        "header": 116
+      },
+      "deep": {
+        "top": 140.3125,
+        "header": 116
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    }
+  ],
+  "externalAuthErrors": [],
+  "scope": "Local GET/HEAD only; browser engines, not physical-device gesture evidence"
+}

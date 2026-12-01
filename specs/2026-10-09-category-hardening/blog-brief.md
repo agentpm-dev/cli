@@ -235,3 +235,15 @@ with release evidence. Independent Claude review and owner visual acceptance are
 (user-confirmed 2026-12-01), as is the real signed-in pinning/moving/removing smoke.
 All hosted CI passed after the cross-spawn fix (user-confirmed 2026-12-01).
 M13B is complete; production deployment and native-device acceptance are not claimed.
+
+### M14A builder note — 2026-12-01
+
+The new category explanation can support a future developer introduction: why
+reuse the complete authored system, how independently versioned Components fit,
+and why installation and execution remain separate. Use the real selected public
+release when demonstrating a package; do not copy the mock's old snapshot or
+imply universal Runner compatibility. [D18 and verification](m14a-verification.md)
+capture the narrative and source boundaries. Claude review passed with no findings
+and owner visual inspection passed (user-confirmed 2026-12-01). The user also
+confirmed the reader comprehension/copy item complete. Hosted CI remains pending; this is
+an editorial lead for the later content pipeline, not a published announcement.
