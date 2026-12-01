@@ -5,7 +5,7 @@
     "1440-templates.png": "27f4ebdb63da864f9cf27667269f4eed5f52f0fbc0a21a5e2332fa7e69482f6b",
     "390-components.png": "cc87c16359db2a9538de651581ba70282e7ffc7ecd1a3cf2ec69381312692087",
     "390-query.png": "6332f690c3b2371d970fa5e257ee2244c17cf54aa36bca0bf4723db9aff0bea6",
-    "README.md": "a783b4fc6a57fee2aa0645fe8c44b6a0901592fdbb00291c579ed05b88ecce74",
+    "README.md": "338c37369a2497493c0a2972657e69ca1755b17ddc24c75d4c31ae4097b414d9",
     "after-1440.png": "fe74f57eec481e37ed358977acd45743b6b073f4f886b7523b1e4affd004912f",
     "after-320.png": "3a8a84cfac9e0f452730d2ef181c07f2629f0549d7b217e24ce26fe124deab39",
     "after-390.png": "66d3484171e23353c861d0838027c0766fe22b95d8e7b082d39c0296b6571726",
@@ -17,6 +17,7 @@
     "before-1440.png": "13f76c3ba82c3a753ff062b899749170937a5a661bb983500dea02d20455e158",
     "before-390.png": "e5d56cb376e826acd783d07afe29809539d10aff51e5adc36318304734e03f49",
     "browser.mjs": "85b3ac9e9bf87730833ea5c23dd1ada358595eed71f9d1fd8b7fe5b0b7dcb7c7",
+    "ci-driver-followup.json": "b0cf318c3d59c3ac6aecc2df630f9cbfb013abc7d4bf9941fab72f66c9bf0c36",
     "core-before-readiness-fix.json": "394c31b82494bbcfb2fc86640c7ad8eca69f45c3627e27d93f5d66a7e2b86dca",
     "final-interactions.json": "069aa33f553fc4bfd645fd2a1e342c7b808cbd44da71b2ca21f7b8314e91fa29",
     "final-responsive.json": "1c090bcfd820de7b82c3a766dacd605cd5cd968135da8392a5ab4fcac980fa2b",
@@ -39,6 +40,12 @@
     "logs/new-test-hooks.log": "51e117c97ca50e56945a6be5f294f4091c0591136c47b05a1327ff93860901d9",
     "logs/pending-test-lint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "logs/pending-test.log": "c7aac80f477b9b9656f8080d9b6f26f810e2cfd19ee445c671a9e9e71e574d95",
+    "logs/psycopg-fix-hooks.log": "e45f8160cacf56bb151c9d2a6dc0889028d2a76dad604c3d804d4b6219ed3bd9",
+    "logs/psycopg2-regression.log": "50e3b68acfb385cf83f6cadcb2c0b3622929621759dc21377b17a44bf03cfbdb",
+    "logs/psycopg3-before.log": "82caca7c20b4109a20c1df0c57b4eae3ae1e17e16bb960315507b5f675e503a7",
+    "logs/psycopg3-full-search.log": "355b3e023742c21da55b58660706d3ccfb6bc207a74b63f65a6e210997d16138",
+    "logs/psycopg3-full.log": "fbe616f0c025e8b910ee2c696c39579a4967c3a31dcfc48a5a7c89498f2b293c",
+    "logs/psycopg3-regression.log": "c752abff0ec82a7a221b4cf651421b785bb71ff710d7576b7caae4cdaddccc1f",
     "logs/stage1-parity.log": "b3a974df78943c5f4551792a03d475b144d2ed918863b054e645438ce1c37cc6",
     "logs/types.log": "3454ae1a324749b332705827454510334049bb70bf2d27636f8710c7581187c3",
     "logs/visible-pills-tests.log": "22bb24e487b7c28c1a44707d65190a263ca8fde60629c63c33ddf32b4cab4941",
@@ -46,6 +53,6 @@
     "query-plan.json": "7a2ffd540bfb146d572c7df5ded7aefa6fa911bbf510e8cd628a4fbda408ce8f",
     "source-pins.json": "6d3be45ceda7bba20f7f9a29271561cf64e689cd5786334164d70b5fd175786c",
     "stage1-parity.json": "2e3ad92da526804897a48a0742c2858cfb93f31c31506ac1d78abcc9a28d8af1",
-    "summary.json": "0cc3a68794c7f93a99699e9980a6d4cca103a0148186f9d62cf542ce4361d5de"
+    "summary.json": "75f5730b067cf66f988323c5e1ad294d69cfc840a41ff28cb1be2818e1c1a1b0"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "status": "builder_checks_passed",
+  "status": "milestone_complete",
   "milestone": "Stage 2 M13A",
   "web": {
     "tests": 963,
@@ -10,9 +10,9 @@
     "build_exit": 0
   },
   "api": {
-    "tests": 1078,
+    "tests": 1079,
     "skipped_other_opt_in": 198,
-    "subtests": 453,
+    "subtests": 465,
     "all_m13a_postgres_pyway_tests_executed": true,
     "new_test_file_all_hooks_pass": true,
     "full_hooks": "existing Pylint findings and eight low-confidence Bandit SQL-composition findings remain; reproduced on baseline"
@@ -44,10 +44,12 @@
   "migration_crc32": "953CEDE9",
   "built_web_runtime_matches": true,
   "claude_review": true,
-  "hosted_ci": false,
+  "hosted_ci": true,
   "owner_final_visual_signoff": true,
   "native_device_acceptance": "Release Band 4, unchanged M12C deferral",
   "scope": "Real local API/web and isolated PostgreSQL; synthetic fixtures plus local public catalog; anonymous public Registry GETs confirm two historical Tool metadata cases; no production writes, deployment, new publication or paid model",
   "historical_public_tool_checks": 2,
-  "claude_review_evidence": "User confirmed full review passed with no findings, including item 42 structural Stage 1 parity review."
+  "claude_review_evidence": "User confirmed full review passed with no findings, including item 42 structural Stage 1 parity review. This approval predates the SQL driver follow-up; its local verification is recorded separately.",
+  "ci_driver_followup": "ci-driver-followup.json",
+  "hosted_ci_evidence": "User confirmed all CI passed after the Registry psycopg driver follow-up."
 }

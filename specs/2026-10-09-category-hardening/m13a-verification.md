@@ -2,7 +2,8 @@
 
 Builder handoff, 2026-11-30. Independent Claude review passed with no findings
 (user-confirmed, including item 42). Final owner visual acceptance is approved
-(user-confirmed). Hosted CI remains pending. This record does not close M13B or Release Band 4.
+(user-confirmed). All hosted CI passed after the Registry driver fix
+(user-confirmed). **M13A is complete.** This record does not close M13B or Release Band 4.
 
 ## Delivered scope and decisions
 
@@ -106,8 +107,8 @@ unchanged.
 
 ## Verification and acceptance mapping
 
-Final local results: **963 web tests**; **1,078 API tests**, 198 unrelated opt-in
-skips and 453 passing subtests; **137 final browser cases**, including 90 repeated
+Final local results: **963 web tests**; **1,079 API tests**, 198 unrelated opt-in
+skips and 465 passing subtests; **137 final browser cases**, including 90 repeated
 Back journeys across all three groups and all three engines. Typecheck, web lint
 (with five existing warnings), production build and formatting pass.
 
@@ -162,9 +163,36 @@ existing Trending order. The regression that ranks Tool identity above an Agent
 and filters private results also holds this behavior. This is user-reported
 independent review evidence, separate from the builder’s recorded parity runs.
 
+## Registry CI driver follow-up
+
+CI exposed a PostgreSQL parameter-typing failure with psycopg 3. The original
+local PostgreSQL runs used psycopg2, whose client-side binding masked untyped NULL
+parameters. Reproducing with psycopg 3 failed before the fix. Nullable namespace,
+recency, package-kind and pagination guards now cast the parameter to its expected
+SQL type at the NULL check. No ORDER BY or rank function changed, and V1.108 remains
+frozen. The downstream aborted-transaction errors were consequences of the initial
+SQL failure.
+
+A real PostgreSQL regression covers package, Namespace and mixed first/next/back
+pages for all four sorts, plus switching nullable filters to concrete values. Both
+drivers pass the affected set: **93 tests and 80 subtests each**. The complete suite
+with psycopg 3 and the search fixture enabled passes **1,079 tests and 465 subtests**;
+198 unrelated opt-in tests remain skipped. CI now also runs the Explore fixture
+with psycopg2. Applicable hooks were rerun: formatting, Flake8 and mypy pass; the
+previously recorded Pylint/Bandit findings remain.
+
+One broader probe enabled unrelated release-migration fixtures against the search
+database name. Their explicit database-name safety guard correctly refused setup
+(194 errors); this is retained in `logs/psycopg3-full.log`, not counted as a passing
+run. The corrected full-suite command leaves those unrelated fixtures opt-in.
+
+[Follow-up source pins and results](assets/m13a/ci-driver-followup.json) identify the
+four changed API files. Original builder source pins and browser reports remain
+historical evidence; the UI is unchanged by this follow-up. Claude’s recorded
+approval predates this fix. The user subsequently confirmed all hosted CI passed.
+
 ## Still open
 
-- Hosted CI for this changeset.
 - Production migration/deployment and native-device release smoke checks at Release
   Band 4. Prior M12C native-device deferral is unchanged.
 - M13B namespace catalog work and other future milestones are not implemented or

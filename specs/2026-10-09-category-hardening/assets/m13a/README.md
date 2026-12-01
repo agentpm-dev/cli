@@ -6,6 +6,10 @@ navigation sources, approved mock/handoff hashes and isolated production build I
 `checksums.json` covers the committed evidence files; it is a local audit manifest,
 not a Registry verification claim.
 
+`ci-driver-followup.json` records the Registry CI repair and updated API source
+hashes. It supplements the original builder pins: explicit nullable SQL casts are
+verified with psycopg 3 and psycopg2. The original browser evidence is unchanged.
+
 ## Final checks
 
 - Web: `pnpm test`, `pnpm typecheck`, `pnpm lint`, scoped native Prettier and `pnpm build`.
