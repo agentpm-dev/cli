@@ -212,3 +212,15 @@ account-state acceptance. These can support a future accessibility/process
 example, but do not establish full WCAG certification. Zack confirmed M12B
 independent Claude review passed with no findings and all hosted CI passed on
 2026-11-29, completing M12B. Production release remains pending.
+
+
+## M13A: useful browsing without changing search relevance
+
+A future product walkthrough can show one live Registry list for Agent Packages,
+independently reusable Components and Templates, with actual per-kind metadata
+instead of eight interchangeable cards. Keep editorial Featured separate from
+measured Trending; explain the automatic Newest fallback and explicit sort choice.
+The engineering angle is preserving existing query/cursor semantics while indexing
+manifest facets before allowing filter-only browsing. [Builder evidence](m13a-verification.md)
+contains parity, PostgreSQL/Pyway and browser verification. Do not announce release,
+independent review or native-device acceptance before those gates pass.

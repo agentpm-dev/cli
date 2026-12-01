@@ -1,0 +1,49 @@
+{
+  "fixture_rows": 50000,
+  "plan": [
+    {
+      "Plan": {
+        "Node Type": "Bitmap Heap Scan",
+        "Parallel Aware": false,
+        "Async Capable": false,
+        "Relation Name": "tool_search_index",
+        "Alias": "s",
+        "Startup Cost": 28.35,
+        "Total Cost": 183.47,
+        "Plan Rows": 45,
+        "Plan Width": 16,
+        "Actual Startup Time": 0.011,
+        "Actual Total Time": 0.058,
+        "Actual Rows": 50,
+        "Actual Loops": 1,
+        "Recheck Cond": "(agentpm_search_facets(manifest, runtime) && '{knowledge_mode:vector}'::text[])",
+        "Rows Removed by Index Recheck": 0,
+        "Filter": "(kind = ANY ('{knowledge}'::text[]))",
+        "Rows Removed by Filter": 0,
+        "Exact Heap Blocks": 50,
+        "Lossy Heap Blocks": 0,
+        "Plans": [
+          {
+            "Node Type": "Bitmap Index Scan",
+            "Parent Relationship": "Outer",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Index Name": "tool_search_manifest_facets_gin",
+            "Startup Cost": 0.0,
+            "Total Cost": 28.34,
+            "Plan Rows": 45,
+            "Plan Width": 0,
+            "Actual Startup Time": 0.006,
+            "Actual Total Time": 0.006,
+            "Actual Rows": 50,
+            "Actual Loops": 1,
+            "Index Cond": "(agentpm_search_facets(manifest, runtime) && '{knowledge_mode:vector}'::text[])"
+          }
+        ]
+      },
+      "Planning Time": 0.294,
+      "Triggers": [],
+      "Execution Time": 0.066
+    }
+  ]
+}

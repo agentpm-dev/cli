@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>@zack · Publisher catalog · AgentPM Stage 2 M13B design reference</title>
+<meta name="description" content="Stage 2 M13B publisher catalog design reference. Reuses the approved AgentPM hierarchy, rows, cards, and shell." />
+<style>
+/*
+  ════════════════════════════════════════════════════════════════════════════
+  AGENTPM STAGE 2 — M13B · NAMESPACE PUBLISHER CATALOG
+  DESIGN DECISIONS / CODEX + CLAUDE HANDOFF — November 30, 2026
+  ════════════════════════════════════════════════════════════════════════════
+
+  STATUS / AUTHORITY
+  - Reviewed M13B design mock, not production implementation or API contract.
+  - Use current spec.md §9.1 / §§12–15, tasks.md M13B (D11, S2-AC-14),
+    Stage 1 namespace behavior, and the four previously approved HTML mocks.
+  - The approved visual reference governs structural intent; production copy,
+    real data, shared design tokens, permissions, and route semantics win.
+  - DO NOT transplant this file's custom CSS, browser-only filters, identity
+    generator, role switch, pagination or static sample records into React.
+
+  ONE PAGE, TWO PURPOSES
+  1. PUBLISHER SHOWCASE = namespace identity and publisher-selected pins.
+     Pins are ABOVE the horizontal hero boundary, independently curated, and
+     may highlight ANY eligible artifact kind. Not "pinned Agents only".
+  2. PUBLISHER CATALOG = one Explore experience, hard-scoped to this namespace.
+     Agent Packages, Components and Templates are three PEER category groups,
+     NOT three independent inventories, search indexes, or cursor streams.
+     Namespace is a publisher identity, NOT a fourth artifact category.
+
+  SHARED APP INFRASTRUCTURE (DO NOT FORK)
+  - M8B.1: shipped full-bleed sticky global header, mobile search, dark slate
+    surfaces/tokens, 1400px canvas, shared footer, kind colors & identity marks.
+  - M13A: the EXACT Explore search/facet state, category shortcuts, checkbox
+    selection, rows, sorting, URL state, cursor pagination and empty states.
+    Server-enforce the namespace constraint BEFORE counts/results are returned.
+  - M12C/D22: navigation ownership, history, cursor and scroll restoration.
+  - Shared enriched package-card primitives for pins; do not rebuild a custom
+    card or a separate namespace package-row component. Generated identity marks
+    denote individual artifacts; neutral monochrome marks denote categories.
+
+  LOCKED LAYOUT / CATEGORY CONTROLS
+  - Open namespace identity first; publisher-curated pinned cards next, inside
+    the quiet showcase hero. ONE divider then starts the browse experience.
+  - The three group shortcuts are immediately ABOVE filters / search / rows.
+    Never place category shortcuts in the publisher identity above the pins.
+  - The rail uses CHECKBOXES, as in Explore — NOT single-select radio controls.
+    Support multiple types simultaneously, plus hierarchical Components:
+      Tool, Skill, Knowledge, Memory Blueprint, Instruction Profile, Loop.
+    Agent Package and Template are peers, not subtypes of Components.
+    The three large shortcuts select/toggle an entire group; the checkbox rail
+    supports combined selections (e.g., Agent Packages + Templates, Tools +
+    Skills). Keep selected state, pressed state and contextual copy synchronized.
+  - Production MUST use M13A's precise existing multi-select rules, including
+    facet group operators, rather than porting this preview's local examples.
+  - No arbitrary Agent boost or category balancing. Pins are explicitly curated
+    and OUTSIDE the rank/sort result set. Rows use M13A's package density.
+
+  STICKY NAMESPACE CONTEXT
+  - Dock compact avatar, breadcrumb, @handle, visibility beneath the existing
+    global nav as the original identity leaves view, reversing on scroll-up.
+    Account for mobile header height and sticky-safe navigation anchors.
+  - No package version picker and no additional package-detail sticky tab bar.
+    Reuse the app's existing sticky/detail primitives rather than this demo JS.
+
+  STAGE 1 SECURITY / FUNCTIONAL GUARANTEES
+  - Preserve Owner/Admin any-kind pin reorder/remove/add; anonymous visitors
+    have no mutation controls. Pin visibility and absent/yanked pins must be
+    handled intentionally, without leaking inaccessible package information.
+  - Enforce public/private authorization in the Registry service. Do NOT fetch
+    registry-wide results then filter client-side. Private names, DTOs, counts,
+    search suggestions and recent activity must not leak to anonymous viewers.
+  - Preserve real publisher name/identity, permission controls, settings and
+    billing routes. No new auth or management endpoint implied by this mock.
+  - Distinguish namespace publishing/signature policy from actual author
+    signatures and Registry attestations on individual releases. "Signed"
+    never implies independently verified safety.
+  - Recent activity below the catalog navigates to exact artifact VERSION and
+    observes the same visibility rules. Omit absent activity rather than fake it.
+  - Verification: no/some/missing/yanked/hidden pins; all eight pin kinds;
+    public vs Owner/Admin, query/filter/sort/URL/cursor equivalence to scoped
+    Explore, mobile/focus/sticky behavior and current DTO compatibility.
+    Claude review: D11, no private-data leakage and no type-priority distortion.
+
+  PREVIEW LIMITATIONS
+  - Sample package names/details are drawn from supplied references and are
+    deliberately INCOMPLETE; the captured '50 packages' is not a live count.
+  - Interactive kind filters, sample facets, pagination, pins and role switch
+    below are ONLY browser demonstrations, not proof of live API consistency.
+  - Static activity routes/link targets are placeholders for the existing
+    route components. No demo result order or count is a live claim.
+  ════════════════════════════════════════════════════════════════════════════
+*/
+:root { color-scheme:dark; --bg:#020617; --panel:rgba(15,23,42,.52); --sunken:rgba(2,6,23,.58); --line:#1e293b; --soft:#334155; --white:#f1f5f9; --muted:#94a3b8; --dim:#64748b; --sky:#38bdf8; --amber:#fbbf24; --indigo:#a5b4fc; --rose:#fda4af; --fuchsia:#f0abfc; --teal:#5eead4; --cyan:#67e8f9; --lime:#bef264; --emerald:#6ee7b7; }
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;min-width:320px;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;line-height:1.48} button,input,select{font:inherit} button{cursor:pointer} a{color:inherit;text-decoration:none} a:hover{text-decoration:underline} button:disabled{cursor:not-allowed;opacity:.35} :focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:5px} .mono,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .muted{color:var(--muted)} .dim{color:var(--dim)} .bright{color:var(--white)} .wrap{max-width:1400px;margin:0 auto;padding-left:26px;padding-right:26px} .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0} [hidden]{display:none!important}
+.site-nav{position:sticky;top:0;z-index:50;background:rgba(2,6,23,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)} .nav-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:24px;min-height:63px} .brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.03em;white-space:nowrap} .brand-mark{height:32px;width:32px;background:linear-gradient(135deg,#0ea5e9,#c026d3);border-radius:10px} .global-search{display:flex;align-items:center;height:37px;background:rgba(15,23,42,.7);border:1px solid var(--line);border-radius:9px;padding:0 12px;gap:10px;max-width:830px;width:100%;justify-self:center}.global-search svg{width:16px;height:16px;stroke:var(--dim);flex-shrink:0}.global-search input{border:0;background:transparent;outline:0;color:#cbd5e1;min-width:0;flex:1;font-size:13px}.global-search kbd{font-family:inherit;font-size:10px;color:var(--dim);border:1px solid var(--soft);border-radius:4px;padding:2px 5px}.nav-links{display:flex;align-items:center;gap:19px;white-space:nowrap;font-size:13px;color:#cbd5e1}.nav-links a:hover{color:#fff}.account{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1e293b;font-size:13px}.global-mobile{display:none;border-top:1px solid var(--line);padding-top:8px;padding-bottom:9px}
+.hero-band{position:relative;border-bottom:1px solid rgba(51,65,85,.6);background:radial-gradient(900px 300px at 14% -38%,rgba(56,189,248,.12),transparent 72%),radial-gradient(670px 280px at 87% -37%,rgba(168,85,247,.085),transparent 70%),linear-gradient(180deg,rgba(30,41,59,.34),rgba(2,6,23,0) 90%)}.hero-band:before{content:'';pointer-events:none;position:absolute;inset:0;background-image:linear-gradient(to right,rgba(148,163,184,.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(148,163,184,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 98%)} .hero-band .wrap{position:relative;padding-top:26px;padding-bottom:30px}.breadcrumbs{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--dim);margin-bottom:24px}.breadcrumbs a:hover{color:var(--muted)}.identity{display:flex;align-items:flex-start;justify-content:space-between;gap:22px;flex-wrap:wrap}.identity-main{display:flex;align-items:flex-start;gap:16px;min-width:0}.ns-avatar{display:grid;place-items:center;flex-shrink:0;width:63px;height:63px;border:1px solid #334155;border-radius:17px;background:linear-gradient(145deg,#243247,#111d30);font-size:24px;font-weight:650;color:#c7d2fe}.title-line{display:flex;align-items:center;flex-wrap:wrap;gap:11px}.identity h1{font-size:29px;line-height:1.2;letter-spacing:-.04em;margin:0;font-weight:675}.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:3px 9px;border:1px solid var(--soft);font-size:11px;color:#cbd5e1}.identity .desc{margin:8px 0 0;font-size:14px;color:#cbd5e1}.identity .sub{margin-top:5px;font-size:12px;color:var(--dim)}.identity-side{min-width:225px;text-align:right}.ns-total{font-size:13px;color:#cbd5e1}.ns-total b{font-size:18px;color:white;font-weight:650}.identity-actions{display:flex;gap:9px;justify-content:flex-end;margin-top:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;border-radius:8px;border:1px solid var(--soft);background:rgba(15,23,42,.55);font-size:12px;font-weight:500;color:#cbd5e1;white-space:nowrap}.btn:hover:not(:disabled){background:#1e293b;border-color:#475569;text-decoration:none}.btn-accent{color:#7dd3fc;background:rgba(14,165,233,.08);border-color:rgba(14,165,233,.3)}.mock-mode{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:11px;justify-content:flex-end;margin-top:11px}.mock-mode select{background:#0f172a;border:1px solid var(--soft);color:#cbd5e1;border-radius:6px;padding:4px 8px;font-size:11px}
+.group-intro{margin-top:26px;border-top:1px solid rgba(51,65,85,.55);padding-top:20px}.micro-heading{font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.105em;margin:0 0 10px}.shortcut-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.shortcut{display:flex;text-align:left;align-items:center;gap:13px;min-height:80px;padding:13px 16px;background:rgba(15,23,42,.42);border:1px solid var(--line);border-radius:12px;transition:background .15s,border-color .15s}.shortcut:hover{background:rgba(30,41,59,.57);border-color:#475569}.shortcut[aria-pressed=true]{border-color:rgba(56,189,248,.58);background:rgba(14,165,233,.085)}.shortcut-icon{display:grid;place-items:center;width:39px;height:39px;flex-shrink:0;background:rgba(2,6,23,.7);border:1px solid #334155;border-radius:10px;color:#94a3b8}.shortcut-icon svg{height:27px;width:27px}.shortcut-title{display:block;font-weight:630;color:#e2e8f0;font-size:13px}.shortcut-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:1px;line-height:1.4}.shortcut:hover .shortcut-icon{color:#e2e8f0}
+.main{padding-top:27px;padding-bottom:45px}.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:15px}.section-heading h2{font-size:16px;letter-spacing:-.02em;margin:0;font-weight:630}.section-heading p{font-size:12.5px;color:var(--muted);margin:5px 0 0}.minor-link{color:var(--sky);font-size:12px;white-space:nowrap}.minor-link:hover{color:#7dd3fc}.pinned-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.pinned-card{min-width:0;border:1px solid #26364a;border-radius:13px;background:rgba(15,23,42,.46);padding:15px;display:flex;flex-direction:column;min-height:205px;transition:border-color .15s}.pinned-card:hover{border-color:#475569}.pinned-header{display:flex;gap:11px;align-items:flex-start}.pkg-mark{height:38px;width:38px;flex-shrink:0;border-radius:9px;overflow:hidden;position:relative}.pkg-mark[data-kind="agent"]{border:1px solid rgba(100,116,139,.6);background:#020617;padding:3px}.pkg-mark[data-kind="skill"],.pkg-mark[data-kind="knowledge"],.pkg-mark[data-kind="memory"],.pkg-mark[data-kind="profile"],.pkg-mark[data-kind="loop"],.pkg-mark[data-kind="template"]{background:transparent}.package-title{font-size:12.5px;font-weight:600;color:#f1f5f9;min-width:0;overflow-wrap:anywhere}.package-title:hover{color:#7dd3fc}.pkg-details{min-width:0;flex:1}.pin-label{font-size:10px;line-height:1.2;color:#cbd5e1;border:1px solid #475569;border-radius:20px;padding:2px 6px;flex-shrink:0}.pkg-description{font-size:12px;color:var(--muted);margin:10px 0 12px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}.kind-chip{display:inline-flex;border-radius:5px;padding:2px 7px;border:1px solid;font-size:10.5px;line-height:1.3;font-weight:500;white-space:nowrap}.kind-chip[data-kind="agent"]{color:#fcd34d;border-color:rgba(180,83,9,.52);background:rgba(245,158,11,.12)}.kind-chip[data-kind="tool"]{color:#a5b4fc;border-color:rgba(67,56,202,.5);background:rgba(99,102,241,.12)}.kind-chip[data-kind="skill"]{color:#fda4af;border-color:rgba(190,24,93,.42);background:rgba(244,63,94,.11)}.kind-chip[data-kind="knowledge"]{color:#f0abfc;border-color:rgba(162,28,175,.42);background:rgba(217,70,239,.11)}.kind-chip[data-kind="memory"]{color:#5eead4;border-color:rgba(13,148,136,.42);background:rgba(20,184,166,.10)}.kind-chip[data-kind="profile"]{color:#67e8f9;border-color:rgba(8,145,178,.42);background:rgba(6,182,212,.09)}.kind-chip[data-kind="loop"]{color:#bef264;border-color:rgba(77,124,15,.52);background:rgba(132,204,22,.12)}.kind-chip[data-kind="template"]{color:#6ee7b7;border-color:rgba(5,150,105,.45);background:rgba(16,185,129,.10)}.pin-tags{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.kind-hint{font-size:11px;color:var(--dim)}.pinned-footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(51,65,85,.6);padding-top:10px;margin-top:auto;font-size:11px;color:var(--dim)}.pinned-footer .push{margin-left:auto}.pin-management{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px solid rgba(51,65,85,.4)}.pin-management button{padding:4px 8px;background:rgba(2,6,23,.22);border:1px solid var(--soft);border-radius:6px;font-size:10.5px;color:#cbd5e1}.pin-management button:hover:not(:disabled){background:#1e293b}.empty-pins{border:1px dashed #334155;border-radius:12px;padding:26px;background:rgba(15,23,42,.2);color:var(--muted);font-size:13px}.pinned-section{margin-bottom:27px}
+.activity{display:flex;align-items:flex-start;gap:22px;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:30px}.activity-heading{min-width:135px}.activity-heading h2{margin:0 0 3px;font-size:13px;font-weight:620}.activity-heading span{font-size:11px;color:var(--dim)}.activity-body{min-width:0;flex:1}.activity-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.activity-item{display:flex;align-items:flex-start;gap:8px;font-size:11.5px;color:#cbd5e1;min-width:0}.activity-dot{background:#38bdf8;border-radius:50%;width:5px;height:5px;margin-top:6px;flex-shrink:0}.activity-item a{overflow-wrap:anywhere}.activity-date{display:block;color:var(--dim);font-size:10.5px;margin-top:2px}.activity-toggle{margin-top:10px;border:0;padding:0;color:var(--sky);background:none;font-size:11px}.activity-expanded{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:11px;border-top:1px solid var(--line);padding-top:11px}
+.catalog-columns{display:grid;grid-template-columns:minmax(215px,3fr) minmax(0,9fr);gap:24px;align-items:start}.rail{min-width:0}.filter-panel,.catalog-toolbar{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:17px}.filter-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:11px;border-bottom:1px solid var(--line)}.filter-head h2{font-size:13px;margin:0;font-weight:620}.tiny-btn{border:0;background:transparent;color:var(--sky);font-size:11px;padding:0}.tiny-btn:hover{text-decoration:underline}.filter-group{padding:14px 0;border-bottom:1px solid var(--line)}.filter-group:last-child{border-bottom:0;padding-bottom:0}.filter-group h3{margin:0 0 8px;font-size:10.5px;color:var(--muted);font-weight:640;letter-spacing:.065em;text-transform:uppercase}.check{display:flex;align-items:center;gap:8px;font-size:12px;color:#cbd5e1;padding:3.5px 0;cursor:pointer}.check:has(input:checked){color:white}.check input{width:14px;height:14px;accent-color:#38bdf8;cursor:pointer;flex-shrink:0}.check.nested{padding-left:19px;color:var(--muted)}details.advanced{border-bottom:1px solid var(--line)}details.advanced:last-of-type{border-bottom:0}.advanced summary{cursor:pointer;display:flex;align-items:center;gap:6px;padding:12px 0;font-size:10.5px;font-weight:650;color:var(--muted);letter-spacing:.055em;text-transform:uppercase;list-style:none}.advanced summary::-webkit-details-marker{display:none}.advanced summary:before{content:'▸';font-size:12px;transform-origin:center;transition:transform .15s}.advanced[open] summary:before{transform:rotate(90deg)}.advanced .advanced-body{padding:0 0 12px}.qualifier{margin:6px 0 0;color:var(--dim);font-size:11px;line-height:1.45}.rail-secondary{margin-top:19px;border-top:1px solid var(--line);padding:16px 2px 0}.rail-secondary h3{font-size:12px;margin:0 0 9px;font-weight:620}.person{display:flex;align-items:center;gap:9px;color:#cbd5e1;font-size:11.5px}.person-icon{background:#1e293b;border-radius:50%;height:25px;width:25px;display:grid;place-items:center;font-size:11px}.policy-text{font-size:11px;color:var(--muted);line-height:1.55;margin:0 0 8px}.catalog-area{min-width:0}.catalog-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:13px}.catalog-heading h2{font-size:18px;letter-spacing:-.025em;font-weight:630;margin:0}.catalog-heading p{font-size:12.5px;color:var(--muted);margin:3px 0 0}.catalog-heading .all-link{font-size:12px;color:var(--sky);white-space:nowrap}.catalog-toolbar{padding:14px 16px}.toolbar-top{display:flex;flex-wrap:wrap;gap:10px}.search-control{display:flex;align-items:center;gap:9px;background:rgba(2,6,23,.5);border:1px solid var(--line);border-radius:8px;padding:0 11px;height:39px;flex:1;min-width:180px}.search-control svg{stroke:var(--dim);width:15px;height:15px;flex-shrink:0}.search-control input{background:transparent;outline:0;border:0;color:var(--white);flex:1;font-size:12.5px;min-width:0}.search-control input::placeholder{color:var(--dim)}.sort-select{border:1px solid var(--line);background:rgba(2,6,23,.5);border-radius:8px;color:#cbd5e1;padding:0 11px;font-size:12px;min-width:150px}.results-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}.results-meta b{color:#e2e8f0;font-weight:570}.active-chips{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.active-chip{border:1px solid #334155;background:#1e293b6f;border-radius:999px;font-size:11px;padding:2px 9px;color:#cbd5e1}.catalog-list{margin:12px 0 0;padding:0;list-style:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.catalog-row{display:grid;grid-template-columns:3px 38px minmax(0,1fr) auto;gap:14px;align-items:start;padding:15px 8px 15px 0;transition:background .15s;border-bottom:1px solid rgba(51,65,85,.55)}.catalog-row:last-child{border-bottom:0}.catalog-row:hover{background:rgba(30,41,59,.27)}.color-rail{border-radius:2px;height:100%;min-height:61px;background:#64748b}.color-rail[data-kind=agent]{background:rgba(245,158,11,.62)}.color-rail[data-kind=tool]{background:rgba(99,102,241,.6)}.color-rail[data-kind=skill]{background:rgba(244,63,94,.6)}.color-rail[data-kind=knowledge]{background:rgba(217,70,239,.6)}.color-rail[data-kind=memory]{background:rgba(20,184,166,.6)}.color-rail[data-kind=profile]{background:rgba(6,182,212,.6)}.color-rail[data-kind=loop]{background:rgba(132,204,22,.6)}.color-rail[data-kind=template]{background:rgba(16,185,129,.6)}.row-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.row-name{font-size:13px;font-weight:560;color:white;overflow-wrap:anywhere}.row-name:hover{color:#7dd3fc}.row-version{color:var(--dim);font-size:11px}.row-tags{display:inline-flex;gap:5px;flex-wrap:wrap;align-items:center}.row-extra{font-size:10.5px;color:#cbd5e1;background:rgba(30,41,59,.65);border-radius:4px;padding:2px 6px}.row-description{font-size:12px;color:var(--muted);line-height:1.55;margin:5px 0 0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.row-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:11px;color:var(--dim);white-space:nowrap;min-width:95px}.row-right button{margin-top:3px;border:1px solid #334155;background:rgba(15,23,42,.4);padding:3px 8px;border-radius:5px;color:#cbd5e1;font-size:10.5px}.row-right button:hover{border-color:#64748b}.result-empty{padding:30px 12px;text-align:center;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;font-size:11.5px;color:var(--dim)}.pagination-actions{display:flex;gap:8px}.pagination-actions button{border:1px solid #334155;border-radius:7px;background:rgba(15,23,42,.4);color:#cbd5e1;padding:7px 13px;font-size:11.5px}.pagination-actions button:hover:not(:disabled){border-color:#64748b;background:#1e293b}.preview-note{font-size:11px;color:var(--dim);margin:13px 0 0;line-height:1.6}.mobile-filter-button{display:none}
+.footer{margin-top:18px;border-top:1px solid var(--line);background:#020617}.footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:36px;padding-bottom:45px}.footer .brand{font-size:14px}.footer .brand-mark{height:27px;width:27px;border-radius:8px}.footer-desc{color:var(--dim);font-size:12px;margin-top:12px}.legal{color:var(--dim);font-size:11.5px;margin-top:22px}.footer-nav{display:flex;gap:62px}.footer-col strong{display:block;font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.075em;margin-bottom:12px}.footer-col a{display:block;color:var(--muted);font-size:12px;margin-bottom:9px}.footer-col a:hover{color:white}
+@media (max-width:1050px){.wrap{padding-left:20px;padding-right:20px}.catalog-columns{grid-template-columns:minmax(210px,3fr) minmax(0,8fr);gap:18px}.pinned-card{padding:12px}.activity-items,.activity-expanded{grid-template-columns:repeat(2,minmax(0,1fr))}.shortcut{padding:11px}}@media(max-width:800px){.nav-inner{gap:12px}.nav-links>a{display:none}.global-search kbd{display:none}.identity-side{text-align:left}.identity-actions,.mock-mode{justify-content:flex-start}.pinned-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-columns{display:flex;flex-direction:column;gap:16px}.catalog-area{order:1;width:100%}.mobile-filter-button{display:inline-flex}.rail{display:contents}.rail>.filter-panel{order:0;width:100%;display:none;max-height:500px;overflow:auto}.rail.is-expanded>.filter-panel{display:block}.rail>.rail-secondary{order:2;width:100%;margin-top:0;padding-top:14px}.catalog-heading{align-items:flex-start}.activity{flex-direction:column;gap:12px}.activity-heading{min-width:0}}@media(max-width:600px){.wrap{padding-left:16px;padding-right:16px}.nav-inner{grid-template-columns:auto 1fr auto;gap:12px;min-height:56px}.nav-inner>.global-search{display:none}.global-mobile{display:block}.nav-links{gap:8px}.shortcut-grid{grid-template-columns:1fr;gap:8px}.shortcut{min-height:67px}.identity h1{font-size:24px}.identity-main{gap:12px}.ns-avatar{height:53px;width:53px;border-radius:14px}.identity-side{min-width:0;width:100%;padding-left:65px}.group-intro{margin-top:20px}.pinned-grid{grid-template-columns:1fr}.pinned-card{min-height:0}.activity-items,.activity-expanded{grid-template-columns:1fr}.catalog-row{grid-template-columns:3px 32px minmax(0,1fr);gap:10px}.catalog-row .pkg-mark{height:32px;width:32px}.row-right{grid-column:3;flex-direction:row;align-items:center;flex-wrap:wrap;justify-content:flex-start;min-width:0;margin-top:-3px}.row-right button{margin:0 0 0 auto}.sort-select{flex:1;height:38px}.filter-panel{max-height:none}.footer-nav{gap:30px}.section-heading{flex-wrap:wrap}.catalog-heading{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* M13B refinement: publisher showcase ABOVE boundary; category filter controls BESIDE catalog, not identity. */
+:root{--global-header-height:63px}
+.hero-band .wrap{padding-bottom:34px}
+.hero-band .pinned-section{margin-top:25px;border-top:1px solid rgba(51,65,85,.55);padding-top:22px}
+.main{padding-top:31px}
+.group-intro{margin:0 0 25px;border:0;padding:0}
+.catalog-intro-title{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:17px}
+.catalog-intro-title h2{font-size:18px;font-weight:650;letter-spacing:-.03em;margin:0}
+.catalog-intro-title p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.catalog-scope{border:1px solid var(--line);padding:4px 9px;border-radius:999px;white-space:nowrap;font-size:11px;color:var(--dim)}
+.activity{margin:42px 0 10px}
+#catalog,#catalog-heading,#browse-namespace-heading{scroll-margin-top:calc(var(--global-header-height) + 64px)}
+/* Compact identity activates when publisher name leaves view. Never clone the global header. */
+.compact-namespace-context{position:fixed;top:var(--global-header-height);left:0;right:0;height:53px;z-index:45;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-6px);background:rgba(15,23,42,.97);border-bottom:1px solid rgba(51,65,85,.76);backdrop-filter:blur(16px);transition:opacity .17s ease,transform .17s ease,visibility .17s ease}
+.compact-namespace-context.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.compact-namespace-inner{height:53px;display:flex;gap:11px;align-items:center}
+.compact-avatar{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;flex-shrink:0;background:linear-gradient(145deg,#243247,#111d30);border:1px solid var(--soft);color:#c7d2fe;font-weight:650;font-size:13px}
+.compact-copy{min-width:0;flex:1}
+.compact-breadcrumb{display:flex;gap:7px;align-items:center;font-size:10px;color:var(--dim);line-height:1.25}
+.compact-identity{display:flex;min-width:0;gap:10px;align-items:center;margin-top:3px}
+.compact-identity>a{font-size:13px;font-weight:650;white-space:nowrap}
+.compact-identity .pill{padding:1px 6px;font-size:10px;color:var(--muted)}
+.compact-description{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;color:var(--dim)}
+.compact-back{font-size:12px;color:var(--sky)}
+@media(max-width:600px){.catalog-intro-title{align-items:flex-start}.catalog-scope{display:none}.compact-description{display:none}.hero-band .pinned-section{margin-top:22px}.group-intro{margin-bottom:18px}}
+@media(prefers-reduced-motion:reduce){.compact-namespace-context{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="site-nav">
+ <div class="nav-inner wrap">
+  <a class="brand" href="#top" aria-label="AgentPM home"><span class="brand-mark" aria-hidden="true"></span><span>AgentPM™</span></a>
+  <label class="global-search"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 3.5 3.5"/></svg><input type="search" placeholder="Search packages, components, docs…" aria-label="Global search, visual reference only" readonly><kbd>⌘K</kbd></label>
+  <nav class="nav-links" aria-label="Global navigation"><a href="#footer">Docs</a><a href="#footer">Pricing</a><a href="#footer">Blog</a><span class="account" aria-label="Signed-in preview">Z</span></nav>
+ </div>
+ <div class="global-mobile wrap"><label class="global-search" style="display:flex"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 3.5 3.5"/></svg><input type="search" placeholder="Search packages, components, docs…" aria-label="Global search, visual reference only" readonly></label></div>
+</header>
+<!-- Package-detail style independent compact publisher identity; unlike a
+     package detail it has no version picker and no separate sticky tabs.
+     The global header and its mobile height remain owned by M8B.1. -->
+<div class="compact-namespace-context" id="compact-namespace-context" aria-hidden="true" inert>
+ <div class="compact-namespace-inner wrap">
+  <a class="compact-avatar" href="#top" aria-label="Return to @zack publisher header">Z</a>
+  <div class="compact-copy"><div class="compact-breadcrumb"><a href="#catalog">Packages</a><span>/</span><span>@zack</span></div><div class="compact-identity"><a href="#top">@zack</a><span class="pill">Public</span><span class="compact-description">AgentPM Examples</span></div></div>
+  <a class="compact-back" href="#top">Publisher top ↑</a>
+ </div>
+</div>
+<div class="hero-band" id="top"><div class="wrap">
+ <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#catalog">Packages</a><span>/</span><span style="color:#cbd5e1">@zack</span></nav>
+ <!-- Publisher identity is OPEN/UNBOXED (same grammar as package detail),
+      but the namespace itself is a publisher, not a versioned package. Preserve
+      existing public/private, role and billing/settings controls verbatim. -->
+ <section class="identity" aria-label="Publisher identity">
+   <div class="identity-main"><span class="ns-avatar" aria-label="Namespace avatar">Z</span><div><div class="title-line"><h1>@zack</h1><span class="pill">Public</span></div><p class="desc">AgentPM Examples</p><div class="sub">User namespace <span aria-hidden="true">·</span> Published Agent Packages, reusable Components, and Templates</div></div></div>
+   <div class="identity-side"><div class="ns-total"><b>50</b> packages</div><div class="identity-actions owner-only"><a class="btn" href="#publisher-settings" title="Retain existing route in production">Namespace settings</a><a class="btn btn-accent" href="#publisher-settings" title="Retain existing billing route in production">Billing settings</a></div><div class="mock-mode"><span>Design preview:</span><label><span class="sr-only">Preview permission state</span><select id="role"><option value="owner">Owner / Admin</option><option value="visitor">Public visitor</option></select></label></div></div>
+ </section>
+ <!-- Publisher CURATION: any-kind pins stay ABOVE the section boundary.
+      Use the existing enriched package card, actual pinned order, safe visibility
+      and Owner/Admin management. Do not allow pins to affect search ranking. -->
+ <section class="pinned-section" aria-labelledby="pinned-heading"><div class="section-heading"><div><h2 id="pinned-heading">Pinned by the publisher</h2><p>Highlights chosen by @zack. Pins can feature any artifact kind.</p></div><button class="minor-link owner-only tiny-btn" id="reset-pins" type="button">Restore example pins</button></div><div class="pinned-grid" id="pinned-grid" aria-live="polite"></div></section>
+</div></div>
+<main class="main wrap">
+ <!-- CATALOG DISCOVERY begins BELOW the publisher/showcase divider.
+      The three neutral kind-group shortcuts belong immediately ahead of the
+      scoped Explore filters, search and unified package rows, not in identity. -->
+ <section class="group-intro" aria-labelledby="browse-namespace-heading"><div class="catalog-intro-title"><div><h2 id="browse-namespace-heading">Browse @zack's catalog</h2><p>Find published Agent Packages, reusable Components, and project Templates from this publisher.</p></div><span class="catalog-scope">Scoped to @zack</span></div><div class="shortcut-grid" role="group" aria-label="Filter catalog by category">
+  <button class="shortcut" type="button" data-shortcut="agent" aria-pressed="false"><span class="shortcut-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="currentColor"><rect x="8" y="8" width="14" height="14" rx="3" opacity=".8"/><rect x="26" y="8" width="14" height="14" rx="3" opacity=".4"/><rect x="8" y="26" width="14" height="14" rx="3" opacity=".48"/><rect x="26" y="26" width="14" height="14" rx="3" opacity=".95"/></g></svg></span><span><strong class="shortcut-title">Agent Packages</strong><span class="shortcut-sub">Complete agent systems</span></span></button>
+  <button class="shortcut" type="button" data-shortcut="component" aria-pressed="false"><span class="shortcut-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="3" y="14" width="16" height="16" rx="4" fill="currentColor" opacity=".78"/><circle cx="29" cy="14" r="9" stroke="currentColor" stroke-width="5" opacity=".78"/><rect x="22" y="27" width="17" height="14" rx="3" fill="currentColor" opacity=".50" transform="rotate(-12 30 34)"/><rect x="26" y="26" width="17" height="14" rx="3" fill="currentColor" opacity=".98" transform="rotate(8 34 33)"/></svg></span><span><strong class="shortcut-title">Components</strong><span class="shortcut-sub">Reusable building blocks</span></span></button>
+  <button class="shortcut" type="button" data-shortcut="template" aria-pressed="false"><span class="shortcut-icon" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M20 8H62L92 38V84Q92 92 84 92H20Q12 92 12 84V16Q12 8 20 8Z" fill="currentColor" opacity=".82"/><path d="M62 8L92 38H70Q62 38 62 30Z" fill="#020617" opacity=".35"/><path d="M62 8L92 38H70Q62 38 62 30Z" stroke="#cbd5e1" stroke-width="3"/></svg></span><span><strong class="shortcut-title">Templates</strong><span class="shortcut-sub">Project and workspace scaffolds</span></span></button>
+ </div></section>
+
+
+ <!-- Production: SHARE Explore's actual search service, multi-select filter
+      component, URL and cursor state, category glyphs and package ROW component.
+      The namespace constraint belongs in the backend query, not the UI only. -->
+ <div class="catalog-columns" id="catalog">
+  <aside class="rail" id="filter-rail" aria-label="Namespace filters">
+   <div class="filter-panel">
+     <div class="filter-head"><h2>Filter @zack's catalog</h2><button class="tiny-btn" type="button" id="clear-filters">Clear all</button></div>
+     <section class="filter-group" aria-labelledby="types-title"><h3 id="types-title">Artifact type</h3>
+       <!-- M13B + M13A: checkbox hierarchy. All = no kind restriction;
+            Components is exactly its SIX child kinds. Parent is indeterminate
+            when only some children are selected. Cross-group multi-selection
+            remains possible; group shortcuts above are synced to this state.
+            Production renders the EXISTING Explore facet controls, not these. -->
+       <label class="check"><input type="checkbox" name="kind" value="all" checked><span>All artifacts</span></label>
+       <label class="check"><input type="checkbox" name="kind" value="agent"><span>Agent Packages</span></label>
+       <label class="check"><input type="checkbox" name="kind" value="component"><span>Components</span></label>
+       <div style="margin:2px 0 5px"><label class="check nested"><input type="checkbox" name="kind" value="tool"><span>Tools</span></label><label class="check nested"><input type="checkbox" name="kind" value="skill"><span>Skills</span></label><label class="check nested"><input type="checkbox" name="kind" value="knowledge"><span>Knowledge</span></label><label class="check nested"><input type="checkbox" name="kind" value="memory"><span>Memory Blueprints</span></label><label class="check nested"><input type="checkbox" name="kind" value="profile"><span>Instruction Profiles</span></label><label class="check nested"><input type="checkbox" name="kind" value="loop"><span>Loops</span></label></div>
+       <label class="check"><input type="checkbox" name="kind" value="template"><span>Templates</span></label>
+     </section>
+     <details class="advanced" id="facet-agent"><summary>Agent Packages include</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="agent-tool">Tools</label><label class="check"><input type="checkbox" data-facet="agent-skill">Skills</label><label class="check"><input type="checkbox" data-facet="agent-knowledge">Knowledge</label><label class="check"><input type="checkbox" data-facet="agent-memory">Memory</label><label class="check"><input type="checkbox" data-facet="agent-profile">Profiles</label><label class="check"><input type="checkbox" data-facet="agent-loop">Loop</label><label class="check"><input type="checkbox" data-facet="agent-mcp">MCP</label><p class="qualifier">Only applies to Agent Packages. Multiple selections require all selected Component kinds.</p></div></details>
+     <details class="advanced"><summary>Tool runtime</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="python">Python</label><label class="check"><input type="checkbox" data-facet="node">Node</label><p class="qualifier">Only applies to Tools.</p></div></details>
+     <details class="advanced"><summary>Skill compatibility</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="skill-run">agentpm run</label><label class="check"><input type="checkbox" data-facet="skill-shell">Shell</label><label class="check"><input type="checkbox" data-facet="skill-python">Python SDK</label><label class="check"><input type="checkbox" data-facet="skill-node">Node SDK</label><label class="check"><input type="checkbox" data-facet="skill-markdown">Markdown</label><p class="qualifier">Only applies to Skill results.</p></div></details>
+     <details class="advanced"><summary>Knowledge mode</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="vector">Vector</label><label class="check"><input type="checkbox" data-facet="context">Context</label></div></details>
+     <details class="advanced"><summary>Memory retrieval</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="memory-key">Key</label><label class="check"><input type="checkbox" data-facet="memory-filter">Filter</label><label class="check"><input type="checkbox" data-facet="memory-chronological">Chronological</label><label class="check"><input type="checkbox" data-facet="memory-fulltext">Full text</label><label class="check"><input type="checkbox" data-facet="memory-semantic">Semantic</label><p class="qualifier">Only applies to Memory Blueprint results.</p></div></details>
+     <details class="advanced"><summary>Template</summary><div class="advanced-body"><label class="check"><input type="checkbox" data-facet="template-python">Python</label><label class="check"><input type="checkbox" data-facet="template-node">Node stack</label><label class="check"><input type="checkbox" data-facet="template-run">agentpm run</label><label class="check"><input type="checkbox" data-facet="template-harness">AgentPM Harness</label><label class="check"><input type="checkbox" data-facet="template-python-sdk">Python SDK</label><label class="check"><input type="checkbox" data-facet="template-node-sdk">Node SDK</label><p class="qualifier">Only applies to Templates; implementation should use the actual M13A facets.</p></div></details>
+     <section class="filter-group" style="border-bottom:0" aria-label="More filters"><h3>More filters</h3><label class="check"><input type="checkbox" id="only-signed">Signed releases</label><label class="check"><input type="checkbox" id="only-mit">MIT license</label><label class="check"><input type="checkbox" id="only-apache">Apache-2.0 license</label><label class="check"><input type="checkbox" id="only-bsd">BSD-3-Clause license</label><label class="check"><input type="checkbox" id="filter-30">Updated in 30 days</label><label class="check"><input type="checkbox" id="filter-90">Updated in 90 days</label><label class="check"><input type="checkbox" id="filter-365">Updated in past year</label></section>
+   </div>
+   <section class="rail-secondary" id="publisher-settings"><h3>Members</h3><div class="person"><span class="person-icon">Z</span><span>Zack</span><span class="dim">· Owner</span></div><p class="qualifier">Member and permission management stays on the existing namespace routes.</p></section>
+   <section class="rail-secondary"><h3>Publishing & signing</h3><p class="policy-text">Publishing policy is set at the namespace level. Signature and attestation evidence belongs to individual releases.</p><a class="minor-link" href="#publisher-settings">Namespace policy details</a></section>
+  </aside>
+  <section class="catalog-area" aria-labelledby="catalog-heading">
+   <div class="catalog-heading"><div><h2 id="catalog-heading">Published packages</h2><p>Search, filter, and sort results from this publisher.</p></div><a class="all-link" href="#catalog" id="view-all">View all kinds →</a></div>
+   <div class="catalog-toolbar">
+     <div class="toolbar-top"><label class="search-control"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 3.5 3.5"/></svg><input id="catalog-search" type="search" autocomplete="off" placeholder="Search packages in @zack…" aria-label="Search this namespace"></label><select id="catalog-sort" class="sort-select" aria-label="Sort namespace packages"><option value="newest">Sort: Newest</option><option value="downloads">Sort: Most installed</option><option value="stars">Sort: Most starred</option><option value="name">Sort: Name A–Z</option></select><button class="btn mobile-filter-button" type="button" id="show-filters" aria-expanded="false" aria-controls="filter-rail">Filters</button></div>
+     <div class="results-meta"><span id="result-heading" aria-live="polite"><b>All packages</b> · publisher-scoped catalog</span><div class="active-chips" id="active-chips"></div></div>
+   </div>
+   <ul class="catalog-list" id="catalog-list" aria-label="Published packages"></ul>
+   <div class="pagination"><span id="pagination-label">Preview page 1</span><div class="pagination-actions"><button type="button" id="prev-page">Previous</button><button type="button" id="next-page">Next</button></div></div>
+   <p class="preview-note">Design reference only: this interactive preview contains a subset of published @zack artifacts from the approved mocks and supplied screenshots. The 50-package publisher total comes from the supplied namespace screenshot; category counts, search totals, pagination, visibility, and ordering must come from the live namespace-scoped service in production. The preview is not a replacement for Stage 1 search.</p>
+  </section>
+ </div>
+ <!-- Activity is SECONDARY and below catalog. Navigate to precise release
+      version routes; expose only records this viewer is permitted to see. -->
+ <section class="activity" aria-labelledby="activity-heading"><div class="activity-heading"><h2 id="activity-heading">Recent activity</h2><span>Latest published versions</span></div><div class="activity-body"><div class="activity-items" id="activity-top"></div><button class="activity-toggle" type="button" id="activity-toggle" aria-expanded="false" aria-controls="activity-expanded">Show more activity ▾</button><div class="activity-expanded" id="activity-expanded" hidden></div></div></section>
+</main>
+<footer class="footer" id="footer"><div class="wrap footer-inner"><div><a class="brand" href="#top"><span class="brand-mark"></span> AgentPM™</a><div class="footer-desc">The package manager for AI agents.</div><div class="legal">© 2026 AgentPM · Privacy · Terms</div></div><nav class="footer-nav"><div class="footer-col"><strong>Product</strong><a href="#catalog">Explore</a><a href="#catalog">Templates</a><a href="#footer">Pricing</a></div><div class="footer-col"><strong>Develop</strong><a href="#footer">Docs</a><a href="#footer">APDS 1.0.0</a><a href="#footer">SDKs</a></div><div class="footer-col"><strong>Project</strong><a href="#footer">Blog</a><a href="#footer">Status</a><a href="#footer">Feedback</a></div></nav></div></footer>
+<script>
+/* Preview interaction ONLY — no server calls. M13A must provide production
+   checkbox multi-select, parent/child semantics, URL/cursor and filter operators.
+   M13B supplies ONLY the server-side namespace scope and publisher-specific
+   identity/pins/policy/activity. Do not embed this demo search JS in production. */
+const componentKinds=['tool','skill','knowledge','memory','profile','loop'];
+const tone={agent:'#f59e0b',tool:'#6366f1',skill:'#f43f5e',knowledge:'#d946ef',memory:'#14b8a6',profile:'#06b6d4',loop:'#84cc16',template:'#10b981'};
+const labels={agent:'Agent Package',tool:'Tool',skill:'Skill',knowledge:'Knowledge',memory:'Memory',profile:'Profile',loop:'Loop',template:'Template'};
+const pkg=[
+ {n:'devwork-copilot',k:'agent',v:'0.1.10',d:'Interactive GitHub maintainer copilot with explicit approval gates for write actions, packaged maintainer-review orchestration, workflow continuity, and a durable maintainer behavior profile.',i:26,s:1,date:'2026-11-20',display:'Nov 20',tags:['1 Tool','1 Skill','1 Knowledge','+3'],facets:['agent-tool','agent-skill','agent-knowledge','agent-memory','agent-profile','agent-loop'],license:'MIT',signed:true},
+ {n:'summarize-text',k:'tool',v:'0.1.11',d:'Summarize long text to a concise abstract.',i:95,s:0,date:'2026-11-20',display:'Nov 20',tags:['python 3.11','1 env var'],facets:['python'],license:'MIT',signed:true},
+ {n:'github-issues',k:'tool',v:'0.1.2',d:'Read and update GitHub issues using a compact, agent-friendly action surface.',i:50,s:0,date:'2026-11-20',display:'Nov 20',tags:['node 20','5 actions'],facets:['node'],license:'MIT',signed:true},
+ {n:'issue-triage-playbook',k:'skill',v:'0.1.1',d:'Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through.',i:39,s:0,date:'2026-11-20',display:'Nov 20',tags:['github-issues','3 refs'],facets:['skill-markdown'],license:'MIT',signed:true},
+ {n:'slack-post-message',k:'tool',v:'0.1.2',d:'Post or update Slack messages using a compact action surface for agent notifications.',i:25,s:0,date:'2026-11-11',display:'Nov 11',tags:['node 20','2 actions'],facets:['node'],license:'MIT',signed:true},
+ {n:'harness-sdk-host-python',k:'template',v:'0.1.2',d:'Python SDK starter that runs AgentPM Harness through a hosted model, Hook, and approval controller.',i:1,s:0,date:'2026-11-11',display:'Nov 11',tags:['python','workspace'],facets:['template-python','template-python-sdk'],signed:true},
+ {n:'support-assistant-workspace',k:'template',v:'0.1.8',d:'Multi-agent workspace starter that combines a published agent root, support Loop, Knowledge, Memory, and Profile.',i:1,s:0,date:'2026-11-10',display:'Nov 10',tags:['python','internal support'],facets:['template-python','template-python-sdk'],signed:true},
+ {n:'triage-worker-python',k:'template',v:'0.1.3',d:'Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool.',i:2,s:0,date:'2026-11-10',display:'Nov 10',tags:['python','team ops'],facets:['template-python','template-python-sdk'],signed:true},
+ {n:'native-release-check',k:'tool',v:'0.1.0',d:'A small native helper demonstrating target-specific package publication.',i:4,s:0,date:'2026-11-08',display:'Nov 8',tags:['python 3.11'],facets:['python'],signed:true},
+ {n:'harness-mcp-bridge',k:'template',v:'0.1.1',d:'AgentPM Harness starter showing Harness-managed MCP exports and scoped runtime MCP imports in one workspace.',i:3,s:0,date:'2026-10-11',display:'Oct 11',tags:['node','mcp','workspace'],facets:['template-node','template-node-sdk','template-harness'],signed:true},
+ {n:'devwork-triage-loop',k:'loop',v:'0.1.0',d:'Portable maintainer-review loop for inspecting issues, drafting follow-up comments, and deciding whether to resolve, revise, or hand off.',i:21,s:0,date:'2026-08-16',display:'Aug 16',tags:['phases','workflow'],facets:[],signed:true},
+ {n:'devwork-maintainer-style',k:'profile',v:'0.1.0',d:'Portable maintainer profile for concise repository triage, review guidance, and explicit approval-minded follow-through.',i:22,s:0,date:'2026-08-09',display:'Aug 9',tags:['maintainer guidance'],facets:[],signed:true},
+ {n:'devwork-maintainer-state',k:'memory',v:'0.1.0',d:'Workflow-oriented Memory Blueprint for maintainer preferences, active work threads, and follow-up notes.',i:23,s:0,date:'2026-07-30',display:'Jul 30',tags:['3 spaces','3 ops'],facets:[],signed:true},
+ {n:'agentpm-docs',k:'knowledge',v:'0.1.1',d:'Prepared vector-mode retrieval corpus built from the AgentPM documentation.',i:17,s:1,date:null,display:null,tags:['vector','prepared corpus'],facets:['vector'],license:'MIT',signed:true},
+ {n:'react-loop',k:'loop',v:'0.1.0',d:'Portable ReAct loop for reasoning over context.',i:40,s:1,date:null,display:null,tags:['workflow'],facets:[],license:'MIT',signed:true},
+ ];
+// Names and quoted snapshot metrics above are from uploaded references. Preview dates
+// are omitted where not available; never invent a publish timestamp to fill a gap.
+const byName=Object.fromEntries(pkg.map(p=>[p.n,p]));
+const initialPinned=['agentpm-docs','react-loop','devwork-copilot'];let pinned=[...initialPinned];
+const activity=[['devwork-copilot','0.1.10','1w ago'],['issue-triage-playbook','0.1.1','1w ago'],['github-issues','0.1.2','1w ago'],['summarize-text','0.1.11','1w ago'],['slack-post-message','0.1.2','2w ago'],['harness-sdk-host-python','0.1.2','2w ago'],['triage-worker-python','0.1.3','2w ago'],['support-assistant-workspace','0.1.8','2w ago']];
+// Kind selection: null = All Artifacts; Set = selected leaf kinds. There is
+// no separate exclusive category state. This lets two or more kinds coexist.
+// PRODUCTION: pass through shared Explore filter state and server DTOs instead.
+let role='owner', selectedKinds=null, page=0; const pageSize=7;
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function seedHash(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rand(seed){let a=seedHash(seed);return ()=>{let t=a+=0x6D2B79F5;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296}}
+function gradient(seed){const r=rand(seed);const h1=Math.floor(r()*360);const h2=(h1+35+Math.floor(r()*82))%360;return [`hsl(${h1} 75% 53%)`,`hsl(${h2} 76% 47%)`]}
+function mark(p){const [a,b]=gradient('@zack/'+p.n);const style=`linear-gradient(130deg,${a},${b})`;let img='';switch(p.k){case 'agent':img=`<div style="display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:2px;width:100%;height:100%">${['summarize-text','issue-triage-playbook','devwork-maintainer-style','devwork-maintainer-state'].map(x=>`<span style="border-radius:3px;background:linear-gradient(130deg,${gradient(x).join(',')})"></span>`).join('')}</div>`;break;case 'tool':img=`<span style="display:block;height:100%;background:${style}"></span>`;break;case 'knowledge':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="grad-${p.n}" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><ellipse cx="50" cy="82" rx="40" ry="13" fill="${b}"/><rect x="10" y="19" width="80" height="63" fill="url(#grad-${p.n})"/><ellipse cx="50" cy="19" rx="40" ry="13" fill="${a}"/></svg>`;break;case 'loop':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="30" fill="none" stroke="${a}" stroke-width="24"/><path d="M50 20 A30 30 0 0 1 80 50" stroke="${b}" stroke-width="24" fill="none"/></svg>`;break;case 'memory':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><g transform="rotate(38 50 50)"><path d="M50 24C32 4 10 23 19 41c8 16 31 22 31 9 0-13 23-7 31 9 9 18-13 37-31 17C32 96 10 77 19 59c8-16 31-22 31-9 0 13 23 7 31-9 9-18-13-37-31-17Z" stroke="${a}" stroke-width="13" stroke-linecap="round" fill="none"/></g></svg>`;break;case 'profile':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="25" r="13" fill="${a}"/><path d="M20 80Q50 36 80 80" fill="none" stroke="${b}" stroke-width="15" stroke-linecap="round"/></svg>`;break;case 'skill':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="12" y="15" width="49" height="75" rx="10" fill="${a}" transform="rotate(-9 36 51)"/><rect x="37" y="13" width="50" height="77" rx="10" fill="${b}" stroke="#020617" stroke-width="2" transform="rotate(9 62 51)"/></svg>`;break;case 'template':img=`<svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M20 8H62L92 38V84Q92 92 84 92H20Q12 92 12 84V16Q12 8 20 8Z" fill="${a}"/><path d="M62 8L92 38H70Q62 38 62 30Z" fill="${b}"/></svg>`}
+return `<span class="pkg-mark" data-kind="${p.k}" role="img" aria-label="${labels[p.k]} identity mark">${img}</span>`}
+function packageLink(p){return `<a href="#catalog" class="package-title mono" title="Production: use existing exact-version package route">@zack/${esc(p.n)}</a>`}
+function chip(kind){return `<span class="kind-chip" data-kind="${kind}">${labels[kind]}</span>`}
+function renderPins(){const root=document.getElementById('pinned-grid');if(!pinned.length){root.innerHTML=`<div class="empty-pins" style="grid-column:1/-1"><strong style="display:block;color:#cbd5e1;margin-bottom:5px">No pinned packages</strong>${role==='owner'?'Pin any artifact from the catalog below to highlight it here.':'This publisher has not selected any highlighted packages.'}</div>`;return}root.innerHTML=pinned.map((name,idx)=>{const p=byName[name];if(!p)return'';return `<article class="pinned-card"><div class="pinned-header">${mark(p)}<div class="pkg-details">${packageLink(p)}<div style="margin-top:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap">${chip(p.k)}<span class="mono dim" style="font-size:10.5px">v${p.v}</span></div></div><span class="pin-label">Pinned</span></div><p class="pkg-description">${esc(p.d)}</p><div class="pin-tags">${p.k==='agent'?'<span class="kind-hint">Tool · Skill · Knowledge · Memory · Profile · Loop</span>':`<span class="kind-hint">${esc((p.tags||[]).join(' · '))}</span>`}</div><div class="pinned-footer"><span>${p.i} installs</span><span>★ ${p.s}</span>${p.signed?'<span style="color:#7dd3fc">Signed</span>':''}<span class="push">${p.license||''}</span></div>${role==='owner'?`<div class="pin-management"><button type="button" data-pin-action="up" data-pin="${p.n}" ${idx===0?'disabled':''}>Move up</button><button type="button" data-pin-action="down" data-pin="${p.n}" ${idx===pinned.length-1?'disabled':''}>Move down</button><button type="button" data-pin-action="remove" data-pin="${p.n}">Remove</button></div>`:''}</article>`}).join('')}
+function activityItem([name,ver,time]){return `<div class="activity-item"><span class="activity-dot" aria-hidden="true"></span><div><a href="#catalog" class="mono" title="Production: navigate to the exact published version">${esc(name)}@${esc(ver)}</a><span class="activity-date">Published · ${esc(time)}</span></div></div>`}
+document.getElementById('activity-top').innerHTML=activity.slice(0,3).map(activityItem).join('');document.getElementById('activity-expanded').innerHTML=activity.slice(3).map(activityItem).join('');
+document.getElementById('activity-toggle').addEventListener('click',e=>{const b=e.currentTarget,opened=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!opened));document.getElementById('activity-expanded').hidden=opened;b.textContent=opened?'Show more activity ▾':'Show less activity ▴'});
+/* ══════════════════════════════════════════════════════════════════════
+   M13A/EXPLORE CATEGORY FILTER DEMO (NOT PRODUCTION STATE MANAGEMENT)
+
+   One normalized leaf-kind selection drives the short-cuts AND checkboxes:
+     null                 = All Artifacts (no type restriction)
+     {'agent','template'} = Agent Packages + Templates
+     {'tool','skill'}     = Tools + Skills (Components parent indeterminate)
+   Parent Components toggles all SIX leaves. Selecting a shortcut chooses one
+   conceptual group; clicking its already-active shortcut returns to All.
+   For combining groups and kinds, use checkboxes in the filter rail.
+   Contextual result copy is derived from effective kinds, not a stale tile.
+   M13B production MUST reuse M13A's true semantics and URL/cursor state;
+   this local set model is only enough to test the visual interaction.
+   ══════════════════════════════════════════════════════════════════════ */
+const allLeafKinds=['agent',...componentKinds,'template'];
+const kindGroups={agent:['agent'],component:[...componentKinds],template:['template']};
+const kindNames={agent:'Agent Packages',tool:'Tools',skill:'Skills',knowledge:'Knowledge',memory:'Memory Blueprints',profile:'Instruction Profiles',loop:'Loops',template:'Templates'};
+const kindInputs=[...document.querySelectorAll('input[name="kind"]')];
+function selectedFacets(){return [...document.querySelectorAll('[data-facet]:checked')].map(n=>n.dataset.facet)}
+function sameKindSet(kinds){
+  return selectedKinds!==null && kinds.length===selectedKinds.size && kinds.every(k=>selectedKinds.has(k));
+}
+function effectiveKinds(){return selectedKinds===null ? allLeafKinds : [...selectedKinds]}
+function summarizeKinds(){
+  if(selectedKinds===null)return {title:'All packages',chips:[]};
+  const result=[];
+  if(selectedKinds.has('agent'))result.push('Agent Packages');
+  const componentSelected=componentKinds.filter(k=>selectedKinds.has(k));
+  if(componentSelected.length===componentKinds.length)result.push('Components');
+  else result.push(...componentSelected.map(k=>kindNames[k]));
+  if(selectedKinds.has('template'))result.push('Templates');
+  return {title: result.length===1 ? result[0] : 'Selected artifacts',chips:result};
+}
+function syncKindControls(){
+  // The parent is visibly indeterminate when 1–5 of the 6 Components are on.
+  // On the first click out of All, the chosen checkbox becomes the sole type.
+  const selected=selectedKinds===null ? new Set() : selectedKinds;
+  for(const inp of kindInputs){
+    inp.indeterminate=false;
+    if(inp.value==='all')inp.checked=selectedKinds===null;
+    else if(inp.value==='component'){
+      const howMany=componentKinds.filter(k=>selected.has(k)).length;
+      inp.checked=howMany===componentKinds.length;
+      inp.indeterminate=howMany>0 && howMany<componentKinds.length;
+    } else inp.checked=selected.has(inp.value);
+  }
+  document.querySelectorAll('[data-shortcut]').forEach(button=>{
+    button.setAttribute('aria-pressed',String(sameKindSet(kindGroups[button.dataset.shortcut])));
+  });
+}
+function setKinds(kinds){
+  // Empty selection is normalized back to the familiar default All Artifacts.
+  // Do not send a special all-kind sentinel as a server query parameter.
+  selectedKinds=kinds && kinds.length ? new Set(kinds) : null;
+  if(selectedKinds && selectedKinds.size===allLeafKinds.length)selectedKinds=null;
+  page=0;
+  updateUi();
+}
+function toggleCheckboxKind(kind,checked){
+  if(kind==='all') {setKinds(null);return;}
+  const leaves=kind==='component' ? componentKinds : [kind];
+  const next=new Set(selectedKinds===null ? [] : selectedKinds);
+  if(checked)leaves.forEach(k=>next.add(k));
+  else leaves.forEach(k=>next.delete(k));
+  setKinds([...next]);
+}
+function refreshContextualAdvancedFacets(){
+  // Expand a facet section only when its one applicable kind is selected.
+  // Keep other groups available for voluntary expansion, as in Explore.
+  const value=selectedKinds && selectedKinds.size===1 ? [...selectedKinds][0] : null;
+  const applicable={agent:'agent',tool:'tool',skill:'skill',knowledge:'knowledge',memory:'memory',template:'template'};
+  document.querySelectorAll('details.advanced[data-applies-kind]').forEach(detail=>{
+    if(value && detail.dataset.appliesKind===value && !detail.dataset.userModified){detail.open=true;}
+    else if(!detail.dataset.userModified){detail.open=false;}
+  });
+}
+function updateUi(){
+  syncKindControls();
+  refreshContextualAdvancedFacets();
+  const q=document.getElementById('catalog-search').value.trim().toLowerCase();
+  const active=selectedFacets();
+  const included=new Set(effectiveKinds());
+  let rows=pkg.filter(p=>{
+    if(!included.has(p.k))return false;
+    if(q && !('@zack/'+p.n+' '+p.d+' '+p.k).toLowerCase().includes(q))return false;
+    if(document.getElementById('only-signed').checked&&!p.signed)return false;
+    if(document.getElementById('only-mit').checked&&p.license!=='MIT')return false;
+    if(document.getElementById('only-apache').checked&&p.license!=='Apache-2.0')return false;
+    if(document.getElementById('only-bsd').checked&&p.license!=='BSD-3-Clause')return false;
+    for(const [id,days] of [['filter-30',30],['filter-90',90],['filter-365',365]]){
+      if(document.getElementById(id).checked&&(!p.date||(Date.parse('2026-11-30')-Date.parse(p.date))>days*86400000))return false;
+    }
+    // Purely illustrative facet behavior: do not reproduce in live search.
+    // In production, facet operators and applicability come from M13A/Stage 1.
+    return active.every(f=>p.facets.includes(f));
+  });
+  const sort=document.getElementById('catalog-sort').value;
+  rows.sort((a,b)=>sort==='downloads'?b.i-a.i||a.n.localeCompare(b.n):sort==='stars'?b.s-a.s||a.n.localeCompare(b.n):sort==='name'?a.n.localeCompare(b.n):String(b.date||'').localeCompare(String(a.date||''))||a.n.localeCompare(b.n));
+  const pageCount=Math.max(1,Math.ceil(rows.length/pageSize));
+  page=Math.min(page,pageCount-1);
+  const current=rows.slice(page*pageSize,(page+1)*pageSize);
+  const list=document.getElementById('catalog-list');
+  list.innerHTML=current.length?current.map(p=>`<li class="catalog-row"><span class="color-rail" data-kind="${p.k}" aria-hidden="true"></span>${mark(p)}<div class="row-content"><div class="row-head"><a class="row-name mono" href="#catalog" title="Production: navigate to package detail">@zack/${esc(p.n)}</a><span class="row-version mono">${p.v}</span>${chip(p.k)}${p.tags.slice(0,3).map(t=>`<span class="row-extra">${esc(t)}</span>`).join('')}</div><p class="row-description">${esc(p.d)}</p></div><div class="row-right"><span>${p.i} installs${p.s?' · ★ '+p.s:''}</span>${p.display?`<span>${p.display}</span>`:''}${role==='owner'?`<button type="button" data-row-pin="${p.n}" ${pinned.includes(p.n)?'disabled':''}>${pinned.includes(p.n)?'Pinned':'Pin'}</button>`:''}</div></li>`).join(''):`<li class="result-empty">No matching example packages. Clear the filters or try another search.</li>`;
+  document.getElementById('pagination-label').textContent=`Preview page ${page+1} of ${pageCount} · ${rows.length} sample ${rows.length===1?'result':'results'}`;
+  document.getElementById('prev-page').disabled=page===0;
+  document.getElementById('next-page').disabled=page>=pageCount-1;
+  const {title,chips}=summarizeKinds();
+  const words=chips.map(t=>`<span class="active-chip">${esc(t)}</span>`);
+  if(q)words.push(`<span class="active-chip">“${esc(q)}”</span>`);
+  if(active.length)words.push(...active.map(f=>`<span class="active-chip">${esc(f)}</span>`));
+  if(document.getElementById('only-signed').checked)words.push('<span class="active-chip">Signed</span>');
+  if(document.getElementById('only-mit').checked)words.push('<span class="active-chip">MIT</span>');
+  if(document.getElementById('only-apache').checked)words.push('<span class="active-chip">Apache-2.0</span>');
+  if(document.getElementById('only-bsd').checked)words.push('<span class="active-chip">BSD-3-Clause</span>');
+  document.getElementById('active-chips').innerHTML=words.join('');
+  document.getElementById('result-heading').innerHTML=`<b>${esc(title)}</b>${q?' · search results':' · publisher-scoped catalog'}`;
+}
+document.querySelectorAll('[data-shortcut]').forEach(button=>button.addEventListener('click',()=>{
+  const members=kindGroups[button.dataset.shortcut];
+  setKinds(sameKindSet(members)?null:members);
+  document.getElementById('catalog').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}));
+kindInputs.forEach(inp=>inp.addEventListener('change',()=>toggleCheckboxKind(inp.value,inp.checked)));
+document.getElementById('view-all').addEventListener('click',e=>{e.preventDefault();setKinds(null)});
+document.getElementById('clear-filters').addEventListener('click',()=>{
+  document.getElementById('catalog-search').value='';
+  document.querySelectorAll('[data-facet],#only-signed,#only-mit,#only-apache,#only-bsd,#filter-30,#filter-90,#filter-365').forEach(n=>n.checked=false);
+  setKinds(null);
+});
+document.getElementById('catalog-search').addEventListener('input',()=>{page=0;updateUi()});
+document.getElementById('catalog-sort').addEventListener('change',()=>{page=0;updateUi()});
+document.querySelectorAll('[data-facet],#only-signed,#only-mit,#only-apache,#only-bsd,#filter-30,#filter-90,#filter-365').forEach(n=>n.addEventListener('change',()=>{page=0;updateUi()}));
+document.getElementById('prev-page').addEventListener('click',()=>{page--;updateUi();document.getElementById('catalog-heading').scrollIntoView({block:'start'})});
+document.getElementById('next-page').addEventListener('click',()=>{page++;updateUi();document.getElementById('catalog-heading').scrollIntoView({block:'start'})});
+document.getElementById('role').addEventListener('change',e=>{role=e.target.value;document.querySelectorAll('.owner-only').forEach(n=>n.hidden=role!=='owner');renderPins();updateUi()});
+document.getElementById('reset-pins').addEventListener('click',()=>{pinned=[...initialPinned];renderPins();updateUi()});
+document.getElementById('pinned-grid').addEventListener('click',e=>{const b=e.target.closest('[data-pin-action]');if(!b)return;const name=b.dataset.pin,action=b.dataset.pinAction,idx=pinned.indexOf(name);if(idx<0)return;if(action==='remove')pinned.splice(idx,1);if(action==='up'&&idx>0)[pinned[idx-1],pinned[idx]]=[pinned[idx],pinned[idx-1]];if(action==='down'&&idx<pinned.length-1)[pinned[idx+1],pinned[idx]]=[pinned[idx],pinned[idx+1]];renderPins();updateUi()});
+document.getElementById('catalog-list').addEventListener('click',e=>{const b=e.target.closest('[data-row-pin]');if(!b||role!=='owner'||pinned.includes(b.dataset.rowPin))return;pinned.push(b.dataset.rowPin);renderPins();updateUi()});
+document.getElementById('show-filters').addEventListener('click',e=>{const btn=e.currentTarget,open=btn.getAttribute('aria-expanded')==='true';btn.setAttribute('aria-expanded',String(!open));document.getElementById('filter-rail').classList.toggle('is-expanded',!open)});
+// Demo-only: expand the one applicable advanced group on single-kind selection
+// unless the reviewer manually toggles that disclosure.
+document.querySelectorAll('details.advanced').forEach(d=>{
+  const title=d.querySelector('summary')?.textContent.trim().toLowerCase()||'';
+  d.dataset.appliesKind=title.includes('agent packages')?'agent':title.includes('tool runtime')?'tool':title.includes('skill')?'skill':title.includes('knowledge')?'knowledge':title.includes('memory')?'memory':title.includes('template')?'template':'';
+  // Mark only deliberate summary clicks as user overrides; programmatic
+  // context expansion/collapse must not mark a section user-modified.
+  d.querySelector('summary')?.addEventListener('click',()=>{d.dataset.userModified='true'});
+});
+renderPins();updateUi();
+
+/* Standalone preview of package-detail style independent sticky identity; use shared app infrastructure in production. */
+const globalHeader = document.querySelector('.site-nav');
+const publisherTitle = document.querySelector('.identity .title-line');
+const compactNamespace = document.getElementById('compact-namespace-context');
+let compactFramePending=false;
+function updateNamespaceDock(){
+ compactFramePending=false;
+ if(!globalHeader||!publisherTitle||!compactNamespace)return;
+ const headerHeight=Math.round(globalHeader.getBoundingClientRect().height);
+ document.documentElement.style.setProperty('--global-header-height',headerHeight+'px');
+ const visible=publisherTitle.getBoundingClientRect().bottom<=headerHeight+1;
+ compactNamespace.classList.toggle('is-visible',visible);
+ compactNamespace.setAttribute('aria-hidden',String(!visible));
+ compactNamespace.inert=!visible;
+}
+function scheduleNamespaceDock(){if(compactFramePending)return;compactFramePending=true;requestAnimationFrame(updateNamespaceDock)}
+window.addEventListener('scroll',scheduleNamespaceDock,{passive:true});
+window.addEventListener('resize',scheduleNamespaceDock,{passive:true});
+if(globalHeader&&'ResizeObserver' in window)new ResizeObserver(scheduleNamespaceDock).observe(globalHeader);
+scheduleNamespaceDock();
+</script>
+</body>
+</html>

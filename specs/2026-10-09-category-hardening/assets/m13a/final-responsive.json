@@ -1,0 +1,87 @@
+{
+  "status": "pass",
+  "scope": "Actual local production build, anonymous read-only UI. Automated Back is not Pixel/iOS swipe acceptance.",
+  "cases": [
+    {
+      "browser": "chromium",
+      "label": "320-browse",
+      "status": "pass",
+      "width": 320,
+      "rows": 20,
+      "summary": "Browse the registry\n\nAgent Packages, Components, and Templates in one list. Select a group or use the filters to explore.\n\n70 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "320-query",
+      "status": "pass",
+      "width": 320,
+      "rows": 19,
+      "summary": "Results for “zack”\n\nAgent Packages, Components, and Templates in one list. Select a group or use the filters to explore.\n\n71 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "320-components",
+      "status": "pass",
+      "width": 320,
+      "rows": 20,
+      "summary": "Reusable Components\n\nDiscover Tools, Skills, Knowledge, Memory Blueprints, Instruction Profiles, and Loops you can reuse independently.\n\n53 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "320-agents",
+      "status": "pass",
+      "width": 320,
+      "rows": 13,
+      "summary": "Agent Packages\n\nComplete agent systems with their Components and workflows defined together. Use the filters to narrow what you discover.\n\n13 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "320-templates",
+      "status": "pass",
+      "width": 320,
+      "rows": 4,
+      "summary": "Templates\n\nExplore project and workspace scaffolds that help you get started without building everything from scratch.\n\n4 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "768-browse",
+      "status": "pass",
+      "width": 768,
+      "rows": 20,
+      "summary": "Browse the registry\n\nAgent Packages, Components, and Templates in one list. Select a group or use the filters to explore.\n\n70 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "768-query",
+      "status": "pass",
+      "width": 768,
+      "rows": 19,
+      "summary": "Results for “zack”\n\nAgent Packages, Components, and Templates in one list. Select a group or use the filters to explore.\n\n71 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "768-components",
+      "status": "pass",
+      "width": 768,
+      "rows": 20,
+      "summary": "Reusable Components\n\nDiscover Tools, Skills, Knowledge, Memory Blueprints, Instruction Profiles, and Loops you can reuse independently.\n\n53 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "768-agents",
+      "status": "pass",
+      "width": 768,
+      "rows": 13,
+      "summary": "Agent Packages\n\nComplete agent systems with their Components and workflows defined together. Use the filters to narrow what you discover.\n\n13 results"
+    },
+    {
+      "browser": "chromium",
+      "label": "768-templates",
+      "status": "pass",
+      "width": 768,
+      "rows": 4,
+      "summary": "Templates\n\nExplore project and workspace scaffolds that help you get started without building everything from scratch.\n\n4 results"
+    }
+  ],
+  "failures": []
+}

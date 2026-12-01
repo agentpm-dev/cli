@@ -1,0 +1,68 @@
+{
+  "agentpm-web": {
+    "base_revision": "f9e20a85ed5df48c1be3257e5aef162d44806705",
+    "files": {
+      "src/app/explore/ExploreActiveFilters.test.tsx": "6cd7757fc204262c7d712d6afcfbdbab548323773e32e623fb94ad9589ad38cd",
+      "src/app/explore/ExploreActiveFilters.tsx": "10b1139758b1d8910a56f59cc8cc69858c6b50e1e9f63d78af686ac9683fd073",
+      "src/app/explore/ExploreDiscoveryHeader.tsx": "9848624599d318d5940a0e51e2fb4570b1ccc6e2d4c79b3846f1268248320e68",
+      "src/app/explore/ExploreFiltersRail.test.tsx": "9de27d6147cca67954649bbaf98d6e0cfc8aca0bed3bb76d91bec602270694df",
+      "src/app/explore/ExploreFiltersRail.tsx": "3cce29653e072eda8c9e6c77fba8380443454f64baee11c7637fb939f63e2b0a",
+      "src/app/explore/ExploreSearchClient.test.tsx": "6c257ec9776449209e550636012cb6a507ecd49c7a6db0ed9536e74a0a22546e",
+      "src/app/explore/ExploreSearchClient.tsx": "87e7bbd3efb552245b4789874c7b1e886eec600e086edc1863cbfa2e5ff2c864",
+      "src/app/explore/ExploreShellClient.tsx": "4a9c44da9aa7672204f66a529d613a465e34ae4529431df77881d91b92e09b9a",
+      "src/app/explore/PendingSkeleton.tsx": "3ffd464e79024005140f805c96de86839403be20a81f9739a80891120378bbed",
+      "src/app/explore/layout.tsx": "43b78bb27c05be228cd2644d5d90b95e1f0196e9e28b125fba43b57ff251f1d1",
+      "src/app/explore/page.test.tsx": "12f647eb806a180600c57beffcb3cab611af74f005f1a4f22ca1073940cb3313",
+      "src/app/explore/page.tsx": "9149583a83a44c7a5e0f18c406caff0bf71be31ddf452cad30655c950cb04858",
+      "src/components/GlobalSearchClient.test.tsx": "a0fe41c3a699c1f83481a4e2e1130076861cc5b92bceb2ee785239f52c1521fb",
+      "src/components/GlobalSearchClient.tsx": "f05a23a3a94f17bd625248e00ff8999c3f5f6cb89bac4c7cb7ba7eefac85153d",
+      "src/components/SearchAnalytics.test.tsx": "2bfe933170c9dd2a6d0b58f14fade563c507cc1551a5bd679954fc3e6d8dce4f",
+      "src/components/packages/PackagePrimitives.tsx": "67c298958ba5ce9f1aff90746085b9e0636ce89edd2785bb3a0282fead9c9f81",
+      "src/components/packages/PackageRow.test.tsx": "581ada6420dc9ab1fdda20fbc5b392875ac04032b5ad33a716e8b99aac1c0969",
+      "src/components/packages/PackageRow.tsx": "0657f40ce17ace17708bafdcd06d3ad559af0fe4adfe9fa17c31b958eeb5a334",
+      "src/components/packages/PackageRowsSkeleton.tsx": "2e8b25a3f114c32324646a7fa86b2cf1c9863768f33a66d7234884f01a5e272d",
+      "src/components/search/SearchResultsMessage.test.tsx": "07ca363b8f7053209d4a9cfd6a6c9aa903cb2d619025ee598bd8793035382404",
+      "src/components/search/SearchResultsMessage.tsx": "f779bf9e21c72a09016abe26149aed2c7133a61b89b752343277155039b6cd8e",
+      "src/components/ui/TemplateCard.tsx": "8d0b40a602c51b8bf3013088df0d98463264e7d4563af869d5fe80ff71606077",
+      "src/lib/explore-discovery.test.ts": "06e67c3ff40dbf52fbbb0458006b42f013dd3b5b100deb24091613c868f66b0d",
+      "src/lib/explore-discovery.ts": "8cad90032657320df6197b2c88c43bdcb59b2c55038e0136a06a55b012d60c79",
+      "src/lib/explore-search.ts": "79c083a58224b223fb56a88404aba3ca86ac7ba4e94a046e8e7fb5c2030ba838",
+      "src/lib/get-search-results.test.ts": "9173a1c280271958fe2f26175bef4b8970b61d736f0ca0de5905227c9a246d55",
+      "src/lib/get-search-results.ts": "65489db7ebe13fd2682fe23967d86ae6bdcf17c354c116f31da36599aa096391",
+      "src/lib/package-row.ts": "be073481a4a5a6feb3020e06e0856d758f68312b60e6a2e782d0c2beb16a022f",
+      "src/types/search.ts": "b601b9e437767b4ce8318b869963991e1e426931f9ab5d81887b14b1dd17dc2a",
+      "src/lib/navigation-scroll.ts": "479c280f741e4cd18b7699519818c87404b4db2239820e58ac2cd921dd67bf47",
+      "src/lib/history-positions.ts": "f6e16d67d723b27c586fc527974f63371612742c7731af2dde3640211bb4c762",
+      "src/lib/initial-anchor.ts": "70305d337d221584349c17f45a71ddfc8f64d72b3830998fae4e9550ec1f854b",
+      "src/components/NavigationScroll.tsx": "13e196af23c3b485fd7c186a6a7b2f06684526f7d1ad9c7a729c552299e0caac"
+    }
+  },
+  "agentpm-api": {
+    "base_revision": "f4d8e56b82046abc21762a163287cc0e50f92c00",
+    "files": {
+      ".github/workflows/release-contract.yml": "59ac66461807d09452503f9d90df75b975886bc4f9240b5e367fedd96d6e1b39",
+      "app/migrations/V1.108__Index_Search_Manifest_Facets.sql": "63bda2e7ab7c3e489a9cb0a96d02bc27bbc4a7d3fc136bc79879afb373958f8b",
+      "app/tools/application/search.py": "513cf99b5c24679c71a9d905a58d049dffefc1da90381f01b608df988b1d2c3d",
+      "app/tools/common/dtos.py": "163c6f479afc933e681f89c24c124d8e1d7434521fcb64f32a9ba1c80eb6de00",
+      "app/tools/search_routes.py": "4196fbc865bf9bee9a9af29e3eb044ff34a7d25181ded82a675e0896489431ea",
+      "app/tools/serialization.py": "f1941cb9ec5cbaf6796ea04689a9390a8a2a64a4bcc93ddf5abff28a04ad8b97",
+      "docs/v0.1/getting-started/explore-the-registry.mdx": "430004c70927d2b6a1d5ffcce021736ac36aef77ac57ec52560ebb1856d97024",
+      "tests/test_explore_browse.py": "949e8cb4d8ec19e75d6b9558fcaed2e0ab53a4b464a91f9547c4e7f4d9c1b89a",
+      "tests/test_search_helpers.py": "30970ebcdc8169ea7bee9cc0fe045271f0ef0791ef809b2e0ee67ab269811805"
+    }
+  },
+  "build_id": "WiFpNlA0zQ88zW7zUDwUH",
+  "built_web_runtime_matches": true,
+  "approved_references": {
+    "02-explore-approved.html": "2502f9b11cadffe97f2db4cc89a048e7ca78ab58163d87f103cf199bec0e296b",
+    "AgentPM_Stage2_Web_Design_Decisions_Handoff.md": "7cfd5f0f425625cdd3d873dc91d6c7b34d9c031d2cd3e84d7c66bf255b2c5eba"
+  },
+  "planning": {
+    "base_revision": "ed913da2ee65ebea14ab204373b47f80cfe14590",
+    "files": {
+      "spec.md": "182a68e3699f16830990754ee1dc049af174bbb0ec238858cff14a6721abc56d",
+      "tasks.md": "ffd4e8106c7c33475e878b68823b0e8d6b5acd8d27d5bdad22530a226d58cf6f",
+      "test-plan.md": "cf831064f1840f57b6383d0297ee5e34907c4cee7b55ec9f031c021b72b600b4"
+    }
+  }
+}

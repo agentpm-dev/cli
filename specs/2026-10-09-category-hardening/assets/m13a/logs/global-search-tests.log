@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/GlobalSearchClient.test.tsx" "src/components/SearchAnalytics.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/GlobalSearchClient.test.tsx (14 tests) 92ms
+ ✓ src/components/SearchAnalytics.test.tsx (19 tests) 567ms
+
+ Test Files  2 passed (2)
+      Tests  33 passed (33)
+   Start at  18:25:09
+   Duration  1.32s (transform 88ms, setup 101ms, collect 255ms, tests 659ms, environment 521ms, prepare 72ms)
+

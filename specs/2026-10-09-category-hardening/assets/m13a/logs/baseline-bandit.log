@@ -1,0 +1,463 @@
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: B101
+[main]	INFO	running on Python 3.13.15
+Run started:2026-12-01 00:05:03.609892
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/search.py:155:37
+154	
+155	_SQL_TOOLS_RELEVANCE_TOTALS_STRICT = r"""
+156	WITH q AS (
+157	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+158	),
+159	base AS (
+160	  SELECT
+161	    s.tool_id::text,
+162	    s.kind,
+163	    s.namespace_id::text,
+164	    s.namespace_owner_user_sub,
+165	    s.namespace_visibility,
+166	    s.name,
+167	    s.tool_slug,
+168	    s.tool_version_id,
+169	    s.latest_version,
+170	    s.manifest,
+171	    s.runtime,
+172	    s.latest_description,
+173	    s.latest_published_ts,
+174	    s.installs_last_7d,
+175	    s.installs_all_time,
+176	    s.star_count,
+177	    s.trending_score,
+178	    s.author_signed,
+179	    s.license_spdx,
+180	    -- Relevance hierarchy:
+181	    -- identity > top-level description > selected semantic metadata > direct dependency identities.
+182	    -- The broad document column remains the indexed match predicate; ranking reads the
+183	    -- narrower vectors so low-weight recall fields cannot flatten into description weight.
+184	    {package_rank} AS rank
+185	  FROM tool_search_index s, q
+186	  WHERE (:package_kind IS NULL OR s.kind = :package_kind)
+187	    AND (
+188	      s.namespace_visibility = 'public'
+189	      OR (
+190	        :viewer_subs_len > 0
+191	        AND (
+192	          s.namespace_owner_user_sub = ANY(:viewer_subs)
+193	          OR EXISTS (
+194	            SELECT 1
+195	            FROM namespace_members nm
+196	            WHERE nm.namespace_id = s.namespace_id::uuid
+197	              AND nm.user_sub = ANY(:viewer_subs)
+198	          )
+199	        )
+200	      )
+201	    )
+202	    AND (:q = '' OR s.document @@ q.tsq)
+203	),
+204	scored AS (
+205	  SELECT base.*, COUNT(*) OVER () AS total_rows
+206	  FROM base
+207	)
+208	SELECT
+209	  tool_id, kind, namespace_id, name, tool_slug, tool_version_id,
+210	  namespace_visibility, latest_version, manifest, runtime, latest_description,
+211	  latest_published_ts, installs_last_7d, installs_all_time,
+212	  star_count, trending_score, author_signed, license_spdx, rank, total_rows
+213	FROM scored
+214	WHERE
+215	  (:cursor_rank IS NULL)
+216	  OR (rank < :cursor_rank)
+217	  OR (rank = :cursor_rank AND installs_last_7d < COALESCE(:cursor_dl7, -1))
+218	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+219	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND tool_id > :cursor_id)
+220	ORDER BY rank DESC, installs_last_7d DESC, latest_published_ts DESC, tool_id
+221	LIMIT :limit_plus_one;
+222	""".format(package_rank=package_relevance_rank_sql("s"))
+223	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/search.py:224:38
+223	
+224	_SQL_TOOLS_RELEVANCE_TOTALS_RELAXED = r"""
+225	WITH q AS (
+226	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+227	),
+228	base AS (
+229	  SELECT
+230	    s.tool_id::text,
+231	    s.kind,
+232	    s.namespace_id::text,
+233	    s.namespace_owner_user_sub,
+234	    s.namespace_visibility,
+235	    s.name,
+236	    s.tool_slug,
+237	    s.tool_version_id,
+238	    s.latest_version,
+239	    s.manifest,
+240	    s.runtime,
+241	    s.latest_description,
+242	    s.latest_published_ts,
+243	    s.installs_last_7d,
+244	    s.installs_all_time,
+245	    s.star_count,
+246	    s.trending_score,
+247	    s.author_signed,
+248	    s.license_spdx,
+249	    {package_rank} AS rank
+250	  FROM tool_search_index s, q
+251	  WHERE (:package_kind IS NULL OR s.kind = :package_kind)
+252	         AND (
+253	           s.namespace_visibility = 'public'
+254	           OR (
+255	             :viewer_subs_len > 0
+256	             AND (
+257	               s.namespace_owner_user_sub = ANY(:viewer_subs)
+258	               OR EXISTS (
+259	                 SELECT 1
+260	                 FROM namespace_members nm
+261	                 WHERE nm.namespace_id = s.namespace_id::uuid
+262	                AND nm.user_sub = ANY(:viewer_subs)
+263	               )
+264	             )
+265	           )
+266	         )
+267	         AND (:q = ''
+268	         OR s.document @@ q.tsq
+269	         OR ( :q_main <> '' AND (s.name % :q_main OR s.namespace_handle % :q_main) )
+270	  )
+271	),
+272	scored AS (
+273	  SELECT base.*, COUNT(*) OVER () AS total_rows
+274	  FROM base
+275	)
+276	SELECT
+277	  tool_id, kind, namespace_id, name, tool_slug, tool_version_id,
+278	  namespace_visibility, latest_version, manifest, runtime, latest_description,
+279	  latest_published_ts, installs_last_7d, installs_all_time,
+280	  star_count, trending_score, author_signed, license_spdx, rank, total_rows
+281	FROM scored
+282	WHERE
+283	  (:cursor_rank IS NULL)
+284	  OR (rank < :cursor_rank)
+285	  OR (rank = :cursor_rank AND installs_last_7d < COALESCE(:cursor_dl7, -1))
+286	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+287	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND tool_id > :cursor_id)
+288	ORDER BY rank DESC, installs_last_7d DESC, latest_published_ts DESC, tool_id
+289	LIMIT :limit_plus_one;
+290	""".format(package_rank=package_relevance_rank_sql("s"))
+291	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/search.py:476:34
+475	
+476	_SQL_NS_RELEVANCE_TOTALS_STRICT = r"""
+477	WITH q AS (
+478	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+479	),
+480	base AS (
+481	  SELECT
+482	    n.namespace_id::text,
+483	    n.kind,
+484	    n.handle,
+485	    n.owner_user_sub,
+486	    n.namespace_visibility,
+487	    n.created_ts,
+488	    n.description,
+489	    n.num_tools,
+490	    n.num_packages,
+491	    {namespace_rank} AS rank
+492	  FROM namespace_search_index n, q
+493	  WHERE (
+494	      n.namespace_visibility = 'public'
+495	      OR (
+496	        :viewer_subs_len > 0
+497	        AND (
+498	          n.owner_user_sub = ANY(:viewer_subs)
+499	          OR EXISTS (
+500	            SELECT 1
+501	            FROM namespace_members nm
+502	            WHERE nm.namespace_id = n.namespace_id::uuid
+503	              AND nm.user_sub = ANY(:viewer_subs)
+504	          )
+505	        )
+506	      )
+507	  )
+508	    AND (:q = '' OR n.document @@ q.tsq)
+509	),
+510	scored AS (SELECT base.*, COUNT(*) OVER () AS total_rows FROM base)
+511	SELECT namespace_id, kind, handle, owner_user_sub, namespace_visibility, created_ts, description, num_tools, num_packages, rank, total_rows
+512	FROM scored
+513	WHERE
+514	  (:cursor_rank IS NULL)
+515	  OR (rank < :cursor_rank)
+516	  OR (rank = :cursor_rank AND created_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+517	  OR (rank = :cursor_rank AND created_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND namespace_id > :cursor_id)
+518	ORDER BY rank DESC, created_ts DESC, namespace_id
+519	LIMIT :limit_plus_one;
+520	""".format(namespace_rank=namespace_relevance_rank_sql("n"))
+521	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/search.py:522:35
+521	
+522	_SQL_NS_RELEVANCE_TOTALS_RELAXED = r"""
+523	WITH q AS (
+524	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+525	),
+526	base AS (
+527	  SELECT
+528	    n.namespace_id::text,
+529	    n.kind,
+530	    n.handle,
+531	    n.owner_user_sub,
+532	    n.namespace_visibility,
+533	    n.created_ts,
+534	    n.description,
+535	    n.num_tools,
+536	    n.num_packages,
+537	    {namespace_rank} AS rank
+538	  FROM namespace_search_index n, q
+539	  WHERE (
+540	      n.namespace_visibility = 'public'
+541	      OR (
+542	        :viewer_subs_len > 0
+543	        AND (
+544	          n.owner_user_sub = ANY(:viewer_subs)
+545	          OR EXISTS (
+546	            SELECT 1
+547	            FROM namespace_members nm
+548	            WHERE nm.namespace_id = n.namespace_id::uuid
+549	              AND nm.user_sub = ANY(:viewer_subs)
+550	          )
+551	        )
+552	      )
+553	  )
+554	    AND (:q = ''
+555	         OR n.document @@ q.tsq
+556	         OR ( :q_main <> '' AND (n.handle % :q_main) )
+557	  )
+558	),
+559	scored AS (SELECT base.*, COUNT(*) OVER () AS total_rows FROM base)
+560	SELECT namespace_id, kind, handle, owner_user_sub, namespace_visibility, created_ts, description, num_tools, num_packages, rank, total_rows
+561	FROM scored
+562	WHERE
+563	  (:cursor_rank IS NULL)
+564	  OR (rank < :cursor_rank)
+565	  OR (rank = :cursor_rank AND created_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+566	  OR (rank = :cursor_rank AND created_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND namespace_id > :cursor_id)
+567	ORDER BY rank DESC, created_ts DESC, namespace_id
+568	LIMIT :limit_plus_one;
+569	""".format(namespace_rank=namespace_relevance_rank_sql("n"))
+570	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/test_search_helpers.py:362:20
+361	    def test_identity_match_outranks_repeated_semantic_match(self):
+362	        query = f"""
+363	            WITH q AS (
+364	              SELECT websearch_to_tsquery('english', unaccent('github')) AS tsq
+365	            ),
+366	            fixture AS (
+367	              SELECT
+368	                'direct-identity' AS label,
+369	                'github' AS name,
+370	                '' AS namespace_handle,
+371	                setweight(to_tsvector('english', unaccent('github')), 'A') AS identity_document,
+372	                to_tsvector('english', '') AS description_document,
+373	                to_tsvector('english', '') AS semantic_document,
+374	                to_tsvector('english', '') AS dependency_document
+375	              UNION ALL
+376	              SELECT
+377	                'semantic-heavy' AS label,
+378	                '' AS name,
+379	                '' AS namespace_handle,
+380	                to_tsvector('english', '') AS identity_document,
+381	                to_tsvector('english', '') AS description_document,
+382	                setweight(
+383	                  to_tsvector('english', unaccent(repeat('github ', 200))),
+384	                  'D'
+385	                ) AS semantic_document,
+386	                to_tsvector('english', '') AS dependency_document
+387	            )
+388	            SELECT
+389	              p.label,
+390	              {package_relevance_rank_sql("p")} AS rank
+391	            FROM fixture p, q
+392	            ORDER BY rank DESC, label;
+393	        """
+394	        with self.engine.begin() as conn:
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/test_search_helpers.py:405:20
+404	    def test_dependency_prefix_recall_stays_below_direct_identity(self):
+405	        query = f"""
+406	            WITH q AS (
+407	              SELECT websearch_to_tsquery('english', unaccent('capitali')) AS tsq
+408	            ),
+409	            fixture AS (
+410	              SELECT
+411	                'direct-tool' AS label,
+412	                'capitalize' AS name,
+413	                '' AS namespace_handle,
+414	                setweight(to_tsvector('english', unaccent('capitalize')), 'A') AS identity_document,
+415	                to_tsvector('english', '') AS description_document,
+416	                to_tsvector('english', '') AS semantic_document,
+417	                to_tsvector('english', '') AS dependency_document
+418	              UNION ALL
+419	              SELECT
+420	                'template-dependency' AS label,
+421	                '' AS name,
+422	                '' AS namespace_handle,
+423	                to_tsvector('english', '') AS identity_document,
+424	                to_tsvector('english', '') AS description_document,
+425	                to_tsvector('english', '') AS semantic_document,
+426	                setweight(
+427	                  to_tsvector(
+428	                    'english',
+429	                    unaccent('@zack/capitalize capitalize capit capita capitali')
+430	                  ),
+431	                  'D'
+432	                ) AS dependency_document
+433	            )
+434	            SELECT
+435	              p.label,
+436	              {package_relevance_rank_sql("p")} AS rank,
+437	              (
+438	                (p.identity_document
+439	                  || p.description_document
+440	                  || p.semantic_document
+441	                  || p.dependency_document
+442	                ) @@ q.tsq
+443	                OR p.name % 'capitali'
+444	              ) AS relaxed_matches
+445	            FROM fixture p, q
+446	            ORDER BY rank DESC, label;
+447	        """
+448	        with self.engine.begin() as conn:
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/test_search_helpers.py:488:20
+487	        )
+488	        query = f"""
+489	            WITH fixture AS (
+490	              SELECT
+491	                tool_id,
+492	                installs_last_7d,
+493	                star_count,
+494	                installs_all_time,
+495	                latest_published_ts::timestamptz
+496	              FROM (VALUES
+497	                ('all-zero-fresh', 0, 0, 0::bigint, '2026-03-01T00:00:00Z'),
+498	                ('all-zero-old', 0, 0, 0::bigint, '2026-01-01T00:00:00Z'),
+499	                ('more-stars', 2, 5, 10::bigint, '2026-01-01T00:00:00Z'),
+500	                ('fewer-stars', 2, 1, 99::bigint, '2026-01-01T00:00:00Z'),
+501	                ('more-all-time', 1, 3, 30::bigint, '2026-01-01T00:00:00Z'),
+502	                ('less-all-time', 1, 3, 20::bigint, '2026-02-01T00:00:00Z')
+503	              ) AS seeded(
+504	                tool_id,
+505	                installs_last_7d,
+506	                star_count,
+507	                installs_all_time,
+508	                latest_published_ts
+509	              )
+510	            )
+511	            SELECT tool_id
+512	            FROM fixture
+513	            ORDER BY {order_clause};
+514	        """
+515	        with self.engine.begin() as conn:
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: /private/tmp/agentpm-m13a/baseline/test_search_helpers.py:531:20
+530	    def test_mixed_package_and_namespace_ranks_share_normalized_scale(self):
+531	        query = f"""
+532	            WITH q AS (
+533	              SELECT websearch_to_tsquery('english', unaccent('github')) AS tsq
+534	            ),
+535	            package_fixture AS (
+536	              SELECT
+537	                'package-exact-name' AS label,
+538	                'github' AS name,
+539	                '' AS namespace_handle,
+540	                setweight(to_tsvector('english', unaccent('github')), 'A') AS identity_document,
+541	                to_tsvector('english', '') AS description_document,
+542	                to_tsvector('english', '') AS semantic_document,
+543	                to_tsvector('english', '') AS dependency_document
+544	            ),
+545	            namespace_fixture AS (
+546	              SELECT
+547	                'namespace-repetitive-description' AS label,
+548	                'namespace' AS handle,
+549	                repeat('github ', 80) AS description
+550	            ),
+551	            fixture AS (
+552	              SELECT
+553	                p.label,
+554	                {package_relevance_rank_sql("p")} AS rank
+555	              FROM package_fixture p, q
+556	              UNION ALL
+557	              SELECT
+558	                n.label,
+559	                {namespace_relevance_rank_sql("n")} AS rank
+560	              FROM namespace_fixture n, q
+561	            )
+562	            SELECT label, rank
+563	            FROM fixture
+564	            ORDER BY rank DESC, label;
+565	        """
+566	        with self.engine.begin() as conn:
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 5283
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 8
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 8
+		Medium: 0
+		High: 0
+Files skipped (0):

@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "read_only": true,
+  "rows": [
+    {
+      "name": "@zack/native-release-check",
+      "version": "0.1.0",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "actions": null,
+      "environment": null,
+      "source": "public Registry anonymous GET /search",
+      "observed_at": "2026-12-01 UTC"
+    },
+    {
+      "name": "@zack/release-check-5f7d58034c75",
+      "version": "0.1.1",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "actions": null,
+      "environment": null,
+      "source": "public Registry anonymous GET /search",
+      "observed_at": "2026-12-01 UTC"
+    }
+  ]
+}
