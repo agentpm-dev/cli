@@ -1,5 +1,5 @@
 {
-  "status": "approved_pending_ci",
+  "status": "milestone_complete",
   "milestone": "Stage 2 M14A",
   "web": {
     "tests": 1008,
@@ -48,9 +48,7 @@
   "decisions": [
     "D18 (rationale recorded; Claude review, visual inspection and reader comprehension/copy approved)"
   ],
-  "open": [
-    "hosted CI"
-  ],
+  "open": [],
   "scope": "M14A only; no API runtime, schema, SDK, CLI, billing or search behavior changes; feature-local docs link added",
   "refinement_evidence": "refinement/",
   "claude_review": {
@@ -69,5 +67,10 @@
     "confirmed_by": "user",
     "date": "2026-12-01",
     "reader_transcript_supplied": false
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "confirmed_by": "user",
+    "date": "2026-12-01"
   }
 }

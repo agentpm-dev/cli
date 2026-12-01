@@ -1519,8 +1519,8 @@ cases cover three engines at 320/390/768/1440, matching Landing's top gap and
 checking overflow, anchor clearance and homepage return. D18 rationale is
 recorded. **Claude review passed with no findings and owner visual inspection
 passed**, both user-confirmed on 2026-12-01. The user also confirmed the reader
-comprehension/copy item complete. Only hosted CI remains pending for M14A.
-**M14A's exit gate is not yet closed.** No M14B/M14C checklist item is closed.
+comprehension/copy item complete. **All hosted CI passed**, user-confirmed on
+2026-12-01. **M14A is complete.** No M14B/M14C checklist item is closed.
 
 **Owner refinement follow-up:** Restore the mock's Problem grid, preferred copy,
 inset handoff visual, execution subtitles/bullets and ecosystem grid. Use the

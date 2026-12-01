@@ -2,11 +2,11 @@
   "agentpm": {
     "base_commit": "d02ced23b3c8b88dc02dde0d7d69bf4f8508575c",
     "files": {
-      "specs/2026-10-09-category-hardening/blog-brief.md": "4d80d5a24149efa8ec95634179ff4d9c638583fe9fb80b4e49172946d9bfbcf1",
-      "specs/2026-10-09-category-hardening/m14a-verification.md": "41ce6d54b2f84723d620bc228cbff859f6e360f5773668c50abd4d8fa639b23a",
-      "specs/2026-10-09-category-hardening/spec.md": "abc4c00b61880b59338bad82f5fea235e186b08aa2f07b8cb34a3bdab72ff06a",
-      "specs/2026-10-09-category-hardening/tasks.md": "c254c7ba1896cbfa3802dd4ee5e5d30f6f93a926695fd7911c4fafd5296b4d7c",
-      "specs/2026-10-09-category-hardening/test-plan.md": "bd3feb29c5775419fe991486d3fe238566379180793df5d0652d98300423bde5"
+      "specs/2026-10-09-category-hardening/blog-brief.md": "20232e28d9495a1b55b72d151ec02cc82ba99a30e49afdac1b15dfcab57386d3",
+      "specs/2026-10-09-category-hardening/m14a-verification.md": "baf7598e580ffce22a2ffb67886c171a328dd9283c06b44b6385c56b0d3e0df6",
+      "specs/2026-10-09-category-hardening/spec.md": "ccf7c0ab2a2071f641ad5cee2cd3d25577cfddba443136d5f013fe3848a79c85",
+      "specs/2026-10-09-category-hardening/tasks.md": "8fab88573f13c325fa89d62b777422aa34e763f0b9908510c4b4988ab0acf9f0",
+      "specs/2026-10-09-category-hardening/test-plan.md": "dd471a642b204b1138234cc6e50baf41b2447e3345d65bd2a57b2a229f91a2c6"
     }
   },
   "agentpm-web": {

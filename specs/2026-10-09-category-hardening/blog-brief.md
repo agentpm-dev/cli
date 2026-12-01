@@ -245,5 +245,6 @@ release when demonstrating a package; do not copy the mock's old snapshot or
 imply universal Runner compatibility. [D18 and verification](m14a-verification.md)
 capture the narrative and source boundaries. Claude review passed with no findings
 and owner visual inspection passed (user-confirmed 2026-12-01). The user also
-confirmed the reader comprehension/copy item complete. Hosted CI remains pending; this is
+confirmed the reader comprehension/copy item complete. All hosted CI passed
+(user-confirmed 2026-12-01), completing M14A. This is
 an editorial lead for the later content pipeline, not a published announcement.

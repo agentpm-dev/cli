@@ -3,7 +3,7 @@
 Builder implementation, 2026-12-01. Claude review passed with no findings and
 owner visual inspection passed, both user-confirmed on 2026-12-01. The user also
 confirmed the anonymous reader comprehension/copy item complete on that date.
-Hosted CI remains pending. This record implements
+All hosted CI passed, user-confirmed on 2026-12-01. **M14A is complete.** This record implements
 **M14A only** and does not close M14B or M14C.
 
 ## D18: route, design and claims
@@ -161,10 +161,9 @@ the new docs introduction link; old docs content does not break the web route.
 The configured public featured example is optional, using the existing Band 4
 selection task. No publishing, production request or deployment was performed.
 
-Still required before the milestone exit gate:
-
-- Hosted CI. Native-device checks already assigned
-  to Release Band 4 stay there.
+The milestone exit gate is closed: Claude review, owner visual inspection,
+reader comprehension/copy completion and hosted CI are all user-confirmed.
+Deployment and native-device checks already assigned to Release Band 4 stay there.
 
 The anonymous reader comprehension/copy checklist is closed by the user's explicit
 confirmation on 2026-12-01. The copy changes are recorded above; no separate
