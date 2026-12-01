@@ -224,3 +224,13 @@ The engineering angle is preserving existing query/cursor semantics while indexi
 manifest facets before allowing filter-only browsing. [Builder evidence](m13a-verification.md)
 contains parity, PostgreSQL/Pyway and browser verification. Do not announce release,
 independent review or native-device acceptance before those gates pass.
+
+
+### M13B implementation note — 2026-12-01
+
+Publisher catalogs now separate any-kind curated pins from one scoped Explore catalog,
+sharing controls and enriched rows. Useful future walkthrough: select a mixed set of
+Component kinds, inspect exact release activity, and contrast author-signature policy
+with release evidence. Independent Claude review and owner visual acceptance are approved
+(user-confirmed 2026-12-01), as is the real signed-in pinning/moving/removing smoke.
+Hosted CI, production deployment and native-device acceptance are not claimed.

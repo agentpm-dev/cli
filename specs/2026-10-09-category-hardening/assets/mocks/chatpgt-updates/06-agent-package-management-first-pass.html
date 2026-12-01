@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Package Management — Why the agent itself should be a package | AgentPM</title>
+<meta name="description" content="Why should the complete AI agent be a reusable software artifact? An accessible technical introduction to Agent Packages, reusable Components, and the tools that manage them.">
+<meta name="theme-color" content="#020617">
+<style>
+/* ════════════════════════════════════════════════════════════════════════
+   AGENTPM STAGE 2 — M14A / D18 / S2-AC-17 — FIRST-PASS DESIGN PROPOSAL
+   Proposal for owner/editorial review, NOT an approved production page.
+
+   DESIGN AUTHORITY AND IMPLEMENTATION CONTRACT
+   1. Match the current APPROVED landing reference (01-landing-approved(1).html),
+      not older layered/light mockups: #020617 ground, shipped dark slate/surface
+      system, full-bleed sticky header, quiet hero grid, restrained accents,
+      footer, typography, focus and reduced-motion semantics.
+   2. In production CONSUME the M8B.1 shared header/page canvas/footer/tokens,
+      and existing kind marks, package-card/Copy/link primitives. Do NOT port
+      this standalone CSS, custom placeholder mark, sample HTML, scripts,
+      fake auth UI, navigation or data into parallel React components.
+   3. This is a CATEGORY EXPLAINER, not a second homepage, a product feature
+      inventory, a marketing manifesto full of hype, or normative APDS docs.
+      Homepage = AgentPM/product; this route = why/mental model;
+      /standards/agentpm/1.0.0 = normative technical rules.
+   4. Progressive terminology: assume a software engineer, not an agent-package
+      engineer. Explain what something does BEFORE or alongside its first
+      introduced capitalized term. Do not rely on knowing AgentPM, APDS, Runner,
+      Component, Loop, etc. Avoid lexicon walls and undefined acronyms.
+   5. The three peer artifact groups: Agent Packages (complete top-level agent
+      systems); Components (Tool, Skill, Knowledge, Memory Blueprint, Instruction
+      Profile, Loop); Templates (project/workspace scaffolds, neither of above).
+      All six Component kinds independently useful; none mandatory as a set.
+   6. APDS = Agent Package Definition Standard; AgentPM authors a versioned
+      APDS implementation. Do not suggest a neutral industry consortium has
+      endorsed AgentPM's APDS or all Runners/hosts support it.
+   7. "Complete" = complete under the declared applicable definition standard,
+      NOT every dependency embedded, a required Loop, or universal executability.
+      Definition conformance, Runner compatibility, local readiness differ.
+   8. Adjacent technologies (Git, language package managers, MCP, frameworks,
+      hosts) are complements, not enemies. Do not assert impossible portability.
+   9. The package example and version below are captured design data from the
+      supplied approved references. Production must use live source-backed
+      version and composition links/metadata or an explicitly labeled snapshot.
+      Snippet is intentionally a compact explanatory EXCERPT, not a valid
+      standalone authoring manifest or evidence of a verified running agent.
+  10. Product routes, current CLI syntax, semantics, preview/SEO, and all
+      claims require verification against existing source contracts before
+      release. Preserve shared mobile behavior, semantic heading tree,
+      keyboard/focus, contrast, and no horizontal overflow.
+  11. M14A also includes a distinct cross-site wording/metadata/nav/OG audit.
+      No global string replacement of machine kind `agent`, code, or acting-agent
+      references. This mock represents only the NEW EXPLAINER ROUTE.
+   ════════════════════════════════════════════════════════════════════════ */
+:root {color-scheme:dark; --ground:#020617;--surface:#0f172a;--muted:#94a3b8;--quiet:#64748b;--line:#1e293b;--blue:#38bdf8;--amber:#fbbf24;--rose:#fb7185;--indigo:#a5b4fc;--fuchsia:#e879f9;--teal:#2dd4bf;--cyan:#22d3ee;--lime:#a3e635;--emerald:#34d399;--text:#f1f5f9}
+* {box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--ground);color:var(--text);font:400 15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}code,kbd,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-ligatures:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:5px}
+::selection{background:#0ea5e966;color:white}
+.container{width:min(100% - 48px,1400px);margin-inline:auto}
+.copy{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:36px;border:0;background:transparent;border-radius:7px;padding:7px;color:#94a3b8;white-space:nowrap}.copy:hover{background:#1e293b;color:#e2e8f0}
+.navbar{position:sticky;top:0;z-index:50;background:rgba(2,6,23,.81);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;color:white;letter-spacing:-.025em;white-space:nowrap}.brand-mark{width:31px;height:31px;border-radius:11px;background:linear-gradient(135deg,#0ea5e9,#d946ef);box-shadow:inset 0 1px 0 #ffffff25;flex-shrink:0}.tm{font-size:9px;vertical-align:super;margin-left:1px}
+.global-search{height:39px;display:flex;align-items:center;gap:10px;padding:0 12px;background:rgba(15,23,42,.61);border:1px solid var(--line);border-radius:10px;min-width:0}.global-search svg{width:15px;height:15px;color:#64748b;flex:0 0 auto}.global-search input{border:0;background:transparent;outline:none;width:100%;min-width:0;color:#e2e8f0;font-size:13px}.global-search input::placeholder{color:#64748b}.global-search kbd{font-size:10px;color:#94a3b8;background:#1e293b;border:1px solid #334155;padding:1px 5px;border-radius:5px;white-space:nowrap}.site-nav{display:flex;align-items:center;gap:17px;font-size:13px;color:#cbd5e1}.site-nav a:hover{color:white}.site-nav .avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1e293b;color:#cbd5e1;font-size:12px}
+.mobile-search{display:none;padding:10px 0 11px;border-top:1px solid var(--line)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid rgba(30,41,59,.75);background:radial-gradient(1080px 530px at 18% -15%,rgba(56,189,248,.14),transparent 60%),radial-gradient(820px 430px at 85% -10%,rgba(217,70,239,.09),transparent 60%),linear-gradient(180deg,rgba(30,41,59,.45),rgba(2,6,23,.06) 92%)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(148,163,184,.075) 1px,transparent 1px),linear-gradient(to bottom,rgba(148,163,184,.075) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,#000,transparent 90%);z-index:-1}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(380px,.92fr);align-items:center;gap:64px;padding-top:73px;padding-bottom:81px}
+.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:650;color:#7dd3fc}.eyebrow.neutral{color:#94a3b8}.hero h1{font-size:clamp(37px,4vw,58px);font-weight:670;letter-spacing:-.055em;line-height:1.08;max-width:690px;margin:18px 0 26px;text-wrap:balance}.gradient-text{background:linear-gradient(112deg,#38bdf8 6%,#d946ef 98%);background-clip:text;-webkit-background-clip:text;color:transparent}.hero .lede{font-size:17px;line-height:1.75;max-width:640px;color:#cbd5e1;margin:0}.hero .lede strong{font-weight:630;color:#f8fafc}.hero-links{display:flex;align-items:center;gap:21px;flex-wrap:wrap;margin-top:27px;font-size:13px}.link{color:var(--blue);font-weight:510}.link:hover{color:#7dd3fc;text-decoration:underline;text-underline-offset:4px}.subtle-link{color:#94a3b8}.subtle-link:hover{color:#e2e8f0;text-decoration:underline;text-underline-offset:4px}
+.hero-diagram{border:1px solid #334155ad;border-radius:18px;background:rgba(15,23,42,.72);box-shadow:0 22px 70px #02061770;padding:22px 24px;min-width:0}.small-label{font-size:10px;letter-spacing:.13em;font-weight:650;text-transform:uppercase;color:#94a3b8}.handoff{border:1px solid #33415588;background:#0206178c;padding:14px 16px;border-radius:11px;margin-top:10px}.handoff h3{font-size:13px;font-weight:590;margin:0 0 10px}.scattered{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.scattered span{font-size:11px;border:1px solid #3341557d;border-radius:6px;color:#94a3b8;padding:6px;text-align:center;background:#0f172a6e}.diagram-bridge{display:flex;align-items:center;justify-content:center;gap:13px;margin:15px auto;color:#64748b;font-size:11px}.diagram-bridge:before,.diagram-bridge:after{content:"";height:1px;background:#334155;flex:1}.packed{border:1px solid rgba(251,191,36,.32);background:linear-gradient(130deg,rgba(245,158,11,.09),rgba(2,6,23,.55));padding:16px;border-radius:11px}.packed-heading{display:flex;gap:11px;align-items:center}.agent-mark{height:40px;width:40px;flex-shrink:0;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:3px;padding:3px;border:1px solid #334155;border-radius:9px;background:#020617}.agent-mark i{border-radius:3px}.agent-mark i:nth-child(1){background:linear-gradient(125deg,#7c3aed,#f472b6)}.agent-mark i:nth-child(2){background:linear-gradient(125deg,#0ea5e9,#6366f1)}.agent-mark i:nth-child(3){background:linear-gradient(125deg,#0ea5e9,#14b8a6)}.agent-mark i:nth-child(4){background:linear-gradient(125deg,#10b981,#3b82f6)}.packed-title{font-size:14px;font-weight:650;color:#f8fafc}.packed-title small{color:#fbbf24;font-size:11px;font-weight:500;display:block}.packed-fields{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:7px}.packed-fields span{font-size:11px;color:#cbd5e1;background:#0206178e;border:1px solid #33415565;border-radius:6px;padding:7px 8px}.packed-fields b{color:#94a3b8;font-weight:490}.hero-caption{font-size:11px;line-height:1.55;color:#64748b;margin:12px 0 0}
+.content-wrap{display:grid;grid-template-columns:minmax(0,880px) minmax(200px,250px);justify-content:center;gap:74px;padding-top:56px;padding-bottom:85px}
+.article{min-width:0}.article section{scroll-margin-top:100px}.article-section{border-top:1px solid #263248;padding-top:41px;margin-top:47px}.article-section:first-child{border:0;padding-top:0;margin-top:0}
+.article .overline{display:flex;align-items:center;gap:10px;font-size:11px;text-transform:uppercase;letter-spacing:.11em;color:#7dd3fc;font-weight:650}.overline .count{color:#64748b;font:500 11px ui-monospace,SFMono-Regular,Menlo,monospace}
+.article h2{font-size:27px;line-height:1.25;letter-spacing:-.037em;font-weight:640;margin:11px 0 17px;color:#f8fafc;max-width:760px}.article h3{font-size:16px;line-height:1.4;font-weight:630;margin:0 0 7px;color:#f1f5f9}.article p{color:#aebed3;font-size:15px;line-height:1.85;margin:0 0 16px;max-width:75ch}.article p strong{font-weight:610;color:#e2e8f0}.article em{color:#e2e8f0;font-style:normal;font-weight:550}.article .section-lede{font-size:16px;color:#cbd5e1;line-height:1.8}.article .aside-note{color:#64748b;font-size:12px;margin-top:11px;line-height:1.6}.quote-line{border-left:2px solid #38bdf8;padding-left:18px;font-size:18px!important;font-weight:530;color:#f1f5f9!important;line-height:1.7!important;margin:26px 0!important}
+.toc{position:sticky;top:105px;align-self:start;padding:2px 0 16px;border-left:1px solid #334155}.toc p{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94a3b8;font-weight:650;padding-left:15px;margin:0 0 13px}.toc a{display:block;color:#64748b;font-size:12px;line-height:1.5;padding:7px 0 7px 15px;border-left:2px solid transparent;margin-left:-1px}.toc a:hover{color:#cbd5e1}.toc a.active{border-left-color:var(--blue);color:#e2e8f0}.toc .toc-divider{height:1px;background:#1e293b;margin:18px 0 16px 15px}.toc .toc-link{color:#7dd3fc}
+.problem-list{margin-top:27px;border-top:1px solid #263248;border-bottom:1px solid #263248;display:grid;grid-template-columns:1fr 1fr}.problem-item{padding:17px 19px 18px 0;border-bottom:1px solid #263248}.problem-item:nth-child(odd){padding-right:24px}.problem-item:nth-child(even){padding-left:24px}.problem-item:nth-last-child(-n+2){border-bottom:0}.problem-item:nth-child(odd){border-right:1px solid #263248}.problem-item h3{font-size:14px;margin:0 0 4px}.problem-item p{font-size:13px;line-height:1.65;margin:0;color:#94a3b8}
+.definition{margin-top:26px;border:1px solid #334155ac;border-radius:17px;background:rgba(15,23,42,.56);padding:23px 24px}.definition-title{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}.def-head{display:flex;align-items:center;gap:12px}.def-head h3{margin:0;font-size:16px}.definition .sub{font-size:11px;color:#94a3b8;margin:4px 0 0}.kind-tag{border:1px solid #a162074d;color:#fbbf24;background:#d9770616;border-radius:6px;font-size:11px;padding:3px 9px}.definition hr{border:0;border-top:1px solid #3341558c;margin:17px 0}.mini-head{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#94a3b8;font-weight:580;margin-bottom:11px}.component-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.component{border:1px solid #3341557d;border-radius:9px;padding:12px;background:#02061782;min-width:0}.component strong{font-size:12px;display:flex;align-items:center;gap:7px;color:#e2e8f0;font-weight:620}.dot{height:7px;width:7px;flex-shrink:0;border-radius:50%;background:var(--tone)}.component p{font-size:11px;line-height:1.55;color:#94a3b8;margin:5px 0 0}.template-exception{display:flex;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid #3341557d}.template-exception svg{flex-shrink:0;color:#34d399}.template-exception p{font-size:12px;color:#a8b8cc;margin:0;line-height:1.6}
+.lifecycle{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:23px 0 12px;border-block:1px solid #263248}.life-step{padding:21px 11px 17px 0;min-width:0;position:relative}.life-step:not(:first-child){padding-left:16px;border-left:1px solid #263248}.life-step b{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;color:#7dd3fc;display:block;margin-bottom:7px}.life-step span{font-size:11px;color:#94a3b8;line-height:1.55;display:block}.life-step .num{font-size:10px;color:#64748b;margin-bottom:8px}
+.contrast-list{margin-top:18px;border-top:1px solid #263248}.contrast-row{display:grid;grid-template-columns:155px 1fr;gap:18px;padding:19px 0;border-bottom:1px solid #263248}.contrast-row dt{font-size:14px;color:#e2e8f0;font-weight:610}.contrast-row dd{margin:0;color:#aebed3;font-size:13px;line-height:1.77}.contrast-row dd strong{color:#e2e8f0;font-weight:560}
+.boundary{display:grid;grid-template-columns:1fr 42px 1fr;align-items:stretch;gap:8px;margin-top:24px}.boundary-card{background:#0f172a78;border:1px solid #334155ad;border-radius:13px;padding:20px}.boundary-card h3{margin-bottom:6px}.boundary-card .eyebrow{font-size:10px;margin-bottom:7px;color:#94a3b8}.boundary-card ul{list-style:none;padding:0;margin:13px 0 0}.boundary-card li{font-size:12px;line-height:1.7;color:#94a3b8;padding:7px 0;border-top:1px solid #33415580}.boundary-card li::before{content:"·";color:#38bdf8;font-weight:900;margin-right:7px}.boundary-card.runtime li::before{color:#a3e635}.boundary-arrow{display:grid;place-items:center;color:#64748b}.boundary-arrow svg{height:22px;width:22px}.boundary-caption{font-size:12px;color:#64748b;margin-top:10px!important;line-height:1.65!important}
+.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:19px 0 18px;border-top:1px solid #263248;border-bottom:1px solid #263248}.role{padding:22px 22px 21px 0;border-bottom:1px solid #263248}.role:nth-child(even){padding-left:22px}.role:nth-child(odd){border-right:1px solid #263248}.role:nth-last-child(-n+2){border-bottom:0}.role .role-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#7dd3fc;font-weight:640}.role h3{font-size:17px;margin-top:4px}.role p{font-size:13px;line-height:1.7;margin:0}.role .role-product{margin-top:10px;color:#94a3b8;font-size:12px}.role-product b{color:#e2e8f0;font-weight:570}
+.example{border:1px solid #334155;border-radius:15px;background:rgba(15,23,42,.6);padding:23px 24px;margin-top:25px}.example-h{display:flex;gap:13px;align-items:center;justify-content:space-between}.example-id{display:flex;gap:12px;align-items:center;min-width:0}.example-id .agent-mark{width:46px;height:46px}.example-id h3{margin:0;font-size:15px;overflow-wrap:anywhere}.example-id p{margin:3px 0 0;color:#94a3b8;font-size:11px;line-height:1.4}.example-desc{margin:15px 0!important;font-size:13px!important;line-height:1.65!important}.example .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:17px}.chip{font-size:11px;border:1px solid #334155;background:#02061769;color:#aebed3;padding:2px 7px;border-radius:5px}.code-box{display:flex;align-items:center;gap:9px;background:#020617e0;border:1px solid #334155;border-radius:9px;padding:11px 10px 11px 14px;margin-top:9px}.code-box code{font-size:12px;line-height:1.8;color:#e2e8f0;white-space:pre;overflow-x:auto;min-width:0;flex:1}.example .example-caption{font-size:11px;color:#64748b;line-height:1.65;margin:12px 0 0}.paths{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.path{padding-left:16px;border-left:2px solid #38bdf855}.path:nth-child(2){border-color:#34d39975}.path h3{font-size:14px}.path p{font-size:12px;line-height:1.7;margin:0 0 7px}.path code{display:inline-block;font-size:12px;color:#e2e8f0;margin:4px 0 0}
+.final-statement{border-top:1px solid #263248;margin-top:50px;padding-top:35px}.final-statement h2{font-size:26px}.final-statement p{font-size:16px}.final-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px;font-size:13px}
+footer{border-top:1px solid #1e293b;background:#020617}.footer-inner{padding-top:42px;padding-bottom:42px;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}.footer-copy{max-width:420px}.footer-copy p{margin:9px 0;color:#64748b;font-size:13px}.footer-copy small{display:block;color:#64748b;margin-top:16px;font-size:12px}.footer-columns{display:flex;gap:62px}.footer-columns section{min-width:90px}.footer-columns h2{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8;font-weight:600;margin:0 0 12px}.footer-columns a{display:block;font-size:13px;color:#94a3b8;margin-top:8px}.footer-columns a:hover{color:white}
+@media(max-width:1150px){.hero-inner{gap:32px}.content-wrap{gap:36px;grid-template-columns:minmax(0,880px) 185px}.hero h1{font-size:45px}.hero-diagram{padding:18px}}
+@media(max-width:940px){.hero-inner{grid-template-columns:1fr;gap:35px;padding-top:57px;padding-bottom:62px}.hero h1{max-width:700px}.hero-diagram{max-width:670px}.content-wrap{display:block;max-width:920px;padding-top:38px}.toc{display:none}.article h2{font-size:25px}}
+@media(max-width:650px){.container{width:min(100% - 32px,1400px)}.nav-inner{gap:12px;min-height:60px}.global-search{display:none}.nav-inner{grid-template-columns:1fr auto}.site-nav{gap:12px}.site-nav a{display:none}.mobile-search{display:block}.mobile-search .global-search{display:flex}.mobile-search kbd{display:none}.hero-inner{padding-top:45px;padding-bottom:50px}.hero h1{font-size:clamp(35px,9vw,46px);margin:14px 0 18px}.hero .lede{font-size:15px;line-height:1.74}.hero-links{gap:12px 18px}.hero-diagram{padding:15px}.scattered{grid-template-columns:repeat(2,1fr)}.packed-fields{grid-template-columns:1fr 1fr}.content-wrap{padding-top:38px;padding-bottom:55px}.article-section{padding-top:31px;margin-top:37px}.article h2{font-size:23px}.article p{font-size:14px;line-height:1.8}.article .section-lede{font-size:15px}.problem-list,.roles{display:block}.problem-item,.problem-item:nth-child(odd),.problem-item:nth-child(even){padding:14px 0;border:0;border-bottom:1px solid #263248}.problem-item:last-child{border:0}.definition{padding:16px}.component-grid{grid-template-columns:repeat(2,1fr)}.lifecycle{grid-template-columns:repeat(2,1fr)}.life-step:nth-child(n){padding:13px;border:0;border-bottom:1px solid #263248}.life-step:nth-child(odd){border-right:1px solid #263248}.life-step:nth-last-child(-n+1){border-bottom:0}.contrast-row{grid-template-columns:1fr;gap:4px;padding:14px 0}.boundary{grid-template-columns:1fr;gap:8px}.boundary-arrow{transform:rotate(90deg);height:25px}.role:nth-child(n){padding:16px 0;border:0;border-bottom:1px solid #263248}.role:last-child{border:0}.paths{grid-template-columns:1fr}.footer-columns{gap:25px;flex-wrap:wrap}.footer-inner{padding:35px 0}}
+@media(max-width:360px){.component-grid{grid-template-columns:1fr}.example-id h3{font-size:13px}.example{padding:15px}.packed-fields{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<!-- SHARED GLOBAL HEADER: reproduce approved mock for preview only; do not fork in production. -->
+<header class="navbar" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="AgentPM home"><span class="brand-mark" aria-hidden="true"></span><span>AgentPM<span class="tm">TM</span></span></a>
+    <label class="global-search" aria-label="Global search (design-only)">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 3.5 3.5"/></svg>
+      <input type="search" placeholder="Search packages, components, docs…" aria-label="Global search" disabled>
+      <kbd>⌘K</kbd>
+    </label>
+    <nav class="site-nav" aria-label="Site"><a href="/docs">Docs</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><span class="avatar" aria-label="Profile placeholder">Z</span></nav>
+  </div>
+  <div class="mobile-search"><div class="container"><label class="global-search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 3.5 3.5"/></svg><input type="search" placeholder="Search packages, components, docs…" aria-label="Global search" disabled></label></div></div>
+</header>
+<main>
+<!-- HERO: a deliberate category POV rather than product-first repeat of Landing. -->
+<div class="hero">
+  <div class="container hero-inner">
+    <div>
+      <div class="eyebrow">Agent Package Management · A developer's introduction</div>
+      <h1>The agent itself should be <span class="gradient-text">a package.</span></h1>
+      <p class="lede">We've learned how to make software reusable. We version code, declare dependencies, and share libraries. But an AI agent is often more than its code—and sharing the <em style="font-style:italic;color:#f8fafc">whole system</em> can still mean reconstructing it from a repository and setup guide.</p>
+      <p class="lede" style="margin-top:15px"><strong>Agent Package Management</strong> is an approach to making the complete agent a versioned, understandable unit that other developers can discover, install, and reuse.</p>
+      <div class="hero-links"><a class="link" href="#why">Understand the problem ↓</a><a class="subtle-link" href="#example">See a real package →</a></div>
+    </div>
+    <!-- CONCEPTUAL BEFORE/AFTER visual. This is not an import diagram, a runnable graph,
+         or a suggestion that packages physically embed the files shown. -->
+    <div class="hero-diagram" aria-label="Conceptual comparison between sharing an agent as scattered project materials and as a defined versioned package">
+      <div class="small-label">A familiar engineering handoff</div>
+      <div class="handoff">
+        <h3>“Here's the agent repository…”</h3>
+        <div class="scattered"><span>source code</span><span>README</span><span>prompts</span><span>dependencies</span><span>tool setup</span><span>runtime config</span></div>
+      </div>
+      <div class="diagram-bridge">Give the system its own definition</div>
+      <div class="packed">
+        <div class="packed-heading">
+          <span class="agent-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <div class="packed-title">A versioned agent definition<small>One identifiable unit; dependencies can remain separate</small></div>
+        </div>
+        <div class="packed-fields"><span><b>Identity</b> · name + version</span><span><b>Composition</b> · referenced parts</span><span><b>Behavior</b> · declared intent</span><span><b>Requirements</b> · compatibility</span></div>
+      </div>
+      <p class="hero-caption">An explanatory model, not a file tree or a guarantee that the package runs in every environment.</p>
+    </div>
+  </div>
+</div>
+<div class="container content-wrap">
+  <article class="article" aria-label="Agent Package Management explainer">
+    <section class="article-section" id="why">
+      <div class="overline"><span class="count">01</span> THE PROBLEM</div>
+      <h2>We can share the pieces. Reusing the whole agent is harder.</h2>
+      <p class="section-lede">By an AI agent, we mean software that uses a model, instructions, and available capabilities to carry out tasks. Imagine an engineer handing one to another team. The repository might contain the implementation, but getting it to behave as intended can also require finding the right tools, dependencies, instructions, knowledge sources, workflow rules, and runtime configuration.</p>
+      <p>Most of those parts already have good tools around them. The friction appears when someone needs to understand and reconstruct <em>how they fit together</em>. That information is often spread across code, documentation, and assumptions known only to the original author.</p>
+      <p class="quote-line">The missing unit of reuse is not another library. It's the agent system itself.</p>
+      <div class="problem-list" aria-label="Existing software approaches and what they help with">
+        <div class="problem-item"><h3>Git & repositories</h3><p>Version and collaborate on source code.</p></div>
+        <div class="problem-item"><h3>npm & PyPI</h3><p>Distribute JavaScript and Python libraries, respectively.</p></div>
+        <div class="problem-item"><h3>Agent frameworks & hosts</h3><p>Build, configure, and execute agents in particular environments.</p></div>
+        <div class="problem-item"><h3>Model Context Protocol (MCP)</h3><p>A protocol for connecting applications and agents to external capabilities.</p></div>
+      </div>
+      <p class="aside-note">These are useful, complementary systems. Agent Package Management addresses the complete agent as a reusable unit—not the elimination of its existing tools.</p>
+    </section>
+
+    <section class="article-section" id="artifact">
+      <div class="overline"><span class="count">02</span> THE SOFTWARE ARTIFACT</div>
+      <h2>Give the complete agent a versioned identity.</h2>
+      <p class="section-lede">An <strong>Agent Package</strong> is a versioned software artifact that describes one complete agent system: its definition, the parts it depends on, and the requirements a compatible consumer needs to understand it.</p>
+      <p>It doesn't have to contain every dependency in one archive. Like an application that declares its libraries, an Agent Package can reference other independently published pieces and let package-management tools resolve them.</p>
+      <!-- ARTIFACT GROUPS: The six Components below are possible independent kinds,
+           not an assertion that every Agent Package must include all six. The
+           visible diagram answers "what can go into an Agent Package?". -->
+      <div class="definition" aria-label="Agent Package and six possible reusable Component kinds">
+        <div class="definition-title"><div class="def-head"><span class="agent-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><h3>Agent Package</h3><p class="sub">The complete authored agent system</p></div></div><span class="kind-tag">Top-level artifact</span></div>
+        <hr>
+        <div class="mini-head">Its independently reusable parts are called Components</div>
+        <div class="component-grid">
+          <div class="component" style="--tone:var(--indigo)"><strong><i class="dot"></i>Tool</strong><p>An action with a defined input and output.</p></div>
+          <div class="component" style="--tone:var(--rose)"><strong><i class="dot"></i>Skill</strong><p>Reusable instructions and procedures.</p></div>
+          <div class="component" style="--tone:var(--fuchsia)"><strong><i class="dot"></i>Knowledge</strong><p>Context and reference material.</p></div>
+          <div class="component" style="--tone:var(--teal)"><strong><i class="dot"></i>Memory Blueprint</strong><p>Rules for memory data and its lifecycle.</p></div>
+          <div class="component" style="--tone:var(--cyan)"><strong><i class="dot"></i>Instruction Profile</strong><p>Role, objectives, and behavioral guidance.</p></div>
+          <div class="component" style="--tone:var(--lime)"><strong><i class="dot"></i>Loop</strong><p>Declared workflow phases and transitions.</p></div>
+        </div>
+        <p class="aside-note" style="margin:11px 0 0">Each Component can be published or used by itself. An Agent Package can use the kinds it needs; this is not a required six-piece checklist.</p>
+        <div class="template-exception">
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h8l4 4v12H4z"/><path d="M12 2v4h4"/></svg>
+          <p><strong style="color:#d1fae5">Templates are different:</strong> a Template scaffolds a new project or workspace. It can create an Agent Package, but is not itself the complete agent system or one of its Components.</p>
+        </div>
+      </div>
+      <p class="aside-note">“Complete” describes the definition under its declared specification—not a promise that all files are bundled or that every possible execution environment supports it.</p>
+    </section>
+
+    <section class="article-section" id="lifecycle">
+      <div class="overline"><span class="count">03</span> THE MANAGEMENT LAYER</div>
+      <h2>A definition becomes more useful when you can manage it like software.</h2>
+      <p>Describing an agent is a start. But to reuse it across projects and teams, developers also need to find it, choose a version, resolve what it depends on, install it, and inspect what they've received.</p>
+      <p><strong>Agent Package Management</strong> is the set of tools and practices for doing that with complete agents and their reusable parts. It brings familiar package-management habits to a new kind of software artifact.</p>
+      <!-- The five verbs are capabilities, not a required linear run pipeline.
+           A Runner is introduced later; install never implies execution. -->
+      <div class="lifecycle" aria-label="Common package management capabilities">
+        <div class="life-step"><div class="num">01</div><b>Define</b><span>Describe the system and its dependencies.</span></div>
+        <div class="life-step"><div class="num">02</div><b>Publish</b><span>Make a specific version available.</span></div>
+        <div class="life-step"><div class="num">03</div><b>Discover</b><span>Find a package with known identity.</span></div>
+        <div class="life-step"><div class="num">04</div><b>Install</b><span>Resolve the required versions.</span></div>
+        <div class="life-step"><div class="num">05</div><b>Inspect</b><span>Examine its contracts and evidence.</span></div>
+      </div>
+      <p class="aside-note">These are complementary capabilities, not a mandatory five-step sequence. Installing a package does not execute it.</p>
+    </section>
+
+    <section class="article-section" id="alternatives">
+      <div class="overline"><span class="count">04</span> HOW IT FITS</div>
+      <h2>Another layer—not a replacement for the tools we already use.</h2>
+      <p class="section-lede">The goal isn't to replace Git, programming-language packages, agent frameworks, or MCP. It's to make the complete agent identifiable and reusable across the places those tools operate.</p>
+      <dl class="contrast-list">
+        <div class="contrast-row"><dt>Git repository</dt><dd><strong>Excellent for:</strong> source history, review, and collaboration. <strong>The added layer:</strong> an explicit package identity, versioned dependencies, and an installation contract beyond copying the project.</dd></div>
+        <div class="contrast-row"><dt>npm / PyPI</dt><dd><strong>Excellent for:</strong> distributing JavaScript and Python packages. <strong>The added layer:</strong> a definition of the full agent, including non-code pieces and relationships between components.</dd></div>
+        <div class="contrast-row"><dt>Frameworks / hosts</dt><dd><strong>Excellent for:</strong> authoring and running agents in their supported environments. <strong>The added layer:</strong> a definition that isn't inherently owned by one framework or host, while still requiring a compatible execution environment.</dd></div>
+        <div class="contrast-row"><dt>MCP</dt><dd><strong>Excellent for:</strong> connecting a host to tools and external capabilities. <strong>The added layer:</strong> a package describing the agent system that may use those capabilities, including other parts beyond connected tools.</dd></div>
+      </dl>
+    </section>
+
+    <section class="article-section" id="execution">
+      <div class="overline"><span class="count">05</span> THE EXECUTION BOUNDARY</div>
+      <h2>A package describes the agent. Something else runs it.</h2>
+      <p>Writing down a system's definition doesn't automatically make it executable on any machine. An agent also needs operational services: a model provider, credentials, supported tools, and whatever infrastructure its behavior requires.</p>
+      <p>The software that interprets a supported Agent Package and executes the agent is called a <strong>Runner</strong>. It supplies or connects the runtime services that the portable definition intentionally leaves outside the package.</p>
+      <div class="boundary" aria-label="Difference between a portable Agent Package definition and the Runner environment">
+        <div class="boundary-card"><div class="eyebrow">PORTABLE DEFINITION</div><h3>Agent Package</h3><p style="font-size:12px;line-height:1.65;margin:0">What the agent is and what it requires</p><ul><li>Identity and version</li><li>Referenced Components</li><li>Declared behavior and bindings</li><li>Compatibility requirements</li></ul></div>
+        <div class="boundary-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></div>
+        <div class="boundary-card runtime"><div class="eyebrow">WHEN COMPATIBLE</div><h3>Runner & environment</h3><p style="font-size:12px;line-height:1.65;margin:0">How the agent actually operates</p><ul><li>Model and provider selection</li><li>Runtime services and storage</li><li>Credentials and connections</li><li>Execution, approvals, tracing</li></ul></div>
+      </div>
+      <p class="boundary-caption">Three separate questions: Is the package valid under its specification? Does a Runner support it? Is this particular environment configured to run it? A “yes” to one is not a guarantee for the others.</p>
+    </section>
+
+    <section class="article-section" id="roles">
+      <div class="overline"><span class="count">06</span> THE ECOSYSTEM</div>
+      <h2>Four responsibilities make the model work.</h2>
+      <p>To keep the definition useful beyond any one product, we separate the specification of a package from how it is distributed, installed, and executed. Those responsibilities can be implemented by different tools.</p>
+      <p>A package's <strong>definition standard</strong> specifies what information the artifact must contain and how its declarations are interpreted. We call this an <strong>Agent Package Definition Standard (APDS)</strong>. It covers more than JSON structure: dependencies, component relationships, and interpretation rules matter too.</p>
+      <!-- Roles are INDEPENDENT, not a compulsory 1→2→3→4 operational pipeline.
+           Naming AgentPM's implementation is SECONDARY to explaining each role. -->
+      <div class="roles">
+        <div class="role"><div class="role-kicker">Defines</div><h3>Standard</h3><p>Describes the package format, requirements, and meaning of its fields.</p><div class="role-product">AgentPM example: <b>AgentPM APDS 1.0.0</b></div></div>
+        <div class="role"><div class="role-kicker">Distributes</div><h3>Registry</h3><p>Lets people discover and obtain published packages and versions.</p><div class="role-product">AgentPM example: <b>AgentPM Registry</b></div></div>
+        <div class="role"><div class="role-kicker">Resolves & installs</div><h3>Manager</h3><p>Handles package creation, dependencies, publication, and installation.</p><div class="role-product">AgentPM example: <b>AgentPM CLI</b></div></div>
+        <div class="role"><div class="role-kicker">Executes</div><h3>Runner</h3><p>Interprets supported package definitions and operates an agent in a configured environment.</p><div class="role-product">AgentPM example: <b>AgentPM Harness</b></div></div>
+      </div>
+      <p><strong>AgentPM</strong> is a working implementation of this approach: it publishes its own versioned definition standard, runs a hosted Registry, provides package-management commands, and includes Harness as a Runner. These roles don't have to belong to one vendor.</p>
+      <p class="aside-note">AgentPM's APDS is a published product-authored specification, not a claim of universal industry adoption. Other standards and Runners could exist; compatibility requires explicit support.</p>
+    </section>
+
+    <section class="article-section" id="example">
+      <div class="overline"><span class="count">07</span> SEE IT IN PRACTICE</div>
+      <h2>From a mental model to a package you can inspect.</h2>
+      <p class="section-lede">The clearest explanation is a concrete example. AgentPM's Registry includes an Agent Package called <strong>@zack/devwork-copilot</strong>, which combines a GitHub maintenance workflow with independently versioned components.</p>
+      <!-- CAPTURED EXAMPLE: The approved landing mock uses the real
+           @zack/devwork-copilot@0.1.10 snapshot. Replace with actual live
+           version-backed DTO in production. No hardcoded package ranking,
+           verified run/safety claim, or sample package composition guesswork. -->
+      <div class="example">
+        <div class="example-h"><div class="example-id"><span class="agent-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><h3>@zack/devwork-copilot</h3><p>Agent Package · snapshot version 0.1.10</p></div></div><span class="kind-tag">Agent Package</span></div>
+        <p class="example-desc">An interactive GitHub maintainer copilot with explicit approval gates for write actions.</p>
+        <div class="chips"><span class="chip" style="color:#fb7185">Skill</span><span class="chip" style="color:#a5b4fc">Tool</span><span class="chip" style="color:#e879f9">Knowledge</span><span class="chip" style="color:#2dd4bf">Memory</span><span class="chip" style="color:#22d3ee">Profile</span><span class="chip" style="color:#a3e635">Loop</span></div>
+        <div class="small-label">Install the selected example version</div>
+        <div class="code-box"><code id="install-code">agentpm install @zack/devwork-copilot@0.1.10</code><button class="copy" type="button" data-copy="agentpm install @zack/devwork-copilot@0.1.10" aria-label="Copy install command"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect width="8" height="8" rx="1.5" x="5.5" y="5.5"/><path d="M10.5 5.5v-2A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg></button></div>
+        <p class="example-caption">Installing resolves dependencies; it does not start the agent. Execution with AgentPM Harness is a separate step and may require a compatible Loop, model configuration, credentials, or other services.</p>
+        <a class="link" href="/explore?q=devwork-copilot" style="font-size:13px;display:inline-block;margin-top:13px">Find this Agent Package in the Registry →</a>
+      </div>
+      <div class="paths">
+        <div class="path"><h3>Build one</h3><p>Start with a new Agent Package definition, then add the reusable parts your agent needs.</p><code>agentpm init</code></div>
+        <div class="path"><h3>Start from a Template</h3><p>Or generate a project workspace from a published scaffold. A Template is a starting point, not the complete package itself.</p><code>agentpm new &lt;template&gt; .</code></div>
+      </div>
+    </section>
+
+    <section class="final-statement" id="next">
+      <div class="eyebrow">The larger idea</div>
+      <h2>New unit of reuse. Familiar engineering discipline.</h2>
+      <p>AI agents may be new, but versioning, explicit dependencies, portable definitions, and inspectable software aren't. Agent Package Management applies those practices to the complete agent system—without requiring developers to abandon the tools they already use.</p>
+      <p>The idea is simple: <strong>an agent should be something another developer can understand and reuse as a software artifact, not merely something they can copy as a project.</strong></p>
+      <div class="final-links"><a class="link" href="/explore">Explore the Registry →</a><a class="link" href="/docs">Get started with AgentPM →</a><a class="subtle-link" href="/standards/agentpm/1.0.0">Read AgentPM APDS 1.0.0 →</a></div>
+    </section>
+  </article>
+
+  <!-- In-page index is navigation, not glossary; all core definitions remain
+       visible in the main prose. On narrow screens it is omitted rather than
+       taking space from content. IntersectionObserver is decorative only. -->
+  <aside class="toc" aria-label="On this page"><p>On this page</p><a href="#why">The reuse problem</a><a href="#artifact">The Agent Package</a><a href="#lifecycle">Package management</a><a href="#alternatives">Existing tools</a><a href="#execution">Definition vs execution</a><a href="#roles">The ecosystem roles</a><a href="#example">A real example</a><div class="toc-divider"></div><a class="toc-link" href="/standards/agentpm/1.0.0">Technical specification ↗</a></aside>
+</div>
+</main>
+<footer>
+  <div class="container footer-inner"><div class="footer-copy"><div class="brand"><span class="brand-mark" style="height:27px;width:27px;border-radius:9px" aria-hidden="true"></span><span>AgentPM<span class="tm">TM</span></span></div><p>The package manager for AI agents.</p><small>© 2026 AgentPM &nbsp; · &nbsp; Privacy &nbsp; · &nbsp; Terms</small></div><div class="footer-columns"><section><h2>Product</h2><a href="/explore">Explore</a><a href="/explore?kind=template">Templates</a><a href="/pricing">Pricing</a></section><section><h2>Develop</h2><a href="/docs">Docs</a><a href="/standards/agentpm/1.0.0">APDS 1.0.0</a><a href="/docs">SDKs</a></section><section><h2>Project</h2><a href="/blog">Blog</a><a href="/status">Status</a><a href="/feedback">Feedback</a></section></div></div>
+</footer>
+<script>
+/* MOCK-ONLY INTERACTION. Production uses shared app components and M12C/D22
+   navigation ownership; no duplicated routing, search, or clipboard utility. */
+for (const btn of document.querySelectorAll('[data-copy]')) {
+  btn.addEventListener('click', async () => {
+    const old = btn.getAttribute('aria-label') || 'Copy';
+    try {
+      await navigator.clipboard.writeText(btn.dataset.copy);
+      btn.setAttribute('aria-label','Copied'); btn.style.color = '#34d399';
+      setTimeout(() => {btn.setAttribute('aria-label',old);btn.style.color='';},1300);
+    } catch(e) {
+      btn.setAttribute('aria-label','Clipboard unavailable in this local preview');
+      setTimeout(() => btn.setAttribute('aria-label',old),1800);
+    }
+  });
+}
+const anchors = [...document.querySelectorAll('.toc a[href^="#"]')];
+if ('IntersectionObserver' in window && anchors.length) {
+  const entries = document.querySelectorAll('.article section[id]');
+  const obs = new IntersectionObserver((records)=> {
+    for (const record of records) if(record.isIntersecting){
+      anchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href') === '#' + record.target.id));
+    }
+  },{rootMargin:'-20% 0px -65% 0px'});
+  entries.forEach(s=>obs.observe(s));
+}
+</script>
+</body>
+</html>

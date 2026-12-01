@@ -1452,33 +1452,35 @@ This gives each published Agent Package an intelligible composition and executio
 > **Scope note:** Organize each publisher page as a clear catalog of Agent Packages, Components and Templates while preserving Stage 1 namespace features. Outside this milestone: new namespace search implementation and Agent-only pinned policy.
 > **Implementation notes:**
 > - Namespace Owner/Admin pins can highlight any supported artifact kind. Namespace-scoped searches share the same service as Explore, with hard server constraint.
-> - **Dependencies:** Stage 1 M5 scoped discovery/pins; M13A category cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
+> - **Dependencies:** Stage 1 M5 scoped discovery/pins; M13A category cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. Use `assets/mocks/chatpgt-updates/05-namespace-catalog-final.html`, its embedded notes, and `05-namespace-catalog-final-design-notes.md`; the existing production shell, tokens and typography win when the mock differs. The owner explicitly selected these references for M13B.
 > - **Decisions:** D11. **Acceptance:** S2-AC-14.
 
 **Implementation checklist**
 
-- [ ] Keep namespace catalog links and controls on M12C/D22 navigation ownership; verify pin/filter/cursor history and reading positions after layout changes.
+- [x] Keep namespace catalog links and controls on M12C/D22 navigation ownership; verify pin/filter/cursor history and reading positions after layout changes. Builder verified filter/cursor/detail history and retained the existing in-place pin refresh. Zack confirmed the real signed-in pinning, moving and removing flow looks good (2026-12-01); this is operator-reported smoke acceptance, separate from automated role/trace tests.
 
 
-- [ ] Decide namespace catalog density in this milestone against real data. If rows are adopted, reuse M13A’s shared package-row presentation; keep authorization, filters, pins and catalog controls around it rather than forking a namespace row. Owner clarification 2026-11-26: no namespace mock exists yet; the Explore row must be reusable.
+- [x] Decide namespace catalog density in this milestone against real data. If rows are adopted, reuse M13A’s shared package-row presentation; keep authorization, filters, pins and catalog controls around it rather than forking a namespace row. Owner clarification 2026-12-01: the final namespace mock and handoff now exist; the catalog must reuse the real Explore controls/state/rows rather than a parallel implementation.
 
-- [ ] Show Agent Packages and Components/Templates as understandable catalog groups.
-- [ ] Preserve Stage 1 scoped search, facets, sort, URL state and pagination.
-- [ ] Preserve Owner/Admin pin management for any eligible kind.
-- [ ] Render pins with shared enriched card primitives where practical.
-- [ ] Render accurate type summary/counts rather than generated peer-kind word salad.
-- [ ] Ensure recent-activity entries lead to useful artifact/version destinations.
-- [ ] Use correct signing/attestation wording for namespace security policy.
-- [ ] Keep publisher identity/permission controls unchanged.
-- [ ] Test no pins, some pins, invalid/yanked pins and mixed visibility.
-- [ ] Test anonymous pages versus Owner/Admin management states.
-- [ ] Compare equivalent namespace query results to filtered Explore for semantic consistency.
-- [ ] Claude checks there is no private data leakage or type-priority distortion.
+- [x] Show Agent Packages and Components/Templates as understandable catalog groups.
+- [x] Preserve Stage 1 scoped search, facets, sort, URL state and pagination.
+- [x] Preserve Owner/Admin pin management for any eligible kind.
+- [x] Render pins with shared enriched card primitives where practical.
+- [x] Render accurate type summary/counts rather than generated peer-kind word salad.
+- [x] Ensure recent-activity entries lead to useful artifact/version destinations.
+- [x] Use correct signing/attestation wording for namespace security policy.
+- [x] Keep publisher identity/permission controls unchanged.
+- [x] Test no pins, some pins, invalid/yanked pins and mixed visibility.
+- [x] Test anonymous pages versus Owner/Admin management states.
+- [x] Compare equivalent namespace query results to filtered Explore for semantic consistency.
+- [x] Claude checks there is no private data leakage or type-priority distortion. User confirmed independent review passed with no findings on 2026-12-01.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
 - Adjust namespace pages to showcase Agent Packages, Components and Templates while respecting owner/admin pinned **any-kind** selections and Stage 1 scoped search, sorting, pagination and namespace-signing semantics. Improve Recent Activity click-through only if trivial and correctly grounded.
 - Record D11 and any DTO change against Stage 1 shared result API; Claude checks no arbitrary Agent sort boost and no private data leakage.
+
+**Builder evidence:** [M13B verification and D11 adoption](m13b-verification.md): 998 web tests; 1,084 Registry tests plus 485 subtests; 75 final browser checks including 30 repeated Back journeys. Explore controls/results and the existing identity measurement are shared. Owner refinements for the scope pill, top link, full-width activity and aligned pin footers/retained buttons are included. An existing local namespace-counter/search-index discrepancy (68 versus 70) is recorded without silently repairing data. Independent Claude review passed with no findings and final owner visual acceptance is approved (user-confirmed 2026-12-01). Zack also confirmed signed-in pinning/moving/removing works (2026-12-01). Hosted CI remains open.
 
 **Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
 
