@@ -1,0 +1,35 @@
+{
+  "change": "Restore standard projection inside its declaration block, outside the Agent-only dependency block.",
+  "source": "agentpm-api/app/tools/application/public_card.py",
+  "sha256": "e53ea51b2dea5c43ca54da178b663ea59041d3780f74a150445ebee0f06f1e06",
+  "dedicated_card_tests": {
+    "passed": 9,
+    "subtests_passed": 17
+  },
+  "matching_ci_group": {
+    "passed": 177,
+    "skipped": 5,
+    "subtests_passed": 162
+  },
+  "precommit": {
+    "passed": [
+      "black",
+      "isort",
+      "flake8",
+      "pylint",
+      "bandit",
+      "pyupgrade",
+      "trailing-whitespace",
+      "end-of-file-fixer",
+      "check-merge-conflict"
+    ],
+    "mypy": "Two imported search.py assignment errors, reproduced unchanged against the HEAD version before this repair.",
+    "scoped_mypy": "pass",
+    "preexisting_errors": [
+      "app/tools/application/search.py:1486: error: Incompatible types in assignment (expression has type \"object\", variable has type \"Literal['strict', 'relaxed'] | None\")  [assignment]",
+      "app/tools/application/search.py:1856: error: Incompatible types in assignment (expression has type \"object\", variable has type \"Literal['strict', 'relaxed'] | None\")  [assignment]"
+    ]
+  },
+  "app_dependencies_changed": false,
+  "hosted_ci_rerun": "passed, user-confirmed"
+}

@@ -1,0 +1,407 @@
+{
+  "status": "failed",
+  "scope": "Actual local web/API, anonymous read-only. Not native Pixel/iOS swipe acceptance.",
+  "cases": [],
+  "failures": [
+    {
+      "engine": "chromium",
+      "name": "responsive shared catalog, identity and full-width activity",
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#catalog-results[aria-busy=\"false\"]') to be visible\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "chromium",
+      "name": "shared pinned-card layout with varied descriptions and management footer",
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#catalog-results[aria-busy=\"false\"]') to be visible\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "chromium",
+      "name": "group buttons and shared hierarchical multi-select stay scoped",
+      "error": "Error: locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('#catalog-results[aria-busy=\"false\"]') to be visible\u001b[22m\n",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "facets/chips retain applicability and explicit sort",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "mobile dock includes global search row and namespace name returns to top",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "pagination begins below both sticky surfaces; Back restores reading position",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 1",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 2",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 3",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 4",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 5",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 6",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 7",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 8",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 9",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 10",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "chromium",
+      "name": "activity exact version links and keyboard reachability",
+      "error": "Error: page.goto: Target page, context or browser has been closed",
+      "geometry": null
+    },
+    {
+      "engine": "firefox",
+      "name": "responsive shared catalog, identity and full-width activity",
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#catalog-results[aria-busy=\"false\"]') to be visible\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "shared pinned-card layout with varied descriptions and management footer",
+      "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "group buttons and shared hierarchical multi-select stay scoped",
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#catalog-results[aria-busy=\"false\"]') to be visible\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "facets/chips retain applicability and explicit sort",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede?kind=tools&filters=open&sort=Trending\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "mobile dock includes global search row and namespace name returns to top",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "pagination begins below both sticky surfaces; Back restores reading position",
+      "error": "Error: page.goto: Navigation to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\" is interrupted by another navigation to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\"\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 1",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 2",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 3",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 4",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 5",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 6",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 7",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 8",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 9",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "repeated exact release Back 10",
+      "error": "Error: page.goto: Navigation to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\" is interrupted by another navigation to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\"\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "firefox",
+      "name": "activity exact version links and keyboard reachability",
+      "error": "Error: page.goto: NS_ERROR_CONNECTION_REFUSED\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "responsive shared catalog, identity and full-width activity",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "shared pinned-card layout with varied descriptions and management footer",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "group buttons and shared hierarchical multi-select stay scoped",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "facets/chips retain applicability and explicit sort",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede?kind=tools&filters=open&sort=Trending\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "mobile dock includes global search row and namespace name returns to top",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "pagination begins below both sticky surfaces; Back restores reading position",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 1",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 2",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 3",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 4",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 5",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 6",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 7",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 8",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 9",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "repeated exact release Back 10",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "name": "activity exact version links and keyboard reachability",
+      "error": "Error: page.goto: Could not connect to the server.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3305/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"load\"\u001b[22m\n",
+      "geometry": {
+        "y": 0
+      }
+    }
+  ]
+}

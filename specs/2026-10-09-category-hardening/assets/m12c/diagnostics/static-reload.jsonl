@@ -1,0 +1,2 @@
+{"browser":"chromium","version":"158.0.8127.88","case":"script-free native HTML anchor then reload","before":1446,"after":1446,"mode":"auto"}
+{"browser":"webkit","version":"27.2","case":"script-free native HTML anchor then reload","before":1446,"after":0,"mode":"auto"}

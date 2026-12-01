@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/explore/ExploreActiveFilters.test.tsx" "src/components/search/SearchResultsMessage.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/search/SearchResultsMessage.test.tsx (3 tests) 39ms
+ ✓ src/app/explore/ExploreActiveFilters.test.tsx (3 tests) 52ms
+
+ Test Files  2 passed (2)
+      Tests  6 passed (6)
+   Start at  18:20:08
+   Duration  632ms (transform 54ms, setup 70ms, collect 160ms, tests 91ms, environment 402ms, prepare 71ms)
+

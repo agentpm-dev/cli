@@ -1,0 +1,16 @@
+test_public_projection_is_rate_limited_before_render_work (test_public_card.PublicCardTests.test_public_projection_is_rate_limited_before_render_work) ... FAIL
+
+======================================================================
+FAIL: test_public_projection_is_rate_limited_before_render_work (test_public_card.PublicCardTests.test_public_projection_is_rate_limited_before_render_work)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_public_card.py", line 273, in test_public_projection_is_rate_limited_before_render_work
+    self.assertEqual(responses[-1].status_code, 429)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 200 != 429
+
+----------------------------------------------------------------------
+Ran 1 test in 0.018s
+
+FAILED (failures=1)
+PASS: removing only the Card public_read decorator is detected; repository source was never mutated.

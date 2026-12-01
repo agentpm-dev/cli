@@ -1,0 +1,138 @@
+[
+  {
+    "check": "black",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repo94_0o_tv/py_env-python3.13/bin/black",
+      "--check",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": "All done! \u2728 \ud83c\udf70 \u2728\n3 files would be left unchanged.\n"
+  },
+  {
+    "check": "isort",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repoi_6xt56v/py_env-python3.13/bin/isort",
+      "--profile",
+      "black",
+      "--check-only",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "check": "flake8",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repovw21ith8/py_env-python3.13/bin/flake8",
+      "--max-line-length=120",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "check": "mypy",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repoqcx2j3iv/py_env-python3.13/bin/mypy",
+      "--follow-imports=silent",
+      "--ignore-missing-imports",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": "Success: no issues found in 3 source files\n"
+  },
+  {
+    "check": "pylint",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repokbz1vh99/py_env-python3.13/bin/pylint",
+      "--rcfile=.pylintrc",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n"
+  },
+  {
+    "check": "bandit",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repow9has4g7/py_env-python3/bin/bandit",
+      "--skip",
+      "B101",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": "Run started:2026-11-29 17:05:36.028824\n\nTest results:\n\tNo issues identified.\n\nCode scanned:\n\tTotal lines of code: 476\n\tTotal lines skipped (#nosec): 0\n\tTotal potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0\n\nRun metrics:\n\tTotal issues (by severity):\n\t\tUndefined: 0\n\t\tLow: 0\n\t\tMedium: 0\n\t\tHigh: 0\n\tTotal issues (by confidence):\n\t\tUndefined: 0\n\t\tLow: 0\n\t\tMedium: 0\n\t\tHigh: 0\nFiles skipped (0):\n[main]\tINFO\tprofile include tests: None\n[main]\tINFO\tprofile exclude tests: None\n[main]\tINFO\tcli include tests: None\n[main]\tINFO\tcli exclude tests: B101\n[main]\tINFO\trunning on Python 3.13.15\n"
+  },
+  {
+    "check": "pyupgrade",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repoz76vkc_4/py_env-python3.13/bin/pyupgrade",
+      "--py39-plus",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "check": "trailing-whitespace-fixer",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/trailing-whitespace-fixer",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py",
+      "config/featured-agent.json",
+      "operations/featured-agent.md",
+      "docs/v0.1/getting-started/introduction.mdx",
+      ".github/workflows/release-contract.yml",
+      "tests/fixtures/featured-agent.json"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "check": "end-of-file-fixer",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/end-of-file-fixer",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py",
+      "config/featured-agent.json",
+      "operations/featured-agent.md",
+      "docs/v0.1/getting-started/introduction.mdx",
+      ".github/workflows/release-contract.yml",
+      "tests/fixtures/featured-agent.json"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "check": "check-merge-conflict",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/check-merge-conflict",
+      "app/stats/application/featured.py",
+      "app/stats/stats_routes.py",
+      "tests/test_featured_agent.py",
+      "config/featured-agent.json",
+      "operations/featured-agent.md",
+      "docs/v0.1/getting-started/introduction.mdx",
+      ".github/workflows/release-contract.yml",
+      "tests/fixtures/featured-agent.json"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

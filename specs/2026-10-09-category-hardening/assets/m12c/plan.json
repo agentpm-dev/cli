@@ -1,0 +1,36 @@
+{
+  "status": "predeclared",
+  "scope": "M12C only",
+  "automated_repetitions_per_available_browser": 30,
+  "native_gesture_repetitions_per_device": 10,
+  "native_devices": [
+    "Owner Pixel, actual browser/version to record",
+    "iOS Safari"
+  ],
+  "variants": [
+    "identical route pair and starting offset, warm reused session",
+    "fresh browser/session and cold route data",
+    "historic fragment followed by manual reading scroll",
+    "package tabs including active-tab activation",
+    "slow content and user scrolling during pending navigation"
+  ],
+  "acceptance": "Zero unexpected application-controlled restoration failures in declared runs; retain failed attempts. Native-device cases remain open until actually performed.",
+  "primary_original_pixel_route_pair": {
+    "source": "https://agentpackagemanager.com/",
+    "start": "Trending Tools comes into view; first Tool summarize-text visible",
+    "destination": "https://agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/v0.1.11/overview#t",
+    "gesture": "Pixel swipe-back",
+    "expected": "same landing catalog position",
+    "observed_by_owner": "landing top, 2026-11-29",
+    "local_equivalent": "actual current homepage discovery Tool link; exact production layout/native gesture acceptance remains separate"
+  },
+  "additional_acceptance_runs": {
+    "fresh_sessions_per_browser": 5,
+    "identical_cycles_per_fresh_session": 2,
+    "all_kind_tab_widths": [390, 768, 1440],
+    "historic_fragment": "source anchor, manual reading scroll, leave and Back",
+    "declared_before_final_run": true
+  },
+  "pagination_owner_policy": "Direct Next/Previous shows new results start; Back/Forward restores each reading position.",
+  "network_diagnostic_disposition": "Retain intercepted GET/HEAD-only failures. Compare six predeclared fresh normal-network query sessions; analytics opted out, no write UI actions, assert zero application write requests. Browser cache and Clerk SDK initialization are preserved."
+}

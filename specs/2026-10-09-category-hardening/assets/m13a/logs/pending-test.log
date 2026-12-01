@@ -1,0 +1,18 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/explore"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/explore/ResultsWhenReady.test.tsx (1 test) 32ms
+ ✓ src/app/explore/ExploreActiveFilters.test.tsx (3 tests) 51ms
+ ✓ src/app/explore/ExploreSearchClient.test.tsx (7 tests) 72ms
+ ✓ src/app/explore/page.test.tsx (4 tests) 72ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (21 tests) 526ms
+
+ Test Files  5 passed (5)
+      Tests  36 passed (36)
+   Start at  18:39:33
+   Duration  1.24s (transform 276ms, setup 220ms, collect 786ms, tests 753ms, environment 1.04s, prepare 158ms)
+

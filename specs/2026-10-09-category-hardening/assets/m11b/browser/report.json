@@ -1,0 +1,97 @@
+{
+  "status": "pass",
+  "scope": "Actual local Next.js app and Registry; no production requests or package execution. Anonymous isolated Chrome; non-read HTTP methods blocked.",
+  "results": [
+    {
+      "width": 320,
+      "card": {
+        "scrollWidth": 305,
+        "right": 289,
+        "left": 16,
+        "command": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0"
+      },
+      "navigationFocus": {
+        "hash": "",
+        "active": "BODY",
+        "rootFocused": false,
+        "outline": "none",
+        "width": "3px"
+      },
+      "expandedScrollWidth": 305
+    },
+    {
+      "width": 390,
+      "card": {
+        "scrollWidth": 375,
+        "right": 359,
+        "left": 16,
+        "command": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0"
+      },
+      "navigationFocus": {
+        "hash": "",
+        "active": "BODY",
+        "rootFocused": false,
+        "outline": "none",
+        "width": "3px"
+      },
+      "expandedScrollWidth": 375
+    },
+    {
+      "width": 768,
+      "card": {
+        "scrollWidth": 753,
+        "right": 688,
+        "left": 16,
+        "command": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0"
+      },
+      "navigationFocus": {
+        "hash": "",
+        "active": "BODY",
+        "rootFocused": false,
+        "outline": "none",
+        "width": "3px"
+      },
+      "expandedScrollWidth": 753
+    },
+    {
+      "width": 1440,
+      "card": {
+        "scrollWidth": 1425,
+        "right": 760.5,
+        "left": 88.5,
+        "command": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0"
+      },
+      "navigationFocus": {
+        "hash": "",
+        "active": "BODY",
+        "rootFocused": false,
+        "outline": "none",
+        "width": "3px"
+      },
+      "expandedScrollWidth": 1425
+    }
+  ],
+  "exactClipboardComparisons": 24,
+  "blockedMethods": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ]
+}

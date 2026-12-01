@@ -1,0 +1,82 @@
+{
+  "final_verification": [
+    {
+      "cwd": "agentpm-web",
+      "command": "pnpm test -- src/app/agent-package-management/page.test.tsx src/lib/seo.test.ts src/app/pricing/page.test.tsx",
+      "exit": 0,
+      "tests": 50
+    },
+    {
+      "cwd": "isolated frozen-install web copy /private/tmp/agentpm-cross-spawn-0xk0ttx4",
+      "command": "pnpm test",
+      "exit": 0,
+      "tests": 1007
+    },
+    {
+      "cwd": "agentpm-web",
+      "command": "pnpm typecheck",
+      "exit": 0
+    },
+    {
+      "cwd": "agentpm-web",
+      "command": "pnpm lint",
+      "exit": 0
+    },
+    {
+      "cwd": "isolated frozen-install web copy",
+      "command": "pnpm build",
+      "exit": 0
+    },
+    {
+      "cwd": "agentpm-web",
+      "command": "pnpm exec prettier --check (all 15 changed web sources/scripts, the MDX intro and new verification Markdown)",
+      "exit": 0
+    },
+    {
+      "cwd": "agentpm-web",
+      "command": "node --input-type=module (check docs targets and compile updated MDX)",
+      "exit": 0
+    },
+    {
+      "cwd": "agentpm-web",
+      "command": "PLAYWRIGHT_PACKAGE=/private/tmp/agentpm-m12c-browser/package.json PLAYWRIGHT_BROWSERS_PATH=/private/tmp/agentpm-m12c-browsers node scripts/check-category-browser.mjs ../agentpm/specs/2026-10-09-category-hardening/assets/m14a/browser-final http://localhost:3305",
+      "exit": 0
+    },
+    {
+      "cwd": "each changed repo",
+      "command": "git diff --check",
+      "exit": 0
+    }
+  ],
+  "initial_attempts": "A test selector matched both article elements; scoped to the explainer. The initial build flagged import ordering; fixed. Incomplete browser attempts remain in browser-dev and browser; the final run is browser-final.",
+  "refinement": [
+    {
+      "command": "pnpm test",
+      "tests": 1008,
+      "files": 130,
+      "exit": 0,
+      "log": "refinement/web-tests.log"
+    },
+    {
+      "command": "pnpm test -- src/app/agent-package-management src/components/ShellReadability.test.tsx src/app/landing-acceptance.test.tsx",
+      "tests": 16,
+      "exit": 0,
+      "log": "refinement/targeted-final.log"
+    },
+    {
+      "command": "pnpm build",
+      "exit": 0,
+      "log": "refinement/web-build.log"
+    },
+    {
+      "command": "pnpm lint; pnpm typecheck; pnpm exec prettier --check (changed sources)",
+      "exit": 0,
+      "logs": "refinement/web-lint.log, web-typecheck.log, formatter.log"
+    },
+    {
+      "command": "check-category-browser.mjs (same local environment; refinement/browser-final output)",
+      "cases": 12,
+      "exit": 0
+    }
+  ]
+}

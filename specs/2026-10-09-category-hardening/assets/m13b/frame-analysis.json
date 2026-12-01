@@ -1,0 +1,238 @@
+{
+  "status": "pass",
+  "scored_cases": 33,
+  "checks": [
+    {
+      "engine": "chromium",
+      "case": "pagination begins below both sticky surfaces; Back restores reading position",
+      "ready_frames": 46,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 1",
+      "ready_frames": 22,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 2",
+      "ready_frames": 21,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 3",
+      "ready_frames": 22,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 4",
+      "ready_frames": 22,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 5",
+      "ready_frames": 21,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 6",
+      "ready_frames": 21,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 7",
+      "ready_frames": 21,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 8",
+      "ready_frames": 22,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 9",
+      "ready_frames": 22,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "chromium",
+      "case": "repeated exact release Back 10",
+      "ready_frames": 21,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "pagination begins below both sticky surfaces; Back restores reading position",
+      "ready_frames": 108,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 1",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 2",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 3",
+      "ready_frames": 50,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 4",
+      "ready_frames": 50,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 5",
+      "ready_frames": 50,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 6",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 7",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 8",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 9",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "firefox",
+      "case": "repeated exact release Back 10",
+      "ready_frames": 49,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "pagination begins below both sticky surfaces; Back restores reading position",
+      "ready_frames": 53,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 1",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 2",
+      "ready_frames": 25,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 3",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 4",
+      "ready_frames": 25,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 5",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 6",
+      "ready_frames": 25,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 7",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 8",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 9",
+      "ready_frames": 24,
+      "max_delta_px": 0,
+      "pass": true
+    },
+    {
+      "engine": "webkit",
+      "case": "repeated exact release Back 10",
+      "ready_frames": 25,
+      "max_delta_px": 0,
+      "pass": true
+    }
+  ],
+  "scope": "First destination-ready and every later captured ready frame; canonical query plus aria readiness. Pending/old-content frames remain in the raw report. Not native swipe/bfcache acceptance."
+}

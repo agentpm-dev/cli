@@ -1,0 +1,17 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/agent-package-management" "src/components/ShellReadability.test.tsx" "src/app/landing-acceptance.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/agent-package-management/ReadingIndex.test.tsx (1 test) 69ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 163ms
+ ✓ src/app/agent-package-management/page.test.tsx (9 tests) 268ms
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 290ms
+
+ Test Files  4 passed (4)
+      Tests  16 passed (16)
+   Start at  16:25:49
+   Duration  1.59s (transform 484ms, setup 296ms, collect 1.88s, tests 790ms, environment 1.08s, prepare 218ms)
+

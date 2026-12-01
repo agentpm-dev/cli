@@ -1,0 +1,1577 @@
+{
+  "status": "pass",
+  "results": [
+    {
+      "browser": "chromium",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3000/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 12003.8,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12020.4,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12037.1,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12053.8,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12070.4,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12087.1,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12103.7,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12120.4,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12137.1,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12153.8,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12170.5,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 12187.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12203.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12220.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12237.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12253.7,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12270.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12287.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12303.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12320.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12337.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12353.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 12370.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "layout-shift",
+          "t": 12005.600000023842,
+          "value": 0.11431683924440152
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 12177.400000095367,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:14:18)\n    at applyNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:65:16)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:143:5)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "scroll",
+          "t": 12189.5,
+          "y": 0,
+          "url": "http://localhost:3000/explore?q=m5b",
+          "persisted": null
+        },
+        {
+          "type": "layout-shift",
+          "t": 12190,
+          "value": 0.3824880393522158
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    },
+    {
+      "browser": "firefox",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3000/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 2161.9,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2168.76,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2176.52,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2182.7,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2189.56,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2196.64,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2204.28,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2210.78,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2218.14,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2225.02,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2231.98,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2238.92,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2245.86,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2252.8,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2259.16,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2266.76,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2273.62,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2280.58,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2287,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2294.54,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2301.4,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2308.08,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2314.78,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2321.58,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2336.22,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2350.08,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1798
+        },
+        {
+          "t": 2356.96,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2370.86,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2377.68,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2384,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2391.78,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2398.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2405.64,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2412.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2419.48,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2426.42,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2433.36,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2440.3,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2447.24,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2454.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2461.16,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2467.58,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2474.68,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2481.36,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2488.22,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2495.94,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2502.18,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2509.84,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2516.68,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2523.64,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2530.58,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2537.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2544.18,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 2551.46,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 2352,
+          "stack": "window.scrollTo@debugger eval code:14:18\napplyNavigationScroll@webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:65:16\ncommitNavigationScroll@webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:143:5\nreact_stack_bottom_frame@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20\nrunWithFiberInDEV@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:875:13\ncommitHookEffectListMount@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29\ncommitHookLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:43\nrecursivelyTraverseLayoutEffects@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:36\ncommitLayoutEffectOnFiber@webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:43\n"
+        },
+        {
+          "type": "scroll",
+          "t": 2353,
+          "y": 0,
+          "url": "http://localhost:3000/explore?q=m5b",
+          "persisted": null
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    },
+    {
+      "browser": "webkit",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3000/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 1807,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 1824,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1836,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1850,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1863,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1878,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1891,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1905,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1918,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1932,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1947,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1960,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1975,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 1989,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2003,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2021,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2030,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2044,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2058,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2071,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2085,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2099,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2116,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2128,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2141,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2155,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2170,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2183,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2197,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2210,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2224,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2238,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2253,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2266,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2281,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2297,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2307,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2322,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2336,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2351,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2364,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2377,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2391,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2405,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2420,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2435,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2446,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2460,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2475,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2489,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2502,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2517,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2530,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2545,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2558,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2572,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2586,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2600,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2618,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2627,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2641,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2657,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2696,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 3974
+        },
+        {
+          "t": 2711,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2724,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2726,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2738,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2757,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2766,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2780,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2794,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2807,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2822,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2837,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2849,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2864,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2878,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2893,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2905,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2919,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2932,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2947,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2961,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2974,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 2988,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3003,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3016,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3030,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3044,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3058,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3072,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3086,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3100,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3113,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3128,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3141,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3155,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3169,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3184,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3197,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3211,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3225,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3240,
+          "y": 554,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 3269,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1902
+        },
+        {
+          "t": 3286,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3297,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3308,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3321,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3336,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3350,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3364,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3379,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3393,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3405,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3419,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3433,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 3448,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 3260,
+          "stack": "@web-inspector://bootstrap.js:30:27\napplyNavigationScroll@\ncommitNavigationScroll@\nreact_stack_bottom_frame@\nrunWithFiberInDEV@\ncommitHookEffectListMount@\ncommitHookLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@\nrecursivelyTraverseLayoutEffects@\ncommitLayoutEffectOnFiber@"
+        },
+        {
+          "type": "scroll",
+          "t": 3269,
+          "y": 0,
+          "url": "http://localhost:3000/explore?q=m5b",
+          "persisted": null
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3000/explore?q=m5b&_rsc=T-uWOA_5Ji4J5cTE"
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Scripted browser actions, not native device gestures",
+    "No authenticated account writes; signed-in account forms and native bfcache acceptance remain manual"
+  ]
+}

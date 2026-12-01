@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "scope": "Anonymous local app; all non-read HTTP methods blocked",
+  "results": [
+    {
+      "title": "The package manager for AI agents",
+      "width": 390,
+      "scrollWidth": 383,
+      "headings": [
+        "Start with a workflow template",
+        "Portable capabilities",
+        "Reusable procedures",
+        "Prepared retrieval context",
+        "Structured memory models",
+        "Authored behavior layers",
+        "Declarative orchestration",
+        "Featured Agent Package"
+      ]
+    },
+    {
+      "title": "The package manager for AI agents",
+      "width": 768,
+      "scrollWidth": 761,
+      "headings": [
+        "Start with a workflow template",
+        "Portable capabilities",
+        "Reusable procedures",
+        "Prepared retrieval context",
+        "Structured memory models",
+        "Authored behavior layers",
+        "Declarative orchestration",
+        "Featured Agent Package"
+      ]
+    },
+    {
+      "title": "The package manager for AI agents",
+      "width": 1440,
+      "scrollWidth": 1433,
+      "headings": [
+        "Start with a workflow template",
+        "Portable capabilities",
+        "Reusable procedures",
+        "Prepared retrieval context",
+        "Structured memory models",
+        "Authored behavior layers",
+        "Declarative orchestration",
+        "Featured Agent Package"
+      ]
+    }
+  ],
+  "blockedMethods": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ]
+}

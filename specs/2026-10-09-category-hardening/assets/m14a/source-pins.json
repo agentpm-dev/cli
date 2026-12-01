@@ -1,0 +1,53 @@
+{
+  "agentpm": {
+    "base_commit": "d02ced23b3c8b88dc02dde0d7d69bf4f8508575c",
+    "files": {
+      "specs/2026-10-09-category-hardening/blog-brief.md": "20232e28d9495a1b55b72d151ec02cc82ba99a30e49afdac1b15dfcab57386d3",
+      "specs/2026-10-09-category-hardening/m14a-verification.md": "baf7598e580ffce22a2ffb67886c171a328dd9283c06b44b6385c56b0d3e0df6",
+      "specs/2026-10-09-category-hardening/spec.md": "ccf7c0ab2a2071f641ad5cee2cd3d25577cfddba443136d5f013fe3848a79c85",
+      "specs/2026-10-09-category-hardening/tasks.md": "8fab88573f13c325fa89d62b777422aa34e763f0b9908510c4b4988ab0acf9f0",
+      "specs/2026-10-09-category-hardening/test-plan.md": "dd471a642b204b1138234cc6e50baf41b2447e3345d65bd2a57b2a229f91a2c6"
+    }
+  },
+  "agentpm-web": {
+    "base_commit": "0a0f88040fa68db8fce17a611f02c10a3318bbbe",
+    "files": {
+      "package.json": "5dd2698fbc4303c8e289f3b21cd04b24d203f4979102cedc38665ea64f91dc75",
+      "pnpm-lock.yaml": "f6f006685c94d4bd1aa31b741906fc5401a11697bfbd2e904f23126f31192fa3",
+      "scripts/check-category-browser.mjs": "4e4e3affc37ba5720b4a74b665dab23c6edc33215594d057d196c2d3f62a2071",
+      "src/app/agent-package-management/page.test.tsx": "e0be14a9903a151a501bd487193ec218822c74195ca678aa6afa93fd734f393b",
+      "src/app/agent-package-management/page.tsx": "1dfadd91d013129b133c34a4057630e21861f982ca74e2cb0fd002398d8b0b24",
+      "src/app/explore/ExploreDiscoveryHeader.tsx": "9eec4190b94b1a6bd14456b19e44698389f353ef0a85bc41b767d9a835d91c1a",
+      "src/app/layout.tsx": "90e17def729d18ade0eb6cfa27941580ef9e6ac30ecc2a68dec0ef6cca7b6712",
+      "src/app/pricing/page.tsx": "27d66bad3cea924c8c3e4489ccdf281dbe1d0be002bbc353e5b4908f1cc28cb6",
+      "src/app/sitemap.test.ts": "16b49187fc06f10d7ef27f445878205555f3ee67eba8904e165a86d252afc7d7",
+      "src/components/Footer.tsx": "c10ac1ce3bb944f91f2f4cd7d34925b447de58fa766a9319872ecd9a49d93059",
+      "src/components/landing/AgentThesis.tsx": "487a31ada3f23adda0ec02f999b5fa4fcad95fc969de8f5a9bcfbea7590cdfa1",
+      "src/components/landing/ManagementRoles.tsx": "5423669c250ddc092378e9dea75c277fe9fc312af3089789820d1a1c40111c01",
+      "src/lib/get-seo.ts": "f580a2adf05bbfe816409d92ffcc95d096ce95b68b921a3cac002e221bebf02c",
+      "src/lib/package-kinds.ts": "3067e5abb4d4e27488293ecfc5a4694136fb61b6412292fae3d6773cef42fcf2",
+      "src/lib/seo.test.ts": "0555172896f2a50b3881e2f7de5a37eea645b9e5fe4f94b5d5e42599773a7c57",
+      "src/lib/seo.ts": "bc4d34a93f634d5b95abdc6f1fe9fe657737297ee3d61c216c71f282044b8f9c",
+      "src/lib/sitemap.ts": "04c5523c5d93869a7354aa0b86813f0019673005b1c06c907bc3d135fc50ce0b",
+      "src/app/agent-package-management/ReadingIndex.tsx": "f6ed4f7901ce12e60e2047f27c2b042ba2a57d4a3d1786dc16e0927cb3990b37",
+      "src/app/agent-package-management/ReadingIndex.test.tsx": "b8097bedae74ffacfa9bea65ea0c3d368f1627b8d4fe7e96f858ccf54b8aa602"
+    }
+  },
+  "agentpm-api": {
+    "base_commit": "6b06d41319b5077add0517c2d40a43ad7cb4d187",
+    "files": {
+      "docs/v0.1/getting-started/introduction.mdx": "a6807b841d3f049daf8341848d6d2e7f71fa9ac0cb097c0e6820e97d545df01b"
+    }
+  },
+  "design_inputs": {
+    "06-agent-package-management-first-pass.html": "5d9463aa68ac4c6f56c1abaae64a52019fd4220bd5fba842bf46a9fff154787b",
+    "06-agent-package-management-first-pass-notes.md": "9815ec95800ba7dc19988ede54a5efe0a57f9e58e205d305d3f240f70a3d0086",
+    "AgentPM_Stage2_Web_Design_Decisions_Handoff.md": "7cfd5f0f425625cdd3d873dc91d6c7b34d9c031d2cd3e84d7c66bf255b2c5eba"
+  },
+  "production_build_source_match": false,
+  "post_build_visual_change": {
+    "file": "src/app/agent-package-management/page.tsx",
+    "change": "Owner requested amber-300 for the selected package name and View Agent Package definition wording; the exact-version source destination is unchanged.",
+    "verification": "Prettier and diff checks pass; nine category page tests pass after the wording update. Full build/browser evidence predates these small follow-ups."
+  }
+}

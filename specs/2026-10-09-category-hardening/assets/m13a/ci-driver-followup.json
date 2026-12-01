@@ -1,0 +1,26 @@
+{
+  "cause": "psycopg 3 server-side binding cannot infer a NULL parameter type from an initial IS NULL occurrence; psycopg2 client-side binding masked it locally",
+  "fix": "Explicit casts in nullable filter and cursor NULL checks; no migration or ranking changes",
+  "regression_tests_per_driver": 93,
+  "regression_subtests_per_driver": 80,
+  "drivers": ["psycopg", "psycopg2"],
+  "full_api_tests": 1079,
+  "full_api_subtests": 465,
+  "full_api_unrelated_opt_in_skips": 198,
+  "order_by_unchanged": true,
+  "rank_functions_ast_unchanged": true,
+  "base_revision": "233293c2ffeba0d2ab30d61db4dfd38a1d9da249",
+  "files": {
+    "app/tools/application/search.py": "4dcc90616d3733785a984c270d808a2ed306abe84785bb822e2e574307787bd6",
+    "tests/test_explore_browse.py": "c9f31b1aa28b08065779f71088899ca704963fb8250e8148e6fee86fc07ffdb5",
+    "tests/test_search_helpers.py": "e972ab2f114798235b2650e02820e5f3d5ef76d43b2a56979146a709fa4d2d54",
+    ".github/workflows/release-contract.yml": "bb309d9ce95901667d208c49a96e2e6f93b6edbf5573f4ecaad1cde91c7fc8c6"
+  },
+  "planning_files": {
+    "tasks.md": "265723d39b8fe32c9416bbe498a4ee5779f018236ecd4d2a3b73aaccf3e861e8",
+    "spec.md": "1a2dbdf3a924d1d1b8618cbc6281434d86824d5536515f0f897a1f27a8ba4521",
+    "test-plan.md": "ab270390e960de16510c6e63c5b409b74608fd2256ea6dbedd49243396dc092c",
+    "m13a-verification.md": "795dd22e8149505fce4e570163e37b95922810d2da07796be7b9e8f514bf70df"
+  },
+  "hosted_ci": "All CI passed, user-confirmed after driver follow-up."
+}

@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "scope": "Anonymous local app; all non-read HTTP methods blocked",
+  "results": [
+    {
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 390,
+      "scrollWidth": 383,
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    },
+    {
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 768,
+      "scrollWidth": 761,
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    },
+    {
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 1440,
+      "scrollWidth": 1433,
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    }
+  ],
+  "blockedMethods": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ]
+}

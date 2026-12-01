@@ -1,0 +1,22 @@
+{
+  "scope": "Representative screenshots retained; all 20 state measurements remain in after/report.json. Background captures retain the four real-page contrast sampling surfaces.",
+  "before": "baseline/live-390.png and baseline/anonymous-390.png are exploratory before-fix references, not a completed baseline matrix.",
+  "retained_after": [
+    "anonymous-320.png",
+    "focus-global-search-1440.png",
+    "focus-global-search-mobile--320.png",
+    "focus-search-kind-390.png",
+    "live-1440-background.png",
+    "live-1440.png",
+    "live-320-background.png",
+    "live-320.png",
+    "live-390-background.png",
+    "live-390.png",
+    "live-768-background.png",
+    "live-768.png",
+    "no-featured-390.png",
+    "profile-unavailable-390.png",
+    "signed-in-1440.png",
+    "signed-in-390.png"
+  ]
+}

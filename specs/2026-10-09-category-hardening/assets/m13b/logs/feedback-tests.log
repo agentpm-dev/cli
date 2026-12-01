@@ -1,0 +1,27 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/namespaces" "src/app/explore" "src/components/packages/PackageRow.test.tsx" "src/components/tools/PackageDetailShell.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 18ms
+ ✓ src/app/explore/ResultsWhenReady.test.tsx (1 test) 35ms
+ ✓ src/app/namespaces/[namespaceId]/NamespacePinControls.test.tsx (5 tests) 59ms
+ ✓ src/app/explore/ExploreActiveFilters.test.tsx (3 tests) 50ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx (4 tests) 69ms
+ ✓ src/app/explore/ExploreSearchClient.test.tsx (7 tests) 73ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceFrame.test.tsx (1 test) 83ms
+ ✓ src/app/explore/ExploreCategoryShortcuts.test.tsx (1 test) 58ms
+ ✓ src/app/explore/page.test.tsx (4 tests) 74ms
+ ✓ src/components/packages/PackageRow.test.tsx (20 tests) 111ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 29ms
+ ✓ src/app/namespaces/[namespaceId]/page.test.tsx (19 tests) 476ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (22 tests) 558ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (33 tests) 479ms
+
+ Test Files  14 passed (14)
+      Tests  123 passed (123)
+   Start at  08:59:35
+   Duration  2.02s (transform 927ms, setup 1.59s, collect 4.27s, tests 2.17s, environment 6.92s, prepare 903ms)
+

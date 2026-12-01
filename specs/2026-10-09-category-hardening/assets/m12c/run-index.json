@@ -1,0 +1,310 @@
+{
+  "retained_diagnostic_and_acceptance_runs": [
+    {
+      "path": "acceptance-fresh/report.json",
+      "sha256": "c35bbda8cb5c7ff8a5350ee42a4e3d1159b1a5c937face7e78ff9d96d27ad76f",
+      "status": "pass",
+      "attempts_or_cases": 30,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": true
+    },
+    {
+      "path": "acceptance-identical/report.json",
+      "sha256": "bcf530a56cbfcaabe963d762ceb4ce6a1b71f3630c0263d4320ede8252ac675f",
+      "status": "pass",
+      "attempts_or_cases": 90,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": true
+    },
+    {
+      "path": "acceptance-matrix/report.json",
+      "sha256": "904baa7ff90ba4953022076a22586160c63879ac3a67ea06dc8e1bed241248ae",
+      "status": "findings",
+      "attempts_or_cases": 108,
+      "failures": 4,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "after-discovery/report.json",
+      "sha256": "94030a01bcf6bcf39a22e07847f0a9049c6d12c6bca5382281a5791312d1f551",
+      "status": "findings",
+      "attempts_or_cases": 90,
+      "failures": 31,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "after-restoration/report.json",
+      "sha256": "8862a0bb62a9483a6528bb5abbe7adfbcaf0c8c2a848a75de5ea79bde237a339",
+      "status": "findings",
+      "attempts_or_cases": 90,
+      "failures": 1,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "baseline/report.json",
+      "sha256": "9eb3e6716d7c0e7674a8a51aa9405b82777aab6ca883d8ab8a4533ab1534e430",
+      "status": "findings",
+      "attempts_or_cases": 30,
+      "failures": 30,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "baseline-discovery/report.json",
+      "sha256": "360ee7e44fac9734831a7ddbb9b3e99e3b9e7dff5504ecfaf0c12104507d7a70",
+      "status": "findings",
+      "attempts_or_cases": 30,
+      "failures": 30,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "baseline-other-browsers/report.json",
+      "sha256": "2727888cdb7663059800b70dfed6bfa3d7a4ef8c88e04c4b0bee3ae9237e3f17",
+      "status": "findings",
+      "attempts_or_cases": 60,
+      "failures": 60,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "catalog-loading-fix/report.json",
+      "sha256": "eb3eec8428442542eb8a35cc1fd446349d91c144c0058edcc2431e758a85c6b9",
+      "status": "pass",
+      "attempts_or_cases": 3,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "catalog-production-check/report.json",
+      "sha256": "ba0f62adc586ac1fd0528701d273444fbd07a0fff9b5110f07df09472a68d8c2",
+      "status": "findings",
+      "attempts_or_cases": 6,
+      "failures": 4,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-complete-matrix/report.json",
+      "sha256": "e2691b0429124a107147b6aa6d7d3288298b3160597263008f77dff053ee0a17",
+      "status": "findings",
+      "attempts_or_cases": 108,
+      "failures": 4,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-extra-variants/report.json",
+      "sha256": "6c85579fb276d88a33ca4e5d0b1c45a3d41cf2e0603a1ef3e9a3971bef5c3d80",
+      "status": "findings",
+      "attempts_or_cases": 15,
+      "failures": 2,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-fresh-sessions/report.json",
+      "sha256": "b21c494bce93889ddad9aa6a5d92a8313b27997156a357ca13310aa65454ffc2",
+      "status": "pass",
+      "attempts_or_cases": 30,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-identical/report.json",
+      "sha256": "92d7ed963caf25889d774c225e3eb3d09afe7a30c78d2377f7a10a64e40358d2",
+      "status": "pass",
+      "attempts_or_cases": 90,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-pinned-identical/report.json",
+      "sha256": "a3c7d9b83f4fb2941b9f52123da9edaee1f0fc9f60e93ce3cb911b294c8655b1",
+      "status": "pass",
+      "attempts_or_cases": 90,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-variants/report.json",
+      "sha256": "e537c194f84a26fb942a8c575b8fab900d5df5a9e10e9179cf74a105d0ff63e8",
+      "status": "findings",
+      "attempts_or_cases": 93,
+      "failures": 3,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "final-with-pagination/report.json",
+      "sha256": "f61588211afc77eae3288c0ae205194f75d3e81158e7b77275723a10fbb8555e",
+      "status": "pass",
+      "attempts_or_cases": 90,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "firefox-first-check/report.json",
+      "sha256": "44250b5e071ccb2b02b331f1ff62066fa29f202e6adfb86b5557bc5184e28fcf",
+      "status": "pass",
+      "attempts_or_cases": 3,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "first-check/report.json",
+      "sha256": "47377bbe21a494821ae1a47294f5a7eba93f960a9b40479c340d2b7cbd769ae4",
+      "status": "pass",
+      "attempts_or_cases": 3,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "hash-order-fix/report.json",
+      "sha256": "b7a91196e5ff012e2540e08b73dcf56f205e7245a8fd64378ef022b8dd416dcc",
+      "status": "findings",
+      "attempts_or_cases": 7,
+      "failures": 1,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "hash-scroll-fix/report.json",
+      "sha256": "209f6fa00b334157e3aa52aca0d1e7ad0c2f6a8cd9786c4c32f85244be1b561b",
+      "status": "pass",
+      "attempts_or_cases": 3,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "keyed-query-production/report.json",
+      "sha256": "a6a028829373ba613c33aeb3aa47c08d6c1edba0c91e32c49e4b613c297b97ef",
+      "status": "pass",
+      "attempts_or_cases": 6,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "normal-network-query-comparison/report.json",
+      "sha256": "e11a544da2b3bb094429f48e3e77f57392b7d3bd2ea1cc1a8fcfcbbf32e8468a",
+      "status": "findings",
+      "attempts_or_cases": 6,
+      "failures": 5,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "pagination-summary-fix/report.json",
+      "sha256": "fc53ae3bfe7b13600e6525615eceab03c9c40526705b104af5cb46cab212338e",
+      "status": "pass",
+      "attempts_or_cases": 3,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "physical-document-preconditions/report.json",
+      "sha256": "74933b3d88464a7ea3ddc53f666298e51308db438ea081935cf2245aa869ad3f",
+      "status": "findings",
+      "attempts_or_cases": 6,
+      "failures": 1,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "production-identical/report.json",
+      "sha256": "065d6f03dad0ac4f2019ccb48fe84bb70cefe31a4091a58ac3dcd6dad7aa7714",
+      "status": "pass",
+      "attempts_or_cases": 90,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "query-boundary-key/report.json",
+      "sha256": "34367bc265545ac9189a53bd016ac484fb25b9749339c40676d58a36408a668b",
+      "status": "findings",
+      "attempts_or_cases": 3,
+      "failures": 3,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "query-diagnostic/report.json",
+      "sha256": "9d500a8dc5c19ad5aae0530cd1fe1e0d37bb186eb49be90de34ae11b959e340e",
+      "status": "pass",
+      "attempts_or_cases": 2,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "query-document-readiness/report.json",
+      "sha256": "4b2f721eefdcfc8cedfcc2b88bdd6c6b12550757dd4f486ca0822243921f788c",
+      "status": "pass",
+      "attempts_or_cases": 1,
+      "failures": 0,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "query-network-diagnostic/report.json",
+      "sha256": "71592d21ce2e5c528589bb7987519ddda663e5bb962a46955bcc61f8283ff18a",
+      "status": "findings",
+      "attempts_or_cases": 2,
+      "failures": 2,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "query-repeat-diagnostic/report.json",
+      "sha256": "a350047e208347929148398c716afcc59ab2d34d96e002ccb14f633494aceed1",
+      "status": "findings",
+      "attempts_or_cases": 6,
+      "failures": 4,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "variants-diagnostic/report.json",
+      "sha256": "80968e23080f54e46d9da2258894d4d9212440f8ae5f13e87426ea728a19d151",
+      "status": "findings",
+      "attempts_or_cases": 7,
+      "failures": 2,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "variants-first/report.json",
+      "sha256": "f1465eb3cff0fa7bcf52771473d29574750502c01a9311ada3f1348b1a75f022",
+      "status": "findings",
+      "attempts_or_cases": 31,
+      "failures": 2,
+      "known_platform_limitations": 0,
+      "final_source_pinned": false
+    },
+    {
+      "path": "verified-matrix/report.json",
+      "sha256": "69a2855d36913767b1bd1ddb8ae4cf92158be3ad072f67dc6d0d816179c4354a",
+      "status": "local_checks_pass_with_platform_limitation",
+      "attempts_or_cases": 108,
+      "failures": 0,
+      "known_platform_limitations": 1,
+      "final_source_pinned": true
+    }
+  ]
+}

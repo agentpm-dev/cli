@@ -1,0 +1,22 @@
+{
+  "status": "fail",
+  "scope": "Actual local production build, anonymous read-only UI. Automated Back is not Pixel/iOS swipe acceptance.",
+  "cases": [],
+  "failures": [
+    {
+      "browser": "chromium",
+      "label": "template-facet-preserves-namespaces",
+      "error": "Error: Template facet removed Namespace results"
+    },
+    {
+      "browser": "firefox",
+      "label": "template-facet-preserves-namespaces",
+      "error": "Error: Template facet removed Namespace results"
+    },
+    {
+      "browser": "webkit",
+      "label": "template-facet-preserves-namespaces",
+      "error": "Error: Template facet removed Namespace results"
+    }
+  ]
+}

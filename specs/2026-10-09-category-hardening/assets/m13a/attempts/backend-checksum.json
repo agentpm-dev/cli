@@ -1,0 +1,142 @@
+{
+  "status": "fail",
+  "scope": "Actual local production build, anonymous read-only UI. Automated Back is not Pixel/iOS swipe acceptance.",
+  "cases": [
+    {
+      "browser": "chromium",
+      "label": "group-shortcuts-filter-context",
+      "status": "pass",
+      "url": "?filters=open&kind=knowledge&kind=loops&kind=memory&kind=profiles&kind=skills"
+    },
+    {
+      "browser": "chromium",
+      "label": "filter-disclosure-chevron",
+      "status": "pass",
+      "before": "none",
+      "after": "matrix(0, 1, -1, 0, 0, 0)"
+    },
+    {
+      "browser": "firefox",
+      "label": "group-shortcuts-filter-context",
+      "status": "pass",
+      "url": "?filters=open&kind=knowledge&kind=loops&kind=memory&kind=profiles&kind=skills"
+    },
+    {
+      "browser": "firefox",
+      "label": "filter-disclosure-chevron",
+      "status": "pass",
+      "before": "none",
+      "after": "matrix(0, 1, -1, 0, 0, 0)"
+    },
+    {
+      "browser": "webkit",
+      "label": "group-shortcuts-filter-context",
+      "status": "pass",
+      "url": "?filters=open&kind=knowledge&kind=loops&kind=memory&kind=profiles&kind=skills"
+    },
+    {
+      "browser": "webkit",
+      "label": "filter-disclosure-chevron",
+      "status": "pass",
+      "before": "none",
+      "after": "matrix(0, 1, -1, 0, 0, 0)"
+    }
+  ],
+  "failures": [
+    {
+      "browser": "chromium",
+      "label": "390-browse",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "390-query",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "390-components",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "390-agents",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "390-templates",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "1440-browse",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "1440-query",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "1440-components",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "1440-agents",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "1440-templates",
+      "error": "Error: populated public results"
+    },
+    {
+      "browser": "chromium",
+      "label": "landing-agents",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "chromium",
+      "label": "landing-components",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "chromium",
+      "label": "landing-templates",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "firefox",
+      "label": "landing-agents",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "firefox",
+      "label": "landing-components",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "firefox",
+      "label": "landing-templates",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "webkit",
+      "label": "landing-agents",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "webkit",
+      "label": "landing-components",
+      "error": "Error: empty group journey"
+    },
+    {
+      "browser": "webkit",
+      "label": "landing-templates",
+      "error": "Error: empty group journey"
+    }
+  ]
+}

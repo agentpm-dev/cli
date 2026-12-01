@@ -1,0 +1,47 @@
+{
+  "cases": [],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/agent-package-management"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/__nextjs_original-stack-frames"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/__nextjs_original-stack-frames"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3000",
+      "path": "/api/analytics"
+    }
+  ],
+  "externalAuthErrors": [],
+  "scope": "Local GET/HEAD only; browser engines, not physical-device gesture evidence"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "scope": "Actual local web/API, anonymous read-only. Not native Pixel/iOS swipe acceptance.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "status": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "status": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "status": "pass"
+    }
+  ],
+  "failures": []
+}

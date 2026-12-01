@@ -1,0 +1,445 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/landing/AgentHarnessSection.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/landing/AgentHarnessSection.test.tsx (2 tests | 1 failed) 63ms
+   × curated label, detail link, description and copyable command bind to the same selected version 60ms
+     → Unable to find an element with the text: Curated selection. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"featured-agent-heading"[39m
+      [33mclass[39m=[32m"min-w-0 space-y-3"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"text-xs font-medium uppercase tracking-widest text-slate-400"[39m
+        [33mid[39m=[32m"featured-agent-heading"[39m
+      [36m>[39m
+        [0mFeatured Agent Package[0m
+      [36m</h2>[39m
+      [36m<article[39m
+        [33maria-label[39m=[32m"@fixture/reviewed@1.0.0"[39m
+        [33mdata-agent-package-card[39m=[32m"true"[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; min-width: 0; width: 100%; box-sizing: border-box; border: 1px solid rgb(51, 65, 85); border-radius: 16px; padding: 24px; background: rgba(15, 23, 42, 0.6); color: rgb(241, 245, 249); box-shadow: 0 8px 30px rgba(2,6,23,.25);"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; align-items: flex-start; gap: 14px; min-width: 0;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"display: flex; flex-direction: column; flex-shrink: 0; width: 56px; height: 56px; border-radius: 12px; border: 1px solid rgb(30, 41, 59); background: rgb(2, 6, 23); padding: 2px; overflow: hidden;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; height: 50%; gap: 2px; padding-bottom: 2px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(176deg, #d0255e, #9b481c);"[39m
+              [36m/>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(122deg, #14e61b, #1e6f9f);"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; height: 50%; gap: 2px; padding-bottom: 0px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(137deg, #8ef236, #19d2ab);"[39m
+              [36m/>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(113deg, #de177e, #510cac);"[39m
+              [36m/>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; flex-direction: column; flex: 1 1 0%; min-width: 0; gap: 8px;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0;"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"transition-colors text-slate-300 hover:text-white whitespace-normal hover:underline"[39m
+                [33mhref[39m=[32m"/agents/11111111-1111-4111-8111-111111111111/v1.0.0/overview"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"min-width: 0; color: rgb(248, 250, 252); font-size: 18px; font-weight: 500; font-family: AgentPM Card Mono, ui-monospace, monospace; word-break: break-all; text-decoration: none;"[39m
+                [36m>[39m
+                  [0m@fixture/reviewed[0m
+                [36m</span>[39m
+              [36m</a>[39m
+              [36m<span[39m
+                [33mstyle[39m=[32m"display: flex; border: 1px solid rgb(51, 65, 85); border-radius: 4px; padding: 2px 6px; color: rgb(203, 213, 225); font-size: 11px; font-family: AgentPM Card Mono, ui-monospace, monospace;"[39m
+              [36m>[39m
+                [0m1.0.0[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"line-clamp-3"[39m
+              [33mstyle[39m=[32m"font-size: 14px; line-height: 1.5; color: rgb(148, 163, 184); overflow: hidden; word-break: break-word;"[39m
+            [36m>[39m
+              [0mA reusable maintainer Agent Package with explicit approval gates.[0m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: 7px; margin-top: 16px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; gap: 6px;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(251, 191, 36, 0.333); background: rgba(251, 191, 36, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(251, 191, 36);"[39m
+            [36m>[39m
+              [0mAgent Package[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(165, 180, 252, 0.333); background: rgba(165, 180, 252, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(165, 180, 252);"[39m
+            [36m>[39m
+              [0mTool[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(253, 164, 175, 0.333); background: rgba(253, 164, 175, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(253, 164, 175);"[39m
+            [36m>[39m
+              [0mSkill[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(240, 171, 252, 0.333); background: rgba(240, 171, 252, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(240, 171, 252);"[39m
+            [36m>[39m
+              [0mKnowledge[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(94, 234, 212, 0.333); background: rgba(94, 234, 212, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(94, 234, 212);"[39m
+            [36m>[39m
+              [0mMemory[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(103, 232, 249, 0.333); background: rgba(103, 232, 249, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(103, 232, 249);"[39m
+            [36m>[39m
+              [0mProfile[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(190, 242, 100, 0.333); background: rgba(190, 242, 100, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(190, 242, 100);"[39m
+            [36m>[39m
+              [0mLoop[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"font-size: 11px; color: rgb(100, 116, 139);"[39m
+          [36m>[39m
+            [0mDeclared components[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; align-items: center; gap: 8px; min-width: 0; margin-top: 16px; border: 1px solid rgb(30, 41, 59); border-radius: 8px; background: rgba(2, 6, 23, 0.7); padding: 9px 12px;"[39m
+        [36m>[39m
+          [36m<code[39m
+            [33mstyle[39m=[32m"flex: 1 1 0%; min-width: 0; overflow: auto; white-space: pre; word-break: normal; font-size: 12px; font-family: AgentPM Card Mono, ui-monospace, monospace; color: rgb(203, 213, 225);"[39m
+          [36m>[39m
+            [0magentpm install @fixture/reviewed@1.0.0[0m
+          [36m</code>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Copy install command"[39m
+            [33mclass[39m=[32m"shrink-0 rounded p-1 text-slate-500 hover:bg-slate-800 hover:text-slate-300"[39m
+            [33mtitle[39m=[32m"Copy command"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 16 16"[39m
+              [33mwidth[39m=[32m"16"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"8"[39m
+                [33mrx[39m=[32m"1.5"[39m
+                [33mwidth[39m=[32m"8"[39m
+                [33mx[39m=[32m"5.5"[39m
+                [33my[39m=[32m"5.5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"sr-only"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m/>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgb(30, 41, 59); font-size: 12px; color: rgb(148, 163, 184);"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; align-items: center; gap: 6px; min-width: 0; max-width: 100%;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 20px; background: rgba(99, 102, 241, 0.2); color: rgb(165, 180, 252); font-size: 10px;"[39m
+            [36m>[39m
+              [0mF[0m
+            [36m</span>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/namespaces/33333333-3333-4333-8333-333333333333"[39m
+              [33mstyle[39m=[32m"color: rgb(148, 163, 184); text-decoration: none; min-width: 0; word-break: break-all;"[39m
+            [36m>[39m
+              [0mfixture[0m
+            [36m</a>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(125, 211, 252, 0.333); background: rgba(125, 211, 252, 0.094); border-radius: 999px; padding: 3px 8px; font-size: 11px; color: rgb(125, 211, 252);"[39m
+          [36m>[39m
+            [0mSigned[0m
+          [36m</span>[39m
+          [36m<a[39m
+            [33mhref[39m=[32m"/standards/agentpm/1.0.0"[39m
+            [33mstyle[39m=[32m"font-size: 11px; color: rgb(148, 163, 184); text-decoration: none;"[39m
+          [36m>[39m
+            [0magentpm / 1.0.0 · declared[0m
+          [36m</a>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"margin-left: auto; font-size: 12px;"[39m
+          [36m>[39m
+            [0m12 installs total · 2 stars total[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</article>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/landing/AgentHarnessSection.test.tsx > curated label, detail link, description and copyable command bind to the same selected version
+TestingLibraryElementError: Unable to find an element with the text: Curated selection. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"featured-agent-heading"[39m
+      [33mclass[39m=[32m"min-w-0 space-y-3"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"text-xs font-medium uppercase tracking-widest text-slate-400"[39m
+        [33mid[39m=[32m"featured-agent-heading"[39m
+      [36m>[39m
+        [0mFeatured Agent Package[0m
+      [36m</h2>[39m
+      [36m<article[39m
+        [33maria-label[39m=[32m"@fixture/reviewed@1.0.0"[39m
+        [33mdata-agent-package-card[39m=[32m"true"[39m
+        [33mstyle[39m=[32m"display: flex; flex-direction: column; min-width: 0; width: 100%; box-sizing: border-box; border: 1px solid rgb(51, 65, 85); border-radius: 16px; padding: 24px; background: rgba(15, 23, 42, 0.6); color: rgb(241, 245, 249); box-shadow: 0 8px 30px rgba(2,6,23,.25);"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; align-items: flex-start; gap: 14px; min-width: 0;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"display: flex; flex-direction: column; flex-shrink: 0; width: 56px; height: 56px; border-radius: 12px; border: 1px solid rgb(30, 41, 59); background: rgb(2, 6, 23); padding: 2px; overflow: hidden;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; height: 50%; gap: 2px; padding-bottom: 2px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(176deg, #d0255e, #9b481c);"[39m
+              [36m/>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(122deg, #14e61b, #1e6f9f);"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; height: 50%; gap: 2px; padding-bottom: 0px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(137deg, #8ef236, #19d2ab);"[39m
+              [36m/>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"width: 50%; height: 100%; border-radius: 4px; background: linear-gradient(113deg, #de177e, #510cac);"[39m
+              [36m/>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; flex-direction: column; flex: 1 1 0%; min-width: 0; gap: 8px;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0;"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"transition-colors text-slate-300 hover:text-white whitespace-normal hover:underline"[39m
+                [33mhref[39m=[32m"/agents/11111111-1111-4111-8111-111111111111/v1.0.0/overview"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"min-width: 0; color: rgb(248, 250, 252); font-size: 18px; font-weight: 500; font-family: AgentPM Card Mono, ui-monospace, monospace; word-break: break-all; text-decoration: none;"[39m
+                [36m>[39m
+                  [0m@fixture/reviewed[0m
+                [36m</span>[39m
+              [36m</a>[39m
+              [36m<span[39m
+                [33mstyle[39m=[32m"display: flex; border: 1px solid rgb(51, 65, 85); border-radius: 4px; padding: 2px 6px; color: rgb(203, 213, 225); font-size: 11px; font-family: AgentPM Card Mono, ui-monospace, monospace;"[39m
+              [36m>[39m
+                [0m1.0.0[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"line-clamp-3"[39m
+              [33mstyle[39m=[32m"font-size: 14px; line-height: 1.5; color: rgb(148, 163, 184); overflow: hidden; word-break: break-word;"[39m
+            [36m>[39m
+              [0mA reusable maintainer Agent Package with explicit approval gates.[0m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-direction: column; gap: 7px; margin-top: 16px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; gap: 6px;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(251, 191, 36, 0.333); background: rgba(251, 191, 36, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(251, 191, 36);"[39m
+            [36m>[39m
+              [0mAgent Package[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(165, 180, 252, 0.333); background: rgba(165, 180, 252, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(165, 180, 252);"[39m
+            [36m>[39m
+              [0mTool[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(253, 164, 175, 0.333); background: rgba(253, 164, 175, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(253, 164, 175);"[39m
+            [36m>[39m
+              [0mSkill[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(240, 171, 252, 0.333); background: rgba(240, 171, 252, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(240, 171, 252);"[39m
+            [36m>[39m
+              [0mKnowledge[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(94, 234, 212, 0.333); background: rgba(94, 234, 212, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(94, 234, 212);"[39m
+            [36m>[39m
+              [0mMemory[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(103, 232, 249, 0.333); background: rgba(103, 232, 249, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(103, 232, 249);"[39m
+            [36m>[39m
+              [0mProfile[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(190, 242, 100, 0.333); background: rgba(190, 242, 100, 0.094); border-radius: 6px; padding: 3px 8px; font-size: 11px; color: rgb(190, 242, 100);"[39m
+            [36m>[39m
+              [0mLoop[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"font-size: 11px; color: rgb(100, 116, 139);"[39m
+          [36m>[39m
+            [0mDeclared components[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; align-items: center; gap: 8px; min-width: 0; margin-top: 16px; border: 1px solid rgb(30, 41, 59); border-radius: 8px; background: rgba(2, 6, 23, 0.7); padding: 9px 12px;"[39m
+        [36m>[39m
+          [36m<code[39m
+            [33mstyle[39m=[32m"flex: 1 1 0%; min-width: 0; overflow: auto; white-space: pre; word-break: normal; font-size: 12px; font-family: AgentPM Card Mono, ui-monospace, monospace; color: rgb(203, 213, 225);"[39m
+          [36m>[39m
+            [0magentpm install @fixture/reviewed@1.0.0[0m
+          [36m</code>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Copy install command"[39m
+            [33mclass[39m=[32m"shrink-0 rounded p-1 text-slate-500 hover:bg-slate-800 hover:text-slate-300"[39m
+            [33mtitle[39m=[32m"Copy command"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 16 16"[39m
+              [33mwidth[39m=[32m"16"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"8"[39m
+                [33mrx[39m=[32m"1.5"[39m
+                [33mwidth[39m=[32m"8"[39m
+                [33mx[39m=[32m"5.5"[39m
+                [33my[39m=[32m"5.5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5v5.5a1.5 1.5 0 0 0 1.5 1.5h2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"sr-only"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m/>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgb(30, 41, 59); font-size: 12px; color: rgb(148, 163, 184);"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"display: flex; align-items: center; gap: 6px; min-width: 0; max-width: 100%;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 20px; background: rgba(99, 102, 241, 0.2); color: rgb(165, 180, 252); font-size: 10px;"[39m
+            [36m>[39m
+              [0mF[0m
+            [36m</span>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/namespaces/33333333-3333-4333-8333-333333333333"[39m
+              [33mstyle[39m=[32m"color: rgb(148, 163, 184); text-decoration: none; min-width: 0; word-break: break-all;"[39m
+            [36m>[39m
+              [0mfixture[0m
+            [36m</a>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: flex; align-items: center; border: 1px solid rgba(125, 211, 252, 0.333); background: rgba(125, 211, 252, 0.094); border-radius: 999px; padding: 3px 8px; font-size: 11px; color: rgb(125, 211, 252);"[39m
+          [36m>[39m
+            [0mSigned[0m
+          [36m</span>[39m
+          [36m<a[39m
+            [33mhref[39m=[32m"/standards/agentpm/1.0.0"[39m
+            [33mstyle[39m=[32m"font-size: 11px; color: rgb(148, 163, 184); text-decoration: none;"[39m
+          [36m>[39m
+            [0magentpm / 1.0.0 · declared[0m
+          [36m</a>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"margin-left: auto; font-size: 12px;"[39m
+          [36m>[39m
+            [0m12 installs total · 2 stars total[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</article>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/landing/AgentHarnessSection.test.tsx:15:17
+     13|   );
+     14|   expect(screen.getByRole('heading', { name: 'Featured Agent Package' …
+     15|   expect(screen.getByText('Curated selection')).toBeInTheDocument();
+       |                 ^
+     16|   expect(screen.getByRole('link', { name: '@fixture/reviewed' })).toHa…
+     17|     'href',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  14:25:12
+   Duration  932ms (transform 102ms, setup 45ms, collect 234ms, tests 63ms, environment 307ms, prepare 32ms)
+
+ ELIFECYCLE  Test failed. See above for more details.

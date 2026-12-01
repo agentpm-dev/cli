@@ -1,0 +1,20 @@
+Unable to create file /Users/zackhine/Library/Caches/pylint/test_search_helpers_1.stats: [Errno 1] Operation not permitted: '/Users/zackhine/Library/Caches/pylint/test_search_helpers_1.stats'
+************* Module search
+/private/tmp/agentpm-m13a/baseline/search.py:21:0: E0402: Attempted relative import beyond top-level package (relative-beyond-top-level)
+/private/tmp/agentpm-m13a/baseline/search.py:22:0: E0402: Attempted relative import beyond top-level package (relative-beyond-top-level)
+/private/tmp/agentpm-m13a/baseline/search.py:155:37: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+/private/tmp/agentpm-m13a/baseline/search.py:224:38: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+/private/tmp/agentpm-m13a/baseline/search.py:476:34: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+/private/tmp/agentpm-m13a/baseline/search.py:522:35: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+/private/tmp/agentpm-m13a/baseline/search.py:1122:12: R0916: Too many boolean expressions in if statement (6/5) (too-many-boolean-expressions)
+************* Module test_search_helpers
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:163:0: C0301: Line too long (117/100) (line-too-long)
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:1726:0: C0301: Line too long (107/100) (line-too-long)
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:1781:0: C0301: Line too long (104/100) (line-too-long)
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:2869:28: C0207: Use str(seek['id']).rsplit('-', maxsplit=1)[-1] instead (use-maxsplit-arg)
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:2963:28: C0207: Use str(seek['id']).rsplit('-', maxsplit=1)[-1] instead (use-maxsplit-arg)
+/private/tmp/agentpm-m13a/baseline/test_search_helpers.py:3099:28: C0207: Use str(seek['id']).rsplit('-', maxsplit=1)[-1] instead (use-maxsplit-arg)
+
+-----------------------------------
+Your code has been rated at 9.87/10
+

@@ -1,0 +1,19 @@
+{
+  "status": "expected_failure",
+  "scope": "Before the height fix; reproduced the owner-reported OS-tab layout shift",
+  "failed_assertion": "CLI block height is stable across OS tabs",
+  "measurements": {
+    "macOS & Linux": {
+      "boxHeight": 116.5,
+      "cardTop": 314.125,
+      "codeClientHeight": 46,
+      "codeScrollHeight": 46
+    },
+    "Windows": {
+      "boxHeight": 131.5,
+      "cardTop": 321.625,
+      "codeClientHeight": 46,
+      "codeScrollHeight": 46
+    }
+  }
+}

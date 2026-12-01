@@ -1,0 +1,495 @@
+{
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 90.5,
+        "header": 67
+      },
+      "deep": {
+        "top": 90.5,
+        "header": 67
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 140.25,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.5,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140.125,
+        "header": 116
+      },
+      "deep": {
+        "top": 140.125,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 90.5,
+        "header": 67
+      },
+      "deep": {
+        "top": 90.5,
+        "header": 67
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 140.25,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.5,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140,
+        "header": 116
+      },
+      "deep": {
+        "top": 140,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 90.5,
+        "header": 67
+      },
+      "deep": {
+        "top": 91.0625,
+        "header": 67
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "status": "pass",
+      "heroGap": 64,
+      "landingGap": 64,
+      "anchor": {
+        "top": 140.25,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.84375,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 139.5,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.6875,
+        "header": 116
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "status": "pass",
+      "heroGap": 40,
+      "landingGap": 40,
+      "anchor": {
+        "top": 140.125,
+        "header": 116
+      },
+      "deep": {
+        "top": 139.8125,
+        "header": 116
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    }
+  ],
+  "externalAuthErrors": [
+    {
+      "engine": "firefox",
+      "width": 390,
+      "message": "Loading chunk 6965 failed.\n(error: https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/subscriptionDetails_clerk.browser_7f6f7c_5.128.3.js)",
+      "stack": "ChunkLoadError: Loading chunk 6965 failed.\n(error: https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/subscriptionDetails_clerk.browser_7f6f7c_5.128.3.js)\n    at i.f.j (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:23703)\n    at i.e/< (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:20457)\n    at i.e (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:20436)\n    at 88794/tz< (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:5:87401)\n    at T (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:7:35202)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:119873)\n    at oD (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:99079)\n    at oS (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:94147)\n    at x (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:130421)\n    at T (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:130950)\n    at EventHandlerNonNull*46420 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:131119)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 45114 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:132881)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 87599 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:165)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 8315 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/framework_clerk.browser_7f6f7c_5.128.3.js:1:129032)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 24676 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/ui-common_clerk.browser_7f6f7c_5.128.3.js:14:268361)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 7439 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/ui-common_clerk.browser_7f6f7c_5.128.3.js:5:10532)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 11576 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/ui-common_clerk.browser_7f6f7c_5.128.3.js:5:37168)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at 5681 (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5.128.3/dist/ui-common_clerk.browser_7f6f7c_5.128.3.js:14:187276)\n    at i (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:19:19720)\n    at promise callback*ensureMounted (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:5:95454)\n    at __unstable__updateProps (https://topical-monitor-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js:5:79630)\n    at 84432/e/this.__unstable__updateProps (http://localhost:3305/_next/static/chunks/4432-4e976b198efa49b7.js:19:36131)\n    at async*84432/eT/< (http://localhost:3305/_next/static/chunks/4432-4e976b198efa49b7.js:19:56446)\n    at o1 (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:88954)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104846)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104893)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104893)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104893)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104893)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)\n    at uE (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104828)\n    at ux (http://localhost:3305/_next/static/chunks/822ecf80-830f253616b648e9.js:1:104732)"
+    }
+  ],
+  "scope": "Local GET/HEAD only; browser engines, not physical-device gesture evidence"
+}

@@ -1,0 +1,76 @@
+{
+  "status": "milestone_complete",
+  "milestone": "Stage 2 M14A",
+  "web": {
+    "tests": 1008,
+    "files": 130,
+    "test_exit": 0,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "existing_lint_warnings": 5,
+    "production_build_exit": 0,
+    "formatter_exit": 0,
+    "final_focused_tests": 16
+  },
+  "docs": {
+    "source_targets": 3,
+    "changed_mdx_compiles": true
+  },
+  "browser": {
+    "cases": 12,
+    "failures": 0,
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "hero_gap_matches_landing": true,
+    "external_auth_bootstrap_errors_recorded": 1,
+    "final_report": "refinement/browser-final/browser-report.json",
+    "limitations": "Anonymous content/navigation only; external Clerk bootstrap failures retained separately; no authenticated or native-device acceptance",
+    "checks_added": [
+      "full viewport divider",
+      "active section marker",
+      "equal desktop ecosystem cell heights",
+      "bottom-aligned ecosystem examples",
+      "13px compact subtitle; all other prose at least 14px"
+    ]
+  },
+  "acceptance": [
+    "S2-AC-17 (M14A contribution)"
+  ],
+  "decisions": [
+    "D18 (rationale recorded; Claude review, visual inspection and reader comprehension/copy approved)"
+  ],
+  "open": [],
+  "scope": "M14A only; no API runtime, schema, SDK, CLI, billing or search behavior changes; feature-local docs link added",
+  "refinement_evidence": "refinement/",
+  "claude_review": {
+    "status": "passed",
+    "findings": 0,
+    "confirmed_by": "user",
+    "date": "2026-12-01"
+  },
+  "owner_visual_acceptance": {
+    "status": "passed",
+    "confirmed_by": "user",
+    "date": "2026-12-01"
+  },
+  "reader_comprehension": {
+    "status": "complete",
+    "confirmed_by": "user",
+    "date": "2026-12-01",
+    "reader_transcript_supplied": false
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "confirmed_by": "user",
+    "date": "2026-12-01"
+  }
+}

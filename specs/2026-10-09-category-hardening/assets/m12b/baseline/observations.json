@@ -1,0 +1,27 @@
+{
+  "status": "expected_findings",
+  "scope": "Exploratory before-fix measurements; not a completed baseline matrix",
+  "findings": [
+    {
+      "subject": "Starter-path labels",
+      "measured_ratio": 4.239,
+      "required_ratio": 4.5
+    },
+    {
+      "subject": "Shared Card composition caption",
+      "measured_ratio_range": [
+        3.853,
+        3.98
+      ],
+      "required_ratio": 4.5
+    },
+    {
+      "subject": "Header links and search controls",
+      "finding": "Outer focus indicators clipped by overflow/rounded containers; original header link visible-perimeter samples approximately 0.12\u20130.29"
+    }
+  ],
+  "notes": [
+    "Saved before component fixtures and representative 390px captures remain.",
+    "Exploratory full-matrix attempts were interrupted; the after/report.json is the final acceptance run."
+  ]
+}

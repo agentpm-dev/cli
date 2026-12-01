@@ -1,0 +1,30 @@
+{
+  "advisory": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+  "package": "cross-spawn",
+  "previous_version": "7.0.6",
+  "resolved_version": "7.1.2",
+  "minimum_patched_version": "7.1.0",
+  "only_web_runtime_change": "Targeted pnpm-lock.yaml resolution/integrity/references; package.json and all other dependency resolutions unchanged",
+  "lock_sha256": "f6f006685c94d4bd1aa31b741906fc5401a11697bfbd2e904f23126f31192fa3",
+  "base_revision": "0136e23de7d94e54c4600d00923a0dfada820b4e",
+  "verification": {
+    "frozen_install_exit": 0,
+    "frozen_install_scripts": "ignored",
+    "production_critical_audit_exit": 0,
+    "critical_advisories": 0,
+    "remaining_below_threshold": {
+      "high": 25,
+      "moderate": 17,
+      "low": 2
+    },
+    "tests": 998,
+    "test_files": 128,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 5,
+    "build_exit": 0,
+    "build_id": "DKATNAi5MVCPJy2xsVvlA"
+  },
+  "scope": "Fresh isolated checkout; no web source or audit-policy changes; all hosted CI subsequently passed, user-confirmed 2026-12-01. Browser reports predate this dependency update.",
+  "hosted_ci": "User confirmed all CI passed on 2026-12-01."
+}
