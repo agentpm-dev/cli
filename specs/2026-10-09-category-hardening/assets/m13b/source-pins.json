@@ -56,17 +56,21 @@
   "planning": {
     "base_revision": "3c6d711925936185029f05c7f6908332445f8eab",
     "files": {
-      "spec.md": "1f7aec4ecef3e895dee891b70ea3784329338540f04ea982d0c29bce091dfd38",
-      "tasks.md": "7955aedf27e4ebbfbb77efe5c13b1911a2b22550eda022e836752b9d66a93eb7",
-      "test-plan.md": "a18b81cb990582a8f189290cb4f0b4303c625ab5d1331cf246baeb67e1387962",
-      "m13b-verification.md": "4f11e9c2d4838e61cdd8e1b2ddf237a161d5449411580b0d0bcc5c2f10e6d10f"
+      "spec.md": "e85ea822b276bc694f6f66e3d1276982c13d6e771d56fd7e2e83d8cad45561e9",
+      "tasks.md": "e8558c6545ec28d79661fd9627ca35b9f5986b65b14b0d0948ddc42ffda8429b",
+      "test-plan.md": "9b8c64b74e9843088b4f00c53e989b206dcc143c78ede8345e498fb54891531d",
+      "m13b-verification.md": "6ea1603a15be5b3f8a80482d25fafda460fe1749be29ee50008d492e6f3fc038"
     }
   },
   "post_review_visual_followups": {
     "src/app/namespaces/[namespaceId]/page.tsx": {
       "sha256": "7a6706396b9b30ec3fbb4299b9a27778287f8cd85c95d17b5473dadda38eb8c5",
       "change": "Owner-requested rounded-full header avatar; original build/browser pins above predate this one-class change.",
-      "verification": "Scoped Prettier and git diff --check pass; no full suite/build rerun for this visual-only edit."
+      "verification": "Initially scoped Prettier/diff checks; subsequently covered by 998 web tests, typecheck/lint and production build in the dependency-security follow-up. Original browser captures predate the avatar refinement."
     }
+  },
+  "dependency_security_followup": {
+    "record": "dependency-security-followup.json",
+    "pnpm-lock.yaml": "f6f006685c94d4bd1aa31b741906fc5401a11697bfbd2e904f23126f31192fa3"
   }
 }

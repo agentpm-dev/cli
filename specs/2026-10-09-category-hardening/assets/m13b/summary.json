@@ -1,5 +1,5 @@
 {
-  "status": "builder_checks_passed",
+  "status": "milestone_complete",
   "milestone": "Stage 2 M13B",
   "web": {
     "tests": 998,
@@ -36,12 +36,14 @@
     "disposition": "Existing separate Stage 1 data sources preserved; no counter repair or forced index refresh performed"
   },
   "claude_review": true,
-  "hosted_ci": false,
+  "hosted_ci": true,
   "owner_final_visual_signoff": true,
   "real_owner_admin_browser_smoke": true,
   "native_device_acceptance": "Release Band 4, existing M12C deferral",
   "migration": "none",
   "scope": "Local anonymous read-only browser/API checks plus isolated SQL fixtures; no production Registry requests, publication, live pin changes or paid model",
   "review_evidence": "User confirmed independent Claude review passed with no findings and owner visual inspection approved on 2026-12-01.",
-  "pin_smoke_evidence": "Zack confirmed signed-in pinning, moving and removing looks good on 2026-12-01. Role unspecified; automated permission tests separately cover Owner/Admin. No separate pixel-level pin-refresh trace is claimed."
+  "pin_smoke_evidence": "Zack confirmed signed-in pinning, moving and removing looks good on 2026-12-01. Role unspecified; automated permission tests separately cover Owner/Admin. No separate pixel-level pin-refresh trace is claimed.",
+  "dependency_security_followup": "dependency-security-followup.json",
+  "hosted_ci_evidence": "User confirmed all CI passed after the cross-spawn lockfile update on 2026-12-01."
 }

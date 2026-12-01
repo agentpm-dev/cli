@@ -233,4 +233,5 @@ sharing controls and enriched rows. Useful future walkthrough: select a mixed se
 Component kinds, inspect exact release activity, and contrast author-signature policy
 with release evidence. Independent Claude review and owner visual acceptance are approved
 (user-confirmed 2026-12-01), as is the real signed-in pinning/moving/removing smoke.
-Hosted CI, production deployment and native-device acceptance are not claimed.
+All hosted CI passed after the cross-spawn fix (user-confirmed 2026-12-01).
+M13B is complete; production deployment and native-device acceptance are not claimed.

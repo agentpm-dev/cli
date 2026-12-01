@@ -2,7 +2,8 @@
 
 Builder record, 2026-12-01. Independent Claude review passed with no findings and
 final owner visual acceptance is approved (user-confirmed 2026-12-01). Zack also confirmed signed-in
-pinning, moving and removing works (2026-12-01). Hosted CI remains open. This implements M13B only; M14 and Release Band 4 are not
+pinning, moving and removing works (2026-12-01). All hosted CI passed after the cross-spawn fix (user-confirmed 2026-12-01).
+**M13B is complete.** This implements M13B only; M14 and Release Band 4 are not
 closed by this record.
 
 ## D11 decision and design authority
@@ -117,6 +118,24 @@ DOM layout stress uses actual shared card markup/CSS to vary description lengths
 and footer controls; it is not evidence of an authenticated account or saved pins.
 Automated browser Back is not a native Pixel/iOS gesture acceptance.
 
+## Web CI dependency security follow-up
+
+The production audit flagged the existing `cross-spawn@7.0.6` transitive dependency
+under Tailwind → Sucrase → Glob → foreground-child. The [reviewed advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
+identifies 7.1.0 as the patched 7.x minimum. The lockfile now resolves **7.1.2**,
+including the existing ESLint/execa references. The diff is limited to that package's
+version, integrity and references; direct dependency ranges and other resolutions
+are unchanged. No override or audit-policy change is required.
+
+A fresh isolated checkout passes frozen installation, the exact
+`pnpm audit --prod --audit-level critical` gate, all **998 web tests**, typecheck,
+lint (five existing warnings) and production build. The first sandboxed build could
+not fetch the existing Google font; the network-enabled rerun passes. The audit
+still reports 44 advisories below the configured gate: 25 high, 17 moderate, two low.
+[The follow-up source pin/results](assets/m13b/dependency-security-followup.json)
+and adjacent logs record this separately from the original browser snapshot. This
+build also includes the previously approved circular header avatar. The user confirmed all hosted CI passed with the updated lockfile on 2026-12-01.
+
 ## Data observation and remaining acceptance
 
 The existing local namespace identity endpoint reports `num_packages=68`, whereas
@@ -131,7 +150,8 @@ Independent Claude review passed with no findings; the owner also approved visua
 inspection (both user-confirmed 2026-12-01). Zack subsequently confirmed signed-in pinning, moving and removing looks good
 (2026-12-01). This closes the operator pin-management smoke; the role used was not
 specified, and automated tests independently cover Owner/Admin permissions.
-Still open: hosted CI. Native-device navigation and deployed smoke checks remain Release Band 4.
+All hosted CI is now user-confirmed passed (2026-12-01); M13B is complete.
+Native-device navigation and deployed smoke checks remain Release Band 4.
 
 | Requirement | Evidence and boundary                                                                                                                                                |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
