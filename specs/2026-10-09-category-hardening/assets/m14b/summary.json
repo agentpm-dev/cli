@@ -1,0 +1,138 @@
+{
+  "milestone": "M14B",
+  "status": "review_passed_ci_pending",
+  "generated_at": "2026-12-07T21:11:51.795860+00:00",
+  "repo_heads_before_commit": {
+    "agentpm-web": "978393edcd547ba0cd525359a105c211a8b86fd5",
+    "agentpm-api": "72c0a15c055337436ad33ceb9979144fc8622951",
+    "agentpm": "b390429413ae68f28e842b03537ee04de2942559"
+  },
+  "source_sha256": {
+    "agentpm-web/src/app/agent-package-management/page.test.tsx": "9b5d142f8acb6ebefc1f2a62c4afeb03cf66e631cd8d76b4f45a8fc46a6d218a",
+    "agentpm-web/src/app/agents/[agentId]/[version]/layout.tsx": "4dd89ecd842f63503828ab68051d7d89083f612762ecaa48113bb77d454a99d1",
+    "agentpm-web/src/app/knowledge/[knowledgeId]/[version]/layout.test.tsx": "d5cf2eda6db4b9d2155c1f9f476355de121093b5024797eb299d3494e6d7ff8c",
+    "agentpm-web/src/app/knowledge/[knowledgeId]/[version]/layout.tsx": "c119de333e6643000ec2d64c50ae56d2e52e1dac91d9a32674f4b9fb12446b69",
+    "agentpm-web/src/app/landing-acceptance.test.tsx": "73d7369f80b9e5cdc1b7e50503a97711ae52732cb888f2022d6998524b87a206",
+    "agentpm-web/src/app/layout.tsx": "7972bc3525c079aba8e5e17e1ac8121e3525007667d383fcadd4a78e95b975a3",
+    "agentpm-web/src/app/loops/[loopId]/[version]/layout.test.tsx": "73af4f7d3135027c20b5d1af1b7f0fb002f5189862a6f1936dc9fa6442db9bc1",
+    "agentpm-web/src/app/loops/[loopId]/[version]/layout.tsx": "710578bb6909a5ccdcefcf6db5dc43c269ae7e47ebc91bf60f38d5f8e5eb58a8",
+    "agentpm-web/src/app/memory/[memoryId]/[version]/layout.test.tsx": "e5993c6b58489a8511afffa8b707ba8be35a9b70f08ed0d6c5ed5a68e908f190",
+    "agentpm-web/src/app/memory/[memoryId]/[version]/layout.tsx": "161879d3b1e2eab379200b686ba9cbcdaab9710112ed2ba7d2e4b8f5f65b4cc7",
+    "agentpm-web/src/app/metadata.test.ts": "207ad1c713174aa1abac6e87bcbf836e6b62e46c57815b1e81a7eec46cb6aa77",
+    "agentpm-web/src/app/packages/[packageId]/[version]/card.png/route.test.ts": "10b1b7da3739cbc5e4a1aca8c2dbddeae76455dc5b968f9660bcb8f23e035be9",
+    "agentpm-web/src/app/packages/[packageId]/[version]/card.png/route.ts": "f85217dbca82bc27df1c4fc001bdddd85fc162dbcb0f7323fb631d9f16f2944d",
+    "agentpm-web/src/app/pricing/page.test.tsx": "62529b3d3d9c4ff8f84dcd18c2c2894808c03b885e4ddbfe7cb39200a517a90a",
+    "agentpm-web/src/app/pricing/page.tsx": "16e1fac8240f62d87e823b6198e87eaa10d2b46a7c404437323640f8444f678f",
+    "agentpm-web/src/app/profiles/[profileId]/[version]/layout.test.tsx": "82193454e33f68919da6b7a594da56a5544bdd45570583a2729ace8545dc0da7",
+    "agentpm-web/src/app/profiles/[profileId]/[version]/layout.tsx": "acd30dd3a67eae563c581f089523694d83c10a3fbca8b7f52fd488b8bc48b9bc",
+    "agentpm-web/src/app/signIn/page.tsx": "e37a9182671e385038260c530cdcdf758558db92a53e088f92a4199161732d63",
+    "agentpm-web/src/app/sitemap.test.ts": "62ca28c88b2152d027bb248dee13833b83e3ecc5c3faea4ca63d21ef422db3db",
+    "agentpm-web/src/app/skills/[skillId]/[version]/layout.test.tsx": "c7c4f8e28f65aa1ef4756b560a14a43dcdda974d911cc34b796dbf93cf9baace",
+    "agentpm-web/src/app/skills/[skillId]/[version]/layout.tsx": "d3910765b65952b9e73f162bd626196b5b6d26feb4119ac57b87497addbdb770",
+    "agentpm-web/src/app/standards/[standardId]/[version]/page.test.tsx": "a9f21094573844bbfe9dc346a0dc1f8f7eec881ba7540bee1251c894aac8c6df",
+    "agentpm-web/src/app/templates/[templateId]/[version]/layout.test.tsx": "e65ef45dc9a1005f2ee5487d73a2658d3105d1d913d754466135fa1ef42b957d",
+    "agentpm-web/src/app/templates/[templateId]/[version]/layout.tsx": "9142b373b9b99422a88fc42315eafa51b858fad8ec12203884412e685f056715",
+    "agentpm-web/src/app/tools/[toolId]/[version]/layout.tsx": "a444e8c05600df14609322a437f6fd8b0bfc1a199c92dbc7c1a6afdb541582b7",
+    "agentpm-web/src/components/Header.test.tsx": "67a6c915d022cc7c2fbd223154e252c61a5ec0c43682dcc34461a8b1085700b3",
+    "agentpm-web/src/components/Header.tsx": "6a9f4a8770d2bd2622f257c43fff88bc8966b529b3e8298a96c423adb60ad988",
+    "agentpm-web/src/components/packages/PackageCardFace.tsx": "fad8a73aed004a7c3e66fad9342cd4071c7caf3571421bdba3d3bfd12144955e",
+    "agentpm-web/src/lib/get-public-card.ts": "1c4813a5db86257507bd96ea097b7ad627191c246fe2230c00fcc9f2cc5e1532",
+    "agentpm-web/src/lib/package-card-links.ts": "18bd8b457178f2ad64a65b1d1c44da5ad7e376a7d5e5976a01b560d9dfa50f3e",
+    "agentpm-web/src/lib/package-card-renderer.test.tsx": "1c242ff0bb8496562b9086d770e6084b81053061e9c7a215085cccd4a26cdfa9",
+    "agentpm-web/src/lib/package-card-renderer.tsx": "ba3c34c51d16e4b528a876d853c07ef99456257177b059af31b7169f35598889",
+    "agentpm-web/src/lib/seo.test.ts": "20b0ae7c99f94b4650cc0d18bd8b7807901c6e6fe1eef8ace9ad330329a740ef",
+    "agentpm-web/src/lib/seo.ts": "ef40e05d339e72d09211f550aea2c4a24aa5ef13d3311022eda85b1620d43226",
+    "agentpm-web/src/lib/sitemap.ts": "31275a6e35583ad6a049cffbff7f2b70e95e0a872ee1049df8c5037df10c7de8",
+    "agentpm-web/scripts/check-image-crawl.mjs": "f7ce77a48d2ee113743a97e58bd9aa7a873cfa991539e2a330dc577fd94a0693",
+    "agentpm-web/scripts/check-m14b-browser.mjs": "98d74e1dfad7a188c4cbb63d0c35d6dcc798de0324e16766bb08c36268d7ea55",
+    "agentpm-web/src/app/signIn/page.test.tsx": "b7803cf8fdfd54b45ddbc0e893d7e5e37c79aa9dc6fc5b54376d27c034eb91d2",
+    "agentpm-web/src/components/JsonLd.tsx": "72f3c7f8523806ac88dff18374e53c138cdcb5e16d1af16664f24b06977bd802",
+    "agentpm-web/src/components/packages/PackageStructuredData.tsx": "3f49defc31ab83e13f672c65c4031d6de6ddb3a230372f0207d5bcda5c2a0661",
+    "agentpm-web/src/lib/package-structured-data.test.tsx": "36400c859ceddb0e9f42c137b072e85f5ca2fa28a92f4c9c83099237134180cd",
+    "agentpm-web/src/lib/package-structured-data.ts": "4bd9ae00a3e326de225dd50fef7df01c750998e37c30830e9c19f18a94eb5ba6",
+    "agentpm-web/src/lib/public-card-read-error.ts": "6b23edda5d2bf8e1781926406b15f481aae92fcf95bdac8e60e246f2cae4c791",
+    "agentpm-api/docs/v0.1/getting-started/sharing-agent-packages.mdx": "6964b7199a1b26e214586aabb1a93454a0c3bf7635726ac8e473522f940ec85e",
+    "agentpm-api/docs/v0.1/security/namespaces.mdx": "e6be8b649debd810bdc9d29c215f4a8988687c147f4c2c1aadea94476c67245d",
+    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "4ea0bc1e56e651cece1330567cb755998de942d13b12c4cb829b9988cf1d174f",
+    "agentpm/specs/2026-10-09-category-hardening/spec.md": "2beaf5d3f70802bc6cdef264862a3a19175367d79839f5c57428bbc739fe228c",
+    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "16f6de6aff8c1b7c4b430f7693110a120fc232b97c22874bfb366ccdf2211ee3",
+    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "b235bf09a39254f91ebe08b5a5650fef1bca1770df0b41c452731a36d17b5cbd",
+    "agentpm/specs/2026-10-09-category-hardening/m14b-verification.md": "89531a7b581ab722de893a6eefeba7b2296090d45b5386ac4c326140217806d4",
+    "agentpm/specs/2026-10-09-category-hardening/manual-tests/fixtures/m14b/README.md": "4d8fb8ebcabfb310d54e66ba03800451d87de8a0045915cdd5767895b87365dd",
+    "agentpm/specs/2026-10-09-category-hardening/manual-tests/fixtures/m14b/registry.py": "5230e39e0757269604a0f504300d965b0f861e132eac14d6fb0200f5bac7c369"
+  },
+  "production_source_matches_isolated_build": true,
+  "checks": {
+    "web_tests": {
+      "exit": 0,
+      "tests": 1045,
+      "files": 132
+    },
+    "typecheck": {
+      "exit": 0
+    },
+    "lint": {
+      "exit": 0,
+      "existing_warnings": 5
+    },
+    "frozen_install": {
+      "exit": 0
+    },
+    "production_build": {
+      "exit": 0
+    },
+    "docs_content": {
+      "exit": 0,
+      "tests": 5
+    },
+    "changed_mdx_compilation": {
+      "exit": 0,
+      "files": 2
+    },
+    "prettier": {
+      "exit": 0
+    },
+    "fixture_black_isort": {
+      "exit": 0
+    },
+    "chrome_browser": {
+      "exit": 0,
+      "checks": 25,
+      "widths": [
+        1440,
+        390,
+        320
+      ],
+      "live_auth_forms": false
+    },
+    "image_crawl": {
+      "exit": 0,
+      "image_requests": 132,
+      "competing_public_reads": 30,
+      "burst_service_calls": 30,
+      "render_saturation_observed": false
+    }
+  },
+  "pending": [
+    "Hosted CI"
+  ],
+  "release_band_4": [
+    "Existing live GitHub/Camo check",
+    "Existing first-week production image-log review",
+    "Existing real Pixel/iOS gesture acceptance",
+    "Deferred M14B deployed live auth-form keyboard/focus/mode/flow smoke"
+  ],
+  "scope": "No production requests, publication, database migration, app dependency change, billing/auth logic change or milestone beyond 14B.",
+  "owner_acceptance": {
+    "date": "2026-12-07",
+    "visual_inspection": "approved",
+    "auth_feedback": "Owner reports auth looks good and seems to work",
+    "formal_live_auth_smoke": "Deferred by owner to Release Band 4; not claimed executed"
+  },
+  "independent_review": {
+    "reviewer": "Claude",
+    "status": "passed",
+    "findings": 0,
+    "confirmation": "User-confirmed 2026-12-07"
+  }
+}

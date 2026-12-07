@@ -1,0 +1,526 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3305
+   - Network:      http://localhost:3305
+
+ ✓ Starting...
+ ✓ Ready in 167ms
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 58297,
+  duration_ms: 189
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 222232,
+  duration_ms: 130
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 50686,
+  duration_ms: 121
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 114036,
+  duration_ms: 149
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 48471,
+  duration_ms: 109
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 82946,
+  duration_ms: 140
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 51223,
+  duration_ms: 122
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 82059,
+  duration_ms: 138
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 48602,
+  duration_ms: 116
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 37502,
+  duration_ms: 159
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 51519,
+  duration_ms: 129
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 216354,
+  duration_ms: 305
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 48024,
+  duration_ms: 98
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 184387,
+  duration_ms: 123
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 51752,
+  duration_ms: 108
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 28493,
+  duration_ms: 136
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 58297,
+  duration_ms: 18
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 222232,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 50686,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 114036,
+  duration_ms: 11
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48471,
+  duration_ms: 9
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82946,
+  duration_ms: 20
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51223,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82059,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48602,
+  duration_ms: 18
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 37502,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51519,
+  duration_ms: 12
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 216354,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48024,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 184387,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51752,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 28493,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 58297,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 222232,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 50686,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 114036,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48471,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82946,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51223,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82059,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48602,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 37502,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51519,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 216354,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48024,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 184387,
+  duration_ms: 11
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51752,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 28493,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 58297,
+  duration_ms: 17
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 222232,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 50686,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 114036,
+  duration_ms: 12
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48471,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82946,
+  duration_ms: 15
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51223,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 82059,
+  duration_ms: 14
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48602,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 37502,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51519,
+  duration_ms: 12
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 216354,
+  duration_ms: 10
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 48024,
+  duration_ms: 11
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 184387,
+  duration_ms: 9
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 51752,
+  duration_ms: 16
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'hit',
+  reason: 'ok',
+  bytes: 28493,
+  duration_ms: 13
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'miss',
+  reason: 'ok',
+  bytes: 67603,
+  duration_ms: 122
+}

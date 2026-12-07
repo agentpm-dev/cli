@@ -248,3 +248,16 @@ and owner visual inspection passed (user-confirmed 2026-12-01). The user also
 confirmed the reader comprehension/copy item complete. All hosted CI passed
 (user-confirmed 2026-12-01), completing M14A. This is
 an editorial lead for the later content pipeline, not a published announcement.
+
+
+### M14B builder note — 2026-12-07
+
+Potential follow-up: how selected public package identities become both readable social
+Cards and small search thumbnails without treating authored declarations as verification.
+Use [verification](m14b-verification.md) for exact-version/public-only checks, sitemap feed
+isolation and local capacity limits. Search engines choose indexing and images; no rich-result
+or discovery outcome is promised. Pricing remains $0/$7/$19 and account/provider behavior
+is unchanged. Owner visual inspection is approved and auth is reported working
+(2026-12-07); the formal live auth-form smoke is deferred to Release Band 4.
+Claude review passed with no findings (user-confirmed 2026-12-07); hosted CI remains
+pending. This is an editorial lead, not a release announcement.
