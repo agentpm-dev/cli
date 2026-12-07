@@ -1620,10 +1620,12 @@ browser evidence separates the real account shell from forms whose third-party b
 was blocked; mocked-SDK tests verify existing forms and keyboard order. Zack approved
 visual inspection and reported auth looks good and works on 2026-12-07. At his request,
 the formal deployed live form/focus-visibility smoke is deferred to Release Band 4.
-Claude review passed with no findings (user-confirmed 2026-12-07); hosted CI remains open.
+Claude review passed with no findings and all hosted CI passed (user-confirmed 2026-12-07).
 The owner's local README embed is visually
 accepted; raw-image-viewer corner wedges are viewer background, not opaque PNG pixels.
-**M14B is not yet complete.** No M14C or later milestone is closed here.
+**M14B is complete.** The owner-approved deployed auth-form smoke remains an open
+Release Band 4 task; no deployment or execution of that check is claimed. No M14C
+or later milestone is closed here.
 
 ## Milestone 14C: Audit and Fix Site-wide Contrast and Accessibility
 > **Scope note:** Extend M12B's scoped homepage checks to the whole website and remediate actual accessibility defects in shared primitives and route-specific interactions. Preserve the approved design and product behavior; this is not a new visual system or a blanket certification claim.

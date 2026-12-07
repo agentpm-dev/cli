@@ -4,7 +4,8 @@ Builder evidence, 2026-12-07. Implements **M14B only**, mapping **D18** and the
 remaining pricing/SEO portion of **S2-AC-17**. Zack approved visual inspection and
 reported that auth looks good and works (2026-12-07). At his request, the formal
 live authentication-form smoke is deferred to Release Band 4. Claude review passed
-with no findings (user-confirmed 2026-12-07). Hosted CI remains open.
+with no findings, and all hosted CI passed (user-confirmed 2026-12-07).
+**M14B is complete** with the owner-approved deployed smoke retained in Release Band 4.
 M14A stays complete; M14C is untouched.
 
 ## Changes and D18 rationale
@@ -170,11 +171,11 @@ the two MDX files; `uv tool run --from black==23.9.1 black --check` and
 `uv tool run --from isort==5.12.0 isort --check-only --profile black` on the new
 fixture. No Rust, SDK or backend runtime code changed, so no unrelated suite is claimed.
 
-## Risks and acceptance still unmet
+## Risks and deferred release checks
 
-- Hosted CI remains pending. Claude review passed with no findings (user-confirmed
-  2026-12-07). Zack approved visual inspection
-  and reported auth looks good and works on 2026-12-07; the README embed was also accepted.
+- Claude review passed with no findings and all hosted CI passed (user-confirmed
+  2026-12-07). Zack approved visual inspection and reported auth looks good and works;
+  the README embed was also accepted. Milestone acceptance is complete.
 - The formal deployed Clerk form keyboard/focus-visibility/mode-switch smoke is deferred
   to Release Band 4 by the owner. Automated evidence still does not claim a live
   account/provider action or signed-in browser session.
@@ -185,5 +186,6 @@ fixture. No Rust, SDK or backend runtime code changed, so no unrelated suite is 
 
 No database migration, stored-data backfill, schema/APDS/SDK contract, CLI command,
 search ordering, entitlement, checkout or authentication logic changed. Documentation
-updates are in the existing sharing and namespace pages. Independent review passed;
-hosted CI remains pending. This is not a completed or deployed milestone.
+updates are in the existing sharing and namespace pages. Independent review, owner
+visual acceptance and hosted CI passed. M14B is complete; deployment and the deferred
+Release Band 4 checks are not claimed.

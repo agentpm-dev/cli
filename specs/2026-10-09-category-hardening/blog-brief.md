@@ -259,5 +259,6 @@ isolation and local capacity limits. Search engines choose indexing and images; 
 or discovery outcome is promised. Pricing remains $0/$7/$19 and account/provider behavior
 is unchanged. Owner visual inspection is approved and auth is reported working
 (2026-12-07); the formal live auth-form smoke is deferred to Release Band 4.
-Claude review passed with no findings (user-confirmed 2026-12-07); hosted CI remains
-pending. This is an editorial lead, not a release announcement.
+Claude review passed with no findings and all hosted CI passed (user-confirmed
+2026-12-07), completing M14B. Deployment and deferred release checks are not claimed.
+This is an editorial lead, not a release announcement.

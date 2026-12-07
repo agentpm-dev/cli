@@ -1,6 +1,6 @@
 {
   "milestone": "M14B",
-  "status": "review_passed_ci_pending",
+  "status": "complete",
   "generated_at": "2026-12-07T21:11:51.795860+00:00",
   "repo_heads_before_commit": {
     "agentpm-web": "978393edcd547ba0cd525359a105c211a8b86fd5",
@@ -53,11 +53,11 @@
     "agentpm-web/src/lib/public-card-read-error.ts": "6b23edda5d2bf8e1781926406b15f481aae92fcf95bdac8e60e246f2cae4c791",
     "agentpm-api/docs/v0.1/getting-started/sharing-agent-packages.mdx": "6964b7199a1b26e214586aabb1a93454a0c3bf7635726ac8e473522f940ec85e",
     "agentpm-api/docs/v0.1/security/namespaces.mdx": "e6be8b649debd810bdc9d29c215f4a8988687c147f4c2c1aadea94476c67245d",
-    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "4ea0bc1e56e651cece1330567cb755998de942d13b12c4cb829b9988cf1d174f",
-    "agentpm/specs/2026-10-09-category-hardening/spec.md": "2beaf5d3f70802bc6cdef264862a3a19175367d79839f5c57428bbc739fe228c",
-    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "16f6de6aff8c1b7c4b430f7693110a120fc232b97c22874bfb366ccdf2211ee3",
-    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "b235bf09a39254f91ebe08b5a5650fef1bca1770df0b41c452731a36d17b5cbd",
-    "agentpm/specs/2026-10-09-category-hardening/m14b-verification.md": "89531a7b581ab722de893a6eefeba7b2296090d45b5386ac4c326140217806d4",
+    "agentpm/specs/2026-10-09-category-hardening/blog-brief.md": "883a1fee95966dd5d2144359900b234f5a2557a716cd663dc44839f5d82ac060",
+    "agentpm/specs/2026-10-09-category-hardening/spec.md": "3f37d341e928da61c39995d2488ba378e04038331c85593a286200734172eb7d",
+    "agentpm/specs/2026-10-09-category-hardening/tasks.md": "36d32de25b72fea93ea491ee74ade7a0894ad822a919ae0ef8fb5362346486b6",
+    "agentpm/specs/2026-10-09-category-hardening/test-plan.md": "0c642fe3820a0c38bb6abde2a85d9224e059ce3be7c4a5daaa4bb08154df2fd8",
+    "agentpm/specs/2026-10-09-category-hardening/m14b-verification.md": "89e8a10f2b214248a300e3060759e59d55730046d1d24472ae81b90f2850aed2",
     "agentpm/specs/2026-10-09-category-hardening/manual-tests/fixtures/m14b/README.md": "4d8fb8ebcabfb310d54e66ba03800451d87de8a0045915cdd5767895b87365dd",
     "agentpm/specs/2026-10-09-category-hardening/manual-tests/fixtures/m14b/registry.py": "5230e39e0757269604a0f504300d965b0f861e132eac14d6fb0200f5bac7c369"
   },
@@ -113,9 +113,7 @@
       "render_saturation_observed": false
     }
   },
-  "pending": [
-    "Hosted CI"
-  ],
+  "pending": [],
   "release_band_4": [
     "Existing live GitHub/Camo check",
     "Existing first-week production image-log review",
@@ -134,5 +132,10 @@
     "status": "passed",
     "findings": 0,
     "confirmation": "User-confirmed 2026-12-07"
-  }
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "confirmation": "User-confirmed 2026-12-07"
+  },
+  "completion_scope": "M14B milestone acceptance complete; deployed auth-form smoke remains deferred to Release Band 4 by owner direction. No deployment claimed."
 }
