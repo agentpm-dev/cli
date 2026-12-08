@@ -1,0 +1,148 @@
+
+> agentpm-web@0.1.0 build /private/tmp/agentpm-m14c-web
+> pnpm standards:check && next build
+
+
+> agentpm-web@0.1.0 standards:check /private/tmp/agentpm-m14c-web
+> node scripts/check-apds-reference.mjs
+
+APDS 1.0.0 reference matches published README, semantics and schema checksums.
+   ▲ Next.js 15.5.28
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully in 13.9s
+   Linting and checking validity of types ...
+
+ ⚠ The Next.js plugin was not detected in your ESLint configuration. See https://nextjs.org/docs/app/api-reference/config/eslint#migrating-existing-config
+
+./src/app/blog/[slug]/page.tsx
+184:10  Warning: 'fmtLongDate' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/SkillCard.tsx
+14:3  Warning: 'compact' is assigned a value but never used. Allowed unused args must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/Stars.tsx
+3:10  Warning: 'Stars' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/utils/keys.ts
+32:10  Warning: 'parsePemPublicKey' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+35:9  Warning: 'der' is assigned a value but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/32) ...
+   Generating static pages (8/32) 
+   Generating static pages (16/32) 
+   Generating static pages (24/32) 
+ ✓ Generating static pages (32/32)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                                        Size  First Load JS
+┌ ƒ /                                                           4.12 kB         153 kB
+├ ƒ /_not-found                                                    1 kB         104 kB
+├ ƒ /activate                                                   1.69 kB         113 kB
+├ ƒ /agent-package-management                                   2.89 kB         151 kB
+├ ƒ /agents                                                       274 B         103 kB
+├ ƒ /agents/[agentId]                                             274 B         103 kB
+├ ƒ /agents/[agentId]/[version]                                   274 B         103 kB
+├ ƒ /agents/[agentId]/[version]/bindings                        2.76 kB         109 kB
+├ ƒ /agents/[agentId]/[version]/examples                        2.07 kB         119 kB
+├ ƒ /agents/[agentId]/[version]/overview                        1.42 kB         153 kB
+├ ƒ /agents/[agentId]/[version]/readme                            724 B         151 kB
+├ ƒ /agents/[agentId]/[version]/security                        2.37 kB         105 kB
+├ ƒ /api/analytics                                                274 B         103 kB
+├ ƒ /api/feedback                                                 274 B         103 kB
+├ ƒ /api/healthz                                                  274 B         103 kB
+├ ƒ /api/img                                                      274 B         103 kB
+├ ƒ /api/me/billing/checkout                                      274 B         103 kB
+├ ƒ /api/me/billing/manage                                        274 B         103 kB
+├ ƒ /api/me/namespace                                             274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]                              274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]/members                      274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]/members/[member_user_sub]    274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]/pins                         274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]/signers                      274 B         103 kB
+├ ƒ /api/me/namespace/[namespace_id]/signers/[signer_id]          274 B         103 kB
+├ ƒ /api/me/pat                                                   274 B         103 kB
+├ ƒ /api/me/pat/[pat_id]                                          274 B         103 kB
+├ ƒ /api/me/pat/approve                                           274 B         103 kB
+├ ƒ /api/me/profile                                               274 B         103 kB
+├ ƒ /api/tools/[toolId]/star                                      274 B         103 kB
+├ ƒ /blog                                                       2.76 kB         109 kB
+├ ƒ /blog/[slug]                                                  790 B         104 kB
+├ ƒ /docs                                                         274 B         103 kB
+├ ƒ /docs/[version]/[[...slug]]                                 1.68 kB         105 kB
+├ ƒ /explore                                                    3.72 kB         110 kB
+├ ƒ /knowledge/[knowledgeId]/[version]                            274 B         103 kB
+├ ƒ /knowledge/[knowledgeId]/[version]/overview                   126 B         110 kB
+├ ƒ /knowledge/[knowledgeId]/[version]/readme                     724 B         151 kB
+├ ƒ /knowledge/[knowledgeId]/[version]/security                 2.37 kB         105 kB
+├ ƒ /loops                                                        274 B         103 kB
+├ ƒ /loops/[loopId]                                               274 B         103 kB
+├ ƒ /loops/[loopId]/[version]                                     274 B         103 kB
+├ ƒ /loops/[loopId]/[version]/overview                            125 B         110 kB
+├ ƒ /loops/[loopId]/[version]/phases                              196 B         148 kB
+├ ƒ /loops/[loopId]/[version]/readme                              724 B         151 kB
+├ ƒ /loops/[loopId]/[version]/security                          2.37 kB         105 kB
+├ ƒ /memory                                                       274 B         103 kB
+├ ƒ /memory/[memoryId]                                            274 B         103 kB
+├ ƒ /memory/[memoryId]/[version]                                  274 B         103 kB
+├ ƒ /memory/[memoryId]/[version]/contracts                        127 B         110 kB
+├ ƒ /memory/[memoryId]/[version]/lifecycle                        127 B         110 kB
+├ ƒ /memory/[memoryId]/[version]/overview                         125 B         110 kB
+├ ƒ /memory/[memoryId]/[version]/readme                           724 B         151 kB
+├ ƒ /memory/[memoryId]/[version]/security                       2.37 kB         105 kB
+├ ƒ /namespaces                                                   274 B         103 kB
+├ ƒ /namespaces/[namespaceId]                                   3.42 kB         156 kB
+├ ƒ /oauth-callback                                               274 B         103 kB
+├ ƒ /packages/[packageId]/[version]/agent.json                    274 B         103 kB
+├ ƒ /packages/[packageId]/[version]/card.png                    2.76 kB         109 kB
+├ ƒ /pricing                                                    3.56 kB         110 kB
+├ ƒ /privacy                                                      790 B         104 kB
+├ ƒ /profile                                                    11.9 kB         158 kB
+├ ƒ /profiles                                                     274 B         103 kB
+├ ƒ /profiles/[profileId]                                         274 B         103 kB
+├ ƒ /profiles/[profileId]/[version]                               274 B         103 kB
+├ ƒ /profiles/[profileId]/[version]/overview                      127 B         110 kB
+├ ƒ /profiles/[profileId]/[version]/readme                        724 B         151 kB
+├ ƒ /profiles/[profileId]/[version]/security                    2.37 kB         105 kB
+├ ○ /robots.txt                                                   274 B         103 kB
+├ ƒ /signIn                                                     4.11 kB         151 kB
+├ ƒ /sitemap.xml                                                  274 B         103 kB
+├ ƒ /sitemap/[id]                                                 274 B         103 kB
+├ ƒ /skills                                                       274 B         103 kB
+├ ƒ /skills/[skillId]                                             274 B         103 kB
+├ ƒ /skills/[skillId]/[version]/manual                            724 B         151 kB
+├ ƒ /skills/[skillId]/[version]/overview                          127 B         110 kB
+├ ƒ /skills/[skillId]/[version]/readme                            724 B         151 kB
+├ ƒ /skills/[skillId]/[version]/security                        2.37 kB         105 kB
+├ ● /standards/[standardId]/[version]                           2.76 kB         109 kB
+├   └ /standards/agentpm/1.0.0
+├ ƒ /status                                                     2.76 kB         109 kB
+├ ƒ /templates/[templateId]/[version]/overview                  4.12 kB         111 kB
+├ ƒ /templates/[templateId]/[version]/readme                      724 B         151 kB
+├ ƒ /templates/[templateId]/[version]/security                  2.37 kB         105 kB
+├ ƒ /terms                                                        790 B         104 kB
+├ ƒ /tools                                                        274 B         103 kB
+├ ƒ /tools/[toolId]                                               274 B         103 kB
+├ ƒ /tools/[toolId]/[version]                                     274 B         103 kB
+├ ƒ /tools/[toolId]/[version]/overview                          3.93 kB         110 kB
+├ ƒ /tools/[toolId]/[version]/readme                              724 B         151 kB
+└ ƒ /tools/[toolId]/[version]/security                          2.37 kB         105 kB
++ First Load JS shared by all                                    103 kB
+  ├ chunks/3946-5d30992eb49bde91.js                             46.8 kB
+  ├ chunks/822ecf80-830f253616b648e9.js                         54.2 kB
+  └ other shared chunks (total)                                 2.01 kB
+
+
+ƒ Middleware                                                      85 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

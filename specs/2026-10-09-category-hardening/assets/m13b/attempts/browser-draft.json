@@ -1,0 +1,265 @@
+{
+  "status": "failed",
+  "scope": "Actual local web/API, anonymous read-only. Not native Pixel/iOS swipe acceptance.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "name": "responsive shared catalog, identity and full-width activity",
+      "status": "pass",
+      "evidence": [
+        {
+          "width": 320,
+          "overflow": false,
+          "root": {
+            "x": 16,
+            "y": 156,
+            "width": 288,
+            "height": 6035.5
+          },
+          "activity": {
+            "x": 16,
+            "y": 5926.5,
+            "width": 288,
+            "height": 265
+          },
+          "input": {
+            "x": 33,
+            "y": 1390.25,
+            "width": 254,
+            "height": 38
+          },
+          "sort": {
+            "x": 33,
+            "y": 1436.25,
+            "width": 254,
+            "height": 35
+          }
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "root": {
+            "x": 16,
+            "y": 156,
+            "width": 358,
+            "height": 5313.25
+          },
+          "activity": {
+            "x": 16,
+            "y": 5204.25,
+            "width": 358,
+            "height": 265
+          },
+          "input": {
+            "x": 33,
+            "y": 1327.5,
+            "width": 324,
+            "height": 38
+          },
+          "sort": {
+            "x": 33,
+            "y": 1373.5,
+            "width": 324,
+            "height": 35
+          }
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "root": {
+            "x": 16,
+            "y": 180,
+            "width": 736,
+            "height": 3563.75
+          },
+          "activity": {
+            "x": 16,
+            "y": 3538.75,
+            "width": 736,
+            "height": 205
+          },
+          "input": {
+            "x": 33,
+            "y": 1027.5,
+            "width": 524,
+            "height": 38
+          },
+          "sort": {
+            "x": 565,
+            "y": 1029,
+            "width": 170,
+            "height": 35
+          }
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "root": {
+            "x": 96,
+            "y": 131,
+            "width": 1248,
+            "height": 3055.25
+          },
+          "activity": {
+            "x": 96,
+            "y": 3041.25,
+            "width": 1248,
+            "height": 145
+          },
+          "input": {
+            "x": 431,
+            "y": 797.5,
+            "width": 718,
+            "height": 38
+          },
+          "sort": {
+            "x": 1157,
+            "y": 799,
+            "width": 170,
+            "height": 35
+          }
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "name": "group buttons and shared hierarchical multi-select stay scoped",
+      "status": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "facets/chips retain applicability and explicit sort",
+      "status": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "query default, immediate sort and scoped empty recovery",
+      "status": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 1",
+      "status": "pass",
+      "evidence": {
+        "before": {
+          "y": 2466,
+          "identity": 57,
+          "results": -770
+        },
+        "after": {
+          "y": 2466,
+          "identity": 57,
+          "results": -770
+        },
+        "frames": [
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": false,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "name": "repeated exact release Back 2",
+      "status": "pass",
+      "evidence": {
+        "before": {
+          "y": 2466,
+          "identity": 57,
+          "results": -770
+        },
+        "after": {
+          "y": 2466,
+          "identity": 57,
+          "results": -770
+        },
+        "frames": [
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          },
+          {
+            "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+            "y": 2466,
+            "ready": true,
+            "results": -770
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "name": "activity exact version links and keyboard reachability",
+      "status": "pass",
+      "evidence": {
+        "activity_links": 42,
+        "reached": 54
+      }
+    }
+  ],
+  "failures": [
+    {
+      "engine": "chromium",
+      "name": "mobile dock includes global search row and namespace name returns to top",
+      "error": "Error: Dock overlaps mobile global header"
+    },
+    {
+      "engine": "chromium",
+      "name": "pagination begins below both sticky surfaces; Back restores reading position",
+      "error": "Error: Pagination target obscured or far below header"
+    }
+  ]
+}

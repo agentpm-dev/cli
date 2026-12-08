@@ -1,0 +1,49 @@
+{
+  "status": "milestone_complete",
+  "milestone": "Stage 2 M13B",
+  "web": {
+    "tests": 998,
+    "files": 128,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 5,
+    "build_exit": 0,
+    "formatter_exit": 0
+  },
+  "api": {
+    "tests": 1084,
+    "skipped_other_opt_in": 198,
+    "subtests": 485,
+    "psycopg2_focused_tests": 80,
+    "psycopg2_focused_subtests": 92,
+    "formatters_flake8_mypy_bandit": "pass",
+    "pylint": "one existing get_pins too-many-locals warning; unchanged method"
+  },
+  "browser": {
+    "namespace_cases": 54,
+    "shared_explore_cases": 21,
+    "failures": 0,
+    "engines": ["Chromium", "Firefox", "WebKit"],
+    "widths": [320, 390, 768, 1440],
+    "repeated_detail_back_journeys": 30,
+    "destination_ready_frame_cases": 33,
+    "max_ready_frame_delta_px": 0,
+    "synthetic_pin_layout": "actual shared markup/CSS with varied description/footer DOM clones; not an authenticated pin mutation"
+  },
+  "local_counter_index_observation": {
+    "namespace_num_packages": 68,
+    "scoped_search_total": 70,
+    "disposition": "Existing separate Stage 1 data sources preserved; no counter repair or forced index refresh performed"
+  },
+  "claude_review": true,
+  "hosted_ci": true,
+  "owner_final_visual_signoff": true,
+  "real_owner_admin_browser_smoke": true,
+  "native_device_acceptance": "Release Band 4, existing M12C deferral",
+  "migration": "none",
+  "scope": "Local anonymous read-only browser/API checks plus isolated SQL fixtures; no production Registry requests, publication, live pin changes or paid model",
+  "review_evidence": "User confirmed independent Claude review passed with no findings and owner visual inspection approved on 2026-12-01.",
+  "pin_smoke_evidence": "Zack confirmed signed-in pinning, moving and removing looks good on 2026-12-01. Role unspecified; automated permission tests separately cover Owner/Admin. No separate pixel-level pin-refresh trace is claimed.",
+  "dependency_security_followup": "dependency-security-followup.json",
+  "hosted_ci_evidence": "User confirmed all CI passed after the cross-spawn lockfile update on 2026-12-01."
+}

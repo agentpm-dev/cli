@@ -1,0 +1,13 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.goto: Timeout 15000ms exceeded.
+Call log:
+[2m  - navigating to "http://localhost:3316/", waiting until "domcontentloaded"[22m
+
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-accessibility-keyboard.mjs:58:16 {
+  name: 'TimeoutError'
+}
+
+Node.js v20.20.2

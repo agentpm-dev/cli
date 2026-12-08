@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "agent",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/agent/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "tool",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/tool/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "skill",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/skill/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "knowledge",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/knowledge/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "memory",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/memory/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "profile",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/profile/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "loop",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/loop/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  },
+  {
+    "kind": "template",
+    "init_exit": 0,
+    "lint_exit": 0,
+    "lint_stdout": "\u2713 /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m12a-scaffolds-w0vpftzc/template/agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "lint_stderr": ""
+  }
+]

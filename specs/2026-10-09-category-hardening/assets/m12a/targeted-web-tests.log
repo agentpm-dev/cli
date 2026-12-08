@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/page.test.tsx" "src/lib/landing-composition.test.ts"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/landing-composition.test.ts (2 tests) 10ms
+ ✓ src/app/page.test.tsx (8 tests) 309ms
+
+ Test Files  2 passed (2)
+      Tests  10 passed (10)
+   Start at  14:42:47
+   Duration  1.18s (transform 185ms, setup 82ms, collect 415ms, tests 319ms, environment 539ms, prepare 61ms)
+

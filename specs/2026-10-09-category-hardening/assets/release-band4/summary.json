@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-12-08T17:52:38.770887+00:00",
+  "status": "release_accepted_owner_monitoring_followup_ongoing",
+  "source_pins": ["preflight-source-pins.json", "wrap-fix-source-pins.json"],
+  "checks": {
+    "rendered": {
+      "cases": 98,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "rendered/report.json"
+    },
+    "expanded": {
+      "cases": 14,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "expanded/report.json"
+    },
+    "fixtures": {
+      "cases": 20,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixtures/report.json"
+    },
+    "text-resize": {
+      "cases": 7,
+      "scan_findings": 0,
+      "overflow": [
+        {
+          "name": "agent-overview",
+          "width": 390,
+          "scrollWidth": 428
+        }
+      ],
+      "report": "text-resize/report.json",
+      "disposition": "Original Agent overflow retained; superseded for that exact case by wrap-fix-resize-after. All other cases passed."
+    },
+    "text-resize-account-legal": {
+      "cases": 3,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-resize-account-legal/report.json"
+    },
+    "fixture-resize": {
+      "cases": 4,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixture-resize/report.json"
+    },
+    "text-spacing": {
+      "cases": 5,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-spacing/report.json"
+    },
+    "keyboard-chrome": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "158.0.8127.108"
+    },
+    "keyboard-webkit": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "26.0"
+    },
+    "keyboard-firefox": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "142.0.1"
+    },
+    "states": {
+      "cases": 15,
+      "minimum_boundary_contrast": 4.004731335158163
+    },
+    "wrap-fix-resize-after": {
+      "cases": 1,
+      "findings": 0,
+      "report": "wrap-fix-resize-after/report.json"
+    },
+    "wrap-fix-expanded-after": {
+      "cases": 3,
+      "findings": 0,
+      "report": "wrap-fix-expanded-after/report.json"
+    }
+  },
+  "effective_findings": 0,
+  "broad_scan_state_cases": 166,
+  "keyboard_history_journeys": 333,
+  "focused_after_cases": 4,
+  "verification": {
+    "web_tests": "1071 passed / 137 files; web-tests-after-wrap-fix.log",
+    "web_build": "passed; build-after-wrap-fix.log",
+    "web_typecheck": "passed; typecheck-after-wrap-fix.log",
+    "web_lint": "passed; five existing warnings; web-lint-after-wrap-fix.log",
+    "api_tests": "21 passed, 54 subtests passed; api-curation-card-tests.log"
+  },
+  "existing_acceptance": "Owner VoiceOver/visual and Claude re-review retained for M14C source; no new reviewer approval claimed for the one-line wrap fix.",
+  "ci": "User confirmed latest navigation/type correction review and CI passed.",
+  "featured": "Active tracked selection verified after deployment: exact feature/Card identity, hero destination and actual copied command agree.",
+  "capacity": "Reviewed unchanged measured M14B envelope; retain 30/second and 1800/minute; no production load test.",
+  "application_changes": [
+    "CompositionView inherited Tool link adds min-w-0 whitespace-normal; original failure and after reports retained."
+  ],
+  "limits": [
+    "Synthetic account/Clerk states do not establish live authentication",
+    "Computed text enlargement is not native browser zoom",
+    "GitHub/Camo preview/cache remains post-deployment",
+    "First-week deployed logs remain unobserved",
+    "Owner confirmed repeated Pixel/iPad gestures; exact browser versions and recordings not supplied."
+  ],
+  "runtime_scope": "Verified production build on isolated3316 with local API5000; intercepted account fixtures and blocked application mutations.",
+  "deployment_performed": false,
+  "production_writes": false,
+  "remaining": [],
+  "deployments": {
+    "registry": "deployed; user-confirmed",
+    "web": "deployed; user-confirmed",
+    "local_api_head": "bc2f4c197eaefee0d64f5b12db26c31e8ddbac2b",
+    "local_web_head": "aa4785e431aa83c7308188a9f8f36b21e22a75f2",
+    "exact_hosted_run_or_deployment_ids": "not fetched",
+    "operator": "Zack",
+    "navigation_followup": "Redeployed after passed review/CI; user-confirmed"
+  },
+  "real_device_testing": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
+  "production_smoke": {
+    "status": "pass",
+    "report": "production/report.json",
+    "page_width_observations": 13,
+    "image_variants": 3,
+    "api_reads": 3,
+    "feature": "@zack/devwork-copilot@0.1.10; actual copied install command and detail link agree",
+    "keyboard_tab_clearance": "Within 1px of sticky offset at 1440/390px",
+    "browser": "158.0.8127.108",
+    "scope": "anonymous Chrome; all non-GET/HEAD browser requests blocked",
+    "screenshots_inspected": ["landing-1440.png", "security-390.png"]
+  },
+  "owner_card_embed_acceptance": {
+    "status": "passed",
+    "formats": ["Markdown", "HTML", "BBCode"],
+    "selectors": ["latest", "specific version"],
+    "combinations": 6,
+    "basis": "User tested and confirmed they look good.",
+    "renderer_and_proxy_cache_details": "not supplied"
+  },
+  "owner_auth_form_acceptance": {
+    "status": "passed",
+    "basis": "Owner instructed it be marked off and confirmed Auth form looks good after deployment.",
+    "exact_provider_or_subflow_details": "not enumerated; no independent credential/provider execution claimed"
+  },
+  "navigation_followup": "navigation-followup-summary.json",
+  "navigation_link_clean_ci_fix": "link-types-summary.json",
+  "navigation_release_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
+  "owner_github_camo_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed the GitHub/Camo check is good; M15A.1 will verify again when scoped example README Cards are published.",
+    "exact_preview_cache_and_negative_probe_details": "not supplied; no independent result invented"
+  },
+  "post_release_monitoring": {
+    "status": "ongoing_owner_followup",
+    "owner": "Zack",
+    "basis": "User said he will keep an eye on it.",
+    "observation": "First-week image-path logs/metrics; no completed observation window or capacity inference claimed.",
+    "blocks_next_milestone": false
+  }
+}

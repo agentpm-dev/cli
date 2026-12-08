@@ -12,7 +12,7 @@
 
 - **Read `spec.md` first.** It is fully self-contained; do not assume access to its planning chat. Especially read the detailed APDS chapter blueprint and cases A–P before changing schema or validation. The blueprint guides the *authoring* of `semantics.md`; AgentPM implementation notes in that blueprint must not be copied into the normative standard.
 - **APDS is human-first.** The versioned `README.md` must be a short, navigable introduction and `semantics.md` must be precise without becoming dense or repetitive. Short rules, examples when useful, links to schema/fixtures, and a dedicated newcomer editorial review are **required** alongside technical conformance. Do not sacrifice accuracy for brevity or reproduce the entire Stage 2 implementation spec in the published standard.
-- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D21 decisions; escalate only product-semantic or high-impact compatibility conflicts.
+- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D23 decisions; escalate only product-semantic or high-impact compatibility conflicts.
 - Each `Milestone X[A/B/C]` should normally fit a focused PR or review unit. Split again if necessary rather than merging unrelated backend/UI migrations into a giant change. A **Release Band** is a coherent integration/deployment boundary; parallel development within a band is fine with explicit dependencies.
 - **Stage 1 owns** search correctness/facets/ranking/stars/trending, namespace pins/scoped search, shared detail shell, technical SEO, CLI scaffold/lint/output hardening, analytics, Python portability, lockfile v4, multi-artifact publishing, digest/signature/attestation and CI. Review actual landed/in-flight Stage 1 work before any overlapping change; do not implement a competing version.
 - **Ship M1A.1 first, and early.** The old-client tolerance release has no dependencies and no gate: it is one permissive schema field so every already-released CLI can accept and round-trip `standard` before anything emits it. Without it, publishing a package with `standard` makes `agentpm lint` hard-fail (exit 1) on every CLI in the wild, and `agentpm new` fail during scaffolding. Ship it during Stage 1, in parallel.
@@ -44,7 +44,7 @@ Each milestone then closes with its own **Exit gate**, which is the review bound
 | **1 — APDS definition and enforcement** | Old-client tolerance release; versioned contract; Rust/Python conformance; Agent-first authoring; Registry new-release gate | M1A–M4B |
 | **2 — Reproducible install and Runner support** | APDS-aware lock/install/frozen behavior; honest Harness + SDK preflight | M5A–M6B |
 | **3 — Inspectable packages and objective Health** | Health evidence; immutable spec links; **global layout/shell system**; visual composition/Loop pages; specialized detail pages | M7A–M10B |
-| **4 — Product/category website and discovery** | Data-driven featured content/cards; homepage; Explore; namespace; category/pricing/SEO copy | M11A–M14B |
+| **4 — Product/category website and discovery** | Data-driven featured content/cards; homepage; Explore; namespace; category/pricing/SEO copy | M11A–M14C (including M12C) |
 | **5 — CLI/first-use adoption** | Category-first help; republished example/Template versions; beginner example; try/build/template journeys; future Developer handoff | M15A–M16B |
 | **6 — Final docs and overall review** | Full docs/READMEs, command verification and independent approval **after Stage 1** | M17A–M17C |
 
@@ -927,7 +927,7 @@ This gives users exact APDS metadata through resolve/install/lock v4, reproducib
 > - **Detail-route geometry is kind-dependent, not a fixed asymmetric two-column grid** (superseded 2026-11-25). The earlier rule — identity left / get-started panel right, then Composition left / Execution right — is replaced on both halves. Header: a wide **unboxed** package header, identity and metadata left, a quiet **At a Glance** right, **full-width Get Started below**; the two tall side-by-side cards were rejected as uneven and box-heavy. At a Glance carries only facts real for the selected version — **never force exactly three**, invent zeros, or render blank placeholders; one or two meaningful facts is a valid result. Body: geometry follows content density per kind — Agent Composition stacks **above** Execution Architecture on desktop as well as mobile, while a Tool's Interface and Runtime sit side by side and deeply nested JSON Schemas may need full width. The shared primitives must permit both.
 > - Progressive adoption is expected — routes can migrate one at a time. What is not acceptable is a second header/footer/canvas implementation living alongside the first.
 > - **Dependencies:** M8B card primitives; Stage 1 M6 shared detail shell and Stage 1 M7 SEO/SSR structure (the shell must not break server-rendered metadata or canonical behavior).
-> - **Consumed by:** M8A, M9A, M9B, M10A, M10B, M12A, M12B, M13A, M13B, M14A, M14B. Those milestones adopt this shell; they do not fork it.
+> - **Consumed by:** M8A, M9A, M9B, M10A, M10B, M12A, M12B, M12C, M13A, M13B, M14A, M14B, M14C. Those milestones adopt this shell; they do not fork it.
 > - **Decisions:** **D21** (primary — the adoption review gates this milestone), D08, D09, D12, D17. **Acceptance:** S2-AC-11, S2-AC-13, S2-AC-13a, S2-AC-14, S2-AC-17.
 
 **Review corrections — 2026-11-26:** APDS anchors use responsive pre-hydration header-height defaults (117px below lg, 67px from lg) and measured heights afterward; native/hydrated hard-load and in-page rule-link placement are checked at 1440/1024/1023/768/390/320. Header search permits empty-category browsing again, removes the redundant cursor deletion and explicitly reports default-sort/type-filter telemetry for nonempty queries. Local suite: 448 tests; see [verification](m8b1-verification.md#review-corrections-2026-11-26). M9 combined offsets remain deferred.
@@ -1195,36 +1195,40 @@ This gives each published Agent Package an intelligible composition and executio
 ---
 
 ## Milestone 11A: Implement Data-driven Featured Package Selection
-> **Scope note:** Provide one configurable source for choosing and ordering real featured artifacts on homepage/Explore without changing presentation JSX. Outside this milestone: CMS, AI recommendation engine, invented metrics, or final featured example selection.
+> **Scope note:** Provide one owner-controlled configurable selection for the landing/hero Featured Agent Package, pinned to an exact package version, without changing presentation JSX. Outside this milestone: Explore featured placements/gallery, automatic selection/rotation, CMS, AI recommendation engine, invented metrics, or final featured example selection.
 > **Implementation notes:**
 > - Prefer lightweight config or Registry-backed editorial records. Namespace pins already exist under Stage 1, but they are publisher-local and may not be the right contract for global placement.
 > - **Dependencies:** Stage 1 M4/M5 popularity/pins; new shared cards M8B.
 > - **Decisions:** D10. **Acceptance:** S2-AC-15.
 
+**Owner clarification — 2026-11-29:** Selection must be predictable and chosen by Zack, independent of Trending score, newness, stars, installs or automatic ranking. Scope the initial placement to the landing/hero shown in the approved ChatGPT mock. Explore keeps its approved populated Trending/search row experience; do not add a featured section there just because older planning text mentioned it. An unavailable configured release must produce an honest empty/fallback presentation, never silently pick a different Agent. [Recorded direction](m11a-curation-direction.md). D10 now records the checked-in Registry configuration and its API-deploy edit workflow; independent review remains pending.
+
 **Implementation checklist**
 
-- [ ] Inspect Stage 1 namespace pins and existing featured/trending data sources.
-- [ ] Compare static checked-in config and small Registry-backed curation; record D10.
-- [ ] Define placements (hero, Explore featured, other optional areas) and explicit ordering.
-- [ ] Represent package kind/identity and version policy without hardcoding IDs in components.
-- [ ] Add server authorization/visibility filtering for private/unpublished/yanked/deleted items.
-- [ ] Avoid leaking even the title of an inaccessible curated artifact to anonymous users.
-- [ ] Handle missing selections, no eligible items and partial lists gracefully.
-- [ ] Keep Featured visually/semantically separate from Stage 1 measured Trending.
-- [ ] Resolve correct version and real metrics for selected public releases.
-- [ ] Seed data-driven test fixtures without deciding permanent highlighted packages.
-- [ ] Test stable ordering after suppressed/ineligible items.
-- [ ] Test internal publisher edit workflow or config procedure without frontend changes.
-- [ ] Document D10 selected source and how curator updates it safely.
+- [x] Inspect Stage 1 namespace pins and existing featured/trending data sources.
+- [x] Compare static checked-in config and small Registry-backed curation; record D10.
+- [x] Define the single landing/hero placement and owner-managed package/version selection; defer additional placements and ordered showcase lists.
+- [x] Represent Agent Package identity and an exact reviewed version without hardcoding IDs in components or following latest automatically.
+- [x] Add server authorization/visibility filtering for private/unpublished/yanked/deleted items.
+- [x] Avoid leaking even the title of an inaccessible curated artifact to anonymous users.
+- [x] Handle absent, malformed or unavailable selections gracefully without automatically choosing another package.
+- [x] Keep Featured visually/semantically separate from Stage 1 measured Trending.
+- [x] Resolve correct version and real metrics for selected public releases.
+- [x] Seed data-driven test fixtures without deciding permanent highlighted packages.
+- [x] Test stable selection when Trending, metrics, publication dates or newer releases change; suppress an ineligible selection without substituting another Agent.
+- [x] Test the owner/editor configuration procedure without presentation-code changes; namespace publisher pins must not control the global hero. **Evidence distinction:** configuration editing is directly tested; publisher-pin isolation is established by source architecture, not an end-to-end publisher-update/hero test. See [qualification](m11a-verification.md#publisher-pin-separation--evidence-qualification).
+- [x] Document D10 selected source and how curator updates it safely.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
-- Select lightweight feature/curation source (**prefer** data configuration or Registry-backed curation reusing Stage 1), define fields for ordered placement(s), kind, artifact identity, selected version/latest behavior and optional editorial label. Do not embed fixed IDs inside components or invent a CMS.
-- Implement server-validated eligibility and visibility/authorization; gracefully skip unavailable, private, unpublished, deleted, unindexed or malformed entries. A bad featured entry must not crash homepage/Explore or leak private metadata.
-- Support changing featured package selection and order **without editing presentation JSX**; test empty, partial, full and stale lists. Explicitly distinguish **Featured (curated)** from **Trending (Stage 1 measured)** and from namespace pins.
+- Select a lightweight owner-controlled curation source (**prefer** data configuration or Registry-backed curation reusing Stage 1), defining the landing/hero placement, Agent Package identity, exact selected version and optional editorial label. Additional placements, latest-following policy and ordered showcases are outside this initial scope. Do not embed fixed IDs inside components or invent a CMS.
+- Implement server-validated eligibility and visibility/authorization; gracefully skip unavailable, private, unpublished, deleted, unindexed or malformed entries. A bad featured entry must not crash the homepage or leak private metadata.
+- Support changing the owner-selected featured package/version **without editing presentation JSX**; test valid, empty, invalid and stale selections. Do not select by Trending, newness, metrics or rotation. Keep **Featured (curated)** separate from **Trending (Stage 1 measured)** and namespace pins; Explore retains the approved Trending/search design.
 - Produce data fixture(s) for later golden starter examples, but **do not require choosing actual featured packages now**.
 
 **Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
+
+**Builder evidence (2026-11-29):** [D10 source/edit decision](m11a-d10-curation.md) and [M11A verification](m11a-verification.md) map S2-AC-15 and T-WEB-02/03/I9 to the single owner-selected exact release, anonymous live eligibility, config-change workflow, synthetic SQL/DTO fixtures, landing wiring and negative privacy tests. Local checks pass. The checked-in production selection remains null intentionally. Full reusable Card/hero presentation remains M11B/M12. The user confirmed independent Claude review passed with no remaining findings on **2026-11-29**. The user confirmed all hosted CI passed on **2026-11-29**. Implementation, local verification, independent review and CI are complete. Owner acceptance is not separately recorded; production selection/activation remains an explicit Release Band 4 step.
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
@@ -1235,21 +1239,33 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Dependencies:** M8B shared primitives; M11A featured data; Stage 1 M7 OG infrastructure.
 > - **Decisions:** D09, D16. **Acceptance:** S2-AC-16.
 
+**Builder evidence — 2026-11-29:** [Verification](m11b-verification.md), [D09/D16 decision](m11b-d16-card-decision.md), [prototype](assets/m11b/prototype.png) and [actual browser report](assets/m11b/browser/report.json). Explicit owner checklist additions authorize the implemented dynamic v1. User confirmed independent Claude review passed with no new findings on 2026-11-29, after the limiter-isolation correction. All hosted CI passed (user-confirmed 2026-11-29). Final owner acceptance is not separately recorded; live GitHub/Camo verification and production follow-up belong to Release Band 4. M12 hero/Explore work is unchanged.
+
 **Implementation checklist**
 
-- [ ] Define compact listing versus featured/hero Agent Package card variant requirements.
-- [ ] Show real purpose, selected version, six Component categories where present and install action.
-- [ ] Avoid implying everything is universally runnable or explicitly APDS verified.
-- [ ] Reuse Stage 1 social/OG preview generation where practical.
-- [ ] Prototype Markdown image/link embedding with correct Registry destination.
-- [ ] Compare static snapshot vs dynamically rendered card, cache/invalidations and abuse limits.
-- [ ] Compare pinned package version versus latest-version image behavior.
-- [ ] Decide which trust/Health signals can safely appear on public embeddable images.
-- [ ] Check private namespace access and accidental exposure through image caching or card URLs.
-- [ ] Check GitHub README image rendering and reasonable image dimensions.
-- [ ] Record D16 analysis, prototype screenshot, decision to implement or defer, and rough scope.
-- [ ] Keep any deferred actual embedding implementation tracked as later work.
-- [ ] Coordinate output with future AgentPM Developer sharing handoff.
+- [x] Define compact listing versus featured/hero Agent Package card variant requirements.
+- [x] Show real purpose, selected version, six Component categories where present and install action.
+- [x] Avoid implying everything is universally runnable or explicitly APDS verified.
+- [x] Reuse Stage 1 social/OG preview generation where practical.
+- [x] Prototype Markdown image/link embedding with correct Registry destination.
+- [x] Compare static snapshot vs dynamically rendered card, cache/invalidations and abuse limits.
+- [x] Compare pinned package version versus latest-version image behavior.
+- [x] Decide which trust/Health signals can safely appear on public embeddable images.
+- [x] Check private namespace access and accidental exposure through image caching or card URLs.
+- [x] Record D16 analysis, prototype screenshot, decision to implement or defer, and rough scope.
+- [x] **Frame the Card as a shareable artifact, not a README feature.** Owner intent, 2026-11-29: the model is an Xbox Live gamer card — paste one thing once, it pulls the current Agent Package and renders it, and it works wherever people share links. GitHub READMEs are the most likely home but not the only one; forums, blogs and message boards matter too. Two consequences. **Dynamic, not static**: a snapshot committed to a repo defeats the purpose, so the static-snapshot arm of item 15 is a cost comparison only, not a candidate outcome. **Latest by default**: a shared card should show the package as it is now, which inverts the usual pinning instinct — offer an optional pinned form for someone documenting a specific release, but do not make pinning the default.
+- [x] **Ship one image URL, not one per surface.** The surfaces differ in *wrapper syntax*, not in what they fetch: GitHub takes `[![alt](card)](detail)`, BBCode boards take `[url=detail][img]card[/img][/url]`, HTML takes `<a href="detail"><img src="card">`. All three point at the same image and the same destination, so a single endpoint serves every inline surface. **Use PNG.** Do not content-negotiate SVG for GitHub: many forums and BBCode boards will not render SVG, and `Vary: Accept` adds a cache dimension that interacts badly with GitHub's proxy, for a benefit only one surface sees. SVG remains a legitimate internal rendering step; the response should be raster.
+- [x] **No interactive affordance may be drawn into the embeddable image.** Owner-confirmed 2026-11-29 from the card prototype, which showed a copy button beside the install command. In a PNG that icon is drawn pixels, and the card ships as `[![alt](card)](detail)` — a single link wrapping the whole image. So clicking the copy icon does not fail quietly, it **navigates to a web page**, which is worse than omitting it. There is no workaround: camo serves SVG as an image so scripts never execute, GitHub's HTML allowlist excludes `<map>`/`<area>`, clipboard access requires JS regardless, and Markdown permits exactly one wrapping link. Keep the install command **text** — it is the most useful thing on the card, carries the pinned version, and is what a reader recognises at a glance — but render no button, checkbox, tab or hover affordance around it. The honest path to the clipboard is already there: read the command, click the card, use the real copy control on the detail page.
+- [x] **Treat this as one renderer with two contexts, not two cards.** The same component powers an interactive web card on our own surfaces and a flat embeddable image. The copy control is **correct** in the interactive context and **must be absent** in the image; drive that from a single flag rather than forking the component, so the two cannot drift apart visually.
+- [x] **Qualify identity-level metrics on the card, which is seen without surrounding context.** Install counts and stars are package-wide, not scoped to the displayed release, and a bare "26 installs" beside a pinned version reads as that release's total. Wording such as "26 installs total" closes it. The same applies to any other identity-level figure the card gains later.
+- [x] **Put the copy controls on the detail page.** One "Share this Agent Package" control offering Markdown, HTML and BBCode snippets, each a copy button, all wrapping the same image URL and the same selected detail destination. This is the whole distribution surface — no separate generator page, no per-surface documentation. Keep the snippet alt text honest: name the package and that it is an Agent Package Card, and assert nothing about verification, conformance, safety or runnability, since alt text is what renders when an image fails and carries the same trust weight as the image itself.
+- [x] **State the real limits of "dynamic" in the D16 record.** GitHub rewrites README images through its camo proxy, which fetches server-side with no cookies or auth and caches on a schedule we do not control, so on GitHub the card is *eventually* current rather than live. Design the content accordingly: name, kind, composition and current version age well; anything time-sensitive does not. The same proxy behavior means a card can never be access-controlled, so **no private-namespace package may be renderable through a card URL**, and a request for one must not reveal whether it exists. Also bound the identifier space to real published packages, and add caching plus rate limits, since this is a public render-on-demand endpoint anyone can hammer.
+- [x] **Estimate honestly: there is no image generation to reuse.** Item 13's "reuse Stage 1 social/OG preview generation where practical" has nothing to extend — `lib/seo.ts` serves one static `/og.png` (74 KB) as the OG image for **every** route, and no `next/og` / `ImageResponse` / `@vercel/og` dependency exists. "Implement" means building dynamic image generation from scratch. Say so plainly in the D16 record; a reader assuming an OG pipeline exists will badly under-scope this.
+- [x] **Fix package link unfurls, and treat it as separable from the Card.** Reddit, Slack, Discord and Twitter mostly do not render arbitrary inline images in posts; they fetch the pasted link and build a preview from its OG tags. Today every AgentPM route advertises the same generic `/og.png`, so pasting any package link anywhere produces a preview with no package name, version or composition. Per-package OG/Twitter images and titles on the detail routes fix that for every link already shared, are far cheaper than the inline Card endpoint, and are **not** gated on D16 deciding implement. Ship this regardless; if the Card endpoint is built, the two can share a renderer.
+- [x] Keep any deferred actual embedding implementation tracked as later work.
+- [x] Coordinate output with future AgentPM Developer sharing handoff.
+
+**Post-deployment follow-up:** live GitHub/Camo README rendering is owned by [Release Band 4](#release-band-4-category-first-website-curated-discovery-and-sharing-foundation). Local PNG, wrapper/copy and privacy/cache checks remain the M11B verification scope.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1267,22 +1283,24 @@ This gives each published Agent Package an intelligible composition and executio
 > - **Dependencies:** M11A/B curation/card, M6 supported run path, Stage 1 M7 SEO primitives. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
 > - **Decisions:** D08. **Acceptance:** S2-AC-13.
 
+**Builder evidence — 2026-11-29:** [D08 adoption/section map](m12a-d08-homepage-decision.md), [verification](m12a-verification.md), [before/after and motion/clipboard checks](assets/m12a/after/report.json). The shared full-fidelity Card uses the same exact curated release as the thesis. Global cross-kind discovery retains Stage 1 ordering and has a documented six-active-package floor with a genuine global recency fallback; no numeric composite-score claim is made. Owner-directed layout/copy/excerpt refinements are included. Zack confirmed visual acceptance and independent Claude review passed with no findings on 2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29. **M12A is complete.** Populated Explore journeys are explicitly transferred to M13A; M12B acceptance remains separate.
+
 **Implementation checklist**
 
-- [ ] **Build the thesis composition animation as an approved design element.** The featured Agent's Component families converge toward its Agent Package identity: staggered node reveal, joins tracing inward, Agent identity resolving last. Three properties make it acceptable and must survive implementation — it fires **once** on entering the viewport and is static thereafter (no perpetual motion); it is gated behind `prefers-reduced-motion: no-preference`, with reduced-motion visitors receiving the same illustration **fully composed** rather than degraded or empty; and it reinforces **composition**, not a runtime dependency graph. Hovers stay restrained. This was explicitly preferred over an animation-heavy marketing style — do not add a second lengthy animated section.
-- [ ] **Make home Trending a genuine cross-kind ranking over a comparable score.** No curated "balanced" mix of kinds, no fabricated ecosystem scale, no single-input metric presented as composite, no false popularity window. It is an acceptable outcome that all nine results are Tools or that a kind is absent; use the planned low-activity fallback when the ranking is not yet meaningful. **Verify before describing the score as composite:** `trending_score` currently equals `installs_last_7d` exactly for every sampled package, including the two with stars, so it is not composite today.
-- [ ] Inventory current `website/src/app/page.tsx`, Hero, Trending, Templates and codebox sections.
-- [ ] Identify which existing sections should move to Explore or be compacted.
-- [ ] Write hero copy centered on reusable complete Agent systems and AgentPM as Manager.
-- [ ] Explicitly distinguish Agent Package, Components, APDS and built-in Harness Runner.
-- [ ] Render a real curated Agent Package hero card with exact version and composition. This is the **shareable Agent Package Card at full fidelity** (M8B/M11B primitive, same data model as Explore/detail/OG and the D16 README-embed investigation) — not a bespoke hero graphic. Its content density follows from what the Card must convey when it appears **unaccompanied** somewhere off-site; settle that in the Card design rather than trimming it here for hero balance.
-- [ ] Link through to current detail route and use real install/Harness command where applicable.
-- [ ] Show sensible fallback if no eligible featured Agent Package exists.
-- [ ] Preserve install-CLI affordance and honest SDK/framework portability statement.
-- [ ] Present Templates as a separate scaffold route rather than the category primitive.
-- [ ] Ensure main CTA leads to populated Agent Package discovery and next actions.
-- [ ] Avoid hero stat panels emphasizing zero recent installs or fabricated metrics.
-- [ ] Capture before/after desktop views and category comprehension check.
+- [x] **Build the thesis composition animation as an approved design element.** The featured Agent's Component families converge toward its Agent Package identity: staggered node reveal, joins tracing inward, Agent identity resolving last. Three properties make it acceptable and must survive implementation — it fires **once** on entering the viewport and is static thereafter (no perpetual motion); it is gated behind `prefers-reduced-motion: no-preference`, with reduced-motion visitors receiving the same illustration **fully composed** rather than degraded or empty; and it reinforces **composition**, not a runtime dependency graph. Hovers stay restrained. This was explicitly preferred over an animation-heavy marketing style — do not add a second lengthy animated section.
+- [x] **Make home Trending a genuine cross-kind ranking over a comparable score.** No curated "balanced" mix of kinds, no fabricated ecosystem scale, no single-input metric presented as composite, no false popularity window. It is an acceptable outcome that all nine results are Tools or that a kind is absent; use the planned low-activity fallback when the ranking is not yet meaningful. **Verify before describing the score as composite:** `trending_score` currently equals `installs_last_7d` exactly for every sampled package, including the two with stars, so it is not composite today.
+- [x] Inventory current `website/src/app/page.tsx`, Hero, Trending, Templates and codebox sections.
+- [x] Identify which existing sections should move to Explore or be compacted.
+- [x] Write hero copy centered on reusable complete Agent systems and AgentPM as Manager.
+- [x] Explicitly distinguish Agent Package, Components, APDS and built-in Harness Runner.
+- [x] Render a real curated Agent Package hero card with exact version and composition. This is the **shareable Agent Package Card at full fidelity** (M8B/M11B primitive, same data model as Explore/detail/OG and the D16 README-embed investigation) — not a bespoke hero graphic. Its content density follows from what the Card must convey when it appears **unaccompanied** somewhere off-site; settle that in the Card design rather than trimming it here for hero balance.
+- [x] Link through to current detail route and use real install/Harness command where applicable.
+- [x] Show sensible fallback if no eligible featured Agent Package exists.
+- [x] Preserve install-CLI affordance and honest SDK/framework portability statement.
+- [x] Present Templates as a separate scaffold route rather than the category primitive.
+- [x] Supply exact featured-detail/setup actions and correct category/filter URLs; hand off populated no-query Explore integration to M13A. **Owner-directed transfer, 2026-11-29:** M13A owns the landing-to-Agent Packages/Components/Templates group journeys and their scoped Trending defaults. This records the handoff, not completion of no-query browsing.
+- [x] Avoid hero stat panels emphasizing zero recent installs or fabricated metrics.
+- [x] Capture before/after desktop views and category comprehension check.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1300,26 +1318,31 @@ This gives each published Agent Package an intelligible composition and executio
 > **Implementation notes:**
 > - Broader discovery belongs to Explore. Homepage should be deliberate and comparatively concise, with Components as secondary reusable parts and Templates clearly distinct.
 > - **The detail page, not the homepage, is the strongest positioning surface — size this milestone accordingly.** The marketing doc's §5 messaging requirement is to "quickly clarify that the managed artifact is the complete agent system — not merely its code," contrasting "npm packages libraries" with "AgentPM packages the agent itself: its capabilities, behavior, dependencies, knowledge, memory, execution structure." The package detail page's side-by-side Composition and Execution architecture — including the transitive dependency hanging off a Skill — *is* that clarification rendered as structure instead of prose, which no competing surface shows. So the homepage's job is narrower than the mockup assumes: establish the category with its familiar package-manager anchor, make the "not just code" correction immediately, and route to a real detail page quickly. Carrying the whole argument across four equal-weight homepage sections is what produces the density problem M8B.1's D21 density decision addresses.
+> - **M12A foundation now available:** consume its hero/full Card, once-only composition reveal, minimal four-role/starter explanations and anonymous cross-kind feed rather than building parallel versions. M12B retains final accessibility/signed-in acceptance and review. **Owner decisions, 2026-11-29:** keep the current compact Components link instead of adding individual kind navigation; retain the existing global Trending query/ranking and truthful recency fallback. Populated landing-to-Explore group journeys transfer to M13A.
 > - **Dependencies:** M12A hero; M11A featured; M15B starter later—use safe interim fallback. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
 > - **Decisions:** D08. **Acceptance:** S2-AC-13, S2-AC-19.
 
+**Builder status — 2026-11-29:** [M12B verification](m12b-verification.md) records the scoped contrast/focus fixes, complete native Tab coverage, simulated account-state integration and Zack’s real signed-in confirmation. All 870 web tests, typecheck, lint and an isolated production build pass; the 20-state local browser matrix has no contrast/focus/coverage findings. Zack confirmed independent M12B Claude review passed with no findings on 2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29. **M12B is complete.** M13A owns the transferred populated group-discovery journeys.
+
 **Implementation checklist**
 
-- [ ] Build compact visual explanation of Agent Package and how Components compose into it.
-- [ ] Explain Manager/Registry/APDS/Harness roles without implying all Runners support APDS now.
-- [ ] **Do not reproduce the mockup's "Harness / Compatible Runners" third-party framework logo row** (LangChain, CrewAI, "and more…"). It fails on two counts, not one. First, it asserts interop that does not exist — the overclaim the Runner-support item above already forbids. Second, and more importantly, it **inverts the positioning**: per `assets/AgentPM_Marketing - Google Docs.pdf` §1 the alternatives AgentPM competes against *are* framework-centric and host-centric development, and §3's differentiated value is framework-independence ("Keep the Agent definition separate from any single framework, host, model provider, or runtime"). A framework logo wall reads as "accessory to the framework you already chose," which is the wrong comparison set — §5 explicitly rejects `agent framework` and `MCP platform` as categories for that reason. If a compatibility story is needed here, state the portability property in AgentPM's own terms and name only integrations that genuinely exist today.
-- [ ] Add small featured Agent Package row with accurate data-driven cards.
-- [ ] **This row ships as "Trending", scored from a composite signal, and must not be labelled with any single metric or window.** Decision: `Trending` over `Recently published`, with no per-card figure and no stated method line. Rationale and consequences for implementation. (a) Trending is **composite** — installs plus stars plus whatever else the score admits — so naming one input ("most installed in the last 7 days") would misdescribe the algorithm, and rendering one number per card would present one input as if it were the rank. Both were tried in the mock and removed. Omitting the basis is therefore correct here, not a disclosure gap. (b) Confirm the Registry actually computes a composite ranking before using the label. If the underlying query is really `ORDER BY published_at DESC`, the honest label is recency no matter what the heading says — the same class of defect as a conformance label asserting evidence that was never collected. (c) Document the score's inputs in docs, not on the landing page, so the ranking stays auditable without the marketing surface committing to a formula that will change. (d) The thin-data case is **not** covered by the existing absent-featured-data test on the item below: with real volume currently in the low tens, a `Trending` heading over a short list advertises sparse adoption rather than concealing it. Define a floor (minimum distinct installers, or minimum qualifying packages) under which the surface falls back to `Recently published` or is suppressed, and test that fallback with present-but-thin data, not just with empty data.
-- [ ] Add compact navigation for all six Component kinds with one-line meaning.
-- [ ] Add distinct Template pathway with real browsing link.
-- [ ] Add three onboarding paths (Try, Build, Template) and current real commands/routes.
-- [ ] Reuse kind icons and current brand palette/elevation tokens.
-- [ ] Check meaningful responsive layout and code-box overflow on small screens.
-- [ ] Test keyboard focus, readable diagram alt/text fallback and contrast.
-- [ ] Test anonymous, authenticated and absent-featured-data rendering.
-- [ ] Test link destinations and query state without introducing dead routes.
-- [ ] Verify homepage copy against actual standard version and available Runner support.
-- [ ] Capture desktop/tablet/mobile screenshots; Claude review layout and category meaning.
+**Carry-forward audit — 2026-11-29:** At Zack's request, the checked items below credit work already delivered and locally verified in M12A; they do not declare M12B started or complete. See [M12A verification](m12a-verification.md) for the source/tests/browser evidence. Zack approved the current homepage visually; M12B's combined or broader acceptance items remain open where only part has been demonstrated.
+
+- [x] Build compact visual explanation of Agent Package and how Components compose into it. **Delivered in M12A:** selected-release thesis, one node per present Component family, readable static fallback and once-only/reduced-motion reveal.
+- [x] Explain Manager/Registry/APDS/Harness roles without implying all Runners support APDS now. **Delivered in M12A:** four-role section links real implementations and distinguishes the standard from current Runner support.
+- [x] **Do not reproduce the mockup's "Harness / Compatible Runners" third-party framework logo row** (LangChain, CrewAI, "and more…"). It fails on two counts, not one. First, it asserts interop that does not exist — the overclaim the Runner-support item above already forbids. Second, and more importantly, it **inverts the positioning**: per `assets/AgentPM_Marketing - Google Docs.pdf` §1 the alternatives AgentPM competes against *are* framework-centric and host-centric development, and §3's differentiated value is framework-independence ("Keep the Agent definition separate from any single framework, host, model provider, or runtime"). A framework logo wall reads as "accessory to the framework you already chose," which is the wrong comparison set — §5 explicitly rejects `agent framework` and `MCP platform` as categories for that reason. If a compatibility story is needed here, state the portability property in AgentPM's own terms and name only integrations that genuinely exist today. **Verified in M12A:** no framework logo row or fictional integration claims.
+- [x] Add accurate data-driven discovery cards. **Reconciled with the owner-approved M12A layout:** the editorial featured Agent Package stays in the hero; the compact row/grid below is cross-kind Trending with a genuine recent-release fallback, not another curated Agent-only placement. Card identity, version and destinations use the actual anonymous Registry projection.
+- [x] Keep the existing global **Trending** ranking and honest low-activity fallback, with no per-card metric/window or composite-score claim. **Owner-approved reconciliation, 2026-11-29:** numeric score is recent installs; ties use stars, all-time installs, publication recency and stable UUID. One homepage discovery API request uses one cross-kind SQL query, not per-kind fetches/quotas. Six eligible packages with positive recent installs activate Trending (up to nine active results); otherwise use global publication recency and label **Recently published**. Existing SQL tests and docs hold the ordering, six-package boundary, thin-data fallback and visibility. No new weighted composite is required.
+- [x] Retain the existing compact reusable-parts link naming all six Component kinds. **Owner removed the individual-kind-navigation/one-line-meaning requirement on 2026-11-29:** do not add another homepage inventory. Richer group discovery belongs to M13A.
+- [x] Add distinct Template pathway with real browsing link. **Delivered in M12A:** real selected Template detail/command when available, otherwise `/explore?type=templates`; populated no-query Explore acceptance remains with the link-integration item below.
+- [x] Add three onboarding paths (Try, Build, Template) and current real commands/routes. **Delivered in M12A:** exact-version install/local Harness preflight plus setup link, `agentpm init`, and real `agentpm new` with an explicit destination or Template browse fallback. CLI help and copy bytes were verified; public metadata never promises local readiness.
+- [x] Reuse kind icons and current brand palette/elevation tokens. **Delivered in M12A:** existing shared shell, Panel, CodeBox, package identities and kind tokens; no second design system.
+- [x] Check meaningful responsive layout and code-box overflow on small screens. **Verified in M12A:** 320/390/768/1440px browser captures, normal/reduced motion and no-script coverage, no document overflow, actual clipboard checks and stable hero height across OS tabs. Zack approved the resulting layout visually.
+- [x] Test keyboard focus, readable diagram alt/text fallback and contrast. **Verified in M12B:** scoped text contrast and unclipped focus indicators at 320/390/768/1440px, every visible control reached on the hydrated anonymous app, plus static account/fallback fixture styling; the fixture checks explicitly scroll focused elements into view and do not claim hydrated session behavior. M12A supplies diagram/reduced-motion/no-script evidence. Zack also confirmed real Tab reachability. See [verification and limitations](m12b-verification.md).
+- [x] Test anonymous, authenticated and absent-featured-data rendering. **Verified in M12B:** four real-component integration cases with a stubbed server-session boundary cover anonymous, signed-in, missing profile details and missing featured selection. Chrome checks the actual anonymous page and corresponding static fixtures. Zack confirmed the real signed-in profile link, search, featured Card and starter commands all work on 2026-11-29; this operator report is distinct from simulated-session tests.
+- [x] Verify the delivered destination/query-state wiring and transfer populated discovery acceptance to M13A. **Owner-directed transfer, 2026-11-29:** existing checks cover selected-release/setup/source links, CLI/docs routes and the actual Components-link-to-filter-rail selection. M13A must wire and test landing browse links against its Agent Packages, Components and Templates group blocks, defaulting to scoped Trending (or a truthful low-activity fallback). This does not claim populated no-query journeys already work.
+- [x] Verify homepage copy against actual standard version and available Runner support. **Verified in M12A:** APDS 1.0.0 reference, qualified portability, Tool `run` versus Agent Harness semantics and supported-standard preflight gating; no invented Developer Agent or named framework support.
+- [x] Capture desktop/tablet/mobile screenshots; Claude review layout and category meaning. M12A captures/visual approval remain; M12B adds representative before/after and focused-control captures plus a passing 20-state browser report under `assets/m12b`. Owner keyboard and real signed-in checks passed. Zack confirmed independent Claude review passed with no findings on 2026-11-29. Zack confirmed all hosted CI passed on 2026-11-29; M12B is complete.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1332,52 +1355,94 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
+## Milestone 12C: Make Global Navigation and Scroll Restoration Predictable
+> **Scope note:** Fix inconsistent arrival positions and application-caused post-arrival jumps across the website, especially mobile Back/Forward gestures. This is a global behavior milestone, not a package-page patch or visual redesign.
+> **Implementation notes:**
+> - **Owner addition, 2026-11-29:** see the [navigation/accessibility plan](website-navigation-accessibility-plan.md). Reproduce and measure the reported pre-existing problem before selecting a solution. No root cause is assumed from source inspection alone.
+> - **Dependencies:** M8B.1 shared shell and existing M9/M10 package anchors; execute after M12B and before M13A. Later route milestones adopt this contract and extend its regression matrix. Preserve Stage 1 search/filter/history/cursor behavior and public/private boundaries.
+> - **Decisions:** D22. **Acceptance:** S2-AC-23.
+
+**Status: M12C complete.** Implementation, local verification, independent restoration review and all hosted CI are complete. Remaining real-device/native acceptance is explicitly transferred to the existing Release Band 4 post-production gate; it is not claimed as performed or waived. S2-AC-23’s final native acceptance remains open until that release gate is verified.
+
+**Implementation checklist**
+
+- [x] Inventory scroll owners: Next/native history restoration, AppLink/router push/replace, hash and package-anchor effects, tab/version/query changes, focus scrolling, sticky measurements, browser scroll anchoring and delayed content/layout.
+- [ ] **Deferred native acceptance — Release Band 4:** Reproduce the global problem with recorded routes, device/browser, navigation intent, timing and repeat rate. **Owner clarification, 2026-11-29:** on a real Pixel, the same link → destination → swipe-back sequence between the same pages can restore correctly once and land far away on the next attempt. Treat this as intermittent; a single successful return is not evidence of a fix. Include mobile swipe-back; distinguish client navigation, full document history and persisted browser-cache returns.
+- [x] Record D22's navigation policy: new pages start at top; fragment links reveal their targets below sticky surfaces; Back/Forward restores each entry's reading position and relevant UI state, even when the historic URL contains a fragment.
+- [x] **Owner clarification, 2026-11-29: activating a package-detail tab aligns the start of that tab's content below the global header and applicable sticky identity/tab bars.** Apply to all eight kinds and their available tabs, including reactivating the current tab. A new tab click does not inherit another tab's offset or revive an old offset; Back/Forward between tabs still restores the saved reading position. Preserve explicit fragment/deep-link intent and keyboard focus semantics.
+- [x] Define and test separate policies for query/filter/pagination and version changes, reload and tab refocus. **Owner clarification during implementation:** Next/Previous should show the start of the new catalog results; browser Back should restore the old reading position. Do not reset all URL changes indiscriminately or create history entries just to move scroll.
+- [x] Prefer correcting competing effects and unstable layout within existing Next/native behavior. If custom restoration is necessary, document ownership, entry identity, bounds/cleanup and why it will not override native persisted restores or the user's subsequent scrolling.
+- [x] Prevent application-controlled wrong-position first paints followed by corrective scroll. Reserve delayed layout where needed and coordinate target availability/restoration without arbitrary timeouts, repeated retries, hidden/blank pages or disabling browser cache.
+- [x] Preserve anchor disclosure opening, selected-version identity, sticky offsets, accessibility focus, forms and nested code/row scroll containers; do not turn history restoration into forced focus or scrolling inside the wrong container.
+- [x] Implement navigation/scroll traces and regression journeys on representative landing/catalog/namespace/detail/docs/APDS/account routes. Include revisiting the same URL as distinct entries, long/short pages, cold/warm cache, slow data/fonts/images, missing targets and user scrolling during load.
+- [ ] **Deferred native acceptance — Release Band 4:** Establish a repeated baseline and post-fix reliability run for the original identical page-pair/start-position sequence: at least 30 automated round trips per available browser and at least 10 native gesture round trips on the real Pixel and iOS Safari device. Predeclare any additional counts/variants from the observed failure rate. Keep unchanged cycles separate from controlled cache/timing/history variants; repeat in fresh and reused sessions. Record attempts, failures, per-cycle expected/actual position and first-paint/settling traces; retain failing attempts rather than rerunning until one passes. Zero observed application-controlled restoration failures is required in the declared acceptance runs, without claiming universal proof. Unavailable native-device runs remain explicitly unverified.
+- [ ] **Deferred native acceptance — Release Band 4:** Verify Chromium, Firefox and WebKit plus real Pixel/Android and iOS Safari swipe-back/forward, recording the actual device/OS/browser versions, at narrow/tablet/desktop widths. Retain filmstrip/video and coordinate/layout traces from arrival through settling, not just final positions. Record unsupported/unexecuted device cases explicitly.
+- [x] Update feature-local navigation guidance where behavior changes; carry route-specific adoption/regression tasks into M13/M14 and the Release Band 4 smoke check.
+- [x] Have Claude independently review restoration ownership, race conditions, first-paint evidence and regressions. **User-reported 2026-11-29:** Claude confirmed ownership is correctly bounded, the two documented races have correct fixes, and first-paint behavior is supported by layout effects and traces.
+- [ ] **Deferred native acceptance — Release Band 4:** Have Zack verify the original mobile symptom on the real Pixel; independent review does not close this acceptance gate.
+
+**Owner-directed sequence — 2026-11-29:** Run M12C hosted CI first. Real-device verification is unavailable before production deployment and is explicitly deferred to the post-deployment Release Band 4 gate below. This does not block CI/code handoff or the deployment needed for validation; native acceptance and final sign-off remain open until actually performed.
+
+**Builder evidence:** [D22 ownership and reproduced races](m12c-d22-navigation.md), [verification and remaining acceptance](m12c-verification.md), and [native-device runbook](manual-tests/m12c-navigation.md). Local result: 920 web tests (including the direct-guard review follow-up), 120 repeated round trips and 107 matrix cases pass; one WebKit reload limitation is independently reproduced in script-free HTML and remains a native Safari disposition. Claude’s restoration ownership/race/first-paint review is complete (user-reported 2026-11-29). All hosted CI passed (user-confirmed after the API Card repair). The post-production Pixel/iOS gesture gate and owner acceptance remain open.
+
+**Binding requirements:** `spec.md` global navigation requirement and [the policy table](website-navigation-accessibility-plan.md#m12c-predictable-scroll-and-history). No schema/API/SDK changes, new routing infrastructure or unconditional post-paint scroll reset.
+
+**Verification:** Standard per-milestone evidence plus T-WEB-13/14; native gesture acceptance requires a real device, not mobile viewport emulation.
+
+**Exit gate — complete with owner-approved release deferral:** Intent-specific implementation/local evidence, independent review and hosted CI pass. Unexecuted native checks remain explicit Release Band 4 requirements; completion here does not claim native-device acceptance or close S2-AC-23’s release gate.
+
 ## Milestone 13A: Reorganize Explore and Enrich Every Kind of Search Card
 > **Scope note:** Make Explore a category-aware discovery experience while leaving Stage 1 search correctness and deterministic ranking intact. Outside this milestone: new relevance algorithm, recursive popularity scoring or AI search.
 > **Implementation notes:**
-> - No-query `/explore` is curated discovery. A text query remains Stage 1 result ranking. Grouping kinds in UI must not alter persisted machine kind or break URLs/cursors.
+> - No-query `/explore` is data-driven discovery. A text query remains Stage 1 result ranking. Grouping kinds in UI must not alter persisted machine kind or break URLs/cursors.
 > - **Before enabling no-query filtered browse:** Stage 1 M2's faceted filters run JSONB predicates (`jsonb_each`, `jsonb_array_elements_text`, `jsonb_array_length`) inside the `base` CTE with no expression indexes, and today they rely on the required text query narrowing the candidate set first. Removing that requirement makes them scan the full search index. Add expression indexes or denormalized filter columns before turning on no-query browse for these facets — see `TODO(M13A)` in `agentpm-api/app/tools/application/search.py` (`_PACKAGE_FILTER_SQL`).
-> - **Dependencies:** Stage 1 M1–M4 discovery; M11A featured; M8B cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
+> - **Dependencies:** Stage 1 M1–M4 discovery; M11A featured; M8B cards; M12C navigation/history contract. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. Use `assets/mocks/chatpgt-updates/02-explore-approved.html`, its embedded notes and the design handoff. The shared shell and current production tokens remain authoritative.
 > - **Decisions:** D11. **Acceptance:** S2-AC-14, S2-AC-15.
 
 **Implementation checklist**
 
-- [ ] Build the Explore package row as a shared component for reuse by namespace catalogs in M13B. Keep exact package/version identity, kind-specific metadata and relationship/evidence semantics in that shared row; route-specific controls remain with each catalog. Owner clarification 2026-11-26: no separate namespace mock is needed to reuse the row treatment.
+- [x] Adopt M12C/D22 scroll intents in the reorganized Explore routes; retain new-query top, filter position, Next/Previous results-start and per-entry Back/Forward. Extend the repeated first-paint regression to the new category blocks.
 
-- [ ] Group Kind facet into Agent Packages, six Components, Templates and Namespaces.
-- [ ] **Add three artifact-group shortcuts of equal visual weight** — Agent Packages, Components, Templates — that invoke the **same real filter state** rather than a second parallel filtering system. Namespaces stay separately searchable and are **not** a fourth group, nor covered by any claim that results are installable.
-- [ ] **Use neutral monochrome category marks for the group shortcuts**, never generated per-package identity gradients, which belong to named packages only. A combined six-in-one Components glyph was **rejected as illegible at small size**; the approved mark is a three-shape collection (square + ring + overlapping tiles) for independent building blocks. It must not be the Tool icon alone, which would misrepresent every Component as a Tool. Templates use the folded-corner concept, which still requires an actual component to be created (see M8B).
-- [ ] **Derive the heading and description from the active filters, not from which shortcut was clicked.** The default "Agent Packages, Components, and Templates in one list" message must change when any group or individual kind is selected, and keep changing as the selection changes. Counts are truthful and scoped to current filters.
-- [ ] Preserve each underlying kind/filter value and URL query parameter interpretation.
-- [ ] Show accurate grouped result counts and labels for selected filters.
-- [ ] **Build the no-query `/explore` as a populated, browsable cross-kind Trending list in the same row language as search** — not a featured-Agent-first card gallery (superseded 2026-11-25). Use genuine live Registry ranking with a truthful low-activity fallback. The approved mock previews a subset of real captured `q=zack` items sorted for demonstration; **that order is not a verified registry-wide ranking and must not ship as one**. Curated Featured, if it appears on other routes, stays visibly distinct from measured Trending and never inherits dependency metrics.
-- [ ] Keep curated Featured separate from measured Trending and publisher pins.
-- [ ] **Render search results as full-width rows, not a 2-up card grid.** Operator-confirmed 2026-11-23 against the real 52-result response for `q=zack`; `assets/mocks/explore-rows.html` was the chosen treatment and `assets/mocks/explore-page.html` is retained as the rejected alternative so the comparison is not re-litigated. Both are **historical provenance only** — the decision was carried into the approved `assets/mocks/chatpgt-updates/02-explore-approved.html`, which is the reference to build from. `spec.md` §9.1 and §13 are amended to match — the old "2-up search result" card variant no longer applies. Structural reasons, in priority order: names form a **single scan column**; installs and dates occupy a **true right-aligned grid track** and so compare without the eye zigzagging, and without the `flex`/`mt-auto` workaround a 2-up grid needs to align them at all; one hairline-divided container replaces twenty bordered boxes; the full width absorbs the per-kind metadata on the title line instead of forcing a fifth stacked row. **The no-query state uses the same rows** (operator-confirmed 2026-11-25, reversing my earlier recommendation to switch to a card gallery there). The reason is positioning, not layout: an Agent Package is the category anchor on *Landing*, not a privileged ranking on Explore, and someone who uses AgentPM only for Tools must get an equally good discovery path. One row language across both states.
-- [ ] **Carry kind on a colour rail at the row's leading edge**, in the existing kind token, alongside the kind chip and the identity mark. The rail is the only kind signal that works peripherally: scrolling a mixed result set shows its kind distribution without anything being read or counted. Do **not** tint the whole row — and replace `TemplateCard`'s current hash-selected tint (one of cyan/emerald/amber/rose/indigo/sky) with the single emerald Template token, since four of those six collide with other kinds' tokens and one is the reserved `Signed` sky.
-- [ ] **Clamp result descriptions to two lines from `sm:` up and three below it.** Measured on the real result set at the real widths: two lines show 20/20 descriptions in full on desktop with only 5 rows needing the second line, while one line shows 2/20 on mobile. Single-line `truncate` is the wrong default and was the only genuine objection to rows before it was measured.
-- [ ] Enrich the Agent Package result row with real composition/Loop summary.
-- [ ] **Enrich Tool/Skill/Knowledge/Memory/Profile/Loop/Template rows with kind-specific metadata, all of which is already in the search payload** — nothing here needs new API work, and the approved `assets/mocks/chatpgt-updates/02-explore-approved.html` renders each from live data. One parallel label-plus-chips grammar: Agent `Composed of` from `manifest.tools/skills/knowledge/memory/profiles/loop`; Tool `Exposes` from `inputs.properties.action.enum` and `environment.vars`; Skill `Uses` from `manifest.tools` plus `skill.references`; Loop `Phases` from `loop.phases` rendered as an ordered flow (`inspect-issue → draft-comment → resolve-or-handoff`), which teaches what a Loop is better than any prose on the page; Profile `Role` from `profile.identity.role`; Memory `Retrieval` from `memory.spaces` and `memory.operations`; Template `Stack` from the literal `template.stack` and `template.use_case` fields; Knowledge `Mode` from `knowledge.mode`. Before this, six of eight kinds were informationally identical — name, version, description, kind chip, Signed, license, installs, date — with only the chip colour differing.
-- [ ] **Give Explore a visible page header that names the category.** The route currently renders only `<h1 class="sr-only">`, which assumes arrival via the landing page; someone who uses global search lands here cold and meets nine unexplained nouns with no anchor, and the facet rail teaches the Agent Packages / Components split only structurally, through indentation, in the place people go to filter rather than to learn. State the two-tier model in words and offer it as the first filter: eyebrow naming Agent Package Management, a visible `<h1>`, and a lede saying Agent Packages are complete agent systems while Components are the reusable parts they are built from **and are installable on their own** — that last clause matters, or the copy demotes Components to mere parts and contradicts their standalone value.
-- [ ] **Put the facet counts on the facets.** `totals_by_type` is already in the search response and is currently rendered only as a flat text run above the results (`Tools: 20 Agents: 3 Skills: 4 …`). On the rail checkboxes those same numbers turn the filter list from a guess into a map; remove the duplicated text row.
-- [ ] **Collapse the kind-specific filter groups by default.** `kindInPlay()` returns true whenever "All Artifacts" is selected, so the default rail renders every conditional group at once — roughly 45 controls before the user has narrowed anything. Agent-includes, Tool runtime, Skill compatibility, Knowledge mode, Memory retrieval and Template are only meaningful after a kind is chosen: render them as labelled, counted disclosures, collapsed by default and auto-expanded when their kind is the only one selected. "Artifact type" and "More filters" stay open, being cross-kind.
-- [ ] **Build the active-filter chip row** that `app/explore/layout.tsx` already carries a commented-out TODO for (`<FilterChip label="lang: python" />`). Without it the only record of what is narrowing the result set is the rail, which is off-screen on mobile and scrolled out of view on desktop.
-- [ ] Use absent/unknown field fallbacks instead of invented attributes. Verify with the two real Tools that have neither actions nor environment variables (`@zack/native-release-check`, `@zack/release-check-5f7d58034c75`): their rows must omit the metadata line entirely rather than render an empty label.
-- [ ] **Decided 2026-11-25: no `Signed` badge on result rows.** All 52 results in the live sample are signed, so the badge currently differentiates nothing and costs a chip position on every row. Retain the optional Signed filter under More filters, and retain signing evidence on package detail. An absent badge is **not** absent evidence and must not read as unknown. Revisit once third-party publishers make the signal discriminating.
-- [ ] **Consider a "used by" relationship on Component rows, and treat it as backend work.** Page 1 of `q=zack` contains `@zack/devwork-copilot` together with five of its six Components, listed as unrelated peers — the page is showing an Agent Package and most of its parts while teaching nothing about the relationship, which is the single largest missed explanation on the route. The search payload has no reverse-dependency field (an Agent's manifest lists its Components; a Component does not know its dependents), so this needs an API addition and is **not** free card design. When it ships it must read as supplementary context, never as the Component's identity: Components are independently installable artifacts, and framing one as "part of an Agent" contradicts the reusable-building-block positioning the page header states.
-- [ ] Preserve relevance sorting for text searches; do not force Agent-first ranking.
-- [ ] Preserve Stage 1 pagination/cursor/history/filter URL state.
-- [ ] Improve context-specific no-results CTA without hiding clear filters.
-- [ ] Test public/private visibility, no-query, query, kinds, empty/error/loading and long names.
-- [ ] Test tiny catalogs and a mix of exact and fuzzy matches.
-- [ ] Claude independently compares results/order with Stage 1 known-good behavior.
+
+- [x] Build the Explore package row as a shared component for reuse by namespace catalogs in M13B. Keep exact package/version identity, kind-specific metadata and relationship/evidence semantics in that shared row; route-specific controls remain with each catalog. Owner clarification 2026-11-26: no separate namespace mock is needed to reuse the row treatment.
+
+- [x] Group Kind facet into Agent Packages, six Components, Templates and Namespaces.
+- [x] **Add three artifact-group shortcuts of equal visual weight** — Agent Packages, Components, Templates — that invoke the **same real filter state** rather than a second parallel filtering system. Namespaces stay separately searchable and are **not** a fourth group, nor covered by any claim that results are installable.
+- [x] **Own the landing-to-Explore discovery journeys transferred from M12A/M12B (owner decision, 2026-11-29).** Wire the homepage's Agent Package browse links, six-kind Components link and Template browse fallback to the same URL/filter state as the approved mock's three top-level Agent Packages / Components / Templates blocks. Each no-query entry selects its matching block and defaults to Trending within that group; Components selects all six Component kinds, excluding Agents/Templates/Namespaces. Apply a truthful scoped low-activity fallback where needed. Exact selected-release/detail/setup links stay exact; do not replace them with generic browse links. Test populated public results without entering a query, correct group/count/heading/sort state, direct URL/reload/back-forward, visibility and empty/error cases, plus the actual homepage-link click into each group. Keep query-bearing relevance and Stage 1 cursor behavior intact; satisfy the no-query facet scalability prerequisite above before enabling this.
+- [x] **Use neutral monochrome category marks for the group shortcuts**, never generated per-package identity gradients, which belong to named packages only. A combined six-in-one Components glyph was **rejected as illegible at small size**; the approved mark is a three-shape collection (square + ring + overlapping tiles) for independent building blocks. It must not be the Tool icon alone, which would misrepresent every Component as a Tool. Templates use the folded-corner concept, which still requires an actual component to be created (see M8B).
+- [x] **Derive the heading and description from the active filters, not from which shortcut was clicked.** The default "Agent Packages, Components, and Templates in one list" message must change when any group or individual kind is selected, and keep changing as the selection changes. Counts are truthful and scoped to current filters.
+- [x] Preserve each underlying kind/filter value and URL query parameter interpretation.
+- [x] Show accurate grouped result counts and labels for selected filters.
+- [x] **Build the no-query `/explore` as a populated, browsable cross-kind Trending list in the same row language as search** — not a featured-Agent-first card gallery (superseded 2026-11-25). Use genuine live Registry ranking with a truthful low-activity fallback. The approved mock previews a subset of real captured `q=zack` items sorted for demonstration; **that order is not a verified registry-wide ranking and must not ship as one**. Curated Featured, if it appears on other routes, stays visibly distinct from measured Trending and never inherits dependency metrics.
+- [x] Keep curated Featured separate from measured Trending and publisher pins.
+- [x] **Render search results as full-width rows, not a 2-up card grid.** Operator-confirmed 2026-11-23 against the real 52-result response for `q=zack`; `assets/mocks/explore-rows.html` was the chosen treatment and `assets/mocks/explore-page.html` is retained as the rejected alternative so the comparison is not re-litigated. Both are **historical provenance only** — the decision was carried into the approved `assets/mocks/chatpgt-updates/02-explore-approved.html`, which is the reference to build from. `spec.md` §9.1 and §13 are amended to match — the old "2-up search result" card variant no longer applies. Structural reasons, in priority order: names form a **single scan column**; installs and dates occupy a **true right-aligned grid track** and so compare without the eye zigzagging, and without the `flex`/`mt-auto` workaround a 2-up grid needs to align them at all; one hairline-divided container replaces twenty bordered boxes; the full width absorbs the per-kind metadata on the title line instead of forcing a fifth stacked row. **The no-query state uses the same rows** (operator-confirmed 2026-11-25, reversing my earlier recommendation to switch to a card gallery there). The reason is positioning, not layout: an Agent Package is the category anchor on *Landing*, not a privileged ranking on Explore, and someone who uses AgentPM only for Tools must get an equally good discovery path. One row language across both states.
+- [x] **Carry kind on a colour rail at the row's leading edge**, in the existing kind token, alongside the kind chip and the identity mark. The rail is the only kind signal that works peripherally: scrolling a mixed result set shows its kind distribution without anything being read or counted. Do **not** tint the whole row — and replace `TemplateCard`'s current hash-selected tint (one of cyan/emerald/amber/rose/indigo/sky) with the single emerald Template token, since four of those six collide with other kinds' tokens and one is the reserved `Signed` sky.
+- [x] **Clamp result descriptions to two lines from `sm:` up and three below it.** Measured on the real result set at the real widths: two lines show 20/20 descriptions in full on desktop with only 5 rows needing the second line, while one line shows 2/20 on mobile. Single-line `truncate` is the wrong default and was the only genuine objection to rows before it was measured.
+- [x] Enrich the Agent Package result row with real composition/Loop summary.
+- [x] **Enrich Tool/Skill/Knowledge/Memory/Profile/Loop/Template rows with kind-specific metadata, all of which is already in the search payload** — nothing here needs new API work, and the approved `assets/mocks/chatpgt-updates/02-explore-approved.html` renders each from live data. One parallel label-plus-chips grammar: Agent `Composed of` from `manifest.tools/skills/knowledge/memory/profiles/loop`; Tool `Exposes` from `inputs.properties.action.enum` and `environment.vars`; Skill `Uses` from `manifest.tools` plus `skill.references`; Loop `Phases` from `loop.phases` rendered as an ordered flow (`inspect-issue → draft-comment → resolve-or-handoff`), which teaches what a Loop is better than any prose on the page; Profile `Role` from `profile.identity.role`; Memory `Retrieval` from `memory.spaces` and `memory.operations`; Template `Stack` from the literal `template.stack` and `template.use_case` fields; Knowledge `Mode` from `knowledge.mode`. Before this, six of eight kinds were informationally identical — name, version, description, kind chip, Signed, license, installs, date — with only the chip colour differing.
+- [x] **Give Explore a visible page header that names the category.** The route currently renders only `<h1 class="sr-only">`, which assumes arrival via the landing page; someone who uses global search lands here cold and meets nine unexplained nouns with no anchor, and the facet rail teaches the Agent Packages / Components split only structurally, through indentation, in the place people go to filter rather than to learn. State the two-tier model in words and offer it as the first filter: eyebrow naming Agent Package Management, a visible `<h1>`, and the approved lede describing complete Agent Packages and independently reusable Components. **Owner clarification 2026-11-30:** omit the extra standalone-installability sentence here; retain that meaning in the taxonomy and feature-local documentation.
+- [x] **Put the facet counts on the facets.** `totals_by_type` is already in the search response and is currently rendered only as a flat text run above the results (`Tools: 20 Agents: 3 Skills: 4 …`). On the rail checkboxes those same numbers turn the filter list from a guess into a map; remove the duplicated text row.
+- [x] **Collapse the kind-specific filter groups by default.** `kindInPlay()` returns true whenever "All Artifacts" is selected, so the default rail renders every conditional group at once — roughly 45 controls before the user has narrowed anything. Agent-includes, Tool runtime, Skill compatibility, Knowledge mode, Memory retrieval and Template are only meaningful after a kind is chosen: render them as labelled, counted disclosures, collapsed by default and auto-expanded when their kind is the only one selected. "Artifact type" and "More filters" stay open, being cross-kind.
+- [x] **Build the active-filter chip row** that `app/explore/layout.tsx` already carries a commented-out TODO for (`<FilterChip label="lang: python" />`). Without it the only record of what is narrowing the result set is the rail, which is off-screen on mobile and scrolled out of view on desktop.
+- [x] Use absent/unknown field fallbacks instead of invented attributes. Verify with the two real Tools that have neither actions nor environment variables (`@zack/native-release-check`, `@zack/release-check-5f7d58034c75`): their rows must omit the metadata line entirely rather than render an empty label.
+- [x] **Decided 2026-11-25: no `Signed` badge on result rows.** All 52 results in the live sample are signed, so the badge currently differentiates nothing and costs a chip position on every row. Retain the optional Signed filter under More filters, and retain signing evidence on package detail. An absent badge is **not** absent evidence and must not read as unknown. Revisit once third-party publishers make the signal discriminating.
+- [x] **Consider a "used by" relationship on Component rows, and treat it as backend work.** Page 1 of `q=zack` contains `@zack/devwork-copilot` together with five of its six Components, listed as unrelated peers — the page is showing an Agent Package and most of its parts while teaching nothing about the relationship, which is the single largest missed explanation on the route. The search payload has no reverse-dependency field (an Agent's manifest lists its Components; a Component does not know its dependents), so this needs an API addition and is **not** free card design. When it ships it must read as supplementary context, never as the Component's identity: Components are independently installable artifacts, and framing one as "part of an Agent" contradicts the reusable-building-block positioning the page header states.
+- [x] Preserve relevance sorting for text searches; do not force Agent-first ranking.
+- [x] Preserve Stage 1 pagination/cursor/history/filter URL state.
+- [x] Improve context-specific no-results CTA without hiding clear filters.
+- [x] Test public/private visibility, no-query, query, kinds, empty/error/loading and long names.
+- [x] Test tiny catalogs and a mix of exact and fuzzy matches.
+- [x] Claude independently compares results/order with Stage 1 known-good behavior. User confirmed item 42 and the full review passed with no findings: unchanged ORDER BY/ranking expression, inactive facets preserve membership, kind-scoped AND/OR semantics remain intact, no Agent-first boost, and the new index follows the existing Trending order.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
 - Group kind filters/facets/UI counts as Agent Packages / Components (six kinds) / Templates / Namespaces while preserving actual backend kind constants, existing deep link query params, URL history and search semantics.
-- Make no-query `/explore` a useful data-driven discovery surface with Featured (curated) and Trending (measured) sections, Component and Template pathways; handle no curated data with safe fallback. Query-bearing Explore must keep Stage 1's deterministic relevance, pagination, facet combination and visibility.
+- Make no-query `/explore` the approved populated cross-kind Trending row list with Component and Template pathways and an honest low-activity fallback. The older Featured-gallery wording is superseded by D11; global editorial Featured remains the landing placement. Query-bearing Explore must keep Stage 1's deterministic relevance, pagination, facet combination and visibility.
 - Expand kind-specific result summaries using existing trustworthy metadata: Agent composition; Tool runtime/target; Skill capabilities/dependencies; Knowledge mode/corpus; Memory spaces/retrieval; Profile identity; Loop phase/archetype; Template stack/use case/surfaces; anonymous users should see only public data.
 - Align package-detail breadcrumbs, search labels/status, catalog taxonomy, loading/no-result/error states, filters and footer copy with new category. Stage 2 may add copyable “build something like this” idea prompts, but only active AgentPM Developer destinations when Agent is actually available.
 - Regression suite for no-query Explore; text relevancy and stable sort with/without filters; public/private mixed; missing curated items; namespace-specific card/pin result order; back/forward and cursor navigation; long labels and responsive layout.
+
+**Builder evidence:** [M13A verification and D11 decision](m13a-verification.md). Automatic low-activity discovery selects the existing Newest option; explicit Trending remains available and is honored. Kind-specific URL facets are retained, with chips shown only while their section applies. Global-header query drafts clear on route changes (owner clarifications, 2026-11-30). Used-by was considered and deferred pending an authorized reverse-dependency contract. Local migration, automated, parity and browser evidence are recorded. Independent Claude review, including item 42 Stage 1 parity, passed with no findings (user-confirmed). Final owner visual sign-off is approved (user-confirmed). Registry CI exposed psycopg 3 NULL-parameter inference; explicit SQL casts and both-driver regressions now pass locally, with the follow-up recorded in the verification. All hosted CI passed after the driver fix (user-confirmed). **M13A is complete.** Production deployment/native-device checks remain Release Band 4 requirements.
 
 **Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
 
@@ -1387,30 +1452,35 @@ This gives each published Agent Package an intelligible composition and executio
 > **Scope note:** Organize each publisher page as a clear catalog of Agent Packages, Components and Templates while preserving Stage 1 namespace features. Outside this milestone: new namespace search implementation and Agent-only pinned policy.
 > **Implementation notes:**
 > - Namespace Owner/Admin pins can highlight any supported artifact kind. Namespace-scoped searches share the same service as Explore, with hard server constraint.
-> - **Dependencies:** Stage 1 M5 scoped discovery/pins; M13A category cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
+> - **Dependencies:** Stage 1 M5 scoped discovery/pins; M13A category cards. **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. Use `assets/mocks/chatpgt-updates/05-namespace-catalog-final.html`, its embedded notes, and `05-namespace-catalog-final-design-notes.md`; the existing production shell, tokens and typography win when the mock differs. The owner explicitly selected these references for M13B.
 > - **Decisions:** D11. **Acceptance:** S2-AC-14.
 
 **Implementation checklist**
 
-- [ ] Decide namespace catalog density in this milestone against real data. If rows are adopted, reuse M13A’s shared package-row presentation; keep authorization, filters, pins and catalog controls around it rather than forking a namespace row. Owner clarification 2026-11-26: no namespace mock exists yet; the Explore row must be reusable.
+- [x] Keep namespace catalog links and controls on M12C/D22 navigation ownership; verify pin/filter/cursor history and reading positions after layout changes. Builder verified filter/cursor/detail history and retained the existing in-place pin refresh. Zack confirmed the real signed-in pinning, moving and removing flow looks good (2026-12-01); this is operator-reported smoke acceptance, separate from automated role/trace tests.
 
-- [ ] Show Agent Packages and Components/Templates as understandable catalog groups.
-- [ ] Preserve Stage 1 scoped search, facets, sort, URL state and pagination.
-- [ ] Preserve Owner/Admin pin management for any eligible kind.
-- [ ] Render pins with shared enriched card primitives where practical.
-- [ ] Render accurate type summary/counts rather than generated peer-kind word salad.
-- [ ] Ensure recent-activity entries lead to useful artifact/version destinations.
-- [ ] Use correct signing/attestation wording for namespace security policy.
-- [ ] Keep publisher identity/permission controls unchanged.
-- [ ] Test no pins, some pins, invalid/yanked pins and mixed visibility.
-- [ ] Test anonymous pages versus Owner/Admin management states.
-- [ ] Compare equivalent namespace query results to filtered Explore for semantic consistency.
-- [ ] Claude checks there is no private data leakage or type-priority distortion.
+
+- [x] Decide namespace catalog density in this milestone against real data. If rows are adopted, reuse M13A’s shared package-row presentation; keep authorization, filters, pins and catalog controls around it rather than forking a namespace row. Owner clarification 2026-12-01: the final namespace mock and handoff now exist; the catalog must reuse the real Explore controls/state/rows rather than a parallel implementation.
+
+- [x] Show Agent Packages and Components/Templates as understandable catalog groups.
+- [x] Preserve Stage 1 scoped search, facets, sort, URL state and pagination.
+- [x] Preserve Owner/Admin pin management for any eligible kind.
+- [x] Render pins with shared enriched card primitives where practical.
+- [x] Render accurate type summary/counts rather than generated peer-kind word salad.
+- [x] Ensure recent-activity entries lead to useful artifact/version destinations.
+- [x] Use correct signing/attestation wording for namespace security policy.
+- [x] Keep publisher identity/permission controls unchanged.
+- [x] Test no pins, some pins, invalid/yanked pins and mixed visibility.
+- [x] Test anonymous pages versus Owner/Admin management states.
+- [x] Compare equivalent namespace query results to filtered Explore for semantic consistency.
+- [x] Claude checks there is no private data leakage or type-priority distortion. User confirmed independent review passed with no findings on 2026-12-01.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
 - Adjust namespace pages to showcase Agent Packages, Components and Templates while respecting owner/admin pinned **any-kind** selections and Stage 1 scoped search, sorting, pagination and namespace-signing semantics. Improve Recent Activity click-through only if trivial and correctly grounded.
 - Record D11 and any DTO change against Stage 1 shared result API; Claude checks no arbitrary Agent sort boost and no private data leakage.
+
+**Builder evidence:** [M13B verification and D11 adoption](m13b-verification.md): 998 web tests; 1,084 Registry tests plus 485 subtests; 75 final browser checks including 30 repeated Back journeys. Explore controls/results and the existing identity measurement are shared. Owner refinements for the scope pill, top link, full-width activity and aligned pin footers/retained buttons are included. An existing local namespace-counter/search-index discrepancy (68 versus 70) is recorded without silently repairing data. Independent Claude review passed with no findings and final owner visual acceptance is approved (user-confirmed 2026-12-01). Zack also confirmed signed-in pinning/moving/removing works (2026-12-01). All hosted CI passed after the cross-spawn lockfile fix (user-confirmed 2026-12-01). **M13B is complete.** Deployed/native-device checks remain Release Band 4 requirements; the local counter/index observation is retained.
 
 **Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
 
@@ -1425,18 +1495,43 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Implementation checklist**
 
-- [ ] Write product-focused explanation of developer reuse problem and common alternatives.
-- [ ] Define Agent Package versus six Component kinds versus Template.
-- [ ] Explain APDS semantics, Manager, Registry and compatible Runner without overpromising support.
-- [ ] Explain why this differs from copying Git repos or packaging individual Tools.
-- [ ] Link to real install/run/build flows and versioned APDS technical page.
-- [ ] Audit top nav, footer, breadcrumbs, category naming and search prompt language.
-- [ ] Replace product-controlled Agents labels with Agent Packages when referring to artifacts.
-- [ ] Retain Agent where referring to acting runtime behavior or machine `kind: agent`.
-- [ ] Avoid inflating unverified claims such as `works in every framework`.
-- [ ] Check meta title, H1/H2 and internal-link labels for category terms.
-- [ ] Capture anonymous reader comprehension feedback and necessary copy changes.
-- [ ] Record D18 route/design/claim rationale and Claude editorial review.
+- [x] Write product-focused explanation of developer reuse problem and common alternatives.
+- [x] Define Agent Package versus six Component kinds versus Template.
+- [x] Explain APDS semantics, Manager, Registry and compatible Runner without overpromising support.
+- [x] Explain why this differs from copying Git repos or packaging individual Tools.
+- [x] Link to real install/run/build flows and versioned APDS technical page.
+- [x] Audit top nav, footer, breadcrumbs, category naming and search prompt language.
+- [x] Replace product-controlled Agents labels with Agent Packages when referring to artifacts.
+- [x] Retain Agent where referring to acting runtime behavior or machine `kind: agent`.
+- [x] Avoid inflating unverified claims such as `works in every framework`.
+- [x] Check meta title, H1/H2 and internal-link labels for category terms.
+- [x] Capture anonymous reader comprehension feedback and necessary copy changes. Completion confirmed by the user on 2026-12-01; copy refinements are recorded in verification.
+- [x] Record D18 route/design/claim rationale and Claude editorial review. User confirmed Claude review passed with no findings on 2026-12-01.
+
+**M14A builder evidence — 2026-12-01:** [Verification and D18 rationale](m14a-verification.md)
+record the `06` HTML/comments/handoff mapping, shared primitives, truthful public
+selected-version example, cross-site terminology/claims audit and scoped docs
+link. The owner requested contextual homepage/Explore/docs links and **About** in
+the Develop footer; no primary-nav destination was added. Web tests pass **1,007
+tests / 129 files**, with typecheck, lint (five existing warnings), production
+build, formatter and MDX/source-link checks. Twelve local production-browser
+cases cover three engines at 320/390/768/1440, matching Landing's top gap and
+checking overflow, anchor clearance and homepage return. D18 rationale is
+recorded. **Claude review passed with no findings and owner visual inspection
+passed**, both user-confirmed on 2026-12-01. The user also confirmed the reader
+comprehension/copy item complete. **All hosted CI passed**, user-confirmed on
+2026-12-01. **M14A is complete.** No M14B/M14C checklist item is closed.
+
+**Owner refinement follow-up:** Restore the mock's Problem grid, preferred copy,
+inset handoff visual, execution subtitles/bullets and ecosystem grid. Use the
+selected example's generated identity in both illustrations; simplify the starter
+command treatment; add the passive active-section marker and full-width hero
+divider. Desktop ecosystem cells have equal heights and bottom-aligned example
+links. The compact subtitle and illustration typography follow the owner's
+feedback. Refinement suite: **1,008 tests / 130 files**, plus **16 focused tests**
+after final visual/copy changes. See updated [verification](m14a-verification.md)
+and `assets/m14a/refinement/` for current-source evidence; first-pass evidence is
+retained separately.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1448,31 +1543,68 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
-## Milestone 14B: Align Pricing Copy, SEO Semantics and Shared Navigation
-> **Scope note:** Carry consistent product/category terminology into pricing, social/search metadata and reusable site navigation without changing the billing model. Outside this milestone: checkout or plan pricing changes; no new SEO engine.
+## Milestone 14B: Align Pricing and Account Copy, SEO Semantics and Shared Navigation
+> **Scope note:** Carry consistent product/category terminology into pricing, both modes of `/signIn`, social/search metadata and reusable site navigation. Preserve the approved pricing/sign-in/sign-up layouts and functional behavior. Outside this milestone: visual or authentication redesign, security implementation, checkout, entitlement enforcement or plan pricing changes; no new SEO engine.
 > **Implementation notes:**
 > - Keep existing Free/Pro/Team behavior. Fix only copy and public access explanation; preserve Stage 1 canonical/sitemap/robots behavior.
+> - **Owner direction — 2026-12-07:** Pricing, sign-in and sign-up already fit the Stage 2 design language. Their existing visual designs are approved as the baseline; no new mocks or extended redesign cycle is needed. Apply the surgical copy guidance below using the established shared shell, footer, typography, colors and form presentation. Keep the substantive engineering effort on SEO/sitemap reliability and package-specific social/search images.
+> - Treat this as three workstreams: **copy and terminology** (including the small authentication-page subsection), **SEO and sitemap reliability**, and **package-specific social/search images**. Inspect already-landed M11B/M14A work before implementing overlapping items; reuse it and verify remaining gaps rather than building another renderer or SEO system.
 > - **Dependencies:** M14A category story; Stage 1 M7 SEO and **Stage 1 M10A** analytics (Stage 1 M10B is CLI telemetry and is not a dependency here). **M8B.1 global shell and layout system — adopt it, do not fork it.** This milestone consumes the shared header, page canvas, section card, kind tokens, grid primitives and footer; it must not create a second implementation of any of them. The `-layered` mockups govern structure/layout only (see `spec.md` §9.1); production tokens and §12–§15 copy still win.
 > - **Decisions:** D18. **Acceptance:** S2-AC-17.
 
 **Implementation checklist**
 
-- [ ] State public Agent Package and Component publishing/installation is free according to existing plan rules.
-- [ ] Describe paid private namespaces and shared internal Team work accurately.
-- [ ] Do not claim dedicated Registry hosting is included in Team if not true.
-- [ ] Add clear anonymous Explore entry where appropriate.
-- [ ] Audit homepage, explore, category page, namespace, package details and pricing metadata.
-- [ ] Use unique descriptive titles/H1/H2 and category-related anchor text.
-- [ ] Check canonical behavior for new routes and parameterized Explore URLs.
-- [ ] Validate OG/social images have truthful public selected-version data.
-- [ ] Keep new route indexing intentional; no crawl explosion from filters.
-- [ ] Review claim language for signing, scans, conformity and Runner support.
-- [ ] Test pricing navigation and existing checkout/signup regressions.
-- [ ] Capture SEO/meta screenshots/test results and Claude copy review.
+- [x] Carry M12C/D22 navigation intents into changed category/pricing/docs links and extend arrival/Back anchor checks without adding a second scroll effect.
+
+### Copy and Terminology: Pricing and Shared Navigation
+
+- [x] Preserve the current pricing layout, three plan cards, comparison table, prices and headline **“Simple pricing. Always free to start.”** Do not add longer feature lists merely to differentiate the cards visually.
+- [x] Make the pricing introduction explicit: **“Publish and install public Agent Packages, reusable Components, and Templates for free. Upgrade to Pro for private personal namespaces, or Team to share private packages within your organization.”** Confirm this wording against existing plan rules without changing them.
+- [x] Keep the account-creation action appropriate for publishers, and add a quiet secondary **“Explore public packages”** link beneath the introduction with **“No account required to browse or install”**. Use the existing public Explore destination; do not add a competing prominent CTA button or imply that anonymous users can publish.
+- [x] Update the Free card's **“Public namespaces for all your packages”** bullet to **“Public namespaces for Agent Packages, Components, and Templates.”** Keep the rest of the useful, concise comparison.
+- [x] Describe paid private namespaces and shared internal Team work accurately.
+- [x] Tighten Team copy to **“Private organization namespaces and role-based access for teams sharing internal Agent Packages and Components.”** Do not imply a dedicated Registry instance. M14A already removed the “building shared internal registries” phrase; refine the current wording rather than assuming the older copy is still present.
+- [x] Replace **“Shared access to all private packages”** with **“Share private packages with authorized team members.”** Preserve the existing namespace and membership authorization boundaries.
+
+### Authentication Page Copy & Visual Consistency
+
+- [x] Cover both sign-in and sign-up modes of `/signIn`. Preserve the existing two-column layouts, breathing room, form surfaces and shared shell/footer. Do not add marketing panels, Agent Package diagrams or another onboarding wizard.
+- [x] Replace the Tool-centric sign-in subtitle with **“Sign in to manage your packages, namespaces, access tokens, and account settings.”** Generic *packages* is intentional here; do not enumerate every artifact kind in account-management copy.
+- [x] Replace the sign-up introduction with **“Create an account to publish Agent Packages and reusable Components, manage namespaces, and control access.”**
+- [x] Add a restrained sign-up clarification near the introductory text or form: **“You don’t need an account to browse or install public packages.”** Provide a clear public browsing route without changing the form flow.
+- [x] Remove speculative **“SSO (coming soon)”** and **“Passwordless (coming soon)”** badges from both modes. Retain an MFA indicator only if it accurately describes the currently available authentication experience. Remove **“Secure by default”** or use the neutral **“AgentPM account”** label; do not introduce a new security guarantee or implement additional authentication capabilities.
+- [x] Preserve the working GitHub, Google, email/password, account-creation and sign-in flows as configured. No provider, session, credential, MFA, redirect/return-target or authentication-logic changes.
+- [x] **Owner amendment, 2026-12-07:** All signed-out global-header variants have one **Sign in** link to `/signIn`; remove the separate Sign up destination. Retain account creation and the return-to-sign-in link in the existing forms, and preserve the authenticated avatar/profile variant. Mode-link destinations and authenticated/anonymous header presentation are held by native tests.
+- [x] Record focused form regression evidence and acceptance disposition: native tests cover existing labels, accessible names, keyboard order, errors and mode navigation. Zack approved visual inspection and reported auth looks good and works (2026-12-07). **Owner-approved deferral:** the deployed live auth-form smoke, including mobile/desktop focus visibility, is tracked in Release Band 4 below; it is not claimed as executed. The broader site-wide accessibility audit remains M14C.
+
+### SEO and Sitemap Reliability
+
+- [x] Audit homepage, Explore, category page, namespace, package details, pricing and both authentication modes' metadata/copy. Preserve account-route noindex rules and avoid making sign-in/sign-up indexable just to add category terms.
+- [x] Use unique descriptive titles/H1/H2 and category-related anchor text.
+- [x] Check canonical behavior for new routes and parameterized Explore URLs.
+- [x] Validate OG/social images have truthful public selected-version data.
+- [x] **Decide whether the `pages` sitemap should still fail whole when the docs API is unavailable.** Noted during M14A review, 2026-12-01; pre-existing, not introduced by that milestone. `agentpm-web/src/lib/sitemap.ts` builds the `pages` child map by first fetching docs versions and each version's sidebar, and throws on either (`Sitemap docs versions unavailable` at line 22, `Sitemap docs sidebar unavailable` at line 26). `src/app/sitemap/[id]/route.ts` awaits `getSitemapEntries` with **no try/catch**, so the throw propagates and `/sitemap/pages.xml` returns **500** rather than a partial map. The blast radius is wider than docs: that one map also carries every static route — `/`, `/agent-package-management`, `/pricing`, `/explore`, `/blog`, `/privacy`, `/terms`, `/status` — plus every `APDS_CATALOG` path including `/standards/agentpm/1.0.0`, and the blog slugs. So a docs-API hiccup makes the category page and the APDS reference undiscoverable for as long as it lasts, and crawlers see an error rather than a shorter list. The `registry-N` maps are unaffected, being served from a separate backend source. Fail-loud is a defensible choice — a silently shrinking sitemap is its own hazard — but it is currently implicit rather than decided. Either keep it and say so in the code, or degrade: emit the static and catalog entries, omit only the section that failed, and surface the failure through logging rather than a 500. Settle it here because this milestone owns sitemap and crawlability, and because the category route added in M14A now depends on that map for discovery.
+- [x] **Verify whether `src/app/head.tsx` is dead code before relying on anything in it.** It holds the only structured data in the codebase — a site-level `WebSite` + `SearchAction` JSON-LD block — but `head.tsx` was a Next 13 beta convention **removed in 13.2** in favour of the Metadata API, this project is on Next 15.5.28, `layout.tsx` uses `export const metadata`, and nothing imports the file. Confirm with a live `view-source` or fetch of the rendered HTML rather than by reading the file. If it is dead, that site-level structured data is currently shipping to nobody and must be reimplemented through the Metadata API or a rendered `<script type="application/ld+json">` before any search-presence claim is made.
+- [x] Exercise docs-version and docs-sidebar outages and hold the chosen sitemap policy with tests. Verify the effect on static/category/APDS/blog entries and the independence of `registry-N` partitions; if degrading, expose the source failure through existing logging rather than silently treating a partial map as complete.
+- [x] Keep new route indexing intentional; no crawl explosion from filters.
+
+### Package-specific Social and Search Images
+
+- [x] **Audit and complete package-specific OG and Twitter images using the existing M11B Card integration.** `src/lib/get-seo.ts` already passes a selected-version `packageCardImagePath` and `packageCardAlt` into `publicMetadata`; do not assume every package still uses the generic `/og.png` or implement a second renderer. Verify actual rendered metadata and image responses across all eight artifact kinds, fill genuine gaps, and reuse the selected public version for name, generated identity, version and applicable package information. Keep public-only eligibility checks and private-package non-disclosure. Image content must not imply verification, conformance or runnability.
+- [x] **Understand that Google Search does not read `og:image`, and wire the separate mechanism it does read.** Social unfurls use `og:image` and Twitter uses `twitter:image`, but Google selects search thumbnails from **page content and structured data**. Add per-package `schema.org` structured data to the package detail routes exposing name, description, version, publisher and an `image`, and set the **`max-image-preview:large`** robots directive — without it Google typically shows a small thumbnail or none, wasting whatever image is supplied. A dynamically generated image is entirely acceptable to Google; what it requires is a stable, crawlable URL returning a real image with the correct content type, which `robots.ts` already permits.
+- [x] **Use a thumbnail-appropriate image variant for search, not the dense shareable Card.** Google thumbnails render small and are often cropped toward square, so a full card — name, version, six component counts, install command — becomes an unreadable smudge at that scale. Expose a simpler high-contrast variant from the same renderer as a parameter on the same endpoint, rather than building a second system or shipping the dense card into search results. Verify at actual thumbnail dimensions, not at full size.
+- [x] **Confirm the image endpoint survives crawl load.** Googlebot will request the image across every package route, so the caching and rate limiting specified in M11B stop being optional once structured data points at a generated image. Check cache headers, measure cost per render, and confirm private-namespace packages return no image and disclose no existence to a crawler. Exercise a synthetic catalog from one client identity using paced requests and bursts across **different package IDs**, with cold renders, warm images and conditional requests. Warm PNGs still perform anonymous Registry eligibility reads, so they still consume the shared `public_read` budget (currently 30/second and 1800/minute); do not assume render-cache hits bypass it. Record throughput, latency, cache hits, upstream 429s, PNG 503s, retry headers and recovery after the window resets; distinguish upstream throttling from render-concurrency saturation. Include traffic to other public-read routes because they share this budget. Use a local/staging fixture, not an unapproved production load test. Record whether existing logs/metrics expose these signals and add narrowly scoped visibility only if needed, using the current logging/monitoring system. Keep the current limits unless measured capacity and normal catalog-fetch behavior support a reviewed adjustment; do not exempt a caller just because its User-Agent claims to be Googlebot or Camo.
+
+### Verification and Review
+
+- [x] Review claim language for signing, scans, conformity and Runner support.
+- [x] Test pricing links and existing checkout/signup regressions, both `/signIn` modes, mode-switch/header navigation, anonymous public browsing, and authenticated versus anonymous shared-header presentation. Use existing fixtures/test conventions; confirm account, entitlement and provider behavior is unchanged.
+- [x] Capture SEO/meta screenshots/test results and Claude copy review. Zack confirmed Claude review passed with no findings (2026-12-07).
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
-- Pricing pass: Free/public packages and Components, private namespaces on paid plans, Team as shared internal publisher workspace, accurate access for public Explore. **No plan/checkout changes.**
+- Pricing pass: Free/public Agent Packages, Components and Templates, private namespaces on paid plans, Team as shared internal publisher workspace, accurate anonymous access for public Explore. Preserve approved pricing/auth layouts. **No plan, checkout, entitlement or authentication-logic changes.**
+- Authentication copy pass: both `/signIn` modes use accurate package/account language, omit unsupported future-feature claims, retain usable existing form labels and mode navigation, and distinguish public consumption from authenticated publishing. Reuse the current shell/footer and provider forms; no auth redesign or security implementation.
 - Reuse Stage 1 SSR SEO, canonical, sitemap and robots implementation; ensure new standard/category routes are intentionally crawlable and arbitrary Explore query/filter states aren't accidentally indexed; preserve old package detail canonical/OG paths.
 - Test links/canonicals/share previews, anonymous browsing, SEO snapshots, pricing consistency, page navigation and comprehension; record D18 copy/IA rationale.
 
@@ -1480,16 +1612,145 @@ This gives each published Agent Package an intelligible composition and executio
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
+**M14B builder evidence — 2026-12-07:** [D18 rationale, S2-AC-17 mapping and verification](m14b-verification.md).
+Pricing/account copy, public-only selected-version structured data, separate search thumbnails,
+sitemap feed isolation, image diagnostics and owner-requested edge-to-edge PNGs are implemented.
+Local tests/typecheck/lint/production build and the synthetic image probe passed. The
+browser evidence separates the real account shell from forms whose third-party bootstrap
+was blocked; mocked-SDK tests verify existing forms and keyboard order. Zack approved
+visual inspection and reported auth looks good and works on 2026-12-07. At his request,
+the formal deployed live form/focus-visibility smoke is deferred to Release Band 4.
+Claude review passed with no findings and all hosted CI passed (user-confirmed 2026-12-07).
+The owner's local README embed is visually
+accepted; raw-image-viewer corner wedges are viewer background, not opaque PNG pixels.
+**M14B is complete.** The owner-approved deployed auth-form smoke remains an open
+Release Band 4 task; no deployment or execution of that check is claimed. No M14C
+or later milestone is closed here.
+
+## Milestone 14C: Audit and Fix Site-wide Contrast and Accessibility
+> **Scope note:** Extend M12B's scoped homepage checks to the whole website and remediate actual accessibility defects in shared primitives and route-specific interactions. Preserve the approved design and product behavior; this is not a new visual system or a blanket certification claim.
+> **Implementation notes:**
+> - **Owner addition, 2026-11-29:** see the [navigation/accessibility plan](website-navigation-accessibility-plan.md). Run after the M13/M14 page work settles and before Release Band 4.
+> - **Dependencies:** M8B.1 shared shell, M12B measurement lessons, M12C navigation policy and M13A/B–M14A/B route changes. Later web changes inherit the resulting regressions.
+> - **Decisions:** D23. **Acceptance:** S2-AC-24, S2-AC-13a.
+
+**Implementation checklist**
+
+- [x] Inventory route families, shared controls and states: landing, Explore/namespaces, all eight kinds and tabs, APDS/category/docs/blog/legal/pricing, sign-in/account/management and loading/empty/error/unavailable states. Record third-party ownership and unavailable environments explicitly.
+- [x] Establish applicable WCAG 2.2 A/AA criteria and route/state coverage in D23; reuse existing primitives and bounded checks instead of adding competing UI or accessibility infrastructure.
+- [x] Measure actual rendered text/placeholder/code and non-text control/state contrast, including gradients, alpha, hover/focus/selection, kind/status colors and disabled/legitimate exceptions. Use 4.5:1 normal text, 3:1 large text and applicable 3:1 non-text criteria; do not mistake token comparisons for rendered evidence.
+- [x] Fix shared foreground/state tokens and primitives first, then justified route exceptions, preserving kind meanings and generated identity marks. Ensure information is not conveyed by color alone and do not alter authored package content or evidence claims to make checks pass.
+- [x] Verify full keyboard operation, focus order/visibility/clearance, scroll-container access, skip/landmark navigation, disclosure/tab/dialog behavior, Escape and focus return; test at least one complete journey per route family without a pointer.
+- [x] Verify programmatic accessible names, labels, descriptions, form validation/errors and status semantics; include icon/copy controls, search/filter changes, tables/images/diagrams and semantic heading structure. Tests and browser AX/DOM checks are complete; actual spoken announcements remain part of the screen-reader item below.
+- [x] Run the automated reflow/resize checks: 320-CSS-pixel layout equivalence, representative computed 200% text enlargement, text-spacing overrides, target geometry/exception review and reduced motion. Nested code/data scrolling remains intentional; these checks do not establish native browser zoom or real-device usability.
+- [x] Obtain Zack's representative narrow-layout/high-zoom visual acceptance. User reported Chrome mobile device-size views and large zoom values look good (2026-12-07). Exact zoom levels were not reported; no physical-device/touch or exact native 200%/400% run is claimed. Keyboard/screen-reader interaction acceptance remains in the next item; existing deployed device checks remain Release Band 4.
+- [x] Record owner screen-reader smoke acceptance using macOS VoiceOver. After reporting and retesting the dialog, copy, paired-fact and publication-date findings, Zack confirmed VoiceOver looks good and the visual presentation remains good. Exact browser/version and separate search/account-form journey details were not supplied; synthetic account checks remain distinct, and deployed auth acceptance remains Release Band 4.
+- [x] Run repeatable automated route/state checks; retain reproductions, criterion/impact, before/after evidence and regression coverage for actual defects. Manual validation remains required by the screen-reader and operator-acceptance items above; a clean automated scan does not establish full accessibility.
+- [x] Recheck M12C history/tab/anchor behavior after focus or layout fixes. Preserve current authorization, query/cursor state, billing and publication behavior; use fixtures/staging for forms rather than modifying production data.
+- [x] Record remaining limitations, owners and follow-ups in D23, verification, the evidence summary and operator runbook.
+- [x] Obtain Claude's independent review of fixes, scope, exceptions and evidence. User confirmed review passed with no remaining findings (2026-12-07); ongoing browser-audit responsibility is documented below.
+- [x] Record hosted CI results for the reviewed M14C revision. User confirmed CI passed on 2026-12-07, before the VoiceOver follow-up changes.
+- [x] Retest the owner-reported Feedback opening, copy announcements and paired At a Glance facts with VoiceOver. Zack confirmed these updates look and sound good and general reading order makes sense; exact browser/version and individual search/account-form journeys were not supplied.
+- [x] Retest the later profile-dialog title focus, site-wide paired metadata and spoken Published-date follow-up with VoiceOver. Zack confirmed VoiceOver and visual acceptance after these changes.
+- [x] Obtain Claude re-review of the follow-up delta. User confirmed re-review passed with no new findings.
+- [x] Record fresh hosted CI for the follow-up delta. User confirmed all CI passed after Claude re-review; this is operator-reported CI, not a separately fetched run/SHA.
+
+**Binding requirements:** `spec.md` site-wide accessibility requirement and [the coverage plan](website-navigation-accessibility-plan.md#m14c-site-wide-contrast-and-accessibility). M12B's passing homepage audit is prior scoped evidence, not proof that other routes conform.
+
+**Verification:** Standard per-milestone evidence plus T-WEB-15/16 and the M12C regression journeys.
+
+**Exit gate:** The declared route/criteria matrix is verified, found defects are fixed or explicitly dispositioned with owner-approved follow-up, no unexecuted checks are claimed, and independent review has passed.
+
+Builder evidence (2026-12-07): [verification](m14c-verification.md),
+[D23 matrix](m14c-d23-accessibility.md), [operator runbook](manual-tests/m14c-accessibility.md)
+and `assets/m14c/summary.json`. The implementation fixes shared rendered contrast,
+keyboard/code access, native management modality, form/status semantics and narrow
+reflow. Three-engine keyboard and 30-cycle Back checks are bounded local evidence.
+Completed builder checks are checked above; their remaining manual acceptance is
+listed separately. Claude review passed with no remaining findings (user-confirmed
+2026-12-07). Chrome narrow-layout/high-zoom visual acceptance is user-confirmed
+with the scope recorded above. The user also confirmed hosted CI passed for the
+reviewed code. Subsequent VoiceOver findings have a separately verified follow-up
+recorded in [verification](m14c-verification.md#owner-voiceover-follow-up). Manual
+screen-reader and visual acceptance now cover the follow-up (owner-confirmed).
+Claude re-review passed with no new findings and all follow-up CI passed
+(owner-confirmed). Existing deployed auth/device/accessibility checks and ongoing
+browser-audit responsibility remain Release Band 4.
+The owner's quick Safari all-items-Tab confirmation is recorded with that scope.
+**M14C is complete.** Implementation, local verification, owner VoiceOver/visual
+acceptance, independent re-review and hosted CI are complete. Production deployment
+and the existing Release Band 4 checks are not claimed here.
+
+**Continuing regression ownership:** The real-browser accessibility checks are
+operator-run, not wired into hosted CI. Zack owns the release gate; the builder
+reruns the declared matrix before each release band shipping web changes, with
+affected checks after relevant styling/interaction edits and the full matrix
+after shared-token/primitive changes. Review report contents and missing coverage,
+not just command exit codes. See the [maintenance procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility).
+Self-contained fixtures, portable browser tooling and explicit failing exits are
+prerequisites for a future CI gate; that integration is not claimed here.
+
 ## Release Band 4: Category-first Website, Curated Discovery and Sharing Foundation
-Covered milestones: 11A–14B.
+Covered milestones: 11A–14C, including global navigation M12C and site-wide accessibility M14C.
 
 This gives visitors a product-first homepage centered on complete Agent Packages, an intentional no-query Explore, richer cards and namespace catalog hierarchy, a deeper category page, accurate pricing/SEO meaning, and lightweight data-driven featured package selection. It also includes an explicit investigation into GitHub README-embeddable cards without requiring a CMS or a new recommendation engine.
 
-- [ ] Change featured package choices/order using data/config without editing React presentation code.
-- [ ] Verify Featured and Trending are separately labeled and private/ineligible curated items never leak.
-- [ ] Verify query relevance, filters/cursors and namespace pins still behave exactly as Stage 1 promises.
-- [ ] Verify website preserves existing palette/elevation while adopting composition-centric hierarchy; review SEO and pricing truthfulness.
-- [ ] Verify homepage, Explore and namespace all render on the **M8B.1 shell** rather than forked layouts, and that any route still on the old shell is explicitly named with a migration owner.
+- [x] **Complete the deferred M12C real-device acceptance after production deployment.** Owner tested Pixel and iPad, reported generally good behavior, then confirmed the corrected navigation issues work on both devices and desktop after passed review/CI and redeployment. On explicit follow-up, owner confirmed at least 10 identical native swipe-back/forward round trips per device, with no wrong positions or visible jumps. This is owner-reported acceptance; exact browser/OS versions, per-cycle ledger and recordings were not supplied and are not independently claimed.
+- [x] **Complete the deferred M14B live auth-form smoke after deployment (owner direction, 2026-12-07).** Zack checks both `/signIn` modes at desktop and mobile widths: labels, keyboard access and visible focus, mode links, normal validation/error presentation, and the configured sign-in/sign-out flow with its return target and signed-in header. Record the actual flows tested and results; local visual approval and the report that auth works do not substitute for this deployed check. This is the focused M14B release follow-up, not an authentication redesign or a replacement for M14C. Owner subsequently instructed this item be marked off and confirmed the deployed Auth form looks good. This is owner-reported acceptance; exact provider/subflow/device details were not enumerated and are not independently claimed.
+- [x] **Complete the bounded anonymous production smoke.** Thirteen desktop/mobile page observations, three image variants, API health/feature/Card reads and actual hero command copying pass. Keyboard-selected Health & Security lands within 1px of its sticky offset at both widths. This is automated Chrome evidence, not native-device or live-auth acceptance. See [production report](assets/release-band4/production/report.json).
+- [x] Review M12C/M14C evidence and perform deployed navigation/accessibility smoke checks, including a real iOS Safari back/forward gesture, package-tab content alignment, critical keyboard paths and representative contrast states. Do not replace the milestone matrices with a final-coordinate or automated-score-only check. Evidence combines the accepted M14C keyboard/contrast/VoiceOver work, deployed anonymous checks and owner desktop/Pixel/iPad acceptance of the corrected tab and version behavior. Native iPad results are owner-reported; exact browser/version and video were not supplied.
+- [x] **Rerun the M14C browser audits against the Release Band 4 candidate.** The builder records current web/API revisions, the route/state inventory, rendered contrast and keyboard results; Zack reviews findings, exceptions and coverage before release. Follow the [continuing regression procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility), including JSON-report review because the main scan is not a failing CI gate. Repeat this responsibility for subsequent release bands shipping web changes; prior M14C evidence and green hosted CI do not guard later color/layout edits.
+- [x] **Check production curation readiness before deployment.** The tracked JSON already pins `@zack/devwork-copilot@0.1.10`; anonymous exact Card and existing live-feature reads agree. The local ignored override is separate. No selection/configuration change was made. Owner selection approval and the new deployment/hero check remain in the next item.
+- [x] **Choose and activate the production Featured Agent Package.** Zack selects and reviews one exact public, published, unyanked, indexed release. Set its UUID/version in the tracked `agentpm-api/config/featured-agent.json` (not the ignored local override), review/commit the configuration, and deploy the API before the web release. Verify anonymously that production `GET /stats/featured-agent` returns that exact selection; after web deployment, verify the hero Card, detail link and copied install command agree. Record owner approval, selected UUID/version and configuration/deployment revisions in the release evidence. Use the [curation guide](../../../agentpm-api/operations/featured-agent.md); do not select by Trending or follow latest automatically.
+- [x] **Accept Card embedding in Markdown, HTML and BBCode.** Owner tested both Latest and specific-version embeds in all three formats and confirmed they look good. This records six visual format/selector combinations; exact renderer/cache observations were not supplied.
+- [x] **Check live GitHub/Camo README rendering after deployment.** Copy the default Markdown snippet from a chosen public Agent detail page into an operator-owned GitHub draft/preview, inspect the Camo-served 1200×630 image and destination, and repeat with exact-version pinning. Record the URL/revisions and observed cache freshness without claiming immediate proxy refresh. Confirm an inaccessible UUID returns the same generic missing response as an unknown UUID. Publishing or modifying a README requires the operator's authorization. This is a Release Band 4 deployment check; M11B local browser and PNG tests are already retained. Owner confirmed this check is good. Exact preview/cache observations were not supplied; acceptance is owner-reported. M15A.1 explicitly repeats GitHub/Camo, destination, privacy and layout checks on the scoped published example READMEs.
+- [x] **Review the M14B catalog-crawl capacity evidence before release.** Relevant route/renderer/reader/probe files and the API policy are unchanged. Retain 30/second and 1800/minute: the local 40-request paced cold probe and 48-request burst (30 successes, 18 retryable PNG 503s) remain applicable measured evidence, with explicit local/production limits. No limit change or production load test. See [readiness](release-band4-verification.md#capacity-decision-and-first-week-observation).
+- [x] Change featured package choices/order using data/config without editing React presentation code.
+- [x] Verify Featured and Trending are separately labeled and private/ineligible curated items never leak.
+- [x] Verify query relevance, filters/cursors and namespace pins still behave exactly as Stage 1 promises.
+- [x] Verify website preserves existing palette/elevation while adopting composition-centric hierarchy; review SEO and pricing truthfulness.
+- [x] Verify homepage, Explore and namespace all render on the **M8B.1 shell** rather than forked layouts, and that any route still on the old shell is explicitly named with a migration owner.
+
+
+**Pre-deployment evidence (2026-12-08):** [Readiness and deployment sequence](release-band4-verification.md)
+and [current reports](assets/release-band4/summary.json) consolidate accepted
+M11A–M14C evidence, unchanged source pins, refreshed curation/Card tests and the
+required browser rerun. Prior owner/Claude visual, Stage 1 parity and pinning
+acceptance is reused with its original scope; this is not a new production run.
+The broad rerun found one additional doubled-text Agent overflow. The localized
+inherited-Tool link wrapping fix and focused after checks are separately recorded.
+
+- [x] **Pass fresh web CI for the release-preflight wrapping fix before shipping it.**
+  User confirmed CI passed, then deployed both Registry and web. This records
+  operator-reported CI/deployment; no hosted-run or Render deployment IDs fetched.
+- [x] **Deploy Registry and web.** Both production deployments are owner-confirmed;
+  bounded anonymous production verification is recorded separately.
+
+- [x] **Ship and retest the owner-reported in-content cross-tab navigation fix.**
+  Replace plain cross-tab anchors with the existing shared NavigationLink across
+  package kinds; preserve exact query/fragment targets and explicit anchors.
+  Version dropdowns in primary/compact headers explicitly start at page top while
+  retaining tab/query (owner clarification). Retain the six reproduced desktop/mobile
+  reload/top failures and actual-link
+  regressions; local full tests (1,101), typecheck/lint/build and focused three-engine
+  browser checks pass. Hosted CI then exposed a clean-checkout Next link typing
+  dependency on generated route declarations; the type-only correction and
+  pre/post-generation verification are recorded in the release evidence. Owner
+  confirmed review and CI passed, redeployment completed, and both fixes work on
+  Pixel, iPad and desktop. The repeated native gesture check is confirmed above.
+
+**Release Band 4 rollout and acceptance are complete.** Navigation review/CI/redeployment,
+owner desktop/Pixel/iPad acceptance (including repeated native journeys), auth,
+all six Card format/selector combinations and the GitHub/Camo check are complete.
+Acceptance is owner-reported where noted; exact browser versions, recordings and
+proxy/cache details were not supplied. Codex did not perform deployments.
+
+**Post-release owner follow-up:** Zack confirmed he will keep an eye on image-path
+behavior. This ongoing observation is handed to the owner; no completed seven-day
+log review or measured production-capacity conclusion is claimed. It does not
+block the next milestone. M15A.1 retains its separate actual-README verification.
+
+- [ ] **Watch the deployed image path for the first week.** After deployment, use existing API/web access logs or metrics to review image-request volume, upstream 429s, PNG 503s and latency during the first week, including bursts across many package IDs from shared proxy/crawler client identities where observable. Zack owns this release follow-up and records the observation window/results; no traffic means insufficient evidence to tune, not proof the ceiling is adequate. If legitimate fetching is throttled, open a measured capacity/limit follow-up referencing the M14B probe. Do not stress production or create a separate monitoring platform for this check.
 
 ---
 
@@ -1553,6 +1814,10 @@ This gives visitors a product-first homepage centered on complete Agent Packages
 - [ ] Confirm republished versions pass independent Registry validation (M4A) rather than only local lint.
 - [ ] Record explicitly which examples were deliberately **not** republished and why, so the remaining legacy corpus is an intentional fixture set rather than an oversight.
 - [ ] Update any example README/usage text that shows a manifest without `standard`, limited to AgentPM-owned example content.
+- [ ] **Add the shareable Agent Package Card to the README of each package republished here — only if D16 decided *implement*.** Owner request, 2026-11-29. The placement is here rather than M11B for one reason: a README is published package content, so adding a card needs a new version either way. Doing it alongside this milestone's republish costs **one** version bump per package; doing it in M11B would bump for the card and again here for `standard`, doubling churn and adding noise to the byte-identical audit above. If D16 **deferred**, add no cards and note it in the "deliberately not republished" log, so a later reader sees a sequencing decision rather than an oversight.
+- [ ] **Scope cards to the packages this milestone already republishes.** `agentpm-examples` holds **126** README files; this milestone deliberately touches only the Templates whose `files_root` ships manifests, the M15B starter, and one package per kind. Cards follow that boundary — a card on a package not republished here would need its own version bump, which is the churn this placement exists to avoid.
+- [ ] **Paste the snippet the detail page produces; do not hand-assemble URLs.** Use the Markdown form of the shared card (`[![alt](card)](detail)`) copied from the package's own detail page, so the examples exercise the real distribution path a third-party publisher would use. The card is **latest-by-default** (see M11B), so it does not need re-pasting on future republishes and must not be pinned to this milestone's version. Keep the alt text as generated: it names the package and that it is an Agent Package Card, and asserts nothing about verification, conformance, safety or runnability.
+- [ ] **Verify rendering on GitHub itself, not in a local preview.** Confirm the image resolves through GitHub's camo proxy on a real rendered README, the link reaches the correct detail route, no private-namespace package is reachable through any card URL, and the dimensions do not break README layout at common widths. These READMEs are also the first real-world exercise of the Card, so treat a failure here as a Card defect to report back, not just an example to fix.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1756,7 +2021,7 @@ This gives the CLI explicit Agent Package Manager/Management identity, one real 
 >
 > - The release gate spans Rust CLI, Python Registry, Node/Python SDKs, Next website and real starter. Claude reviews before marking Stage 2 complete.
 > - **Dependencies:** M17A/B; entire Stage 1 and Stage 2 completion.
-> - **Decisions:** D01–D21 closure. **Acceptance:** S2-AC-01, S2-AC-02, S2-AC-03, S2-AC-04, S2-AC-05, S2-AC-06, S2-AC-07, S2-AC-08, S2-AC-09, S2-AC-10, S2-AC-11, S2-AC-12, S2-AC-13, S2-AC-14, S2-AC-15, S2-AC-16, S2-AC-17, S2-AC-18, S2-AC-19, S2-AC-20, S2-AC-21, S2-AC-22.
+> - **Decisions:** D01–D23 closure. **Acceptance:** S2-AC-01, S2-AC-02, S2-AC-03, S2-AC-04, S2-AC-05, S2-AC-06, S2-AC-07, S2-AC-08, S2-AC-09, S2-AC-10, S2-AC-11, S2-AC-12, S2-AC-13, S2-AC-14, S2-AC-15, S2-AC-16, S2-AC-17, S2-AC-18, S2-AC-19, S2-AC-20, S2-AC-21, S2-AC-22, S2-AC-23, S2-AC-24.
 
 **Implementation checklist**
 
@@ -1770,7 +2035,7 @@ This gives the CLI explicit Agent Package Manager/Management identity, one real 
 - [ ] Verify Stage 1 search/SEO/lock/provenance regressions remain green.
 - [ ] Capture final screenshots and ensure current brand palette/elevation preserved.
 - [ ] Map all S2-AC criteria to tests/screenshots/report links.
-- [ ] Close all D01–D21 with written reviewed decisions, not ambiguous unresolved choices.
+- [ ] Close all D01–D23 with written reviewed decisions, not ambiguous unresolved choices.
 - [ ] Provide Claude independent review package and resolve blocking findings.
 - [ ] Record legitimate scope deferrals, future Developer handoff and open category-learning questions.
 - [ ] Do not declare Stage 2 complete if Stage 1 hard gate or integration tests are outstanding.
@@ -1793,7 +2058,7 @@ This gives the finished AgentPM ecosystem one accurate Agent Package-first docum
 
 - [ ] Document that Stage 1, including its M18 docs work, was fully complete before M17A began.
 - [ ] Execute actual install/run/build/Template documentation commands, not just link checks.
-- [ ] Map S2-AC-01–22 and D01–D21 to concrete evidence and reviewed decisions.
+- [ ] Map S2-AC-01–24 and D01–D23 to concrete evidence and reviewed decisions.
 - [ ] Resolve blocking Claude findings and record deferred category-market questions and future-stage work.
 
 ---

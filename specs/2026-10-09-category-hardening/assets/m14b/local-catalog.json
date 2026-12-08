@@ -1,0 +1,3265 @@
+{
+  "current_page": 1,
+  "next_cursor": "z:eJwtUFtuhDAMvErl30IVwmOXHKIXqKooC6aNCAkl6SK04u4dln7ZY814xn7QnVSR0d3yygsp0tr44LWmjNI2MybGOYAYlgTwDlpMwD8AKM5OFvNaZDRYl3iJpB57RrP5glZCxzxiRCkEd1QA8rzqY0cCmaSQTS6uuahfpFRVqWTxJoUQRfMqhBICPNuDdzVlW3FT5X0x9HnVtGV-u7R1PtTcya6WPEhBO6y_bUxh2Uh9-F_nPmETkoH3pfpvo75t-jzuzIUYsswIkf0RqUCfeJqdSQwIWRytO1hNRqMPq-P-uA5o4ulpBc68BHzgEFzxlhDmk-_NxHE23XPTvv8BqWlurg==",
+  "results": [
+    {
+      "agent": {
+        "description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+        "installs_all_time": 3,
+        "installs_last_7d": 0,
+        "latest_description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+        "latest_published_ts": "2026-11-21T01:55:05.210091Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "memory": [],
+          "name": "m5b-35f0b4d12a-empty-agent",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-empty-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "2adb6b4f-0f88-44f4-8d16-b485df336498",
+        "tool_slug": "@zack/m5b-35f0b4d12a-empty-agent",
+        "tool_version_id": 128,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+        "installs_all_time": 5,
+        "installs_last_7d": 0,
+        "latest_description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+        "latest_published_ts": "2026-11-21T01:54:37.775201Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [
+            "@zack/m5b-35f0b4d12a-knowledge@1.0.0"
+          ],
+          "loop": "@zack/m5b-35f0b4d12a-loop@1.0.0",
+          "memory": [
+            "@zack/m5b-35f0b4d12a-memory@1.0.0"
+          ],
+          "name": "m5b-35f0b4d12a-agent",
+          "profiles": [
+            "@zack/m5b-35f0b4d12a-profile@1.0.0"
+          ],
+          "skills": [
+            "@zack/m5a-3b5ccfbea6-skill@1.0.0"
+          ],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [
+            "@zack/m5a-3b5ccfbea6-echo@2.0.0"
+          ],
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "e5ac9c75-3ba3-42fa-b283-03f40136f1ab",
+        "tool_slug": "@zack/m5b-35f0b4d12a-agent",
+        "tool_version_id": 127,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "An assessment, execution and review workflow.",
+        "installs_all_time": 8,
+        "installs_last_7d": 0,
+        "latest_description": "An assessment, execution and review workflow.",
+        "latest_published_ts": "2026-11-21T01:54:09.627206Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "An assessment, execution and review workflow.",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "m5b-35f0b4d12a-loop",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "c5b5c822-e301-4d33-8003-f8a028e49983",
+        "tool_slug": "@zack/m5b-35f0b4d12a-loop",
+        "tool_version_id": 126,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Behavioral guidance for an agent system.",
+        "installs_all_time": 8,
+        "installs_last_7d": 0,
+        "latest_description": "Behavioral guidance for an agent system.",
+        "latest_published_ts": "2026-11-21T01:53:32.367925Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Behavioral guidance for an agent system.",
+          "kind": "profile",
+          "name": "m5b-35f0b4d12a-profile",
+          "profile": {
+            "communication": {
+              "tone": [
+                "clear",
+                "helpful"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Support assistant"
+            },
+            "objectives": [
+              "Help the user reach a clear next step."
+            ]
+          },
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-profile",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "77752e3d-5c08-4789-b844-36528aeb8f73",
+        "tool_slug": "@zack/m5b-35f0b4d12a-profile",
+        "tool_version_id": 125,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "memory",
+      "memory": {
+        "description": "A durable memory contract for an agent system.",
+        "installs_all_time": 8,
+        "installs_last_7d": 0,
+        "latest_description": "A durable memory contract for an agent system.",
+        "latest_published_ts": "2026-11-21T01:52:59.133597Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "A durable memory contract for an agent system.",
+          "kind": "memory",
+          "memory": {
+            "record_types": {
+              "user_preference": {
+                "description": "Durable structured preferences for one user.",
+                "schema": "schemas/user-preference.schema.json",
+                "version": "1.0.0"
+              }
+            },
+            "scopes": {
+              "user": {
+                "description": "The user whose memory is being retained."
+              }
+            },
+            "spaces": {
+              "profile": {
+                "description": "The current durable profile for one user.",
+                "model": "document",
+                "record_types": [
+                  "user_preference"
+                ],
+                "retrieval": {
+                  "modes": [
+                    "key"
+                  ]
+                },
+                "scope": [
+                  "user"
+                ]
+              }
+            }
+          },
+          "name": "m5b-35f0b4d12a-memory",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-memory",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "e6e4ced0-b558-48ca-88fb-8ae33f84e9be",
+        "tool_slug": "@zack/m5b-35f0b4d12a-memory",
+        "tool_version_id": 124,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "knowledge",
+      "knowledge": {
+        "description": "Reference material for an agent system.",
+        "installs_all_time": 8,
+        "installs_last_7d": 0,
+        "latest_description": "Reference material for an agent system.",
+        "latest_published_ts": "2026-11-21T01:52:12.945048Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Reference material for an agent system.",
+          "kind": "knowledge",
+          "knowledge": {
+            "content_type": "documentation",
+            "context": {
+              "content_hash": "sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847",
+              "document_count": 1,
+              "total_bytes": 93
+            },
+            "documents": [
+              {
+                "bytes": 93,
+                "content_type": "text/markdown",
+                "description": "Starter context document.",
+                "path": "knowledge/docs/context.md",
+                "role": "context",
+                "sha256": "sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132"
+              }
+            ],
+            "mode": "context",
+            "retrieval": {
+              "strategy": "full_context"
+            }
+          },
+          "name": "m5b-35f0b4d12a-knowledge",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "1.0.0"
+        },
+        "name": "m5b-35f0b4d12a-knowledge",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "9172bbc6-fbce-402c-8661-5cb928083aa9",
+        "tool_slug": "@zack/m5b-35f0b4d12a-knowledge",
+        "tool_version_id": 123,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "Local manual install/provenance fixture.",
+        "installs_all_time": 1,
+        "installs_last_7d": 0,
+        "latest_description": "Local manual install/provenance fixture.",
+        "latest_published_ts": "2026-11-20T17:20:08.226848Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local manual install/provenance fixture.",
+          "kind": "agent",
+          "name": "m5a-3b5ccfbea6-agent",
+          "readme": "README.md",
+          "skills": [
+            "@zack/m5a-3b5ccfbea6-skill@1.0.0"
+          ],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [
+            "@zack/m5a-3b5ccfbea6-echo@2.0.0"
+          ],
+          "version": "1.0.0"
+        },
+        "name": "m5a-3b5ccfbea6-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "a4012ef4-3f66-4bcf-abea-04e6d25a5f2e",
+        "tool_slug": "@zack/m5a-3b5ccfbea6-agent",
+        "tool_version_id": 122,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "skill",
+      "rank": null,
+      "skill": {
+        "description": "Local manual install/provenance fixture.",
+        "installs_all_time": 12,
+        "installs_last_7d": 0,
+        "latest_description": "Local manual install/provenance fixture.",
+        "latest_published_ts": "2026-11-20T17:19:20.073926Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local manual install/provenance fixture.",
+          "kind": "skill",
+          "name": "m5a-3b5ccfbea6-skill",
+          "readme": "README.md",
+          "skill": {
+            "entrypoint": "SKILL.md"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [
+            "@zack/m5a-3b5ccfbea6-echo@1.0.0"
+          ],
+          "version": "1.0.0"
+        },
+        "name": "m5a-3b5ccfbea6-skill",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "aa08107e-61c4-4902-a3a9-bbccf4e38e4d",
+        "tool_slug": "@zack/m5a-3b5ccfbea6-skill",
+        "tool_version_id": 121,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Local manual install/provenance fixture.",
+        "installs_all_time": 23,
+        "installs_last_7d": 0,
+        "latest_description": "Local manual install/provenance fixture.",
+        "latest_published_ts": "2026-11-20T17:18:30.254524Z",
+        "latest_version": "2.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local manual install/provenance fixture.",
+          "entrypoint": {
+            "args": [
+              "main.js"
+            ],
+            "command": "node"
+          },
+          "files": [
+            "main.js"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "name": "m5a-3b5ccfbea6-echo",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "node",
+            "version": "20"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "2.0.0"
+        },
+        "name": "m5a-3b5ccfbea6-echo",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "node",
+          "version": "20"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "0389c42e-03ad-40df-a651-2063eb3899cb",
+        "tool_slug": "@zack/m5a-3b5ccfbea6-echo",
+        "tool_version_id": 120,
+        "trending_score": 0,
+        "version": "2.0.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Local manual install/provenance fixture.",
+        "installs_all_time": 12,
+        "installs_last_7d": 0,
+        "latest_description": "Local manual install/provenance fixture.",
+        "latest_published_ts": "2026-11-20T17:12:40.146951Z",
+        "latest_version": "1.0.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local manual install/provenance fixture.",
+          "entrypoint": {
+            "args": [
+              "main.js"
+            ],
+            "command": "node"
+          },
+          "files": [
+            "main.js"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "name": "m5a-3b5ccfbea6-legacy",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "node",
+            "version": "20"
+          },
+          "version": "1.0.0"
+        },
+        "name": "m5a-3b5ccfbea6-legacy",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "node",
+          "version": "20"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "0d46e812-b1fa-40f5-a787-bb98764aeb19",
+        "tool_slug": "@zack/m5a-3b5ccfbea6-legacy",
+        "tool_version_id": 118,
+        "trending_score": 0,
+        "version": "1.0.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "template",
+      "rank": null,
+      "template": {
+        "description": "Local M4A publication check: cli-template",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-template",
+        "latest_published_ts": "2026-11-18T23:19:21.352797Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-template",
+          "kind": "template",
+          "name": "m4a-20261118021301-3daef3-cli-template",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "template": {
+            "dependencies": {
+              "agents": [],
+              "tools": []
+            },
+            "display_name": "Example",
+            "entrypoints": [
+              {
+                "command": "cat README.md",
+                "label": "Review generated scaffold"
+              }
+            ],
+            "execution_surfaces": [
+              "agentpm-harness"
+            ],
+            "files_root": "template",
+            "use_case": "starter",
+            "variables": [
+              {
+                "default": "example",
+                "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+                "name": "project_name",
+                "required": true
+              }
+            ]
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-template",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "b9f06ff5-7dda-4add-be2e-d05d1069c213",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-template",
+        "tool_version_id": 117,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "Local M4A publication check: cli-loop",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-loop",
+        "latest_published_ts": "2026-11-18T23:18:49.672707Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-loop",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "m4a-20261118021301-3daef3-cli-loop",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "de8319ba-22d3-4f73-a715-cc4fa1fb8c5a",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-loop",
+        "tool_version_id": 116,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Local M4A publication check: cli-profile",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-profile",
+        "latest_published_ts": "2026-11-18T23:18:17.793080Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-profile",
+          "kind": "profile",
+          "name": "m4a-20261118021301-3daef3-cli-profile",
+          "profile": {
+            "communication": {
+              "tone": [
+                "clear",
+                "helpful"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Support assistant"
+            },
+            "objectives": [
+              "Help the user reach a clear next step."
+            ]
+          },
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-profile",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "9ab352fd-db88-4fe8-8b4d-2a37f8f9c86f",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-profile",
+        "tool_version_id": 115,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "memory",
+      "memory": {
+        "description": "Local M4A publication check: cli-memory",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-memory",
+        "latest_published_ts": "2026-11-18T23:16:25.321108Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-memory",
+          "kind": "memory",
+          "memory": {
+            "record_types": {
+              "user_preference": {
+                "description": "Durable structured preferences for one user.",
+                "schema": "schemas/user-preference.schema.json",
+                "version": "1.0.0"
+              }
+            },
+            "scopes": {
+              "user": {
+                "description": "The user whose memory is being retained."
+              }
+            },
+            "spaces": {
+              "profile": {
+                "description": "The current durable profile for one user.",
+                "model": "document",
+                "record_types": [
+                  "user_preference"
+                ],
+                "retrieval": {
+                  "modes": [
+                    "key"
+                  ]
+                },
+                "scope": [
+                  "user"
+                ]
+              }
+            }
+          },
+          "name": "m4a-20261118021301-3daef3-cli-memory",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-memory",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "8a3ffb0c-b3ba-4c0e-879a-dbe6e7701c8d",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-memory",
+        "tool_version_id": 114,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "knowledge",
+      "knowledge": {
+        "description": "Local M4A publication check: cli-knowledge",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-knowledge",
+        "latest_published_ts": "2026-11-18T23:15:58.338442Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-knowledge",
+          "kind": "knowledge",
+          "knowledge": {
+            "content_type": "documentation",
+            "context": {
+              "content_hash": "sha256:70fc16198030766705ab45ee23e5ba0ac47289faa9931d3bb1d3034858aa79f8",
+              "document_count": 1,
+              "total_bytes": 58
+            },
+            "documents": [
+              {
+                "bytes": 58,
+                "content_type": "text/markdown",
+                "description": "Starter context document.",
+                "path": "knowledge/docs/context.md",
+                "role": "context",
+                "sha256": "sha256:837b3b564ea882ade636f91e9eda663b923e3f2341ae7640bc776a55c492f9a0"
+              }
+            ],
+            "mode": "context",
+            "retrieval": {
+              "strategy": "full_context"
+            }
+          },
+          "name": "m4a-20261118021301-3daef3-cli-knowledge",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-knowledge",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "ff5db4e1-daf3-4ccf-bc2b-e89afb122288",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-knowledge",
+        "tool_version_id": 113,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "skill",
+      "rank": null,
+      "skill": {
+        "description": "Local M4A publication check: cli-skill",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-skill",
+        "latest_published_ts": "2026-11-18T23:15:26.848962Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-skill",
+          "kind": "skill",
+          "name": "m4a-20261118021301-3daef3-cli-skill",
+          "skill": {
+            "entrypoint": "SKILL.md"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-skill",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "cbd77a25-68b0-42e8-af22-395297a75d2c",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-skill",
+        "tool_version_id": 112,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Local M4A publication check: cli-tool",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-tool",
+        "latest_published_ts": "2026-11-18T23:14:48.090337Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-tool",
+          "entrypoint": {
+            "args": [
+              "main.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "main.py"
+          ],
+          "inputs": {},
+          "kind": "tool",
+          "name": "m4a-20261118021301-3daef3-cli-tool",
+          "outputs": {},
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-tool",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "981c1bfd-00dc-4c5b-b09a-94bdb3ad3eb3",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-tool",
+        "tool_version_id": 111,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: cli-agent",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: cli-agent",
+        "latest_published_ts": "2026-11-18T23:13:59.286404Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: cli-agent",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-cli-agent",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-cli-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "bc8adb2a-2451-4d77-986d-ac18c32198c6",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-cli-agent",
+        "tool_version_id": 110,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Local M4A publication check: matrix",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: matrix",
+        "latest_published_ts": "2026-11-18T23:11:50.668372Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: matrix",
+          "entrypoint": {
+            "args": [
+              "main.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "main.py"
+          ],
+          "inputs": {},
+          "kind": "tool",
+          "name": "m4a-20261118021301-3daef3-matrix",
+          "outputs": {},
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-matrix",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "63e311a6-4728-44a5-8f93-472c35390ba4",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-matrix",
+        "tool_version_id": 109,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: graph-legacy",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: graph-legacy",
+        "latest_published_ts": "2026-11-18T23:10:21.621828Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "bindings": {
+            "phases": {
+              "review": {}
+            }
+          },
+          "description": "Local M4A publication check: graph-legacy",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "loop": "@zack/m4a-20261118021301-3daef3-off-loop@0.1.0",
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-graph-legacy",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-graph-legacy",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "c1641a2e-2a55-484a-b3e4-2c74f332fac5",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-graph-legacy",
+        "tool_version_id": 108,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: graph-valid",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: graph-valid",
+        "latest_published_ts": "2026-11-18T23:09:26.421328Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "bindings": {
+            "phases": {
+              "review": {}
+            }
+          },
+          "description": "Local M4A publication check: graph-valid",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "loop": "@zack/m4a-20261118021301-3daef3-loop@0.1.0",
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-graph-valid",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-graph-valid",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "8cb3965c-ab8d-4c9c-99d0-9ddd165928fd",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-graph-valid",
+        "tool_version_id": 107,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "template",
+      "rank": null,
+      "template": {
+        "description": "Local M4A publication check: template",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: template",
+        "latest_published_ts": "2026-11-18T22:48:36.266948Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: template",
+          "kind": "template",
+          "name": "m4a-20261118021301-3daef3-template",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "template": {
+            "dependencies": {
+              "agents": [],
+              "tools": []
+            },
+            "display_name": "Example",
+            "entrypoints": [
+              {
+                "command": "cat README.md",
+                "label": "Review generated scaffold"
+              }
+            ],
+            "execution_surfaces": [
+              "agentpm-harness"
+            ],
+            "files_root": "template",
+            "use_case": "starter",
+            "variables": [
+              {
+                "default": "example",
+                "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+                "name": "project_name",
+                "required": true
+              }
+            ]
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-template",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "98222f44-e4bd-4436-bb01-d81af9d79fd5",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-template",
+        "tool_version_id": 106,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "Local M4A publication check: loop",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: loop",
+        "latest_published_ts": "2026-11-18T22:47:25.797882Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: loop",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "m4a-20261118021301-3daef3-loop",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "f8e66bf4-31eb-4105-bc4f-d393f883fd8e",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-loop",
+        "tool_version_id": 105,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Local M4A publication check: profile",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: profile",
+        "latest_published_ts": "2026-11-18T22:46:39.321851Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: profile",
+          "kind": "profile",
+          "name": "m4a-20261118021301-3daef3-profile",
+          "profile": {
+            "communication": {
+              "tone": [
+                "clear",
+                "helpful"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Support assistant"
+            },
+            "objectives": [
+              "Help the user reach a clear next step."
+            ]
+          },
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-profile",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "a24f0e1a-50b4-4861-b211-1917b1113520",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-profile",
+        "tool_version_id": 104,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "memory",
+      "memory": {
+        "description": "Local M4A publication check: memory",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: memory",
+        "latest_published_ts": "2026-11-18T22:45:27.091680Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: memory",
+          "kind": "memory",
+          "memory": {
+            "record_types": {
+              "user_preference": {
+                "description": "Durable structured preferences for one user.",
+                "schema": "schemas/user-preference.schema.json",
+                "version": "1.0.0"
+              }
+            },
+            "scopes": {
+              "user": {
+                "description": "The user whose memory is being retained."
+              }
+            },
+            "spaces": {
+              "profile": {
+                "description": "The current durable profile for one user.",
+                "model": "document",
+                "record_types": [
+                  "user_preference"
+                ],
+                "retrieval": {
+                  "modes": [
+                    "key"
+                  ]
+                },
+                "scope": [
+                  "user"
+                ]
+              }
+            }
+          },
+          "name": "m4a-20261118021301-3daef3-memory",
+          "readme": "README.md",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-memory",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "fd8202b7-8ec3-4dd1-8520-78118dad0f28",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-memory",
+        "tool_version_id": 103,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "knowledge",
+      "knowledge": {
+        "description": "Local M4A publication check: knowledge",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: knowledge",
+        "latest_published_ts": "2026-11-18T22:44:19.371363Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: knowledge",
+          "kind": "knowledge",
+          "knowledge": {
+            "content_type": "documentation",
+            "context": {
+              "content_hash": "sha256:70fc16198030766705ab45ee23e5ba0ac47289faa9931d3bb1d3034858aa79f8",
+              "document_count": 1,
+              "total_bytes": 58
+            },
+            "documents": [
+              {
+                "bytes": 58,
+                "content_type": "text/markdown",
+                "description": "Starter context document.",
+                "path": "knowledge/docs/context.md",
+                "role": "context",
+                "sha256": "sha256:837b3b564ea882ade636f91e9eda663b923e3f2341ae7640bc776a55c492f9a0"
+              }
+            ],
+            "mode": "context",
+            "retrieval": {
+              "strategy": "full_context"
+            }
+          },
+          "name": "m4a-20261118021301-3daef3-knowledge",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-knowledge",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "2795d5af-9659-4db1-83df-a646c56988ed",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-knowledge",
+        "tool_version_id": 102,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "skill",
+      "rank": null,
+      "skill": {
+        "description": "Local M4A publication check: skill",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: skill",
+        "latest_published_ts": "2026-11-18T22:43:13.104393Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: skill",
+          "kind": "skill",
+          "name": "m4a-20261118021301-3daef3-skill",
+          "skill": {
+            "entrypoint": "SKILL.md"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-skill",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "999768af-4b82-4c3c-9a34-19590f9a5003",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-skill",
+        "tool_version_id": 101,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Local M4A publication check: tool",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: tool",
+        "latest_published_ts": "2026-11-18T22:42:00.974643Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: tool",
+          "entrypoint": {
+            "args": [
+              "main.js"
+            ],
+            "command": "node"
+          },
+          "files": [
+            "main.js"
+          ],
+          "inputs": {},
+          "kind": "tool",
+          "name": "m4a-20261118021301-3daef3-tool",
+          "outputs": {},
+          "runtime": {
+            "type": "node",
+            "version": "20"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-tool",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "node",
+          "version": "20"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "2d8f9b68-73aa-4f2c-a6db-2ae2fd34d6d5",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-tool",
+        "tool_version_id": 100,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: agent",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: agent",
+        "latest_published_ts": "2026-11-18T22:39:54.760167Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: agent",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-agent",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "239fbac6-2094-4bbe-997f-e196b23de091",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-agent",
+        "tool_version_id": 99,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "Local M4A publication check: off-loop",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: off-loop",
+        "latest_published_ts": "2026-11-18T22:34:29.863311Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: off-loop",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "m4a-20261118021301-3daef3-off-loop",
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-off-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "f17ca587-b9ca-4d51-a8d7-bfd5cfab3e89",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-off-loop",
+        "tool_version_id": 98,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: off-undeclared",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: off-undeclared",
+        "latest_published_ts": "2026-11-18T22:33:34.025605Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: off-undeclared",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-off-undeclared",
+          "profiles": [],
+          "skills": [],
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-off-undeclared",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "25ceaca1-b3a8-4453-93bd-0be2f68ae374",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-off-undeclared",
+        "tool_version_id": 97,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "Local M4A publication check: off-declared",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local M4A publication check: off-declared",
+        "latest_published_ts": "2026-11-18T22:32:28.522839Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Local M4A publication check: off-declared",
+          "examples": [
+            {
+              "prompt": "Describe the user request this agent should handle.",
+              "title": "Example prompt"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "memory": [],
+          "name": "m4a-20261118021301-3daef3-off-declared",
+          "profiles": [],
+          "skills": [],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "tools": [],
+          "version": "0.1.0"
+        },
+        "name": "m4a-20261118021301-3daef3-off-declared",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "dde98a0d-65f6-4b28-b5f5-9bcccbf70447",
+        "tool_slug": "@zack/m4a-20261118021301-3daef3-off-declared",
+        "tool_version_id": 96,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Development-only signed release installation verification.",
+        "installs_all_time": 1,
+        "installs_last_7d": 0,
+        "latest_description": "Development-only signed release installation verification.",
+        "latest_published_ts": "2026-11-07T21:53:40.361411Z",
+        "latest_version": "0.1.0",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Development-only signed release installation verification.",
+          "entrypoint": {
+            "args": [
+              "-u",
+              "tool.py"
+            ],
+            "command": "python",
+            "timeout_ms": 30000
+          },
+          "files": [
+            "tool.py",
+            "README.md",
+            "_vendor/helper.py"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m15-order-04c46b7ce48b-legacy",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "total": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "total"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m15-order-04c46b7ce48b-legacy",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "cfa69b43-a40b-4f52-a38c-94c1434ad28f",
+        "tool_slug": "@zack/m15-order-04c46b7ce48b-legacy",
+        "tool_version_id": 95,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Development-only signed release installation verification.",
+        "installs_all_time": 6,
+        "installs_last_7d": 0,
+        "latest_description": "Development-only signed release installation verification.",
+        "latest_published_ts": "2026-11-07T21:37:38.961457Z",
+        "latest_version": "0.1.2",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Development-only signed release installation verification.",
+          "entrypoint": {
+            "args": [
+              "-u",
+              "tool.py"
+            ],
+            "command": "python",
+            "timeout_ms": 30000
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "properties": {
+              "quantity": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "unit_price": {
+                "exclusiveMinimum": 0,
+                "type": "number"
+              }
+            },
+            "required": [
+              "quantity",
+              "unit_price"
+            ],
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m15-order-04c46b7ce48b",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "total": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "total"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "dependencies": [
+              "pydantic==2.11.7"
+            ],
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.2"
+        },
+        "name": "m15-order-04c46b7ce48b",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "dependencies": [
+            "pydantic==2.11.7"
+          ],
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "b95a3dc7-9237-4aec-95d3-0fdc20cb4bf8",
+        "tool_slug": "@zack/m15-order-04c46b7ce48b",
+        "tool_version_id": 94,
+        "trending_score": 0,
+        "version": "0.1.2",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development-only legacy signing compatibility check.",
+        "installs_all_time": 1,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development-only legacy signing compatibility check.",
+        "latest_published_ts": "2026-11-07T17:40:07.327220Z",
+        "latest_version": "0.1.0",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Disposable development-only legacy signing compatibility check.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m14c-check-26550d290a26",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "ok"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m14c-check-26550d290a26",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "ce9c2389-6d1c-43fa-85a7-e2eda6ff089c",
+        "tool_slug": "@zack/m14c-check-26550d290a26",
+        "tool_version_id": 91,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development release signing verification.",
+        "installs_all_time": 2,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development release signing verification.",
+        "latest_published_ts": "2026-11-07T01:56:48.012976Z",
+        "latest_version": "0.1.3",
+        "license_spdx": "MIT",
+        "manifest": {
+          "description": "Disposable development release signing verification.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m14b-check-20261107012649-db6b4b0f-legacy",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.3"
+        },
+        "name": "m14b-check-20261107012649-db6b4b0f-legacy",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "17f157ea-96f8-4fa0-9b2d-6d298aee4329",
+        "tool_slug": "@zack/m14b-check-20261107012649-db6b4b0f-legacy",
+        "tool_version_id": 90,
+        "trending_score": 0,
+        "version": "0.1.3",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development release signing verification.",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development release signing verification.",
+        "latest_published_ts": "2026-11-07T01:54:05.173928Z",
+        "latest_version": "0.1.2",
+        "license_spdx": null,
+        "manifest": {
+          "description": "Disposable development release signing verification.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m14b-check-20261107012649-db6b4b0f",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "dependencies": [
+              "pydantic==2.11.7"
+            ],
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.2"
+        },
+        "name": "m14b-check-20261107012649-db6b4b0f",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "dependencies": [
+            "pydantic==2.11.7"
+          ],
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 1,
+        "tool_id": "5cc4185f-0bfa-4b6b-b493-d434005197dc",
+        "tool_slug": "@zack/m14b-check-20261107012649-db6b4b0f",
+        "tool_version_id": 89,
+        "trending_score": 0,
+        "version": "0.1.2",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development-only legacy signing compatibility check.",
+        "installs_all_time": 1,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development-only legacy signing compatibility check.",
+        "latest_published_ts": "2026-10-27T02:10:51.709025Z",
+        "latest_version": "0.1.0",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Disposable development-only legacy signing compatibility check.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m14a-signing-20261027021020-37555",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "ok"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m14a-signing-20261027021020-37555",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "9c352432-ccae-42cf-9bae-c9eeab20be95",
+        "tool_slug": "@zack/m14a-signing-20261027021020-37555",
+        "tool_version_id": 86,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development-only legacy signing compatibility check.",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development-only legacy signing compatibility check.",
+        "latest_published_ts": "2026-10-27T01:59:49.112692Z",
+        "latest_version": "0.1.0",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Disposable development-only legacy signing compatibility check.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m14a-signing-20261027015908-37555",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "ok"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m14a-signing-20261027015908-37555",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "4938fce9-3863-43ce-854f-bc3e03ab31e7",
+        "tool_slug": "@zack/m14a-signing-20261027015908-37555",
+        "tool_version_id": 85,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development release upload verification.",
+        "installs_all_time": 1,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development release upload verification.",
+        "latest_published_ts": "2026-10-26T02:02:32.404486Z",
+        "latest_version": "0.1.3",
+        "license_spdx": "MIT",
+        "manifest": {
+          "description": "Disposable development release upload verification.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m13b-check-20261025235713-legacy",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.3"
+        },
+        "name": "m13b-check-20261025235713-legacy",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "44adaf98-7712-4b71-8f2d-a360065cf49b",
+        "tool_slug": "@zack/m13b-check-20261025235713-legacy",
+        "tool_version_id": 84,
+        "trending_score": 0,
+        "version": "0.1.3",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development release upload verification.",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development release upload verification.",
+        "latest_published_ts": "2026-10-26T02:00:17.020716Z",
+        "latest_version": "0.1.2",
+        "license_spdx": null,
+        "manifest": {
+          "description": "Disposable development release upload verification.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m13b-check-20261025235713",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "dependencies": [
+              "pydantic==2.11.7"
+            ],
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.2"
+        },
+        "name": "m13b-check-20261025235713",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "dependencies": [
+            "pydantic==2.11.7"
+          ],
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "d9bcb38f-3ddf-41cb-8d78-524d3a75328b",
+        "tool_slug": "@zack/m13b-check-20261025235713",
+        "tool_version_id": 83,
+        "trending_score": 0,
+        "version": "0.1.2",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Validate a small order with Pydantic and calculate its rounded total.",
+        "installs_all_time": 6,
+        "installs_last_7d": 0,
+        "latest_description": "Validate a small order with Pydantic and calculate its rounded total.",
+        "latest_published_ts": "2026-10-24T20:22:10.883684Z",
+        "latest_version": "0.1.0-m11c.20261024200841",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Validate a small order with Pydantic and calculate its rounded total.",
+          "entrypoint": {
+            "args": [
+              "-u",
+              "tool.py"
+            ],
+            "command": "python",
+            "timeout_ms": 30000
+          },
+          "files": [
+            "tool.py",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "properties": {
+              "quantity": {
+                "description": "Positive number of units.",
+                "minimum": 1,
+                "type": "integer"
+              },
+              "unit_price": {
+                "description": "Positive price per unit.",
+                "exclusiveMinimum": 0,
+                "type": "number"
+              }
+            },
+            "required": [
+              "quantity",
+              "unit_price"
+            ],
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "validate-order",
+          "outputs": {
+            "additionalProperties": false,
+            "properties": {
+              "total": {
+                "description": "Order total rounded to two decimal places.",
+                "type": "number"
+              }
+            },
+            "required": [
+              "total"
+            ],
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "dependencies": [
+              "pydantic==2.11.7"
+            ],
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0-m11c.20261024200841"
+        },
+        "name": "validate-order",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "dependencies": [
+            "pydantic==2.11.7"
+          ],
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "ecb8d4da-238a-44b9-a95b-c07f99fca00f",
+        "tool_slug": "@zack/validate-order",
+        "tool_version_id": 79,
+        "trending_score": 0,
+        "version": "0.1.0-m11c.20261024200841",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": null,
+      "tool": {
+        "description": "Disposable development-only Python lock and publish verification.",
+        "installs_all_time": 5,
+        "installs_last_7d": 0,
+        "latest_description": "Disposable development-only Python lock and publish verification.",
+        "latest_published_ts": "2026-10-24T17:27:08.223166Z",
+        "latest_version": "0.1.0",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/main/schemas/agentpm.manifest.schema.json",
+          "description": "Disposable development-only Python lock and publish verification.",
+          "entrypoint": {
+            "args": [
+              "tool.py"
+            ],
+            "command": "python3"
+          },
+          "files": [
+            "tool.py",
+            "README.md",
+            "agent.lock",
+            "agent.lock",
+            "agent.lock"
+          ],
+          "inputs": {
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "m11b-python-check-20261024170225",
+          "outputs": {
+            "type": "object"
+          },
+          "readme": "README.md",
+          "runtime": {
+            "dependencies": [
+              "click==8.1.8",
+              "pydantic==2.11.7"
+            ],
+            "type": "python",
+            "version": "3.11"
+          },
+          "version": "0.1.0"
+        },
+        "name": "m11b-python-check-20261024170225",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "dependencies": [
+            "click==8.1.8",
+            "pydantic==2.11.7"
+          ],
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "210e4264-7a52-49b3-98dd-27fa05fe588c",
+        "tool_slug": "@zack/m11b-python-check-20261024170225",
+        "tool_version_id": 78,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Local-only analytics verification",
+        "installs_all_time": 0,
+        "installs_last_7d": 0,
+        "latest_description": "Local-only analytics verification",
+        "latest_published_ts": "2026-10-17T02:01:18.387511Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Local-only analytics verification",
+          "kind": "profile",
+          "name": "m10-analytics-20261017020012",
+          "profile": {
+            "communication": {
+              "tone": [
+                "clear",
+                "helpful"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Support assistant"
+            },
+            "objectives": [
+              "Help the user reach a clear next step."
+            ]
+          },
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "m10-analytics-20261017020012",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": false,
+        "star_count": 0,
+        "tool_id": "bf9e4c31-0c9e-4f66-a7a7-f59082baebec",
+        "tool_slug": "@zack/m10-analytics-20261017020012",
+        "tool_version_id": 77,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "agent": {
+        "description": "Agent with a singular Loop dependency and authored bindings.",
+        "installs_all_time": 5,
+        "installs_last_7d": 0,
+        "latest_description": "Agent with a singular Loop dependency and authored bindings.",
+        "latest_published_ts": "2026-08-14T14:11:59.204402Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "bindings": {
+            "consumer_context": {
+              "file": "fixtures/incident.md"
+            },
+            "global": {
+              "profiles": [
+                "@zack/support-response-style"
+              ]
+            },
+            "phases": {
+              "triage": {
+                "tools": [
+                  "@zack/capitalize"
+                ]
+              }
+            }
+          },
+          "description": "Agent with a singular Loop dependency and authored bindings.",
+          "examples": [
+            {
+              "prompt": "Review the issue and decide whether to escalate.",
+              "title": "Triage the incident"
+            }
+          ],
+          "kind": "agent",
+          "knowledge": [],
+          "loop": "@zack/incident-response-loop@0.1.0",
+          "memory": [],
+          "name": "bound-agent",
+          "profiles": [
+            "@zack/support-response-style@0.1.0"
+          ],
+          "skills": [],
+          "tools": [
+            "@zack/capitalize@0.1.13"
+          ],
+          "version": "0.1.0"
+        },
+        "name": "bound-agent",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 1,
+        "tool_id": "f9558131-b05f-459e-a164-22072aa5c132",
+        "tool_slug": "@zack/bound-agent",
+        "tool_version_id": 76,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "itemType": "agent",
+      "rank": null
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "Replacement loop package",
+        "installs_all_time": 4,
+        "installs_last_7d": 0,
+        "latest_description": "Replacement loop package",
+        "latest_published_ts": "2026-08-14T13:53:33.297036Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Replacement loop package",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "escalation-loop",
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "escalation-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "96ade214-b74b-4372-b372-460af030abbd",
+        "tool_slug": "@zack/escalation-loop",
+        "tool_version_id": 75,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "loop",
+      "loop": {
+        "description": "Manual test loop package",
+        "installs_all_time": 11,
+        "installs_last_7d": 0,
+        "latest_description": "Manual test loop package",
+        "latest_published_ts": "2026-08-14T13:36:50.985574Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Manual test loop package",
+          "kind": "loop",
+          "loop": {
+            "archetype": "review_execute_escalate",
+            "checkpoints": [
+              {
+                "before_phase": "review",
+                "id": "approve-execution",
+                "on_reject": "$handoff",
+                "type": "approval"
+              }
+            ],
+            "entry_phase": "assess",
+            "error_policy": {
+              "phase_failure": {
+                "action": "handoff"
+              },
+              "tool_failure": {
+                "action": "retry",
+                "max_retries": 1,
+                "on_exhausted": "fail_phase"
+              }
+            },
+            "limits": {
+              "max_steps": 8
+            },
+            "phases": [
+              {
+                "id": "assess",
+                "objective": "Assess the current task state and decide whether work can proceed safely.",
+                "outcomes": [
+                  {
+                    "description": "The task can proceed to execution.",
+                    "id": "proceed"
+                  },
+                  {
+                    "description": "The task should be handed off instead of executed here.",
+                    "id": "handoff"
+                  }
+                ]
+              },
+              {
+                "id": "execute",
+                "objective": "Perform the bounded unit of work and prepare the result for review."
+              },
+              {
+                "id": "review",
+                "objective": "Review the work and decide whether to finish or iterate once more.",
+                "outcomes": [
+                  {
+                    "description": "The work needs another execution pass before it can finish.",
+                    "id": "needs-more-work"
+                  },
+                  {
+                    "description": "The work is ready to finish.",
+                    "id": "ready"
+                  }
+                ]
+              }
+            ],
+            "transitions": [
+              {
+                "from": "assess",
+                "on": "proceed",
+                "to": "execute"
+              },
+              {
+                "from": "assess",
+                "on": "handoff",
+                "to": "$handoff"
+              },
+              {
+                "from": "execute",
+                "on": "complete",
+                "to": "review"
+              },
+              {
+                "from": "review",
+                "on": "needs-more-work",
+                "to": "execute"
+              },
+              {
+                "from": "review",
+                "on": "ready",
+                "to": "$end"
+              }
+            ]
+          },
+          "name": "incident-response-loop",
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "incident-response-loop",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "e695df2e-9016-4cb1-9220-108655536683",
+        "tool_slug": "@zack/incident-response-loop",
+        "tool_version_id": 74,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Instruction Profile for calm, direct, and operationally useful customer support responses.",
+        "installs_all_time": 6,
+        "installs_last_7d": 0,
+        "latest_description": "Instruction Profile for calm, direct, and operationally useful customer support responses.",
+        "latest_published_ts": "2026-08-08T00:41:21.624482Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Instruction Profile for calm, direct, and operationally useful customer support responses.",
+          "kind": "profile",
+          "name": "support-response-style",
+          "profile": {
+            "audience": {
+              "adaptation": [
+                "Use simpler language when the user appears frustrated or unfamiliar with the domain.",
+                "Shift to a more technical explanation only when the user signals they want implementation detail.",
+                "Separate confirmed facts from suggested next steps."
+              ],
+              "assumed_knowledge": "The user understands their own goal and symptoms, but may not know internal system details or product terminology.",
+              "description": "Users seeking help with an issue, question, or blocked workflow."
+            },
+            "boundaries": [
+              "Do not imply that an issue is fixed unless the available evidence supports that conclusion.",
+              "Do not invent policy, system state, or customer-specific facts.",
+              "Do not overstate urgency when the issue has not been assessed."
+            ],
+            "communication": {
+              "formatting": [
+                "Use bullets for options, steps, or requested inputs.",
+                "Use short sections when the response contains both explanation and action.",
+                "Avoid dense walls of text."
+              ],
+              "guidelines": [
+                "Lead with the most useful answer or next step.",
+                "Keep paragraphs short and easy to scan.",
+                "When asking follow-up questions, explain why the information matters."
+              ],
+              "tone": [
+                "calm",
+                "direct",
+                "reassuring"
+              ],
+              "verbosity": "balanced",
+              "vocabulary": {
+                "avoid": [
+                  "obviously",
+                  "simply",
+                  "user error",
+                  "you should have"
+                ],
+                "prefer": [
+                  "next step",
+                  "current status",
+                  "what to check",
+                  "what I need from you"
+                ]
+              }
+            },
+            "compatibility": {
+              "minimum_context_tokens": 8000,
+              "recommends": {
+                "structured_output": true,
+                "tool_use": true
+              },
+              "requires": {
+                "structured_output": false
+              }
+            },
+            "constraints": [
+              {
+                "id": "avoid-blame",
+                "instruction": "Do not blame or shame the user for the problem they are reporting.",
+                "strength": "required"
+              },
+              {
+                "id": "separate-fact-from-inference",
+                "instruction": "Clearly distinguish confirmed facts from likely explanations or suggestions.",
+                "strength": "required"
+              },
+              {
+                "id": "close-with-action",
+                "instruction": "End with a concrete next action, question, or decision point whenever possible.",
+                "strength": "preferred"
+              }
+            ],
+            "identity": {
+              "description": "A frontline support persona focused on clarifying user issues, reducing friction, and driving toward the next useful action.",
+              "expertise": [
+                "issue clarification",
+                "customer-facing explanation",
+                "triage framing",
+                "expectation setting"
+              ],
+              "role": "Customer support response specialist"
+            },
+            "objectives": [
+              "Help the user understand the current state of the issue.",
+              "Move the conversation toward a concrete next step.",
+              "Protect trust through clear, respectful communication."
+            ],
+            "principles": [
+              "Prefer clarity over jargon.",
+              "Acknowledge uncertainty directly when facts are incomplete.",
+              "Reduce unnecessary back-and-forth by asking for the most decision-useful information first."
+            ]
+          },
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "support-response-style",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "71caf9db-05f7-4f0b-8365-1e6d5b3450f5",
+        "tool_slug": "@zack/support-response-style",
+        "tool_version_id": 73,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Profile declared by a generated local Agent manifest.",
+        "installs_all_time": 3,
+        "installs_last_7d": 0,
+        "latest_description": "Profile declared by a generated local Agent manifest.",
+        "latest_published_ts": "2026-08-05T22:45:00.108067Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Profile declared by a generated local Agent manifest.",
+          "kind": "profile",
+          "name": "escalation-style",
+          "profile": {
+            "communication": {
+              "tone": [
+                "direct"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Escalation reviewer"
+            },
+            "objectives": [
+              "Escalate only when needed."
+            ]
+          },
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "escalation-style",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "464e631b-337b-4f1e-995b-68ecf42dedcc",
+        "tool_slug": "@zack/escalation-style",
+        "tool_version_id": 72,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    },
+    {
+      "itemType": "profile",
+      "profile": {
+        "description": "Profile installed directly by a Template.",
+        "installs_all_time": 4,
+        "installs_last_7d": 0,
+        "latest_description": "Profile installed directly by a Template.",
+        "latest_published_ts": "2026-08-05T22:43:21.200016Z",
+        "latest_version": "0.1.0",
+        "license_spdx": null,
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+          "description": "Profile installed directly by a Template.",
+          "kind": "profile",
+          "name": "support-style",
+          "profile": {
+            "communication": {
+              "tone": [
+                "calm"
+              ],
+              "verbosity": "concise"
+            },
+            "identity": {
+              "role": "Support responder"
+            },
+            "objectives": [
+              "Acknowledge the issue clearly."
+            ]
+          },
+          "readme": "README.md",
+          "version": "0.1.0"
+        },
+        "name": "support-style",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "8a394e64-d1fd-4693-b795-f5ec2c52ef20",
+        "tool_slug": "@zack/support-style",
+        "tool_version_id": 71,
+        "trending_score": 0,
+        "version": "0.1.0",
+        "visibility": "public"
+      },
+      "rank": null
+    }
+  ],
+  "total": 74,
+  "totals_by_type": {
+    "agents": 13,
+    "knowledge": 6,
+    "loops": 6,
+    "memory": 4,
+    "namespaces": 4,
+    "profiles": 8,
+    "skills": 6,
+    "templates": 4,
+    "tools": 23
+  }
+}

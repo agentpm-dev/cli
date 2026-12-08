@@ -1,0 +1,13 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/profile/ProfileModal.test.tsx (2 tests) 40ms
+ ✓ src/components/docs/CodeCopyButtons.test.tsx (1 test) 41ms
+ ✓ src/components/packages/ClipboardAccessibility.test.tsx (3 tests) 60ms
+ ✓ src/app/explore/page.test.tsx (4 tests) 68ms
+
+ Test Files  4 passed (4)
+      Tests  10 passed (10)
+   Start at  19:02:18
+   Duration  1.21s (transform 176ms, setup 251ms, collect 677ms, tests 209ms, environment 1.45s, prepare 163ms)
+

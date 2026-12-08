@@ -1,0 +1,342 @@
+{
+  "status": "pass",
+  "baseline_ref": "f4d8e56b82046abc21762a163287cc0e50f92c00",
+  "checks": [
+    {
+      "q": "github",
+      "sort": "Relevance",
+      "filters": {},
+      "total": 24,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 1,
+      "cursor_tested": false
+    },
+    {
+      "q": "github",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 9,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Trending",
+      "filters": {},
+      "total": 24,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 1,
+      "cursor_tested": false
+    },
+    {
+      "q": "github",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 9,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Newest",
+      "filters": {},
+      "total": 24,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 1,
+      "cursor_tested": false
+    },
+    {
+      "q": "github",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 9,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Most downloaded",
+      "filters": {},
+      "total": 24,
+      "cursor_tested": true
+    },
+    {
+      "q": "github",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 1,
+      "cursor_tested": false
+    },
+    {
+      "q": "github",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 9,
+      "cursor_tested": true
+    },
+    {
+      "q": "githu",
+      "sort": "Relevance",
+      "filters": {},
+      "total": 24,
+      "cursor_tested": true
+    },
+    {
+      "q": "githu",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 1,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 9,
+      "cursor_tested": true
+    },
+    {
+      "q": "githu",
+      "sort": "Trending",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Newest",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Most downloaded",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "githu",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Relevance",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Relevance",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Trending",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Trending",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Newest",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Newest",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Most downloaded",
+      "filters": {},
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["tool"],
+        "tool_runtimes": ["python"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    },
+    {
+      "q": "missing-exact-fixture",
+      "sort": "Most downloaded",
+      "filters": {
+        "kinds": ["agent", "skill", "template"],
+        "licenses": ["MIT"]
+      },
+      "total": 0,
+      "cursor_tested": false
+    }
+  ],
+  "unchanged_ranking_sql": {
+    "_SQL_TOOLS_RELEVANCE_TOTALS_STRICT": "a57eaad585ccb1c09cfed95552e00b3bdca73e66221ab72fee008d8a15972695",
+    "_SQL_TOOLS_RELEVANCE_TOTALS_RELAXED": "9d2239ec686de811abc0b5b4340dbf666c27ac6e1667e6a92a57ab3701b98785",
+    "_SQL_TOOLS_NEWEST_TOTALS_EN": "ca7531dc41cff8596c275ba8506fa2031599c0c078625d2bba2128445efad366",
+    "_SQL_TOOLS_MOST_DOWNLOADED_TOTALS_EN": "f5a2000e87f7bdc57e2e993b8e82f05ad3019e0ad182eb344bce32aa64da67ec",
+    "_SQL_TOOLS_TRENDING_TOTALS_EN": "f4aa7df2bcfc2da445ccaffb701caf87312e75d5aa11d8967ea1d4c3f831b5d1",
+    "_SQL_TOOLS_KIND_TOTALS_STRICT": "f2ca20fed5a475fc6e48892b414c8d376f8941a4b41447a84e6f7c15257217e4",
+    "_SQL_TOOLS_KIND_TOTALS_RELAXED": "e57d1321c45ff8fb9430ee07685a1ee28ade15f420e4a6361dfde6b84f325106",
+    "_SQL_NS_RELEVANCE_TOTALS_STRICT": "ebfe2c73ae85030079a4c83afdbc2c8512e5b30739ee8e46abc47c90b8b48a4d",
+    "_SQL_NS_RELEVANCE_TOTALS_RELAXED": "274f4f5f14c2b63c53a9ed7f2a36a13845603c77cebcfe0f55d7bfc6d8328d07",
+    "_SQL_NS_NEWEST_TOTALS_EN": "5d44eb21b4860f7eb61ea490be646fc8f5568b62fd8561a82d8392136f8b4e44"
+  }
+}

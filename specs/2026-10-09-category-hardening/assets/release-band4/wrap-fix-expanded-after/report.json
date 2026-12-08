@@ -1,0 +1,159 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 5889,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ],
+      "textNodes": 70,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.139,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.339,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 8922,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 9971,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

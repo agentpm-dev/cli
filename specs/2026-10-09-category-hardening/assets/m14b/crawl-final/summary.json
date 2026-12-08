@@ -1,0 +1,186 @@
+{
+  "cold_paced": 40,
+  "burst_service_calls": 30,
+  "other_read_statuses": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "render_saturation_observed": false,
+  "status": "pass",
+  "phases": {
+    "cold-paced": {
+      "requests": 40,
+      "statuses": {
+        "200": 40
+      },
+      "p50_ms": 122.20100000000002,
+      "p95_ms": 158.85833399999956,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "warm-setup": {
+      "requests": 1,
+      "statuses": {
+        "200": 1
+      },
+      "p50_ms": 6.738624999999956,
+      "p95_ms": 6.738624999999956,
+      "cache_hits": 1,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "warm-hit": {
+      "requests": 1,
+      "statuses": {
+        "200": 1
+      },
+      "p50_ms": 7.359375,
+      "p95_ms": 7.359375,
+      "cache_hits": 1,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "conditional": {
+      "requests": 1,
+      "statuses": {
+        "304": 1
+      },
+      "p50_ms": 6.035084000001007,
+      "p95_ms": 6.035084000001007,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "private": {
+      "requests": 1,
+      "statuses": {
+        "404": 1
+      },
+      "p50_ms": 5.165208000000348,
+      "p95_ms": 5.165208000000348,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "thumbnail-sample": {
+      "requests": 8,
+      "statuses": {
+        "200": 8
+      },
+      "p50_ms": 147.914084,
+      "p95_ms": 308.0151659999992,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "cache-prime": {
+      "requests": 16,
+      "statuses": {
+        "200": 16
+      },
+      "p50_ms": 112.09462499999972,
+      "p95_ms": 129.6888340000005,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "warm-burst": {
+      "requests": 48,
+      "statuses": {
+        "200": 30,
+        "503": 18
+      },
+      "p50_ms": 101.17104199999812,
+      "p95_ms": 117.27300000000105,
+      "cache_hits": 30,
+      "upstream_503": 18,
+      "render_busy": 0
+    },
+    "window-recovery": {
+      "requests": 1,
+      "statuses": {
+        "200": 1
+      },
+      "p50_ms": 4.8715419999971346,
+      "p95_ms": 4.8715419999971346,
+      "cache_hits": 1,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "shared-budget": {
+      "requests": 1,
+      "statuses": {
+        "503": 1
+      },
+      "p50_ms": 3.4512499999982538,
+      "p95_ms": 3.4512499999982538,
+      "cache_hits": 0,
+      "upstream_503": 1,
+      "render_busy": 0
+    },
+    "shared-recovery": {
+      "requests": 1,
+      "statuses": {
+        "200": 1
+      },
+      "p50_ms": 3.65849999999773,
+      "p95_ms": 3.65849999999773,
+      "cache_hits": 1,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "cold-burst": {
+      "requests": 12,
+      "statuses": {
+        "200": 12
+      },
+      "p50_ms": 1037.6342919999988,
+      "p95_ms": 1707.1496249999982,
+      "cache_hits": 0,
+      "upstream_503": 0,
+      "render_busy": 0
+    },
+    "render-recovery": {
+      "requests": 1,
+      "statuses": {
+        "200": 1
+      },
+      "p50_ms": 4.771541000001889,
+      "p95_ms": 4.771541000001889,
+      "cache_hits": 1,
+      "upstream_503": 0,
+      "render_busy": 0
+    }
+  },
+  "limits": "Unchanged production shared policy: 30/second; 1800/minute; in-memory fixture storage, per-client identity.",
+  "scope": "Synthetic local service DTOs, real API route/limiter and Next renderer. Window recovery uses fixture clock advancement; render latencies are wall time. Not production/storage-backend capacity evidence."
+}

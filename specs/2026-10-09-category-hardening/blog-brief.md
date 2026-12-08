@@ -1,5 +1,13 @@
 # Content handoff
 
+M12C adds an evidence-led navigation contract: new pages, explicit anchors,
+direct tab selections and per-entry history have different scroll intent.
+Frame traces caught Firefox jumps hidden by final coordinates and a Chromium
+historic-fragment race. This could support a future reliability article after
+real Pixel/iOS gesture acceptance, independent review and deployment; do not
+claim that the original native symptom is fixed from local automation. See
+[M12C evidence](m12c-verification.md).
+
 M10A’s first visual checkpoint adapts the Agent page pattern to Tools: a real
 Interface and Runtime & execution view, schema-validated starter input or an
 honest file fallback, neutral output variants and name-only environment copying.
@@ -155,3 +163,119 @@ Template strict-signature support, safety certification or a released deployment
 Builder checks pass; owner final visual acceptance is confirmed. The user confirmed Claude review passed with no findings and all hosted CI passed. M10B is complete; no release/deployment announcement is authorized.
 See [M10B evidence](m10b-verification.md). Keep this internal until the normal
 content pipeline requests a public brief.
+
+
+## M11A internal note — editorial selection is not popularity
+
+A single reviewed Agent release can be featured predictably without tying the
+choice to metrics or silently promoting a replacement when it disappears.
+Configuration history and live anonymous eligibility are deliberately separate:
+curation chooses the reference; public visibility decides whether it can appear.
+Potential future content can explain this distinction alongside package-wide
+metrics and publisher-local pins. No actual showcase package, final hero redesign,
+release announcement or public article is part of M11A. Claude review passed with no remaining findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29). Production selection/activation remains in Release Band 4.
+See [D10](m11a-d10-curation.md) and [verification](m11a-verification.md).
+
+## M11B: shareable Agent Package identity (builder handoff)
+
+Potential future Developer-sharing angle: one public image URL can carry actual
+selected package identity, authored component families and an exact install
+command across Markdown, HTML and BBCode, while ordinary package links gain
+kind-specific previews. The web and PNG share one face; a PNG cannot contain real
+copy controls. Latest is a deliberate sharing policy, independent of pinned
+curation. Explain signed versus verified and declared versus evaluated. External
+proxy freshness and historical public-image retention are real limits, not hidden
+implementation trivia. Keep this as planning input: M11B independent Claude review passed with no new findings (user-confirmed
+2026-11-29); all hosted CI also passed (user-confirmed 2026-11-29). This is not a released feature or an authorized
+public announcement.
+
+## M12A: showing the complete authored system first
+
+Future content could contrast scattered project instructions/capabilities with
+one versioned Agent Package, using the same real package in the hero Card and
+readable declaration excerpt. Composition should explain the authored system,
+not claim local execution readiness. Editorial selection and cross-kind discovery
+are distinct: genuine low activity receives a recent-release fallback rather than
+a fabricated balanced ecosystem. A short once-only reveal can explain composition
+while reduced-motion/no-script visitors receive the same complete diagram. This
+is builder handoff material; Zack confirmed visual acceptance on 2026-11-29.
+Zack also confirmed independent Claude review passed with no findings on 2026-11-29.
+Zack confirmed all hosted CI passed on 2026-11-29, completing M12A. Production
+release remains pending; M12B acceptance is separate. No public
+announcement is authorized here.
+
+## M12B: finishing an already approved homepage
+
+No separate announcement is proposed for this polish pass. [Verification](m12b-verification.md)
+records readable captions, visible keyboard focus and real versus simulated
+account-state acceptance. These can support a future accessibility/process
+example, but do not establish full WCAG certification. Zack confirmed M12B
+independent Claude review passed with no findings and all hosted CI passed on
+2026-11-29, completing M12B. Production release remains pending.
+
+
+## M13A: useful browsing without changing search relevance
+
+A future product walkthrough can show one live Registry list for Agent Packages,
+independently reusable Components and Templates, with actual per-kind metadata
+instead of eight interchangeable cards. Keep editorial Featured separate from
+measured Trending; explain the automatic Newest fallback and explicit sort choice.
+The engineering angle is preserving existing query/cursor semantics while indexing
+manifest facets before allowing filter-only browsing. [Builder evidence](m13a-verification.md)
+contains parity, PostgreSQL/Pyway and browser verification. Do not announce release,
+independent review or native-device acceptance before those gates pass.
+
+
+### M13B implementation note — 2026-12-01
+
+Publisher catalogs now separate any-kind curated pins from one scoped Explore catalog,
+sharing controls and enriched rows. Useful future walkthrough: select a mixed set of
+Component kinds, inspect exact release activity, and contrast author-signature policy
+with release evidence. Independent Claude review and owner visual acceptance are approved
+(user-confirmed 2026-12-01), as is the real signed-in pinning/moving/removing smoke.
+All hosted CI passed after the cross-spawn fix (user-confirmed 2026-12-01).
+M13B is complete; production deployment and native-device acceptance are not claimed.
+
+### M14A builder note — 2026-12-01
+
+The new category explanation can support a future developer introduction: why
+reuse the complete authored system, how independently versioned Components fit,
+and why installation and execution remain separate. Use the real selected public
+release when demonstrating a package; do not copy the mock's old snapshot or
+imply universal Runner compatibility. [D18 and verification](m14a-verification.md)
+capture the narrative and source boundaries. Claude review passed with no findings
+and owner visual inspection passed (user-confirmed 2026-12-01). The user also
+confirmed the reader comprehension/copy item complete. All hosted CI passed
+(user-confirmed 2026-12-01), completing M14A. This is
+an editorial lead for the later content pipeline, not a published announcement.
+
+
+### M14B builder note — 2026-12-07
+
+Potential follow-up: how selected public package identities become both readable social
+Cards and small search thumbnails without treating authored declarations as verification.
+Use [verification](m14b-verification.md) for exact-version/public-only checks, sitemap feed
+isolation and local capacity limits. Search engines choose indexing and images; no rich-result
+or discovery outcome is promised. Pricing remains $0/$7/$19 and account/provider behavior
+is unchanged. Owner visual inspection is approved and auth is reported working
+(2026-12-07); the formal live auth-form smoke is deferred to Release Band 4.
+Claude review passed with no findings and all hosted CI passed (user-confirmed
+2026-12-07), completing M14B. Deployment and deferred release checks are not claimed.
+This is an editorial lead, not a release announcement.
+
+### M14C builder note — 2026-12-07
+
+Potential later developer lesson: rendered contrast, real keyboard operation and
+progressive disclosure can expose defects that token comparisons or an automated
+score miss. Examples include the dark inline-code/light-preference mismatch,
+the Template details-host tabindex and off-screen sticky docs navigation.
+[Verification](m14c-verification.md) retains reproductions and scope boundaries.
+Claude review passed with no remaining findings (user-confirmed 2026-12-07).
+Chrome narrow-layout/high-zoom visual acceptance is user-confirmed; remaining
+VoiceOver and visual acceptance are now owner-confirmed for the follow-up. The user confirmed CI passed for the reviewed
+base; the later VoiceOver follow-up (dialog context, persistent copy feedback and
+paired statistics) has owner speech acceptance. Later profile-dialog, cross-tab
+metadata and publication-speech changes also have owner speech/visual acceptance.
+Claude re-review passed with no new findings (owner-confirmed); all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
+Release Band 4 deployment checks remain open. Do not
+describe this work as WCAG certification or an accepted release yet.

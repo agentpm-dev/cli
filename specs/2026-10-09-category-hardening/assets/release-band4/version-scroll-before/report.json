@@ -1,0 +1,29 @@
+{
+  "status": "baseline_captured",
+  "engine": "chromium",
+  "browser": "158.0.8127.108",
+  "baseline": true,
+  "rows": [
+    {
+      "width": 1440,
+      "picker": "header-tool-version",
+      "error": "test requires a second actual published release"
+    },
+    {
+      "width": 1440,
+      "picker": "sticky-tool-version",
+      "error": "test requires a second actual published release"
+    },
+    {
+      "width": 390,
+      "picker": "header-tool-version",
+      "error": "test requires a second actual published release"
+    },
+    {
+      "width": 390,
+      "picker": "sticky-tool-version",
+      "error": "test requires a second actual published release"
+    }
+  ],
+  "scope": "Actual local Tool releases and actual header/sticky selectors; unit cases cover all eight kinds."
+}

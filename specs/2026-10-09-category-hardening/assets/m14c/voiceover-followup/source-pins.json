@@ -1,0 +1,27 @@
+{
+  "agentpm-web": {
+    "base_commit": "8c801d53c937e154c7ac6696bfa0b390ed09f91c",
+    "sha256": {
+      "scripts/check-accessibility-keyboard.mjs": "1160645e880f479fefaff38850929bf28735d06782ffaf92310310585e17a69c",
+      "scripts/check-accessibility-states.mjs": "19ff9b9a35de38afe865c63c1c7045347c6b2f8d20d7f51d6681b3c44234a4e2",
+      "src/app/loops/[loopId]/[version]/layout.test.tsx": "b2810e3eab94caa0a71f525c140822ce9fe64e5886076cdd8c84d4f9d1e64e89",
+      "src/components/Feedback.test.tsx": "64860e44b1a6a6aa165de2e334f85222a57e140ec7b9e70ab77d789a9875c01b",
+      "src/components/Feedback.tsx": "17b0720e507dec2474e4d952ef6d698f7c7fca05bbad1fb5dcedee3d0f010d54",
+      "src/components/docs/CodeCopyButtons.test.tsx": "2dcf0cb4bda08610f67f876cb5a42624ce3156472d9cb0c5df1efdd7ca4d14c6",
+      "src/components/docs/CodeCopyButtons.tsx": "938cffc2f9fdf978552afaebf30ba5436e4d15dc4845fd51da9db070ef0dafdd",
+      "src/components/packages/CardCopy.tsx": "0232b42a4dd30766851d8bd14c7489d3d5ac465af85dc997804234e53d0fd3a7",
+      "src/components/packages/ClipboardAccessibility.test.tsx": "35b3beb1f0efbc58e4481781f2983f50c000f7e462e012c076d34001810abb5d",
+      "src/components/packages/CopyableHash.test.tsx": "a3d832d406c4e055445958c70ec967b5ba6a6ae3e79ff026c96d2a45f39cc5f4",
+      "src/components/packages/CopyableHash.tsx": "965d994b10b26f7bccde9fde6fe36a9f22f9dd320682cc9368651629ec1d75aa",
+      "src/components/packages/PackagePrimitives.test.tsx": "2f9310fb0f2a3b3ec9e52798a54b901715234372ba41f1e5c7d4af0a30867afc",
+      "src/components/packages/PackagePrimitives.tsx": "a12158aa1135ddeb3e52c728bcda6b53287097ec50853b925583eff4fb95188b",
+      "src/components/ui/CodeBox.tsx": "a85b6d8b756d7e7bcb4ffab4da419b71939281b366d5434d77f9f2d01db26873"
+    }
+  },
+  "agentpm-api": {
+    "base_commit": "c25cbd4f9d05c737f9cfb3295b0a2e8e3169e277",
+    "sha256": {
+      "docs/v0.1/getting-started/explore-the-registry.mdx": "065c03919283db428029a02f8f70b72115a4ed86a3f0a77e5e839fb174a01a59"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "agentpm-web": {
+    "base_revision": "f89520c7612e25b42f6d3b9c8579a5ef509f71d0",
+    "files": {
+      "src/app/explore/CatalogResults.tsx": "a065a892896998e0ac7d0a47c9e76bcb925699be4e4a7493398fc6e165a106ff",
+      "src/app/explore/ExploreActiveFilters.tsx": "e116c600901f5a062f0bd06f5f13c98ca57276d0f8de349bf2de93b9cba5a39b",
+      "src/app/explore/ExploreCatalog.tsx": "ffddcda3918e1da222030ee5f3de3c7c46b59412aa1545a9c963d62299da57c1",
+      "src/app/explore/ExploreCategoryShortcuts.test.tsx": "25a9bf030f8c9b615c743a5da6625078d6e6f7673ef7b078550f9bb2962378bd",
+      "src/app/explore/ExploreCategoryShortcuts.tsx": "02dd25fdef94486577b8fa66164b2157d3110de9a5d75852221e57f7ef43444f",
+      "src/app/explore/ExploreDiscoveryHeader.tsx": "fb04ef37cba95a2cbf9da78b5f09bb23b641ec5209cbea3abcdc186eb1910c29",
+      "src/app/explore/ExploreFiltersRail.test.tsx": "de41e7c22300e1c51afcc715e6d2ddcc59133e0d4159e5f7abb4df0c1e12674d",
+      "src/app/explore/ExploreFiltersRail.tsx": "6e3be29c573d88596131b6129af039d9b05cf397e9c6738e77a8f1a3a762db5e",
+      "src/app/explore/ExploreSearchClient.tsx": "4eaebe831f1fc9ece22136e73a9849f36e356631461a90cda7eac4a1b13a7650",
+      "src/app/explore/ResultsWhenReady.tsx": "ddf6b65123ba5767b853374d33b70f2c136abf467c74e4e72a9737f01a9abd48",
+      "src/app/explore/layout.tsx": "c087c7128a371a47e6841b4c58e2d2b97837786d5d901cc31e37cb1888e062aa",
+      "src/app/explore/page.tsx": "99e70f3e1ffb1c18945dc648a85a745f8e30f5b41287781e07b9e32ba2ba1456",
+      "src/app/namespaces/[namespaceId]/NamespaceFrame.test.tsx": "ff27b48e84c516b934ee493c286e79a6785d85f9112ffe7a16d592857819a863",
+      "src/app/namespaces/[namespaceId]/NamespaceFrame.tsx": "879517b0430c5d22b07fc14a9e1283a58cf74539f5d4e9f879dc1e182477f1b3",
+      "src/app/namespaces/[namespaceId]/NamespacePinControls.test.tsx": "e7ef4cc1531c54589effb130a2239a17a7fb2bd397221f812bbf9787329e14ae",
+      "src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx": "017501106db78dea130ee1f3835cf28b0348b4074b0757cfd7ff03147919846a",
+      "src/app/namespaces/[namespaceId]/NamespaceSearchClient.tsx": "8402c4fde5d278a8c562fea17060e73591ee090670b9a0b24b750311a22937ab",
+      "src/app/namespaces/[namespaceId]/layout.test.tsx": "7208e9580ac0833a673c6f80b4e2f5533041158add13b2f9de708509ef51870a",
+      "src/app/namespaces/[namespaceId]/layout.tsx": "665206f0cd53191815c9316bb4574a6ccbe855d7491c5c9f4ef98d481ba1cebf",
+      "src/app/namespaces/[namespaceId]/page.test.tsx": "d4a34d3b149e8ea3d2e60bf867d41bfa96484903eb6ca50822c468185da39ae5",
+      "src/app/namespaces/[namespaceId]/page.tsx": "b53260a8127b61cf5b7039568004c31c3d001ac3b7c4c163d7ec7b60f87339f1",
+      "src/components/packages/PackageDetailFrame.tsx": "326a52622462f7211c3adae4a0e600abac514a0225af70ba57c10a40e20acb94",
+      "src/components/packages/PackageRow.tsx": "b29b03c7187f41a439d32f3213585ee4973f9b22aed3d0a92889eba270df4033",
+      "src/components/packages/useDockedIdentity.ts": "86ed87c2ef4eb52581f415163d64d008d391431465aa56bf5f9f05d1092fc19e",
+      "src/components/search/SearchResultsMessage.tsx": "7dbca989edc34529ffa23581d344d007e253593a6afea33977592bef8dfc9ffb",
+      "src/lib/explore-discovery.ts": "86c3ea8bccdc41d433a991ab882b48cb01d25908d662c927c1c2c251b277c2db",
+      "src/lib/get-namespace.test.ts": "cb10f02ff6599523313907f4e6c1c974e6354ffcf076b396923cf19ad7262dc2",
+      "src/lib/get-namespace.ts": "c556d34c69940466a0c5ce4cfcb5382eea96a0b60fcb4689898fad2a78d40464",
+      "src/lib/namespace-catalog.ts": "c1ed1d56b3912d7f988b12a0964a12bfb2da9ab4981cabe4c37533cd6f4c2483",
+      "src/types/namespaces.ts": "0d5169c111ff1cc8aa1ed5d91a3b08a5c86891c118b88b2bd3e9c4150e685614"
+    }
+  },
+  "agentpm-api": {
+    "base_revision": "6731309aec1b70964a005759c39fe9eb80f5a3bb",
+    "files": {
+      ".github/workflows/release-contract.yml": "e1889f8ece6e5403645c7300d7f50220336971f9e4df1b5dd4c352028383478a",
+      "app/tools/application/namespaces.py": "90d05dbe078f5688ef7651a6ea63f87ca99e8437973c676328cd09bcfb1e1c96",
+      "app/tools/common/dtos.py": "a0507cc636aad6f46ccc6a4454181797260b6fc71d48c772200ca823a8c67b45",
+      "docs/v0.1/getting-started/explore-the-registry.mdx": "cb8c7e545695a47d4747fa69b699bed9aaf530217c51569d2594173fb68e3577",
+      "tests/test_explore_browse.py": "c35288b30c1778a325e8143ff817c6859dd2533ec2da8073f57951d8b0682666",
+      "tests/test_namespace_catalog.py": "e1f0b36b84cb5d9f2abc3269e395e7979110938c84f28aa6fdf7a28e71b1de78",
+      "tests/test_namespace_helpers.py": "fac3a5dfef9fef98b4a0a7c903ac0231643b2367f50c5d3970d78cb07b6bc5e6"
+    }
+  },
+  "built_web_runtime_matches": true,
+  "build_id": "pGBKRmey5C9v3NMkmK0Pq",
+  "approved_references": {
+    "05-namespace-catalog-final.html": "5659c8e1199699fd85a998cfd587a8605314460d7c4705e9a48ab72e14bc39a7",
+    "05-namespace-catalog-final-design-notes.md": "f2608c077850cf45ab155ea5051453a0574c016384021e07ff6779a2bbf670cd",
+    "AgentPM_Stage2_Web_Design_Decisions_Handoff.md": "7cfd5f0f425625cdd3d873dc91d6c7b34d9c031d2cd3e84d7c66bf255b2c5eba"
+  },
+  "planning": {
+    "base_revision": "3c6d711925936185029f05c7f6908332445f8eab",
+    "files": {
+      "spec.md": "e85ea822b276bc694f6f66e3d1276982c13d6e771d56fd7e2e83d8cad45561e9",
+      "tasks.md": "e8558c6545ec28d79661fd9627ca35b9f5986b65b14b0d0948ddc42ffda8429b",
+      "test-plan.md": "9b8c64b74e9843088b4f00c53e989b206dcc143c78ede8345e498fb54891531d",
+      "m13b-verification.md": "6ea1603a15be5b3f8a80482d25fafda460fe1749be29ee50008d492e6f3fc038"
+    }
+  },
+  "post_review_visual_followups": {
+    "src/app/namespaces/[namespaceId]/page.tsx": {
+      "sha256": "7a6706396b9b30ec3fbb4299b9a27778287f8cd85c95d17b5473dadda38eb8c5",
+      "change": "Owner-requested rounded-full header avatar; original build/browser pins above predate this one-class change.",
+      "verification": "Initially scoped Prettier/diff checks; subsequently covered by 998 web tests, typecheck/lint and production build in the dependency-security follow-up. Original browser captures predate the avatar refinement."
+    }
+  },
+  "dependency_security_followup": {
+    "record": "dependency-security-followup.json",
+    "pnpm-lock.yaml": "f6f006685c94d4bd1aa31b741906fc5401a11697bfbd2e904f23126f31192fa3"
+  }
+}

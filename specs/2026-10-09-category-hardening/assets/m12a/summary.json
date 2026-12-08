@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "recorded_at": "2026-11-29T22:17:12.600079+00:00",
+  "milestone": "12A",
+  "scope": "Local homepage implementation verification; no production writes, publication or paid model calls.",
+  "web_tests": 865,
+  "web_test_files": 114,
+  "api_tests": 1061,
+  "api_subtests": 436,
+  "api_skipped": 205,
+  "native_web_checks": {
+    "test": 0,
+    "typecheck": 0,
+    "lint": 0,
+    "build": 0,
+    "existing_lint_warnings": 5
+  },
+  "python_hooks": {
+    "black": 0,
+    "isort": 0,
+    "flake8": 0,
+    "mypy": 0,
+    "pylint": 0,
+    "bandit": 0,
+    "pyupgrade": 0,
+    "trailing-whitespace": 0,
+    "end-of-file": 0,
+    "merge-conflict": 0
+  },
+  "linted_scaffold_kinds": 8,
+  "browser_states": 9,
+  "exact_clipboard_comparisons": 40,
+  "claude_review_passed": true,
+  "operator_signoff": true,
+  "hosted_ci_complete": true,
+  "pending": [
+    "M12B final homepage acceptance",
+    "Release Band 4 deployment/external checks",
+    "M13A populated no-query Explore CTA integration"
+  ],
+  "discovery_activity_floor": 6,
+  "discovery_maximum": 9,
+  "trending_excludes_inactive_fillers": true,
+  "follow_up_checks": {
+    "six_package_boundary": "pass, full API suite and Python hooks",
+    "starter_copy_and_component_link": "26 targeted tests passed",
+    "component_link_browser": "parent and all six child kinds selected",
+    "hero_height": "135px both tabs; no Card movement; 11 targeted tests passed",
+    "final_captures": "assets/m12a/final-refinements",
+    "build": "pass before tagline-only footer follow-up; no rebuild for that copy change",
+    "m12b_checklist_audit": "12 resolved; 3 open: remaining visible-focus/contrast verification, authenticated acceptance and final review; keyboard reachability owner-confirmed",
+    "footer_copy": "Approved mock tagline; scoped Prettier/ESLint and 6 existing Shell tests passed",
+    "owner_scope_decisions": "2026-11-29: current global ranking and compact Components link approved; populated group-specific Trending journeys assigned to M13A",
+    "m12b_keyboard": "Every homepage field and link accessible using Tab, user-confirmed 2026-11-29; visible-focus/contrast verification remains open"
+  },
+  "operator_signoff_scope": "M12A homepage visual acceptance, user-confirmed 2026-11-29; M12B remains open",
+  "claude_review_confirmation": "Passed with no findings, user-confirmed 2026-11-29; delivered M12A scope",
+  "hosted_ci_confirmation": "All CI passed, user-confirmed 2026-11-29; M12A complete, M12B remains open"
+}

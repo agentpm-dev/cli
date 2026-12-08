@@ -1,0 +1,44 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 390,
+      "status": 200,
+      "textResize": "Computed text and line heights doubled; simulated text enlargement, not a browser zoom claim.",
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 37339,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ],
+      "textNodes": 17,
+      "contrast": [],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

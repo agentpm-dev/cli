@@ -1,0 +1,14 @@
+Generate a project from a published or local workflow template
+
+Usage: agentpm new [OPTIONS] <TEMPLATE_REF> [TARGET_DIR]
+
+Arguments:
+  <TEMPLATE_REF>  Template source: @namespace/name[@version], a local template directory, or a local agent.json path
+  [TARGET_DIR]    Optional target directory for the generated project
+
+Options:
+      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: http://api.agentpackagemanager.local]
+      --var <KEY=VALUE>      Generation-time variable overrides (repeatable, KEY=VALUE)
+      --quiet                Reduce output
+      --token <PAT>          Personal Access Token for registry-backed templates (overrides env/file) [env: AGENTPM_TOKEN=]
+  -h, --help                 Print help

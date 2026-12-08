@@ -1,0 +1,135 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 5950,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 87,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 10641,
+        "h1": 2
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 11647,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 30,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 17331,
+        "h1": 2
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 16,
+      "contrast": [],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

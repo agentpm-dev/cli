@@ -1,0 +1,479 @@
+{
+  "status": "pass",
+  "scope": "Anonymous actual local Next/Registry; all non-read requests blocked; no production requests or execution",
+  "results": [
+    {
+      "motion": "no-preference",
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 390,
+      "scrollWidth": 375,
+      "heroGap": 40,
+      "roleLinkY": [
+        3312.265625,
+        3486.515625,
+        3638.015625,
+        3812.265625
+      ],
+      "lifecycle": [
+        {
+          "dt": {
+            "x": 50,
+            "y": 2465.765625,
+            "width": 275,
+            "height": 16,
+            "top": 2465.765625,
+            "right": 325,
+            "bottom": 2481.765625,
+            "left": 50
+          },
+          "dd": {
+            "x": 50,
+            "y": 2485.765625,
+            "width": 275,
+            "height": 20,
+            "top": 2485.765625,
+            "right": 325,
+            "bottom": 2505.765625,
+            "left": 50
+          }
+        },
+        {
+          "dt": {
+            "x": 50,
+            "y": 2526.765625,
+            "width": 275,
+            "height": 16,
+            "top": 2526.765625,
+            "right": 325,
+            "bottom": 2542.765625,
+            "left": 50
+          },
+          "dd": {
+            "x": 50,
+            "y": 2546.765625,
+            "width": 275,
+            "height": 20,
+            "top": 2546.765625,
+            "right": 325,
+            "bottom": 2566.765625,
+            "left": 50
+          }
+        },
+        {
+          "dt": {
+            "x": 50,
+            "y": 2587.765625,
+            "width": 275,
+            "height": 16,
+            "top": 2587.765625,
+            "right": 325,
+            "bottom": 2603.765625,
+            "left": 50
+          },
+          "dd": {
+            "x": 50,
+            "y": 2607.765625,
+            "width": 275,
+            "height": 20,
+            "top": 2607.765625,
+            "right": 325,
+            "bottom": 2627.765625,
+            "left": 50
+          }
+        },
+        {
+          "dt": {
+            "x": 50,
+            "y": 2648.765625,
+            "width": 275,
+            "height": 16,
+            "top": 2648.765625,
+            "right": 325,
+            "bottom": 2664.765625,
+            "left": 50
+          },
+          "dd": {
+            "x": 50,
+            "y": 2668.765625,
+            "width": 275,
+            "height": 20,
+            "top": 2668.765625,
+            "right": 325,
+            "bottom": 2688.765625,
+            "left": 50
+          }
+        },
+        {
+          "dt": {
+            "x": 50,
+            "y": 2709.765625,
+            "width": 275,
+            "height": 16,
+            "top": 2709.765625,
+            "right": 325,
+            "bottom": 2725.765625,
+            "left": 50
+          },
+          "dd": {
+            "x": 50,
+            "y": 2729.765625,
+            "width": 275,
+            "height": 20,
+            "top": 2729.765625,
+            "right": 325,
+            "bottom": 2749.765625,
+            "left": 50
+          }
+        }
+      ],
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    },
+    {
+      "motion": "no-preference",
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 768,
+      "scrollWidth": 753,
+      "heroGap": 40,
+      "roleLinkY": [
+        2682.875,
+        2682.875,
+        2857.125,
+        2857.125
+      ],
+      "lifecycle": [
+        {
+          "dt": {
+            "x": 66,
+            "y": 2054.125,
+            "width": 96,
+            "height": 16,
+            "top": 2054.125,
+            "right": 162,
+            "bottom": 2070.125,
+            "left": 66
+          },
+          "dd": {
+            "x": 174,
+            "y": 2051.125,
+            "width": 179.28125,
+            "height": 20,
+            "top": 2051.125,
+            "right": 353.28125,
+            "bottom": 2071.125,
+            "left": 174
+          }
+        },
+        {
+          "dt": {
+            "x": 66,
+            "y": 2095.125,
+            "width": 96,
+            "height": 16,
+            "top": 2095.125,
+            "right": 162,
+            "bottom": 2111.125,
+            "left": 66
+          },
+          "dd": {
+            "x": 174,
+            "y": 2092.125,
+            "width": 218.375,
+            "height": 20,
+            "top": 2092.125,
+            "right": 392.375,
+            "bottom": 2112.125,
+            "left": 174
+          }
+        },
+        {
+          "dt": {
+            "x": 66,
+            "y": 2136.125,
+            "width": 96,
+            "height": 16,
+            "top": 2136.125,
+            "right": 162,
+            "bottom": 2152.125,
+            "left": 66
+          },
+          "dd": {
+            "x": 174,
+            "y": 2133.125,
+            "width": 225.015625,
+            "height": 20,
+            "top": 2133.125,
+            "right": 399.015625,
+            "bottom": 2153.125,
+            "left": 174
+          }
+        },
+        {
+          "dt": {
+            "x": 66,
+            "y": 2177.125,
+            "width": 96,
+            "height": 16,
+            "top": 2177.125,
+            "right": 162,
+            "bottom": 2193.125,
+            "left": 66
+          },
+          "dd": {
+            "x": 174,
+            "y": 2174.125,
+            "width": 139.328125,
+            "height": 20,
+            "top": 2174.125,
+            "right": 313.328125,
+            "bottom": 2194.125,
+            "left": 174
+          }
+        },
+        {
+          "dt": {
+            "x": 66,
+            "y": 2218.125,
+            "width": 96,
+            "height": 16,
+            "top": 2218.125,
+            "right": 162,
+            "bottom": 2234.125,
+            "left": 66
+          },
+          "dd": {
+            "x": 174,
+            "y": 2215.125,
+            "width": 237.390625,
+            "height": 20,
+            "top": 2215.125,
+            "right": 411.390625,
+            "bottom": 2235.125,
+            "left": 174
+          }
+        }
+      ],
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    },
+    {
+      "motion": "no-preference",
+      "title": "Build AI agents the way software is supposed to be built.",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "heroGap": 80,
+      "roleLinkY": [
+        1961.75,
+        1961.75,
+        1961.75,
+        1961.75
+      ],
+      "lifecycle": [
+        {
+          "dt": {
+            "x": 804.046875,
+            "y": 1330.25,
+            "width": 96,
+            "height": 16,
+            "top": 1330.25,
+            "right": 900.046875,
+            "bottom": 1346.25,
+            "left": 804.046875
+          },
+          "dd": {
+            "x": 912.046875,
+            "y": 1327.25,
+            "width": 179.28125,
+            "height": 20,
+            "top": 1327.25,
+            "right": 1091.328125,
+            "bottom": 1347.25,
+            "left": 912.046875
+          }
+        },
+        {
+          "dt": {
+            "x": 804.046875,
+            "y": 1371.25,
+            "width": 96,
+            "height": 16,
+            "top": 1371.25,
+            "right": 900.046875,
+            "bottom": 1387.25,
+            "left": 804.046875
+          },
+          "dd": {
+            "x": 912.046875,
+            "y": 1368.25,
+            "width": 218.375,
+            "height": 20,
+            "top": 1368.25,
+            "right": 1130.421875,
+            "bottom": 1388.25,
+            "left": 912.046875
+          }
+        },
+        {
+          "dt": {
+            "x": 804.046875,
+            "y": 1412.25,
+            "width": 96,
+            "height": 16,
+            "top": 1412.25,
+            "right": 900.046875,
+            "bottom": 1428.25,
+            "left": 804.046875
+          },
+          "dd": {
+            "x": 912.046875,
+            "y": 1409.25,
+            "width": 225.015625,
+            "height": 20,
+            "top": 1409.25,
+            "right": 1137.0625,
+            "bottom": 1429.25,
+            "left": 912.046875
+          }
+        },
+        {
+          "dt": {
+            "x": 804.046875,
+            "y": 1453.25,
+            "width": 96,
+            "height": 16,
+            "top": 1453.25,
+            "right": 900.046875,
+            "bottom": 1469.25,
+            "left": 804.046875
+          },
+          "dd": {
+            "x": 912.046875,
+            "y": 1450.25,
+            "width": 139.328125,
+            "height": 20,
+            "top": 1450.25,
+            "right": 1051.375,
+            "bottom": 1470.25,
+            "left": 912.046875
+          }
+        },
+        {
+          "dt": {
+            "x": 804.046875,
+            "y": 1494.25,
+            "width": 96,
+            "height": 16,
+            "top": 1494.25,
+            "right": 900.046875,
+            "bottom": 1510.25,
+            "left": 804.046875
+          },
+          "dd": {
+            "x": 912.046875,
+            "y": 1491.25,
+            "width": 237.390625,
+            "height": 20,
+            "top": 1491.25,
+            "right": 1149.4375,
+            "bottom": 1511.25,
+            "left": 912.046875
+          }
+        }
+      ],
+      "headings": [
+        "Featured Agent Package",
+        "Agents are software. Treat them like it.",
+        "The four parts of Agent Package Management",
+        "Start from where you are",
+        "Recently published"
+      ]
+    },
+    {
+      "heroHeight": {
+        "macOS & Linux": {
+          "boxHeight": 135,
+          "cardTop": 323.375,
+          "codeClientHeight": 64,
+          "codeScrollHeight": 64
+        },
+        "Windows": {
+          "boxHeight": 135,
+          "cardTop": 323.375,
+          "codeClientHeight": 49,
+          "codeScrollHeight": 49
+        }
+      }
+    },
+    {
+      "componentLink": true,
+      "selection": {
+        "All Artifacts": false,
+        "Agent Packages": false,
+        "Components": true,
+        "Tools": true,
+        "Skills": true,
+        "Knowledge": true,
+        "Memory Blueprints": true,
+        "Instruction Profiles": true,
+        "Loops": true,
+        "Templates": false,
+        "Namespaces": false,
+        "Python": false,
+        "Node": false,
+        "agentpm run": false,
+        "Shell": false,
+        "Python SDK": false,
+        "Node SDK": false,
+        "Markdown": false,
+        "Context": false,
+        "Vector": false,
+        "Key": false,
+        "Filter": false,
+        "Chronological": false,
+        "Full text": false,
+        "Semantic": false,
+        "Signed releases": false,
+        "MIT license": false,
+        "Apache-2.0 license": false,
+        "BSD-3-Clause license": false,
+        "Updated in 30 days": false,
+        "Updated in 90 days": false,
+        "Updated in past year": false,
+        "I am open to a follow-up conversation.": false
+      }
+    }
+  ],
+  "exactClipboardComparisons": 0,
+  "blockedMethods": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ]
+}

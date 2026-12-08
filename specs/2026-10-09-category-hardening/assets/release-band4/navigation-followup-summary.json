@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-12-08T18:34:29.053560+00:00",
+  "status": "review_ci_redeployment_and_owner_acceptance_passed",
+  "source_pins": "navigation-followup-source-pins.json",
+  "changes": [
+    "Owned plain cross-tab anchors now use existing NavigationLink, without prefetch or visual changes",
+    "Primary and compact version dropdowns explicitly use top intent while retaining tab/query",
+    "Next generic typed-route props preserved; URL inference/history owner unchanged",
+    "Owner Card-format and deployed auth acceptance recorded"
+  ],
+  "verification": {
+    "full_web_suite": "1101 passed / 138 files; navigation-final-tests.log",
+    "targeted_navigation_suite": "66 passed / 4 files; navigation-followup-unit.log",
+    "typecheck": "passed; navigation-final-typecheck.log",
+    "lint": "passed; five existing warnings; navigation-final-lint.log",
+    "production_build": "passed in source-matching isolated copy; navigation-final-build.log",
+    "api_docs": "5 passed; navigation-docs-tests.log; updated MDX compiled",
+    "formatter": "Changed web files and MDX formatted; new Markdown/browser helpers formatted",
+    "typecheck_note": "Hosted CI exposed the missing generated-route case. Type-only correction now passes clean pre-build, generated-type and post-build checks; fresh hosted CI pending."
+  },
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.108",
+      "cross_tab_actual_cases": 18,
+      "declared_fixture_gaps": 4,
+      "gap_reason": "Local selected Memory release has no lifecycle operations; actual operation-link components are unit-tested.",
+      "version_picker_cases": 4,
+      "findings": 0,
+      "reports": [
+        "cross-tab-corrected-chromium/report.json",
+        "version-final-chromium/report.json"
+      ]
+    },
+    "webkit": {
+      "version": "26.0",
+      "cross_tab_actual_cases": 18,
+      "declared_fixture_gaps": 4,
+      "gap_reason": "Local selected Memory release has no lifecycle operations; actual operation-link components are unit-tested.",
+      "version_picker_cases": 4,
+      "findings": 0,
+      "reports": [
+        "cross-tab-corrected-webkit/report.json",
+        "version-final-webkit/report.json"
+      ]
+    },
+    "firefox": {
+      "version": "142.0.1",
+      "cross_tab_actual_cases": 18,
+      "declared_fixture_gaps": 4,
+      "gap_reason": "Local selected Memory release has no lifecycle operations; actual operation-link components are unit-tested.",
+      "version_picker_cases": 4,
+      "findings": 0,
+      "reports": [
+        "cross-tab-corrected-firefox/report.json",
+        "version-final-firefox/report.json"
+      ]
+    }
+  },
+  "before": {
+    "actual_links": "14 new actual-link tests failed; cross-tab-unit-before.log",
+    "native_cross_tab": "Six plain-anchor cases issue a document request and land at scrollY0; cross-tab-before/report.json",
+    "version_selector": "16 new rendered-target cases fail before explicit top intent; version-top-before-red.log",
+    "native_version_selector": "Actual primary/compact selectors land at653px desktop and1137px mobile; version-scroll-baseline/report.json"
+  },
+  "limitations": [
+    "WebKit is not a physical iPad/Safari swipe result",
+    "Local Memory operation UI absent; declared browser gaps are not passing cases",
+    "Initial probes with wrong selector IDs/missing fixture surfaces and concurrent traffic are retained and superseded",
+    "Owner native repetition confirmed; exact browser versions, per-cycle ledger and recordings not supplied."
+  ],
+  "production_changed": true,
+  "superseding_clean_type_verification": "link-types-summary.json",
+  "hosted_ci_complete": true,
+  "independent_review": {
+    "status": "passed",
+    "basis": "user report"
+  },
+  "deployment": {
+    "status": "redeployed",
+    "operator": "user; no hosted deployment ID independently fetched"
+  },
+  "owner_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
+  "production_changed_basis": "Owner-confirmed redeployment; not a new Codex deployment."
+}

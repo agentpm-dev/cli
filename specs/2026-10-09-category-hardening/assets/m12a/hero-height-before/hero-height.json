@@ -1,0 +1,14 @@
+{
+  "macOS & Linux": {
+    "boxHeight": 116.5,
+    "cardTop": 314.125,
+    "codeClientHeight": 46,
+    "codeScrollHeight": 46
+  },
+  "Windows": {
+    "boxHeight": 131.5,
+    "cardTop": 321.625,
+    "codeClientHeight": 46,
+    "codeScrollHeight": 46
+  }
+}

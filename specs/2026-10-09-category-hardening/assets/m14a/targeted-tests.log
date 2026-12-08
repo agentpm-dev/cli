@@ -1,0 +1,16 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/agent-package-management/page.test.tsx" "src/lib/seo.test.ts" "src/app/pricing/page.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/pricing/page.test.tsx (3 tests) 64ms
+ ✓ src/app/agent-package-management/page.test.tsx (9 tests) 211ms
+ ✓ src/lib/seo.test.ts (38 tests) 18ms
+
+ Test Files  3 passed (3)
+      Tests  50 passed (50)
+   Start at  16:00:35
+   Duration  1.37s (transform 416ms, setup 155ms, collect 1.15s, tests 293ms, environment 1.11s, prepare 117ms)
+

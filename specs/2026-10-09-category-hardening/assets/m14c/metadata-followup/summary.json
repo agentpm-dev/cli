@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "status": "complete_for_declared_local_scope",
+  "captured_utc": "2026-12-08T04:12:11.338513+00:00",
+  "source_pins": "source-pins.json",
+  "scope": "Owner-authorized M14C profile title focus, paired owned metadata across tabs, readable header publication speech; no schema/auth/API runtime changes.",
+  "native_verification": {
+    "pnpm_test": "1071 passed / 137 files; tests-final.log",
+    "pnpm_typecheck": "passed; typecheck-final.log",
+    "pnpm_lint": "passed; five pre-existing unused warnings; lint-final.log",
+    "pnpm_build": "passed in isolated production copy; build-final.log",
+    "api_docs_tests": "5 passed; docs-tests.log",
+    "mdx_compile": "passed",
+    "formatter": "changed web files and edited MDX/new Markdown formatted; git diff --check passed"
+  },
+  "browser_checks": {
+    "chrome": {
+      "version": "158.0.8127.108",
+      "cases": 63,
+      "errors": 0,
+      "expanded_metadata_tabs": true
+    },
+    "webkit": {
+      "version": "26.0",
+      "cases": 63,
+      "errors": 0,
+      "expanded_metadata_tabs": true
+    },
+    "firefox": {
+      "version": "142.0.1",
+      "cases": 63,
+      "errors": 0,
+      "expanded_metadata_tabs": true
+    },
+    "publication-chromium": {
+      "version": "158.0.8127.108",
+      "cases": 8,
+      "publication_snapshot": "- text: Published November 21, 2026",
+      "errors": 0
+    },
+    "publication-webkit": {
+      "version": "26.0",
+      "cases": 8,
+      "publication_snapshot": "- text: Published November 21, 2026",
+      "errors": 0
+    },
+    "publication-firefox": {
+      "version": "142.0.1",
+      "cases": 8,
+      "publication_snapshot": "- text: Published November 21, 2026",
+      "errors": 0
+    }
+  },
+  "contrast": {
+    "rendered": {
+      "report": "rendered/reviewed-report.json",
+      "cases": 98,
+      "unresolved_findings": 0,
+      "disposition": {
+        "raw_report": "report.json",
+        "method": "Exact separator text/classes matched to inspected source; original samples and measured ratios retained under exceptions. No original report modified.",
+        "disposed_decorative_samples": 136,
+        "remaining_axe_contrast_or_reflow_findings": 0
+      }
+    },
+    "expanded": {
+      "report": "expanded/reviewed-report.json",
+      "cases": 13,
+      "unresolved_findings": 0,
+      "disposition": {
+        "raw_report": "report.json",
+        "method": "Exact separator text/classes matched to inspected source; original samples and measured ratios retained under exceptions. No original report modified.",
+        "disposed_decorative_samples": 26,
+        "remaining_axe_contrast_or_reflow_findings": 0
+      }
+    },
+    "visible-text-confirmation": {
+      "report": "visible-text-confirmation/report.json",
+      "cases": 4,
+      "unresolved_findings": 0,
+      "disposition": null
+    },
+    "visible-text-final": {
+      "report": "visible-text-final/report.json",
+      "cases": 3,
+      "unresolved_findings": 0,
+      "disposition": null
+    }
+  },
+  "profile_dialog_evidence": "../profile-dialog-followup/summary.json",
+  "before": "before/report.json",
+  "owner_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed VoiceOver looks good and everything remains good visually after final follow-up.",
+    "screen_reader": "macOS VoiceOver; exact browser/version and individual journey details not supplied"
+  },
+  "review_ci": {
+    "previous_revision": "User reported Claude review and hosted CI passed; retained",
+    "uncommitted_followup": "Claude re-review passed with no findings; all hosted CI passed (user-confirmed)"
+  },
+  "limitations": [
+    "Native AX snapshots are not captured VoiceOver speech",
+    "Actual data tables/raw JSON/authored Markdown keep native semantics",
+    "Unused ReleaseIntegrity is excluded from active-route migration",
+    "Real authenticated provider flow and device gesture acceptance remain separately scoped",
+    "Browser audit scripts are operator-run, not hosted CI gates"
+  ],
+  "production_writes": false,
+  "independent_review": true,
+  "followup_review": {
+    "status": "passed",
+    "basis": "User confirmed Claude re-review passed with no new findings."
+  },
+  "hosted_ci_complete": true,
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
+}

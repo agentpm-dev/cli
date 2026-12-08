@@ -1,0 +1,68 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+browser.newContext: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/playwright_chromiumdev_profile-38RvQy --remote-debugging-pipe --no-startup-window
+<launched> pid=48968
+[pid=48968][err] Trying to load the allocator multiple times. This is *not* supported.
+[pid=48968][err] [48974:30323602:1208/112207.815087:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323707:1208/112207.815319:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323602:1208/112207.815528:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323707:1208/112207.815562:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323602:1208/112207.815632:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323707:1208/112207.815662:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] Created TensorFlow Lite XNNPACK delegate for CPU.
+[pid=48968][err] [49092:30325322:1208/112226.690898:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake-all --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[pid=48968][err] [49092:30325322:1208/112226.691388:VERBOSE1:chrome/updater/updater.cc:383] OS version: 26.5.1, arch: arm64, System uptime (seconds): 667294, parent pid: 48968
+[pid=48968][err] [49092:30325322:1208/112226.693026:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/zackhine/Library/Application Support/Google/GoogleUpdater): 692526280704B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49092:30325322:1208/112226.693050:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/): 692526280704B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49092:30325322:1208/112226.693112:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[pid=48968][err] [49094:30325326:1208/112226.707105:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 --attachment=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/updater.log --attachment=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/updater_history.jsonl --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[pid=48968][err] [49094:30325326:1208/112226.707654:VERBOSE1:chrome/updater/updater.cc:383] OS version: 26.5.1, arch: arm64, System uptime (seconds): 667294, parent pid: 1
+[pid=48968][err] [49094:30325326:1208/112226.709197:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/zackhine/Library/Application Support/Google/GoogleUpdater): 692526280704B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49094:30325326:1208/112226.709221:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/): 692526280704B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49094:30325326:1208/112226.709288:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[pid=48968][err] [49092:30325322:1208/112226.709659:VERBOSE1:chrome/updater/crash_reporter.cc:121] Crash handler launched and ready.
+[pid=48968][err] [49092:30325322:1208/112226.710229:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[pid=48968][err] [49092:30325322:1208/112226.710294:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[pid=48968][err] [49092:30325322:1208/112226.710355:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/zackhine/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[pid=48968][err] [49092:30325322:1208/112226.710391:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[pid=48968][err] [49092:30325334:1208/112226.710624:VERBOSE1:chrome/updater/app/app_wakeall.cc:58] Launching `/Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake`
+[pid=48968][err] [49095:30325340:1208/112226.724052:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[pid=48968][err] [49095:30325340:1208/112226.724525:VERBOSE1:chrome/updater/updater.cc:383] OS version: 26.5.1, arch: arm64, System uptime (seconds): 667294, parent pid: 49092
+[pid=48968][err] [49095:30325340:1208/112226.725962:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/zackhine/Library/Application Support/Google/GoogleUpdater): 692526276608B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49095:30325340:1208/112226.725981:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/): 692526276608B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49095:30325340:1208/112226.726037:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[pid=48968][err] [49097:30325344:1208/112226.740055:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 --attachment=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/updater.log --attachment=/Users/zackhine/Library/Application Support/Google/GoogleUpdater/updater_history.jsonl --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[pid=48968][err] [49097:30325344:1208/112226.740604:VERBOSE1:chrome/updater/updater.cc:383] OS version: 26.5.1, arch: arm64, System uptime (seconds): 667294, parent pid: 1
+[pid=48968][err] [49097:30325344:1208/112226.742113:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/zackhine/Library/Application Support/Google/GoogleUpdater): 692526276608B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49097:30325344:1208/112226.742142:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/): 692526276608B (644.965GiB) / 994662584320B (926.352GiB)
+[pid=48968][err] [49097:30325344:1208/112226.742204:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[pid=48968][err] [49095:30325340:1208/112226.742546:VERBOSE1:chrome/updater/crash_reporter.cc:121] Crash handler launched and ready.
+[pid=48968][err] [49095:30325340:1208/112226.743098:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[pid=48968][err] [49095:30325340:1208/112226.743164:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[pid=48968][err] [49095:30325340:1208/112226.743220:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/zackhine/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[pid=48968][err] [49095:30325340:1208/112226.743254:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[pid=48968][err] [49095:30325340:1208/112226.743410:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:61] Run
+[pid=48968][err] [48974:30323602:1208/112238.716117:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323707:1208/112238.716168:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [49095:30325340:1208/112242.561061:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[pid=48968][err] [49095:30325340:1208/112242.561336:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[pid=48968][err] [49095:30325340:1208/112242.561348:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--wake) returned 0.
+[pid=48968][err] [49092:30325334:1208/112242.664378:VERBOSE1:chrome/updater/app/app_wakeall.cc:68] `/Users/zackhine/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake` exited 0
+[pid=48968][err] [49092:30325322:1208/112242.664479:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[pid=48968][err] [49092:30325322:1208/112242.664957:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[pid=48968][err] [49092:30325322:1208/112242.664970:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--wake-all) returned 0.
+[pid=48968][err] [49097:30325344:1208/112252.569168:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[pid=48968][err] [49097:30325344:1208/112252.569201:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[pid=48968][err] [49094:30325326:1208/112252.570395:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[pid=48968][err] [49094:30325326:1208/112252.570691:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[pid=48968][err] [48974:30323602:1208/112309.316029:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968][err] [48974:30323707:1208/112309.319276:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=48968] <gracefully close start>
+    at async file:///Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/release-band4/check-cross-tab-links.mjs:108:21
+
+Node.js v20.20.2

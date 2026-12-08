@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "complete_for_declared_local_scope",
+  "utc": "2026-12-08T03:30:28.744957+00:00",
+  "source_pins": "source-pins.json",
+  "owner_report": {
+    "control_names": "working",
+    "expanded_collapsed_feedback": "working",
+    "findings": [
+      "Feedback opening lacked useful context",
+      "Copy result not spoken; activation method also requires VO+Space",
+      "At a Glance fragmented into six term/value entries"
+    ]
+  },
+  "changes": [
+    "Feedback initially focuses its labelled heading; Close Feedback is next Tab stop",
+    "Command/Card/hash messages are persistent polite atomic live regions outside labelled buttons; repeated results replace message child",
+    "Docs code-copy live feedback persists after visual button reset",
+    "At a Glance exposes three complete fact phrases without changing visible metrics"
+  ],
+  "verification": {
+    "pnpm_test": "1059 passed / 135 files",
+    "pnpm_build": "passed; production source matches isolated build",
+    "pnpm_typecheck": "passed",
+    "pnpm_lint": "passed with existing unused warnings",
+    "formatter": "changed web files and edited MDX formatted/checked",
+    "docs_content_tests": "5 passed",
+    "docs_mdx_compile": "passed",
+    "rendered_routes": {
+      "cases": 98,
+      "axe_findings": 0,
+      "contrast_findings": 0,
+      "page_overflow": 0
+    },
+    "keyboard": {
+      "chrome": {
+        "version": "158.0.8127.108",
+        "route_width_journeys": 60,
+        "additional_journeys": 12,
+        "identical_Back_cycles": 30,
+        "findings": 0,
+        "At_a_Glance_AX_snapshot": "- list \"At a glance\":\n  - listitem: \"Direct Components: 6\"\n  - listitem: \"Loop phases: 3\"\n  - listitem: \"Outcome transitions: 5\"",
+        "Feedback_title_Tab_Escape_return": "pass at 1440/390/320px"
+      },
+      "webkit": {
+        "version": "26.0",
+        "route_width_journeys": 60,
+        "additional_journeys": 12,
+        "identical_Back_cycles": 30,
+        "findings": 0,
+        "At_a_Glance_AX_snapshot": "- list \"At a glance\":\n  - listitem: \"Direct Components: 6\"\n  - listitem: \"Loop phases: 3\"\n  - listitem: \"Outcome transitions: 5\"",
+        "Feedback_title_Tab_Escape_return": "pass at 1440/390/320px"
+      },
+      "firefox": {
+        "version": "142.0.1",
+        "route_width_journeys": 60,
+        "additional_journeys": 12,
+        "identical_Back_cycles": 30,
+        "findings": 0,
+        "At_a_Glance_AX_snapshot": "- list \"At a glance\":\n  - listitem: \"Direct Components: 6\"\n  - listitem: \"Loop phases: 3\"\n  - listitem: \"Outcome transitions: 5\"",
+        "Feedback_title_Tab_Escape_return": "pass at 1440/390/320px"
+      }
+    },
+    "copy_states": {
+      "cases": 15,
+      "persistent_native_AX_message": "- group \"Install code\":\n  - code: agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0\n- button \"Copy Install\"\n- status: Copied!",
+      "exact_copied_bytes": 48
+    }
+  },
+  "approval_scope": {
+    "prior_Claude_review": "User reported passed for reviewed base; retained",
+    "prior_hosted_CI": "User reported passed before this follow-up; retained",
+    "followup_Claude_review": "passed with no new findings; user-confirmed re-review",
+    "followup_hosted_CI": "passed; user-confirmed after re-review",
+    "actual_spoken_VoiceOver_retest": "subsequently accepted by owner for Feedback/copy/At a Glance",
+    "no_new_certification_or_production_writes": true
+  },
+  "subsequent_owner_acceptance": {
+    "status": "passed_for_three_reported_fixes",
+    "basis": "User confirmed updates look and sound good and general reading order makes sense.",
+    "browser_version": "not reported"
+  },
+  "superseding_followup": "../metadata-followup/summary.json",
+  "hosted_ci_complete": true,
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
+}

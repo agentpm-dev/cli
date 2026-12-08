@@ -1,0 +1,39 @@
+{
+  "status": "baseline_capture",
+  "browser": "158.0.8127.108",
+  "engine": "chromium",
+  "results": [
+    {
+      "family": "knowledge-overview",
+      "width": 390,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 5,
+      "snapshots": {
+        "knowledge-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: File paths, hashes, and provenance\n  - heading \"Content metadata\" [level=3]\n  - paragraph: Documents prepared for direct context loading.\n  - term: Mode\n  - definition: Context mode\n  - term: Content type\n  - definition: documentation\n  - term: Language\n  - definition: Not declared\n  - heading \"Context summary\" [level=4]\n  - term: Recorded document count\n  - definition: \"1\"\n  - term: Total bytes\n  - definition: 93 B\n  - term: Content hash\n  - definition:\n    - code: sha256:91f88a96692…58bc0847\n    - button \"Copy full Content hash\"\n    - status\n  - heading \"Documents\" [level=4]\n  - list:\n    - listitem:\n      - code: knowledge/docs/context.md\n      - paragraph: Starter context document.\n      - term: Content type\n      - definition: text/markdown\n      - term: Role\n      - definition: context\n      - term: Bytes\n      - definition: 93 B\n      - term: SHA-256\n      - definition:\n        - code: sha256:9501d1f6360…b9ac4132\n        - button \"Copy full SHA-256\"\n        - status\n  - paragraph: Recorded package metadata; local content freshness and readiness are not evaluated here.\n  - heading \"Retrieval metadata\" [level=3]\n  - paragraph: Direct-context consumption and authored retrieval hints.\n  - paragraph: This is a direct-context bundle. Vector search is not offered for this mode.\n  - heading \"Retrieval defaults\" [level=4]\n  - term: Strategy\n  - definition: full_context\n  - term: Default top K\n  - definition: Not declared\n  - term: Score threshold\n  - definition: Not declared\n  - term: Return citations\n  - definition: Not declared\n  - paragraph: Authored settings and recorded build data, not a successful retrieval or a provisioned local index.\n  - heading \"Build provenance\" [level=3]\n  - paragraph: No build provenance declared for this version."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local selected-release pages with expanded disclosures; native AX/keyboard checks, no manual screen-reader or account-write claim."
+}

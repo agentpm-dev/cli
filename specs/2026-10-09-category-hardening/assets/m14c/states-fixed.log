@@ -1,0 +1,13 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.waitForURL: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "domcontentloaded"
+============================================================
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-accessibility-states.mjs:156:14 {
+  name: 'TimeoutError'
+}
+
+Node.js v20.20.2

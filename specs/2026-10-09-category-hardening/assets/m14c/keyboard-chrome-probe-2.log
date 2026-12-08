@@ -1,0 +1,14 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.waitForURL: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/overview#t" until "load"
+  navigated to "http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview"
+============================================================
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-accessibility-keyboard.mjs:283:16 {
+  name: 'TimeoutError'
+}
+
+Node.js v20.20.2

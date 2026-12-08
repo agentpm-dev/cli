@@ -1,0 +1,317 @@
+black....................................................................Passed
+isort....................................................................Passed
+flake8...................................................................Passed
+mypy.....................................................................Passed
+pylint...................................................................Failed
+- hook id: pylint
+- exit code: 24
+
+************* Module app.tools.application.search
+app/tools/application/search.py:113:37: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/tools/application/search.py:184:38: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/tools/application/search.py:438:34: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/tools/application/search.py:486:35: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/tools/application/search.py:1131:12: R0916: Too many boolean expressions in if statement (6/5) (too-many-boolean-expressions)
+
+------------------------------------------------------------------
+Your code has been rated at 9.94/10 (previous run: 9.95/10, -0.01)
+
+bandit...................................................................Failed
+- hook id: bandit
+- exit code: 1
+
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: B101
+[main]	INFO	running on Python 3.13.15
+Run started:2026-12-01 01:31:01.001668
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: app/tools/application/search.py:113:37
+112	
+113	_SQL_TOOLS_RELEVANCE_TOTALS_STRICT = r"""
+114	WITH q AS (
+115	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+116	),
+117	base AS (
+118	  SELECT
+119	    s.tool_id::text,
+120	    s.kind,
+121	    s.namespace_id::text,
+122	    s.namespace_owner_user_sub,
+123	    s.namespace_visibility,
+124	    s.name,
+125	    s.tool_slug,
+126	    s.tool_version_id,
+127	    s.latest_version,
+128	    s.manifest,
+129	    s.runtime,
+130	    s.latest_description,
+131	    s.latest_published_ts,
+132	    s.installs_last_7d,
+133	    s.installs_all_time,
+134	    s.star_count,
+135	    s.trending_score,
+136	    s.author_signed,
+137	    s.license_spdx,
+138	    -- Relevance hierarchy:
+139	    -- identity > top-level description > selected semantic metadata > direct dependency identities.
+140	    -- The broad document column remains the indexed match predicate; ranking reads the
+141	    -- narrower vectors so low-weight recall fields cannot flatten into description weight.
+142	    {package_rank} AS rank
+143	  FROM tool_search_index s, q
+144	  WHERE (:package_kind IS NULL OR s.kind = :package_kind)
+145	    AND (
+146	      s.namespace_visibility = 'public'
+147	      OR (
+148	        :viewer_subs_len > 0
+149	        AND (
+150	          s.namespace_owner_user_sub = ANY(:viewer_subs)
+151	          OR EXISTS (
+152	            SELECT 1
+153	            FROM namespace_members nm
+154	            WHERE nm.namespace_id = s.namespace_id::uuid
+155	              AND nm.user_sub = ANY(:viewer_subs)
+156	          )
+157	        )
+158	      )
+159	    )
+160	    AND (:q = '' OR s.document @@ q.tsq)
+161	),
+162	scored AS (
+163	  SELECT base.*, COUNT(*) OVER () AS total_rows
+164	  FROM base
+165	)
+166	SELECT
+167	  tool_id, kind, namespace_id, name, tool_slug, tool_version_id,
+168	  namespace_visibility, latest_version, manifest, runtime, latest_description,
+169	  latest_published_ts, installs_last_7d, installs_all_time,
+170	  star_count, trending_score, author_signed, license_spdx, rank, total_rows
+171	FROM scored
+172	WHERE
+173	  (:cursor_rank IS NULL)
+174	  OR (rank < :cursor_rank)
+175	  OR (rank = :cursor_rank AND installs_last_7d < COALESCE(:cursor_dl7, -1))
+176	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+177	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND tool_id > :cursor_id)
+178	ORDER BY rank DESC, installs_last_7d DESC, latest_published_ts DESC, tool_id
+179	LIMIT :limit_plus_one;
+180	""".format(
+181	    package_rank=package_relevance_rank_sql("s")
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: app/tools/application/search.py:184:38
+183	
+184	_SQL_TOOLS_RELEVANCE_TOTALS_RELAXED = r"""
+185	WITH q AS (
+186	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+187	),
+188	base AS (
+189	  SELECT
+190	    s.tool_id::text,
+191	    s.kind,
+192	    s.namespace_id::text,
+193	    s.namespace_owner_user_sub,
+194	    s.namespace_visibility,
+195	    s.name,
+196	    s.tool_slug,
+197	    s.tool_version_id,
+198	    s.latest_version,
+199	    s.manifest,
+200	    s.runtime,
+201	    s.latest_description,
+202	    s.latest_published_ts,
+203	    s.installs_last_7d,
+204	    s.installs_all_time,
+205	    s.star_count,
+206	    s.trending_score,
+207	    s.author_signed,
+208	    s.license_spdx,
+209	    {package_rank} AS rank
+210	  FROM tool_search_index s, q
+211	  WHERE (:package_kind IS NULL OR s.kind = :package_kind)
+212	         AND (
+213	           s.namespace_visibility = 'public'
+214	           OR (
+215	             :viewer_subs_len > 0
+216	             AND (
+217	               s.namespace_owner_user_sub = ANY(:viewer_subs)
+218	               OR EXISTS (
+219	                 SELECT 1
+220	                 FROM namespace_members nm
+221	                 WHERE nm.namespace_id = s.namespace_id::uuid
+222	                AND nm.user_sub = ANY(:viewer_subs)
+223	               )
+224	             )
+225	           )
+226	         )
+227	         AND (:q = ''
+228	         OR s.document @@ q.tsq
+229	         OR ( :q_main <> '' AND (s.name % :q_main OR s.namespace_handle % :q_main) )
+230	  )
+231	),
+232	scored AS (
+233	  SELECT base.*, COUNT(*) OVER () AS total_rows
+234	  FROM base
+235	)
+236	SELECT
+237	  tool_id, kind, namespace_id, name, tool_slug, tool_version_id,
+238	  namespace_visibility, latest_version, manifest, runtime, latest_description,
+239	  latest_published_ts, installs_last_7d, installs_all_time,
+240	  star_count, trending_score, author_signed, license_spdx, rank, total_rows
+241	FROM scored
+242	WHERE
+243	  (:cursor_rank IS NULL)
+244	  OR (rank < :cursor_rank)
+245	  OR (rank = :cursor_rank AND installs_last_7d < COALESCE(:cursor_dl7, -1))
+246	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+247	  OR (rank = :cursor_rank AND installs_last_7d = COALESCE(:cursor_dl7, -1) AND latest_published_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND tool_id > :cursor_id)
+248	ORDER BY rank DESC, installs_last_7d DESC, latest_published_ts DESC, tool_id
+249	LIMIT :limit_plus_one;
+250	""".format(
+251	    package_rank=package_relevance_rank_sql("s")
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: app/tools/application/search.py:438:34
+437	
+438	_SQL_NS_RELEVANCE_TOTALS_STRICT = r"""
+439	WITH q AS (
+440	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+441	),
+442	base AS (
+443	  SELECT
+444	    n.namespace_id::text,
+445	    n.kind,
+446	    n.handle,
+447	    n.owner_user_sub,
+448	    n.namespace_visibility,
+449	    n.created_ts,
+450	    n.description,
+451	    n.num_tools,
+452	    n.num_packages,
+453	    {namespace_rank} AS rank
+454	  FROM namespace_search_index n, q
+455	  WHERE (
+456	      n.namespace_visibility = 'public'
+457	      OR (
+458	        :viewer_subs_len > 0
+459	        AND (
+460	          n.owner_user_sub = ANY(:viewer_subs)
+461	          OR EXISTS (
+462	            SELECT 1
+463	            FROM namespace_members nm
+464	            WHERE nm.namespace_id = n.namespace_id::uuid
+465	              AND nm.user_sub = ANY(:viewer_subs)
+466	          )
+467	        )
+468	      )
+469	  )
+470	    AND (:q = '' OR n.document @@ q.tsq)
+471	),
+472	scored AS (SELECT base.*, COUNT(*) OVER () AS total_rows FROM base)
+473	SELECT namespace_id, kind, handle, owner_user_sub, namespace_visibility, created_ts, description, num_tools, num_packages, rank, total_rows
+474	FROM scored
+475	WHERE
+476	  (:cursor_rank IS NULL)
+477	  OR (rank < :cursor_rank)
+478	  OR (rank = :cursor_rank AND created_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+479	  OR (rank = :cursor_rank AND created_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND namespace_id > :cursor_id)
+480	ORDER BY rank DESC, created_ts DESC, namespace_id
+481	LIMIT :limit_plus_one;
+482	""".format(
+483	    namespace_rank=namespace_relevance_rank_sql("n")
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/0.0.0/plugins/b608_hardcoded_sql_expressions.html
+   Location: app/tools/application/search.py:486:35
+485	
+486	_SQL_NS_RELEVANCE_TOTALS_RELAXED = r"""
+487	WITH q AS (
+488	  SELECT websearch_to_tsquery('english', unaccent(:q)) AS tsq
+489	),
+490	base AS (
+491	  SELECT
+492	    n.namespace_id::text,
+493	    n.kind,
+494	    n.handle,
+495	    n.owner_user_sub,
+496	    n.namespace_visibility,
+497	    n.created_ts,
+498	    n.description,
+499	    n.num_tools,
+500	    n.num_packages,
+501	    {namespace_rank} AS rank
+502	  FROM namespace_search_index n, q
+503	  WHERE (
+504	      n.namespace_visibility = 'public'
+505	      OR (
+506	        :viewer_subs_len > 0
+507	        AND (
+508	          n.owner_user_sub = ANY(:viewer_subs)
+509	          OR EXISTS (
+510	            SELECT 1
+511	            FROM namespace_members nm
+512	            WHERE nm.namespace_id = n.namespace_id::uuid
+513	              AND nm.user_sub = ANY(:viewer_subs)
+514	          )
+515	        )
+516	      )
+517	  )
+518	    AND (:q = ''
+519	         OR n.document @@ q.tsq
+520	         OR ( :q_main <> '' AND (n.handle % :q_main) )
+521	  )
+522	),
+523	scored AS (SELECT base.*, COUNT(*) OVER () AS total_rows FROM base)
+524	SELECT namespace_id, kind, handle, owner_user_sub, namespace_visibility, created_ts, description, num_tools, num_packages, rank, total_rows
+525	FROM scored
+526	WHERE
+527	  (:cursor_rank IS NULL)
+528	  OR (rank < :cursor_rank)
+529	  OR (rank = :cursor_rank AND created_ts < COALESCE(:cursor_ts, '-infinity'::timestamptz))
+530	  OR (rank = :cursor_rank AND created_ts = COALESCE(:cursor_ts, '-infinity'::timestamptz) AND namespace_id > :cursor_id)
+531	ORDER BY rank DESC, created_ts DESC, namespace_id
+532	LIMIT :limit_plus_one;
+533	""".format(
+534	    namespace_rank=namespace_relevance_rank_sql("n")
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 2218
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 2
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 4
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 4
+		Medium: 0
+		High: 0
+Files skipped (0):
+
+pyupgrade................................................................Passed
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check for merge conflicts................................................Passed

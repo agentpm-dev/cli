@@ -1,0 +1,13 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.focus: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('a[href="#template-entrypoints"]')[22m
+
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-accessibility-states.mjs:193:14 {
+  name: 'TimeoutError'
+}
+
+Node.js v20.20.2

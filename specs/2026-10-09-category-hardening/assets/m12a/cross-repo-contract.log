@@ -1,0 +1,14 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/lib/get-landing-packages.test.ts"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/get-landing-packages.test.ts (5 tests) 14ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  14:46:09
+   Duration  821ms (transform 81ms, setup 45ms, collect 126ms, tests 14ms, environment 291ms, prepare 32ms)
+

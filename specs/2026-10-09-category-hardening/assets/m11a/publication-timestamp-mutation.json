@@ -1,0 +1,9 @@
+{
+  "mutation": "Remove v.published_ts IS NOT NULL from the production SQL at runtime; source files unchanged",
+  "test": "test_missing_publication_timestamp_is_filtered_before_dto_validation",
+  "expected_test_failures": 1,
+  "actual_test_failures": 1,
+  "errors": 0,
+  "result": "mutation killed",
+  "details": "F\n======================================================================\nFAIL: test_missing_publication_timestamp_is_filtered_before_dto_validation (test_featured_agent.FeaturedAgentTests.test_missing_publication_timestamp_is_filtered_before_dto_validation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_featured_agent.py\", line 317, in test_missing_publication_timestamp_is_filtered_before_dto_validation\n    validate.assert_not_called()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/homebrew/Cellar/python@3.13/3.13.15/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py\", line 940, in assert_not_called\n    raise AssertionError(msg)\nAssertionError: Expected 'model_validate' to not have been called. Called 1 times.\nCalls: [call({'package_id': '11111111-1111-4111-8111-111111111111', 'namespace_id': '33333333-3333-4333-8333-333333333333', 'name': 'reviewed', 'package_slug': '@fixture/reviewed', 'package_version_id': 1, 'version': '1.0.0', 'description': 'reviewed release 1.0.0', 'published_ts': None, 'manifest': {'standard': {'id': 'agentpm', 'version': '1.0.0'}, 'kind': 'agent', 'name': 'reviewed', 'version': '1.0.0', 'description': 'reviewed release 1.0.0', 'tools': []}, 'license_spdx': 'MIT', 'installs_all_time': 12, 'star_count': 2})].\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nFAILED (failures=1)\n"
+}

@@ -1,0 +1,94 @@
+{
+  "status": "findings",
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "width": 390,
+      "family": "template",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "reflow": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "focus": {
+        "expected": 44,
+        "visited": 43,
+        "missing": [
+          "25"
+        ],
+        "missingDetails": [
+          {
+            "id": "25",
+            "html": "<summary class=\"cursor-pointer text-sm text-emerald-300\" data-m14c-focus=\"25\">Suggested commands · <!-- -->1</summary>"
+          }
+        ],
+        "failures": []
+      },
+      "error": "every initial visible control reached\n+ actual - expected\n\n+ [\n+   '25'\n+ ]\n- []"
+    },
+    {
+      "width": 390,
+      "journey": "native management modal Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 390,
+      "journey": "real Feedback dialog keyboard open / Escape / return"
+    },
+    {
+      "width": 390,
+      "journey": "skip to main bypasses shared header"
+    },
+    {
+      "width": 390,
+      "journey": "keyboard detail tab content alignment",
+      "geometry": {
+        "top": 244.5,
+        "chrome": 229
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://localhost:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://localhost:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://localhost:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://localhost:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://localhost:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    }
+  ],
+  "scope": "Real local keyboard/navigation, plus explicit synthetic account fixture. No manual screen reader or native mobile gesture claim."
+}

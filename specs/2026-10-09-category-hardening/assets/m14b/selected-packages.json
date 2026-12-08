@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "id": "2adb6b4f-0f88-44f4-8d16-b485df336498",
+    "version": "1.0.0",
+    "slug": "@zack/m5b-35f0b4d12a-empty-agent"
+  },
+  "loop": {
+    "id": "c5b5c822-e301-4d33-8003-f8a028e49983",
+    "version": "1.0.0",
+    "slug": "@zack/m5b-35f0b4d12a-loop"
+  },
+  "profile": {
+    "id": "77752e3d-5c08-4789-b844-36528aeb8f73",
+    "version": "1.0.0",
+    "slug": "@zack/m5b-35f0b4d12a-profile"
+  },
+  "memory": {
+    "id": "e6e4ced0-b558-48ca-88fb-8ae33f84e9be",
+    "version": "1.0.0",
+    "slug": "@zack/m5b-35f0b4d12a-memory"
+  },
+  "knowledge": {
+    "id": "9172bbc6-fbce-402c-8661-5cb928083aa9",
+    "version": "1.0.0",
+    "slug": "@zack/m5b-35f0b4d12a-knowledge"
+  },
+  "skill": {
+    "id": "aa08107e-61c4-4902-a3a9-bbccf4e38e4d",
+    "version": "1.0.0",
+    "slug": "@zack/m5a-3b5ccfbea6-skill"
+  },
+  "tool": {
+    "id": "0389c42e-03ad-40df-a651-2063eb3899cb",
+    "version": "2.0.0",
+    "slug": "@zack/m5a-3b5ccfbea6-echo"
+  },
+  "template": {
+    "id": "b9f06ff5-7dda-4add-be2e-d05d1069c213",
+    "version": "0.1.0",
+    "slug": "@zack/m4a-20261118021301-3daef3-cli-template"
+  }
+}

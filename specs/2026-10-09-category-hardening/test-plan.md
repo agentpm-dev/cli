@@ -2,7 +2,7 @@
 
 **Stage 2: Category-Enabling Hardening — Make the Agent Package Real**  
 **Scope:** APDS contract and independent conformance, cross-repository lifecycle, objective Health, category UI, CLI/onboarding, release migrations, documentation.  
-**Sources:** [`spec.md`](spec.md) acceptance criteria **S2-AC-01–22**; [`tasks.md`](tasks.md) milestones **M1A–M17C**, including **M1A.1**, **M8B.1** and **M15A.1** (40 reviewable slices) and numbered release bands **1–6**.
+**Sources:** [`spec.md`](spec.md) acceptance criteria **S2-AC-01–24**; [`tasks.md`](tasks.md) milestones **M1A–M17C**, including **M1A.1**, **M8B.1**, **M12C**, **M14C** and **M15A.1** (43 reviewable slices) and numbered release bands **1–6**.
 
 > **Verification is not complete by running a happy-path demo or viewing mockups.** Each milestone needs automated checks and focused manual validation. Run commands in the named **repository root** after dependencies are installed. The exact new conformance fixture runner/CLI switches are left to Codex's implementation and **must be recorded here once created**. Do not claim a test ran or passed if only source was inspected. Production mutation and external model calls require explicit staging/test credentials, never production secrets.
 
@@ -53,14 +53,16 @@ The table below lets Codex and Claude find the relevant **named tests** without 
 | M9B — phase/actions | T-DETAIL-02–04, T-PUB-09 (web guidance) | [Builder verification](m9b-verification.md): existing nonlinear architecture/source/evidence regressions; exact actions, shared compatibility guidance, copyable authored prompts and one setup per list; 500 web tests, docs/build and 13 real CLI/SDK checks pass. Isolated component browser checks pass; Claude review passed with no findings and owner visual acceptance are user-confirmed on 2026-11-27; all hosted CI passed, as user-confirmed on 2026-11-27. M9B is complete. |
 | M10A — specialized details | T-DETAIL-05, T-HEALTH-05, T-PUB-09 (web guidance) | All eight kinds’ relevant tabs compared with approved `chatpgt-updates` HTML, embedded implementation notes/decisions and handoff; D17 per-kind primary-inspection mapping grounded in handoff §3.2/Tool HTML comments; explicit Agent Bindings compact-inspector visual/interaction checks alongside specialized-content preservation. [Tool-only checkpoint](m10a-tool-verification.md): 546 web tests/build/docs, 161 targeted API tests (196 subtests), Python static hooks and isolated browser checks pass; owner requested visual feedback per kind. Tool visually accepted; [Skill checkpoint](m10a-skill-verification.md) adds authored instructions/resources, exact authorized dependency matching, preserved Manual/Readme and browser anchors; current suite 567 passed across 86 files, type/lint/build/docs and browser checks pass. [Knowledge checkpoint](m10a-knowledge-verification.md) adds mode-specific content/retrieval/provenance, exact-version actions and preserved README; 584 web tests in 88 files, type/lint/build/docs and browser checks passed, followed by 9 Overview tests/scoped lint after preserving the missing-provenance state. The owner-approved semantic revision adds default-collapsed technical metadata, complete expandable document lists, declaration-driven optional index stages, truthful file availability and icon/check/reset hash copying; 590 tests across 89 files, type/lint/build/docs and 18 browser scenarios pass; updated results are in the Knowledge checkpoint. Knowledge visually accepted. [Memory checkpoint](m10a-memory-verification.md) adds semantic spaces/lifecycle, full contract/governance/build inspection and exact selected-version reads; 615 web tests in 93 files, type/lint/native isolated build/docs, the 20 baseline browser scenarios and the four-width governance/trigger/disclosure refinement checks pass. Memory and Instruction Profile are visually accepted. Profile refinements pass 630 tests/type/lint/native isolated build/docs and 14 browser scenarios. [Loop checkpoint](m10a-loop-verification.md) adds compact workflow summaries, detailed phase contracts, policy inspection and exact selected-version reads; Loop is visually accepted. [Template checkpoint](m10a-template-verification.md) adds shared shell, approved identity, scaffold/variable/dependency inspection, and first-command/full-disclosure navigation; Template is visually accepted. [Final M10A handoff](m10a-verification.md) adds the compact Agent Bindings inspector and cross-kind audit: 683 web tests / 101 files, type/lint/build/formatter, 161 API tests / 199 subtests, docs/static hooks, 11 Bindings browser scenarios and long-command copy/scroll checks for all eight kinds at four widths pass. User confirmed independent Claude review passed with no further findings after the kind-action regression tests were added. Final Bindings visual acceptance is approved. The user confirmed all hosted CI passed. **M10A is complete.** Full Health redesign remains M10B. |
 | M10B — Health UI | T-HEALTH-01–05, T-DETAIL-05 | [Builder verification](m10b-verification.md): safe scope findings, exact release/auth identity, observer/trust/coverage negatives, all eight kinds, sparse applicable sidebars and responsive copy/disclosure checks. Owner visual acceptance, Claude review (no findings) and all hosted CI are user-confirmed. **M10B is complete.** |
-| M11A — data-driven curation | T-WEB-02–03 | Change featured choice/order without JSX; private item leak |
-| M11B — Card/embed inquiry | T-WEB-07 plus D16 prototype/evidence | Pinned/latest/caching/privacy not silently skipped |
-| M12A — homepage hero | T-WEB-01,02,07 | Real curated package/fallback; current palette preserved |
-| M12B — responsive homepage | T-WEB-01,07 + accessibility screenshots | Three real pathways, no empty/dead CTA |
-| M13A — Explore | T-WEB-03–05 | No-query versus query semantics; no relevance regression |
-| M13B — namespace | T-WEB-06 | Any-kind pins, role states, scoped search unchanged |
+| M11A — data-driven curation | T-WEB-02–03 | Owner-selected landing/hero Agent and exact version change without JSX; no Trending/newness/automatic replacement or private leak; no Explore featured section |
+| M11B — Card/embed inquiry | T-WEB-07/08/11, I9, [verification](m11b-verification.md) and [D16](m11b-d16-card-decision.md) | Shared face, real selected data, latest/pin, privacy before warm cache/ETag, all-kind PNG/OG, bounded rendering and actual clipboard checks; live GitHub/Camo remains Release Band 4 |
+| M12A — homepage hero | T-WEB-01/02/03/07/08/10; [verification](m12a-verification.md) | Exact editorial version; thin-data global recency; nine Tools without balancing; live private/yank suppression; same shared Card; finite motion/reduced-motion/no-script fallback; actual copy/geometry checks |
+| M12B — responsive homepage | T-WEB-01/07/10; [M12B verification](m12b-verification.md), [M12A carry-forward evidence](m12a-verification.md#m12b-carry-forward-audit) | 870 web tests; native focus coverage and scoped contrast matrix at four widths; simulated session/fallback integration and owner-confirmed real signed-in check. M13A retains populated group journeys. M12B Claude review passed with no findings and all hosted CI passed (user-confirmed 2026-11-29); M12B is complete. |
+| M12C — global scroll/history | T-WEB-13/14; S2-AC-23, D22 | New page versus anchor versus entry-specific restore; direct tab content alignment including active-tab reactivation; no first-paint/corrective jump; repeated identical journeys, real Pixel/Android and iOS Safari swipe-back, attempt/failure counts and browser-cache evidence. |
+| M13A — Explore | T-WEB-03–05; landing-to-group journeys transferred from M12A/B; [builder verification](m13a-verification.md) | Actual landing browse links enter Agent Packages, six-kind Components or Templates blocks with scoped Trending/fallback and populated no-query results. Verify URL/reload/history, group counts/heading/sort, visibility and empty/error behavior; preserve query relevance/cursors. M13A Claude review and owner visual acceptance are approved; all hosted CI passed after the psycopg driver fix (user-confirmed). M13A is complete. |
+| M13B — namespace | T-WEB-06; S2-AC-14, D11/D22; [builder verification](m13b-verification.md) | Shared Explore controls/rows, any-kind pins, role/private guards, real publisher SQL and scoped HTTP parity, activity exact versions, responsive/dock/history evidence. Independent Claude review passed with no findings and owner visual inspection is approved (user-confirmed 2026-12-01). Signed-in pinning/moving/removing smoke is approved by Zack (2026-12-01). All hosted CI passed after the dependency fix (user-confirmed 2026-12-01). M13B is complete; local counter/index drift remains recorded and deployed/native checks remain Release Band 4. |
 | M14A — category explainer | T-WEB-08–09 | No interoperability or “industry standard” overclaims |
 | M14B — pricing/SEO | T-WEB-08–10 | No SEO canonical/robots or billing plan regression |
+| M14C — site-wide accessibility | T-WEB-15/16; S2-AC-24, D23 | Route/state inventory, rendered contrast and shared-token fixes; full keyboard/focus, semantic/form and screen-reader journeys; zoom/reflow/touch/reduced motion; explicit third-party/session exceptions and M12C regressions. |
 | M15A — CLI help | T-ONB-01 + T-CLI-01–06 | Exact category words; Tool `run` vs Agent Harness |
 | M15A.1 — examples republish | T-ONB-09 | `agentpm new` output lints clean; prior versions byte-identical; non-republished set deliberate |
 | M15B — starter | T-ONB-02,05 | Real run, low cost and truthful credential requirements |
@@ -68,7 +70,7 @@ The table below lets Codex and Claude find the relevant **named tests** without 
 | M16B — comprehension/handoff | T-ONB-07–08 | User-owned idea, optional publishing, observed confusion logged |
 | M17A — docs gate | T-DOCS-01 | Entire Stage 1 complete before comprehensive rewrite |
 | M17B — docs rewrite | T-DOCS-02–03 + T-APDS-21 | Canonical readable standard linked, no authored README rewrite |
-| M17C — final verification | T-DOCS-01–04 + all T suites | All D01–D21 and S2-AC-01–22 evidence reviewed |
+| M17C — final verification | T-DOCS-01–04 + all T suites | All D01–D23 and S2-AC-01–24 evidence reviewed |
 
 **M1B completion evidence (2026-11-14):** [Verification record](m1b-verification.md), [structural diff](m1b-structural-diff.json) and the [reviewed entrypoint](../../standards/agentpm/1.0.0/README.md) cover the structural/authority portion of T-APDS-01–05,16–18,21. Rust and Python consume the same structural fixtures. User confirmed Claude's full review, including newcomer/readability review, passed with no remaining findings; **M1B is complete**. Full semantic parity, complete corpus, hosted CI and public contract-tag publication are not claimed by this completion record.
 
@@ -249,20 +251,80 @@ The `agentpm init` invocation and `agentpm lint` without flags are based on exis
 ### G. Website IA, featured, search and content accuracy (M8A–M14B; S2-AC-13–17)
 
 - **T-WEB-01:** Homepage primary heading/value line, hero example and top CTAs communicate Agent Package/AgentPM and lead to real links; Component and Template paths present but secondary.
-- **T-WEB-02:** Home/Explore/namespace featured selection **changes without editing React presentation code**; curated placement order deterministic, no hard-coded production IDs in JSX. Missing/removed/private entries skipped safely.
+- **T-WEB-02:** M11A landing/hero selection is owner-chosen and pinned to an exact Agent Package version; it **changes without editing React presentation code**. Changing Trending, metrics, publication dates or publishing a newer version must not change the configured selection. Missing/removed/private selections produce an honest empty/fallback state without substituting another package. Namespace publisher pins remain separate; no Explore featured placement is added in M11A.
 - **T-WEB-03:** Featured and Trending distinct sources; text-query search relevance unchanged, no arbitrary Agent Package rank boost, no dependency inherited installs/stars in Trending.
-- **T-WEB-04:** No-query `/explore` shows useful curated + measured discovery; filtered query preserves Stage 1 query URL, facets, sort, result counts, cursor back/forward and private/public authorization.
+- **T-WEB-04:** No-query `/explore` shows the approved populated cross-kind Trending rows with an honest low-activity fallback and clear category pathways, not a featured-Agent-first gallery; filtered query preserves Stage 1 query URL, facets, sort, result counts, cursor back/forward and private/public authorization.
 - **T-WEB-05:** Kind facets and cards convey Agent Packages vs six Components vs Templates/Namespaces; show real per-kind metadata with sane unavailable fallbacks.
 - **T-WEB-06:** Namespace public/private, publisher pins **of any kind**, scoped search/filter/sort/cursor, recent-activity links, signing copy and grouped counts remain accurate.
 - **T-WEB-07:** Agent Package Card variants share actual identity/description/version/composition/provenance data; mobile truncation/accessibility/OG dimensions acceptable, no false “production ready”.
 - **T-WEB-08:** APDS reference, category explainer, pricing and existing detail routes: canonical/index/robots/sitemap/OG/social previews and noindex Explore-query boundaries match Stage 1 behavior; no duplicate indexable parameter URLs.
 - **T-WEB-09:** Pricing correctly reflects public packages/Components free, private namespace plans, Team sharing. Checkout/login unchanged and public Explore accessible.
+
+**M14A builder evidence (2026-12-01):** [D18 and S2-AC-17 mapping](m14a-verification.md)
+records the educational route, SSR definitions/reading order, selected public
+release example and missing/sparse cases, contextual links, exact human kind
+labels, canonical/index/social/sitemap contracts and unchanged public/billing
+access. Full web suite: **1,007 tests / 129 files**; typecheck, lint, production
+build and native formatter pass (five existing lint warnings). The changed MDX
+compiles and documentation links resolve to real source pages. Twelve local
+production-browser cases cover Chromium/Firefox/WebKit at 320/390/768/1440:
+layout/prose floor, matching Landing hero gap, direct and clicked anchors, and
+homepage thesis arrival/Back. This is anonymous browser-engine evidence, not
+native gesture, authenticated billing or newcomer comprehension acceptance.
+Claude review passed with no findings and owner visual inspection passed
+(user-confirmed 2026-12-01). The user also confirmed the reader comprehension/copy
+item complete. All hosted CI passed (user-confirmed 2026-12-01); **M14A is complete**.
+M14B owns the remaining pricing/SEO portions of S2-AC-17.
+
+**M14B builder evidence (2026-12-07):** [D18 / S2-AC-17 mapping](m14b-verification.md)
+records the final local production build, 1,045 web tests, focused docs checks, actual
+all-kind SSR metadata/image responses and the synthetic catalog probe. Negative cases
+cover private/missing/wrong-kind subjects, unknown variants, variant-specific ETags,
+conditional eligibility, docs/sidebar/blog feed outages and upstream versus renderer
+failure diagnostics. Account-provider submissions are mocked in native tests; the real
+browser check deliberately blocks writes and does not claim live Clerk form acceptance.
+Zack approved visual inspection and reported auth works (2026-12-07). The formal live
+form/focus-visibility smoke is deferred to the explicit Release Band 4 checklist item
+at his request. Claude review passed with no findings and all hosted CI passed
+(user-confirmed 2026-12-07). **M14B is complete**; deployed release checks remain open.
+
 - **T-WEB-10:** Visual regression reference from actual current site: brand tokens/elevation/floating cards/icons preserved except where the signed D21 list deliberately adopts or adapts a mockup treatment; mockups never the source for copy or any displayed value; color contrast, keyboard, narrow viewport and text overflow checked.
 - **T-WEB-12:** Global layout and shell (M8B.1). Assert exactly **one** implementation of each global element — header (anonymous and authenticated variants), page canvas, section card, kind tokens, grid primitives, footer — with no competing second implementation anywhere in the codebase. Verify global search in the header does not regress Stage 1 search behavior, query URLs, facets or cursor state. Verify SSR metadata, canonical links and robots behavior from Stage 1 M7 still hold on every migrated route. Confirm the shipped per-kind tone assignment and the generated per-package identity gradient are preserved unchanged (and centralized rather than re-chosen); confirm identity surfaces (Card, Explore results, detail identity, composition nodes) render generated avatars with kind carried by tone/label alongside, while category surfaces (facet rail, kind filters) may use compact glyphs and no glyph stands in for a specific package's identity; confirm the signed **D21** adopt/adapt/reject list exists and predates implementation, and produce a **token-by-token diff annotated against that list** — every adopted treatment named on it, nothing adopted that is not — alongside before/after screenshots of the live production site at desktop, tablet and narrow widths. Check header nav collapse, facet rail behavior, card reflow, keyboard focus order, visible focus states, ARIA labels on icon-only controls, and reduced-motion handling. Confirm the recorded route adoption order matches what actually shipped, and that any route still on the old shell is explicitly named with a migration owner.
 
 **M8B.1 builder evidence (2026-11-26):** [Approved D21](m8b1-d21-adoption.md) predates implementation; Zack explicitly retained the hero grid/washes. [Verification and token diff](m8b1-verification.md) map the shared shell, targeted readability audit, route adoption and local evidence. Local checks include 448 web tests, typecheck/lint/build, 5 docs tests with 173 subtests, and actual Chrome keyboard/navigation/search/landmark checks at 1440/768/390/320. The APDS SSR comparison retains all text, 83 IDs, 111 links, canonical and robots. Production before/local after and qualified SSR primitive captures are retained; independent Claude review passed with no remaining findings, as confirmed by Zack on 2026-11-26; Zack also confirmed all hosted CI passed on 2026-11-26. M8B.1 is complete; the deployed after capture remains a Release Band 3 action. No production deployment or real signed-in session is claimed. Owner amendments now include the full active footer with centered horizontal narrow groups/one SDKs link, integrated search with Explore’s dedicated field, terminal chrome, viewport-wide detail/landing bands and restored two-row mobile navigation/type/spacing/white brand. Final local evidence is under `assets/m8b1/owner-corrections/`. Review regressions additionally check APDS native pre-hydration hash offsets, normal hydrated hard loads and in-page rule links at 1440/1024/1023/768/390/320, plus empty selected-category browsing and explicit default header-search telemetry.
 
 - **T-WEB-11:** README embedded Card investigation D16 yields realistic snippet/prototype/decision, tests pinned-vs-latest/private/auth/cache/OG if implemented; if deferred, verify explicit future task and no broken embed UI shown now.
+- **T-WEB-13 — intent and history restoration:** Use actual navigation through landing → catalog → detail and back, namespace → detail, detail tabs/versions, docs/APDS anchors and account routes. Assert top for a new unfragmented page, correct revealed/cleared target for explicit fragments, and saved reading position/UI state per history entry (including repeated identical URLs and URLs containing an old fragment). Directly selecting a detail tab, including its current tab, or an in-content same-package tab link aligns its content start below all sticky bars; changing the package version through either header selector retains tab/query and starts at the page top (owner clarification, 2026-12-08); browser Back/Forward restores that tab entry's reading position. Direct catalog Next/Previous aligns the new results start below the global header; Back restores the old reading position. Preserve pending result/summary geometry to avoid a late shift. Exercise keyboard and pointer activation, query/filter/pagination changes, reload, cross-tab refocus, empty/error and delayed-content cases without changing Stage 1 query/cursor/auth semantics.
+- **T-WEB-14 — arrival stability and native gestures:** Instrument intent, native/persisted history state, scroll changes and relevant layout shifts. Assert correct position from first destination paint through settling with filmstrip/video, not only a final coordinate. Test cold/warm browser cache, delayed fonts/images/data, long/short pages and user scrolling during load. Cover Chromium, Firefox and WebKit at narrow/tablet/desktop widths; explicitly run real Pixel/Android and iOS Safari swipe-back/forward with normal and restored-page paths, recording actual device/OS/browser versions. **Intermittency acceptance:** reproduce the owner’s same-page-pair/start-position sequence repeatedly before and after the fix (at least 30 automated cycles per available browser and 10 native gesture cycles per real device). Record per-cycle expected/actual position, timing and failures/attempts; separate identical cycles from cache/timing/history variants and fresh/reused sessions. Predeclare additional run lengths from the baseline failure rate, retain failures, and require zero unexpected application-controlled restoration failures in the declared acceptance runs. One passing navigation or a retry-until-green result cannot close this test; missing native runs stay unverified. Keep browser-owned preview limitations distinct; no mobile-emulation or synthetic popstate claim substitutes for native gesture acceptance.
+
+M12C execution evidence and exclusions are recorded in [verification](m12c-verification.md). Run the [native-device checklist](manual-tests/m12c-navigation.md) for Pixel/iOS acceptance; browser viewport and scripted Back evidence do not close that gate.
+
+- **T-WEB-15 — site-wide rendered contrast:** Inventory every route family and relevant default/hover/focus/selected/loading/empty/error/disabled state. Check actual text, placeholders, code and non-text controls/statuses against rendered gradients/alpha/backgrounds, using applicable WCAG 2.2 A/AA thresholds and legitimate exceptions. Retain stable capture geometry, measurements and representative screenshots; reproduce actual defects before/after shared primitive/token fixes. A homepage pass or token-only audit does not cover the whole site.
+- **T-WEB-16 — site-wide usable interaction:** Test full keyboard traversal/operation, visible unobscured focus, nested scroll access, dialogs/Escape/focus return, disclosures/tabs, accessible names/labels/errors/status, headings/landmarks/tables/images, zoom/reflow/touch targets and reduced motion. Include manual screen-reader journeys with named tools, real versus simulated signed-in states and third-party boundaries. Automated scans supplement manual coverage; document unexecuted cases and dispositions, preserve billing/auth/publication behavior, and rerun M12C navigation regressions after fixes.
+
+M14C execution and applicable-criteria matrix are recorded in [verification](m14c-verification.md)
+and [D23](m14c-d23-accessibility.md), with before/after reports under `assets/m14c`.
+The owner accepted the follow-up VoiceOver checks (profile dialogs, cross-tab
+metadata and complete publication phrases) and visual presentation. The
+[operator checklist](manual-tests/m14c-accessibility.md) retains the reproduction
+procedure; exact browser/version and individual journey details were not supplied. Owner acceptance covers the first Feedback/copy/At a Glance
+fixes and representative Chrome narrow/high-zoom views; exact native zoom levels
+were not reported. Three-engine keyboard/Back checks,
+axe/AX snapshots and simulated text enlargement are explicitly bounded evidence;
+they do not substitute for those manual checks or the deployed Release Band 4 gates.
+
+M14C is complete: owner VoiceOver/visual acceptance, Claude re-review with no
+findings and all hosted CI are user-confirmed. Existing Release Band 4 deployed
+checks and the rerun responsibility below remain open.
+
+**Ongoing regression policy:** T-WEB-15/16 browser checks are operator-run, not
+hosted CI gates. The builder reruns the declared matrix for each release band
+shipping web changes and affected checks after styling/interaction edits (full
+matrix for shared tokens/primitives). Zack owns acceptance and explicit exceptions.
+Inspect report contents, capture errors and inventory coverage; the main scan can
+exit successfully with findings. Follow the [maintenance procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility).
+
+- **M14B catalog-crawl capacity / Release Band 4 follow-up:** Use local/staging synthetic public packages and one client identity to exercise different IDs under paced and burst load, covering cold/warm/conditional images and competing public-read routes. Measure the current 30/second, 1800/minute shared budget, render concurrency, recovery and retry behavior. Separate upstream 429s from PNG 503s; warm image cache hits still require eligibility reads. Retain reproducible commands, rates, timing/cache evidence and a keep/tune decision based on capacity. Release Band 4 reviews that evidence and assigns Zack the first-week production-log check; no production load test or crawler exemption by User-Agent is implied.
 
 ### H. CLI help, onboarding, starter package, learning and docs (M15A–M17C; S2-AC-18–22)
 
@@ -300,7 +362,7 @@ The `agentpm init` invocation and `agentpm lint` without flags are based on exis
 
 **I8. Health and visibility.** Prepare representative selected releases for eight kinds, including version with no scan, version with present-but-unverified signature, legacy APDS, Tool with only one supported architecture, and Profile with no platform relevance. Assert status, applicability, source and no fictional green badge. Include hidden/private dependencies in a public Agent: the anonymous composition/Health/featured surfaces must not leak inaccessible metadata.
 
-**I9. Curation separation.** With one featured item deleted, one private, one public, one unlisted and two real Trending candidates, verify eligible featured cards remain in configured order, Trending ranking follows Stage 1 data, and anonymous pages don't reveal private entry titles or rendered OG image metadata.
+**I9. Curation separation.** For M11A's single configured landing/hero reference, replay public, deleted, private, unlisted, unpublished, yanked, unindexed and malformed states against a separate eligible candidate. Verify only the configured exact public release can appear, unavailable entries produce empty output without replacement, and changing metrics/new releases or namespace pins cannot select a different item. Trending ranking and query relevance retain Stage 1 behavior. Anonymous output must not reveal inaccessible titles or introduce selected private OG metadata. Ordered multi-item placements are outside M11A.
 
 **I10. Developer comprehension.** Walk one experienced agent developer through a page without prior explanation. Record whether they distinguish Agent Package from Tool, APDS from Harness, published release from local readiness, and Template from an installed Agent. Record outcome and blockers; don't interpret this single walkthrough as market validation.
 
@@ -378,3 +440,16 @@ Claude Code should **request changes** if any of the following holds: the APDS d
 - Implementing full AgentPM Developer guided creation/publishing wizard in Stage 2; only future-stage handoff and valid integration hooks.
 - Full embeddable README Card implementation if D16 investigation justifiably defers it; the **investigation and decision** remain required.
 - Mass-rewriting author-controlled READMEs, changing pricing/billing behavior, or broad API/CLI breaking changes absent explicit product approval.
+
+
+### M11A builder verification — 2026-11-29
+
+[D10](m11a-d10-curation.md) and [verification record](m11a-verification.md) map
+S2-AC-15, T-WEB-02/03 and the single-placement I9 replay. Registry tests execute
+the production SQL against synthetic SQLite tables and exercise the actual Flask
+route. The same generated DTO is pinned in API and web fixtures. Web tests cover
+the server read, a different Trending leader, the selected-version link/command,
+empty/malformed states and unchanged existing discovery. No real showcase package
+has been selected. Six existing PostgreSQL-only search/sitemap checks require
+`AGENTPM_SEARCH_TEST_DATABASE_URI` and were skipped locally; all new M11A tests run.
+Claude review passed with no remaining findings (user-confirmed 2026-11-29). All hosted CI passed (user-confirmed 2026-11-29). Owner acceptance is not separately recorded; production activation remains in Release Band 4.

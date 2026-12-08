@@ -1,0 +1,57 @@
+.............................................................FE..                                                               [100%]
+==================================== ERRORS ====================================
+_ ERROR at teardown of PublicCardTests.test_public_projection_is_rate_limited_before_render_work _
+.venv/lib/python3.13/site-packages/flask_limiter/_extension.py:798: in reset
+    self.storage.reset()
+    ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <flask_limiter._extension.Limiter object at 0x10adcacf0>
+
+    @property
+    def storage(self) -> Storage:
+        """
+        The backend storage configured for the rate limiter
+        """
+>       assert self._storage
+               ^^^^^^^^^^^^^
+E       AssertionError
+
+.venv/lib/python3.13/site-packages/flask_limiter/_extension.py:808: AssertionError
+=================================== FAILURES ===================================
+__ PublicCardTests.test_public_projection_is_rate_limited_before_render_work ___
+
+self = <test_public_card.PublicCardTests testMethod=test_public_projection_is_rate_limited_before_render_work>
+
+    def test_public_projection_is_rate_limited_before_render_work(self):
+        app = Flask(__name__)
+        app.config.update(
+            RATELIMIT_STORAGE_URI="memory://",
+            RATELIMIT_DEFAULT="10000/hour",
+            RATELIMIT_HEADERS_ENABLED=True,
+        )
+        init_rate_limiter(app)
+        self.addCleanup(limiter.reset)
+        blueprint = Blueprint("cards", __name__, url_prefix="/tools")
+        create_tool_routes(blueprint)
+        app.register_blueprint(blueprint)
+        payload = json.dumps(invoke(self.conn))
+        # Hold the sliding-window clock still so a second boundary cannot admit
+        # another request during the assertion burst.
+        with patch(
+            "limits.storage.memory.time.time", return_value=2000000000.25
+        ), patch.object(
+            public_card.PublicCardService, "get_card", return_value=payload
+        ) as service:
+            responses = [
+                app.test_client().get(f"/tools/{PACKAGE}/1.0.0/card") for _ in range(31)
+            ]
+        self.assertTrue(all(response.status_code == 200 for response in responses[:30]))
+>       self.assertEqual(responses[-1].status_code, 429)
+E       AssertionError: 200 != 429
+
+tests/test_public_card.py:257: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_public_card.py::PublicCardTests::test_public_projection_is_rate_limited_before_render_work
+ERROR tests/test_public_card.py::PublicCardTests::test_public_projection_is_rate_limited_before_render_work
+1 failed, 63 passed, 1 error, 17 subtests passed in 0.54s

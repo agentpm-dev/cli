@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "url": "http://127.0.0.1:3000/packages/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/1.0.0/card.png",
+  "content_type": "image/png",
+  "cache_control": "public, max-age=0, must-revalidate",
+  "dimensions": [
+    1200,
+    630
+  ],
+  "bytes": 73105,
+  "sha256": "af8223553ffdd0aed756aa77456fb197031a9e63d8b14c3c3ef87d16e62a11a5",
+  "scope": "Anonymous read-only actual local route; no package execution or star mutation."
+}

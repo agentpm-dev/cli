@@ -1,0 +1,30 @@
+[
+  [
+    "fixture-account",
+    "/__m14c-fixture?state=account"
+  ],
+  [
+    "fixture-manage",
+    "/__m14c-fixture?state=account"
+  ],
+  [
+    "fixture-create-namespace",
+    "/__m14c-fixture?state=account"
+  ],
+  [
+    "fixture-create-token",
+    "/__m14c-fixture?state=account"
+  ],
+  [
+    "fixture-account-error",
+    "/__m14c-fixture?state=account"
+  ],
+  [
+    "fixture-signin-error",
+    "/__m14c-fixture?state=signin"
+  ],
+  [
+    "fixture-signup-verify",
+    "/__m14c-fixture?state=signup"
+  ]
+]

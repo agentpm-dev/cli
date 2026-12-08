@@ -1,0 +1,152 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/profile/ProfileModal.test.tsx (2 tests | 1 failed) 44ms
+   × management modal is named and supports an accessible close control and Escape 31ms
+     → Unable to find an accessible element with the role "dialog" and name "Manage namespace"
+
+Here are the accessible roles:
+
+  button:
+
+  Name "✕":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-sm text-slate-400 hover:text-slate-200"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "Namespace name":
+  [36m<input[39m
+    [33maria-label[39m=[32m"Namespace name"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"fixed inset-0 z-50"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"absolute inset-0 bg-black/60"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"absolute inset-0 grid place-items-center overflow-y-auto p-4 sm:p-6"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex max-h-[calc(100dvh-2rem)] w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 sm:max-h-[calc(100dvh-3rem)]"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex items-center justify-between border-b border-slate-800 px-4 py-3"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"text-sm font-semibold"[39m
+            [36m>[39m
+              [0mManage namespace[0m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"text-sm text-slate-400 hover:text-slate-200"[39m
+            [36m>[39m
+              [0m✕[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"overflow-y-auto px-4 py-4"[39m
+          [36m>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Namespace name"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/profile/ProfileModal.test.tsx > management modal is named and supports an accessible close control and Escape
+TestingLibraryElementError: Unable to find an accessible element with the role "dialog" and name "Manage namespace"
+
+Here are the accessible roles:
+
+  button:
+
+  Name "✕":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-sm text-slate-400 hover:text-slate-200"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "Namespace name":
+  [36m<input[39m
+    [33maria-label[39m=[32m"Namespace name"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"fixed inset-0 z-50"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"absolute inset-0 bg-black/60"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"absolute inset-0 grid place-items-center overflow-y-auto p-4 sm:p-6"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex max-h-[calc(100dvh-2rem)] w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 sm:max-h-[calc(100dvh-3rem)]"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex items-center justify-between border-b border-slate-800 px-4 py-3"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"text-sm font-semibold"[39m
+            [36m>[39m
+              [0mManage namespace[0m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"text-sm text-slate-400 hover:text-slate-200"[39m
+            [36m>[39m
+              [0m✕[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"overflow-y-auto px-4 py-4"[39m
+          [36m>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Namespace name"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/profile/ProfileModal.test.tsx:28:25
+     26|   const close = vi.fn();
+     27|   render(<ProfileModal title="Manage namespace" onClose={close}><input…
+     28|   const dialog = screen.getByRole('dialog', { name: 'Manage namespace'…
+       |                         ^
+     29|   fireEvent.click(screen.getByRole('button', { name: 'Close Manage nam…
+     30|   expect(close).toHaveBeenCalledTimes(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  18:32:07
+   Duration  940ms (transform 26ms, setup 59ms, collect 101ms, tests 44ms, environment 341ms, prepare 34ms)
+

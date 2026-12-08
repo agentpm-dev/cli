@@ -1,0 +1,320 @@
+{
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "name": "global-search",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        2,
+        6,
+        23
+      ],
+      "inside": [
+        11,
+        18,
+        36
+      ],
+      "contrastOutside": 4.239022885027909,
+      "contrastInside": 3.918248875058055,
+      "threshold": 3
+    },
+    {
+      "name": "global-search",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        2,
+        6,
+        23
+      ],
+      "inside": [
+        11,
+        18,
+        36
+      ],
+      "contrastOutside": 9.416540397223278,
+      "contrastInside": 8.703974906263314,
+      "threshold": 3
+    },
+    {
+      "name": "account-email",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        8,
+        14,
+        33
+      ],
+      "inside": [
+        13,
+        20,
+        39
+      ],
+      "contrastOutside": 4.029616715412633,
+      "contrastInside": 3.8490578240656474,
+      "threshold": 3
+    },
+    {
+      "name": "account-email",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        8,
+        14,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 8.951366768985823,
+      "contrastInside": 8.496884515424165,
+      "threshold": 3
+    },
+    {
+      "name": "catalog-search",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        9,
+        15,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 4.004731335158163,
+      "contrastInside": 3.825023457972244,
+      "threshold": 3
+    },
+    {
+      "name": "catalog-search",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        9,
+        15,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 8.896086532284544,
+      "contrastInside": 8.496884515424165,
+      "threshold": 3
+    },
+    {
+      "name": "hovered prose link",
+      "state": {
+        "color": "rgb(125, 211, 252)",
+        "decoration": "underline",
+        "text": "Sharing Agent Packages"
+      }
+    },
+    {
+      "name": "selected filter conveys state without color",
+      "selected": true
+    },
+    {
+      "name": "target-size review candidates",
+      "scope": "Small inline links, native controls and spaced targets require criterion-specific exceptions; not automatically failures.",
+      "targets": [
+        {
+          "name": "Blog",
+          "tag": "A",
+          "width": 28.953125,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Docs",
+          "tag": "A",
+          "width": 33.015625,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Pricing",
+          "tag": "A",
+          "width": 44.625,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Sign in",
+          "tag": "A",
+          "width": 43.59375,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "New to Agent Packages? Learn how they work →",
+          "tag": "A",
+          "width": 569.796875,
+          "height": 20,
+          "inline": false,
+          "padding": "normal"
+        },
+        {
+          "name": "Namespaces are searchable too →",
+          "tag": "BUTTON",
+          "width": 223.3125,
+          "height": 20,
+          "inline": false,
+          "padding": "normal"
+        },
+        {
+          "name": "Clear all",
+          "tag": "BUTTON",
+          "width": 46.90625,
+          "height": 16,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Privacy",
+          "tag": "A",
+          "width": 47.109375,
+          "height": 20,
+          "inline": false,
+          "padding": "4px 10px"
+        },
+        {
+          "name": "Terms",
+          "tag": "A",
+          "width": 39.734375,
+          "height": 20,
+          "inline": false,
+          "padding": "4px 10px"
+        },
+        {
+          "name": "Explore",
+          "tag": "A",
+          "width": 48.125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Templates",
+          "tag": "A",
+          "width": 66.453125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Pricing",
+          "tag": "A",
+          "width": 44.625,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "About",
+          "tag": "A",
+          "width": 38.8125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Docs",
+          "tag": "A",
+          "width": 33.015625,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "APDS 1.0.0",
+          "tag": "A",
+          "width": 70.328125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "SDKs",
+          "tag": "A",
+          "width": 34.703125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Blog",
+          "tag": "A",
+          "width": 28.953125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Status",
+          "tag": "A",
+          "width": 41.421875,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Feedback",
+          "tag": "BUTTON",
+          "width": 63.171875,
+          "height": 20,
+          "inline": true,
+          "padding": "normal"
+        }
+      ]
+    },
+    {
+      "name": "reduced motion",
+      "values": []
+    },
+    {
+      "error": "false == true",
+      "url": "http://127.0.0.1:3316/explore?type=agents",
+      "diagnostic": {
+        "focus": "<body><div hidden=\"\"><!--$--><!--/$--></div><a href=\"#main-content\" class=\"sr-only z-[100] rounded-lg bg-slate-950 px-4 py-3 text-sky-300 focus:not-sr-only focus:fixed focus:left-4 focus:top-2\">Skip to content</a><!--$--><!--/$--><div class=\"min-h-screen bg-slate-950 text-slate-100 antialiased\"><header class=\"sticky top-0 z-40 border-b border-slate-800 bg-slate-950/70 backdrop-blur\"><div class=\"mx",
+        "searchValue": "",
+        "pending": true
+      }
+    }
+  ]
+}

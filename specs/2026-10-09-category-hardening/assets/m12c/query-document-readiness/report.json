@@ -1,0 +1,362 @@
+{
+  "status": "pass",
+  "results": [
+    {
+      "browser": "firefox",
+      "label": "explore-query-and-history",
+      "network": "normal-cache-and-SDK-initialization",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3305/explore?q=m5b",
+      "modernEntryKeyAvailable": true,
+      "ownFallbackIdPresent": false,
+      "y": 0,
+      "frames": [
+        {
+          "t": 654.64,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 661.6,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 669.22,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 676.08,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 683.04,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 689.98,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 696.88,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 703.84,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 710.58,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 717.78,
+          "y": 214,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 724.7,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 731.66,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 738.6,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 745.54,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 751.74,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 759.52,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 766.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 772.98,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 780.24,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 787.16,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 794.16,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 800.54,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 808.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 814.96,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 821.34,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 828.94,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 835.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 842.32,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 849.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 856.24,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 863.5,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 870.22,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 877.42,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 884.44,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 890.82,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 898.4,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 905.26,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 912.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 918.42,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "keydown",
+          "key": "Enter",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": false
+        },
+        {
+          "type": "route-request",
+          "url": "http://localhost:3305/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "change",
+          "target": "INPUT",
+          "readyState": "complete",
+          "value": "m5b",
+          "controlledValue": "m5b",
+          "disabled": true
+        },
+        {
+          "type": "route-response",
+          "url": "http://localhost:3305/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6",
+          "status": 200,
+          "contentType": "text/x-component"
+        },
+        {
+          "type": "requestfinished",
+          "url": "http://localhost:3305/explore?q=m5b&_rsc=N_IBoJ-XLULiCYq6"
+        },
+        {
+          "type": "navigate-api",
+          "navigationType": "replace",
+          "destination": "http://localhost:3305/explore?q=m5b",
+          "sameDocument": true,
+          "canIntercept": true
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 723,
+          "stack": "window.scrollTo@debugger eval code:38:18\n1176/p/<@http://localhost:3305/_next/static/chunks/2077-d93ce1dca15d7ac3.js:1:1745\np@http://localhost:3305/_next/static/chunks/2077-d93ce1dca15d7ac3.js:1:3032\no1@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:88952\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94034\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:95988\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94697\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94567\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94567\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94060\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94060\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94060\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94023\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94640\nuk@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:104211\nui@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:94351\niP@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:128301\niz@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:126693\nii@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:112805\niu@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:112158\niX@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:132929\nw@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:19578\nEventHandlerNonNull*1467@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:19957\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\n5698@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:95071\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\n4771@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:112\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\n8708@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:151707\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\n8538@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:148228\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\n3395/<@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:64773\nr@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:65235\nu@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:65574\n3395@http://localhost:3305/_next/static/chunks/2744-5accb08a5e0ff79a.js:1:64751\nr@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:128\ns@http://localhost:3305/_next/static/chunks/main-app-161d1aef93193fc0.js:1:497\n@http://localhost:3305/_next/static/chunks/main-app-161d1aef93193fc0.js:1:529\nr.O@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:519\nt@http://localhost:3305/_next/static/chunks/webpack-7074b993626f61d6.js:1:3381\n@http://localhost:3305/_next/static/chunks/d6cc948c-46d9e3f1c6ea78b3.js:1:64\n"
+        },
+        {
+          "type": "scroll",
+          "t": 725,
+          "y": 0,
+          "url": "http://localhost:3305/explore?q=m5b",
+          "modernEntryKeyAvailable": true,
+          "ownFallbackIdPresent": false,
+          "persisted": null
+        }
+      ],
+      "search": {
+        "value": "m5b",
+        "disabled": false,
+        "controlledValue": "m5b"
+      }
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Scripted browser actions, not native device gestures",
+    "No authenticated account writes; signed-in account forms and native bfcache acceptance remain manual"
+  ]
+}

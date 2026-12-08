@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "engine": "webkit",
+  "browser": "26.0",
+  "baseline": false,
+  "rows": [
+    {
+      "width": 1440,
+      "picker": "primary-tool-version",
+      "destination": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v1.0.0/overview?inspection=retained",
+      "scrollY": 0
+    },
+    {
+      "width": 1440,
+      "picker": "compact-tool-version",
+      "destination": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v1.0.0/overview?inspection=retained",
+      "scrollY": 0
+    },
+    {
+      "width": 390,
+      "picker": "primary-tool-version",
+      "destination": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v1.0.0/overview?inspection=retained",
+      "scrollY": 0
+    },
+    {
+      "width": 390,
+      "picker": "compact-tool-version",
+      "destination": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v1.0.0/overview?inspection=retained",
+      "scrollY": 0
+    }
+  ],
+  "scope": "Actual local Tool releases and actual header/sticky selectors; unit cases cover all eight kinds."
+}

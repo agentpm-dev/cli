@@ -1,0 +1,380 @@
+[
+  {
+    "engine": "chromium",
+    "version": "158.0.8127.108",
+    "steps": [
+      {
+        "tag": "PRE",
+        "name": "Initialize Agent Package code",
+        "href": null,
+        "y": 1783,
+        "top": 480.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "BUTTON",
+        "name": "Copy Initialize Agent Package",
+        "href": null,
+        "y": 1783,
+        "top": 480.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Build an Agent Package →",
+        "href": "/docs/latest/publish-a-tool/init",
+        "y": 1783,
+        "top": 520.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Browse Templates →",
+        "href": "/explore?type=templates",
+        "y": 1783,
+        "top": 455.5,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Browse Tools, Skills, Knowledge, Memory Blueprints, Instruction P",
+        "href": "/explore?kind=tools&kind=skills&kind=knowledge&kind=memory&kind=profiles&kind=loops",
+        "y": 1783,
+        "top": 582.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Explore all packages →",
+        "href": "/explore",
+        "y": 1783,
+        "top": 685.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-empty-agentA reusable Agent Package defining",
+        "href": "/agents/2adb6b4f-0f88-44f4-8d16-b485df336498/v1.0.0/overview",
+        "y": 1797,
+        "top": 738.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-agentA reusable Agent Package defining an ag",
+        "href": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "y": 1797,
+        "top": 738.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-loopAn assessment, execution and review work",
+        "href": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+        "y": 1797,
+        "top": 738.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-profileBehavioral guidance for an agent syst",
+        "href": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+        "y": 2291,
+        "top": 422.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-memoryA durable memory contract for an agent",
+        "href": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+        "y": 2291,
+        "top": 422.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-knowledgeReference material for an agent sys",
+        "href": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+        "y": 2291,
+        "top": 422.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-agentLocal manual install/provenance fixture",
+        "href": "/agents/a4012ef4-3f66-4bcf-abea-04e6d25a5f2e/v1.0.0/overview",
+        "y": 2291,
+        "top": 577,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-skillLocal manual install/provenance fixture",
+        "href": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+        "y": 2291,
+        "top": 577,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-echoLocal manual install/provenance fixture.",
+        "href": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+        "y": 2291,
+        "top": 577,
+        "hasFocus": true
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "version": "26.0",
+    "steps": [
+      {
+        "tag": "PRE",
+        "name": "Initialize Agent Package code",
+        "href": null,
+        "y": 1775,
+        "top": 481,
+        "hasFocus": true
+      },
+      {
+        "tag": "BODY",
+        "name": "Skip to contentAgentPM™AllToolsSkillsKnowledgeMemoryProfilesLoops",
+        "href": null,
+        "y": 1775,
+        "top": -1775,
+        "hasFocus": false
+      },
+      {
+        "tag": "SELECT",
+        "name": "Search kind",
+        "href": null,
+        "y": 1703,
+        "top": 13,
+        "hasFocus": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "Global search",
+        "href": null,
+        "y": 1703,
+        "top": 13,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "Install the CLI code",
+        "href": null,
+        "y": 81,
+        "top": 460,
+        "hasFocus": true
+      },
+      {
+        "tag": "CODE",
+        "name": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0",
+        "href": null,
+        "y": 81,
+        "top": 416.5,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "{\n  \"standard\": { \"id\": \"agentpm\", \"version\": \"1.0.0\" },\n  \"kind\"",
+        "href": null,
+        "y": 756,
+        "top": 352,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "Agent Package install and preflight code",
+        "href": null,
+        "y": 1786,
+        "top": 470,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "Initialize Agent Package code",
+        "href": null,
+        "y": 1786,
+        "top": 470,
+        "hasFocus": true
+      },
+      {
+        "tag": "BODY",
+        "name": "Skip to contentAgentPM™AllToolsSkillsKnowledgeMemoryProfilesLoops",
+        "href": null,
+        "y": 1786,
+        "top": -1786,
+        "hasFocus": false
+      },
+      {
+        "tag": "SELECT",
+        "name": "Search kind",
+        "href": null,
+        "y": 1714,
+        "top": 13,
+        "hasFocus": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "Global search",
+        "href": null,
+        "y": 1714,
+        "top": 13,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "Install the CLI code",
+        "href": null,
+        "y": 81,
+        "top": 460,
+        "hasFocus": true
+      },
+      {
+        "tag": "CODE",
+        "name": "agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0",
+        "href": null,
+        "y": 81,
+        "top": 416.5,
+        "hasFocus": true
+      },
+      {
+        "tag": "PRE",
+        "name": "{\n  \"standard\": { \"id\": \"agentpm\", \"version\": \"1.0.0\" },\n  \"kind\"",
+        "href": null,
+        "y": 756,
+        "top": 352,
+        "hasFocus": true
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "version": "142.0.1",
+    "steps": [
+      {
+        "tag": "PRE",
+        "name": "Initialize Agent Package code",
+        "href": null,
+        "y": 1784,
+        "top": 479.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "BUTTON",
+        "name": "Copy Initialize Agent Package",
+        "href": null,
+        "y": 1784,
+        "top": 479.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Build an Agent Package →",
+        "href": "/docs/latest/publish-a-tool/init",
+        "y": 1784,
+        "top": 519.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Browse Templates →",
+        "href": "/explore?type=templates",
+        "y": 1784,
+        "top": 455,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Browse Tools, Skills, Knowledge, Memory Blueprints, Instruction P",
+        "href": "/explore?kind=tools&kind=skills&kind=knowledge&kind=memory&kind=profiles&kind=loops",
+        "y": 1784,
+        "top": 582.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "Explore all packages →",
+        "href": "/explore",
+        "y": 1784,
+        "top": 684.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-empty-agentA reusable Agent Package defining",
+        "href": "/agents/2adb6b4f-0f88-44f4-8d16-b485df336498/v1.0.0/overview",
+        "y": 1784,
+        "top": 752.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-agentA reusable Agent Package defining an ag",
+        "href": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "y": 1784,
+        "top": 752.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-loopAn assessment, execution and review work",
+        "href": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+        "y": 1784,
+        "top": 752.25,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-profileBehavioral guidance for an agent syst",
+        "href": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+        "y": 2292,
+        "top": 421.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-memoryA durable memory contract for an agent",
+        "href": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+        "y": 2292,
+        "top": 421.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5b-35f0b4d12a-knowledgeReference material for an agent sys",
+        "href": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+        "y": 2292,
+        "top": 421.75,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-agentLocal manual install/provenance fixture",
+        "href": "/agents/a4012ef4-3f66-4bcf-abea-04e6d25a5f2e/v1.0.0/overview",
+        "y": 2292,
+        "top": 576.5,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-skillLocal manual install/provenance fixture",
+        "href": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+        "y": 2292,
+        "top": 576.5,
+        "hasFocus": true
+      },
+      {
+        "tag": "A",
+        "name": "@zack/m5a-3b5ccfbea6-echoLocal manual install/provenance fixture.",
+        "href": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+        "y": 2292,
+        "top": 576.5,
+        "hasFocus": true
+      }
+    ]
+  }
+]

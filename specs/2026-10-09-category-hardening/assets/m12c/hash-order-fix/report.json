@@ -1,0 +1,1802 @@
+{
+  "status": "findings",
+  "results": [
+    {
+      "browser": "chromium",
+      "label": "old-fragment-reading-return",
+      "status": "failed",
+      "error": "Error: Historic hash overrode saved reading position",
+      "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+      "y": 2549,
+      "frames": [
+        {
+          "t": 7377.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7394.4,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7411.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7427.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7444.5,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7461.2,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7477.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7494.5,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7511.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7527.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7544.5,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7561.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7577.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7594.4,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7611.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7627.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7644.5,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7661.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7677.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7694.4,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7711.1,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7727.8,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7744.5,
+          "y": 650,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7761.1,
+          "y": 0,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 7777.8,
+          "y": 0,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 7794.5,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7811.1,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7827.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7844.5,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7861.2,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7877.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7894.4,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7911.1,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7927.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7944.5,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7961.1,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7977.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 7994.4,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8011.1,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8027.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8044.4,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8061.1,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8077.8,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 8094.5,
+          "y": 2549,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "detail": true,
+          "height": 3428
+        }
+      ],
+      "events": [
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 7762.300000071526,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at applyNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:65:16)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:136:5)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)"
+        },
+        {
+          "type": "scroll",
+          "t": 7774.5,
+          "y": 0,
+          "url": "http://localhost:3000/",
+          "persisted": null
+        },
+        {
+          "type": "popstate",
+          "t": 7792.300000071526,
+          "y": 0,
+          "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "persisted": null
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 650,
+              "behavior": "instant"
+            }
+          ],
+          "t": 7802.100000023842,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at apply (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:57:107)\n    at Object.commit (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:66:22)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:137:69)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)"
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 650,
+              "behavior": "instant"
+            }
+          ],
+          "t": 7808.5,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at apply (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:57:107)\n    at commit (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:66:22)\n    at Object.traverse (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:75:57)\n    at historyReturn (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:166:73)"
+        },
+        {
+          "type": "scroll",
+          "t": 7809.399999976158,
+          "y": 2549,
+          "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "persisted": null
+        },
+        {
+          "type": "layout-shift",
+          "t": 7810.100000023842,
+          "value": 0.3293838862559242
+        },
+        {
+          "type": "scroll",
+          "t": 7813.200000047684,
+          "y": 2549,
+          "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#source",
+          "persisted": null
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "label": "hard-load-apds-anchor",
+      "top": 132.984375,
+      "header": 116,
+      "status": "pass",
+      "url": "http://localhost:3000/standards/agentpm/1.0.0#apds-id-001",
+      "y": 12213,
+      "frames": [],
+      "events": []
+    },
+    {
+      "browser": "chromium",
+      "label": "docs-anchor-and-native-reload",
+      "id": "initialize-an-agent-manifest",
+      "expected": 2300,
+      "status": "pass",
+      "url": "http://localhost:3000/docs/v0.1/getting-started/quickstart#initialize-an-agent-manifest",
+      "y": 2300,
+      "frames": [],
+      "events": []
+    },
+    {
+      "browser": "chromium",
+      "label": "explore-query-and-history",
+      "query": "?q=m5b",
+      "status": "pass",
+      "url": "http://localhost:3000/explore?q=m5b",
+      "y": 0,
+      "frames": [
+        {
+          "t": 19486.1,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 4078
+        },
+        {
+          "t": 19502.8,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19519.5,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19536.2,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19552.9,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19569.5,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19586.2,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19602.9,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19619.5,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19636.1,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19652.9,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19669.5,
+          "y": 213,
+          "url": "/explore?q=zack",
+          "detail": false,
+          "height": 1696
+        },
+        {
+          "t": 19686.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19702.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19719.5,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19736.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19752.9,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19769.5,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19786.2,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19802.9,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19819.5,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19836.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19852.8,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19869.5,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        },
+        {
+          "t": 19886.1,
+          "y": 0,
+          "url": "/explore?q=m5b",
+          "detail": false,
+          "height": 1878
+        }
+      ],
+      "events": [
+        {
+          "type": "scroll",
+          "t": 19490,
+          "y": 213,
+          "url": "http://localhost:3000/explore?q=zack",
+          "persisted": null
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 19683.899999976158,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at applyNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:65:16)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:136:5)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)"
+        },
+        {
+          "type": "scroll",
+          "t": 19689.800000071526,
+          "y": 0,
+          "url": "http://localhost:3000/explore?q=m5b",
+          "persisted": null
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "label": "namespace-detail-back",
+      "expected": 5835,
+      "status": "pass",
+      "url": "http://localhost:3000/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "y": 5835,
+      "frames": [
+        {
+          "t": 15311.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15328.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15344.8,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15361.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15378.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15394.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15411.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15428.2,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15444.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15461.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15478.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15494.8,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15511.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15528.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15544.8,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15561.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15578.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15594.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15611.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15628.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15644.8,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15661.5,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 15678.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15694.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15711.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15728.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15744.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15761.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15778.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15794.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15811.5,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15828.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15844.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15861.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15878.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15894.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15911.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15928.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15944.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15961.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15978.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 15994.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16011.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16028,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16044.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16061.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16078.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16094.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16111.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16128.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16144.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16161.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16178.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16194.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16211.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16228.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 16244.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16261.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16294.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16311.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16328.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16344.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16361.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16378.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16394.8,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16411.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16428.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16444.7,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16461.4,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        },
+        {
+          "t": 16478.1,
+          "y": 5835,
+          "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "detail": false,
+          "height": 8718
+        }
+      ],
+      "events": [
+        {
+          "type": "application-scrollIntoView",
+          "id": "t",
+          "args": [
+            {
+              "block": "start",
+              "behavior": "instant"
+            }
+          ],
+          "t": 15674.100000023842,
+          "stack": "Error\n    at Element.scrollIntoView (<anonymous>:5:215)\n    at applyNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:103:20)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:136:5)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)"
+        },
+        {
+          "type": "scroll",
+          "t": 15680.699999928474,
+          "y": 0,
+          "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview#t",
+          "persisted": null
+        },
+        {
+          "type": "popstate",
+          "t": 16241.5,
+          "y": 0,
+          "url": "http://localhost:3000/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "persisted": null
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 5835,
+              "behavior": "instant"
+            }
+          ],
+          "t": 16268.100000023842,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at apply (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:57:107)\n    at Object.commit (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:66:22)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:137:69)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)"
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 5835,
+              "behavior": "instant"
+            }
+          ],
+          "t": 16275.199999928474,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at apply (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:57:107)\n    at commit (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:66:22)\n    at Object.traverse (webpack-internal:///(app-pages-browser)/./src/lib/history-positions.ts:75:57)\n    at historyReturn (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:166:73)"
+        },
+        {
+          "type": "scroll",
+          "t": 16276.199999928474,
+          "y": 5835,
+          "url": "http://localhost:3000/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+          "persisted": null
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "label": "slow-route-source-scroll",
+      "status": "pass",
+      "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "y": 0,
+      "frames": [
+        {
+          "t": 839.8,
+          "y": 5683,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 856.4,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 873.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 889.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 906.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 923.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 939.8,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 956.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 973.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 989.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1006.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1023.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1039.8,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1056.4,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1073.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1089.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1106.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1123.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1139.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1156.4,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1173.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1189.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1206.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1223.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1239.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1256.4,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1273.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1289.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1306.5,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1323.1,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1339.7,
+          "y": 5583,
+          "url": "/",
+          "detail": false,
+          "height": 6527
+        },
+        {
+          "t": 1356.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1373.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1389.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1406.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1423.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1439.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1456.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1473,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1489.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1506.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1523.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1539.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1556.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1573.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1589.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1606.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1623.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1639.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1656.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1673.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1689.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1706.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1723.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1739.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1756.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1773,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1789.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1806.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1823.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1839.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1856.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1873.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1889.8,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1906.3,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1923,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1939.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1956.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1973.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 1989.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2006.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2023.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2039.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2056.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2073,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2089.7,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2106.4,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        },
+        {
+          "t": 2123.1,
+          "y": 0,
+          "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "detail": true,
+          "height": 3428
+        }
+      ],
+      "events": [
+        {
+          "type": "scroll",
+          "t": 840.7999999523163,
+          "y": 5683,
+          "url": "http://localhost:3000/",
+          "persisted": null
+        },
+        {
+          "type": "scroll",
+          "t": 857.6000000238419,
+          "y": 5583,
+          "url": "http://localhost:3000/",
+          "persisted": null
+        },
+        {
+          "type": "application-scrollTo",
+          "args": [
+            {
+              "left": 0,
+              "top": 0,
+              "behavior": "instant"
+            }
+          ],
+          "t": 1351.7000000476837,
+          "stack": "Error\n    at window.scrollTo (<anonymous>:4:173)\n    at applyNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:65:16)\n    at commitNavigationScroll (webpack-internal:///(app-pages-browser)/./src/lib/navigation-scroll.ts:136:5)\n    at Object.react_stack_bottom_frame (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:23669:20)\n    at runWithFiberInDEV (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:872:30)\n    at commitHookEffectListMount (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12345:29)\n    at commitHookLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:12295:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13050:13)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13247:17)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13216:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13164:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13255:11)\n    at recursivelyTraverseLayoutEffects (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:14121:11)\n    at commitLayoutEffectOnFiber (webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.28_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:13048:11)"
+        },
+        {
+          "type": "scroll",
+          "t": 1359.7000000476837,
+          "y": 0,
+          "url": "http://localhost:3000/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+          "persisted": null
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "label": "account-redirect-no-stale-anchor",
+      "observation": [
+        "Welcome back"
+      ],
+      "authenticated": false,
+      "status": "pass",
+      "url": "http://localhost:3000/signIn?redirect_url=http%3A%2F%2Flocalhost%3A3000%2Fprofile#billing",
+      "y": 0,
+      "frames": [],
+      "events": []
+    }
+  ],
+  "failures": [
+    {
+      "browser": "chromium",
+      "label": "old-fragment-reading-return",
+      "error": "Error: Historic hash overrode saved reading position"
+    }
+  ],
+  "limitations": [
+    "Scripted browser actions, not native device gestures",
+    "No authenticated account writes; signed-in account forms and native bfcache acceptance remain manual"
+  ]
+}

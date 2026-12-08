@@ -1,0 +1,550 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/Feedback.test.tsx" "src/components/packages/ClipboardAccessibility.test.tsx" "src/components/packages/PackagePrimitives.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/packages/ClipboardAccessibility.test.tsx (6 tests | 6 failed) 70ms
+   × command copy failure is announced and retains the exact value for a retry 38ms
+     → expect(element).toBeEmptyDOMElement()
+
+Received:
+  "Copy"
+   × card copy failure is announced and retains the exact value for a retry 5ms
+     → expected true to be false // Object.is equality
+   × hash copy failure is announced and retains the exact value for a retry 4ms
+     → expect(element).toBeEmptyDOMElement()
+
+Received:
+  "Copy"
+   × command copy status outlives the icon reset and repeated success creates a new announcement 10ms
+     → expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Copied!
+Received:
+  Copy
+   × card copy status outlives the icon reset and repeated success creates a new announcement 7ms
+     → expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Copied!
+Received:
+
+   × hash copy status outlives the icon reset and repeated success creates a new announcement 6ms
+     → expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Copied!
+Received:
+  Copy
+ ❯ src/components/Feedback.test.tsx (3 tests | 1 failed) 96ms
+   × opening Feedback focuses its named modal heading before the close action 46ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+ ❯ src/components/packages/PackagePrimitives.test.tsx (40 tests | 2 failed) 394ms
+   × At a Glance exposes three complete facts rather than six separate label/value items (metrics=false) 9ms
+     → Unable to find an accessible element with the role "list" and name "At a glance"
+
+Here are the accessible roles:
+
+  term:
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<dl[39m
+      [33maria-label[39m=[32m"At a glance"[39m
+      [33mclass[39m=[32m"flex min-w-0 flex-wrap gap-x-6 gap-y-3"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mDirect Components[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m6[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mLoop phases[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m3[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mOutcome transitions[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m5[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+    [36m</dl>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × At a Glance exposes three complete facts rather than six separate label/value items (metrics=true) 5ms
+     → Unable to find an accessible element with the role "list" and name "At a glance"
+
+Here are the accessible roles:
+
+  term:
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<dl[39m
+      [33maria-label[39m=[32m"At a glance"[39m
+      [33mclass[39m=[32m"grid min-w-0 auto-cols-fr grid-flow-col divide-x divide-slate-700/60"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mDirect Components[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m6[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mLoop phases[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m3[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mOutcome transitions[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m5[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+    [36m</dl>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/Feedback.test.tsx > opening Feedback focuses its named modal heading before the close action
+Error: expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+ ❯ src/components/Feedback.test.tsx:34:17
+     32|   fireEvent.click(trigger);
+     33|   const modal = screen.getByRole('dialog', { name: 'Feedback' });
+     34|   expect(modal).toHaveAttribute('aria-modal', 'true');
+       |                 ^
+     35|   expect(screen.getByRole('heading', { name: 'Feedback' })).toHaveFocu…
+     36|   expect(fetchMock).not.toHaveBeenCalled();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
+
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > command copy failure is announced and retains the exact value for a retry
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > hash copy failure is announced and retains the exact value for a retry
+Error: expect(element).toBeEmptyDOMElement()
+
+Received:
+  "Copy"
+ ❯ src/components/packages/ClipboardAccessibility.test.tsx:29:20
+     27|     const button = screen.getByRole('button', { name: /^Copy/ });
+     28|     const status = screen.getByRole('status');
+     29|     expect(status).toBeEmptyDOMElement();
+       |                    ^
+     30|     expect(button.contains(status)).toBe(false);
+     31|     expect(status).toHaveAttribute('aria-live', 'polite');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
+
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > card copy failure is announced and retains the exact value for a retry
+AssertionError: expected true to be false // Object.is equality
+
+- Expected
++ Received
+
+- false
++ true
+
+ ❯ src/components/packages/ClipboardAccessibility.test.tsx:30:37
+     28|     const status = screen.getByRole('status');
+     29|     expect(status).toBeEmptyDOMElement();
+     30|     expect(button.contains(status)).toBe(false);
+       |                                     ^
+     31|     expect(status).toHaveAttribute('aria-live', 'polite');
+     32|     expect(status).toHaveAttribute('aria-atomic', 'true');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
+
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > command copy status outlives the icon reset and repeated success creates a new announcement
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > hash copy status outlives the icon reset and repeated success creates a new announcement
+Error: expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Copied!
+Received:
+  Copy
+ ❯ src/components/packages/ClipboardAccessibility.test.tsx:61:22
+     59|       act(() => vi.advanceTimersByTime(1200));
+     60|       expect(button.querySelector('rect')).not.toBeNull();
+     61|       expect(status).toHaveTextContent('Copied!');
+       |                      ^
+     62|       await act(async () => fireEvent.click(button));
+     63|       expect(screen.getByRole('status')).toBe(status);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
+
+ FAIL  src/components/packages/ClipboardAccessibility.test.tsx > card copy status outlives the icon reset and repeated success creates a new announcement
+Error: expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Copied!
+Received:
+
+ ❯ src/components/packages/ClipboardAccessibility.test.tsx:61:22
+     59|       act(() => vi.advanceTimersByTime(1200));
+     60|       expect(button.querySelector('rect')).not.toBeNull();
+     61|       expect(status).toHaveTextContent('Copied!');
+       |                      ^
+     62|       await act(async () => fireEvent.click(button));
+     63|       expect(screen.getByRole('status')).toBe(status);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
+
+ FAIL  src/components/packages/PackagePrimitives.test.tsx > At a Glance exposes three complete facts rather than six separate label/value items (metrics=false)
+TestingLibraryElementError: Unable to find an accessible element with the role "list" and name "At a glance"
+
+Here are the accessible roles:
+
+  term:
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"text-sm text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<dl[39m
+      [33maria-label[39m=[32m"At a glance"[39m
+      [33mclass[39m=[32m"flex min-w-0 flex-wrap gap-x-6 gap-y-3"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mDirect Components[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m6[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mLoop phases[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m3[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"min-w-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"text-sm text-slate-400"[39m
+        [36m>[39m
+          [0mOutcome transitions[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"break-words text-base text-slate-100"[39m
+        [36m>[39m
+          [0m5[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+    [36m</dl>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/packages/PackagePrimitives.test.tsx:338:31
+    336|     {label:'Outcome transitions',value:5},
+    337|   ]} />);
+    338|   const facts = within(screen.getByRole('list', {name:'At a glance'}))…
+       |                               ^
+    339|   expect(facts).toHaveLength(3);
+    340|   for (const [i, phrase] of ['Direct Components: 6', 'Loop phases: 3',…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
+
+ FAIL  src/components/packages/PackagePrimitives.test.tsx > At a Glance exposes three complete facts rather than six separate label/value items (metrics=true)
+TestingLibraryElementError: Unable to find an accessible element with the role "list" and name "At a glance"
+
+Here are the accessible roles:
+
+  term:
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dt[39m
+    [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<dl[39m
+      [33maria-label[39m=[32m"At a glance"[39m
+      [33mclass[39m=[32m"grid min-w-0 auto-cols-fr grid-flow-col divide-x divide-slate-700/60"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mDirect Components[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m6[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mLoop phases[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m3[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-col px-3 first:pl-0 last:pr-0"[39m
+      [36m>[39m
+        [36m<dt[39m
+          [33mclass[39m=[32m"order-2 mt-2 text-xs leading-snug text-slate-400"[39m
+        [36m>[39m
+          [0mOutcome transitions[0m
+        [36m</dt>[39m
+        [36m<dd[39m
+          [33mclass[39m=[32m"order-1 break-words text-3xl font-semibold tabular-nums leading-none tracking-tight text-slate-100"[39m
+        [36m>[39m
+          [0m5[0m
+        [36m</dd>[39m
+      [36m</div>[39m
+    [36m</dl>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.1/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/packages/PackagePrimitives.test.tsx:338:31
+    336|     {label:'Outcome transitions',value:5},
+    337|   ]} />);
+    338|   const facts = within(screen.getByRole('list', {name:'At a glance'}))…
+       |                               ^
+    339|   expect(facts).toHaveLength(3);
+    340|   for (const [i, phrase] of ['Direct Components: 6', 'Loop phases: 3',…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+ Test Files  3 failed (3)
+      Tests  9 failed | 40 passed (49)
+   Start at  20:20:39
+   Duration  1.58s (transform 243ms, setup 172ms, collect 663ms, tests 560ms, environment 1.15s, prepare 102ms)
+
+ ELIFECYCLE  Test failed. See above for more details.

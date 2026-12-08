@@ -1,0 +1,209 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/packages/PackageTabLinks.test.tsx (14 tests | 14 failed) 143ms
+   × tool Evidence link uses the same navigation owner as its tab bar 32ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × skill Evidence link uses the same navigation owner as its tab bar 4ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × knowledge Evidence link uses the same navigation owner as its tab bar 4ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × memory Evidence link uses the same navigation owner as its tab bar 3ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × profile Evidence link uses the same navigation owner as its tab bar 2ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × loop Evidence link uses the same navigation owner as its tab bar 3ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × template Evidence link uses the same navigation owner as its tab bar 3ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Agent content link Inspect all authored bindings → uses owned navigation 42ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Agent content link Health & Security → uses owned navigation 18ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Memory View record contracts retains its selected-contract query while using owned navigation 5ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Memory preference retains its selected-contract query while using owned navigation 11ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Memory View lifecycle policies retains its destination/fragment while using owned navigation 10ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Memory consolidate_history retains its destination/fragment while using owned navigation 3ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+   × Loop phase inspection retains the exact target anchor through owned navigation 4ms
+     → expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 14 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > tool Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > skill Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > knowledge Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > memory Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > profile Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > loop Evidence link uses the same navigation owner as its tab bar
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > template Evidence link uses the same navigation owner as its tab bar
+Error: expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+ ❯ followsOwnedNavigation src/components/packages/PackageTabLinks.test.tsx:49:16
+     47|   // A plain anchor would bypass onNavigate and reload the document. C…
+     48|   // actual rendered link closes the gap left by URL-classification-on…
+     49|   expect(link).toHaveAttribute('data-next-scroll', 'false');
+       |                ^
+     50|   fireEvent.click(link);
+     51|   expect(requestNavigation).toHaveBeenCalledWith(new URL(href, locatio…
+ ❯ src/components/packages/PackageTabLinks.test.tsx:58:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Agent content link Inspect all authored bindings → uses owned navigation
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Agent content link Health & Security → uses owned navigation
+Error: expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+ ❯ followsOwnedNavigation src/components/packages/PackageTabLinks.test.tsx:49:16
+     47|   // A plain anchor would bypass onNavigate and reload the document. C…
+     48|   // actual rendered link closes the gap left by URL-classification-on…
+     49|   expect(link).toHaveAttribute('data-next-scroll', 'false');
+       |                ^
+     50|   fireEvent.click(link);
+     51|   expect(requestNavigation).toHaveBeenCalledWith(new URL(href, locatio…
+ ❯ src/components/packages/PackageTabLinks.test.tsx:68:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/14]⎯
+
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Memory View record contracts retains its selected-contract query while using owned navigation
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Memory preference retains its selected-contract query while using owned navigation
+Error: expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+ ❯ followsOwnedNavigation src/components/packages/PackageTabLinks.test.tsx:49:16
+     47|   // A plain anchor would bypass onNavigate and reload the document. C…
+     48|   // actual rendered link closes the gap left by URL-classification-on…
+     49|   expect(link).toHaveAttribute('data-next-scroll', 'false');
+       |                ^
+     50|   fireEvent.click(link);
+     51|   expect(requestNavigation).toHaveBeenCalledWith(new URL(href, locatio…
+ ❯ src/components/packages/PackageTabLinks.test.tsx:77:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/14]⎯
+
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Memory View lifecycle policies retains its destination/fragment while using owned navigation
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Memory consolidate_history retains its destination/fragment while using owned navigation
+Error: expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+ ❯ followsOwnedNavigation src/components/packages/PackageTabLinks.test.tsx:49:16
+     47|   // A plain anchor would bypass onNavigate and reload the document. C…
+     48|   // actual rendered link closes the gap left by URL-classification-on…
+     49|   expect(link).toHaveAttribute('data-next-scroll', 'false');
+       |                ^
+     50|   fireEvent.click(link);
+     51|   expect(requestNavigation).toHaveBeenCalledWith(new URL(href, locatio…
+ ❯ src/components/packages/PackageTabLinks.test.tsx:87:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/14]⎯
+
+ FAIL  src/components/packages/PackageTabLinks.test.tsx > Loop phase inspection retains the exact target anchor through owned navigation
+Error: expect(element).toHaveAttribute("data-next-scroll", "false") // element.getAttribute("data-next-scroll") === "false"
+
+Expected the element to have attribute:
+  data-next-scroll="false"
+Received:
+  null
+ ❯ followsOwnedNavigation src/components/packages/PackageTabLinks.test.tsx:49:16
+     47|   // A plain anchor would bypass onNavigate and reload the document. C…
+     48|   // actual rendered link closes the gap left by URL-classification-on…
+     49|   expect(link).toHaveAttribute('data-next-scroll', 'false');
+       |                ^
+     50|   fireEvent.click(link);
+     51|   expect(requestNavigation).toHaveBeenCalledWith(new URL(href, locatio…
+ ❯ src/components/packages/PackageTabLinks.test.tsx:92:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/14]⎯
+
+ Test Files  1 failed (1)
+      Tests  14 failed (14)
+   Start at  11:13:13
+   Duration  1.10s (transform 162ms, setup 37ms, collect 299ms, tests 143ms, environment 306ms, prepare 34ms)
+

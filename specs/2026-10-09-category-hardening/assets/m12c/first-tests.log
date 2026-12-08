@@ -1,0 +1,534 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/package-presentation.test.ts (48 tests) 64ms
+ ✓ src/lib/get-agent-inspection.test.ts (13 tests) 175ms
+ ✓ src/components/Shell.test.tsx (6 tests) 266ms
+ ✓ src/app/memory/[memoryId]/[version]/contracts/page.test.tsx (8 tests) 314ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (13 tests) 673ms
+ ✓ src/components/packages/AgentActions.test.tsx (13 tests) 959ms
+   ✓ selected-version Install → Run → SDK order, truthful prerequisites and SDK copy bytes 427ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (13 tests) 898ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (7 tests) 1262ms
+   ✓ keeps create namespace available and exposes org/private options plus CLI signer copy 391ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (18 tests) 1413ms
+ ✓ src/components/packages/PackagePrimitives.test.tsx (38 tests) 1297ms
+   ✓ full standalone card has identity, actual purpose/publisher/version, pinned install and separate resources 467ms
+   ✓ 30 direct Tools render one Tool node and +29; expansion preserves the six-node graph 315ms
+ ✓ src/components/tools/PackageConformance.test.tsx (22 tests) 272ms
+ ❯ src/components/tools/PackageDetailShell.test.tsx (33 tests | 8 failed) 993ms
+   × 'tool' keeps identity stars, latest publish stats, actions and specialized tabs across versions 89ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'agent' keeps identity stars, latest publish stats, actions and specialized tabs across versions 117ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'skill' keeps identity stars, latest publish stats, actions and specialized tabs across versions 63ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'knowledge' keeps identity stars, latest publish stats, actions and specialized tabs across versions 39ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'memory' keeps identity stars, latest publish stats, actions and specialized tabs across versions 53ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'profile' keeps identity stars, latest publish stats, actions and specialized tabs across versions 26ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'loop' keeps identity stars, latest publish stats, actions and specialized tabs across versions 28ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+   × 'template' keeps identity stars, latest publish stats, actions and specialized tabs across versions 19ms
+     → expected last "spy" call to have been called with [ Array(1) ]
+ ✓ src/app/sitemap.test.ts (9 tests) 17ms
+ ✓ src/app/agents/[agentId]/[version]/overview/page.test.tsx (8 tests) 519ms
+ ✓ src/app/profiles/[profileId]/[version]/overview/page.test.tsx (10 tests) 357ms
+ ✓ src/lib/seo.test.ts (38 tests) 19ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 298ms
+ ✓ src/app/agents/[agentId]/[version]/bindings/page.test.tsx (7 tests) 193ms
+ ✓ src/components/ui/StarRail.test.tsx (8 tests) 219ms
+ ✓ src/components/profile/BillingPanel.test.tsx (9 tests) 290ms
+ ✓ src/components/landing/Trending.test.tsx (1 test) 207ms
+ ✓ src/components/packages/PackageExamples.test.tsx (1 test) 38ms
+ ✓ src/components/packages/ToolActions.test.tsx (10 tests) 997ms
+ ✓ src/app/memory/[memoryId]/[version]/overview/page.test.tsx (8 tests) 466ms
+ ✓ src/components/packages/PhaseBindings.test.tsx (8 tests) 318ms
+ ✓ src/app/loops/[loopId]/[version]/overview/page.test.tsx (12 tests) 263ms
+ ✓ src/app/agents/[agentId]/[version]/layout.test.tsx (4 tests) 279ms
+ ✓ src/app/templates/[templateId]/[version]/overview/page.test.tsx (10 tests) 336ms
+ ✓ src/app/namespaces/[namespaceId]/page.test.tsx (2 tests) 206ms
+ ✓ src/app/packages/[packageId]/[version]/card.png/route.test.ts (6 tests) 53ms
+ ✓ src/app/loops/[loopId]/[version]/layout.test.tsx (4 tests) 239ms
+ ✓ src/lib/get-health-detail.test.ts (22 tests) 13ms
+ ✓ src/components/tools/PackageSecurity.test.tsx (17 tests) 559ms
+ ✓ src/app/page.test.tsx (8 tests) 807ms
+   ✓ approved category hero leads with CLI, full pinned Card and real destinations instead of placeholder tools or stats 416ms
+ ✓ src/components/packages/PackageHealthDetail.test.tsx (91 tests) 4239ms
+   ✓ agent shares scoped evidence, attribution, preserved records and applicable actions 708ms
+   ✓ tool shares scoped evidence, attribution, preserved records and applicable actions 322ms
+ ✓ src/app/standards/[standardId]/[version]/page.test.tsx (9 tests) 954ms
+   ✓ reference renders frozen text, pinned resources and working chapter/rule anchors without any fetch 473ms
+   ✓ keyboard users can reach reference links and expand rule navigation 358ms
+ ❯ src/components/GlobalSearchClient.test.tsx (12 tests | 1 failed) 228ms
+   × dispatches a loop search to explore 133ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?type=loops&q=incident+review",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/components/SearchAnalytics.test.tsx (19 tests | 6 failed) 1272ms
+   × header search analytics > empty or whitespace submission ("") emits no search event 36ms
+     → expected 1st "spy" call to have been called with [ '/explore?type=loops' ]
+   × header search analytics > empty or whitespace submission ("   ") emits no search event 94ms
+     → expected 1st "spy" call to have been called with [ '/explore?type=loops' ]
+   × mobile-header search analytics > empty or whitespace submission ("") emits no search event 53ms
+     → expected 1st "spy" call to have been called with [ '/explore?type=loops' ]
+   × mobile-header search analytics > empty or whitespace submission ("   ") emits no search event 86ms
+     → expected 1st "spy" call to have been called with [ '/explore?type=loops' ]
+   × header starts a fresh category search with honest default-sort telemetry 90ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?type=agents&q=PRIVATE_QUERY",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+   × mobile-header starts a fresh category search with honest default-sort telemetry 86ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?type=agents&q=PRIVATE_QUERY",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ✓ src/lib/flask.test.ts (6 tests) 4ms
+ ✓ src/components/packages/PackageCardFace.test.tsx (4 tests) 493ms
+ ✓ src/app/loops/[loopId]/[version]/phases/page.test.tsx (3 tests) 221ms
+ ✓ src/lib/get-memory-inspection.test.ts (4 tests) 8ms
+ ✓ src/lib/health-presentation.test.ts (7 tests) 7ms
+ ✓ src/app/templates/[templateId]/[version]/layout.test.tsx (3 tests) 244ms
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 693ms
+   ✓ homepage composition preserves public actions and shell for anonymous 353ms
+ ✓ src/app/memory/[memoryId]/[version]/layout.test.tsx (3 tests) 244ms
+ ✓ src/app/profiles/[profileId]/[version]/layout.test.tsx (3 tests) 287ms
+ ✓ src/lib/get-public-card.test.ts (16 tests) 10ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/layout.test.tsx (3 tests) 271ms
+ ✓ src/lib/tool-starter.test.ts (25 tests) 327ms
+ ✓ src/components/landing/CompositionReveal.test.tsx (3 tests) 217ms
+ ✓ src/lib/analytics.test.tsx (5 tests) 53ms
+ ✓ src/components/tools/PackageDefinition.test.tsx (14 tests) 262ms
+ ✓ src/app/memory/[memoryId]/[version]/lifecycle/page.test.tsx (3 tests) 101ms
+ ✓ src/lib/analytics-proxy.test.ts (4 tests) 9ms
+ ✓ src/lib/template-inspection.test.ts (5 tests) 12ms
+ ✓ src/lib/get-template-inspection.test.ts (3 tests) 9ms
+ ✓ src/lib/get-profile-inspection.test.ts (3 tests) 7ms
+ ✓ src/app/packages/[packageId]/[version]/agent.json/route.test.ts (18 tests) 11ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (2 tests) 197ms
+ ✓ src/lib/get-loop-inspection.test.ts (3 tests) 13ms
+ ✓ src/lib/get-knowledge-inspection.test.ts (3 tests) 7ms
+ ✓ src/lib/get-featured-agent.test.ts (17 tests) 8ms
+ ✓ src/components/Feedback.test.tsx (2 tests) 245ms
+ ✓ src/lib/skill-inspection.test.ts (5 tests) 11ms
+ ❯ src/app/explore/ExploreSearchClient.test.tsx (4 tests | 3 failed) 137ms
+   × submitting a search preserves active filter state and resets the cursor 66ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=triage&kind=tools&runtime=python",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+   × submitting a search preserves legacy type links until the rail changes kind 41ms
+     → expected "spy" to be called with arguments: [ '/explore?q=profile&type=memory' ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=profile&type=memory",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+   × submitting with non-default sort keeps sort in the URL 5ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=incident&kind=agents&sort=Trending",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+Browserslist: browsers data (caniuse-lite) is 14 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 186ms
+ ✓ src/components/packages/MemoryGovernanceTable.test.tsx (2 tests) 69ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx (3 tests) 87ms
+ ✓ src/lib/package-latest.test.ts (3 tests) 4ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 84ms
+ ✓ src/lib/agent-inspection.test.ts (3 tests) 10ms
+ ✓ src/lib/explore-search.test.ts (4 tests) 6ms
+ ✓ src/components/ui/Pagination.test.tsx (3 tests) 41ms
+stderr | src/components/ui/CodeBox.test.tsx > format switches and copying preserve exact bytes (inline=false)
+Warning: An update to CodeBox inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at CodeBox (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/CodeBox.tsx:7:3)
+
+ ✓ src/components/ui/TemplateCard.test.tsx (1 test) 68ms
+stderr | src/components/ui/CodeBox.test.tsx > format switches and copying preserve exact bytes (inline=true)
+Warning: An update to CodeBox inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at CodeBox (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/CodeBox.tsx:7:3)
+
+ ✓ src/components/ui/CodeBox.test.tsx (3 tests) 203ms
+ ✓ src/components/ui/AgentCard.test.tsx (2 tests) 104ms
+ ✓ src/app/metadata.test.ts (3 tests) 2ms
+ ✓ src/components/packages/CopyableHash.test.tsx (2 tests) 133ms
+ ✓ src/lib/get-skill-inspection.test.ts (2 tests) 4ms
+ ✓ src/app/pricing/page.test.tsx (3 tests) 127ms
+ ✓ src/components/packages/SchemaInspection.test.tsx (4 tests) 120ms
+ ✓ src/app/loops/[loopId]/[version]/readme/page.test.tsx (2 tests) 201ms
+ ✓ src/app/templates/[templateId]/[version]/readme/page.test.tsx (2 tests) 232ms
+ ✓ src/components/search/SearchResultsMessage.test.tsx (2 tests) 171ms
+ ✓ src/app/memory/[memoryId]/[version]/readme/page.test.tsx (2 tests) 257ms
+ ✓ src/app/profiles/[profileId]/[version]/readme/page.test.tsx (2 tests) 234ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 148ms
+ ✓ src/components/packages/CompositionNavigation.test.tsx (1 test) 758ms
+   ✓ a deep link opens its kind and bypasses the large-group cap inside its kind card without adding kind nodes 757ms
+ ✓ src/lib/get-landing-packages.test.ts (5 tests) 61ms
+ ✓ src/app/agents/[agentId]/[version]/examples/page.test.tsx (2 tests) 126ms
+ ✓ src/components/Header.test.tsx (3 tests) 204ms
+ ✓ src/components/AnalyticsSession.test.tsx (2 tests) 13ms
+ ✓ src/components/ui/KnowledgeCard.test.tsx (1 test) 102ms
+ ✓ src/components/ui/ProfileCard.test.tsx (1 test) 104ms
+ ✓ src/lib/landing-composition.test.ts (2 tests) 13ms
+ ✓ src/lib/tool-python-resolution.test.ts (5 tests) 10ms
+ ✓ src/components/landing/AgentHarnessSection.test.tsx (2 tests) 204ms
+ ✓ src/components/ui/SafeMarkdown.test.tsx (2 tests) 55ms
+ ✓ src/components/ui/MemoryCard.test.tsx (1 test) 123ms
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (2 tests) 159ms
+ ✓ src/components/ui/LoopCard.test.tsx (1 test) 69ms
+ ✓ src/lib/get-knowledge.test.ts (2 tests) 9ms
+ ✓ src/components/ui/SkillCard.test.tsx (1 test) 122ms
+ ✓ src/components/ui/HeroBand.test.tsx (1 test) 91ms
+ ✓ src/app/tools/[toolId]/[version]/readme/page.test.tsx (2 tests) 129ms
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 24ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/readme/page.test.tsx (2 tests) 61ms
+ ✓ src/lib/date/ago.test.ts (9 tests) 2ms
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 14ms
+ ✓ src/lib/memory-interval.test.ts (2 tests) 3ms
+ ❯ src/components/tools/VersionToggle.test.tsx (1 test | 1 failed) 48ms
+   × pushes the correct agent route when the selected version changes 48ms
+     → expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/agents/agent-123/v0.2.0/overview?tab=readme",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ✓ src/seo-config.test.mjs (1 test) 1ms
+ ✓ src/components/profile/ProfileModal.test.tsx (1 test) 14ms
+ ✓ src/lib/package-card-renderer.test.tsx (9 tests) 2056ms
+   ✓ actual React Card rasterizes to PNG at 1200x630 with no asset/network fetches 398ms
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 19 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/GlobalSearchClient.test.tsx > dispatches a loop search to explore
+AssertionError: expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?type=loops&q=incident+review",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/components/GlobalSearchClient.test.tsx:35:16
+     33|   });
+     34|   fireEvent.submit(screen.getByRole('searchbox').closest('form')!);
+     35|   expect(push).toHaveBeenCalledWith('/explore?type=loops&q=incident+re…
+       |                ^
+     36| });
+     37| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/19]⎯
+
+ FAIL  src/components/SearchAnalytics.test.tsx > header search analytics > empty or whitespace submission ("") emits no search event
+ FAIL  src/components/SearchAnalytics.test.tsx > header search analytics > empty or whitespace submission ("   ") emits no search event
+ FAIL  src/components/SearchAnalytics.test.tsx > mobile-header search analytics > empty or whitespace submission ("") emits no search event
+ FAIL  src/components/SearchAnalytics.test.tsx > mobile-header search analytics > empty or whitespace submission ("   ") emits no search event
+AssertionError: expected 1st "spy" call to have been called with [ '/explore?type=loops' ]
+
+- Expected
++ Received
+
+  Array [
+    "/explore?type=loops",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+ ❯ src/components/SearchAnalytics.test.tsx:115:22
+    113|       } else {
+    114|         expect(push).toHaveBeenCalledTimes(2);
+    115|         expect(push).toHaveBeenNthCalledWith(1, '/explore?type=loops');
+       |                      ^
+    116|         expect(push).toHaveBeenNthCalledWith(2, '/explore?type=loops');
+    117|       }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/19]⎯
+
+ FAIL  src/components/SearchAnalytics.test.tsx > header starts a fresh category search with honest default-sort telemetry
+ FAIL  src/components/SearchAnalytics.test.tsx > mobile-header starts a fresh category search with honest default-sort telemetry
+AssertionError: expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?type=agents&q=PRIVATE_QUERY",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/components/SearchAnalytics.test.tsx:139:18
+    137|     await userEvent.type(screen.getByLabelText(searchLabel(surface)), …
+    138|     expectOneSearch();
+    139|     expect(push).toHaveBeenCalledWith('/explore?type=agents&q=PRIVATE_…
+       |                  ^
+    140|   },
+    141| );
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/19]⎯
+
+ FAIL  src/app/explore/ExploreSearchClient.test.tsx > submitting a search preserves active filter state and resets the cursor
+AssertionError: expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=triage&kind=tools&runtime=python",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/app/explore/ExploreSearchClient.test.tsx:53:19
+     51| 
+     52|   expect(setPending).toHaveBeenCalledWith(true);
+     53|   expect(replace).toHaveBeenCalledWith('/explore?q=triage&kind=tools&r…
+       |                   ^
+     54| });
+     55| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/19]⎯
+
+ FAIL  src/app/explore/ExploreSearchClient.test.tsx > submitting a search preserves legacy type links until the rail changes kind
+AssertionError: expected "spy" to be called with arguments: [ '/explore?q=profile&type=memory' ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=profile&type=memory",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/app/explore/ExploreSearchClient.test.tsx:65:19
+     63| 
+     64|   expect(setPending).toHaveBeenCalledWith(true);
+     65|   expect(replace).toHaveBeenCalledWith('/explore?q=profile&type=memory…
+       |                   ^
+     66| });
+     67| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/19]⎯
+
+ FAIL  src/app/explore/ExploreSearchClient.test.tsx > submitting with non-default sort keeps sort in the URL
+AssertionError: expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/explore?q=incident&kind=agents&sort=Trending",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/app/explore/ExploreSearchClient.test.tsx:76:19
+     74| 
+     75|   expect(setPending).toHaveBeenCalledWith(true);
+     76|   expect(replace).toHaveBeenCalledWith('/explore?q=incident&kind=agent…
+       |                   ^
+     77| });
+     78| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/19]⎯
+
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'tool' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'agent' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'skill' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'knowledge' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'memory' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'profile' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'loop' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+ FAIL  src/components/tools/PackageDetailShell.test.tsx > 'template' keeps identity stars, latest publish stats, actions and specialized tabs across versions
+AssertionError: expected last "spy" call to have been called with [ Array(1) ]
+
+- Expected
++ Received
+
+  Array [
+    "/tools/11111111-1111-4111-8111-111111111111/v0.2.0/overview",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+ ❯ src/components/tools/PackageDetailShell.test.tsx:436:18
+    434|     }
+    435|     fireEvent.change(screen.getByRole('combobox'), { target: { value: …
+    436|     expect(push).toHaveBeenLastCalledWith(`/${route}/${packageId}/v0.2…
+       |                  ^
+    437|     data.current = {
+    438|       ...data.current,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/19]⎯
+
+ FAIL  src/components/tools/VersionToggle.test.tsx > pushes the correct agent route when the selected version changes
+AssertionError: expected "spy" to be called with arguments: [ Array(1) ]
+
+Received: 
+
+  1st spy call:
+
+  Array [
+    "/agents/agent-123/v0.2.0/overview?tab=readme",
++   Object {
++     "scroll": false,
++   },
+  ]
+
+
+Number of calls: 1
+
+ ❯ src/components/tools/VersionToggle.test.tsx:33:16
+     31|   });
+     32| 
+     33|   expect(push).toHaveBeenCalledWith('/agents/agent-123/v0.2.0/overview…
+       |                ^
+     34| });
+     35| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/19]⎯
+
+ Test Files  5 failed | 110 passed (115)
+      Tests  19 failed | 851 passed (870)
+   Start at  19:09:08
+   Duration  15.89s (transform 7.07s, setup 15.10s, collect 45.31s, tests 33.15s, environment 55.90s, prepare 9.68s)
+
+ ELIFECYCLE  Test failed. See above for more details.

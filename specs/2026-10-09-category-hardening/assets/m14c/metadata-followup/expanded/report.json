@@ -1,0 +1,1178 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 9971,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ],
+      "textNodes": 40,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 145.390625,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "agent-examples",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 4800,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 40,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 145.390625,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "agent-bindings",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 4255,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 40,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 145.390625,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.314,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            43
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "loop-overview",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 6255,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 9
+        }
+      ],
+      "textNodes": 39,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 147.46875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "loop-phases",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 5058,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ],
+      "textNodes": 39,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 147.46875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "profile-overview",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 4579,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 36,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 144.4375,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "memory-overview",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 7304,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "textNodes": 38,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 141.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "memory-contracts",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 5513,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "textNodes": 38,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 141.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "memory-lifecycle",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 2966,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 38,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 141.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "knowledge-overview",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 6963,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 35,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 138.765625,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "skill-overview",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 4985,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 36,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 148.5,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "tool-overview",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 5566,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 37,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 146.75,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "template-overview",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "width": 320,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 5689,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 37,
+      "contrast": [
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 85.96875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        },
+        {
+          "text": "/",
+          "tag": "SPAN",
+          "classes": "shrink-0 text-slate-600",
+          "color": "rgb(71, 85, 105)",
+          "gradient": null,
+          "size": 14,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 127.21875,
+              "y": 157,
+              "w": 4.125,
+              "h": 17
+            }
+          ],
+          "ratio": 2.317,
+          "threshold": 4.5,
+          "background": [
+            17,
+            25,
+            42
+          ]
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

@@ -1,0 +1,12 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/navigation-scroll.test.ts (31 tests) 51ms
+ ✓ src/components/packages/ClipboardAccessibility.test.tsx (3 tests) 61ms
+ ✓ src/components/GlobalSearchClient.test.tsx (14 tests) 96ms
+
+ Test Files  3 passed (3)
+      Tests  48 passed (48)
+   Start at  19:05:53
+   Duration  965ms (transform 110ms, setup 162ms, collect 291ms, tests 209ms, environment 951ms, prepare 107ms)
+

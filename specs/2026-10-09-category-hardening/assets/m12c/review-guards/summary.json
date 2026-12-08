@@ -1,0 +1,36 @@
+{
+  "isolated_directory": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m12c-guard-mutations-2er9lark",
+  "production_source_unchanged": true,
+  "production_source_sha256": "f6e16d67d723b27c586fc527974f63371612742c7731af2dde3640211bb4c762",
+  "test_source_sha256": "53eb1ac9b3c0cda9c95ae6df44115644704e8719da2f97328ac46ab7c37906f3",
+  "results": [
+    {
+      "case": "baseline",
+      "exit": 0,
+      "passed": 13,
+      "failed": []
+    },
+    {
+      "case": "url-match-removed",
+      "exit": 1,
+      "passed": 12,
+      "failed": [
+        "a changed destination URL retaining a recorded entry key is not intercepted"
+      ]
+    },
+    {
+      "case": "waiting-removed",
+      "exit": 1,
+      "passed": 12,
+      "failed": [
+        "scroll during a pending same-URL traversal cannot overwrite the destination entry\u2019s saved position"
+      ]
+    }
+  ],
+  "full_web_tests_passed": 920,
+  "test_files": 119,
+  "typecheck": "pass",
+  "scoped_lint": "pass",
+  "formatter": "pass",
+  "production_build_and_browser_snapshot": "Unchanged production sources; original source-checksums.json/build.json and browser recordings retained. Only history-positions.test.ts has changed since that snapshot."
+}

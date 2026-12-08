@@ -1,0 +1,4183 @@
+{
+  "phase": "release-band4",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "landing",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/",
+        "title": "AgentPM - Agent Package Manager",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3301,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 3,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3012,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 13
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 98,
+      "visuallyRenderedAriaHiddenTextNodes": 13,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore-empty",
+      "path": "/explore?q=m14c-no-such-result-81239",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3030,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 94,
+      "visuallyRenderedAriaHiddenTextNodes": 13,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore-filtered",
+      "path": "/explore?type=components&tool_runtime=python",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1349,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 52,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "namespace",
+      "path": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "title": "@zack · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3503,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 14
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 55,
+      "visuallyRenderedAriaHiddenTextNodes": 2,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.078,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "category",
+      "path": "/agent-package-management",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agent-package-management",
+        "title": "Agent Package Management: a developer’s introduction · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 6290,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 48,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "apds",
+      "path": "/standards/agentpm/1.0.0",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/standards/agentpm/1.0.0",
+        "title": "APDS 1.0.0 — Agent Package Definition Standard · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 25668,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 33,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 5950,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 88,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "blog",
+      "path": "/blog",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/blog",
+        "title": "Blog · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3276,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/privacy",
+        "title": "Privacy policy · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 6213,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 26,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "terms",
+      "path": "/terms",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/terms",
+        "title": "Terms of use · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 8195,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 27,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/pricing",
+        "title": "Pricing · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1444,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 70,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 2.662,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "path": "/status",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/status",
+        "title": "Status · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 999,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 47,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "signup",
+      "path": "/signIn?mode=signup",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Create your account · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 50,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Create account",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "activation",
+      "path": "/activate",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-unauthorized",
+      "path": "/profile",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "missing",
+      "path": "/standards/agentpm/not-a-version",
+      "width": 1440,
+      "status": 404,
+      "arrival": {
+        "url": "/standards/agentpm/not-a-version",
+        "title": "APDS version not supported · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3491,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "textNodes": 109,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-readme",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1908,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 109,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-security",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3039,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "textNodes": 110,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-examples",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1908,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 109,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-bindings",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1908,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 111,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-overview",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2704,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 69,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.292,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-readme",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1854,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 67,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.292,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-security",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2939,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "textNodes": 72,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.292,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-phases",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2317,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "textNodes": 69,
+      "visuallyRenderedAriaHiddenTextNodes": 10,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.292,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-overview",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1966,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 63,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-readme",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1874,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 62,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-security",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2959,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 64,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-overview",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2123,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 71,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-readme",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 69,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-security",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2922,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "textNodes": 74,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-contracts",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 72,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-lifecycle",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 71,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-overview",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1997,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 68,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-readme",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 66,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-security",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2922,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "textNodes": 71,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-overview",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1998,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 71,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-readme",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 67,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-security",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2967,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ],
+      "textNodes": 72,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-manual",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1837,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 70,
+      "visuallyRenderedAriaHiddenTextNodes": 6,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.091,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.275,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-overview",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2092,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 68,
+      "visuallyRenderedAriaHiddenTextNodes": 2,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-readme",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1867,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 66,
+      "visuallyRenderedAriaHiddenTextNodes": 2,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-security",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2998,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ],
+      "textNodes": 68,
+      "visuallyRenderedAriaHiddenTextNodes": 2,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.295,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-overview",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2119,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 62,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.278,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-readme",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1902,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 62,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.278,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-security",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3019,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 63,
+      "visuallyRenderedAriaHiddenTextNodes": 8,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.076,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.278,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 10641,
+        "h1": 2
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 33,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "landing",
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/",
+        "title": "AgentPM - Agent Package Manager",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 6570,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        }
+      ],
+      "textNodes": 21,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5000,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 13
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 27,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore-empty",
+      "path": "/explore?q=m14c-no-such-result-81239",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2481,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 26,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore-filtered",
+      "path": "/explore?type=components&tool_runtime=python",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1636,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 28,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "namespace",
+      "path": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "title": "@zack · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5891,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 14
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.121,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "category",
+      "path": "/agent-package-management",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agent-package-management",
+        "title": "Agent Package Management: a developer’s introduction · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 11005,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        }
+      ],
+      "textNodes": 24,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "apds",
+      "path": "/standards/agentpm/1.0.0",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/standards/agentpm/1.0.0",
+        "title": "APDS 1.0.0 — Agent Package Definition Standard · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 42606,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ],
+      "textNodes": 29,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 11863,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 30,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "blog",
+      "path": "/blog",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/blog",
+        "title": "Blog · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 8365,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 14,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/privacy",
+        "title": "Privacy policy · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 11295,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 17,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "terms",
+      "path": "/terms",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/terms",
+        "title": "Terms of use · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 13017,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 22,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/pricing",
+        "title": "Pricing · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2554,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 30,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 2.662,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "path": "/status",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/status",
+        "title": "Status · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1497,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 28,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1181,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 21,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "signup",
+      "path": "/signIn?mode=signup",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Create your account · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1319,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 27,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Create account",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "activation",
+      "path": "/activate",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1181,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 21,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "profile-unauthorized",
+      "path": "/profile",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1181,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 21,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "missing",
+      "path": "/standards/agentpm/not-a-version",
+      "width": 390,
+      "status": 404,
+      "arrival": {
+        "url": "/standards/agentpm/not-a-version",
+        "title": "APDS version not supported · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 31,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5372,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 13
+        }
+      ],
+      "textNodes": 46,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-readme",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2735,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 46,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-security",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5114,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 19
+        }
+      ],
+      "textNodes": 46,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-examples",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2735,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 46,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "agent-bindings",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+        "title": "@zack/m5b-35f0b4d12a-agent v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2735,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 46,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-overview",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4160,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 44,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.288,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-readme",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2423,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 44,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.288,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-security",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4448,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 44,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.288,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "loop-phases",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+        "title": "@zack/m5b-35f0b4d12a-loop v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3375,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "textNodes": 44,
+      "visuallyRenderedAriaHiddenTextNodes": 9,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.288,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-overview",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2809,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 39,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-readme",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2455,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 39,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "profile-security",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-profile v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4479,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 39,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-overview",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3164,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.313,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-readme",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2548,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.313,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-security",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4572,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.313,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-contracts",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2690,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.313,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "memory-lifecycle",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+        "title": "@zack/m5b-35f0b4d12a-memory v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2548,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.313,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-overview",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3060,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-readme",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2588,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "knowledge-security",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+        "title": "@zack/m5b-35f0b4d12a-knowledge v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4612,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-overview",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3297,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-readme",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2504,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-security",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4573,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "skill-manual",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+        "title": "@zack/m5a-3b5ccfbea6-skill v1.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2504,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 5,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.317,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-overview",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3456,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-readme",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2455,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "tool-security",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+        "title": "@zack/m5a-3b5ccfbea6-echo v2.0.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4525,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ],
+      "textNodes": 43,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.3,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.293,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-overview",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3489,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-readme",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2438,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "template-security",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+        "title": "@zack/m4a-20261118021301-3daef3-cli-template v0.1.0 · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4453,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ],
+      "textNodes": 41,
+      "visuallyRenderedAriaHiddenTextNodes": 7,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "/",
+          "ratio": 2.314,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "/",
+          "ratio": 2.274,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 17331,
+        "h1": 2
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 16,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

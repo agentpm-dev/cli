@@ -1,0 +1,12 @@
+Scaffold agent.json (tool, agent, template, skill, knowledge, memory, profile, or loop)
+
+Usage: agentpm init [OPTIONS]
+
+Options:
+      --base-url <BASE_URL>        API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: http://api.agentpackagemanager.local]
+      --kind <KIND>                Package kind (defaults to an Agent Package) [default: agent] [possible values: tool, agent, template, skill, knowledge, memory, profile, loop]
+      --mode <MODE>                Knowledge mode when --kind knowledge: direct context documents or prepared vector corpus [default: context] [possible values: context, vector]
+      --name <NAME>                Local package name; defaults to my-agent, or my-<kind> for an explicit Component/Template [default: my-agent]
+      --description <DESCRIPTION>  Package purpose; the default describes the selected scaffold [default: "A reusable Agent Package defining an agent's capabilities and behavior."]
+      --out-dir <OUT_DIR>          Output directory (defaults to current dir)
+  -h, --help                       Print help

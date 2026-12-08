@@ -1,0 +1,13 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/navigation-scroll.test.ts (31 tests) 48ms
+ ✓ src/components/ui/NavigationLink.test.tsx (4 tests) 18ms
+ ✓ src/components/tools/VersionToggle.test.tsx (17 tests) 88ms
+ ✓ src/components/packages/PackageTabLinks.test.tsx (14 tests) 172ms
+
+ Test Files  4 passed (4)
+      Tests  66 passed (66)
+   Start at  11:38:31
+   Duration  1.08s (transform 260ms, setup 178ms, collect 626ms, tests 327ms, environment 962ms, prepare 122ms)
+

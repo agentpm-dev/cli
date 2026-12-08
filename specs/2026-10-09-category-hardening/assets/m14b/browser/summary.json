@@ -1,0 +1,273 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "width": 1440,
+      "path": "/pricing",
+      "robots": "index, follow, max-image-preview:large",
+      "formPresent": false,
+      "title": "Pricing · AgentPM™"
+    },
+    {
+      "width": 1440,
+      "path": "/signIn",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Sign in · AgentPM™"
+    },
+    {
+      "width": 1440,
+      "path": "/signIn?mode=signup",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Create your account · AgentPM™"
+    },
+    {
+      "width": 1440,
+      "navigation": "pricing keyboard Explore / Back; direct APDS anchor clear",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "path": "/pricing",
+      "robots": "index, follow, max-image-preview:large",
+      "formPresent": false,
+      "title": "Pricing · AgentPM™"
+    },
+    {
+      "width": 390,
+      "path": "/signIn",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Sign in · AgentPM™"
+    },
+    {
+      "width": 390,
+      "path": "/signIn?mode=signup",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Create your account · AgentPM™"
+    },
+    {
+      "width": 390,
+      "navigation": "pricing keyboard Explore / Back; direct APDS anchor clear",
+      "errors": []
+    },
+    {
+      "width": 320,
+      "path": "/pricing",
+      "robots": "index, follow, max-image-preview:large",
+      "formPresent": false,
+      "title": "Pricing · AgentPM™"
+    },
+    {
+      "width": 320,
+      "path": "/signIn",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Sign in · AgentPM™"
+    },
+    {
+      "width": 320,
+      "path": "/signIn?mode=signup",
+      "robots": "noindex, nofollow",
+      "formPresent": false,
+      "title": "Create your account · AgentPM™"
+    },
+    {
+      "width": 320,
+      "navigation": "pricing keyboard Explore / Back; direct APDS anchor clear",
+      "errors": []
+    },
+    {
+      "kind": "agent",
+      "path": "/agents/2adb6b4f-0f88-44f4-8d16-b485df336498/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/2adb6b4f-0f88-44f4-8d16-b485df336498/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/2adb6b4f-0f88-44f4-8d16-b485df336498/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "loop",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/c5b5c822-e301-4d33-8003-f8a028e49983/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/c5b5c822-e301-4d33-8003-f8a028e49983/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "profile",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/77752e3d-5c08-4789-b844-36528aeb8f73/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/77752e3d-5c08-4789-b844-36528aeb8f73/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "memory",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "knowledge",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/9172bbc6-fbce-402c-8661-5cb928083aa9/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/9172bbc6-fbce-402c-8661-5cb928083aa9/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "skill",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/1.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/1.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "tool",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "social": "https://agentpackagemanager.com/packages/0389c42e-03ad-40df-a651-2063eb3899cb/2.0.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/0389c42e-03ad-40df-a651-2063eb3899cb/2.0.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "kind": "template",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "social": "https://agentpackagemanager.com/packages/b9f06ff5-7dda-4add-be2e-d05d1069c213/0.1.0/card.png",
+      "thumbnail": "https://agentpackagemanager.com/packages/b9f06ff5-7dda-4add-be2e-d05d1069c213/0.1.0/card.png?variant=thumbnail",
+      "schema": "CreativeWork"
+    },
+    {
+      "metadataAudit": "/",
+      "canonical": "/",
+      "robots": "index, follow, max-image-preview:large",
+      "title": "AgentPM - Agent Package Manager"
+    },
+    {
+      "metadataAudit": "/explore",
+      "canonical": "/explore",
+      "robots": "index, follow, max-image-preview:large",
+      "title": "Explore the Registry · AgentPM™"
+    },
+    {
+      "metadataAudit": "/explore?q=zack&type=components",
+      "canonical": "/explore",
+      "robots": "noindex, follow, max-image-preview:large",
+      "title": "Explore the Registry · AgentPM™"
+    },
+    {
+      "metadataAudit": "/agent-package-management",
+      "canonical": "/agent-package-management",
+      "robots": "index, follow, max-image-preview:large",
+      "title": "Agent Package Management: a developer’s introduction · AgentPM™"
+    },
+    {
+      "metadataAudit": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "canonical": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "robots": "index, follow, max-image-preview:large",
+      "title": "@zack · AgentPM™"
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "http://localhost:3305",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "externalAuthErrors": [],
+  "scope": "Local final production build; Chrome 1440/390/320, actual local public Registry packages all eight kinds. No auth submission or production requests. Third-party bootstrap limitations are explicit; native tests mock SDK responses."
+}

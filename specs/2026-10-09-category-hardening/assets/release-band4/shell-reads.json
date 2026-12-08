@@ -1,0 +1,79 @@
+{
+  "scope": "Anonymous local candidate HTML; global shell counts and metadata, not full SEO recertification",
+  "probe_correction": "Initial broad header-tag count also counted the legitimate namespace content header. Final check counts the global header outside main; no product change.",
+  "rows": [
+    {
+      "name": "landing",
+      "path": "/",
+      "status": 200,
+      "global_headers": 1,
+      "global_footers": 1,
+      "mains": 1,
+      "content_headers": 0,
+      "canonicals": [
+        "https://agentpackagemanager.com"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "status": 200,
+      "global_headers": 1,
+      "global_footers": 1,
+      "mains": 1,
+      "content_headers": 0,
+      "canonicals": [
+        "https://agentpackagemanager.com/explore"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "name": "namespace",
+      "path": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "status": 200,
+      "global_headers": 1,
+      "global_footers": 1,
+      "mains": 1,
+      "content_headers": 1,
+      "canonicals": [
+        "https://agentpackagemanager.com/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing",
+      "status": 200,
+      "global_headers": 1,
+      "global_footers": 1,
+      "mains": 1,
+      "content_headers": 0,
+      "canonicals": [
+        "https://agentpackagemanager.com/pricing"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "status": 200,
+      "global_headers": 1,
+      "global_footers": 1,
+      "mains": 1,
+      "content_headers": 0,
+      "canonicals": [],
+      "robots": [
+        "noindex, nofollow"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "status": "pass",
+  "browser": "142.0.1",
+  "results": [
+    {
+      "width": 1440,
+      "journey": "Create namespace: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 1440,
+      "journey": "Manage namespace: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 1440,
+      "journey": "Create personal access token: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 1440,
+      "journey": "Revoke personal access token: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 1440,
+      "journey": "real Feedback dialog title focus / Tab / Escape / return",
+      "feedbackSnapshot": "- dialog \"Feedback\":\n  - heading \"Feedback\" [level=2]\n  - button \"Close Feedback\": Close\n  - text: What were you trying to do?\n  - textbox \"What were you trying to do?\"\n  - text: What got in the way or surprised you?\n  - textbox \"What got in the way or surprised you?\"\n  - paragraph: Do not include passwords, API keys, or private package contents.\n  - text: Email (optional)\n  - textbox \"Email (optional)\"\n  - checkbox \"I am open to a follow-up conversation.\"\n  - text: I am open to a follow-up conversation.\n  - link \"Report a reproducible bug on GitHub\":\n    - /url: https://github.com/agentpm-dev/cli/issues/new\n  - button \"Send feedback\"\n  - paragraph:\n    - text: Responses are stored using PostHog.\n    - link \"Privacy policy\":\n      - /url: /privacy"
+    },
+    {
+      "width": 1440,
+      "journey": "skip to main bypasses shared header"
+    },
+    {
+      "width": 1440,
+      "journey": "keyboard detail tab content alignment",
+      "geometry": {
+        "top": 196,
+        "chrome": 180
+      }
+    },
+    {
+      "width": 390,
+      "journey": "Create namespace: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 390,
+      "journey": "Manage namespace: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 390,
+      "journey": "Create personal access token: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 390,
+      "journey": "Revoke personal access token: heading / next Close / Tab containment / Escape / return",
+      "scope": "actual component, synthetic account"
+    },
+    {
+      "width": 390,
+      "journey": "real Feedback dialog title focus / Tab / Escape / return",
+      "feedbackSnapshot": "- dialog \"Feedback\":\n  - heading \"Feedback\" [level=2]\n  - button \"Close Feedback\": Close\n  - text: What were you trying to do?\n  - textbox \"What were you trying to do?\"\n  - text: What got in the way or surprised you?\n  - textbox \"What got in the way or surprised you?\"\n  - paragraph: Do not include passwords, API keys, or private package contents.\n  - text: Email (optional)\n  - textbox \"Email (optional)\"\n  - checkbox \"I am open to a follow-up conversation.\"\n  - text: I am open to a follow-up conversation.\n  - link \"Report a reproducible bug on GitHub\":\n    - /url: https://github.com/agentpm-dev/cli/issues/new\n  - button \"Send feedback\"\n  - paragraph:\n    - text: Responses are stored using PostHog.\n    - link \"Privacy policy\":\n      - /url: /privacy"
+    },
+    {
+      "width": 390,
+      "journey": "skip to main bypasses shared header"
+    },
+    {
+      "width": 390,
+      "journey": "keyboard detail tab content alignment",
+      "geometry": {
+        "top": 245,
+        "chrome": 229
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics",
+      "origin": "http://127.0.0.1:3316"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev"
+    }
+  ],
+  "scope": "Real local keyboard/navigation, plus explicit synthetic account fixture. No manual screen reader or native mobile gesture claim."
+}

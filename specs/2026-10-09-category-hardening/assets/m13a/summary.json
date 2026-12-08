@@ -1,0 +1,55 @@
+{
+  "status": "milestone_complete",
+  "milestone": "Stage 2 M13A",
+  "web": {
+    "tests": 963,
+    "files": 124,
+    "typecheck_exit": 0,
+    "lint_exit": 0,
+    "preexisting_lint_warnings": 5,
+    "build_exit": 0
+  },
+  "api": {
+    "tests": 1079,
+    "skipped_other_opt_in": 198,
+    "subtests": 465,
+    "all_m13a_postgres_pyway_tests_executed": true,
+    "new_test_file_all_hooks_pass": true,
+    "full_hooks": "existing Pylint findings and eight low-confidence Bandit SQL-composition findings remain; reproduced on baseline"
+  },
+  "ranking_parity": {
+    "comparisons": 36,
+    "unchanged_sql_templates": 10,
+    "intentional_membership_correction": "kind-specific facets preserve Namespace results"
+  },
+  "browser": {
+    "core-before-readiness-fix": {
+      "status": "pass",
+      "cases": 149,
+      "failures": 0
+    },
+    "final-interactions": {
+      "status": "pass",
+      "cases": 127,
+      "failures": 0
+    },
+    "final-responsive": {
+      "status": "pass",
+      "cases": 10,
+      "failures": 0
+    }
+  },
+  "final_browser_cases": 137,
+  "final_repeated_back_journeys": 90,
+  "migration_crc32": "953CEDE9",
+  "built_web_runtime_matches": true,
+  "claude_review": true,
+  "hosted_ci": true,
+  "owner_final_visual_signoff": true,
+  "native_device_acceptance": "Release Band 4, unchanged M12C deferral",
+  "scope": "Real local API/web and isolated PostgreSQL; synthetic fixtures plus local public catalog; anonymous public Registry GETs confirm two historical Tool metadata cases; no production writes, deployment, new publication or paid model",
+  "historical_public_tool_checks": 2,
+  "claude_review_evidence": "User confirmed full review passed with no findings, including item 42 structural Stage 1 parity review. This approval predates the SQL driver follow-up; its local verification is recorded separately.",
+  "ci_driver_followup": "ci-driver-followup.json",
+  "hosted_ci_evidence": "User confirmed all CI passed after the Registry psycopg driver follow-up."
+}

@@ -1,0 +1,61 @@
+{
+  "agentpm-web": {
+    "base_commit": "8c801d53c937e154c7ac6696bfa0b390ed09f91c",
+    "sha256": {
+      "scripts/check-accessibility-keyboard.mjs": "09b77e28ec27396e4352e1c3d3150acaff21df2ba4bffd08fcb2efb33db765f0",
+      "scripts/check-accessibility-states.mjs": "19ff9b9a35de38afe865c63c1c7045347c6b2f8d20d7f51d6681b3c44234a4e2",
+      "scripts/check-accessibility.mjs": "13e52d54b63d159b2844ccb412657ff257a0f043908e271436dbe87400a7a4fd",
+      "scripts/check-metadata-browser.mjs": "5cd5f8a2b552c3ef42ce3bdab34b0d4382ac9c90987cb4e8e46343775ef93c78",
+      "src/app/agent-package-management/page.test.tsx": "f4213164793b0e2180473b4a28e401af0d44565ee1c5e62462ab02ffb451bd69",
+      "src/app/agent-package-management/page.tsx": "2b46191b22104bb805b52033b0f0ed1b13827859e23a4e274b73991d2230fc02",
+      "src/app/agents/[agentId]/[version]/layout.tsx": "cc70e560638f69c837e30663a6d6b5dfd88ab53612bde9872cdfcb1a13f59fff",
+      "src/app/agents/[agentId]/[version]/overview/page.test.tsx": "48fc5cb37a7400208bec6769a1670d00a22eb8659cb1e210e5e9ddd8308d1ebf",
+      "src/app/agents/[agentId]/[version]/overview/page.tsx": "206ba8476bfef2bac61e1f7bc409efc43ff03934edd76c9690d5d5daf793e4e3",
+      "src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx": "170545b2e631e8e52c410897a4804aa6ba785728684dd654ff71e802b27f407c",
+      "src/app/loops/[loopId]/[version]/layout.test.tsx": "b2810e3eab94caa0a71f525c140822ce9fe64e5886076cdd8c84d4f9d1e64e89",
+      "src/app/loops/[loopId]/[version]/overview/page.test.tsx": "3c4d2d41c8fccd8a6526dc52ff5ea45d4325a1712a03e9ab7e3fb3b9cf092d7d",
+      "src/app/memory/[memoryId]/[version]/contracts/page.tsx": "55c57033e77aabf6ebc803b0440e74722c88a2a9e3e1e629583315830fd8f915",
+      "src/app/memory/[memoryId]/[version]/overview/page.test.tsx": "0d3d6657740e54b6c27edea249be6137801f258ae025b153e104f64eb729c517",
+      "src/app/skills/[skillId]/[version]/overview/page.tsx": "321238bbfbfde6f21db72cbf2f70d586e547744833113d0eba424685a16efba4",
+      "src/app/tools/[toolId]/[version]/overview/page.tsx": "875aebe35df249c6bac9010fb178cd8a557e59fe19574637e6e849c2fccd0845",
+      "src/components/Feedback.test.tsx": "64860e44b1a6a6aa165de2e334f85222a57e140ec7b9e70ab77d789a9875c01b",
+      "src/components/Feedback.tsx": "17b0720e507dec2474e4d952ef6d698f7c7fca05bbad1fb5dcedee3d0f010d54",
+      "src/components/docs/CodeCopyButtons.test.tsx": "2dcf0cb4bda08610f67f876cb5a42624ce3156472d9cb0c5df1efdd7ca4d14c6",
+      "src/components/docs/CodeCopyButtons.tsx": "938cffc2f9fdf978552afaebf30ba5436e4d15dc4845fd51da9db070ef0dafdd",
+      "src/components/landing/AgentThesis.tsx": "bea73e0987552eba001e79c4cf059976b12344be101e940e49df6a7fb47dfbf7",
+      "src/components/packages/CardCopy.tsx": "0232b42a4dd30766851d8bd14c7489d3d5ac465af85dc997804234e53d0fd3a7",
+      "src/components/packages/ClipboardAccessibility.test.tsx": "35b3beb1f0efbc58e4481781f2983f50c000f7e462e012c076d34001810abb5d",
+      "src/components/packages/CopyableHash.test.tsx": "a3d832d406c4e055445958c70ec967b5ba6a6ae3e79ff026c96d2a45f39cc5f4",
+      "src/components/packages/CopyableHash.tsx": "86f73c3f0b0ec5d7f4cca3123d80d58bfc02c2b099e765ddd66ff7ff2cb25903",
+      "src/components/packages/HealthDefinition.tsx": "1ae13ffcfba03ae6171f443ab8fe7e1a03e85db7b3c647e4b205a317589e22dc",
+      "src/components/packages/HealthEvidenceRow.tsx": "8cab55579ad771f3e1b255c10e20ff8bead58404f6fbdd9ad0aeecf6f4b7c016",
+      "src/components/packages/HealthKindDetails.tsx": "25a2ee10b7e5f2916f378cdd67853be4e230866c119948a282ecc195c9923893",
+      "src/components/packages/KnowledgeSummary.tsx": "53ef231ee157190b23ebd17d08fe6c31d32e483d13ad713535fb7e8499f04ecc",
+      "src/components/packages/KnowledgeTechnicalDetails.tsx": "874c4eeb65619530bf45ed8777401635ab0056584169d290fd033b53cba66f90",
+      "src/components/packages/LoopPolicies.tsx": "16b2db4bfb2436742b6f991920be5a8145923163c44d6cd622680efe20f435b0",
+      "src/components/packages/LoopView.tsx": "056ec6b451004213f0081a837c3c7cd0ba02b942c283a33ea38c8c0bc8501e8e",
+      "src/components/packages/MemoryOperations.tsx": "7b617798b0c271b2beb1d9c42217d85d609b6cdd781d60e28fa3f1edcf4908e4",
+      "src/components/packages/MemorySpaces.tsx": "2d16083b42110dfb4f596e5aee72e646e56844721736c28f03edd6b6640f5699",
+      "src/components/packages/MemoryTechnicalDetails.tsx": "5358c3df54e4f76f918cb1677b967a2aa79e5b46e658f741ff54eecb60b8d726",
+      "src/components/packages/MetadataList.test.tsx": "189f951eed93e5216b6c7468391db3f8424d15c4fdec26814dfa85d3aea4344b",
+      "src/components/packages/MetadataList.tsx": "851464c26640a7e5f2680a5e19a9762492af0266f3616b93827de631a260d795",
+      "src/components/packages/PackageEvidence.tsx": "7c36120d3ae65160779adf3c111d69a56850f25aa7b17b6cb8c729800eecad04",
+      "src/components/packages/PackagePrimitives.test.tsx": "2f9310fb0f2a3b3ec9e52798a54b901715234372ba41f1e5c7d4af0a30867afc",
+      "src/components/packages/PackagePrimitives.tsx": "a12158aa1135ddeb3e52c728bcda6b53287097ec50853b925583eff4fb95188b",
+      "src/components/packages/ProfileConstraints.tsx": "7e30035cd40e4538c01b545b428be454925ded0c4c6fb31d7e3b39267a06ddc5",
+      "src/components/packages/PublishedDate.test.tsx": "c931a2b40c588bbe13d49ddd2fa4e8815b1ad82d713ebc960185e1d47850495b",
+      "src/components/packages/PublishedDate.tsx": "e4a34b5703018d317d189e1a9654f38ab957266310192a61ba7b5d43182cbbdd",
+      "src/components/packages/SchemaInspection.tsx": "d2f9b9098eb5d1670ff3b56f703d44f13b76215ba9bcdb9c60ea882c4045f041",
+      "src/components/packages/SpecializedDetailFrame.tsx": "256e1de896702989e3336e2b7cb43c0c4b90c8ee6e2d6ea97ca261b0bbb17405",
+      "src/components/profile/ProfileModal.test.tsx": "536a2e4e866c243efcdaa6a0057a3d52e8529229f2ceca0f3aea897ab61ef6b7",
+      "src/components/profile/ProfileModal.tsx": "4c952abe76789b57795928b4536da9cfa5019e5b91c4fc373a5227adfeb03c07",
+      "src/components/ui/CodeBox.tsx": "a85b6d8b756d7e7bcb4ffab4da419b71939281b366d5434d77f9f2d01db26873"
+    }
+  },
+  "agentpm-api": {
+    "base_commit": "c25cbd4f9d05c737f9cfb3295b0a2e8e3169e277",
+    "sha256": {
+      "docs/v0.1/getting-started/explore-the-registry.mdx": "ebac0e565b9605584cd20ccc5de876b6b3ee9854f8c24d7fc2f471a5e1ab20a6"
+    }
+  }
+}

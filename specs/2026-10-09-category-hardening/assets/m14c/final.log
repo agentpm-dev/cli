@@ -1,0 +1,169 @@
+landing 1440 ERROR locator.waitFor: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for locator('header').first() to be visible[22m
+
+explore 1440 ERROR locator.waitFor: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for locator('header').first() to be visible[22m
+
+explore-empty 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?q=m14c-no-such-result-81239
+Call log:
+[2m  - na
+explore-filtered 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?type=components&tool_runtime=python
+Call log:
+[
+namespace 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede
+Call log
+category 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agent-package-management
+Call log:
+[2m  - navigating to
+apds 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/1.0.0
+Call log:
+[2m  - navigating to 
+docs 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/docs/v0.1/getting-started/introduction
+Call log:
+[2m  -
+blog 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/blog
+Call log:
+[2m  - navigating to "http://localhost:3
+privacy 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/privacy
+Call log:
+[2m  - navigating to "http://localhos
+terms 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/terms
+Call log:
+[2m  - navigating to "http://localhost:
+pricing 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/pricing
+Call log:
+[2m  - navigating to "http://localhos
+status 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/status
+Call log:
+[2m  - navigating to "http://localhost
+signin 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn
+Call log:
+[2m  - navigating to "http://localhost
+signup 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn?mode=signup
+Call log:
+[2m  - navigating to "http
+activation 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/activate
+Call log:
+[2m  - navigating to "http://localho
+profile-unauthorized 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profile
+Call log:
+[2m  - navigating to "http://localhos
+missing 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/not-a-version
+Call log:
+[2m  - naviga
+agent-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overv
+agent-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readm
+agent-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/secur
+agent-examples 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examp
+agent-bindings 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindi
+loop-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overvi
+loop-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme
+loop-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/securi
+loop-phases 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases
+profile-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/ove
+profile-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/rea
+profile-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/sec
+memory-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overv
+memory-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readm
+memory-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/secur
+memory-contracts 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contr
+memory-lifecycle 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifec
+knowledge-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/ov
+knowledge-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/re
+knowledge-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/se
+skill-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overv
+skill-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readm
+skill-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/secur
+skill-manual 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manua
+tool-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overvi
+tool-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme
+tool-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/securi
+template-overview 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/ov
+template-readme 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/re
+template-security 1440 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/se
+landing 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/
+Call log:
+[2m  - navigating to "http://localhost:3316/
+explore 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore
+Call log:
+[2m  - navigating to "http://localhos
+explore-empty 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?q=m14c-no-such-result-81239
+Call log:
+[2m  - na
+explore-filtered 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?type=components&tool_runtime=python
+Call log:
+[
+namespace 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede
+Call log
+category 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agent-package-management
+Call log:
+[2m  - navigating to
+apds 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/1.0.0
+Call log:
+[2m  - navigating to 
+docs 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/docs/v0.1/getting-started/introduction
+Call log:
+[2m  -
+blog 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/blog
+Call log:
+[2m  - navigating to "http://localhost:3
+privacy 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/privacy
+Call log:
+[2m  - navigating to "http://localhos
+terms 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/terms
+Call log:
+[2m  - navigating to "http://localhost:
+pricing 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/pricing
+Call log:
+[2m  - navigating to "http://localhos
+status 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/status
+Call log:
+[2m  - navigating to "http://localhost
+signin 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn
+Call log:
+[2m  - navigating to "http://localhost
+signup 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn?mode=signup
+Call log:
+[2m  - navigating to "http
+activation 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/activate
+Call log:
+[2m  - navigating to "http://localho
+profile-unauthorized 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profile
+Call log:
+[2m  - navigating to "http://localhos
+missing 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/not-a-version
+Call log:
+[2m  - naviga
+agent-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overv
+agent-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readm
+agent-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/secur
+agent-examples 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examp
+agent-bindings 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindi
+loop-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overvi
+loop-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme
+loop-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/securi
+loop-phases 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases
+profile-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/ove
+profile-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/rea
+profile-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/sec
+memory-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overv
+memory-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readm
+memory-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/secur
+memory-contracts 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contr
+memory-lifecycle 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifec
+knowledge-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/ov
+knowledge-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/re
+knowledge-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/se
+skill-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overv
+skill-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readm
+skill-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/secur
+skill-manual 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manua
+tool-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overvi
+tool-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme
+tool-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/securi
+template-overview 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/ov
+template-readme 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/re
+template-security 390 ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/se
+AUDIT FINISHED 96
