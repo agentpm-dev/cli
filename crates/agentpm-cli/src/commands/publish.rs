@@ -54,7 +54,7 @@ pub struct PublishArgs {
     pub manifest: String,
 
     /// Retained for compatibility; overrides are rejected by publish preflight
-    #[arg(long, value_name = "URL|PATH")]
+    #[arg(long, value_name = "URL|PATH", hide = true)]
     pub schema: Option<String>,
 
     /// Treat manifest-lint warnings as errors; payload narrowing warnings remain diagnostic

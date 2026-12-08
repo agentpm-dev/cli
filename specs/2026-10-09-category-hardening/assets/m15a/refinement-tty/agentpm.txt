@@ -1,0 +1,51 @@
+AgentPM™ — Agent Package Manager
+
+Agent Package Management: create, validate, publish, install and reuse Agent Packages, Components and Templates.
+
+Usage: agentpm [OPTIONS] <COMMAND>
+
+Commands:
+  whoami     Show current identity
+  login      Log in and cache credentials
+  init       Create an Agent Package definition (or an explicit Component/Template)
+  lint       Validate package definitions against APDS
+  knowledge  Build or inspect a Knowledge package
+  memory     Build or inspect a Memory Blueprint
+  publish    Publish a versioned package to the Registry
+  package    Build a package archive and portable CI descriptor without publishing
+  install    Resolve dependencies, record agent.lock and install packages locally
+  new        Scaffold a workspace from a published or local Template
+  run        Execute an individual installed Tool with JSON input
+  serve      Expose installed Tools through a local MCP server
+  harness    Run a compatible Agent Package with the built-in reference Runner
+  export     Generate a starter Skill scaffold from an installed or published Tool
+  keys       Manage local signing keys
+  namespace  Manage namespace signers (server-side)
+  help       Print this message or the help of the given subcommand(s)
+
+Options:
+      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: http://api.agentpackagemanager.local]
+  -h, --help                 Print help
+  -V, --version              Print version
+
+Get started (in a new workspace):
+  agentpm init
+  agentpm lint
+  agentpm init --kind tool --out-dir my-tool
+  agentpm init --kind template --out-dir my-template
+  agentpm new ./my-template my-project
+
+Registry examples (replace the placeholder identities with published packages):
+  # Agent Package
+  agentpm install @namespace/agent-name@1.0.0
+  agentpm harness @namespace/agent-name@1.0.0
+
+  # Tool (install this Tool first)
+  agentpm run @namespace/tool-name@1.0.0 --input-file input.json
+
+Harness requires an installed compatible Agent Package, a Loop and configured model.
+Tool input.json must contain input for the installed Tool.
+SDKs load installed definitions and agent.lock; loading alone does not start a Run.
+Use agentpm <command> --help for command details.
+
+AgentPM sends minimal anonymous CLI/Harness usage events by default. No prompts, Tool I/O, paths, credentials, or package identities. Disable with AGENTPM_TELEMETRY=0 or [telemetry] enabled = false in config.toml. Privacy: https://www.agentpackagemanager.com/privacy

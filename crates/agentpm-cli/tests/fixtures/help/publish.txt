@@ -1,0 +1,55 @@
+Validate, package and publish an Agent Package, Component or Template to the Registry. Publishing requires authentication and namespace authorization.
+
+A successful publication prints the Registry URL for inspecting and sharing the published version. --dry-run validates and prepares a local artifact without uploading, and may prepare missing or stale Python dependency resolution in agent.lock. Use agentpm package to produce an archive and portable CI descriptor for later publication with --build.
+
+Usage: agentpm publish [OPTIONS]
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL)
+          
+          [env: AGENTPM_BASE_URL=https://registry.example.invalid]
+          [default: <build-default-registry>]
+
+      --manifest <MANIFEST>
+          Path to the manifest (agent.json)
+          
+          [default: agent.json]
+
+      --strict
+          Treat manifest-lint warnings as errors; payload narrowing warnings remain diagnostic
+
+      --dry-run
+          Validate/package without upload; prepare missing or stale Python resolution in agent.lock
+
+      --quiet
+          Suppress progress output (also auto-enabled when not a TTY)
+
+      --sign
+          Sign with an encrypted author key; unlock with AGENTPM_KEY_PASSPHRASE or a prompt
+
+      --key-id <KEY_ID>
+          Key id to use when --sign (from `agentpm keys list`)
+
+      --key-file <FILE>
+          Encrypted StoredKeyV1 JSON file for signing on an ephemeral runner
+
+      --build <DESCRIPTOR>
+          Publish saved package-build descriptors instead of rebuilding source
+
+      --expect-build-target <EXPECTED_BUILD_TARGETS>
+          Require these matrix build hosts before publishing (repeat per host)
+
+      --token <PAT>
+          Personal Access Token for headless auth (overrides env/file)
+          
+          [env: AGENTPM_TOKEN=]
+
+      --namespace <HANDLE>
+          Namespace to publish into (required for Python releases)
+
+      --refresh-python
+          Refresh Python dependency resolution and its local Tool entry in agent.lock (requires --dry-run)
+
+  -h, --help
+          Print help (see a summary with '-h')

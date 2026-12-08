@@ -34,7 +34,7 @@ pub struct PackageArgs {
     #[arg(long, default_value = "agent.json")]
     pub manifest: String,
     /// Retained for compatibility; overrides are rejected by package preflight
-    #[arg(long)]
+    #[arg(long, hide = true)]
     pub schema: Option<String>,
     /// Treat manifest-lint warnings as errors
     #[arg(long)]

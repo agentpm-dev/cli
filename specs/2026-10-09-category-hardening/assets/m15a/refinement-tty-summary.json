@@ -1,0 +1,60 @@
+{
+  "platform": "Darwin",
+  "stdin_stdout_stderr_are_tty": true,
+  "rows": [
+    {
+      "command": "target/debug/agentpm --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm init --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm lint --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm publish --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm package --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm install --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm new --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm run --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    },
+    {
+      "command": "target/debug/agentpm harness --help",
+      "exit_code": 0,
+      "matches_noninteractive_snapshot": true,
+      "ansi": false
+    }
+  ]
+}

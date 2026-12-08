@@ -44,6 +44,7 @@ pub struct InitArgs {
     /// Local package name; defaults to my-agent, or my-<kind> for an explicit Component/Template
     #[arg(
         long,
+        hide_default_value = true,
         default_value = "my-agent",
         default_value_if("kind", "tool", "my-tool"),
         default_value_if("kind", "skill", "my-skill"),
@@ -58,6 +59,7 @@ pub struct InitArgs {
     /// Package purpose; the default describes the selected scaffold
     #[arg(
         long,
+        hide_default_value = true,
         default_value = "A reusable Agent Package defining an agent's capabilities and behavior.",
         default_value_if("kind", "tool", "Echo one JSON input as JSON output."),
         default_value_if("kind", "skill", "Instructions for completing a repeatable task."),

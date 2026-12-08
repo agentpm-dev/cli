@@ -1,0 +1,175 @@
+{
+  "milestone": "Stage 2 M15A",
+  "date": "2026-12-08",
+  "status": "builder_verified_final_rereview_passed_ci_pending",
+  "acceptance": [
+    "S2-AC-18"
+  ],
+  "tests": [
+    "T-ONB-01",
+    "T-CLI-01",
+    "T-CLI-02",
+    "T-CLI-03",
+    "T-CLI-04",
+    "T-CLI-05",
+    "T-CLI-06"
+  ],
+  "cargo_test": {
+    "command": "cargo test --workspace --no-fail-fast",
+    "exit_code": 0,
+    "sandbox": "loopback fixture sockets allowed",
+    "passed": 1366,
+    "failed": 0,
+    "ignored_existing": 6,
+    "log": "refinement-workspace-test.log"
+  },
+  "initial_restricted_attempt": {
+    "exit_code": 101,
+    "log": "cargo-test.log",
+    "reason": "Loopback fixture socket binds denied: Operation not permitted",
+    "superseded": true
+  },
+  "clippy": {
+    "command": "cargo clippy --workspace --all-targets -- -D warnings",
+    "exit_code": 0,
+    "log": "refinement-clippy.log"
+  },
+  "format": {
+    "commands": [
+      "cargo fmt --all",
+      "cargo fmt --all -- --check"
+    ],
+    "exit_code": 0
+  },
+  "help_snapshots": 9,
+  "parser_examples": 8,
+  "local_examples_executed": 5,
+  "strict_lint_directories": 4,
+  "tty_report": "refinement-tty-summary.json",
+  "docs": {
+    "content_tests": 5,
+    "mdx_compile_exit_code": 0,
+    "prettier_exit_code": 0
+  },
+  "decisions": {
+    "D14": "Help uses replaceable Registry examples; actual starter selection remains M15B."
+  },
+  "no_schema_or_runtime_contract_changes": true,
+  "limitations": [
+    "Registry placeholders are parser-tested, not live publication claims.",
+    "No paid model calls or production writes.",
+    "Six existing opt-in tests ignored.",
+    "Owner confirmed final Claude re-review passed on 2026-12-08. Hosted CI/native platform execution remains pending."
+  ],
+  "branding_followup": {
+    "heading": "AgentPM\u2122 \u2014 Agent Package Manager",
+    "command": "cargo test -p agentpm-cli --test help",
+    "exit_code": 0,
+    "passed": 3,
+    "log": "trademark-help-test.log",
+    "earlier_full_suite_and_tty_captures_predate_heading_only_edit": true
+  },
+  "command_list_copy_followup": {
+    "changes": [
+      "serve: Tool capitalization",
+      "memory: build and inspect",
+      "export: Skill/Tool capitalization and installed/published source wording"
+    ],
+    "command": "cargo test -p agentpm-cli --test help",
+    "exit_code": 0,
+    "passed": 3,
+    "log": "terminology-help-test.log",
+    "earlier_full_suite_and_tty_captures_predate_description_only_edits": true
+  },
+  "previous_cargo_test": {
+    "command": "cargo test --workspace --no-fail-fast",
+    "exit_code": 0,
+    "sandbox": "loopback fixture sockets allowed",
+    "passed": 1365,
+    "failed": 0,
+    "ignored_existing": 6,
+    "log": "cargo-test-unrestricted.log"
+  },
+  "previous_clippy": {
+    "command": "cargo clippy --workspace --all-targets -- -D warnings",
+    "exit_code": 0,
+    "log": "clippy.log"
+  },
+  "review_recovery": {
+    "cause": "Reviewer accidentally reset commands/mod.rs to HEAD after mutation testing",
+    "restored": "Prior builder help metadata and latest command-list copy",
+    "existing_snapshots_rewritten": false,
+    "command_variants_and_argument_types_unchanged": 16,
+    "long_help_attributes_restored": 7,
+    "help_test": {
+      "command": "cargo test -p agentpm-cli --test help",
+      "exit_code": 0,
+      "passed": 3,
+      "log": "recovery-help-test.log"
+    },
+    "snapshot_sha256": {
+      "agentpm.txt": "21734a2b9ad1bd34a56f81d09b872b76025962d8c1ffc8bb150c283ee914c4d6",
+      "harness.txt": "57da1b13b273c41cc8a4b2fcac23fb3cada48306cbb69f34902d7e5f33bfa946",
+      "init.txt": "06bc24636266fab98a17750dd7ac3e1be8348eced459acd8d9c645c836c0ece2",
+      "install.txt": "0346ed31d0738e432aa0f252aafcd5be86eb452f69dd0b7c7f3ef49f8efeb8db",
+      "lint.txt": "0653212a2703673a095801e72c8cb5e70b92653b79a0a51287fbf5cb58f2ef41",
+      "new.txt": "02a8d5eb0613adf3b5ed1d9a703b695b4968b493d191f8e2a9986946f4cddc89",
+      "publish.txt": "5d033cb2df5ce81b4037bffa6a4e194409891a8e5d7c9d3324b7e71d12902541",
+      "run.txt": "624bccb54c7b98117db328f8ce6145eb6f2f9e6b039d0b133a0908ef29964e01"
+    },
+    "claude_review": "No M15A findings, owner-forwarded report; review preceded accidental reset",
+    "formatter_exit_code": 0,
+    "whitespace_exit_code": 0
+  },
+  "before_refinements_cargo_test": {
+    "command": "cargo test --workspace --no-fail-fast",
+    "exit_code": 0,
+    "sandbox": "loopback fixture sockets allowed",
+    "passed": 1365,
+    "failed": 0,
+    "ignored_existing": 6,
+    "log": "recovery-workspace-test.log"
+  },
+  "before_refinements_clippy": {
+    "command": "cargo clippy --workspace --all-targets -- -D warnings",
+    "exit_code": 0,
+    "log": "recovery-clippy.log"
+  },
+  "before_refinements_tty_report": "tty-summary.json",
+  "help_refinements": {
+    "scope_flag_name": "--apds",
+    "scope_metavar": "SCOPE",
+    "kind_specific_registry_examples": true,
+    "harness_mode_help_describes_execution_interfaces": true,
+    "init_static_default_labels_hidden_actual_defaults_preserved": true,
+    "publish_and_package_schema_hidden_but_accepted_then_rejected_by_existing_preflight": true,
+    "package_vs_publish_dry_run_explained": true,
+    "targeted_command": "cargo test -p agentpm-cli --test help --test authoring",
+    "targeted_exit_code": 0,
+    "targeted_passed": 20,
+    "targeted_log": "refinement-help-authoring-test.log",
+    "compatibility_test": "hidden_schema_options_keep_actionable_preflight_errors_without_writes",
+    "snapshot_sha256": {
+      "agentpm.txt": "0783184d909ff236f14b88291093a15ea44d22149898789674e5dcb8b7152dbd",
+      "harness.txt": "e80abf3fef47d9e66b9d3e101d5f53a8aa204097482fd422e1ca2d0f7575d8af",
+      "init.txt": "6044a3533c3fb08ac97a5d4ebb3361bb2aa76ddb59f40b8904f029af07af41b1",
+      "install.txt": "0346ed31d0738e432aa0f252aafcd5be86eb452f69dd0b7c7f3ef49f8efeb8db",
+      "lint.txt": "fb5206d67acf9796b3db84ee9ead9b04d8489ec2492158a3141581ab94f01c28",
+      "new.txt": "02a8d5eb0613adf3b5ed1d9a703b695b4968b493d191f8e2a9986946f4cddc89",
+      "package.txt": "0f069c30d340cc5f5d6f6837361e7c4da92e4b3ea6fbe3b8813df764ddce9d97",
+      "publish.txt": "4a84d824ca941a13b5263b1a828c36302b18f9706187dd753134dfe3d1f1331f",
+      "run.txt": "624bccb54c7b98117db328f8ce6145eb6f2f9e6b039d0b133a0908ef29964e01"
+    },
+    "tty_passed": 9,
+    "docs_content_tests_passed": 5,
+    "mdx_compile_exit_code": 0,
+    "prettier_exit_code": 0,
+    "format_exit_code": 0,
+    "whitespace_exit_code": 0,
+    "claude_rereview": {
+      "status": "passed",
+      "date": "2026-12-08",
+      "source": "owner confirmation"
+    }
+  }
+}

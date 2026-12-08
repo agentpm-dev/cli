@@ -1,0 +1,50 @@
+Resolve a package or the dependencies in agent.json, record selected versions in agent.lock and install them locally. Use --frozen to replay the existing lock without changing it.
+
+Installation does not establish execution readiness. SDKs load installed definitions and resolved references from this workspace; loading alone does not start a Run.
+
+Usage: agentpm install [OPTIONS] [SPEC]
+
+Arguments:
+  [SPEC]
+          Optional spec like @owner/name@^1.2
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL)
+          
+          [env: AGENTPM_BASE_URL=https://registry.example.invalid]
+          [default: <build-default-registry>]
+
+      --manifest <MANIFEST>
+          Path to the consumer manifest (agent.json)
+          
+          [default: agent.json]
+
+      --frozen
+          Replay the portable lock without changing it; never substitute a locked version
+
+      --refresh
+          Refresh AgentPM packages and repair local runtimes; Python dependencies replay the recorded resolution
+
+      --update-range
+          Update range in agent.json if spec conflicts
+
+      --quiet
+          Reduce output
+
+      --require-attestation
+          Require a cryptographically verified Registry attestation for every package
+
+      --require-signature
+          Require at least one valid trusted author signature for every package
+
+      --machine
+          Emit a structured JSON result; never prompt for compatibility recovery
+
+      --token <PAT>
+          Personal Access Token for headless auth (overrides env/file)
+          
+          [env: AGENTPM_TOKEN=]
+
+  -h, --help
+          Print help (see a summary with '-h')

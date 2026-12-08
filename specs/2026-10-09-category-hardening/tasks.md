@@ -1763,19 +1763,21 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 
 **Implementation checklist**
 
-- [ ] Set top-level clap help heading to explicitly describe AgentPM as an Agent Package Manager.
-- [ ] Explain Agent Package Management in one concise lifecycle sentence.
-- [ ] Show working Get Started command examples, tested against current parser.
-- [ ] Explain default `agentpm init` now generates an Agent Package.
-- [ ] Explain `--kind tool`/other Components for explicit initialization.
-- [ ] Explain `agentpm lint` as APDS-aware definition validation.
-- [ ] Explain `agentpm install` as dependency/lock resolution and local install.
-- [ ] Explain `agentpm new` as Template workspace scaffolding.
-- [ ] Explain `agentpm run` as Tool execution, not full Agent Package run.
-- [ ] Explain `agentpm harness` as reference Runner for compatible Agent Packages.
-- [ ] Preserve publish Registry link copy and SDK loading explanation.
-- [ ] Snapshot `--help` top-level and relevant subcommands under noninteractive output.
-- [ ] Test code examples rather than copying mockup-generated pseudo-CLI syntax.
+- [x] Set top-level clap help heading to explicitly describe AgentPM as an Agent Package Manager.
+- [x] Explain Agent Package Management in one concise lifecycle sentence.
+- [x] Show working Get Started command examples, tested against current parser.
+- [x] Explain default `agentpm init` now generates an Agent Package.
+- [x] Explain `--kind tool`/other Components for explicit initialization.
+- [x] Explain `agentpm lint` as APDS-aware definition validation.
+- [x] Explain `agentpm install` as dependency/lock resolution and local install.
+- [x] Explain `agentpm new` as Template workspace scaffolding.
+- [x] Explain `agentpm run` as Tool execution, not full Agent Package run.
+- [x] Explain `agentpm harness` as reference Runner for compatible Agent Packages.
+- [x] Preserve publish Registry link copy and SDK loading explanation.
+- [x] Snapshot `--help` top-level and relevant subcommands under noninteractive output.
+- [x] Test code examples rather than copying mockup-generated pseudo-CLI syntax.
+
+**Builder evidence (2026-12-08):** [M15A verification](m15a-verification.md) maps S2-AC-18, T-ONB-01 and T-CLI-01–06; latest owner-approved help refinements pass 1,366 workspace tests, six existing ignored, plus Clippy, formatting, nine real PTY checks and docs checks. Coverage includes preserved kind-specific defaults and hidden compatibility flags still returning their original preflight rejection. D14's starter choice remains M15B. The owner forwarded Claude's no-findings review of the earlier implementation, and the accidental review-time reset was recovered. The owner confirmed re-review of the final refinements passed on 2026-12-08. Hosted CI remains pending.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 

@@ -329,6 +329,9 @@ exit successfully with findings. Follow the [maintenance procedure](manual-tests
 ### H. CLI help, onboarding, starter package, learning and docs (M15A–M17C; S2-AC-18–22)
 
 - **T-ONB-01:** `agentpm --help` literally contains **Agent Package Manager** and **Agent Package Management**; command help accurately distinguishes `init`, `new`, `lint`, `install`, `publish`, `run` Tool and `harness` Agent Package; sample commands work.
+
+  **M15A builder evidence (2026-12-08):** [Verification](m15a-verification.md) records nine noninteractive snapshots and real PTY comparisons (including `package`), parser checks for every displayed example, execution/strict lint of the five local scaffold examples, all-kind dynamic defaults, and hidden schema flags retaining preflight rejection without writes. Latest workspace/Clippy/docs checks pass: 1,366 Rust tests, six existing ignored. Registry placeholders are syntax-tested; no live starter or paid execution claim. The owner forwarded Claude's no-findings review of the earlier implementation; the accidental reset was recovered. The owner confirmed final re-review passed on 2026-12-08; hosted CI remains pending.
+
 - **T-ONB-02:** Complete Try journey anonymous browse → selected public Agent → install → configure real provider/model → Harness run with expected outcome; document time/cost/credentials and compare on supported clean environment.
 - **T-ONB-03:** Build journey init Agent → compose minimal execution-ready dependencies/Loop → lint → publish (staging) → published Registry URL → inspect; don't promise default init is immediately runnable.
 - **T-ONB-04:** Template journey browse → `agentpm new` → customize → supported execution surface → first successful run; Template is never mislabeled Agent Package.

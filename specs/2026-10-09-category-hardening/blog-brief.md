@@ -279,3 +279,17 @@ metadata and publication-speech changes also have owner speech/visual acceptance
 Claude re-review passed with no new findings (owner-confirmed); all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
 Release Band 4 deployment checks remain open. Do not
 describe this work as WCAG certification or an accepted release yet.
+
+M15A makes the CLI's own help explain Agent Package Management and the distinction
+between executing a Tool and running a composed Agent Package through Harness.
+The useful future content angle is a short command-discovery walkthrough with
+real local scaffolds, not a new feature announcement or a claim of instant Agent
+readiness. [Builder verification](m15a-verification.md) records parser, snapshot,
+terminal and regression evidence; the owner forwarded Claude's no-findings review,
+and hosted CI remains pending. The accidental review-time help reset was recovered
+against the unchanged snapshots.
+The later owner-approved help refinements clarify scope selection, execution modes
+and packaging workflows without changing accepted flags or defaults. Nine help
+screens and the hidden compatibility-option rejection paths are now covered;
+the owner confirmed re-review passed on 2026-12-08, and hosted CI remains pending.
+Starter selection and real first-run journeys remain later milestones.
