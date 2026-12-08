@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "status": "complete_for_declared_local_scope",
   "utc": "2026-12-08T03:30:28.744957+00:00",
   "source_pins": "source-pins.json",
   "owner_report": {
@@ -71,7 +71,7 @@
     "prior_Claude_review": "User reported passed for reviewed base; retained",
     "prior_hosted_CI": "User reported passed before this follow-up; retained",
     "followup_Claude_review": "passed with no new findings; user-confirmed re-review",
-    "followup_hosted_CI": "pending",
+    "followup_hosted_CI": "passed; user-confirmed after re-review",
     "actual_spoken_VoiceOver_retest": "subsequently accepted by owner for Feedback/copy/At a Glance",
     "no_new_certification_or_production_writes": true
   },
@@ -80,5 +80,12 @@
     "basis": "User confirmed updates look and sound good and general reading order makes sense.",
     "browser_version": "not reported"
   },
-  "superseding_followup": "../metadata-followup/summary.json"
+  "superseding_followup": "../metadata-followup/summary.json",
+  "hosted_ci_complete": true,
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
 }

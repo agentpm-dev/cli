@@ -1653,7 +1653,7 @@ or later milestone is closed here.
 - [x] Retest the owner-reported Feedback opening, copy announcements and paired At a Glance facts with VoiceOver. Zack confirmed these updates look and sound good and general reading order makes sense; exact browser/version and individual search/account-form journeys were not supplied.
 - [x] Retest the later profile-dialog title focus, site-wide paired metadata and spoken Published-date follow-up with VoiceOver. Zack confirmed VoiceOver and visual acceptance after these changes.
 - [x] Obtain Claude re-review of the follow-up delta. User confirmed re-review passed with no new findings.
-- [ ] Record fresh hosted CI for the follow-up delta. Earlier CI approval remains recorded for its original scope.
+- [x] Record fresh hosted CI for the follow-up delta. User confirmed all CI passed after Claude re-review; this is operator-reported CI, not a separately fetched run/SHA.
 
 **Binding requirements:** `spec.md` site-wide accessibility requirement and [the coverage plan](website-navigation-accessibility-plan.md#m14c-site-wide-contrast-and-accessibility). M12B's passing homepage audit is prior scoped evidence, not proof that other routes conform.
 
@@ -1673,10 +1673,13 @@ with the scope recorded above. The user also confirmed hosted CI passed for the
 reviewed code. Subsequent VoiceOver findings have a separately verified follow-up
 recorded in [verification](m14c-verification.md#owner-voiceover-follow-up). Manual
 screen-reader and visual acceptance now cover the follow-up (owner-confirmed).
-Claude re-review passed with no new findings (owner-confirmed); fresh hosted CI remains pending. No automatic
-release-band deferral is made.
+Claude re-review passed with no new findings and all follow-up CI passed
+(owner-confirmed). Existing deployed auth/device/accessibility checks and ongoing
+browser-audit responsibility remain Release Band 4.
 The owner's quick Safari all-items-Tab confirmation is recorded with that scope.
-**M14C is not yet acceptance-complete.**
+**M14C is complete.** Implementation, local verification, owner VoiceOver/visual
+acceptance, independent re-review and hosted CI are complete. Production deployment
+and the existing Release Band 4 checks are not claimed here.
 
 **Continuing regression ownership:** The real-browser accessibility checks are
 operator-run, not wired into hosted CI. Zack owns the release gate; the builder

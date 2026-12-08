@@ -313,6 +313,10 @@ were not reported. Three-engine keyboard/Back checks,
 axe/AX snapshots and simulated text enlargement are explicitly bounded evidence;
 they do not substitute for those manual checks or the deployed Release Band 4 gates.
 
+M14C is complete: owner VoiceOver/visual acceptance, Claude re-review with no
+findings and all hosted CI are user-confirmed. Existing Release Band 4 deployed
+checks and the rerun responsibility below remain open.
+
 **Ongoing regression policy:** T-WEB-15/16 browser checks are operator-run, not
 hosted CI gates. The builder reruns the declared matrix for each release band
 shipping web changes and affected checks after styling/interaction edits (full

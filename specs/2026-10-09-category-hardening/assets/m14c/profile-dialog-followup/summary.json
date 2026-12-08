@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "status": "complete_for_declared_local_scope",
   "verification": {
     "targeted_unit_tests": "23 passed / 3 files; tests.log",
     "native": {
@@ -35,5 +35,12 @@
   "followup_review": {
     "status": "passed",
     "basis": "User confirmed Claude re-review passed with no new findings."
-  }
+  },
+  "hosted_ci_complete": true,
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
 }

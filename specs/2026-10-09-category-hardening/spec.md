@@ -2799,7 +2799,8 @@ the reviewed revision. Subsequent VoiceOver findings and their bounded follow-up
 are recorded in verification. Zack accepted the first Feedback/copy/At a Glance
 fixes; later profile-dialog, paired metadata across tabs and publication-speech
 changes also have owner VoiceOver/visual acceptance. Claude re-review passed with no
-new findings (owner-confirmed); fresh delta CI remains pending.
+new findings (owner-confirmed); all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
+Release Band 4 deployment checks remain open.
 
 ### Decisions already settled: do not reopen by default
 

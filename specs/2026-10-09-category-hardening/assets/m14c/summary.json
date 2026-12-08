@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "status": "complete_for_declared_local_scope",
   "milestone": "M14C",
   "captured_utc": "2026-12-08T02:43:49.281922+00:00",
   "source_pins": "source-pins.json",
@@ -113,14 +113,13 @@
     "Exact native zoom levels and physical-device touch were not reported",
     "Synthetic account is not a real authenticated session",
     "Third-party hosted provider/challenge flows unverified",
-    "Fresh follow-up hosted CI pending; Claude re-review passed, earlier CI pass recorded separately",
     "M12C native gestures and M14B deployed auth smoke remain Release Band 4",
     "Intermediate failed probes retained; see verification for supersession"
   ],
   "deployment_or_production_writes": false,
   "operator_signoff": true,
   "independent_review": true,
-  "hosted_ci_complete": false,
+  "hosted_ci_complete": true,
   "scope": "Local rendered pixels, automated WCAG checks, actual keyboard/browser operations and explicit hydrated fixtures; no WCAG certification.",
   "verification_note": "Broad and focused browser captures precede only the final docs copy-name synchronization. Exact feedback/name behavior is covered by the final component regression; final full tests and production build follow that correction.",
   "independent_review_record": {
@@ -146,7 +145,8 @@
     "status": "passed_for_reviewed_base",
     "basis": "User reported CI passed before the VoiceOver follow-up.",
     "observed_web_checkout_base": "8c801d53c937e154c7ac6696bfa0b390ed09f91c",
-    "scope": "Not a fetched CI-run SHA; current follow-up is uncommitted and has not been reported through hosted CI."
+    "scope": "Not a fetched CI-run SHA; current follow-up is uncommitted and has not been reported through hosted CI.",
+    "followup": "All CI passed after re-review; user-confirmed. Earlier base record retained as historical context."
   },
   "followup_evidence": "metadata-followup/summary.json",
   "native_verification_note": "Original native_verification records the original implementation; latest 1071-test follow-up checks are in metadata-followup/summary.json.",
@@ -154,5 +154,11 @@
   "followup_review": {
     "status": "passed",
     "basis": "User confirmed Claude re-review passed with no new findings."
-  }
+  },
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
 }

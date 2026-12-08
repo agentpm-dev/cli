@@ -58,7 +58,8 @@ Claude's independent review passed with no remaining findings (user-confirmed
 exact zoom levels and physical-device touch were not reported. The owner accepted
 Feedback initial context, copy announcements and paired At a Glance reading.
 Later profile-dialog, cross-tab metadata and publication-speech changes have owner
-VoiceOver/visual acceptance; Claude re-review passed with no new findings; fresh delta CI remains pending. Separate search/account-form
+VoiceOver/visual acceptance; Claude re-review passed with no new findings; all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
+Release Band 4 deployment checks remain open. Separate search/account-form
 journey details were not supplied. The owner confirmed CI passed for the
 previously reviewed code. Zack's quick Safari Tab-setting confirmation is retained
 with its limited scope. No WCAG certification or automatic Release Band 4 deferral
@@ -72,7 +73,8 @@ extends heading-first focus to account dialogs and complete fact phrases to owne
 compact metadata throughout package tabs, including Record Contracts and Health &
 Security. Header publication dates use a complete phrase with the month in words.
 The owner subsequently accepted VoiceOver and the visual presentation for those
-later changes. Claude re-review passed with no new findings (owner-confirmed); fresh delta CI remains pending.
+later changes. Claude re-review passed with no new findings (owner-confirmed); all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
+Release Band 4 deployment checks remain open.
 Visible aria-hidden metadata remains subject to rendered contrast measurements;
 only inspected decorative separators receive the incidental-text exception.
 See the new follow-up section in verification for scope and evidence.

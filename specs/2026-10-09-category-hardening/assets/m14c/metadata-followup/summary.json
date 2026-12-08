@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "status": "complete_for_declared_local_scope",
   "captured_utc": "2026-12-08T04:12:11.338513+00:00",
   "source_pins": "source-pins.json",
   "scope": "Owner-authorized M14C profile title focus, paired owned metadata across tabs, readable header publication speech; no schema/auth/API runtime changes.",
@@ -96,7 +96,7 @@
   },
   "review_ci": {
     "previous_revision": "User reported Claude review and hosted CI passed; retained",
-    "uncommitted_followup": "Claude re-review passed with no new findings; fresh hosted CI pending"
+    "uncommitted_followup": "Claude re-review passed with no findings; all hosted CI passed (user-confirmed)"
   },
   "limitations": [
     "Native AX snapshots are not captured VoiceOver speech",
@@ -110,5 +110,12 @@
   "followup_review": {
     "status": "passed",
     "basis": "User confirmed Claude re-review passed with no new findings."
-  }
+  },
+  "hosted_ci_complete": true,
+  "followup_hosted_ci": {
+    "status": "passed",
+    "basis": "User confirmed all CI passed after Claude re-review.",
+    "verification": "operator-reported; no separately fetched hosted-run SHA"
+  },
+  "release_boundary": "Existing Release Band 4 deployment/auth/device/accessibility checks remain open; no deployment or production acceptance claimed."
 }

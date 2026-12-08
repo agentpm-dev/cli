@@ -276,5 +276,6 @@ VoiceOver and visual acceptance are now owner-confirmed for the follow-up. The u
 base; the later VoiceOver follow-up (dialog context, persistent copy feedback and
 paired statistics) has owner speech acceptance. Later profile-dialog, cross-tab
 metadata and publication-speech changes also have owner speech/visual acceptance.
-Claude re-review passed with no new findings (owner-confirmed); fresh delta CI remains pending. Do not
+Claude re-review passed with no new findings (owner-confirmed); all follow-up hosted CI passed (user-confirmed). M14C is complete; existing
+Release Band 4 deployment checks remain open. Do not
 describe this work as WCAG certification or an accepted release yet.

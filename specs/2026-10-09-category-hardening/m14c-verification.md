@@ -1,7 +1,7 @@
 # M14C verification, 2026-12-07
 
-Builder implementation and bounded local verification. **M14C acceptance remains open**
-for fresh follow-up hosted CI. The owner confirmed VoiceOver and visual acceptance
+Builder implementation and bounded local verification. **M14C is complete.**
+The user confirmed all follow-up CI passed after Claude re-review. The owner confirmed VoiceOver and visual acceptance
 after the final follow-up; exact browser/version and individual journey details
 were not supplied. Claude's
 independent review passed with no remaining findings for the earlier revision
@@ -97,7 +97,7 @@ tooling, self-contained data fixtures and explicit failure/coverage assertions.
   have owner speech/visual acceptance; separate search/account-form
   journey details were not supplied.
   Hosted CI passed for the reviewed base (user-confirmed); the follow-up delta
-  still needs fresh hosted CI; Claude re-review passed with no new findings.
+  has passing hosted CI and Claude re-review with no new findings (user-confirmed).
 - Existing Release Band 4 deployed auth and native-gesture tasks remain open.
   None of these checks establishes universal WCAG conformance or runtime safety.
 
@@ -138,8 +138,7 @@ The previous Claude review and CI pass apply to the earlier reviewed code.
 Zack subsequently confirmed these three updates look and sound good, and general
 reading order makes sense. That owner report supersedes the original pending
 spoken-retest status in the historical snapshot. Exact browser/version and separate
-search/account-form journey results were not supplied. Claude re-review subsequently passed with no new findings (owner-confirmed). Fresh
-hosted CI for the uncommitted follow-up remains open; no approval is inferred from AX snapshots.
+search/account-form journey results were not supplied. Claude re-review subsequently passed with no new findings (owner-confirmed). The user subsequently confirmed all follow-up hosted CI passed; no approval is inferred from AX snapshots.
 
 The initial-title focus follows the [WAI modal-dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/).
 The copy changes use a separately exposed [polite status region](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/status_role),
@@ -193,7 +192,7 @@ and footer/pricing middots. Raw reports retain all 136 default and 26 expanded
 samples; reviewed reports retain their ratios and source-specific WCAG 1.4.3
 incidental-text dispositions. Meaningful metadata text is never exempted merely
 because it is aria-hidden. A focused confirmation records the actual visible
-aria-hidden text measured and zero unresolved findings. Fresh delta CI remains required; Claude re-review passed with no new findings, owner VoiceOver acceptance is recorded, and earlier review/CI acceptance is preserved
+aria-hidden text measured and zero unresolved findings. All follow-up CI passed (user-confirmed); Claude re-review passed with no new findings, owner VoiceOver acceptance is recorded, and earlier review/CI acceptance is preserved
 for the previously reviewed revision.
 
 ## Owner acceptance after final follow-up
@@ -202,6 +201,13 @@ Zack reported: “VoiceOver is looking good now and everything still looks good
 visually.” This records owner VoiceOver/visual acceptance for the delivered
 follow-up, including the metadata and header-date fixes. No exact browser/version
 or additional per-route form coverage is inferred. Claude subsequently re-reviewed these
-changes and passed them with no new findings (owner-confirmed). Fresh hosted CI
-remains pending. Earlier review/CI passes
+changes and passed them with no new findings (owner-confirmed). The user subsequently confirmed all follow-up hosted CI passed. Earlier review/CI passes
 remain scoped to their original revision.
+
+## Milestone closure
+
+Owner VoiceOver/visual acceptance, Claude re-review with no findings and all hosted
+CI are user-confirmed. M14C is complete. CI is recorded from the owner's report;
+no new hosted-run inspection or exact CI SHA is claimed. Production deployment,
+M12C native gestures, M14B live auth smoke and the declared Release Band 4
+accessibility rerun remain their existing release tasks.
