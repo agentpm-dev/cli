@@ -1,0 +1,190 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/tools/VersionToggle.test.tsx (17 tests | 16 failed) 88ms
+   × header-version: changing agents version keeps the tab/query but lands at page top 36ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing tools version keeps the tab/query but lands at page top 6ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing skills version keeps the tab/query but lands at page top 5ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing knowledge version keeps the tab/query but lands at page top 4ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing memory version keeps the tab/query but lands at page top 4ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing profiles version keeps the tab/query but lands at page top 4ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing loops version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × header-version: changing templates version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing agents version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing tools version keeps the tab/query but lands at page top 2ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing skills version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing knowledge version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing memory version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing profiles version keeps the tab/query but lands at page top 3ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing loops version keeps the tab/query but lands at page top 2ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+   × sticky-version: changing templates version keeps the tab/query but lands at page top 2ms
+     → expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 16 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing agents version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing tools version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing skills version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing knowledge version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing memory version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing profiles version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing loops version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > header-version: changing templates version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing agents version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing tools version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing skills version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing knowledge version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing memory version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing profiles version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing loops version keeps the tab/query but lands at page top
+ FAIL  src/components/tools/VersionToggle.test.tsx > sticky-version: changing templates version keeps the tab/query but lands at page top
+AssertionError: expected "bound " to be called with arguments: [ { left: +0, top: +0, …(1) } ]
+
+Received: 
+
+
+
+Number of calls: 0
+
+ ❯ src/components/tools/VersionToggle.test.tsx:40:21
+     38|         history.replaceState({}, '', destination);
+     39|         commitNavigationScroll();
+     40|         expect(top).toHaveBeenCalledWith({ left: 0, top: 0, behavior: …
+       |                     ^
+     41|         expect(content).not.toHaveBeenCalled();
+     42|       } finally {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/16]⎯
+
+ Test Files  1 failed (1)
+      Tests  16 failed | 1 passed (17)
+   Start at  11:21:04
+   Duration  607ms (transform 31ms, setup 31ms, collect 76ms, tests 88ms, environment 167ms, prepare 27ms)
+

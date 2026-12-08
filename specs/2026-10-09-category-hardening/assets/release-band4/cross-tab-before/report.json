@@ -1,0 +1,118 @@
+{
+  "status": "baseline_captured",
+  "engine": "chromium",
+  "browser": "158.0.8127.108",
+  "baseline": true,
+  "rows": [
+    {
+      "name": "agent-bindings",
+      "width": 1440,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "documentRequests": 1,
+      "position": {
+        "top": 887.25,
+        "offset": 196,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "knowledge-evidence",
+      "width": 1440,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "destination": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "documentRequests": 1,
+      "position": {
+        "top": 815.5,
+        "offset": 196,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-contracts",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "documentRequests": 1,
+      "position": {
+        "top": 815.5,
+        "offset": 196,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "agent-bindings",
+      "width": 390,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "documentRequests": 1,
+      "position": {
+        "top": 1658.5,
+        "offset": 245,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "knowledge-evidence",
+      "width": 390,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "destination": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "documentRequests": 1,
+      "position": {
+        "top": 1511,
+        "offset": 245,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-contracts",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "documentRequests": 1,
+      "position": {
+        "top": 1471,
+        "offset": 245,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    }
+  ],
+  "blocked": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ],
+  "scope": "Local anonymous selected-release pages; no native-device or production mutation claim."
+}

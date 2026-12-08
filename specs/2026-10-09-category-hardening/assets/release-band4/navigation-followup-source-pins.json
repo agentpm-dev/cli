@@ -1,0 +1,27 @@
+{
+  "agentpm-web": {
+    "base": "aa4785e431aa83c7308188a9f8f36b21e22a75f2",
+    "sha256": {
+      "src/components/packages/PackageTabLinks.test.tsx": "4ac375f9b3dae1353dc959069a8ff22ef6f771c193f63aa78e1245cf864a3405",
+      "src/app/agents/[agentId]/[version]/layout.tsx": "a6e4f0ae479e2817fb1716221e9c8d0d019f60b8856dcb83fd38ea57a61130c8",
+      "src/app/agents/[agentId]/[version]/overview/page.tsx": "d47c73ebba9b8ddf0160bcc6be628101e24b304c02edb3b81fa26517402d1830",
+      "src/app/loops/[loopId]/[version]/overview/page.tsx": "296c77d5f963ba8711cfeb1a22c0b5960dee8a70afdffe20d41ef63c8910985b",
+      "src/app/skills/[skillId]/[version]/overview/page.tsx": "b19fec53bf8fff068d1b0d177cc63db2a000e4fef32e87a716bf0b0445852017",
+      "src/components/packages/ComponentGetStarted.tsx": "ad52fef1cf3a75bcc5d645df2c451fbfd5aabf5a48ed0c48223db990c63196f6",
+      "src/components/packages/HealthKindDetails.tsx": "7f569f0b56fd6f00a9641c69c5ba3294216549803d87daf4cf400b0a003280d1",
+      "src/components/packages/LoopWorkflowSummary.tsx": "02d82e8af3a6ca3fa8f233f58ef83a410219fee7175da63a88e13f998e42d527",
+      "src/components/packages/MemoryOperations.tsx": "7caa6b73810c8a50057af0a155b599afb060e88cbad8697d1e2f6cc96a26fb2b",
+      "src/components/packages/MemorySpaces.tsx": "60eb694fb4a5c7df6b153d2de550d062c9f15567b43c5e62f0d237dc2376c96e",
+      "src/components/packages/PackageEvidence.tsx": "589e05fc38c0e7f42ec4ca76707e7faa7c395ebeccd011e08e7cfc1579062bef",
+      "src/components/packages/SpecializedDetailFrame.tsx": "eb5a40f8d7dec4d739712fc8c7c5580a71c9549133f1d913edb39132f56703ff",
+      "src/components/tools/VersionToggle.test.tsx": "096949bd579561c8deecd2c3bee4f037b1d6ba78ed0d006c996cafcf955ee850",
+      "src/components/tools/VersionToggle.tsx": "b593fbc8095a3b2dcee325b8f89a4f9d8ebae42408523b6328af123d25adf15d",
+      "src/components/ui/NavigationLink.tsx": "f1c137c39629e29b05e6317070049f5585c0abf9a68b68c2e517cdd0dc243c09",
+      "src/lib/navigation-scroll.test.ts": "af3b6585b1a44e9baf078518ac6175b978b4fad5d3cbcac8b0dba538660d7589"
+    }
+  },
+  "agentpm-api": {
+    "base": "a3487ae5fa92e5f72ab2661ed3700d7d0504f167",
+    "sha256": {}
+  }
+}

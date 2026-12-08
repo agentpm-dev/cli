@@ -2551,6 +2551,11 @@ checks; they do not reopen the approved homepage design.
   applicable sticky identity/tab bars. It does not inherit another tab's offset or
   revive a previous offset for a newly selected tab. Back/Forward between tab entries
   restores their saved positions; explicit fragment destinations retain their intent.
+- **Owner clarification, 2026-12-08:** links inside a package tab to another tab
+  in the same selected version follow tab-content alignment, just like the tab
+  bar. Explicit section fragments retain their destination. Changing the selected
+  package version through either header selector retains tab/query but starts at
+  page top. Browser Back/Forward still restores that entry's reading position.
 - Eliminate application-controlled wrong-position first paints followed by correction,
   rather than hiding content or adding delayed unconditional scroll resets. Preserve
   native persisted page restores and user scrolling during delayed content arrival.

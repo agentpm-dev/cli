@@ -71,7 +71,10 @@ the acceptance threshold, not a claim that every future navigation is proven.
   header plus sticky identity and tabs. Select the current tab again after
   scrolling: align content without adding a duplicate history entry. Native
   Back/Forward between tabs should restore each entry's reading position.
-- Select another actual package version: retain its tab and align the content.
+- Select another actual package version from the primary and compact sticky header:
+  retain its tab/query and start at the page top (owner clarification, 2026-12-08).
+  In-content links to a different tab in the same version align tab content below
+  the sticky bars; explicit section links retain their target.
   Check mobile portrait, landscape/tablet and desktop layouts.
 - Explore and namespace filters retain position and URL state. Direct
   Next/Previous selections show the start of the new results, while Back restores

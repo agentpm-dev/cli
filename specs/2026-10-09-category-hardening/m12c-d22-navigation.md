@@ -25,8 +25,12 @@ Apply top/tab/anchor positioning in layout commits, before paint, and remove the
 package frame's unconditional mount/path hash jump. History and persisted-page
 returns never replay an old anchor or take focus.
 
-New pages start at top. Direct package-tab and package-version selections align
-the tab-content start; repeated active-tab activation does not add history. Same
+New pages start at top. Direct package-tab selections align
+the tab-content start; repeated active-tab activation does not add history. Explicit
+package-version selection starts at page top while retaining tab/query (owner
+clarification, 2026-12-08). VersionToggle supplies explicit top intent; default
+URL inference still permits tab links that canonicalize latest to a resolved
+release. This distinction is tested through the real version selector. Same
 page filters preserve position; direct Next/Previous selections align the new
 catalog results, while explicit new global/Explore
 searches start at top. Docs-version navigation aligns the article. Explicit

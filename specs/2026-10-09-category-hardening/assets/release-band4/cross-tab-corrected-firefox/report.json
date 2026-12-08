@@ -1,0 +1,331 @@
+{
+  "status": "pass",
+  "engine": "firefox",
+  "browser": "142.0.1",
+  "baseline": false,
+  "rows": [
+    {
+      "name": "agent-bindings",
+      "width": 1440,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 692.25,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "agent-evidence",
+      "width": 1440,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 692.25,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "knowledge-evidence",
+      "width": 1440,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "destination": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 619.5,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-contracts",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 619.5,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-selected-contract",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts?contract=profile%3Auser_preference",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 619.5,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-lifecycle",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "notEvaluated": "Selected local Memory release declares no lifecycle operations; real component link behavior is covered by unit fixtures."
+    },
+    {
+      "name": "memory-operation-anchor",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "notEvaluated": "Selected local Memory release declares no lifecycle operations; real component link behavior is covered by unit fixtures."
+    },
+    {
+      "name": "skill-instructions",
+      "width": 1440,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "destination": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 619.5,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "loop-phase-contracts",
+      "width": 1440,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "destination": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "documentRequests": 0,
+      "position": {
+        "top": 196,
+        "offset": 196,
+        "scrollY": 637,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "loop-phase-anchor",
+      "width": 1440,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "destination": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases#loop-contract-phase-assess",
+      "documentRequests": 0,
+      "position": {
+        "top": 195.75,
+        "offset": 196,
+        "scrollY": 803,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "template-entrypoints",
+      "width": 1440,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "destination": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview#template-entrypoints",
+      "documentRequests": 0,
+      "position": {
+        "top": 196.25,
+        "offset": 196,
+        "scrollY": 1066,
+        "scrollWidth": 1440,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "agent-bindings",
+      "width": 390,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1412.5,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "agent-evidence",
+      "width": 390,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "destination": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1412.5,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "knowledge-evidence",
+      "width": 390,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "destination": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1264,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-contracts",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1224,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-selected-contract",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "destination": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts?contract=profile%3Auser_preference",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1224,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "memory-lifecycle",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "notEvaluated": "Selected local Memory release declares no lifecycle operations; real component link behavior is covered by unit fixtures."
+    },
+    {
+      "name": "memory-operation-anchor",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "notEvaluated": "Selected local Memory release declares no lifecycle operations; real component link behavior is covered by unit fixtures."
+    },
+    {
+      "name": "skill-instructions",
+      "width": 390,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "destination": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1206,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "loop-phase-contracts",
+      "width": 390,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "destination": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "documentRequests": 0,
+      "position": {
+        "top": 245,
+        "offset": 245,
+        "scrollY": 1100,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "loop-phase-anchor",
+      "width": 390,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "destination": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases#loop-contract-phase-assess",
+      "documentRequests": 0,
+      "position": {
+        "top": 244.5,
+        "offset": 245,
+        "scrollY": 1305,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    },
+    {
+      "name": "template-entrypoints",
+      "width": 390,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "destination": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview#template-entrypoints",
+      "documentRequests": 0,
+      "position": {
+        "top": 244.75,
+        "offset": 245,
+        "scrollY": 2165,
+        "scrollWidth": 390,
+        "disclosuresOpen": true
+      }
+    }
+  ],
+  "blocked": [
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST",
+    "POST"
+  ],
+  "scope": "Local anonymous selected-release pages; no native-device or production mutation claim."
+}

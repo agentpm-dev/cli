@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/tools/VersionToggle.test.tsx (17 tests) 83ms
+
+ Test Files  1 passed (1)
+      Tests  17 passed (17)
+   Start at  11:20:47
+   Duration  610ms (transform 33ms, setup 32ms, collect 78ms, tests 83ms, environment 179ms, prepare 35ms)
+

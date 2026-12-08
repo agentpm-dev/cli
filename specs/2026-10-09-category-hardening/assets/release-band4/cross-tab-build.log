@@ -1,0 +1,49 @@
+
+> agentpm-web@0.1.0 build /private/tmp/agentpm-m14c-web
+> pnpm standards:check && next build
+
+
+> agentpm-web@0.1.0 standards:check /private/tmp/agentpm-m14c-web
+> node scripts/check-apds-reference.mjs
+
+APDS 1.0.0 reference matches published README, semantics and schema checksums.
+   ▲ Next.js 15.5.28
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully in 12.9s
+   Linting and checking validity of types ...
+
+ ⚠ The Next.js plugin was not detected in your ESLint configuration. See https://nextjs.org/docs/app/api-reference/config/eslint#migrating-existing-config
+
+./src/app/blog/[slug]/page.tsx
+184:10  Warning: 'fmtLongDate' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/SkillCard.tsx
+14:3  Warning: 'compact' is assigned a value but never used. Allowed unused args must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/Stars.tsx
+3:10  Warning: 'Stars' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+./src/utils/keys.ts
+32:10  Warning: 'parsePemPublicKey' is defined but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+35:9  Warning: 'der' is assigned a value but never used. Allowed unused vars must match /^_/u.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+Failed to compile.
+
+./src/app/agents/[agentId]/[version]/layout.tsx:162:31
+Type error: Type '`/agents/${string}/${string}/security`' is not assignable to type 'RouteImpl<unknown> | UrlObject'.
+
+[0m [90m 160 |[39m                             [33m<[39m[33mNavigationLink[39m
+ [90m 161 |[39m                               className[33m=[39m[32m"rounded-full border border-sky-700/50 bg-sky-500/15 px-3 py-1 text-xs font-medium text-sky-300"[39m
+[31m[1m>[22m[39m[90m 162 |[39m                               href[33m=[39m{[32m`/agents/${agentId}/${selectedVersion}/security`[39m}
+ [90m     |[39m                               [31m[1m^[22m[39m
+ [90m 163 |[39m                             [33m>[39m
+ [90m 164 |[39m                               [33mSigned[39m
+ [90m 165 |[39m                             [33m<[39m[33m/[39m[33mNavigationLink[39m[33m>[39m[0m
+Next.js build worker exited with code: 1 and signal: null
+ ELIFECYCLE  Command failed with exit code 1.

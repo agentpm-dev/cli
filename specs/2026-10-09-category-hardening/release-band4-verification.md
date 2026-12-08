@@ -4,9 +4,11 @@ Pre-deployment work, 2026-12-08. Covers M11A–M14C, including M12C and M14C.
 The API and web application checkouts were clean at preflight start. The owner
 confirmed all CI passed after the final Claude re-review and VoiceOver/visual
 acceptance. The audit then found one additional Agent enlarged-text overflow and
-adds the localized web wrap fix documented below; fresh web CI is required for it.
+added the localized web wrap fix documented below. The user subsequently confirmed
+fresh CI passed and both Registry and web were deployed to production.
 This records that report; no hosted-run SHA was independently fetched.
-Production deployment and the post-deployment checks below are still open.
+Real-device testing is in progress. Post-deployment acceptance is tracked below;
+no native-device result follows merely from deployment.
 
 ## Candidate and evidence boundary
 
@@ -62,8 +64,8 @@ comprises 166 scan/state cases and 333 keyboard/history journeys (including
 30 Back cycles per engine). Four focused after cases supersede the original Agent
 text-resize failure. Reports and final build/source hashes are identified in the
 summary. No broad UI redesign or new
-feature is included. This one-line web change needs fresh hosted web CI before
-shipping; the Registry candidate remains unchanged.
+feature is included. The user subsequently confirmed fresh hosted web CI passed and both candidates
+were deployed; the Registry candidate remained unchanged.
 
 ## Featured Agent configuration
 
@@ -150,3 +152,120 @@ or new monitoring system is introduced.
 
 All production requests in this preparation were bounded anonymous reads. No
 package publication, account mutation, deployment or production load test occurred.
+
+## Deployment report
+
+The user confirmed fresh CI passed, Registry and web were deployed, and real-device
+testing has started. The clean local checkouts are API
+`bc2f4c197eaefee0d64f5b12db26c31e8ddbac2b` and web
+`aa4785e431aa83c7308188a9f8f36b21e22a75f2`; the latter contains the exact reviewed
+wrap-fix source hash. These are inspected local revisions, not independently
+fetched Render deployment IDs. The operator performed deployment.
+
+The bounded anonymous production smoke has separate evidence under
+`assets/release-band4/production`; real auth/native gestures, GitHub/Camo preview
+and first-week logs remain separate owner checks. The first production probe read
+the clipboard immediately after clicking and received an empty value before async
+confirmation. Its report is retained under `production-initial-probe`. The final
+probe waits for hydration and the actual Copied status before reading the clipboard;
+no product change was made for this probe correction.
+
+## Anonymous production verification
+
+[Production report](assets/release-band4/production/report.json) passes: API health,
+the exact featured selection and public Card; 13 page/viewport observations over
+landing, Explore, the featured namespace, Agent Overview/Health & Security, one
+Tool, category, pricing and docs; three actual PNG reads for exact/latest full
+Cards and the exact thumbnail. Every checked page has one global banner/footer
+and fits its viewport. The exact hero destination and actual clipboard content
+agree on `@zack/devwork-copilot@0.1.10`. Selected-version CreativeWork metadata also
+agrees. Full images are 1200×630 and the thumbnail is 1200×1200.
+
+Keyboard activation of Health & Security lands at 195.75px against a 196px sticky
+offset on desktop and 245px against 245px on mobile. The report retains those
+measurements. These are scripted browser observations; native swipe first frames
+and real-device acceptance remain the owner's current work. Desktop landing and
+mobile Security-route header screenshots were visually inspected; they do not
+constitute a new all-page owner visual sign-off. Account/provider actions were
+not attempted. All browser methods other than GET/HEAD were blocked.
+
+The active production feature gate is now verified. Remaining Release Band 4
+items are the owner real-device and live-auth checks, the combined deployed
+accessibility/native smoke, GitHub/Camo preview and first-week image-path logs.
+No native-device, private-account, external proxy-cache or log-observation pass is
+inferred from these anonymous checks. No product changes were needed during this
+post-deployment verification.
+
+## Owner device feedback: cross-tab content links
+
+The owner tested a Pixel and iPad and reported generally good behavior. One issue
+also reproduces on desktop: selecting a tab aligns content correctly, while links
+inside a tab to another tab return to page top. Exact device/browser versions and
+cycle counts were not supplied; no formal native gesture threshold is inferred.
+
+The isolated unchanged production build reproduces six cases at 1440/390px:
+Agent Overview → Bindings, Knowledge Overview → Security and Memory Overview →
+Record Contracts. Each plain anchor issues a main-document request and arrives at
+scrollY zero, bypassing the shared tab intent. The existing navigation classifier
+already handles these URLs correctly; the defect is the links bypassing it.
+Evidence is under `cross-tab-before` and `cross-tab-unit-before.log`.
+
+The correction uses the existing unstyled NavigationLink for owned same-package
+cross-tab content links and header links, retaining their URL, query, fragment,
+classes and text. It includes Agent bindings/evidence, shared Component evidence,
+Skill instructions, Memory contracts/lifecycle/operation targets, Loop phase
+contracts, Template next steps, Python-resolution overview targets and header
+signature/standard-fallback links. External sources and unrelated links retain
+their existing behavior. No new global click handler or scroll controller is added.
+The fourteen actual-link tests failed before correction; navigation-classifier
+coverage alone had missed these plain anchors. Source history/restoration logic
+is unchanged. Fresh CI/deployment and owner cross-device retesting are required
+for this follow-up; previous approvals remain scoped to the deployed revision.
+
+Owner also confirmed the Auth form looks good after deployment and instructed its
+acceptance item be marked off. That is recorded as owner-reported live form
+acceptance; exact provider/subflow/device details were not enumerated. Card embeds
+in Markdown, HTML and BBCode, using both latest and specific versions, are also
+owner visually accepted (six combinations). Native navigation follow-up and
+external cache/log observations remain separately scoped.
+
+The owner separately clarified version-selection intent: primary and compact sticky
+version dropdowns should retain the tab/query but start at page top. The shared
+VersionToggle now passes explicit top intent in both route branches; ordinary tab
+link inference stays unchanged so latest-to-resolved tab links continue to align.
+Native history restoration is unchanged. The actual eight-kind/two-selector unit
+cases exercise a rendered tab-content target and reproduce 16 failures before the
+intent correction. The local Tool with two published versions reproduces the old
+653px/1137px positions at desktop/mobile for both actual selectors; its final
+browser supplement checks page-top arrival. D22, the runbook and T-WEB-13 record
+the owner's revised selector policy rather than silently retaining the old rule.
+
+Converted plain anchors explicitly disable prefetch, preserving their original
+on-demand network behavior. NavigationLink retains Next's generic typed-route
+contract; its runtime scroll/history logic is unchanged. Early browser probes
+are retained: some used incorrect primary/compact selector IDs, some attempted
+optional lifecycle links on a local Memory package declaring no operations, and
+concurrent browser traffic did not complete the route matrix. These are not
+passing evidence. The final paced matrix records absent lifecycle UI cases as
+not evaluated; actual Memory operation-link unit fixtures cover their navigation
+wiring. No package publication or database mutation was used to manufacture richer
+local fixture data.
+
+### Navigation follow-up verification
+
+[Follow-up summary](assets/release-band4/navigation-followup-summary.json) records
+1,101 passing tests in 138 files, 66 focused navigation/component tests, passing
+typecheck/lint/build and five docs-content tests plus MDX compilation. Chrome,
+WebKit and Firefox each pass 18 actual cross-tab/anchor cases and four actual
+primary/compact version-selector cases at desktop/mobile widths. Each engine
+explicitly records four unavailable Memory lifecycle cases rather than claiming
+that absent UI was exercised; the real Memory operation components have unit
+coverage. Converted links cause no main-document reload; destinations align
+within 2px of their sticky offset. Both version selectors reach scrollY0.
+
+The generic URL inference is deliberately retained for links that pin a latest
+route to its resolved release; only explicit version-picker actions override it
+with top intent. This preserves existing tab behavior and history ownership.
+Fresh review, hosted CI, web redeployment and the owner's repeat device checks
+remain open. The existing production deploy, auth and Card acceptance records
+are preserved for their original scope. No new production deployment was performed.

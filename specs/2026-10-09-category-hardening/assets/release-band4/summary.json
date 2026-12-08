@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "captured_utc": "2026-12-08T17:52:38.770887+00:00",
-  "status": "local_preflight_pass_one_web_wrap_fix_requires_fresh_hosted_ci",
+  "status": "deployed_baseline_accepted_navigation_followup_local_verified_needs_release",
   "source_pins": ["preflight-source-pins.json", "wrap-fix-source-pins.json"],
   "checks": {
     "rendered": {
@@ -104,8 +104,8 @@
     "api_tests": "21 passed, 54 subtests passed; api-curation-card-tests.log"
   },
   "existing_acceptance": "Owner VoiceOver/visual and Claude re-review retained for M14C source; no new reviewer approval claimed for the one-line wrap fix.",
-  "ci": "User confirmed all CI passed for the preflight base. New web wrap fix needs fresh hosted CI; API unchanged.",
-  "featured": "Tracked JSON, exact anonymous Card and existing live featured endpoint agree on @zack/devwork-copilot@0.1.10; no selection change or new deployment claim.",
+  "ci": "User confirmed fresh CI passed after the release-preflight wrap correction.",
+  "featured": "Active tracked selection verified after deployment: exact feature/Card identity, hero destination and actual copied command agree.",
   "capacity": "Reviewed unchanged measured M14B envelope; retain 30/second and 1800/minute; no production load test.",
   "application_changes": [
     "CompositionView inherited Tool link adds min-w-0 whitespace-normal; original failure and after reports retained."
@@ -121,12 +121,45 @@
   "deployment_performed": false,
   "production_writes": false,
   "remaining": [
-    "Fresh hosted web CI for one-line wrap correction",
-    "API then web deployment and deployed revisions",
-    "Owner featured approval and deployed hero/link/command agreement",
+    "Review, fresh CI/deployment and owner retest for cross-tab links and page-top version selection",
     "M12C Pixel/iOS native journeys and recorded gaps",
-    "M14B live auth smoke and deployed accessibility checks",
+    "Remaining deployed accessibility/native-device checks",
     "GitHub/Camo preview for latest/exact and inaccessible negatives",
     "First-week image-path log observation"
-  ]
+  ],
+  "deployments": {
+    "registry": "deployed; user-confirmed",
+    "web": "deployed; user-confirmed",
+    "local_api_head": "bc2f4c197eaefee0d64f5b12db26c31e8ddbac2b",
+    "local_web_head": "aa4785e431aa83c7308188a9f8f36b21e22a75f2",
+    "exact_hosted_run_or_deployment_ids": "not fetched",
+    "operator": "Zack"
+  },
+  "real_device_testing": "Owner tested Pixel and iPad: generally positive. In-content cross-tab links reload at top, also on desktop; fix and retest pending. Browser/version and cycle counts not supplied.",
+  "production_smoke": {
+    "status": "pass",
+    "report": "production/report.json",
+    "page_width_observations": 13,
+    "image_variants": 3,
+    "api_reads": 3,
+    "feature": "@zack/devwork-copilot@0.1.10; actual copied install command and detail link agree",
+    "keyboard_tab_clearance": "Within 1px of sticky offset at 1440/390px",
+    "browser": "158.0.8127.108",
+    "scope": "anonymous Chrome; all non-GET/HEAD browser requests blocked",
+    "screenshots_inspected": ["landing-1440.png", "security-390.png"]
+  },
+  "owner_card_embed_acceptance": {
+    "status": "passed",
+    "formats": ["Markdown", "HTML", "BBCode"],
+    "selectors": ["latest", "specific version"],
+    "combinations": 6,
+    "basis": "User tested and confirmed they look good.",
+    "renderer_and_proxy_cache_details": "not supplied"
+  },
+  "owner_auth_form_acceptance": {
+    "status": "passed",
+    "basis": "Owner instructed it be marked off and confirmed Auth form looks good after deployment.",
+    "exact_provider_or_subflow_details": "not enumerated; no independent credential/provider execution claimed"
+  },
+  "navigation_followup": "navigation-followup-summary.json"
 }

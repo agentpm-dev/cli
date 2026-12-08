@@ -1,0 +1,8 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+browser.newContext: Target page, context or browser has been closed
+    at async file:///Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/release-band4/check-cross-tab-links.mjs:108:21
+
+Node.js v20.20.2

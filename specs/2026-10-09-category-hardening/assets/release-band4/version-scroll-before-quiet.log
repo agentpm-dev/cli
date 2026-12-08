@@ -1,0 +1,17 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(report.rows.every((r) => !r.error))
+
+    at file:///Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/release-band4/check-version-scroll.mjs:46:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
+
+Node.js v20.20.2
