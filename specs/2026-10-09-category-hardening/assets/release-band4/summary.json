@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-12-08T17:52:38.770887+00:00",
+  "status": "local_preflight_pass_one_web_wrap_fix_requires_fresh_hosted_ci",
+  "source_pins": ["preflight-source-pins.json", "wrap-fix-source-pins.json"],
+  "checks": {
+    "rendered": {
+      "cases": 98,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "rendered/report.json"
+    },
+    "expanded": {
+      "cases": 14,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "expanded/report.json"
+    },
+    "fixtures": {
+      "cases": 20,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixtures/report.json"
+    },
+    "text-resize": {
+      "cases": 7,
+      "scan_findings": 0,
+      "overflow": [
+        {
+          "name": "agent-overview",
+          "width": 390,
+          "scrollWidth": 428
+        }
+      ],
+      "report": "text-resize/report.json",
+      "disposition": "Original Agent overflow retained; superseded for that exact case by wrap-fix-resize-after. All other cases passed."
+    },
+    "text-resize-account-legal": {
+      "cases": 3,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-resize-account-legal/report.json"
+    },
+    "fixture-resize": {
+      "cases": 4,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixture-resize/report.json"
+    },
+    "text-spacing": {
+      "cases": 5,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-spacing/report.json"
+    },
+    "keyboard-chrome": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "158.0.8127.108"
+    },
+    "keyboard-webkit": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "26.0"
+    },
+    "keyboard-firefox": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "142.0.1"
+    },
+    "states": {
+      "cases": 15,
+      "minimum_boundary_contrast": 4.004731335158163
+    },
+    "wrap-fix-resize-after": {
+      "cases": 1,
+      "findings": 0,
+      "report": "wrap-fix-resize-after/report.json"
+    },
+    "wrap-fix-expanded-after": {
+      "cases": 3,
+      "findings": 0,
+      "report": "wrap-fix-expanded-after/report.json"
+    }
+  },
+  "effective_findings": 0,
+  "broad_scan_state_cases": 166,
+  "keyboard_history_journeys": 333,
+  "focused_after_cases": 4,
+  "verification": {
+    "web_tests": "1071 passed / 137 files; web-tests-after-wrap-fix.log",
+    "web_build": "passed; build-after-wrap-fix.log",
+    "web_typecheck": "passed; typecheck-after-wrap-fix.log",
+    "web_lint": "passed; five existing warnings; web-lint-after-wrap-fix.log",
+    "api_tests": "21 passed, 54 subtests passed; api-curation-card-tests.log"
+  },
+  "existing_acceptance": "Owner VoiceOver/visual and Claude re-review retained for M14C source; no new reviewer approval claimed for the one-line wrap fix.",
+  "ci": "User confirmed all CI passed for the preflight base. New web wrap fix needs fresh hosted CI; API unchanged.",
+  "featured": "Tracked JSON, exact anonymous Card and existing live featured endpoint agree on @zack/devwork-copilot@0.1.10; no selection change or new deployment claim.",
+  "capacity": "Reviewed unchanged measured M14B envelope; retain 30/second and 1800/minute; no production load test.",
+  "application_changes": [
+    "CompositionView inherited Tool link adds min-w-0 whitespace-normal; original failure and after reports retained."
+  ],
+  "limits": [
+    "Real iOS/Pixel gestures remain the explicit release task",
+    "Synthetic account/Clerk states do not establish live authentication",
+    "Computed text enlargement is not native browser zoom",
+    "GitHub/Camo preview/cache remains post-deployment",
+    "First-week deployed logs remain unobserved"
+  ],
+  "runtime_scope": "Verified production build on isolated3316 with local API5000; intercepted account fixtures and blocked application mutations.",
+  "deployment_performed": false,
+  "production_writes": false,
+  "remaining": [
+    "Fresh hosted web CI for one-line wrap correction",
+    "API then web deployment and deployed revisions",
+    "Owner featured approval and deployed hero/link/command agreement",
+    "M12C Pixel/iOS native journeys and recorded gaps",
+    "M14B live auth smoke and deployed accessibility checks",
+    "GitHub/Camo preview for latest/exact and inaccessible negatives",
+    "First-week image-path log observation"
+  ]
+}

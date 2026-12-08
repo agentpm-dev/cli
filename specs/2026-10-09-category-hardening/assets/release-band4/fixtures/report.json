@@ -1,0 +1,677 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "fixture-account",
+      "path": "/__m14c-fixture?state=account",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1576,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 44,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Enable",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "fixture-manage",
+      "path": "/__m14c-fixture?state=account",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1576,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 20,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-create-namespace",
+      "path": "/__m14c-fixture?state=account",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1576,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "textNodes": 8,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Create namespace",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "fixture-create-token",
+      "path": "/__m14c-fixture?state=account",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1576,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "textNodes": 7,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-account-error",
+      "path": "/__m14c-fixture?state=account",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1612,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 45,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Enable",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "fixture-signin-error",
+      "path": "/__m14c-fixture?state=signin",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 40,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-signup-verify",
+      "path": "/__m14c-fixture?state=signup",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 39,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Verify & continue",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-loading",
+      "path": "/__m14c-fixture?state=loading",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 30,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-error",
+      "path": "/__m14c-fixture?state=error",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 33,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-empty",
+      "path": "/__m14c-fixture?state=empty",
+      "width": 1440,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-account",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2052,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 36,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-manage",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2052,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 20,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-create-namespace",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2052,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 8,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Create namespace",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    },
+    {
+      "name": "fixture-create-token",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2052,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "textNodes": 7,
+      "visuallyRenderedAriaHiddenTextNodes": 1,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-account-error",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2088,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 33,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-signin-error",
+      "path": "/__m14c-fixture?state=signin",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1026,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-signup-verify",
+      "path": "/__m14c-fixture?state=signup",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 38,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Verify & continue",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-loading",
+      "path": "/__m14c-fixture?state=loading",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 29,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-error",
+      "path": "/__m14c-fixture?state=error",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    },
+    {
+      "name": "fixture-empty",
+      "path": "/__m14c-fixture?state=empty",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 31,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        },
+        {
+          "text": "·",
+          "ratio": 1.948,
+          "reason": "Purely decorative breadcrumb/footer/pricing separator; WCAG 1.4.3 incidental-text exception."
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

@@ -1,0 +1,102 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 390,
+      "status": 200,
+      "textResize": "Computed text and line heights doubled; simulated text enlargement, not a browser zoom claim.",
+      "arrival": {
+        "url": "/privacy",
+        "title": "Privacy policy · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 39575,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "textNodes": 9,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 390,
+      "status": 200,
+      "textResize": "Computed text and line heights doubled; simulated text enlargement, not a browser zoom claim.",
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2194,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 10,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "signup",
+      "path": "/signIn?mode=signup",
+      "width": 390,
+      "status": 200,
+      "textResize": "Computed text and line heights doubled; simulated text enlargement, not a browser zoom claim.",
+      "arrival": {
+        "url": "/signIn",
+        "title": "Create your account · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2672,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 9,
+      "visuallyRenderedAriaHiddenTextNodes": 0,
+      "contrast": [],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

@@ -1,0 +1,82 @@
+{
+  "status": "one_additional_text_resize_overflow_found",
+  "checks": {
+    "rendered": {
+      "cases": 98,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "rendered/report.json"
+    },
+    "expanded": {
+      "cases": 14,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "expanded/report.json"
+    },
+    "fixtures": {
+      "cases": 20,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixtures/report.json"
+    },
+    "text-resize": {
+      "cases": 7,
+      "scan_findings": 0,
+      "overflow": [
+        {
+          "name": "agent-overview",
+          "width": 390,
+          "scrollWidth": 428
+        }
+      ],
+      "report": "text-resize/report.json"
+    },
+    "text-resize-account-legal": {
+      "cases": 3,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-resize-account-legal/report.json"
+    },
+    "fixture-resize": {
+      "cases": 4,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "fixture-resize/report.json"
+    },
+    "text-spacing": {
+      "cases": 5,
+      "scan_findings": 0,
+      "overflow": [],
+      "report": "text-spacing/report.json"
+    },
+    "keyboard-chrome": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "158.0.8127.108"
+    },
+    "keyboard-webkit": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "26.0"
+    },
+    "keyboard-firefox": {
+      "cases": 111,
+      "route_width_journeys": 60,
+      "additional_journeys": 21,
+      "identical_Back_cycles": 30,
+      "findings": 0,
+      "browser": "142.0.1"
+    },
+    "states": {
+      "cases": 15,
+      "minimum_boundary_contrast": 4.004731335158163
+    }
+  },
+  "note": "All original reports retained. The localized web fix and after report are separate."
+}

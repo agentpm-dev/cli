@@ -1,0 +1,10 @@
+{
+  "web_base": "fb0585816eff88d02488abcdc166ca6a420922d7",
+  "uncommitted_file": "src/components/packages/CompositionView.tsx",
+  "sha256": "837f50411ee9cba64ee3b9e10d77e09932d0f8daa3562dd1c2d221b01cc5d6e6",
+  "diff": "diff --git a/src/components/packages/CompositionView.tsx b/src/components/packages/CompositionView.tsx\nindex 1820b2e..083b2fb 100644\n--- a/src/components/packages/CompositionView.tsx\n+++ b/src/components/packages/CompositionView.tsx\n@@ -328,7 +328,7 @@ export function CompositionView({\n                                   href={node.href}\n                                   prefetch={false}\n                                   aria-label={`${node.name}@${node.version}`}\n-                                  className=\"break-words font-mono text-xs text-slate-200 hover:underline\"\n+                                  className=\"min-w-0 whitespace-normal break-words font-mono text-xs text-slate-200 hover:underline\"\n                                 >\n                                   {node.name}\n                                 </AppLink>\n",
+  "api_revision": "bc2f4c197eaefee0d64f5b12db26c31e8ddbac2b",
+  "api_worktree": "",
+  "fresh_hosted_web_ci": "pending",
+  "build_copy_source_match": true
+}
