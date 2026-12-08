@@ -1,0 +1,195 @@
+{
+  "planning_only": true,
+  "reports": [
+    {
+      "directory": "agent-app-research-node",
+      "temporary_change": "standard declaration and pinned schema hint; no source files changed",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "directory": "app-cli-automation-worker",
+      "temporary_change": "standard declaration and pinned schema hint; no source files changed",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "directory": "app-harness-minimal-agent",
+      "temporary_change": "standard declaration and pinned schema hint; no source files changed",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "directory": "app-harness-provider-lab",
+      "temporary_change": "standard declaration and pinned schema hint; no source files changed",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "directory": "app-mcp-tool-server",
+      "temporary_change": "standard declaration and pinned schema hint; no source files changed",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    }
+  ]
+}

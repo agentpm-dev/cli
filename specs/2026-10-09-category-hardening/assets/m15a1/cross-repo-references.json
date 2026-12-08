@@ -1,0 +1,81 @@
+{
+  "purpose": "classify active consumer instructions separately from historical compatibility fixtures and future docs corpus rebuilds",
+  "files": [
+    {
+      "repository": "agentpm-api",
+      "path": "blog/agents-should-be-packages-too.mdx",
+      "references": [
+        "@zack/ops-console",
+        "@zack/research-console",
+        "@zack/summarize-text"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "blog/workflow-templates-are-the-missing-onboarding-layer-for-agent-systems.mdx",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/support-assistant-workspace"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/advanced/environment-variables.mdx",
+      "references": [
+        "@zack/summarize-text"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/advanced/harness-config.mdx",
+      "references": [
+        "@zack/harness-provider-lab"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/advanced/harness-providers.mdx",
+      "references": [
+        "@zack/harness-provider-lab"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/cli/harness.mdx",
+      "references": [
+        "@zack/harness-minimal-agent"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/examples/example-project.mdx",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/harness-minimal-agent",
+        "@zack/harness-provider-lab"
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.1/getting-started/quickstart.mdx",
+      "references": [
+        "@zack/summarize-text"
+      ]
+    },
+    {
+      "repository": "agentpm-sdk-node",
+      "path": "test/load-skill.spec.ts",
+      "references": [
+        "@zack/ops-console"
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/src/manifest.rs",
+      "references": [
+        "@zack/ops-console"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "planning_only": true,
+  "no_repository_manifests_modified": true,
+  "reports": [
+    {
+      "source_directory": "agent-packages/devwork-python",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "tools-python/summarize-text",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TOOL-002"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "skill-packages/issue-triage-playbook",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "knowledge-packages/devwork-maintainer-guide",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-KNOW-001",
+              "APDS-KNOW-003"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "memory-packages/devwork-maintainer-state",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-MEM-001",
+              "APDS-MEM-003",
+              "APDS-MEM-004",
+              "APDS-MEM-005",
+              "APDS-MEM-007",
+              "APDS-MEM-008",
+              "APDS-MEM-010"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "profile-packages/devwork-maintainer-style",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-PROFILE-001"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "loop-packages/devwork-triage-loop",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-LOOP-001",
+              "APDS-LOOP-002",
+              "APDS-LOOP-005",
+              "APDS-LOOP-006"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "template-packages/support-assistant-workspace",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TEMPLATE-001"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "source_directory": "template-packages/harness-minimal-agent",
+      "scope": "standalone",
+      "temporary_change": "standard declaration only; source files untouched",
+      "exit_code": 0,
+      "report": [
+        {
+          "file": "agent.json",
+          "ok": true,
+          "issues": [],
+          "apds": {
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "level": "standalone",
+            "status": "conformant",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TEMPLATE-001"
+            ],
+            "unevaluated": [],
+            "supported_standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "runner_evaluated": false,
+            "notes": []
+          }
+        }
+      ],
+      "stderr": ""
+    }
+  ]
+}

@@ -1777,7 +1777,7 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 - [x] Snapshot `--help` top-level and relevant subcommands under noninteractive output.
 - [x] Test code examples rather than copying mockup-generated pseudo-CLI syntax.
 
-**Builder evidence (2026-12-08):** [M15A verification](m15a-verification.md) maps S2-AC-18, T-ONB-01 and T-CLI-01–06; latest owner-approved help refinements pass 1,366 workspace tests, six existing ignored, plus Clippy, formatting, nine real PTY checks and docs checks. Coverage includes preserved kind-specific defaults and hidden compatibility flags still returning their original preflight rejection. D14's starter choice remains M15B. The owner forwarded Claude's no-findings review of the earlier implementation, and the accidental review-time reset was recovered. The owner confirmed re-review of the final refinements passed on 2026-12-08. Hosted CI remains pending.
+**Builder evidence (2026-12-08):** [M15A verification](m15a-verification.md) maps S2-AC-18, T-ONB-01 and T-CLI-01–06; latest owner-approved help refinements pass 1,366 workspace tests, six existing ignored, plus Clippy, formatting, nine real PTY checks and docs checks. Coverage includes preserved kind-specific defaults and hidden compatibility flags still returning their original preflight rejection. D14's starter choice remains M15B. The owner forwarded Claude's no-findings review of the earlier implementation, and the accidental review-time reset was recovered. The owner confirmed re-review and all hosted CI passed on 2026-12-08. **M15A is complete.** CI acceptance is owner-reported; no run/SHA was independently fetched.
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -1792,7 +1792,7 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 ## Milestone 15A.1: Republish Example Packages and Templates Under APDS
 > **Scope note:** Bring the `agentpm-examples` corpus into the new contract where it actually matters, so scaffolding and first-run demos produce conformant workspaces. Owns new published versions of affected Templates and of the packages used in first-run/featured surfaces. Outside this milestone: mass-republishing the whole corpus, mutating existing published versions, or authoring new example functionality.
 > **Implementation notes:**
-> - **Why this exists:** `agentpm-examples` currently holds ~150 published manifests (59 tool, 23 agent, 16 loop, 13 skill, 11 template, 10 memory, 10 knowledge, 7 profile), none declaring `standard`. Templates are the blocking case: a Template ships scaffolded manifests *inside* `files_root` (for example `template-packages/support-assistant-workspace/template/agents/answer-drafter.agent.json`), and those files have no `standard`. Once M3B lint is strict, `agentpm new <template>` produces a workspace that immediately fails `agentpm lint` — breaking Journey C end to end. Published versions are immutable, so the fix is **new Template versions**, not edits in place.
+> - **Inventory refresh (2026-12-08):** the checkout has 74 tracked manifests and 52 package roots across all eight kinds; four roots already declare `standard`. This supersedes the original ~150/none-declared estimate. Owner-approved scope includes affected downstream consumers; see the explicit 17-release plan below. **Why this exists:** Templates are the blocking case: a Template ships scaffolded manifests *inside* `files_root` (for example `template-packages/support-assistant-workspace/template/agents/answer-drafter.agent.json`), and those files have no `standard`. With M3B strict validation, `agentpm new <template>` rejects those undeclared generated manifests during scaffolding itself, before returning a usable workspace — breaking Journey C end to end. Published versions are immutable, so the fix is **new Template versions**, not edits in place.
 > - Scope the republish deliberately rather than sweeping the corpus:
 >   - **Required:** every Template whose `files_root` contains manifests — scaffolded files must declare `standard` and the generated workspace must lint clean.
 >   - **Required:** the Agent Package selected as the M15B starter, so the Try journey demonstrates a declared-and-verified standard rather than legacy inference.
@@ -1805,19 +1805,244 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 
 **Implementation checklist**
 
-- [ ] Inventory `agentpm-examples`: every manifest by kind, published version, and whether it is reachable through a Template `files_root`, the first-run journey, or a featured/detail surface.
-- [ ] Identify every Template whose `files_root` ships `agent.json`/`*.agent.json` files and list the scaffolded manifests needing `standard`.
+- [x] Inventory `agentpm-examples`: every manifest by kind, published version, and whether it is reachable through a Template `files_root`, the first-run journey, or a featured/detail surface. **Planning inventory complete:** 74 tracked manifests, 52 package roots, 49 matched public identities and four existing declarations; see the dated inventory.
+- [x] Identify every Template whose `files_root` ships `agent.json`/`*.agent.json` files and list the scaffolded manifests needing `standard`. **All eleven inspected:** only `support-assistant-workspace` embeds two such files (`answer-drafter` and `escalation-reviewer`).
+- [x] Trace downstream consumers of selected republishes to a fixed point and list affected checked-in workspaces/code/locks/docs, per owner request on 2026-12-08. No package implementation/publication has started.
+
+**Package-by-package execution plan — not started**
+
+Planning completed 2026-12-08: [inventory, selection rationale and complete source/Template tables](m15a1-package-inventory.md); [machine-readable 17-package plan](assets/m15a1/package-plan.json). The owner requested transitive consumer updates, so the initial nine-package set expands to **17 new package versions and ten checked-in consumer workspaces**. Proposed patch versions below must be rechecked for availability before edits/publication. No example manifest, README, lockfile, runtime code or Registry artifact has been changed in this planning pass.
+
+- [ ] Recheck the version map and old-version artifact/digest baseline before implementation; retain exact unselected dependency pins and immutable historical releases. If a target version is already taken, revise this plan before publishing.
+
+- [ ] **@zack/summarize-text — 0.1.11 → 0.1.12** (`agentpm-examples/tools-python/summarize-text/`)
+  - [ ] Preserve the existing `standard` declaration and pinned schema hint; bump `agent.json` to `0.1.12` and synchronize this release's own metadata/usage references.
+  - [ ] Synchronize `pyproject.toml` with the new package version; prepare/review `agent.lock` through the real authoring command, never by editing hashes. Retain the existing Tool implementation, environment requirements and input/output contract.
+  - [ ] Build the currently supported Python target archives through the existing release workflow; run `tests/test_tool.py`, release-selector checks and clean installed Tool verification. Record any real provider calls/cost separately from Registry authentication.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.12`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/issue-triage-playbook — 0.1.1 → 0.1.2** (`agentpm-examples/skill-packages/issue-triage-playbook/`)
+  - [ ] Preserve the existing `standard` declaration and pinned schema hint; bump `agent.json` to `0.1.2` and synchronize this release's own metadata/usage references.
+  - [ ] Keep the unchanged `@zack/github-issues@0.1.2` dependency. Check `SKILL.md`, `references/` and `scripts/run.sh` against that exact Tool contract; correct stale version instructions without changing the procedure.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.2`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/devwork-maintainer-guide — 0.1.0 → 0.1.1** (`agentpm-examples/knowledge-packages/devwork-maintainer-guide/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Verify the existing source/chunk/vector/index counts, associations and hashes. Preserve corpus contents and example 4-D vectors; refresh build/provenance metadata only if actual build inputs require it. Do not re-embed or rebuild the separate `agentpm-docs` corpus here.
+  - [ ] Keep the README clear that the example vectors/index declaration do not establish a configured retrieval service; verify with Knowledge inspection and packaged-content checks.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/devwork-maintainer-state — 0.1.0 → 0.1.1** (`agentpm-examples/memory-packages/devwork-maintainer-state/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Run the existing Memory build and inspect paths; refresh `memory/build.json`, `memory/contracts/index.json` and generated contract files from the unchanged authored schemas as needed for the new package version. Do not invent build timestamps/hashes or introduce live Memory records.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/devwork-maintainer-style — 0.1.0 → 0.1.1** (`agentpm-examples/profile-packages/devwork-maintainer-style/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Preserve the authored Profile identity, guidance, constraints and compatibility hints; update only packaging/terminology/usage documentation needed for the new declared release. Do not imply enforcement by a model or Runner.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/devwork-triage-loop — 0.1.0 → 0.1.1** (`agentpm-examples/loop-packages/devwork-triage-loop/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Preserve the authored phases, outcomes, transitions, policies and terminal behavior. Validate the same graph and its use by the republished Agent; do not add checkpoints or redesign the workflow.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/research-brief-playbook — 0.1.0 → 0.1.1** (`agentpm-examples/skill-packages/research-brief-playbook/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`.
+  - [ ] Update the summarizer pin in the Skill manifest and any corresponding `SKILL.md`, `references/` or scripts. Retain the other Tool pins and research procedure; verify inherited Tool resolution against the new exact summarizer.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/devwork-copilot — 0.1.10 → 0.1.11** (`agentpm-examples/agent-packages/devwork-python/`)
+  - [ ] Preserve the existing `standard` declaration and pinned schema hint; bump `agent.json` to `0.1.11` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.10` → `@zack/summarize-text@0.1.12`; `@zack/issue-triage-playbook@0.1.1` → `@zack/issue-triage-playbook@0.1.2`; `@zack/devwork-maintainer-guide@0.1.0` → `@zack/devwork-maintainer-guide@0.1.1`; `@zack/devwork-maintainer-state@0.1.0` → `@zack/devwork-maintainer-state@0.1.1`; `@zack/devwork-maintainer-style@0.1.0` → `@zack/devwork-maintainer-style@0.1.1`; `@zack/devwork-triage-loop@0.1.0` → `@zack/devwork-triage-loop@0.1.1`.
+  - [ ] Update all six selected Component references together. Preserve existing binding identities and supplied consumer-context requirements; verify direct and Skill-inherited Tool resolution without widening access.
+  - [ ] Update the supplied-text example to the new Agent/Tool versions, state provider/cost prerequisites and expected report/trace evidence, and retain the distinction from live GitHub actions. It is a proposed configurable M15B starter, not a hardcoded permanent default or an already measured first-run success.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.11`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/ops-console — 0.1.5 → 0.1.6** (`agentpm-examples/agent-packages/ops-python/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.6` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/issue-triage-playbook@0.1.0` → `@zack/issue-triage-playbook@0.1.2`.
+  - [ ] Update the selected Skill dependency and verify inherited Tools, existing phase bindings and Memory references against the new resolved graph. Preserve the other pinned packages and the operations workflow.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.6`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/research-console — 0.1.2 → 0.1.3** (`agentpm-examples/agent-packages/research-node/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.3` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/research-brief-playbook@0.1.0` → `@zack/research-brief-playbook@0.1.1`.
+  - [ ] Update the selected research Skill and its inherited Tool graph. Preserve the valid no-Loop Agent and explicitly retain the honest not-runnable-by-Harness explanation; do not add a Loop merely to make this a starter.
+  - [ ] Run strict standalone and packaged validation plus the applicable build/tests/inspection; validate the exact resolved graph for composed packages. Record the final artifact and readiness limits without treating conformance as execution readiness.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.3`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/cli-automation-worker — 0.1.0 → 0.1.1** (`agentpm-examples/template-packages/cli-automation-worker/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`.
+  - [ ] Update the Template dependency plus version-bearing commands in `template/scripts/run-daily-brief.sh`, README files and scaffold tests. Preserve CLI Tool execution and generated-project behavior.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/harness-minimal-agent — 0.1.1 → 0.1.2** (`agentpm-examples/template-packages/harness-minimal-agent/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.2` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/devwork-copilot@0.1.6` → `@zack/devwork-copilot@0.1.11`.
+  - [ ] Replace the old `devwork-copilot@0.1.6` pin in the Template and generated README with the planned new exact Agent. Reconcile the displayed Component graph with that version, including the summarizer; remove the stale claim that this Agent excludes it.
+  - [ ] Keep both Harness configs, consumer context and scope guidance truthful for the new graph. Verify preflight, TUI/headless instructions, missing-provider guidance and the supplied-text path; this Template ships no nested Agent manifest, so do not add an unnecessary one.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.2`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/harness-provider-lab — 0.1.1 → 0.1.2** (`agentpm-examples/template-packages/harness-provider-lab/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.2` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/devwork-maintainer-guide@0.1.0` → `@zack/devwork-maintainer-guide@0.1.1`.
+  - [ ] Update version-bearing payload references in `template/README.md`, Harness/provider configs, `template/runtime/` and `template/scripts/configure-agent-bindings.mjs` where they consume the selected Knowledge package. Preserve provider/SDK contracts, example vectors and existing dynamic binding behavior.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.2`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/mcp-tool-server — 0.1.0 → 0.1.1** (`agentpm-examples/template-packages/mcp-tool-server/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.1` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`.
+  - [ ] Update the Template and version-bearing payload/README/test references to the new summarizer. Preserve MCP server behavior and environment guidance; scaffolding must not start the server or run authored commands automatically.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.1`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/research-assistant-node — 0.1.1 → 0.1.2** (`agentpm-examples/template-packages/research-assistant-node/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.2` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`.
+  - [ ] Update the Template and any generated app/README/test references to the new summarizer. Keep the current Node orchestration, SDK interfaces and unselected Tool pins; do not blindly replace the separately customized research app with Template output.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.2`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/support-assistant-workspace — 0.1.8 → 0.1.9** (`agentpm-examples/template-packages/support-assistant-workspace/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.9` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`; `@zack/ops-console@0.1.1` → `@zack/ops-console@0.1.6`.
+  - [ ] Add `standard` and pinned `$schema` hints to `template/agents/answer-drafter.agent.json` and `template/agents/escalation-reviewer.agent.json`. They remain local generated Agent definitions at their own existing versions, not two additional Registry releases or Card identities.
+  - [ ] Update the Template dependency pins and `template/app/main.py::SUMMARY_SPEC`, README examples and scaffold tests. Keep the existing support Loop/Knowledge/Memory/Profile and local-role behavior; no recursive multi-agent execution feature is introduced.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.9`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+- [ ] **@zack/triage-worker-python — 0.1.3 → 0.1.4** (`agentpm-examples/template-packages/triage-worker-python/`)
+  - [ ] Add `"standard": {"id": "agentpm", "version": "1.0.0"}` and the pinned APDS schema hint; bump `agent.json` to `0.1.4` and synchronize this release's own metadata/usage references.
+  - [ ] Update the selected dependency pins: `@zack/summarize-text@0.1.8` → `@zack/summarize-text@0.1.12`; `@zack/ops-console@0.1.1` → `@zack/ops-console@0.1.6`.
+  - [ ] Update the Template Agent/Tool pins and every corresponding generated code, README and scaffold-test reference. Preserve the generated Python workflow and supported SDK flow.
+  - [ ] Generate a fresh workspace from the local candidate and then its published exact version; run strict lint on the root and every nested Agent, the existing scaffold tests and a real install/frozen replay. Verify exact pinned dependencies and honest no-Loop/provider states; do not execute entrypoints merely by scaffolding.
+  - [ ] Update its scoped README usage/manifest examples and paste the latest-by-default Markdown Card snippet copied from its own public detail page; keep the generated kind/alt text and avoid verification/runnability claims.
+  - [ ] Record old-version digests, publish **only `0.1.4`** using the established namespace/release flow, and verify independent Registry APDS results and recorded artifact/signature/scan states. Never replace an existing version's bytes.
+  - [ ] Clean-install and frozen-replay the new version; compare old-version digests/installability afterward. Check this README Card on real GitHub/Camo, its detail destination and narrow layout; record proxy-cache behavior rather than assuming immediate refresh.
+
+**Affected consumer workspaces — updates only, not ten additional publications**
+
+Use the new exact versions above wherever a scoped package is consumed. Add/preserve `standard` and a pinned `$schema` in each existing local manifest, including local Agent mirrors; preserve consumer ownership and valid no-Loop states. Replace only affected references, not every historical version string in the repository. Lockfiles must come from real post-publication resolution/install, never fabricated digests.
+
+- [ ] **`agentpm-examples/agent-app-devwork-python/`**
+  - [ ] Update `app/tooling.py`, `app/sdk_smoke.py`, `tests/test_manifest.py` and README Agent pins (`0.1.8` to the new Devwork release). Preserve the explicit test that this app has no local `agent.json`; do not introduce one.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/agent-app-node/`**
+  - [ ] Update the selected Tool request/call references in `agent.json`, `src/main.ts` and README. Keep this app labeled legacy, not the recommended Node first-run path.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/agent-app-python/`**
+  - [ ] Update the selected Tool request/call references in `agent.json`, `app/main.py` and README. Keep this app labeled legacy, not the recommended Python first-run path.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/agent-app-ops-python/`**
+  - [ ] Update the selected Tool, package-root/workspace references and any expected versions in `agent.json`, `agentpm.workspace.json`, `app/tooling.py`, README and `tests/test_scaffold.py`. Preserve its existing LangChain orchestration.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/agent-app-research-node/`**
+  - [ ] Update the selected Skill request and its inherited Tool expectations in `agent.json`, README and `src/sdk-smoke.ts`. Preserve its direct OpenAI orchestration and any intentional customization beyond Template output.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/agent-app-support-assistant-workspace/`**
+  - [ ] Synchronize selected Agent/Tool pins in `agent.json`, `agentpm.workspace.json`, `app/main.py`, README and scaffold tests; add the declaration/hint to the two local `agents/*.agent.json` mirrors as well.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/app-cli-automation-worker/`**
+  - [ ] Update selected Tool pins in `agent.json`, `scripts/run-daily-brief.sh`, README and scaffold tests; retain its matching Template behavior.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/app-harness-minimal-agent/`**
+  - [ ] Refresh the installed Devwork root and generated `agentpm.workspace.json`/README graph for the new Agent, without inventing or hand-editing locked package digests.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/app-harness-provider-lab/`**
+  - [ ] Update the selected Knowledge pin in `agent.json`, configs, `runtime/model-provider.mjs`, `runtime/reference-knowledge-runtime.mjs`, `scripts/configure-agent-bindings.mjs` and README; preserve its provider contracts.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+- [ ] **`agentpm-examples/app-mcp-tool-server/`**
+  - [ ] Update selected Tool pins in `agent.json`, README and scaffold tests; preserve MCP behavior and explicit startup.
+  - [ ] Reinstall the selected published versions and regenerate/review `agent.lock` and applicable workspace metadata from real results; keep runtime/cache/state directories out of the source change.
+  - [ ] Run strict lint where a local manifest exists, the existing documented app/scaffold tests and its SDK/CLI smoke. Keep existing orchestration and environment requirements; record any credential-dependent run separately.
+
+**Other affected references and publication sequencing**
+
+- [ ] Update only affected release/version examples in `agentpm-examples/publishing/README.md`, root README references that actually pin a selected version, and release-tag test fixtures if needed. Reuse existing publication tooling; do not create a new release platform.
+- [ ] Update exact-version usage references for the selected packages in these feature-local API docs, preserving their existing flows: `docs/v0.1/advanced/environment-variables.mdx`, `advanced/harness-config.mdx`, `advanced/harness-providers.mdx`, `cli/harness.mdx`, `examples/example-project.mdx`, and `getting-started/quickstart.mdx`. Run docs metadata/link checks and MDX compilation. Broad terminology/Quickstart rewrites remain M17.
+- [ ] After the new Devwork Agent is public and verified, update `agentpm-api/config/featured-agent.json` landing-hero version from `0.1.10` to `0.1.11`, retaining its owner-selected UUID. Schedule activation through the existing Release Band 5 config/deploy checks and verify both hero and explainer reads; do not rewrite JSX or change the independent future starter selection implicitly.
+- [ ] Leave immutable published READMEs, historical blog examples, compatibility fixtures, APDS bundles and the packaged `agentpm-docs` Knowledge corpus unchanged. Its source refresh/re-embedding/republication remains M17B; documentation references are not executable package consumers.
+- [ ] Publish in dependency order: independent selected Components (including summarizer) → dependent research Skill → Agents → consuming Templates. Refresh checked-in consumers only after referenced new versions exist. Recheck all selected references across manifests, code, tests, workspace metadata, locks and README commands against the reference inventory.
+- [ ] Repeat old/new CLI Template compatibility, independent Registry validation, prior-artifact immutability and real GitHub/Camo/privacy checks across the complete selected set. Record separate follow-up scope before adding a newly discovered package; do not silently sweep the remaining corpus.
+
+**Shared milestone acceptance checks (remain open until implementation)**
+
 - [ ] Add `standard` to those scaffolded template files and bump the Template package version.
 - [ ] Verify `agentpm new <template>` output passes strict `agentpm lint` for every republished Template, from a clean directory.
 - [ ] Verify the scaffolded workspace still installs and resolves, including exact pinned Component versions.
-- [ ] Republish the M15B starter Agent Package with a declared standard and pin the exact version used by docs, screenshots and the homepage card.
+- [ ] Republish the proposed initial M15B starter (`devwork-copilot` in this plan) with a declared standard and record the exact release for docs/screenshots/curation. M15B selects the initial default through independently changeable configuration; future starter swaps must not mutate published examples or implicitly change the homepage selection.
 - [ ] Republish at least one package per kind so non-legacy Health/standard states are renderable; record which identity/version was chosen per kind.
 - [ ] Confirm prior published versions of every touched package remain byte-identical and installable, with digests recorded before and after.
 - [ ] Confirm republished versions pass independent Registry validation (M4A) rather than only local lint.
 - [ ] Record explicitly which examples were deliberately **not** republished and why, so the remaining legacy corpus is an intentional fixture set rather than an oversight.
-- [ ] Update any example README/usage text that shows a manifest without `standard`, limited to AgentPM-owned example content.
+- [ ] Update README/usage text that shows a manifest without `standard` within the explicitly scoped package/consumer set, limited to AgentPM-owned content; leave unrelated examples and the broad M17 rewrite alone.
 - [ ] **Add the shareable Agent Package Card to the README of each package republished here — only if D16 decided *implement*.** Owner request, 2026-11-29. The placement is here rather than M11B for one reason: a README is published package content, so adding a card needs a new version either way. Doing it alongside this milestone's republish costs **one** version bump per package; doing it in M11B would bump for the card and again here for `standard`, doubling churn and adding noise to the byte-identical audit above. If D16 **deferred**, add no cards and note it in the "deliberately not republished" log, so a later reader sees a sequencing decision rather than an oversight.
-- [ ] **Scope cards to the packages this milestone already republishes.** `agentpm-examples` holds **126** README files; this milestone deliberately touches only the Templates whose `files_root` ships manifests, the M15B starter, and one package per kind. Cards follow that boundary — a card on a package not republished here would need its own version bump, which is the churn this placement exists to avoid.
+- [ ] **Scope cards to the packages this milestone already republishes.** This milestone touches the explicit 17-release plan, including affected downstream consumers requested by the owner on 2026-12-08. The older 126-README estimate is not a request to update every README. Cards follow that boundary — a card on a package not republished here would need its own version bump, which is the churn this placement exists to avoid.
 - [ ] **Paste the snippet the detail page produces; do not hand-assemble URLs.** Use the Markdown form of the shared card (`[![alt](card)](detail)`) copied from the package's own detail page, so the examples exercise the real distribution path a third-party publisher would use. The card is **latest-by-default** (see M11B), so it does not need re-pasting on future republishes and must not be pinned to this milestone's version. Keep the alt text as generated: it names the package and that it is an Agent Package Card, and asserts nothing about verification, conformance, safety or runnability.
 - [ ] **Verify rendering on GitHub itself, not in a local preview.** Confirm the image resolves through GitHub's camo proxy on a real rendered README, the link reaches the correct detail route, no private-namespace package is reachable through any card URL, and the dimensions do not break README layout at common widths. These READMEs are also the first real-world exercise of the Card, so treat a failure here as a Card defect to report back, not just an example to fix.
 
@@ -1842,6 +2067,10 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 
 - [ ] Inventory example repo and Registry candidates against first-run requirements.
 - [ ] Choose or create a useful Agent Package with small understandable composition.
+- [ ] Implement owner-controlled, exact-version **first-run Agent selection**, following the existing featured-Agent configuration pattern; keep its selection independent of `landing_hero`. No hardcoded package ID/name/version in UI or CLI logic, ranking fallback or new CMS is required.
+- [ ] Start evaluation with the republished `devwork-copilot` supplied-text flow from the M15A.1 plan. Confirm its model/Tool credentials, consumer context/scopes, actual Tool call, bounded requests/cost/latency and expected handoff/completion; the candidate remains replaceable, not permanently selected by this inventory.
+- [ ] Route applicable first-run entry points and generated snippets through the selected exact release; test changing the configured package **and** version without application-code edits, plus empty/missing/private/yanked/unsupported/no-Loop cases. Use a generic unavailable state for inaccessible selections, or manual guidance; never silently choose another package or ranking fallback. Expose honest requirements without claiming local Runner readiness.
+- [ ] Document the owner config/deploy/swap procedure and preserve published example/README bytes and explicit historical tutorial pins when selection changes. Never silently change the homepage's independently curated Agent.
 - [ ] Ensure Loop is compatible with currently shipped Harness if demonstrating run.
 - [ ] Avoid mandatory external SaaS credentials besides clearly explained model provider where feasible.
 - [ ] Document required model selection and estimated short-run cost/latency.
@@ -1850,7 +2079,7 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 - [ ] Run through supported Harness TUI or headless path and capture evidence.
 - [ ] Test missing provider/credential case and actionable remediation.
 - [ ] Pin working package version in tutorial/demo codeboxes.
-- [ ] Keep featured selection data-driven and swap example via curation, not JSX rewrite.
+- [ ] Keep first-run selection data-driven and independent of featured selection; swap either example through its own curation data, not JSX rewrites.
 - [ ] Record why the example is useful and what it demonstrates about Components.
 - [ ] Claude independently follows try flow without unstated setup assumptions.
 

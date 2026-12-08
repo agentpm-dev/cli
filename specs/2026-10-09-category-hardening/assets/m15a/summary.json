@@ -1,7 +1,7 @@
 {
   "milestone": "Stage 2 M15A",
   "date": "2026-12-08",
-  "status": "builder_verified_final_rereview_passed_ci_pending",
+  "status": "complete",
   "acceptance": [
     "S2-AC-18"
   ],
@@ -59,7 +59,7 @@
     "Registry placeholders are parser-tested, not live publication claims.",
     "No paid model calls or production writes.",
     "Six existing opt-in tests ignored.",
-    "Owner confirmed final Claude re-review passed on 2026-12-08. Hosted CI/native platform execution remains pending."
+    "Final re-review and hosted CI are owner-confirmed passed; publication/deployment is separate."
   ],
   "branding_followup": {
     "heading": "AgentPM\u2122 \u2014 Agent Package Manager",
@@ -171,5 +171,10 @@
       "date": "2026-12-08",
       "source": "owner confirmation"
     }
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-08",
+    "source": "owner confirmation; no independent run/SHA fetch"
   }
 }

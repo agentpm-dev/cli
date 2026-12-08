@@ -1,8 +1,9 @@
 # M15A verification, 2026-12-08
 
 The owner confirmed Claude's re-review of the final help refinements passed on
-2026-12-08. Implementation, local verification and independent review are complete;
-hosted CI remains pending. This record covers Stage 2 M15A only.
+2026-12-08. The owner also confirmed all hosted CI passed on 2026-12-08.
+**M15A is complete.** CI acceptance is owner-reported; no run/SHA was independently
+fetched. This record covers Stage 2 M15A only.
 
 ## Owner-approved help clarity refinements
 
@@ -155,8 +156,8 @@ production requests, publication, credentials or paid model calls were needed.
 
 ## Remaining gates and risks
 
-- The owner confirmed Claude's final re-review passed on 2026-12-08. Hosted CI,
-  including native platform jobs, remains pending; this is not a release claim.
+- The owner confirmed final re-review and all hosted CI passed on 2026-12-08.
+  This closes M15A; publication/deployment is not claimed by this record.
 - Actual starter selection, end-to-end provider setup and consumer comprehension
   belong to later milestones. No additional M15A implementation acceptance item
   is known to remain unmet locally.

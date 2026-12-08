@@ -2316,14 +2316,20 @@ alternatives while focusing on AgentPM as the product.
   that can be installed and run through Harness with clearly documented provider/model configuration. Not
   the future flagship AgentPM Developer Agent; realistic examples and expected results, minimize API calls.
   If all candidate examples require credentials/network, explain requirements honestly.
+- **Owner clarification (2026-12-08):** the first-run Agent is an owner-controlled exact-version
+  configuration choice, following the featured-Agent pattern while remaining independent of the
+  homepage selection. M15B must support replacing that choice without hardcoding its identity in UI/CLI
+  logic; requirements, private/missing/withdrawn states and historical tutorial pins remain explicit.
 - For onboarding, an APDS-valid but nonrunnable blank Agent from `init` needs accurate next steps to add a
   Loop and execution setup rather than falsely promising immediate Harness compatibility.
 
 ### 15.1 Example and Template corpus republication
 
-**REQUIRED:** `agentpm-examples` holds roughly 150 published manifests across all eight kinds (59 tool, 23
-agent, 16 loop, 13 skill, 11 template, 10 memory, 10 knowledge, 7 profile), none of which declare
-`standard`. Templates are the blocking case: a Template ships scaffolded manifests **inside** its
+**Inventory refresh (2026-12-08):** `agentpm-examples` has 74 tracked manifest files, 52 package roots
+across all eight kinds, and four existing `standard` declarations. This supersedes the original
+~150/none-declared estimate. The owner-approved [M15A.1 plan](m15a1-package-inventory.md) includes
+17 package releases and ten checked-in consumer workspaces after tracing affected downstream consumers.
+Templates are the blocking case: a Template ships scaffolded manifests **inside** its
 `files_root`, and `agentpm new` validates generated manifests through a blocking check
 (`commands/new.rs::validate_generated_manifests_blocking`). So once strict lint lands, `agentpm new
 <template>` **fails during scaffolding itself** — not at a later `agentpm lint` — and Journey C breaks end to
@@ -2337,6 +2343,7 @@ Scope the republication deliberately rather than sweeping the corpus:
 | Templates whose `files_root` ships manifests | **Required** new version with `standard` in scaffolded files | `agentpm new` → `lint` must pass; otherwise Journey C and S2-AC-19 fail |
 | The M15B starter Agent Package | **Required** new version | The Try journey should show a declared, verified standard, not legacy inference |
 | One package per kind | **Recommended** new version | Health/standard/detail surfaces need non-legacy states to render, or all eight kinds display "inferred" |
+| Affected downstream consumers (owner request, 2026-12-08) | New versions for consuming packages/Templates; refresh checked-in app/code/lock references to the selected releases | Avoid publishing new versions while active examples continue consuming superseded versions; preserve unrelated pins and historical fixtures |
 | Everything else | **Leave published as-is** | Still installable; the most realistic corpus for legacy-inference fixtures and the M1A inventory |
 
 Prior published versions MUST remain byte-identical and installable, and republication MUST NOT mark legacy

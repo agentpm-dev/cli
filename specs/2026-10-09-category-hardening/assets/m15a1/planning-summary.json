@@ -1,0 +1,48 @@
+{
+  "status": "inventory_complete_implementation_not_started",
+  "date": "2026-12-08",
+  "examples_head": "0c41db984e9abeeec7170d45db82e4d4cec5e77a",
+  "manifest_files": 74,
+  "package_roots": 52,
+  "matched_public_source_roots": 49,
+  "already_declared_source_roots": 4,
+  "templates_inspected": 11,
+  "templates_with_embedded_manifests": 1,
+  "embedded_template_manifests": 2,
+  "planned_package_releases": 17,
+  "package_counts_by_kind": {
+    "tool": 1,
+    "skill": 2,
+    "knowledge": 1,
+    "memory": 1,
+    "profile": 1,
+    "loop": 1,
+    "agent": 3,
+    "template": 7
+  },
+  "affected_consumer_workspaces": 10,
+  "remaining_unchanged_source_roots": 35,
+  "planning_probes": {
+    "published_package_standalone_and_packaged_passes": 34,
+    "consumer_declaration_only_passes": 4,
+    "consumer_missing_schema_hint_failures": 5,
+    "consumer_hint_followup_passes": 5,
+    "repository_sources_mutated": false
+  },
+  "bounded_public_catalog_gets": 2,
+  "production_writes": 0,
+  "provider_calls": 0,
+  "validation": {
+    "plan_coverage_and_dependency_closure": "pass",
+    "source_sha256_unchanged": "pass",
+    "examples_worktree_clean": "pass",
+    "planning_only_checkboxes": "pass",
+    "inventory_links_resolve": "pass"
+  },
+  "remaining": [
+    "Implement the unchecked package and consumer tasks only after the owner moves into M15A.1.",
+    "Recheck version availability and actual historical artifact/digest baselines before edits/publication.",
+    "Resolved new-version graphs, actual install/frozen/native/runtime checks, independent Registry validation and GitHub/Camo rendering are future implementation gates.",
+    "Implement separate configurable first-run selection and prove candidate cost/prerequisites in M15B."
+  ]
+}

@@ -291,5 +291,5 @@ against the unchanged snapshots.
 The later owner-approved help refinements clarify scope selection, execution modes
 and packaging workflows without changing accepted flags or defaults. Nine help
 screens and the hidden compatibility-option rejection paths are now covered;
-the owner confirmed re-review passed on 2026-12-08, and hosted CI remains pending.
+the owner confirmed re-review and all hosted CI passed on 2026-12-08. M15A is complete.
 Starter selection and real first-run journeys remain later milestones.
