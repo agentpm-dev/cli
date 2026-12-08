@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "captured_utc": "2026-12-08T18:34:29.053560+00:00",
-  "status": "local_verified_review_ci_deploy_owner_retest_pending",
+  "status": "review_ci_redeployment_and_owner_acceptance_passed",
   "source_pins": "navigation-followup-source-pins.json",
   "changes": [
     "Owned plain cross-tab anchors now use existing NavigationLink, without prefetch or visual changes",
@@ -16,7 +16,8 @@
     "lint": "passed; five existing warnings; navigation-final-lint.log",
     "production_build": "passed in source-matching isolated copy; navigation-final-build.log",
     "api_docs": "5 passed; navigation-docs-tests.log; updated MDX compiled",
-    "formatter": "Changed web files and MDX formatted; new Markdown/browser helpers formatted"
+    "formatter": "Changed web files and MDX formatted; new Markdown/browser helpers formatted",
+    "typecheck_note": "Hosted CI exposed the missing generated-route case. Type-only correction now passes clean pre-build, generated-type and post-build checks; fresh hosted CI pending."
   },
   "browsers": {
     "chromium": {
@@ -66,8 +67,24 @@
     "WebKit is not a physical iPad/Safari swipe result",
     "Local Memory operation UI absent; declared browser gaps are not passing cases",
     "Initial probes with wrong selector IDs/missing fixture surfaces and concurrent traffic are retained and superseded",
-    "Owner positive Pixel/iPad observations have no exact versions/cycle counts supplied",
-    "No new hosted CI, independent review, deployment or owner retest claimed"
+    "Owner native repetition confirmed; exact browser versions, per-cycle ledger and recordings not supplied."
   ],
-  "production_changed": false
+  "production_changed": true,
+  "superseding_clean_type_verification": "link-types-summary.json",
+  "hosted_ci_complete": true,
+  "independent_review": {
+    "status": "passed",
+    "basis": "user report"
+  },
+  "deployment": {
+    "status": "redeployed",
+    "operator": "user; no hosted deployment ID independently fetched"
+  },
+  "owner_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
+  "production_changed_basis": "Owner-confirmed redeployment; not a new Codex deployment."
 }

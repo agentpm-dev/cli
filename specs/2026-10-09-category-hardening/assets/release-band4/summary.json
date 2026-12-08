@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "captured_utc": "2026-12-08T17:52:38.770887+00:00",
-  "status": "deployed_baseline_accepted_navigation_followup_local_verified_needs_release",
+  "status": "release_accepted_owner_monitoring_followup_ongoing",
   "source_pins": ["preflight-source-pins.json", "wrap-fix-source-pins.json"],
   "checks": {
     "rendered": {
@@ -104,38 +104,38 @@
     "api_tests": "21 passed, 54 subtests passed; api-curation-card-tests.log"
   },
   "existing_acceptance": "Owner VoiceOver/visual and Claude re-review retained for M14C source; no new reviewer approval claimed for the one-line wrap fix.",
-  "ci": "User confirmed fresh CI passed after the release-preflight wrap correction.",
+  "ci": "User confirmed latest navigation/type correction review and CI passed.",
   "featured": "Active tracked selection verified after deployment: exact feature/Card identity, hero destination and actual copied command agree.",
   "capacity": "Reviewed unchanged measured M14B envelope; retain 30/second and 1800/minute; no production load test.",
   "application_changes": [
     "CompositionView inherited Tool link adds min-w-0 whitespace-normal; original failure and after reports retained."
   ],
   "limits": [
-    "Real iOS/Pixel gestures remain the explicit release task",
     "Synthetic account/Clerk states do not establish live authentication",
     "Computed text enlargement is not native browser zoom",
     "GitHub/Camo preview/cache remains post-deployment",
-    "First-week deployed logs remain unobserved"
+    "First-week deployed logs remain unobserved",
+    "Owner confirmed repeated Pixel/iPad gestures; exact browser versions and recordings not supplied."
   ],
   "runtime_scope": "Verified production build on isolated3316 with local API5000; intercepted account fixtures and blocked application mutations.",
   "deployment_performed": false,
   "production_writes": false,
-  "remaining": [
-    "Review, fresh CI/deployment and owner retest for cross-tab links and page-top version selection",
-    "M12C Pixel/iOS native journeys and recorded gaps",
-    "Remaining deployed accessibility/native-device checks",
-    "GitHub/Camo preview for latest/exact and inaccessible negatives",
-    "First-week image-path log observation"
-  ],
+  "remaining": [],
   "deployments": {
     "registry": "deployed; user-confirmed",
     "web": "deployed; user-confirmed",
     "local_api_head": "bc2f4c197eaefee0d64f5b12db26c31e8ddbac2b",
     "local_web_head": "aa4785e431aa83c7308188a9f8f36b21e22a75f2",
     "exact_hosted_run_or_deployment_ids": "not fetched",
-    "operator": "Zack"
+    "operator": "Zack",
+    "navigation_followup": "Redeployed after passed review/CI; user-confirmed"
   },
-  "real_device_testing": "Owner tested Pixel and iPad: generally positive. In-content cross-tab links reload at top, also on desktop; fix and retest pending. Browser/version and cycle counts not supplied.",
+  "real_device_testing": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
   "production_smoke": {
     "status": "pass",
     "report": "production/report.json",
@@ -161,5 +161,24 @@
     "basis": "Owner instructed it be marked off and confirmed Auth form looks good after deployment.",
     "exact_provider_or_subflow_details": "not enumerated; no independent credential/provider execution claimed"
   },
-  "navigation_followup": "navigation-followup-summary.json"
+  "navigation_followup": "navigation-followup-summary.json",
+  "navigation_link_clean_ci_fix": "link-types-summary.json",
+  "navigation_release_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  },
+  "owner_github_camo_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed the GitHub/Camo check is good; M15A.1 will verify again when scoped example README Cards are published.",
+    "exact_preview_cache_and_negative_probe_details": "not supplied; no independent result invented"
+  },
+  "post_release_monitoring": {
+    "status": "ongoing_owner_followup",
+    "owner": "Zack",
+    "basis": "User said he will keep an eye on it.",
+    "observation": "First-week image-path logs/metrics; no completed observation window or capacity inference claimed.",
+    "blocks_next_milestone": false
+  }
 }

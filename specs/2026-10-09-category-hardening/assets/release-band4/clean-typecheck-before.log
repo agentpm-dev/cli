@@ -1,0 +1,53 @@
+
+> agentpm-web@0.1.0 typecheck /private/tmp/agentpm-navigation-clean-types-gyqvtt77
+> tsc --noEmit
+
+src/app/agents/[agentId]/[version]/layout.tsx(160,30): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/app/agents/[agentId]/[version]/layout.tsx(168,28): error TS2322: Type '{ children: (string | Element)[]; prefetch: boolean; href: "/standards/agentpm/1.0.0" | `/agents/${string}/${string}/overview#source`; className: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/app/agents/[agentId]/[version]/overview/page.tsx(171,14): error TS2322: Type '{ children: string; prefetch: boolean; href: Route<RouteInferType>; className: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/app/agents/[agentId]/[version]/overview/page.tsx(188,12): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/app/loops/[loopId]/[version]/overview/page.tsx(42,14): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/app/skills/[skillId]/[version]/overview/page.tsx(116,26): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/ComponentGetStarted.tsx(178,16): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/ComponentGetStarted.tsx(279,16): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/HealthKindDetails.tsx(86,18): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/LoopWorkflowSummary.tsx(46,12): error TS2322: Type '{ children: string; prefetch: boolean; href: `/loops/${string}/v${string}/phases#loop-contract-phase-${string}`; className: string; "aria-label": string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/MemoryOperations.tsx(35,16): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/MemoryOperations.tsx(188,12): error TS2322: Type '{ children: (string | Element)[]; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/MemorySpaces.tsx(90,22): error TS2322: Type '{ children: (string | Element)[]; prefetch: boolean; key: string; href: Route<RouteInferType>; className: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/MemorySpaces.tsx(176,10): error TS2322: Type '{ children: (string | Element)[]; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/PackageEvidence.tsx(54,10): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: Route<RouteInferType>; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/SpecializedDetailFrame.tsx(159,30): error TS2322: Type '{ children: string; prefetch: boolean; className: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/packages/SpecializedDetailFrame.tsx(168,28): error TS2322: Type '{ children: (string | Element)[]; prefetch: boolean; className: string; href: "/standards/agentpm/1.0.0" | `/tools/${string}/${string}/overview#source` | `/skills/${string}/${string}/overview#source` | `/templates/${string}/${string}/overview#source` | `/knowledge/${string}/${string}/overview#source` | `/memory/${st...' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/Link.tsx(101,6): error TS2322: Type '{ children: ReactNode; "aria-label": string | undefined; "aria-current": boolean | "false" | "true" | "date" | "time" | "page" | "step" | "location" | undefined; href: Url; ... 5 more ...; locale: string | ... 1 more ... | undefined; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/NavigationLink.test.tsx(45,11): error TS2322: Type '{ children: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/NavigationLink.test.tsx(57,6): error TS2322: Type '{ children: string; href: string; scroll: boolean; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/NavigationLink.test.tsx(69,11): error TS2322: Type '{ children: string; href: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/NavigationLink.test.tsx(77,6): error TS2322: Type '{ children: string; href: string; onNavigate: (event: any) => any; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/ui/NavigationLink.test.tsx(77,50): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/components/ui/NavigationLink.tsx(13,25): error TS2344: Type 'typeof NextLink<RouteType>' does not satisfy the constraint 'JSXElementConstructor<any> | keyof IntrinsicElements'.
+src/components/ui/NavigationLink.tsx(13,41): error TS2635: Type 'ForwardRefExoticComponent<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, keyof LinkProps<any>> & LinkProps<any> & { children?: ReactNode; } & RefAttributes<...>>' has no signatures for which the type argument list is applicable.
+src/components/ui/NavigationLink.tsx(17,15): error TS2558: Expected 0 type arguments, but got 1.
+ ELIFECYCLE  Command failed with exit code 2.

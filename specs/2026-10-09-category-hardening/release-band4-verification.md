@@ -269,3 +269,65 @@ with top intent. This preserves existing tab behavior and history ownership.
 Fresh review, hosted CI, web redeployment and the owner's repeat device checks
 remain open. The existing production deploy, auth and Card acceptance records
 are preserved for their original scope. No new production deployment was performed.
+
+### CI clean-checkout type correction
+
+The owner supplied a hosted pre-build typecheck failure. The navigation wrapper
+instantiated `typeof NextLink<RouteType>` and `<NextLink<RouteType>>`, which only
+work after Next's generated typed-route declaration changes the exported Link
+signature. CI intentionally runs typecheck before build, using Next's normal
+non-generic forward-ref component. Earlier local checks had generated declarations
+and did not cover that clean state.
+
+A separate tracked-file copy without `.next` or tsbuildinfo reproduced the exact
+error (`clean-typecheck-before.log`). The wrapper now derives ordinary NextLink
+props, replaces only href with `Route<T> | UrlObject`, and renders NextLink without
+runtime type arguments. No CI ordering or compiler checks are weakened. The
+emitted JavaScript before/after is byte-identical.
+
+Clean pre-build typecheck and typecheck with existing generated route declarations
+pass; 66 focused regressions, lint/formatting and a fresh production build using
+CI's dummy environment pass. The separate post-build typecheck runs without the
+incremental cache. Reports under `assets/release-band4/link-types*` and the
+clean/generated/post-build typecheck logs supersede the earlier local typecheck
+claim for this newly reported CI condition. Fresh hosted CI still needs rerunning;
+no new deployment or browser retest is claimed for this type-only correction.
+
+## Navigation release acceptance
+
+The owner confirmed review and CI passed, redeployment completed, and the reported
+tab-link/version-selector issues now work on Pixel, iPad and desktop. On the
+explicit intermittency follow-up, the owner confirmed at least ten identical
+native swipe-back/forward round trips on each device, with no wrong positions or
+visible jumps. Navigation acceptance is complete as an owner-reported result.
+Exact browser/OS versions, per-cycle ledger and recordings were not supplied; no
+independently captured native trace, precise hosted CI SHA or Render deployment
+ID is inferred.
+
+The clean inspected local web checkout is
+`09e9acf82c8c08faaad3967f791fb8f91088604f`. Its NavigationLink source matches the
+corrected type-only fingerprint. That is source agreement with the accepted fix,
+not an independently fetched deployed-revision identifier. Earlier pending
+review/CI/deployment/retest statements in this chronological record are superseded
+by this acceptance report.
+
+Auth form acceptance and all six Markdown/HTML/BBCode latest/specific-version
+embed combinations are already recorded. Release Band 4's remaining items are
+the separate GitHub/Camo-specific proxy/cache check and first-week image-path
+log observation. General Markdown appearance does not supply a specific Camo
+cache observation, and no production-log observation is claimed here.
+
+## Release acceptance and monitoring handoff
+
+The owner confirmed the GitHub/Camo check is good and will keep an eye on the
+image path. Release Band 4 rollout/acceptance is complete; the first-week
+image-request observation remains an ongoing owner follow-up, not a completed
+seven-day measurement or a blocker to the next milestone. No cache/preview URL,
+negative-probe detail or production-log result is invented from that acceptance.
+
+M15A.1 already requires the real detail-page Markdown snippet in each scoped
+republished package's README, latest by default, followed by actual GitHub/Camo
+rendering, correct detail destination, public-only visibility and README-layout
+verification. Those tasks remain unchecked until performed on the actual
+republished example READMEs. This release's acceptance neither closes nor replaces
+that later corpus-specific verification.

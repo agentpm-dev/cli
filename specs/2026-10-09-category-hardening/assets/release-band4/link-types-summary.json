@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-12-08T18:40:26.615030+00:00",
+  "status": "review_ci_redeployment_and_owner_acceptance_passed",
+  "base_commit": "424b162b0b919293887647aa0c759e48dec16531",
+  "file": "src/components/ui/NavigationLink.tsx",
+  "sha256": "a9c026a1f1ec1f21915b98e8cafe957ed43f0058bacf324ca8f08357aa510ba5",
+  "cause": "Generic instantiation of NextLink depended on build-generated declaration augmentation; clean CI uses the non-generic forward-ref export.",
+  "fix": "Derive normal component props; replace href with Route<T> | UrlObject; render NextLink without type arguments.",
+  "verification": {
+    "clean_prebuild_baseline": "Exact CI errors reproduced without .next or tsbuildinfo; clean-typecheck-before.log",
+    "clean_prebuild_after": "passed; clean-typecheck-after.log",
+    "existing_generated_types": "passed; generated-typecheck-after.log",
+    "clean_build_with_ci_environment": "passed; link-types-clean-build.log",
+    "post_build_without_incremental_cache": "passed; post-build-typecheck-after.log",
+    "focused_tests": "66 passed / 4 files; link-types-regressions.log",
+    "lint": "passed; five existing warnings; link-types-lint.log",
+    "formatter": "passed",
+    "runtime_javascript": "Byte-identical output from TypeScript transpileModule before/after"
+  },
+  "workflow_changes": false,
+  "user_behavior_changes": false,
+  "hosted_ci_complete": true,
+  "deployed_by_codex": false,
+  "independent_review": {
+    "status": "passed",
+    "basis": "user report"
+  },
+  "deployment": {
+    "status": "redeployed",
+    "operator": "user; no hosted deployment ID independently fetched"
+  },
+  "owner_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed review and CI passed, redeployment completed and issues work on Pixel, iPad and desktop.",
+    "native_repetition": "User explicitly confirmed at least 10 identical native swipe-back/forward round trips on each Pixel/iPad, with no wrong positions or visible jumps.",
+    "browser_os_versions_and_recordings": "not supplied; no independently captured native trace claimed"
+  }
+}
