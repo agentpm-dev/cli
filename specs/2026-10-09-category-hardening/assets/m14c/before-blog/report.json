@@ -1,0 +1,498 @@
+{
+  "phase": "baseline",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 1440,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 10641,
+        "h1": 2
+      },
+      "axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".pt-3"
+              ],
+              "html": "<div class=\"border-t border-slate-800 pt-3 text-xs text-slate-500\">Published <!-- -->September 28, 2026</div>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #64748b, background color: #090f21, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-\\[0\\.18em\\]"
+              ],
+              "html": "<div class=\"text-xs uppercase tracking-[0.18em] text-slate-500\">Blog</div>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #64748b, background color: #090f21, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(1) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gen_ai.*</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(2) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>create_agent</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(3) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>invoke_agent</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(4) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>plan</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "span[data-rehype-pretty-code-figure=\"\"]:nth-child(5) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>execute_tool</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>--headless</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>--machine</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(91) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>agentpm harness --json</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(92) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>agentpm.harness.json</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(1) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gpt-4o-mini</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(2) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>claude-haiku-4-5-20251001</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(3) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gpt-5.6</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(4) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>claude-opus-5</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "help": "Aside should not be contained in another landmark",
+          "nodes": [
+            {
+              "target": [
+                "aside:nth-child(1)"
+              ],
+              "html": "<aside class=\"lg:col-span-2 lg:sticky lg:top-20 self-start h-fit\">",
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            },
+            {
+              "target": [
+                "aside:nth-child(3)"
+              ],
+              "html": "<aside class=\"min-w-0 lg:col-span-2 lg:block hidden lg:sticky lg:top-20 self-start h-fit\">",
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 32,
+      "contrast": [
+        {
+          "text": "Published",
+          "tag": "DIV",
+          "classes": "border-t border-slate-800 pt-3 text-xs text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 113,
+              "y": 401,
+              "w": 58.953125,
+              "h": 15
+            }
+          ],
+          "ratio": 4.009,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            32
+          ]
+        },
+        {
+          "text": "September 28, 2026",
+          "tag": "DIV",
+          "classes": "border-t border-slate-800 pt-3 text-xs text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 171.953125,
+              "y": 401,
+              "w": 83.625,
+              "h": 15
+            },
+            {
+              "x": 113,
+              "y": 417,
+              "w": 29.6875,
+              "h": 15
+            }
+          ],
+          "ratio": 4.009,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            32
+          ]
+        },
+        {
+          "text": "Blog",
+          "tag": "DIV",
+          "classes": "text-xs uppercase tracking-[0.18em] text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 333,
+              "y": 156,
+              "w": 41.21875,
+              "h": 15
+            }
+          ],
+          "ratio": 4.005,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            33
+          ]
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "blog-post",
+      "path": "/blog/agent-system-more-than-sum-of-its-parts",
+      "width": 390,
+      "status": 200,
+      "arrival": {
+        "url": "/blog/agent-system-more-than-sum-of-its-parts",
+        "title": "An Agent System Is More Than the Sum of Its Parts · AgentPM™",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 17331,
+        "h1": 2
+      },
+      "axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".pt-3"
+              ],
+              "html": "<div class=\"border-t border-slate-800 pt-3 text-xs text-slate-500\">Published <!-- -->September 28, 2026</div>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #64748b, background color: #090f21, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-\\[0\\.18em\\]"
+              ],
+              "html": "<div class=\"text-xs uppercase tracking-[0.18em] text-slate-500\">Blog</div>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #64748b, background color: #090f21, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(1) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gen_ai.*</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(2) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>create_agent</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(3) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>invoke_agent</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(77) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(4) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>plan</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "span[data-rehype-pretty-code-figure=\"\"]:nth-child(5) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>execute_tool</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>--headless</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>--machine</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(91) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>agentpm harness --json</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(92) > span[data-rehype-pretty-code-figure=\"\"] > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>agentpm.harness.json</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(1) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gpt-4o-mini</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(2) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>claude-haiku-4-5-20251001</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(3) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>gpt-5.6</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "p:nth-child(97) > span[data-rehype-pretty-code-figure=\"\"]:nth-child(4) > code > span[data-line=\"\"] > span"
+              ],
+              "html": "<span>claude-opus-5</span>",
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #0f172a, background color: #030718, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "help": "Aside should not be contained in another landmark",
+          "nodes": [
+            {
+              "target": [
+                "aside:nth-child(1)"
+              ],
+              "html": "<aside class=\"lg:col-span-2 lg:sticky lg:top-20 self-start h-fit\">",
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 16,
+      "contrast": [
+        {
+          "text": "Published",
+          "tag": "DIV",
+          "classes": "border-t border-slate-800 pt-3 text-xs text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 33,
+              "y": 370,
+              "w": 58.953125,
+              "h": 15
+            }
+          ],
+          "ratio": 4.005,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            33
+          ]
+        },
+        {
+          "text": "September 28, 2026",
+          "tag": "DIV",
+          "classes": "border-t border-slate-800 pt-3 text-xs text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 91.953125,
+              "y": 370,
+              "w": 116.6875,
+              "h": 15
+            }
+          ],
+          "ratio": 4.005,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            33
+          ]
+        },
+        {
+          "text": "Blog",
+          "tag": "DIV",
+          "classes": "text-xs uppercase tracking-[0.18em] text-slate-500",
+          "color": "rgb(100, 116, 139)",
+          "gradient": null,
+          "size": 12,
+          "weight": 400,
+          "opacity": 1,
+          "placeholder": false,
+          "disabled": false,
+          "rects": [
+            {
+              "x": 37,
+              "y": 440,
+              "w": 41.21875,
+              "h": 15
+            }
+          ],
+          "ratio": 4.005,
+          "threshold": 4.5,
+          "background": [
+            9,
+            15,
+            33
+          ]
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "verification": {
+    "targeted_unit_tests": "23 passed / 3 files; tests.log",
+    "native": {
+      "chrome": {
+        "browser": "158.0.8127.108",
+        "journeys": 14,
+        "actual_dialog_openers": 4,
+        "account": "synthetic"
+      },
+      "webkit": {
+        "browser": "26.0",
+        "journeys": 14,
+        "actual_dialog_openers": 4,
+        "account": "synthetic"
+      },
+      "firefox": {
+        "browser": "142.0.1",
+        "journeys": 14,
+        "actual_dialog_openers": 4,
+        "account": "synthetic"
+      }
+    }
+  },
+  "scope": "Five shared dialog title focus unit cases; four actual account-dialog openers exercised in browsers; signer-row browser opening not claimed.",
+  "superseding_final_verification": "../metadata-followup/summary.json",
+  "owner_acceptance": {
+    "status": "passed",
+    "basis": "User confirmed VoiceOver looks good and everything remains good visually after final follow-up.",
+    "screen_reader": "macOS VoiceOver; exact browser/version and individual journey details not supplied"
+  },
+  "independent_review": true,
+  "followup_review": {
+    "status": "passed",
+    "basis": "User confirmed Claude re-review passed with no new findings."
+  }
+}

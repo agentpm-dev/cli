@@ -1,0 +1,16 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/profile"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/profile/ProfileModal.test.tsx (7 tests) 104ms
+ ✓ src/components/profile/BillingPanel.test.tsx (9 tests) 126ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (7 tests) 413ms
+
+ Test Files  3 passed (3)
+      Tests  23 passed (23)
+   Start at  20:35:15
+   Duration  1.21s (transform 179ms, setup 222ms, collect 673ms, tests 644ms, environment 619ms, prepare 95ms)
+

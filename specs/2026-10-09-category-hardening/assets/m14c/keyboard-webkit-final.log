@@ -1,0 +1,14 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: keyboard findings remain; inspect report
+    at file:///Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-accessibility-keyboard.mjs:362:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
+
+Node.js v20.20.2

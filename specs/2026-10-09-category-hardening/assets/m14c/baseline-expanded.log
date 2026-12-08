@@ -1,0 +1,17 @@
+apds 390 axe 2 contrast 2
+docs 390 axe 3 contrast 0
+agent-overview 390 axe 3 contrast 4
+agent-security 390 axe 5 contrast 4
+loop-security 390 axe 5 contrast 5
+loop-phases 390 axe 3 contrast 5
+profile-security 390 axe 5 contrast 5
+memory-security 390 axe 5 contrast 5
+memory-contracts 390 axe 3 contrast 5
+knowledge-overview 390 axe 3 contrast 5
+knowledge-security 390 axe 5 contrast 5
+skill-security 390 axe 5 contrast 5
+skill-manual 390 axe 3 contrast 5
+tool-overview 390 axe 2 contrast 5
+tool-security 390 axe 4 contrast 5
+template-security 390 axe 5 contrast 5
+AUDIT FINISHED 16

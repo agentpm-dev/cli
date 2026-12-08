@@ -1,0 +1,40 @@
+{
+  "phase": "text-resize-fixture-probe",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "fixture-account",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "textResize": "Computed text and line heights doubled; simulated text enlargement, not a browser zoom claim.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 508,
+        "height": 3362,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "textNodes": 10,
+      "contrast": [],
+      "exceptions": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://localhost:3316",
+      "path": "/api/analytics"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

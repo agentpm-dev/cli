@@ -1,0 +1,586 @@
+{
+  "phase": "final",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "landing",
+      "path": "/",
+      "width": 1440,
+      "status": 500,
+      "error": "locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('header').first() to be visible\u001b[22m\n"
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "width": 1440,
+      "status": 500,
+      "error": "locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('header').first() to be visible\u001b[22m\n"
+    },
+    {
+      "name": "explore-empty",
+      "path": "/explore?q=m14c-no-such-result-81239",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?q=m14c-no-such-result-81239\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/explore?q=m14c-no-such-result-81239\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "explore-filtered",
+      "path": "/explore?type=components&tool_runtime=python",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?type=components&tool_runtime=python\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/explore?type=components&tool_runtime=python\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "namespace",
+      "path": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "category",
+      "path": "/agent-package-management",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agent-package-management\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agent-package-management\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "apds",
+      "path": "/standards/agentpm/1.0.0",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/1.0.0\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/standards/agentpm/1.0.0\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/docs/v0.1/getting-started/introduction\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/docs/v0.1/getting-started/introduction\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "blog",
+      "path": "/blog",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/blog\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/blog\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/privacy\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/privacy\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "terms",
+      "path": "/terms",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/terms\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/terms\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/pricing\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/pricing\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "status",
+      "path": "/status",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/status\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/status\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/signIn\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "signup",
+      "path": "/signIn?mode=signup",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn?mode=signup\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/signIn?mode=signup\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "activation",
+      "path": "/activate",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/activate\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/activate\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-unauthorized",
+      "path": "/profile",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profile\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profile\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "missing",
+      "path": "/standards/agentpm/not-a-version",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/not-a-version\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/standards/agentpm/not-a-version\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-readme",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-security",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-examples",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-bindings",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-overview",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-readme",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-security",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-phases",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-overview",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-readme",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-security",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-overview",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-readme",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-security",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-contracts",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-lifecycle",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-overview",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-readme",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-security",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-overview",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-readme",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-security",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-manual",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-overview",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-readme",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-security",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-overview",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-readme",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-security",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "width": 1440,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "landing",
+      "path": "/",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/explore\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "explore-empty",
+      "path": "/explore?q=m14c-no-such-result-81239",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?q=m14c-no-such-result-81239\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/explore?q=m14c-no-such-result-81239\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "explore-filtered",
+      "path": "/explore?type=components&tool_runtime=python",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/explore?type=components&tool_runtime=python\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/explore?type=components&tool_runtime=python\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "namespace",
+      "path": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "category",
+      "path": "/agent-package-management",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agent-package-management\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agent-package-management\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "apds",
+      "path": "/standards/agentpm/1.0.0",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/1.0.0\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/standards/agentpm/1.0.0\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/docs/v0.1/getting-started/introduction\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/docs/v0.1/getting-started/introduction\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "blog",
+      "path": "/blog",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/blog\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/blog\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/privacy\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/privacy\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "terms",
+      "path": "/terms",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/terms\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/terms\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/pricing\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/pricing\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "status",
+      "path": "/status",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/status\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/status\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/signIn\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "signup",
+      "path": "/signIn?mode=signup",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/signIn?mode=signup\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/signIn?mode=signup\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "activation",
+      "path": "/activate",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/activate\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/activate\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-unauthorized",
+      "path": "/profile",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profile\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profile\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "missing",
+      "path": "/standards/agentpm/not-a-version",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/standards/agentpm/not-a-version\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/standards/agentpm/not-a-version\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-overview",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-readme",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-security",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-examples",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/examples\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "agent-bindings",
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/bindings\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-overview",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-readme",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-security",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "loop-phases",
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-overview",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-readme",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "profile-security",
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-overview",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-readme",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-security",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-contracts",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "memory-lifecycle",
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-overview",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-readme",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "knowledge-security",
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-overview",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-readme",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-security",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "skill-manual",
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/manual\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-overview",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-readme",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "tool-security",
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-overview",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-readme",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/readme\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "name": "template-security",
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "width": 390,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3316/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ],
+  "blocked": [],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

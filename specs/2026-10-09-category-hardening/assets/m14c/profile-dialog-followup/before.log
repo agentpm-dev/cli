@@ -1,0 +1,73 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/profile/ProfileModal.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/components/profile/ProfileModal.test.tsx (7 tests | 5 failed) 56ms
+   × Create namespace initially focuses its title with Close as the next Tab stop 6ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+   × Manage namespace initially focuses its title with Close as the next Tab stop 3ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+   × Revoke signing key initially focuses its title with Close as the next Tab stop 2ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+   × Create personal access token initially focuses its title with Close as the next Tab stop 2ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+   × Revoke personal access token initially focuses its title with Close as the next Tab stop 2ms
+     → expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/profile/ProfileModal.test.tsx > Create namespace initially focuses its title with Close as the next Tab stop
+ FAIL  src/components/profile/ProfileModal.test.tsx > Manage namespace initially focuses its title with Close as the next Tab stop
+ FAIL  src/components/profile/ProfileModal.test.tsx > Revoke signing key initially focuses its title with Close as the next Tab stop
+ FAIL  src/components/profile/ProfileModal.test.tsx > Create personal access token initially focuses its title with Close as the next Tab stop
+ FAIL  src/components/profile/ProfileModal.test.tsx > Revoke personal access token initially focuses its title with Close as the next Tab stop
+Error: expect(element).toHaveAttribute("aria-modal", "true") // element.getAttribute("aria-modal") === "true"
+
+Expected the element to have attribute:
+  aria-modal="true"
+Received:
+  null
+ ❯ src/components/profile/ProfileModal.test.tsx:44:54
+     42|   async (title) => {
+     43|     render(<ProfileModal title={title} onClose={()=>{}}><input aria-la…
+     44|     expect(screen.getByRole('dialog', {name:title})).toHaveAttribute('…
+       |                                                      ^
+     45|     expect(screen.getByRole('heading', {name:title})).toHaveFocus();
+     46|     await userEvent.setup().tab();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 2 passed (7)
+   Start at  20:35:03
+   Duration  925ms (transform 27ms, setup 47ms, collect 108ms, tests 56ms, environment 324ms, prepare 35ms)
+
+ ELIFECYCLE  Test failed. See above for more details.

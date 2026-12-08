@@ -1,0 +1,18 @@
+Checking 1440 http://127.0.0.1:3316/
+Checking 768 http://127.0.0.1:3316/
+Checking 390 http://127.0.0.1:3316/
+Checking 320 http://127.0.0.1:3316/
+Checking 390 http://127.0.0.1:3316/docs/latest/getting-started/introduction
+Checking 390 http://127.0.0.1:3316/signIn
+Checking 390 http://127.0.0.1:3316/activate
+Checking 390 http://127.0.0.1:3316/standards/agentpm/1.0.0
+file:///Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-shell-browser.mjs:196
+    if (!condition) throw new Error(message);
+                          ^
+
+Error: Initial hash check accidentally used a hydrated measurement
+    at assert (file:///Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-shell-browser.mjs:196:27)
+    at file:///Users/zackhine/projects/agentpm-project/agentpm-web/scripts/check-shell-browser.mjs:394:5
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+Node.js v20.20.2

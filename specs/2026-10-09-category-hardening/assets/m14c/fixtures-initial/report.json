@@ -1,0 +1,202 @@
+{
+  "phase": "fixture-probe",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "fixture-account",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2020,
+        "h1": 1
+      },
+      "axe": [
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "help": "Table header text should not be empty",
+          "nodes": [
+            {
+              "target": [
+                "#namespaces > .overflow-x-auto.rounded-xl.border-slate-800 > table > thead > tr > th:nth-child(6)"
+              ],
+              "html": "<th class=\"px-3 py-2\"></th>",
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            },
+            {
+              "target": [
+                ".min-w-max > thead > tr > th:nth-child(6)"
+              ],
+              "html": "<th class=\"whitespace-nowrap px-3 py-2\"></th>",
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "textNodes": 36,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-manage",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2020,
+        "h1": 1
+      },
+      "axe": [
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "help": "Table header text should not be empty",
+          "nodes": [
+            {
+              "target": [
+                ".p-3.space-y-2.bg-slate-950\\/50 > table > thead > tr > th:nth-child(3)"
+              ],
+              "html": "<th class=\"px-3 py-2\"></th>",
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            },
+            {
+              "target": [
+                ".p-3.space-y-3.bg-slate-950\\/50 > .overflow-x-auto.rounded-xl.border-slate-800 > table > thead > tr > th:nth-child(3)"
+              ],
+              "html": "<th class=\"px-3 py-2\"></th>",
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "help": "Select element must have an accessible name",
+          "nodes": [
+            {
+              "target": [
+                ".self-start > .bg-slate-950\\/60"
+              ],
+              "html": "<select class=\"rounded-lg border border-slate-800 bg-slate-950/60 px-2 py-2\"><option value=\"member\">Member</option><option value=\"admin\">Admin</option><option value=\"owner\">Owner</option></select>",
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 19,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-create-token",
+      "path": "/__m14c-fixture?state=account",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2020,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "textNodes": 6,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-signin-error",
+      "path": "/__m14c-fixture?state=signin",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 1026,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 30,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "fixture-signup-verify",
+      "path": "/__m14c-fixture?state=signup",
+      "width": 390,
+      "status": 200,
+      "fixtureBoundary": "Real hydrated components; synthetic Clerk/router/account/network boundaries; no real account or writes.",
+      "arrival": {
+        "url": "/__m14c-fixture",
+        "title": "Explicit synthetic account fixture",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 900,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "textNodes": 36,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Verify & continue",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://localhost:3316",
+      "path": "/api/analytics"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

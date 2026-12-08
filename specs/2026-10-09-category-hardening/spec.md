@@ -2788,6 +2788,19 @@ altering an AGREED requirement. The complete list is retained so none are silent
 
 D22 implementation and evidence: [scroll ownership decision](m12c-d22-navigation.md); [M12C verification](m12c-verification.md). Native-device acceptance remains open.
 
+D23 implementation and evidence: [criteria and method](m14c-d23-accessibility.md),
+[M14C verification](m14c-verification.md) and [operator runbook](manual-tests/m14c-accessibility.md).
+Claude's independent review passed with no remaining findings (user-confirmed
+2026-12-07). The builder's automated/browser evidence and review approval do not
+substitute for manual screen-reader acceptance or hosted CI. The owner separately
+confirmed Chrome narrow-layout/high-zoom visual acceptance; exact zoom levels
+and physical-device touch were not reported. The owner also confirmed CI passed for
+the reviewed revision. Subsequent VoiceOver findings and their bounded follow-up
+are recorded in verification. Zack accepted the first Feedback/copy/At a Glance
+fixes; later profile-dialog, paired metadata across tabs and publication-speech
+changes also have owner VoiceOver/visual acceptance. Claude re-review passed with no
+new findings (owner-confirmed); fresh delta CI remains pending.
+
 ### Decisions already settled: do not reopen by default
 
 - `agentpm init` defaults to Agent Package; explicit Tool init preserved.

@@ -1636,23 +1636,56 @@ or later milestone is closed here.
 
 **Implementation checklist**
 
-- [ ] Inventory route families, shared controls and states: landing, Explore/namespaces, all eight kinds and tabs, APDS/category/docs/blog/legal/pricing, sign-in/account/management and loading/empty/error/unavailable states. Record third-party ownership and unavailable environments explicitly.
-- [ ] Establish applicable WCAG 2.2 A/AA criteria and route/state coverage in D23; reuse existing primitives and bounded checks instead of adding competing UI or accessibility infrastructure.
-- [ ] Measure actual rendered text/placeholder/code and non-text control/state contrast, including gradients, alpha, hover/focus/selection, kind/status colors and disabled/legitimate exceptions. Use 4.5:1 normal text, 3:1 large text and applicable 3:1 non-text criteria; do not mistake token comparisons for rendered evidence.
-- [ ] Fix shared foreground/state tokens and primitives first, then justified route exceptions, preserving kind meanings and generated identity marks. Ensure information is not conveyed by color alone and do not alter authored package content or evidence claims to make checks pass.
-- [ ] Verify full keyboard operation, focus order/visibility/clearance, scroll-container access, skip/landmark navigation, disclosure/tab/dialog behavior, Escape and focus return; test at least one complete journey per route family without a pointer.
-- [ ] Verify accessible names, labels, descriptions, form validation/errors and status announcements; include icon/copy controls, search/filter changes, tables/images/diagrams and semantic heading structure.
-- [ ] Test narrow reflow, 200% text resizing and 400% zoom/320-CSS-pixel equivalence, touch target requirements and reduced motion. Nested code/data scrolling may remain intentional; the page and controls must remain usable.
-- [ ] Perform screen-reader smoke journeys with named platform/tool combinations, including navigation/search, one package inspection, a disclosure/dialog and an account form. Distinguish real authenticated checks from simulated sessions.
-- [ ] Run repeatable automated route/state checks and manual validation; keep reproductions, criterion/impact, before/after evidence and regression coverage for each actual defect. Do not claim a clean automated scan proves full accessibility.
-- [ ] Recheck M12C history/tab/anchor behavior after focus or layout fixes. Preserve current authorization, query/cursor state, billing and publication behavior; use fixtures/staging for forms rather than modifying production data.
-- [ ] Record remaining limitations, owners and follow-ups; obtain Zack's representative mobile/keyboard acceptance and Claude's independent review of fixes, scope, exceptions and evidence.
+- [x] Inventory route families, shared controls and states: landing, Explore/namespaces, all eight kinds and tabs, APDS/category/docs/blog/legal/pricing, sign-in/account/management and loading/empty/error/unavailable states. Record third-party ownership and unavailable environments explicitly.
+- [x] Establish applicable WCAG 2.2 A/AA criteria and route/state coverage in D23; reuse existing primitives and bounded checks instead of adding competing UI or accessibility infrastructure.
+- [x] Measure actual rendered text/placeholder/code and non-text control/state contrast, including gradients, alpha, hover/focus/selection, kind/status colors and disabled/legitimate exceptions. Use 4.5:1 normal text, 3:1 large text and applicable 3:1 non-text criteria; do not mistake token comparisons for rendered evidence.
+- [x] Fix shared foreground/state tokens and primitives first, then justified route exceptions, preserving kind meanings and generated identity marks. Ensure information is not conveyed by color alone and do not alter authored package content or evidence claims to make checks pass.
+- [x] Verify full keyboard operation, focus order/visibility/clearance, scroll-container access, skip/landmark navigation, disclosure/tab/dialog behavior, Escape and focus return; test at least one complete journey per route family without a pointer.
+- [x] Verify programmatic accessible names, labels, descriptions, form validation/errors and status semantics; include icon/copy controls, search/filter changes, tables/images/diagrams and semantic heading structure. Tests and browser AX/DOM checks are complete; actual spoken announcements remain part of the screen-reader item below.
+- [x] Run the automated reflow/resize checks: 320-CSS-pixel layout equivalence, representative computed 200% text enlargement, text-spacing overrides, target geometry/exception review and reduced motion. Nested code/data scrolling remains intentional; these checks do not establish native browser zoom or real-device usability.
+- [x] Obtain Zack's representative narrow-layout/high-zoom visual acceptance. User reported Chrome mobile device-size views and large zoom values look good (2026-12-07). Exact zoom levels were not reported; no physical-device/touch or exact native 200%/400% run is claimed. Keyboard/screen-reader interaction acceptance remains in the next item; existing deployed device checks remain Release Band 4.
+- [x] Record owner screen-reader smoke acceptance using macOS VoiceOver. After reporting and retesting the dialog, copy, paired-fact and publication-date findings, Zack confirmed VoiceOver looks good and the visual presentation remains good. Exact browser/version and separate search/account-form journey details were not supplied; synthetic account checks remain distinct, and deployed auth acceptance remains Release Band 4.
+- [x] Run repeatable automated route/state checks; retain reproductions, criterion/impact, before/after evidence and regression coverage for actual defects. Manual validation remains required by the screen-reader and operator-acceptance items above; a clean automated scan does not establish full accessibility.
+- [x] Recheck M12C history/tab/anchor behavior after focus or layout fixes. Preserve current authorization, query/cursor state, billing and publication behavior; use fixtures/staging for forms rather than modifying production data.
+- [x] Record remaining limitations, owners and follow-ups in D23, verification, the evidence summary and operator runbook.
+- [x] Obtain Claude's independent review of fixes, scope, exceptions and evidence. User confirmed review passed with no remaining findings (2026-12-07); ongoing browser-audit responsibility is documented below.
+- [x] Record hosted CI results for the reviewed M14C revision. User confirmed CI passed on 2026-12-07, before the VoiceOver follow-up changes.
+- [x] Retest the owner-reported Feedback opening, copy announcements and paired At a Glance facts with VoiceOver. Zack confirmed these updates look and sound good and general reading order makes sense; exact browser/version and individual search/account-form journeys were not supplied.
+- [x] Retest the later profile-dialog title focus, site-wide paired metadata and spoken Published-date follow-up with VoiceOver. Zack confirmed VoiceOver and visual acceptance after these changes.
+- [x] Obtain Claude re-review of the follow-up delta. User confirmed re-review passed with no new findings.
+- [ ] Record fresh hosted CI for the follow-up delta. Earlier CI approval remains recorded for its original scope.
 
 **Binding requirements:** `spec.md` site-wide accessibility requirement and [the coverage plan](website-navigation-accessibility-plan.md#m14c-site-wide-contrast-and-accessibility). M12B's passing homepage audit is prior scoped evidence, not proof that other routes conform.
 
 **Verification:** Standard per-milestone evidence plus T-WEB-15/16 and the M12C regression journeys.
 
 **Exit gate:** The declared route/criteria matrix is verified, found defects are fixed or explicitly dispositioned with owner-approved follow-up, no unexecuted checks are claimed, and independent review has passed.
+
+Builder evidence (2026-12-07): [verification](m14c-verification.md),
+[D23 matrix](m14c-d23-accessibility.md), [operator runbook](manual-tests/m14c-accessibility.md)
+and `assets/m14c/summary.json`. The implementation fixes shared rendered contrast,
+keyboard/code access, native management modality, form/status semantics and narrow
+reflow. Three-engine keyboard and 30-cycle Back checks are bounded local evidence.
+Completed builder checks are checked above; their remaining manual acceptance is
+listed separately. Claude review passed with no remaining findings (user-confirmed
+2026-12-07). Chrome narrow-layout/high-zoom visual acceptance is user-confirmed
+with the scope recorded above. The user also confirmed hosted CI passed for the
+reviewed code. Subsequent VoiceOver findings have a separately verified follow-up
+recorded in [verification](m14c-verification.md#owner-voiceover-follow-up). Manual
+screen-reader and visual acceptance now cover the follow-up (owner-confirmed).
+Claude re-review passed with no new findings (owner-confirmed); fresh hosted CI remains pending. No automatic
+release-band deferral is made.
+The owner's quick Safari all-items-Tab confirmation is recorded with that scope.
+**M14C is not yet acceptance-complete.**
+
+**Continuing regression ownership:** The real-browser accessibility checks are
+operator-run, not wired into hosted CI. Zack owns the release gate; the builder
+reruns the declared matrix before each release band shipping web changes, with
+affected checks after relevant styling/interaction edits and the full matrix
+after shared-token/primitive changes. Review report contents and missing coverage,
+not just command exit codes. See the [maintenance procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility).
+Self-contained fixtures, portable browser tooling and explicit failing exits are
+prerequisites for a future CI gate; that integration is not claimed here.
 
 ## Release Band 4: Category-first Website, Curated Discovery and Sharing Foundation
 Covered milestones: 11A–14C, including global navigation M12C and site-wide accessibility M14C.
@@ -1662,6 +1695,7 @@ This gives visitors a product-first homepage centered on complete Agent Packages
 - [ ] **Complete the deferred M12C real-device acceptance after production deployment.** Zack verifies the original Pixel symptom and the repeated native gesture journeys in the [M12C runbook](manual-tests/m12c-navigation.md), retaining the required counts and recordings. Record actual iOS Safari coverage or its unavailable status, WebKit reload disposition, persisted-document and signed-in form/refocus checks. Hosted CI and deployment are prerequisites, not substitutes for this gate.
 - [ ] **Complete the deferred M14B live auth-form smoke after deployment (owner direction, 2026-12-07).** Zack checks both `/signIn` modes at desktop and mobile widths: labels, keyboard access and visible focus, mode links, normal validation/error presentation, and the configured sign-in/sign-out flow with its return target and signed-in header. Record the actual flows tested and results; local visual approval and the report that auth works do not substitute for this deployed check. This is the focused M14B release follow-up, not an authentication redesign or a replacement for M14C.
 - [ ] Review M12C/M14C evidence and perform deployed navigation/accessibility smoke checks, including a real iOS Safari back/forward gesture, package-tab content alignment, critical keyboard paths and representative contrast states. Do not replace the milestone matrices with a final-coordinate or automated-score-only check.
+- [ ] **Rerun the M14C browser audits against the Release Band 4 candidate.** The builder records current web/API revisions, the route/state inventory, rendered contrast and keyboard results; Zack reviews findings, exceptions and coverage before release. Follow the [continuing regression procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility), including JSON-report review because the main scan is not a failing CI gate. Repeat this responsibility for subsequent release bands shipping web changes; prior M14C evidence and green hosted CI do not guard later color/layout edits.
 - [ ] **Choose and activate the production Featured Agent Package.** Zack selects and reviews one exact public, published, unyanked, indexed release. Set its UUID/version in the tracked `agentpm-api/config/featured-agent.json` (not the ignored local override), review/commit the configuration, and deploy the API before the web release. Verify anonymously that production `GET /stats/featured-agent` returns that exact selection; after web deployment, verify the hero Card, detail link and copied install command agree. Record owner approval, selected UUID/version and configuration/deployment revisions in the release evidence. Use the [curation guide](../../../agentpm-api/operations/featured-agent.md); do not select by Trending or follow latest automatically.
 - [ ] **Check live GitHub/Camo README rendering after deployment.** Copy the default Markdown snippet from a chosen public Agent detail page into an operator-owned GitHub draft/preview, inspect the Camo-served 1200×630 image and destination, and repeat with exact-version pinning. Record the URL/revisions and observed cache freshness without claiming immediate proxy refresh. Confirm an inaccessible UUID returns the same generic missing response as an unknown UUID. Publishing or modifying a README requires the operator's authorization. This is a Release Band 4 deployment check; M11B local browser and PNG tests are already retained.
 - [ ] **Review the M14B catalog-crawl capacity evidence and watch the deployed image path.** Before release, record the tested single-client catalog rate, expected throttle/retry behavior and any approved limit change. After deployment, use existing API/web access logs or metrics to review image-request volume, upstream 429s, PNG 503s and latency during the first week, including bursts across many package IDs from shared proxy/crawler client identities where observable. Zack owns this release follow-up and records the observation window/results; no traffic means insufficient evidence to tune, not proof the ceiling is adequate. If legitimate fetching is throttled, open a measured capacity/limit follow-up referencing the M14B probe. Do not stress production or create a separate monitoring platform for this check.

@@ -1,0 +1,641 @@
+{
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "name": "global-search",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        2,
+        6,
+        23
+      ],
+      "inside": [
+        11,
+        18,
+        36
+      ],
+      "contrastOutside": 4.239022885027909,
+      "contrastInside": 3.918248875058055,
+      "threshold": 3
+    },
+    {
+      "name": "global-search",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        2,
+        6,
+        23
+      ],
+      "inside": [
+        11,
+        18,
+        36
+      ],
+      "contrastOutside": 9.416540397223278,
+      "contrastInside": 8.703974906263314,
+      "threshold": 3
+    },
+    {
+      "name": "account-email",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        8,
+        14,
+        33
+      ],
+      "inside": [
+        13,
+        20,
+        39
+      ],
+      "contrastOutside": 4.029616715412633,
+      "contrastInside": 3.8490578240656474,
+      "threshold": 3
+    },
+    {
+      "name": "account-email",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        8,
+        14,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 8.951366768985823,
+      "contrastInside": 8.496884515424165,
+      "threshold": 3
+    },
+    {
+      "name": "catalog-search",
+      "state": "default",
+      "boundary": [
+        100,
+        116,
+        139
+      ],
+      "outside": [
+        9,
+        15,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 4.004731335158163,
+      "contrastInside": 3.825023457972244,
+      "threshold": 3
+    },
+    {
+      "name": "catalog-search",
+      "state": "focus",
+      "boundary": [
+        56,
+        189,
+        248
+      ],
+      "outside": [
+        9,
+        15,
+        33
+      ],
+      "inside": [
+        13,
+        21,
+        39
+      ],
+      "contrastOutside": 8.896086532284544,
+      "contrastInside": 8.496884515424165,
+      "threshold": 3
+    },
+    {
+      "name": "hovered prose link",
+      "state": {
+        "color": "rgb(125, 211, 252)",
+        "decoration": "underline",
+        "text": "Sharing Agent Packages"
+      }
+    },
+    {
+      "name": "selected filter conveys state without color",
+      "selected": true
+    },
+    {
+      "name": "target-size review candidates",
+      "scope": "Small inline links, native controls and spaced targets require criterion-specific exceptions; not automatically failures.",
+      "targets": [
+        {
+          "name": "Blog",
+          "tag": "A",
+          "width": 28.953125,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Docs",
+          "tag": "A",
+          "width": 33.015625,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Pricing",
+          "tag": "A",
+          "width": 44.625,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "Sign in",
+          "tag": "A",
+          "width": 43.59375,
+          "height": 20,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "New to Agent Packages? Learn how they work →",
+          "tag": "A",
+          "width": 569.796875,
+          "height": 20,
+          "inline": false,
+          "padding": "normal"
+        },
+        {
+          "name": "Namespaces are searchable too →",
+          "tag": "BUTTON",
+          "width": 223.3125,
+          "height": 20,
+          "inline": false,
+          "padding": "normal"
+        },
+        {
+          "name": "Clear all",
+          "tag": "BUTTON",
+          "width": 46.90625,
+          "height": 16,
+          "inline": false,
+          "padding": "12px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "",
+          "tag": "INPUT",
+          "width": 16,
+          "height": 16,
+          "inline": true,
+          "padding": "8px"
+        },
+        {
+          "name": "@zack/m5b-35f0b4d12a-empty-agent",
+          "tag": "A",
+          "width": 269.71875,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m5b-35f0b4d12a-agent",
+          "tag": "A",
+          "width": 219.15625,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m5a-3b5ccfbea6-agent",
+          "tag": "A",
+          "width": 219.15625,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-cli-agent",
+          "tag": "A",
+          "width": 345.578125,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-graph-legacy",
+          "tag": "A",
+          "width": 370.875,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-graph-valid",
+          "tag": "A",
+          "width": 362.4375,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-agent",
+          "tag": "A",
+          "width": 311.875,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-off-undeclared",
+          "tag": "A",
+          "width": 387.734375,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/m4a-20261118021301-3daef3-off-declared",
+          "tag": "A",
+          "width": 370.875,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/bound-agent",
+          "tag": "A",
+          "width": 143.296875,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/research-assistant-m8",
+          "tag": "A",
+          "width": 227.578125,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/research-assistant-m10",
+          "tag": "A",
+          "width": 236.015625,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "@zack/research-assistant-m7",
+          "tag": "A",
+          "width": 227.578125,
+          "height": 20,
+          "inline": true,
+          "padding": "4px 8px"
+        },
+        {
+          "name": "Privacy",
+          "tag": "A",
+          "width": 47.109375,
+          "height": 20,
+          "inline": false,
+          "padding": "4px 10px"
+        },
+        {
+          "name": "Terms",
+          "tag": "A",
+          "width": 39.734375,
+          "height": 20,
+          "inline": false,
+          "padding": "4px 10px"
+        },
+        {
+          "name": "Explore",
+          "tag": "A",
+          "width": 48.125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Templates",
+          "tag": "A",
+          "width": 66.453125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Pricing",
+          "tag": "A",
+          "width": 44.625,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "About",
+          "tag": "A",
+          "width": 38.8125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Docs",
+          "tag": "A",
+          "width": 33.015625,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "APDS 1.0.0",
+          "tag": "A",
+          "width": 70.328125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "SDKs",
+          "tag": "A",
+          "width": 34.703125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Blog",
+          "tag": "A",
+          "width": 28.953125,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Status",
+          "tag": "A",
+          "width": 41.421875,
+          "height": 17,
+          "inline": true,
+          "padding": "normal"
+        },
+        {
+          "name": "Feedback",
+          "tag": "BUTTON",
+          "width": 63.171875,
+          "height": 20,
+          "inline": true,
+          "padding": "normal"
+        }
+      ]
+    },
+    {
+      "name": "reduced motion",
+      "values": []
+    },
+    {
+      "name": "keyboard search submit",
+      "url": "http://127.0.0.1:3316/explore?type=agents&q=zack"
+    },
+    {
+      "name": "keyboard filter toggle",
+      "checked": false,
+      "url": "http://127.0.0.1:3316/explore?q=zack"
+    },
+    {
+      "name": "Template anchor opens disclosure, focuses native summary and supports keyboard toggle",
+      "summary": "Suggested commands · 1"
+    },
+    {
+      "name": "narrow long command scrolls with keyboard",
+      "geometry": {
+        "width": 204,
+        "scrollWidth": 405
+      },
+      "scrollLeft": 30
+    },
+    {
+      "name": "keyboard copy retains complete command beyond visible viewport",
+      "bytes": 48,
+      "copySnapshot": "- group \"Install code\":\n  - code: agentpm install @zack/m5b-35f0b4d12a-agent@1.0.0\n- button \"Copy Install\"\n- status: Copied!"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "status": "local_checks_owner_acceptance_and_rereview_pass_fresh_ci_pending",
+  "milestone": "M14C",
+  "captured_utc": "2026-12-08T02:43:49.281922+00:00",
+  "source_pins": "source-pins.json",
+  "checks": {
+    "public-effective": {
+      "cases": 98,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "expanded-fixed": {
+      "cases": 13,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "fixtures-final": {
+      "cases": 20,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "text-resize-effective": {
+      "cases": 7,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "fixture-resize-delivered": {
+      "cases": 4,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "text-spacing": {
+      "cases": 5,
+      "automated_findings": 0,
+      "page_overflow": 0
+    },
+    "keyboard-chromium-v2": {
+      "browser": "158.0.8127.108",
+      "route_width_journeys": 60,
+      "additional_journeys": 12,
+      "identical_Back_cycles": 30,
+      "failures": 0
+    },
+    "keyboard-webkit-v2": {
+      "browser": "26.0",
+      "route_width_journeys": 60,
+      "additional_journeys": 12,
+      "identical_Back_cycles": 30,
+      "failures": 0
+    },
+    "keyboard-firefox": {
+      "browser": "142.0.1",
+      "route_width_journeys": 60,
+      "additional_journeys": 12,
+      "identical_Back_cycles": 30,
+      "failures": 0
+    },
+    "states-rendered": {
+      "checks": 15,
+      "minimum_control_boundary_contrast": 3.825023457972244,
+      "keyboard_search_filter_template_scroll_exact_copy": true
+    }
+  },
+  "native_verification": {
+    "pnpm_test": "1052 tests / 135 files passed",
+    "pnpm_typecheck": "pass",
+    "pnpm_lint": "pass; five pre-existing unused warnings",
+    "pnpm_build": "pass in isolated production copy; immutable APDS reference check passed",
+    "api_docs_tests": "5 passed",
+    "edited_mdx_compile": "pass",
+    "formatter": "changed web language files and edited MDX / new Markdown formatted"
+  },
+  "effective_reports": {
+    "public": [
+      "delivered/report.json",
+      "content-fixed/report.json (supersedes same name/width)"
+    ],
+    "expanded": "expanded-fixed/report.json",
+    "fixtures": "fixtures-final/report.json",
+    "text_resize": [
+      "text-resize-delivered/report.json",
+      "docs-resize-fixed/report.json (supersedes docs)"
+    ],
+    "fixture_text_resize": "fixture-resize-delivered/report.json",
+    "spacing": "text-spacing/report.json",
+    "keyboard": [
+      "keyboard-chromium-v2/report.json",
+      "keyboard-webkit-v2/report.json",
+      "keyboard-firefox/report.json"
+    ],
+    "focused_final_docs_template": "keyboard-content-final/report.json",
+    "control_states_operations": "states-rendered/report.json",
+    "anchors_shell": "shell-fixed.log"
+  },
+  "baseline": [
+    "before/report.json",
+    "before-mobile/report.json",
+    "before-blog/report.json",
+    "before-expanded/report.json",
+    "modal-before.log",
+    "disclosure-anchor-before.log"
+  ],
+  "reproduction": {
+    "public": "node scripts/check-accessibility.mjs <output> http://127.0.0.1:3316",
+    "keyboard": "M14C_ENGINE=chromium|firefox|webkit node scripts/check-accessibility-keyboard.mjs <output> http://127.0.0.1:3316",
+    "states": "node scripts/check-accessibility-states.mjs <output> http://127.0.0.1:3316",
+    "fixture": "M14C_FIXTURES=1 node scripts/check-accessibility.mjs <output> http://127.0.0.1:3316",
+    "expanded": "M14C_EXPAND=1 M14C_WIDTHS=320 node scripts/check-accessibility.mjs <output> http://127.0.0.1:3316"
+  },
+  "limitations": [
+    "Exact screen-reader browser/version and individual journey details not supplied; real deployed auth/device coverage remains separately scoped",
+    "Exact native zoom levels and physical-device touch were not reported",
+    "Synthetic account is not a real authenticated session",
+    "Third-party hosted provider/challenge flows unverified",
+    "Fresh follow-up hosted CI pending; Claude re-review passed, earlier CI pass recorded separately",
+    "M12C native gestures and M14B deployed auth smoke remain Release Band 4",
+    "Intermediate failed probes retained; see verification for supersession"
+  ],
+  "deployment_or_production_writes": false,
+  "operator_signoff": true,
+  "independent_review": true,
+  "hosted_ci_complete": false,
+  "scope": "Local rendered pixels, automated WCAG checks, actual keyboard/browser operations and explicit hydrated fixtures; no WCAG certification.",
+  "verification_note": "Broad and focused browser captures precede only the final docs copy-name synchronization. Exact feedback/name behavior is covered by the final component regression; final full tests and production build follow that correction.",
+  "independent_review_record": {
+    "status": "passed",
+    "basis": "User confirmed Claude review passed with no remaining findings.",
+    "date": "2026-12-07",
+    "maintenance_disposition": "Browser audits remain operator-run; rerun responsibility before release bands and after relevant UI edits is documented.",
+    "scope": "Original implementation and follow-up delta; user confirmed Claude re-review passed with no new findings."
+  },
+  "operator_visual_acceptance": {
+    "status": "passed_for_reported_scope",
+    "basis": "User reported Chrome mobile device-size views and large zoom values look good.",
+    "date": "2026-12-07",
+    "zoom_levels": "not reported",
+    "physical_device_touch_claimed": false
+  },
+  "screen_reader_progress": {
+    "status": "owner_accepted_after_final_followup",
+    "basis": "User confirmed VoiceOver looks good and everything remains good visually.",
+    "screen_reader": "macOS VoiceOver; exact browser/version and individual journey details not supplied"
+  },
+  "hosted_ci_record": {
+    "status": "passed_for_reviewed_base",
+    "basis": "User reported CI passed before the VoiceOver follow-up.",
+    "observed_web_checkout_base": "8c801d53c937e154c7ac6696bfa0b390ed09f91c",
+    "scope": "Not a fetched CI-run SHA; current follow-up is uncommitted and has not been reported through hosted CI."
+  },
+  "followup_evidence": "metadata-followup/summary.json",
+  "native_verification_note": "Original native_verification records the original implementation; latest 1071-test follow-up checks are in metadata-followup/summary.json.",
+  "operator_signoff_scope": "Owner VoiceOver and visual acceptance for local follow-up; no deployed auth/device claim",
+  "followup_review": {
+    "status": "passed",
+    "basis": "User confirmed Claude re-review passed with no new findings."
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "tag": "PRE",
+    "name": "Initialize Agent Package code",
+    "y": 1775
+  },
+  {
+    "tag": "BUTTON",
+    "name": "Copy Initialize Agent Package",
+    "y": 1775
+  },
+  {
+    "tag": "A",
+    "name": "Build an Agent Package →",
+    "y": 1775
+  },
+  {
+    "tag": "A",
+    "name": "Browse Templates →",
+    "y": 1775
+  },
+  {
+    "tag": "A",
+    "name": "Browse Tools, Skills, Knowledge, Memory Blueprints, Ins",
+    "y": 1775
+  },
+  {
+    "tag": "A",
+    "name": "Explore all packages →",
+    "y": 1775
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-empty-agentA reusable Agent Packag",
+    "y": 1787
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-agentA reusable Agent Package defi",
+    "y": 1787
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-loopAn assessment, execution and r",
+    "y": 1787
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-profileBehavioral guidance for an ",
+    "y": 1941
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-memoryA durable memory contract fo",
+    "y": 1941
+  },
+  {
+    "tag": "A",
+    "name": "@zack/m5b-35f0b4d12a-knowledgeReference material for an",
+    "y": 1941
+  }
+]

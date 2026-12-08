@@ -262,3 +262,19 @@ is unchanged. Owner visual inspection is approved and auth is reported working
 Claude review passed with no findings and all hosted CI passed (user-confirmed
 2026-12-07), completing M14B. Deployment and deferred release checks are not claimed.
 This is an editorial lead, not a release announcement.
+
+### M14C builder note — 2026-12-07
+
+Potential later developer lesson: rendered contrast, real keyboard operation and
+progressive disclosure can expose defects that token comparisons or an automated
+score miss. Examples include the dark inline-code/light-preference mismatch,
+the Template details-host tabindex and off-screen sticky docs navigation.
+[Verification](m14c-verification.md) retains reproductions and scope boundaries.
+Claude review passed with no remaining findings (user-confirmed 2026-12-07).
+Chrome narrow-layout/high-zoom visual acceptance is user-confirmed; remaining
+VoiceOver and visual acceptance are now owner-confirmed for the follow-up. The user confirmed CI passed for the reviewed
+base; the later VoiceOver follow-up (dialog context, persistent copy feedback and
+paired statistics) has owner speech acceptance. Later profile-dialog, cross-tab
+metadata and publication-speech changes also have owner speech/visual acceptance.
+Claude re-review passed with no new findings (owner-confirmed); fresh delta CI remains pending. Do not
+describe this work as WCAG certification or an accepted release yet.

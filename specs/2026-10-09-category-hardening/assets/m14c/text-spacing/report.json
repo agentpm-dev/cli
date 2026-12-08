@@ -1,0 +1,178 @@
+{
+  "phase": "audit",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "name": "landing",
+      "path": "/",
+      "width": 320,
+      "status": 200,
+      "textSpacing": "WCAG 1.4.12 spacing override; geometry scan supplements manual loss-of-content inspection.",
+      "arrival": {
+        "url": "/",
+        "title": "AgentPM - Agent Package Manager",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 8708,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        }
+      ],
+      "textNodes": 13,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "explore",
+      "path": "/explore",
+      "width": 320,
+      "status": 200,
+      "textSpacing": "WCAG 1.4.12 spacing override; geometry scan supplements manual loss-of-content inspection.",
+      "arrival": {
+        "url": "/explore",
+        "title": "Explore the Registry · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 7084,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 13
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 25,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "docs",
+      "path": "/docs/v0.1/getting-started/introduction",
+      "width": 320,
+      "status": 200,
+      "textSpacing": "WCAG 1.4.12 spacing override; geometry scan supplements manual loss-of-content inspection.",
+      "arrival": {
+        "url": "/docs/v0.1/getting-started/introduction",
+        "title": "Introduction (v0.1 docs) · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 15115,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ],
+      "textNodes": 27,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "privacy",
+      "path": "/privacy",
+      "width": 320,
+      "status": 200,
+      "textSpacing": "WCAG 1.4.12 spacing override; geometry scan supplements manual loss-of-content inspection.",
+      "arrival": {
+        "url": "/privacy",
+        "title": "Privacy policy · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 15374,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 14,
+      "contrast": [],
+      "exceptions": []
+    },
+    {
+      "name": "signin",
+      "path": "/signIn",
+      "width": 320,
+      "status": 200,
+      "textSpacing": "WCAG 1.4.12 spacing override; geometry scan supplements manual loss-of-content inspection.",
+      "arrival": {
+        "url": "/signIn",
+        "title": "Sign in · AgentPM™",
+        "width": 320,
+        "scrollWidth": 320,
+        "height": 1449,
+        "h1": 1
+      },
+      "axe": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "textNodes": 19,
+      "contrast": [],
+      "exceptions": [
+        {
+          "text": "Sign in",
+          "reason": "Inactive control, WCAG 1.4.3 exception"
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:3316",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "origin": "https://topical-monitor-37.clerk.accounts.dev",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local read-only app; third-party writes blocked; sampled rendered backgrounds, not WCAG certification."
+}

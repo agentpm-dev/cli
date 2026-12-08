@@ -1,0 +1,30 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ❯ src/lib/navigation-scroll.test.ts (31 tests | 1 failed) 65ms
+   × a disclosure anchor focuses its summary without removing its keyboard tab stop 5ms
+     → expected 'DETAILS' to be 'SUMMARY' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/navigation-scroll.test.ts > a disclosure anchor focuses its summary without removing its keyboard tab stop
+AssertionError: expected 'DETAILS' to be 'SUMMARY' // Object.is equality
+
+Expected: "SUMMARY"
+Received: "DETAILS"
+
+ ❯ src/lib/navigation-scroll.test.ts:140:43
+    138|   navigateWithinDocument('/from#commands');
+    139|   expect(document.querySelector('details')!.open).toBe(true);
+    140|   expect(document.activeElement?.tagName).toBe('SUMMARY');
+       |                                           ^
+    141|   expect(document.activeElement).not.toHaveAttribute('tabindex', '-1');
+    142|   expect(scroll).toHaveBeenCalledTimes(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 30 passed (31)
+   Start at  19:04:40
+   Duration  885ms (transform 41ms, setup 56ms, collect 34ms, tests 65ms, environment 317ms, prepare 32ms)
+

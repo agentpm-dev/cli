@@ -302,6 +302,24 @@ M12C execution evidence and exclusions are recorded in [verification](m12c-verif
 - **T-WEB-15 — site-wide rendered contrast:** Inventory every route family and relevant default/hover/focus/selected/loading/empty/error/disabled state. Check actual text, placeholders, code and non-text controls/statuses against rendered gradients/alpha/backgrounds, using applicable WCAG 2.2 A/AA thresholds and legitimate exceptions. Retain stable capture geometry, measurements and representative screenshots; reproduce actual defects before/after shared primitive/token fixes. A homepage pass or token-only audit does not cover the whole site.
 - **T-WEB-16 — site-wide usable interaction:** Test full keyboard traversal/operation, visible unobscured focus, nested scroll access, dialogs/Escape/focus return, disclosures/tabs, accessible names/labels/errors/status, headings/landmarks/tables/images, zoom/reflow/touch targets and reduced motion. Include manual screen-reader journeys with named tools, real versus simulated signed-in states and third-party boundaries. Automated scans supplement manual coverage; document unexecuted cases and dispositions, preserve billing/auth/publication behavior, and rerun M12C navigation regressions after fixes.
 
+M14C execution and applicable-criteria matrix are recorded in [verification](m14c-verification.md)
+and [D23](m14c-d23-accessibility.md), with before/after reports under `assets/m14c`.
+The owner accepted the follow-up VoiceOver checks (profile dialogs, cross-tab
+metadata and complete publication phrases) and visual presentation. The
+[operator checklist](manual-tests/m14c-accessibility.md) retains the reproduction
+procedure; exact browser/version and individual journey details were not supplied. Owner acceptance covers the first Feedback/copy/At a Glance
+fixes and representative Chrome narrow/high-zoom views; exact native zoom levels
+were not reported. Three-engine keyboard/Back checks,
+axe/AX snapshots and simulated text enlargement are explicitly bounded evidence;
+they do not substitute for those manual checks or the deployed Release Band 4 gates.
+
+**Ongoing regression policy:** T-WEB-15/16 browser checks are operator-run, not
+hosted CI gates. The builder reruns the declared matrix for each release band
+shipping web changes and affected checks after styling/interaction edits (full
+matrix for shared tokens/primitives). Zack owns acceptance and explicit exceptions.
+Inspect report contents, capture errors and inventory coverage; the main scan can
+exit successfully with findings. Follow the [maintenance procedure](manual-tests/m14c-accessibility.md#continuing-regression-responsibility).
+
 - **M14B catalog-crawl capacity / Release Band 4 follow-up:** Use local/staging synthetic public packages and one client identity to exercise different IDs under paced and burst load, covering cold/warm/conditional images and competing public-read routes. Measure the current 30/second, 1800/minute shared budget, render concurrency, recovery and retry behavior. Separate upstream 429s from PNG 503s; warm image cache hits still require eligibility reads. Retain reproducible commands, rates, timing/cache evidence and a keep/tune decision based on capacity. Release Band 4 reviews that evidence and assigns Zack the first-week production-log check; no production load test or crawler exemption by User-Agent is implied.
 
 ### H. CLI help, onboarding, starter package, learning and docs (M15A–M17C; S2-AC-18–22)

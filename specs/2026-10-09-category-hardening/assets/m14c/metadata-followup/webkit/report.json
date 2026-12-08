@@ -1,0 +1,3347 @@
+{
+  "status": "pass",
+  "browser": "26.0",
+  "engine": "webkit",
+  "results": [
+    {
+      "family": "landing",
+      "width": 1440,
+      "path": "/",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "",
+        "",
+        ": @zack/m5a-3b5ccfbea6-echo@2.0.0",
+        ": @zack/m5a-3b5ccfbea6-skill@1.0.0",
+        ": @zack/m5b-35f0b4d12a-knowledge@1.0.0",
+        ": @zack/m5b-35f0b4d12a-memory@1.0.0",
+        ": @zack/m5b-35f0b4d12a-profile@1.0.0",
+        ": @zack/m5b-35f0b4d12a-loop@1.0.0",
+        "publish: Publish a versioned artifact.",
+        "install: Resolve and install dependencies.",
+        "agent.lock: Record selected package versions.",
+        "run: Execute a single Tool.",
+        "harness: Execute a supported Agent Package.",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "category",
+      "width": 1440,
+      "path": "/agent-package-management",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Identity: name + version",
+        "Composition: referenced parts",
+        "Behavior: declared intent",
+        "Requirements: compatibility",
+        "Git & repositories: Version and collaborate on source code.",
+        "npm & PyPI: Distribute JavaScript and Python libraries, respectively.",
+        "Agent frameworks & hosts: Build, configure, and execute agents in particular environments.",
+        "Model Context Protocol (MCP): A protocol for connecting applications and agents to external capabilities.",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-overview",
+      "width": 1440,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Exact current authorized Component relationships",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-security",
+      "width": 1440,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:e7717663dab8af68a87023da18f3adfe46ba6c35523f35486006e49976d7bb34",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: Registry install resolver and namespace authorization",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Harness support: Not evaluated",
+        "Local readiness: Not evaluated",
+        "",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "tool-overview",
+      "width": 1440,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "tool-runtime": "- heading \"Runtime & execution\" [level=2]\n- paragraph: What AgentPM provisions and runs on your machine.\n- text: \"Runtime: node 20 Entrypoint: node main.js Timeout: Not declared Packaged files: 1\"\n- heading \"Environment\" [level=3]\n- paragraph: No environment variables declared.\n- paragraph: Declared by the author and read from your environment at run time. AgentPM neither supplies nor proxies credentials. Local runtime readiness is not evaluated here."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Runtime: node 20",
+        "Entrypoint: node main.js",
+        "Timeout: Not declared",
+        "Packaged files: 1"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "tool-security",
+      "width": 1440,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:78184fbf6ce6560cb7fc4893426c0b881e7f5f375d68080ea5896ef77d12043b",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: selected release artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "skill-overview",
+      "width": 1440,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "skill-security",
+      "width": 1440,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-20T17:20:00.162364Z",
+        "Finished: 2026-11-20T17:25:00.310075Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:53db92f4e2db09dc53f329efdf8a6e5c4afa84f0b75a34cb1f4314c891fafee0",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-20T17:20:00.162364Z",
+        "Finished: 2026-11-20T17:25:00.310075Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: Registry install resolver and namespace authorization",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "knowledge-overview",
+      "width": 1440,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "knowledge-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: File paths, hashes, and provenance\n  - heading \"Content metadata\" [level=3]\n  - paragraph: Documents prepared for direct context loading.\n  - list:\n    - listitem: \"Mode: Context mode\"\n    - listitem: \"Content type: documentation\"\n    - listitem: \"Language: Not declared\"\n  - heading \"Context summary\" [level=4]\n  - list:\n    - listitem: \"Recorded document count: 1\"\n    - listitem: \"Total bytes: 93 B\"\n    - listitem:\n      - text: \"Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847\"\n      - button \"Copy full Content hash\"\n      - status\n  - heading \"Documents\" [level=4]\n  - list:\n    - listitem:\n      - code: knowledge/docs/context.md\n      - paragraph: Starter context document.\n      - list:\n        - listitem: \"Content type: text/markdown\"\n        - listitem: \"Role: context\"\n        - listitem: \"Bytes: 93 B\"\n        - listitem:\n          - text: \"SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132\"\n          - button \"Copy full SHA-256\"\n          - status\n  - paragraph: Recorded package metadata; local content freshness and readiness are not evaluated here.\n  - heading \"Retrieval metadata\" [level=3]\n  - paragraph: Direct-context consumption and authored retrieval hints.\n  - paragraph: This is a direct-context bundle. Vector search is not offered for this mode.\n  - heading \"Retrieval defaults\" [level=4]\n  - list:\n    - listitem: \"Strategy: full_context\"\n    - listitem: \"Default top K: Not declared\"\n    - listitem: \"Score threshold: Not declared\"\n    - listitem: \"Return citations: Not declared\"\n  - paragraph: Authored settings and recorded build data, not a successful retrieval or a provisioned local index.\n  - heading \"Build provenance\" [level=3]\n  - paragraph: No build provenance declared for this version."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Mode: Context mode",
+        "Content type: documentation",
+        "Language: Not declared",
+        "Recorded document count: 1",
+        "Total bytes: 93 B",
+        "Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847",
+        "",
+        "Content type: text/markdown",
+        "Role: context",
+        "Bytes: 93 B",
+        "SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132",
+        "",
+        "Strategy: full_context",
+        "Default top K: Not declared",
+        "Score threshold: Not declared",
+        "Return citations: Not declared"
+      ],
+      "copyControls": 2,
+      "axe": []
+    },
+    {
+      "family": "knowledge-security",
+      "width": 1440,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:a1203d3a7743f2ad0d2c8bab570f61095652189f570019cd01d0c17ae90fc966",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-overview",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: Scope definitions, record schemas and recorded contract build data\n  - heading \"Scopes\" [level=3]\n  - list:\n    - listitem: \"user: The user whose memory is being retained.\"\n  - heading \"Record type declarations\" [level=3]\n  - heading \"user_preference\" [level=4]\n  - paragraph: Durable structured preferences for one user.\n  - list:\n    - listitem: \"Schema version: 1.0.0\"\n    - listitem: \"Schema path: schemas/user-preference.schema.json\"\n  - heading \"Recorded build metadata\" [level=3]\n  - paragraph: Packaged build data, separate from Registry verification and local runtime readiness.\n  - list:\n    - listitem: \"Build type: agentpm-memory-contracts\"\n    - listitem: \"Format version: 1\"\n    - listitem: \"Contract count: 1\"\n    - listitem: \"Built at: 2026-11-21T01:47:46Z\"\n    - listitem: \"AgentPM version: 0.1.47\"\n    - listitem: \"Manifest path: agent.json\"\n    - listitem:\n      - text: \"Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\"\n      - button \"Copy full Source manifest hash\"\n      - status\n    - listitem:\n      - text: \"Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\"\n      - button \"Copy full Source schemas hash\"\n      - status\n    - listitem:\n      - text: \"Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\"\n      - button \"Copy full Source contract inputs hash\"\n      - status\n    - listitem:\n      - text: \"Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\"\n      - button \"Copy full Contracts index hash\"\n      - status\n    - listitem:\n      - text: \"Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\"\n      - button \"Copy full Contracts hash\"\n      - status\n  - heading \"Source schemas\" [level=4]\n  - list:\n    - listitem: \"Path: schemas/user-preference.schema.json\"\n    - listitem:\n      - text: \"SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      - button \"Copy full SHA-256\"\n      - status\n  - group: \"Complete build metadata { \\\"type\\\": \\\"agentpm-memory-contracts\\\", \\\"format_version\\\": 1, \\\"manifest_path\\\": \\\"agent.json\\\", \\\"source_manifest_hash\\\": \\\"sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\\\", \\\"source_schemas_hash\\\": \\\"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\\\", \\\"source_contract_inputs_hash\\\": \\\"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\\\", \\\"contracts_index_hash\\\": \\\"sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\\\", \\\"contracts_hash\\\": \\\"sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\\\", \\\"contract_count\\\": 1, \\\"source_schemas\\\": [ { \\\"path\\\": \\\"schemas/user-preference.schema.json\\\", \\\"sha256\\\": \\\"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\\\" } ], \\\"built_at\\\": \\\"2026-11-21T01:47:46Z\\\", \\\"agentpm_version\\\": \\\"0.1.47\\\" }\"\n  - group: \"Complete packaged contract index { \\\"type\\\": \\\"agentpm-memory-contract-index\\\", \\\"format_version\\\": 1, \\\"contracts\\\": [ { \\\"space\\\": \\\"profile\\\", \\\"record_type\\\": \\\"user_preference\\\", \\\"schema_version\\\": \\\"1.0.0\\\", \\\"model\\\": \\\"document\\\", \\\"source_schema\\\": \\\"schemas/user-preference.schema.json\\\", \\\"path\\\": \\\"memory/contracts/profile.user_preference.schema.json\\\" } ] }\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Scopes: user",
+        "Retrieval: key",
+        "user: The user whose memory is being retained.",
+        "Schema version: 1.0.0",
+        "Schema path: schemas/user-preference.schema.json",
+        "Build type: agentpm-memory-contracts",
+        "Format version: 1",
+        "Contract count: 1",
+        "Built at: 2026-11-21T01:47:46Z",
+        "AgentPM version: 0.1.47",
+        "Manifest path: agent.json",
+        "Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817",
+        "",
+        "Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+        "",
+        "Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991",
+        "",
+        "Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd",
+        "",
+        "Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3",
+        "",
+        "Path: schemas/user-preference.schema.json",
+        "SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908",
+        ""
+      ],
+      "copyControls": 6,
+      "axe": []
+    },
+    {
+      "family": "memory-security",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:92ee623dcbdf6ad50f7c119b50a55cf8145ba00ffc48793db97f114ac4b42342",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-contracts",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-contract-envelope": "- group:\n  - text: Standard record envelope\n  - paragraph: Packaged IDs, scope and record metadata, separate from Blueprint content.\n  - list:\n    - listitem: \"id (required): string\"\n    - listitem: \"scope (required): object\"\n    - listitem: \"space (required): const profile\"\n    - listitem: \"created_at (required): string\"\n    - listitem: \"expires_at: string\"\n    - listitem: \"provenance: object\"\n    - listitem: \"updated_at: string\"\n    - listitem: \"record_type (required): const user_preference\"\n    - listitem: \"schema_version (required): const 1.0.0\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Blueprint-authored content fields",
+        "id (required): string",
+        "scope (required): object",
+        "space (required): const profile",
+        "created_at (required): string",
+        "expires_at: string",
+        "provenance: object",
+        "updated_at: string",
+        "record_type (required): const user_preference",
+        "schema_version (required): const 1.0.0",
+        "Author-declared field classification, persistence and sharing annotations"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "memory-lifecycle",
+      "width": 1440,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-overview",
+      "width": 1440,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-security",
+      "width": 1440,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:df04b97d5ef942c91ad92bfb2d8116c9b562b928182a98d448dc3f6488ccad33",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-overview",
+      "width": 1440,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Tool failure: Retry once after the initial failed attempt, then apply the phase-failure policy.",
+        "Phase failure: hand off control."
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "loop-security",
+      "width": 1440,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:6e17b009cfa91c754f2d7483a5614f54d5261069378ceda6005cf6ac4f8ae9ec",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-phases",
+      "width": 1440,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-overview",
+      "width": 1440,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-security",
+      "width": 1440,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- paragraph: A stored APDS report is present, but its publication-policy metadata is missing. Conformance cannot be established from that record.\n- list:\n  - listitem: \"Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Unknown. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Unknown. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph:\n  - text: \"Evidence state:\"\n  - code: validation_policy_unrecorded"
+      },
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Unknown. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Unknown. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:8b496d47d721a73ad65d351ac4589c116a956b45e0bd84dde998d9afebb2c63d",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC"
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "landing",
+      "width": 390,
+      "path": "/",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "",
+        "",
+        ": @zack/m5a-3b5ccfbea6-echo@2.0.0",
+        ": @zack/m5a-3b5ccfbea6-skill@1.0.0",
+        ": @zack/m5b-35f0b4d12a-knowledge@1.0.0",
+        ": @zack/m5b-35f0b4d12a-memory@1.0.0",
+        ": @zack/m5b-35f0b4d12a-profile@1.0.0",
+        ": @zack/m5b-35f0b4d12a-loop@1.0.0",
+        "publish: Publish a versioned artifact.",
+        "install: Resolve and install dependencies.",
+        "agent.lock: Record selected package versions.",
+        "run: Execute a single Tool.",
+        "harness: Execute a supported Agent Package.",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "category",
+      "width": 390,
+      "path": "/agent-package-management",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Identity: name + version",
+        "Composition: referenced parts",
+        "Behavior: declared intent",
+        "Requirements: compatibility",
+        "Git & repositories: Version and collaborate on source code.",
+        "npm & PyPI: Distribute JavaScript and Python libraries, respectively.",
+        "Agent frameworks & hosts: Build, configure, and execute agents in particular environments.",
+        "Model Context Protocol (MCP): A protocol for connecting applications and agents to external capabilities.",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-overview",
+      "width": 390,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Exact current authorized Component relationships",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-security",
+      "width": 390,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:e7717663dab8af68a87023da18f3adfe46ba6c35523f35486006e49976d7bb34",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: Registry install resolver and namespace authorization",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Harness support: Not evaluated",
+        "Local readiness: Not evaluated",
+        "",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "tool-overview",
+      "width": 390,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "tool-runtime": "- heading \"Runtime & execution\" [level=2]\n- paragraph: What AgentPM provisions and runs on your machine.\n- text: \"Runtime: node 20 Entrypoint: node main.js Timeout: Not declared Packaged files: 1\"\n- heading \"Environment\" [level=3]\n- paragraph: No environment variables declared.\n- paragraph: Declared by the author and read from your environment at run time. AgentPM neither supplies nor proxies credentials. Local runtime readiness is not evaluated here."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Runtime: node 20",
+        "Entrypoint: node main.js",
+        "Timeout: Not declared",
+        "Packaged files: 1"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "tool-security",
+      "width": 390,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:78184fbf6ce6560cb7fc4893426c0b881e7f5f375d68080ea5896ef77d12043b",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: selected release artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "skill-overview",
+      "width": 390,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "skill-security",
+      "width": 390,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-20T17:20:00.162364Z",
+        "Finished: 2026-11-20T17:25:00.310075Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:53db92f4e2db09dc53f329efdf8a6e5c4afa84f0b75a34cb1f4314c891fafee0",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-20T17:20:00.162364Z",
+        "Finished: 2026-11-20T17:25:00.310075Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: Registry install resolver and namespace authorization",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "knowledge-overview",
+      "width": 390,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "knowledge-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: File paths, hashes, and provenance\n  - heading \"Content metadata\" [level=3]\n  - paragraph: Documents prepared for direct context loading.\n  - list:\n    - listitem: \"Mode: Context mode\"\n    - listitem: \"Content type: documentation\"\n    - listitem: \"Language: Not declared\"\n  - heading \"Context summary\" [level=4]\n  - list:\n    - listitem: \"Recorded document count: 1\"\n    - listitem: \"Total bytes: 93 B\"\n    - listitem:\n      - text: \"Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847\"\n      - button \"Copy full Content hash\"\n      - status\n  - heading \"Documents\" [level=4]\n  - list:\n    - listitem:\n      - code: knowledge/docs/context.md\n      - paragraph: Starter context document.\n      - list:\n        - listitem: \"Content type: text/markdown\"\n        - listitem: \"Role: context\"\n        - listitem: \"Bytes: 93 B\"\n        - listitem:\n          - text: \"SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132\"\n          - button \"Copy full SHA-256\"\n          - status\n  - paragraph: Recorded package metadata; local content freshness and readiness are not evaluated here.\n  - heading \"Retrieval metadata\" [level=3]\n  - paragraph: Direct-context consumption and authored retrieval hints.\n  - paragraph: This is a direct-context bundle. Vector search is not offered for this mode.\n  - heading \"Retrieval defaults\" [level=4]\n  - list:\n    - listitem: \"Strategy: full_context\"\n    - listitem: \"Default top K: Not declared\"\n    - listitem: \"Score threshold: Not declared\"\n    - listitem: \"Return citations: Not declared\"\n  - paragraph: Authored settings and recorded build data, not a successful retrieval or a provisioned local index.\n  - heading \"Build provenance\" [level=3]\n  - paragraph: No build provenance declared for this version."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Mode: Context mode",
+        "Content type: documentation",
+        "Language: Not declared",
+        "Recorded document count: 1",
+        "Total bytes: 93 B",
+        "Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847",
+        "",
+        "Content type: text/markdown",
+        "Role: context",
+        "Bytes: 93 B",
+        "SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132",
+        "",
+        "Strategy: full_context",
+        "Default top K: Not declared",
+        "Score threshold: Not declared",
+        "Return citations: Not declared"
+      ],
+      "copyControls": 2,
+      "axe": []
+    },
+    {
+      "family": "knowledge-security",
+      "width": 390,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:a1203d3a7743f2ad0d2c8bab570f61095652189f570019cd01d0c17ae90fc966",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-overview",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: Scope definitions, record schemas and recorded contract build data\n  - heading \"Scopes\" [level=3]\n  - list:\n    - listitem: \"user: The user whose memory is being retained.\"\n  - heading \"Record type declarations\" [level=3]\n  - heading \"user_preference\" [level=4]\n  - paragraph: Durable structured preferences for one user.\n  - list:\n    - listitem: \"Schema version: 1.0.0\"\n    - listitem: \"Schema path: schemas/user-preference.schema.json\"\n  - heading \"Recorded build metadata\" [level=3]\n  - paragraph: Packaged build data, separate from Registry verification and local runtime readiness.\n  - list:\n    - listitem: \"Build type: agentpm-memory-contracts\"\n    - listitem: \"Format version: 1\"\n    - listitem: \"Contract count: 1\"\n    - listitem: \"Built at: 2026-11-21T01:47:46Z\"\n    - listitem: \"AgentPM version: 0.1.47\"\n    - listitem: \"Manifest path: agent.json\"\n    - listitem:\n      - text: \"Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\"\n      - button \"Copy full Source manifest hash\"\n      - status\n    - listitem:\n      - text: \"Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\"\n      - button \"Copy full Source schemas hash\"\n      - status\n    - listitem:\n      - text: \"Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\"\n      - button \"Copy full Source contract inputs hash\"\n      - status\n    - listitem:\n      - text: \"Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\"\n      - button \"Copy full Contracts index hash\"\n      - status\n    - listitem:\n      - text: \"Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\"\n      - button \"Copy full Contracts hash\"\n      - status\n  - heading \"Source schemas\" [level=4]\n  - list:\n    - listitem: \"Path: schemas/user-preference.schema.json\"\n    - listitem:\n      - text: \"SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      - button \"Copy full SHA-256\"\n      - status\n  - group: \"Complete build metadata { \\\"type\\\": \\\"agentpm-memory-contracts\\\", \\\"format_version\\\": 1, \\\"manifest_path\\\": \\\"agent.json\\\", \\\"source_manifest_hash\\\": \\\"sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\\\", \\\"source_schemas_hash\\\": \\\"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\\\", \\\"source_contract_inputs_hash\\\": \\\"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\\\", \\\"contracts_index_hash\\\": \\\"sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\\\", \\\"contracts_hash\\\": \\\"sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\\\", \\\"contract_count\\\": 1, \\\"source_schemas\\\": [ { \\\"path\\\": \\\"schemas/user-preference.schema.json\\\", \\\"sha256\\\": \\\"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\\\" } ], \\\"built_at\\\": \\\"2026-11-21T01:47:46Z\\\", \\\"agentpm_version\\\": \\\"0.1.47\\\" }\"\n  - group: \"Complete packaged contract index { \\\"type\\\": \\\"agentpm-memory-contract-index\\\", \\\"format_version\\\": 1, \\\"contracts\\\": [ { \\\"space\\\": \\\"profile\\\", \\\"record_type\\\": \\\"user_preference\\\", \\\"schema_version\\\": \\\"1.0.0\\\", \\\"model\\\": \\\"document\\\", \\\"source_schema\\\": \\\"schemas/user-preference.schema.json\\\", \\\"path\\\": \\\"memory/contracts/profile.user_preference.schema.json\\\" } ] }\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Scopes: user",
+        "Retrieval: key",
+        "user: The user whose memory is being retained.",
+        "Schema version: 1.0.0",
+        "Schema path: schemas/user-preference.schema.json",
+        "Build type: agentpm-memory-contracts",
+        "Format version: 1",
+        "Contract count: 1",
+        "Built at: 2026-11-21T01:47:46Z",
+        "AgentPM version: 0.1.47",
+        "Manifest path: agent.json",
+        "Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817",
+        "",
+        "Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+        "",
+        "Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991",
+        "",
+        "Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd",
+        "",
+        "Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3",
+        "",
+        "Path: schemas/user-preference.schema.json",
+        "SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908",
+        ""
+      ],
+      "copyControls": 6,
+      "axe": []
+    },
+    {
+      "family": "memory-security",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:92ee623dcbdf6ad50f7c119b50a55cf8145ba00ffc48793db97f114ac4b42342",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-contracts",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-contract-envelope": "- group:\n  - text: Standard record envelope\n  - paragraph: Packaged IDs, scope and record metadata, separate from Blueprint content.\n  - list:\n    - listitem: \"id (required): string\"\n    - listitem: \"scope (required): object\"\n    - listitem: \"space (required): const profile\"\n    - listitem: \"created_at (required): string\"\n    - listitem: \"expires_at: string\"\n    - listitem: \"provenance: object\"\n    - listitem: \"updated_at: string\"\n    - listitem: \"record_type (required): const user_preference\"\n    - listitem: \"schema_version (required): const 1.0.0\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Blueprint-authored content fields",
+        "id (required): string",
+        "scope (required): object",
+        "space (required): const profile",
+        "created_at (required): string",
+        "expires_at: string",
+        "provenance: object",
+        "updated_at: string",
+        "record_type (required): const user_preference",
+        "schema_version (required): const 1.0.0",
+        "Author-declared field classification, persistence and sharing annotations"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "memory-lifecycle",
+      "width": 390,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-overview",
+      "width": 390,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-security",
+      "width": 390,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:df04b97d5ef942c91ad92bfb2d8116c9b562b928182a98d448dc3f6488ccad33",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-overview",
+      "width": 390,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Tool failure: Retry once after the initial failed attempt, then apply the phase-failure policy.",
+        "Phase failure: hand off control."
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "loop-security",
+      "width": 390,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:6e17b009cfa91c754f2d7483a5614f54d5261069378ceda6005cf6ac4f8ae9ec",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-phases",
+      "width": 390,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-overview",
+      "width": 390,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-security",
+      "width": 390,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- paragraph: A stored APDS report is present, but its publication-policy metadata is missing. Conformance cannot be established from that record.\n- list:\n  - listitem: \"Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Unknown. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Unknown. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph:\n  - text: \"Evidence state:\"\n  - code: validation_policy_unrecorded"
+      },
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Unknown. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Unknown. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:8b496d47d721a73ad65d351ac4589c116a956b45e0bd84dde998d9afebb2c63d",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC"
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "landing",
+      "width": 320,
+      "path": "/",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "",
+        "",
+        ": @zack/m5a-3b5ccfbea6-echo@2.0.0",
+        ": @zack/m5a-3b5ccfbea6-skill@1.0.0",
+        ": @zack/m5b-35f0b4d12a-knowledge@1.0.0",
+        ": @zack/m5b-35f0b4d12a-memory@1.0.0",
+        ": @zack/m5b-35f0b4d12a-profile@1.0.0",
+        ": @zack/m5b-35f0b4d12a-loop@1.0.0",
+        "publish: Publish a versioned artifact.",
+        "install: Resolve and install dependencies.",
+        "agent.lock: Record selected package versions.",
+        "run: Execute a single Tool.",
+        "harness: Execute a supported Agent Package.",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "category",
+      "width": 320,
+      "path": "/agent-package-management",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Identity: name + version",
+        "Composition: referenced parts",
+        "Behavior: declared intent",
+        "Requirements: compatibility",
+        "Git & repositories: Version and collaborate on source code.",
+        "npm & PyPI: Distribute JavaScript and Python libraries, respectively.",
+        "Agent frameworks & hosts: Build, configure, and execute agents in particular environments.",
+        "Model Context Protocol (MCP): A protocol for connecting applications and agents to external capabilities.",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-overview",
+      "width": 320,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Exact current authorized Component relationships",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared",
+        "Tools: Not declared",
+        "Knowledge: Not declared",
+        "Direct Memory read: Not declared",
+        "Direct Memory write: Not declared"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "agent-security",
+      "width": 320,
+      "path": "/agents/e5ac9c75-3ba3-42fa-b283-03f40136f1ab/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Direct Components: 6",
+        "Loop phases: 3",
+        "Outcome transitions: 5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:e7717663dab8af68a87023da18f3adfe46ba6c35523f35486006e49976d7bb34",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187292Z",
+        "Finished: 2026-11-21T02:00:00.593841Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: Registry install resolver and namespace authorization",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Harness support: Not evaluated",
+        "Local readiness: Not evaluated",
+        "",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "tool-overview",
+      "width": 320,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "tool-runtime": "- heading \"Runtime & execution\" [level=2]\n- paragraph: What AgentPM provisions and runs on your machine.\n- text: \"Runtime: node 20 Entrypoint: node main.js Timeout: Not declared Packaged files: 1\"\n- heading \"Environment\" [level=3]\n- paragraph: No environment variables declared.\n- paragraph: Declared by the author and read from your environment at run time. AgentPM neither supplies nor proxies credentials. Local runtime readiness is not evaluated here."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Runtime: node 20",
+        "Entrypoint: node main.js",
+        "Timeout: Not declared",
+        "Packaged files: 1"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "tool-security",
+      "width": 320,
+      "path": "/tools/0389c42e-03ad-40df-a651-2063eb3899cb/v2.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:78184fbf6ce6560cb7fc4893426c0b881e7f5f375d68080ea5896ef77d12043b",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-20 17:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-20T17:20:00.162380Z",
+        "Finished: 2026-11-20T17:25:00.391924Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: selected release artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "skill-overview",
+      "width": 320,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "skill-security",
+      "width": 320,
+      "path": "/skills/aa08107e-61c4-4902-a3a9-bbccf4e38e4d/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence"
+      },
+      "pairedFacts": [
+        "Tool dependencies: 1",
+        "",
+        "",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "knowledge-overview",
+      "width": 320,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "knowledge-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: File paths, hashes, and provenance\n  - heading \"Content metadata\" [level=3]\n  - paragraph: Documents prepared for direct context loading.\n  - list:\n    - listitem: \"Mode: Context mode\"\n    - listitem: \"Content type: documentation\"\n    - listitem: \"Language: Not declared\"\n  - heading \"Context summary\" [level=4]\n  - list:\n    - listitem: \"Recorded document count: 1\"\n    - listitem: \"Total bytes: 93 B\"\n    - listitem:\n      - text: \"Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847\"\n      - button \"Copy full Content hash\"\n      - status\n  - heading \"Documents\" [level=4]\n  - list:\n    - listitem:\n      - code: knowledge/docs/context.md\n      - paragraph: Starter context document.\n      - list:\n        - listitem: \"Content type: text/markdown\"\n        - listitem: \"Role: context\"\n        - listitem: \"Bytes: 93 B\"\n        - listitem:\n          - text: \"SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132\"\n          - button \"Copy full SHA-256\"\n          - status\n  - paragraph: Recorded package metadata; local content freshness and readiness are not evaluated here.\n  - heading \"Retrieval metadata\" [level=3]\n  - paragraph: Direct-context consumption and authored retrieval hints.\n  - paragraph: This is a direct-context bundle. Vector search is not offered for this mode.\n  - heading \"Retrieval defaults\" [level=4]\n  - list:\n    - listitem: \"Strategy: full_context\"\n    - listitem: \"Default top K: Not declared\"\n    - listitem: \"Score threshold: Not declared\"\n    - listitem: \"Return citations: Not declared\"\n  - paragraph: Authored settings and recorded build data, not a successful retrieval or a provisioned local index.\n  - heading \"Build provenance\" [level=3]\n  - paragraph: No build provenance declared for this version."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Mode: Context mode",
+        "Content type: documentation",
+        "Language: Not declared",
+        "Recorded document count: 1",
+        "Total bytes: 93 B",
+        "Content hash: sha256:91f88a9669241bce6d79b3e0b785965a81360c22087fcc1241ccef3c58bc0847",
+        "",
+        "Content type: text/markdown",
+        "Role: context",
+        "Bytes: 93 B",
+        "SHA-256: sha256:9501d1f636094ebcf5d2cf733065949b1207c3bbcf2106db52c7431cb9ac4132",
+        "",
+        "Strategy: full_context",
+        "Default top K: Not declared",
+        "Score threshold: Not declared",
+        "Return citations: Not declared"
+      ],
+      "copyControls": 2,
+      "axe": []
+    },
+    {
+      "family": "knowledge-security",
+      "width": 320,
+      "path": "/knowledge/9172bbc6-fbce-402c-8661-5cb928083aa9/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Documents: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:a1203d3a7743f2ad0d2c8bab570f61095652189f570019cd01d0c17ae90fc966",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187276Z",
+        "Finished: 2026-11-21T02:00:00.422579Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-overview",
+      "width": 320,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-technical": "- group:\n  - heading \"Technical details & build metadata\" [level=2]\n  - text: Scope definitions, record schemas and recorded contract build data\n  - heading \"Scopes\" [level=3]\n  - list:\n    - listitem: \"user: The user whose memory is being retained.\"\n  - heading \"Record type declarations\" [level=3]\n  - heading \"user_preference\" [level=4]\n  - paragraph: Durable structured preferences for one user.\n  - list:\n    - listitem: \"Schema version: 1.0.0\"\n    - listitem: \"Schema path: schemas/user-preference.schema.json\"\n  - heading \"Recorded build metadata\" [level=3]\n  - paragraph: Packaged build data, separate from Registry verification and local runtime readiness.\n  - list:\n    - listitem: \"Build type: agentpm-memory-contracts\"\n    - listitem: \"Format version: 1\"\n    - listitem: \"Contract count: 1\"\n    - listitem: \"Built at: 2026-11-21T01:47:46Z\"\n    - listitem: \"AgentPM version: 0.1.47\"\n    - listitem: \"Manifest path: agent.json\"\n    - listitem:\n      - text: \"Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\"\n      - button \"Copy full Source manifest hash\"\n      - status\n    - listitem:\n      - text: \"Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\"\n      - button \"Copy full Source schemas hash\"\n      - status\n    - listitem:\n      - text: \"Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\"\n      - button \"Copy full Source contract inputs hash\"\n      - status\n    - listitem:\n      - text: \"Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\"\n      - button \"Copy full Contracts index hash\"\n      - status\n    - listitem:\n      - text: \"Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\"\n      - button \"Copy full Contracts hash\"\n      - status\n  - heading \"Source schemas\" [level=4]\n  - list:\n    - listitem: \"Path: schemas/user-preference.schema.json\"\n    - listitem:\n      - text: \"SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      - button \"Copy full SHA-256\"\n      - status\n  - group: \"Complete build metadata { \\\"type\\\": \\\"agentpm-memory-contracts\\\", \\\"format_version\\\": 1, \\\"manifest_path\\\": \\\"agent.json\\\", \\\"source_manifest_hash\\\": \\\"sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817\\\", \\\"source_schemas_hash\\\": \\\"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\\\", \\\"source_contract_inputs_hash\\\": \\\"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\\\", \\\"contracts_index_hash\\\": \\\"sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd\\\", \\\"contracts_hash\\\": \\\"sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3\\\", \\\"contract_count\\\": 1, \\\"source_schemas\\\": [ { \\\"path\\\": \\\"schemas/user-preference.schema.json\\\", \\\"sha256\\\": \\\"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\\\" } ], \\\"built_at\\\": \\\"2026-11-21T01:47:46Z\\\", \\\"agentpm_version\\\": \\\"0.1.47\\\" }\"\n  - group: \"Complete packaged contract index { \\\"type\\\": \\\"agentpm-memory-contract-index\\\", \\\"format_version\\\": 1, \\\"contracts\\\": [ { \\\"space\\\": \\\"profile\\\", \\\"record_type\\\": \\\"user_preference\\\", \\\"schema_version\\\": \\\"1.0.0\\\", \\\"model\\\": \\\"document\\\", \\\"source_schema\\\": \\\"schemas/user-preference.schema.json\\\", \\\"path\\\": \\\"memory/contracts/profile.user_preference.schema.json\\\" } ] }\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Scopes: user",
+        "Retrieval: key",
+        "user: The user whose memory is being retained.",
+        "Schema version: 1.0.0",
+        "Schema path: schemas/user-preference.schema.json",
+        "Build type: agentpm-memory-contracts",
+        "Format version: 1",
+        "Contract count: 1",
+        "Built at: 2026-11-21T01:47:46Z",
+        "AgentPM version: 0.1.47",
+        "Manifest path: agent.json",
+        "Source manifest hash: sha256:130dbc66d3e0fcfe14a245dae306191d37444ba6be882479cad8ee2098402817",
+        "",
+        "Source schemas hash: sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+        "",
+        "Source contract inputs hash: sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991",
+        "",
+        "Contracts index hash: sha256:9738aef1e7cf4c851af4fbcb871fe7a52e6fd302d6343de9524adac176f0f5bd",
+        "",
+        "Contracts hash: sha256:f45bd9f02cae8ec44c00a33333259cc0934e353170b6b390bebd6f26328d60e3",
+        "",
+        "Path: schemas/user-preference.schema.json",
+        "SHA-256: sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908",
+        ""
+      ],
+      "copyControls": 6,
+      "axe": []
+    },
+    {
+      "family": "memory-security",
+      "width": 320,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:92ee623dcbdf6ad50f7c119b50a55cf8145ba00ffc48793db97f114ac4b42342",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187258Z",
+        "Finished: 2026-11-21T02:00:00.332824Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "memory-contracts",
+      "width": 320,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/contracts",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "memory-contract-envelope": "- group:\n  - text: Standard record envelope\n  - paragraph: Packaged IDs, scope and record metadata, separate from Blueprint content.\n  - list:\n    - listitem: \"id (required): string\"\n    - listitem: \"scope (required): object\"\n    - listitem: \"space (required): const profile\"\n    - listitem: \"created_at (required): string\"\n    - listitem: \"expires_at: string\"\n    - listitem: \"provenance: object\"\n    - listitem: \"updated_at: string\"\n    - listitem: \"record_type (required): const user_preference\"\n    - listitem: \"schema_version (required): const 1.0.0\""
+      },
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        "",
+        "Blueprint-authored content fields",
+        "id (required): string",
+        "scope (required): object",
+        "space (required): const profile",
+        "created_at (required): string",
+        "expires_at: string",
+        "provenance: object",
+        "updated_at: string",
+        "record_type (required): const user_preference",
+        "schema_version (required): const 1.0.0",
+        "Author-declared field classification, persistence and sharing annotations"
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "memory-lifecycle",
+      "width": 320,
+      "path": "/memory/e6e4ced0-b558-48ca-88fb-8ae33f84e9be/v1.0.0/lifecycle",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Spaces: 1",
+        "Record types: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-overview",
+      "width": 320,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "profile-security",
+      "width": 320,
+      "path": "/profiles/77752e3d-5c08-4789-b844-36528aeb8f73/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Objectives: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:df04b97d5ef942c91ad92bfb2d8116c9b562b928182a98d448dc3f6488ccad33",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187285Z",
+        "Finished: 2026-11-21T02:00:00.503789Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-overview",
+      "width": 320,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Tool failure: Retry once after the initial failed attempt, then apply the phase-failure policy.",
+        "Phase failure: hand off control."
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "loop-security",
+      "width": 320,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- list:\n  - listitem: \"Standalone: Passed. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Passed. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Passed. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n  - text: · Evaluation time not recorded\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph: Runner behavior was not evaluated."
+      },
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Passed. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Passed. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Passed. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:6e17b009cfa91c754f2d7483a5614f54d5261069378ceda6005cf6ac4f8ae9ec",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-21 02:00 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-21T01:55:00.187300Z",
+        "Finished: 2026-11-21T02:00:00.669999Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        ""
+      ],
+      "copyControls": 1,
+      "axe": []
+    },
+    {
+      "family": "loop-phases",
+      "width": 320,
+      "path": "/loops/c5b5c822-e301-4d33-8003-f8a028e49983/v1.0.0/phases",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Phases: 3",
+        "Outcome transitions: 5",
+        "Checkpoints: 1",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-overview",
+      "width": 320,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/overview",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {},
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        ""
+      ],
+      "copyControls": 0,
+      "axe": []
+    },
+    {
+      "family": "template-security",
+      "width": 320,
+      "path": "/templates/b9f06ff5-7dda-4add-be2e-d05d1069c213/v0.1.0/security",
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "descriptionLists": 0,
+      "snapshots": {
+        "health-apds-conformance": "- heading \"APDS conformance\" [level=4]\n- paragraph: Validation is reported by scope, not as one universal pass.\n- paragraph: A stored APDS report is present, but its publication-policy metadata is missing. Conformance cannot be established from that record.\n- list:\n  - listitem: \"Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.\"\n  - listitem: \"Packaged content: Unknown. Required files inside the published artifact and their declared relationships.\"\n  - listitem: \"Resolved composition: Unknown. Selected dependency versions and the relationships between them.\"\n- paragraph:\n  - text: \"Source:\"\n  - code: version.apds_validation\n- group:\n  - text: What do these checks mean?\n  - paragraph: APDS defines what a package declares and how those declarations are interpreted. A check can pass one scope while another remains unevaluated.\n  - paragraph: These results are reported by the Registry for this version. They do not prove a particular Runner supports it, that your machine is ready to run it, or that its contents are safe.\n  - link \"Read the APDS conformance guide →\":\n    - /url: /standards/agentpm/1.0.0#evaluation-levels-and-evidence\n- paragraph:\n  - text: \"Evidence state:\"\n  - code: validation_policy_unrecorded"
+      },
+      "pairedFacts": [
+        "Variables: 1",
+        "Suggested commands: 1",
+        "",
+        "",
+        "Source: version.manifest.standard and reconciled version.standard_*",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Standalone: Unknown. Manifest structure and rules that can be checked without dependencies.",
+        "Packaged content: Unknown. Required files inside the published artifact and their declared relationships.",
+        "Resolved composition: Unknown. Selected dependency versions and the relationships between them.",
+        "Source: canonical release document and stored manifest/resolution/artifact inventory",
+        "Observer: Registry",
+        "Named check: Release digest",
+        "Trust context: Registry stored release metadata",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Author signature",
+        "Trust context: Registry namespace signer history; Ed25519 and exact statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Verification recorded: 2026-12-08 03:58 UTC",
+        "Source: stored provenance and Stage 1 verification contracts",
+        "Observer: Registry",
+        "Named check: Registry attestation",
+        "Trust context: Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Coverage: 1 of 1 artifacts",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "",
+        "Source: version artifact inventory",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Bound digest: sha256:8b496d47d721a73ad65d351ac4589c116a956b45e0bd84dde998d9afebb2c63d",
+        "Source: version/artifact scan rows; GuardDuty tag polling",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Evaluated: 2026-11-18 23:25 UTC",
+        "Progress: complete",
+        "Result: clean",
+        "Started: 2026-11-18T23:20:00.094684Z",
+        "Finished: 2026-11-18T23:25:00.667521Z",
+        "Source: selected version license metadata",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.published_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC",
+        "Source: version.status and yanked_ts",
+        "Observer: Registry",
+        "Observed: 2026-12-08 03:58 UTC"
+      ],
+      "copyControls": 1,
+      "axe": []
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/environment"
+    }
+  ],
+  "scope": "Real local selected-release pages with expanded disclosures; native AX/keyboard checks, no manual screen-reader or account-write claim."
+}
