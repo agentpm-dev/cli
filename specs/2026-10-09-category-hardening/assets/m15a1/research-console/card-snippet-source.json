@@ -1,0 +1,6 @@
+{
+  "source": "https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/v0.1.2/overview",
+  "observed_at": "2026-12-10T02:24:35.809313+00:00",
+  "method": "Read actual SSR Markdown snippet from the production detail page share control; no hand-assembled URL.",
+  "markdown": "[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)"
+}

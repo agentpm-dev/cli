@@ -1,0 +1,103 @@
+{
+  "complete": true,
+  "artifacts": [
+    {
+      "id": "dep-0",
+      "kind": "tool",
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.3",
+      "manifest": "resolved-manifests/robots-aware-crawl-0.1.3.json"
+    },
+    {
+      "id": "dep-1",
+      "kind": "tool",
+      "identity": "@zack/table-extract",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/table-extract-0.1.1.json"
+    },
+    {
+      "id": "dep-2",
+      "kind": "tool",
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "manifest": "resolved-manifests/summarize-text-0.1.11.json"
+    },
+    {
+      "id": "dep-3",
+      "kind": "tool",
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.2",
+      "manifest": "resolved-manifests/markdown-chunk-0.1.2.json"
+    },
+    {
+      "id": "dep-4",
+      "kind": "tool",
+      "identity": "@zack/document-convert",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/document-convert-0.1.1.json"
+    },
+    {
+      "id": "dep-5",
+      "kind": "skill",
+      "identity": "@zack/research-brief-playbook",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/research-brief-playbook-0.1.1.json"
+    },
+    {
+      "id": "dep-6",
+      "kind": "tool",
+      "identity": "@zack/translate-text",
+      "version": "0.1.4",
+      "manifest": "resolved-manifests/translate-text-0.1.4.json"
+    },
+    {
+      "id": "dep-7",
+      "kind": "tool",
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.4",
+      "manifest": "resolved-manifests/web-page-extract-0.1.4.json"
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "field": "/tools/0",
+      "to": "dep-6"
+    },
+    {
+      "from": "root",
+      "field": "/skills/0",
+      "to": "dep-5"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/0",
+      "to": "dep-7"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/1",
+      "to": "dep-0"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/2",
+      "to": "dep-4"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/3",
+      "to": "dep-1"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/4",
+      "to": "dep-3"
+    },
+    {
+      "from": "dep-5",
+      "field": "/tools/5",
+      "to": "dep-2"
+    }
+  ]
+}

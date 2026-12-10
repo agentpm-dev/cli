@@ -1,0 +1,239 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "markdown-chunk-0.1.2-python311.release.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": "any",
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+  "artifact_size": 5158,
+  "manifest_digest": "sha256:b6ccc564286b4535caa705477a96b5d2fefb04b2c330312e9b00859eb1bc4726",
+  "python_resolution_digest": null,
+  "diagnostics": [
+    {
+      "code": "collection_omitted",
+      "severity": "info",
+      "path": "markdown_chunk/__pycache__",
+      "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+      "help": "To include intentionally, list this exact file or directory in manifest.files.",
+      "rule": "environment_directory"
+    }
+  ],
+  "metadata": {
+    "artifact": {
+      "diagnostics": [
+        {
+          "code": "collection_omitted",
+          "help": "To include intentionally, list this exact file or directory in manifest.files.",
+          "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+          "path": "markdown_chunk/__pycache__",
+          "rule": "environment_directory",
+          "severity": "info"
+        }
+      ],
+      "format": "tar.gz",
+      "target": "any"
+    },
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Split markdown or text into deterministic chunks with heading context, overlap, and fallback subdivision for oversized content.",
+      "entrypoint": {
+        "args": [
+          "-u",
+          "-m",
+          "markdown_chunk"
+        ],
+        "command": "python",
+        "timeout_ms": 30000
+      },
+      "files": [
+        "markdown_chunk/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "max_chars": {
+            "default": 1200,
+            "description": "Target maximum number of characters per chunk. Oversized sections fall back through paragraph, sentence, and window splitting.",
+            "maximum": 50000,
+            "minimum": 100,
+            "type": "integer"
+          },
+          "overlap": {
+            "default": 150,
+            "description": "Number of trailing characters to carry into the next chunk for continuity.",
+            "maximum": 5000,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "source_id": {
+            "description": "Optional stable identifier for the source document; copied into each chunk.",
+            "type": "string"
+          },
+          "strategy": {
+            "default": "hybrid",
+            "description": "Chunking strategy: heading preserves section boundaries when possible, paragraph prefers paragraph breaks, hybrid mixes both before falling back further.",
+            "enum": [
+              "heading",
+              "paragraph",
+              "hybrid"
+            ],
+            "type": "string"
+          },
+          "text": {
+            "description": "Markdown or plain text to chunk.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "markdown-chunk",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "chunks": {
+                "description": "Ordered list of generated chunks.",
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "char_count": {
+                      "description": "Character count of the chunk text.",
+                      "type": "integer"
+                    },
+                    "end_offset": {
+                      "description": "Character offset in the source text where this chunk ends.",
+                      "type": "integer"
+                    },
+                    "heading_path": {
+                      "description": "Heading ancestry active at the point this chunk was generated.",
+                      "items": {
+                        "description": "One heading segment in the heading path.",
+                        "type": "string"
+                      },
+                      "type": "array"
+                    },
+                    "id": {
+                      "description": "Deterministic chunk identifier derived from offsets and content.",
+                      "type": "string"
+                    },
+                    "source_id": {
+                      "description": "Optional source identifier copied from the input.",
+                      "type": "string"
+                    },
+                    "start_offset": {
+                      "description": "Character offset in the source text where this chunk begins.",
+                      "type": "integer"
+                    },
+                    "text": {
+                      "description": "Chunk text content.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "text",
+                    "heading_path",
+                    "start_offset",
+                    "end_offset",
+                    "char_count"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "metadata": {
+                "additionalProperties": true,
+                "description": "Summary metadata about the chunking run, including fallback behavior used to respect max_chars.",
+                "type": "object"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when chunk generation succeeded."
+              }
+            },
+            "required": [
+              "ok",
+              "chunks",
+              "metadata"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "details": {
+                    "additionalProperties": true,
+                    "description": "Optional structured context about the failure.",
+                    "type": "object"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when input validation or chunk generation failed."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.2"
+    },
+    "readme": {
+      "content": "# markdown-chunk\n\nSplit markdown or plain text into deterministic chunks with heading context and offsets.\n\n## Why install it\n\nChunking is a repeated preprocessing step for retrieval, summarization, and memory ingestion. This tool gives you a portable chunk contract instead of one-off chunking logic per agent.\n\n## Inputs\n\n- `text`: markdown or plain text to chunk\n- `strategy`: `heading`, `paragraph`, or `hybrid`\n- `max_chars`: target maximum characters per chunk\n- `overlap`: trailing character overlap carried into the next chunk when a split occurs\n- `source_id`: optional source identifier copied into emitted chunks\n\n## Outputs\n\n- `chunks`: ordered chunk list with text, heading path, offsets, char count, and stable ID\n- `metadata`: summary information including chunk count, strategy, overlap, and fallback order\n\n## How it chunks\n\nThe tool tries to preserve structure first, then falls back only when content would exceed `max_chars`:\n\n1. headings\n2. paragraphs\n3. sentences\n4. fixed-size windows\n\nWhen a chunk overflows, the configured `overlap` is carried into the next chunk for continuity.\n\n## Local development\n\nRequires Python **3.11 or newer**, `uv`, and an APDS-aware AgentPM CLI. From this directory, `uv run` prepares the local development environment. The installed Tool uses Python's module entrypoint from its package root and has no third-party Python dependencies.\n\nThe source code for this tool can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-python/markdown-chunk)\n\nTest:\n\n```bash\nuv run python -m unittest discover -s tests -p 'test_*.py'\n```\n\n## Example invocation\n\n```bash\nuv run python -u -m markdown_chunk < input.json\n```\n\nWith input.json containing:\n\n```json\n{\n  \"text\": \"# Intro\\n\\nHello world\",\n  \"strategy\": \"hybrid\"\n}\n```\n\n## Validate and package\n\nFrom this directory:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe archive includes this README and the declared runtime files. Packaging does\nnot publish or execute the Tool.\n\n## Install and run\n\nFrom a consumer workspace after publication:\n\n```bash\nagentpm install @zack/markdown-chunk@0.1.2\nagentpm run @zack/markdown-chunk@0.1.2 --input-file input.json\n```\n\nUse input matching the example above. This Tool processes supplied text locally.\n",
+      "path": "README.md",
+      "sha256": "a7dcb46ae7f5dffb1179fe29995d4ece9f40dd31d81307c5c062e8d0499149d7"
+    },
+    "sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+    "size": 5158,
+    "skill_manual": null
+  }
+}

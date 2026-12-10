@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-10T01:49:00.108398+00:00",
+  "no_credentials_or_mutation_handler": true,
+  "results": [
+    {
+      "case": "inline-backticks",
+      "status": 403,
+      "ray_id": "a6789725fd8e584c-DEN"
+    },
+    {
+      "case": "fenced-module-command",
+      "status": 405,
+      "ray_id": "a6789726fea4859e-DEN"
+    },
+    {
+      "case": "fenced-test-command",
+      "status": 405,
+      "ray_id": "a6789727de88e777-DEN"
+    },
+    {
+      "case": "document-convert-without-inline-command",
+      "status": 405,
+      "ray_id": "a6789728b8137c34-DEN"
+    },
+    {
+      "case": "table-extract-without-inline-command",
+      "status": 405,
+      "ray_id": "a6789729c8b47c2c-DEN"
+    },
+    {
+      "case": "markdown-chunk-without-inline-command",
+      "status": 405,
+      "ray_id": "a678972b5e9e7c25-DEN"
+    }
+  ]
+}

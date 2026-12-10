@@ -1,10 +1,10 @@
 {
-  "planning_only": true,
+  "planning_only": false,
   "owner_requested_transitive_consumer_updates": true,
-  "package_count": 17,
+  "package_count": 27,
   "package_counts_by_kind": {
-    "tool": 1,
-    "skill": 2,
+    "tool": 10,
+    "skill": 3,
     "knowledge": 1,
     "memory": 1,
     "profile": 1,
@@ -18,29 +18,80 @@
       "kind": "tool",
       "directory": "tools-python/summarize-text",
       "current_published_version": "0.1.11",
-      "proposed_new_version": "0.1.12",
+      "proposed_new_version": null,
       "standard_action": "preserve existing declaration",
       "dependency_updates": [],
-      "reference_files": [
-        "tools-python/summarize-text/README.md"
-      ],
+      "reference_files": ["tools-python/summarize-text/README.md"],
       "specific_tasks": [
-        "Synchronize `pyproject.toml` with the new package version; prepare/review `agent.lock` through the real authoring command, never by editing hashes. Retain the existing Tool implementation, environment requirements and input/output contract.",
-        "Build the currently supported Python target archives through the existing release workflow; run `tests/test_tool.py`, release-selector checks and clean installed Tool verification. Record any real provider calls/cost separately from Registry authentication."
-      ]
+        "Verify existing APDS declaration, README/usage, packaged files and exact dependency state without changing package content.",
+        "Compare strict local build digest to the published attested digest; trusted clean install and frozen replay.",
+        "Retain the current version: no new tag, publication, Card or runtime/source change is needed."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "reuse_verified_existing",
+      "target_version": "0.1.11",
+      "originally_proposed_new_version": "0.1.12",
+      "verification_status": "complete",
+      "release_reason": "Already declares APDS; no Card applies; unchanged source builds byte-identical published content.",
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/issue-triage-playbook",
       "kind": "skill",
       "directory": "skill-packages/issue-triage-playbook",
       "current_published_version": "0.1.1",
-      "proposed_new_version": "0.1.2",
+      "proposed_new_version": null,
       "standard_action": "preserve existing declaration",
       "dependency_updates": [],
       "reference_files": [],
       "specific_tasks": [
-        "Keep the unchanged `@zack/github-issues@0.1.2` dependency. Check `SKILL.md`, `references/` and `scripts/run.sh` against that exact Tool contract; correct stale version instructions without changing the procedure."
-      ]
+        "Verify existing APDS declaration, README/usage, packaged files and exact dependency state without changing package content.",
+        "Compare strict local build digest to the published attested digest; trusted clean install and frozen replay.",
+        "Retain the current version: no new tag, publication, Card or runtime/source change is needed."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "reuse_verified_existing",
+      "target_version": "0.1.1",
+      "originally_proposed_new_version": "0.1.2",
+      "verification_status": "complete",
+      "release_reason": "Already declares APDS; no Card applies; unchanged source builds byte-identical published content.",
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/devwork-maintainer-guide",
@@ -56,7 +107,37 @@
       "specific_tasks": [
         "Verify the existing source/chunk/vector/index counts, associations and hashes. Preserve corpus contents and example 4-D vectors; refresh build/provenance metadata only if actual build inputs require it. Do not re-embed or rebuild the separate `agentpm-docs` corpus here.",
         "Keep the README clear that the example vectors/index declaration do not establish a configured retrieval service; verify with Knowledge inspection and packaged-content checks."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1",
+      "verification_status": "complete",
+      "prepared_archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "preparation_evidence": "devwork-maintainer-guide/final-summary.json",
+      "published_new_version": true,
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "registry_version_id": 143,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/devwork-maintainer-state",
@@ -69,7 +150,37 @@
       "reference_files": [],
       "specific_tasks": [
         "Run the existing Memory build and inspect paths; refresh `memory/build.json`, `memory/contracts/index.json` and generated contract files from the unchanged authored schemas as needed for the new package version. Do not invent build timestamps/hashes or introduce live Memory records."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1",
+      "verification_status": "complete",
+      "prepared_archive_sha256": "7af88210bc00439d35316056c74e9090a4b3455a94c4eebe2791d835573d5c99",
+      "preparation_evidence": "devwork-maintainer-state/final-summary.json",
+      "published_new_version": true,
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+      "registry_version_id": 144,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/devwork-maintainer-style",
@@ -82,7 +193,37 @@
       "reference_files": [],
       "specific_tasks": [
         "Preserve the authored Profile identity, guidance, constraints and compatibility hints; update only packaging/terminology/usage documentation needed for the new declared release. Do not imply enforcement by a model or Runner."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1",
+      "verification_status": "complete",
+      "prepared_archive_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "preparation_evidence": "devwork-maintainer-style/final-summary.json",
+      "published_new_version": true,
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "registry_version_id": 145,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/devwork-triage-loop",
@@ -95,7 +236,295 @@
       "reference_files": [],
       "specific_tasks": [
         "Preserve the authored phases, outcomes, transitions, policies and terminal behavior. Validate the same graph and its use by the republished Agent; do not add checkpoints or redesign the workflow."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1",
+      "verification_status": "complete",
+      "prepared_archive_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "preparation_evidence": "devwork-triage-loop/final-summary.json",
+      "published_new_version": true,
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "registry_version_id": 146,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/web-page-extract",
+      "kind": "tool",
+      "directory": "tools-node/web-page-extract",
+      "current_published_version": "0.1.3",
+      "proposed_new_version": "0.1.4",
+      "target_version": "0.1.4",
+      "standard_action": "add agentpm/1.0.0 declaration",
+      "dependency_updates": [],
+      "reference_files": ["tools-node/web-page-extract/README.md"],
+      "specific_tasks": [
+        "Repair missing declared README in actual archive; preserve implementation and historical bytes.",
+        "Synchronize project version/schema/standard and reviewed dependency/build metadata.",
+        "Run existing tests, strict lint/package, installed smoke and actual dependency-content validation.",
+        "Prepare direct CLI owner publication; verify Registry, trusted install/frozen, old digests and README afterward."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "release_reason": "Additional owner-approved README setup correction after the initial packaging repair was published.",
+      "published_new_version": true,
+      "prepared_archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+      "preparation_evidence": "tool-batch-final-summary.json",
+      "initial_historical_version": "0.1.2",
+      "intermediate_owner_publication": {
+        "version": "0.1.3",
+        "artifact_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+        "observed_attested": true,
+        "source": "new-release-security.json"
+      },
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.4",
+      "published_artifact_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+      "registry_version_id": 149,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "kind": "tool",
+      "directory": "tools-node/robots-aware-crawl",
+      "current_published_version": "0.1.2",
+      "proposed_new_version": "0.1.3",
+      "target_version": "0.1.3",
+      "standard_action": "add agentpm/1.0.0 declaration",
+      "dependency_updates": [],
+      "reference_files": ["tools-node/robots-aware-crawl/README.md"],
+      "specific_tasks": [
+        "Repair missing declared README in actual archive; preserve implementation and historical bytes.",
+        "Synchronize project version/schema/standard and reviewed dependency/build metadata.",
+        "Run existing tests, strict lint/package, installed smoke and actual dependency-content validation.",
+        "Prepare direct CLI owner publication; verify Registry, trusted install/frozen, old digests and README afterward."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "release_reason": "Additional owner-approved README setup correction after the initial packaging repair was published.",
+      "published_new_version": true,
+      "prepared_archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+      "preparation_evidence": "tool-batch-final-summary.json",
+      "initial_historical_version": "0.1.1",
+      "intermediate_owner_publication": {
+        "version": "0.1.2",
+        "artifact_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+        "observed_attested": true,
+        "source": "new-release-security.json"
+      },
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.3",
+      "published_artifact_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+      "registry_version_id": 150,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/document-convert",
+      "kind": "tool",
+      "directory": "tools-python/document-convert",
+      "current_published_version": "0.1.0",
+      "proposed_new_version": "0.1.1",
+      "target_version": "0.1.1",
+      "standard_action": "add agentpm/1.0.0 declaration",
+      "dependency_updates": [],
+      "reference_files": ["tools-python/document-convert/README.md"],
+      "specific_tasks": [
+        "Repair missing declared README in actual archive; preserve implementation and historical bytes.",
+        "Synchronize project version/schema/standard and reviewed dependency/build metadata.",
+        "Run existing tests, strict lint/package, installed smoke and actual dependency-content validation.",
+        "Prepare direct CLI owner publication; verify Registry, trusted install/frozen, old digests and README afterward.",
+        "Owner-authorized module entrypoint refactor completed; Python main() business/error semantics preserved and native CLI fixture smoke passes."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "release_reason": "Real selected-dependency packaged validation fails APDS-ID-004: declared README absent.",
+      "published_new_version": true,
+      "prepared_archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+      "preparation_evidence": "tool-batch-final-summary.json",
+      "owner_approved_entrypoint_change": "python -u -m document_convert; relative import, no sys.path bootstrap",
+      "readme_request_filter_fix": "Removed redundant inline backtick-formatted Python command from prose; fenced runnable examples unchanged, final full README diagnostic passes.",
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+      "registry_version_id": 151,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/table-extract",
+      "kind": "tool",
+      "directory": "tools-python/table-extract",
+      "current_published_version": "0.1.0",
+      "proposed_new_version": "0.1.1",
+      "target_version": "0.1.1",
+      "standard_action": "add agentpm/1.0.0 declaration",
+      "dependency_updates": [],
+      "reference_files": ["tools-python/table-extract/README.md"],
+      "specific_tasks": [
+        "Repair missing declared README in actual archive; preserve implementation and historical bytes.",
+        "Synchronize project version/schema/standard and reviewed dependency/build metadata.",
+        "Run existing tests, strict lint/package, installed smoke and actual dependency-content validation.",
+        "Prepare direct CLI owner publication; verify Registry, trusted install/frozen, old digests and README afterward.",
+        "Owner-authorized module entrypoint refactor completed; Python main() business/error semantics preserved and native CLI fixture smoke passes."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "release_reason": "Real selected-dependency packaged validation fails APDS-ID-004: declared README absent.",
+      "published_new_version": true,
+      "prepared_archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+      "preparation_evidence": "tool-batch-final-summary.json",
+      "owner_approved_entrypoint_change": "python -u -m table_extract; relative import, no sys.path bootstrap",
+      "readme_request_filter_fix": "Removed redundant inline backtick-formatted Python command from prose; fenced runnable examples unchanged, final full README diagnostic passes.",
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+      "registry_version_id": 152,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "kind": "tool",
+      "directory": "tools-python/markdown-chunk",
+      "current_published_version": "0.1.1",
+      "proposed_new_version": "0.1.2",
+      "target_version": "0.1.2",
+      "standard_action": "add agentpm/1.0.0 declaration",
+      "dependency_updates": [],
+      "reference_files": ["tools-python/markdown-chunk/README.md"],
+      "specific_tasks": [
+        "Repair missing declared README in actual archive; preserve implementation and historical bytes.",
+        "Synchronize project version/schema/standard and reviewed dependency/build metadata.",
+        "Run existing tests, strict lint/package, installed smoke and actual dependency-content validation.",
+        "Prepare direct CLI owner publication; verify Registry, trusted install/frozen, old digests and README afterward.",
+        "Owner-authorized module entrypoint refactor completed; Python main() business/error semantics preserved and native CLI fixture smoke passes."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "release_reason": "Real selected-dependency packaged validation fails APDS-ID-004: declared README absent.",
+      "published_new_version": true,
+      "prepared_archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+      "preparation_evidence": "tool-batch-final-summary.json",
+      "owner_approved_entrypoint_change": "python -u -m markdown_chunk; relative import, no sys.path bootstrap",
+      "readme_request_filter_fix": "Removed redundant inline backtick-formatted Python command from prose; fenced runnable examples unchanged, final full README diagnostic passes.",
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.2",
+      "published_artifact_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+      "registry_version_id": 153,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/research-brief-playbook",
@@ -109,7 +538,37 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/web-page-extract",
+          "version": "0.1.2",
+          "new_version": "0.1.4"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/robots-aware-crawl",
+          "version": "0.1.1",
+          "new_version": "0.1.3"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/document-convert",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/table-extract",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/markdown-chunk",
+          "version": "0.1.1",
+          "new_version": "0.1.2"
         }
       ],
       "reference_files": [
@@ -120,7 +579,42 @@
       ],
       "specific_tasks": [
         "Update the summarizer pin in the Skill manifest and any corresponding `SKILL.md`, `references/` or scripts. Retain the other Tool pins and research procedure; verify inherited Tool resolution against the new exact summarizer."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false,
+        "additional_requirement": "Refresh exact pins when resumed; migration/incomplete-state commentary removed from public Skill README now."
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1",
+      "verification_status": "complete",
+      "preparation_evidence": "research-brief-playbook/retry-summary.json",
+      "published_new_version": true,
+      "resolved_validation_limit": null,
+      "prepared_artifact_is_current_publish_handoff": false,
+      "superseded_preparation_archive_sha256": "4c4cbf48380f2c65be10a7249965ee074edf03cc64c3088af694fc6622a08915",
+      "owner_web_acceptance": true,
+      "postpublication_evidence": "completed-through-research-skill.json",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+      "registry_version_id": 154,
+      "prepared_archive_sha256": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+      "publication_state": "published; no pending publish handoff",
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/devwork-copilot",
@@ -134,13 +628,7 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.10",
-          "new_version": "0.1.12"
-        },
-        {
-          "field": "skills",
-          "identity": "@zack/issue-triage-playbook",
-          "version": "0.1.1",
-          "new_version": "0.1.2"
+          "new_version": "0.1.11"
         },
         {
           "field": "knowledge",
@@ -172,9 +660,312 @@
         "agent-packages/devwork-python/agent.json"
       ],
       "specific_tasks": [
-        "Update all six selected Component references together. Preserve existing binding identities and supplied consumer-context requirements; verify direct and Skill-inherited Tool resolution without widening access.",
+        "Update the changed selected Component references together; retain the already-current triage Skill pin. Preserve existing binding identities and supplied consumer-context requirements; verify direct and Skill-inherited Tool resolution without widening access.",
         "Update the supplied-text example to the new Agent/Tool versions, state provider/cost prerequisites and expected report/trace evidence, and retain the distinction from live GitHub actions. It is a proposed configurable M15B starter, not a hardcoded permanent default or an already measured first-run success."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims",
+          "generated latest Card snippet"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": true,
+      "release_action": "republish",
+      "target_version": "0.1.11",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "prepared_archive_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "preparation_evidence": "agent-batch/preparation.json",
+      "api_validation_evidence": "devwork-copilot/api-publication-validation.json",
+      "preparation_completed_except_dependency_repairs": false,
+      "dependency_failures": [],
+      "card_snippet_source": "devwork-copilot/card-snippet-source.json",
+      "published_version": "0.1.11",
+      "published_artifact_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "registry_version_id": 155,
+      "postpublication_evidence": "agent-closeout/publication-install-verification.json",
+      "owner_web_acceptance": true,
+      "owner_local_markdown_preview_acceptance": true,
+      "github_camo_verified": false,
+      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/csv-query",
+      "kind": "tool",
+      "directory": "tools-python/csv-query",
+      "current_published_version": "0.1.4",
+      "proposed_new_version": "0.1.5",
+      "target_version": "0.1.5",
+      "standard_action": "add agentpm/1.0.0 declaration and pinned schema hint",
+      "dependency_updates": [],
+      "reference_files": [
+        "tools-python/csv-query/README.md",
+        "tools-python/csv-query/agent.json"
+      ],
+      "specific_tasks": [
+        "Include its declared README in the actual archive; preserve CSV behavior and schemas.",
+        "Owner-confirmed module entrypoint and relative imports implemented; original main AST, core bytes and behavior preserved."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "target_version_availability": "Observed in ops-repair-batch/prepublication-recheck.json; availability is not a reservation.",
+      "scope_authorization": "Owner authorized implementation and preparation; publication remains owner-run.",
+      "prepared_archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "preparation_evidence": "ops-repair-batch/final-summary.json",
+      "implementation_started": true,
+      "source_changes_complete": true,
+      "source_scope_authorization": "Owner authorized four Tool repairs and Slack Skill preparation to the publish handoff; Python module entrypoint preference reconfirmed.",
+      "published_version": "0.1.5",
+      "published_artifact_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
+      "owner_publication_reported": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/json-transform",
+      "kind": "tool",
+      "directory": "tools-python/json-transform",
+      "current_published_version": "0.1.1",
+      "proposed_new_version": "0.1.2",
+      "target_version": "0.1.2",
+      "standard_action": "add agentpm/1.0.0 declaration and pinned schema hint",
+      "dependency_updates": [],
+      "reference_files": [
+        "tools-python/json-transform/README.md",
+        "tools-python/json-transform/agent.json"
+      ],
+      "specific_tasks": [
+        "Include its declared README; the Agent currently selects older 0.1.0, whose archive fails. Preserve JSON transformation behavior and schemas.",
+        "Owner-confirmed module entrypoint and relative imports implemented; original main AST, core bytes and behavior preserved."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "target_version_availability": "Observed in ops-repair-batch/prepublication-recheck.json; availability is not a reservation.",
+      "scope_authorization": "Owner authorized implementation and preparation; publication remains owner-run.",
+      "prepared_archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "preparation_evidence": "ops-repair-batch/final-summary.json",
+      "implementation_started": true,
+      "source_changes_complete": true,
+      "source_scope_authorization": "Owner authorized four Tool repairs and Slack Skill preparation to the publish handoff; Python module entrypoint preference reconfirmed.",
+      "published_version": "0.1.2",
+      "published_artifact_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
+      "owner_publication_reported": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "kind": "tool",
+      "directory": "tools-node/slack-post-message",
+      "current_published_version": "0.1.2",
+      "proposed_new_version": "0.1.3",
+      "target_version": "0.1.3",
+      "standard_action": "add agentpm/1.0.0 declaration and pinned schema hint",
+      "dependency_updates": [],
+      "reference_files": [
+        "tools-node/slack-post-message/README.md",
+        "tools-node/slack-post-message/agent.json"
+      ],
+      "specific_tasks": [
+        "Include its declared README; the Slack Skill currently selects older 0.1.1, whose archive fails. Preserve Slack actions, schemas and authorization requirements."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "target_version_availability": "Observed in ops-repair-batch/prepublication-recheck.json; availability is not a reservation.",
+      "scope_authorization": "Owner authorized implementation and preparation; publication remains owner-run.",
+      "prepared_archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "preparation_evidence": "ops-repair-batch/final-summary.json",
+      "implementation_started": true,
+      "source_changes_complete": true,
+      "source_scope_authorization": "Owner authorized four Tool repairs and Slack Skill preparation to the publish handoff; Python module entrypoint preference reconfirmed.",
+      "published_version": "0.1.3",
+      "published_artifact_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
+      "owner_publication_reported": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/translate-text",
+      "kind": "tool",
+      "directory": "tools-node/translate-text",
+      "current_published_version": "0.1.4",
+      "proposed_new_version": "0.1.5",
+      "target_version": "0.1.5",
+      "standard_action": "add agentpm/1.0.0 declaration and pinned schema hint",
+      "dependency_updates": [],
+      "reference_files": [
+        "tools-node/translate-text/README.md",
+        "tools-node/translate-text/agent.json"
+      ],
+      "specific_tasks": [
+        "Include the declared LICENSE in the actual archive and verify any declared README; preserve translation/provider behavior and schemas."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "target_version_availability": "Observed in ops-repair-batch/prepublication-recheck.json; availability is not a reservation.",
+      "scope_authorization": "Owner authorized implementation and preparation; publication remains owner-run.",
+      "prepared_archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "preparation_evidence": "ops-repair-batch/final-summary.json",
+      "implementation_started": true,
+      "source_changes_complete": true,
+      "source_scope_authorization": "Owner authorized four Tool repairs and Slack Skill preparation to the publish handoff; Python module entrypoint preference reconfirmed.",
+      "published_version": "0.1.5",
+      "published_artifact_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
+      "owner_publication_reported": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "kind": "skill",
+      "directory": "skill-packages/slack-status-update",
+      "current_published_version": "0.1.0",
+      "proposed_new_version": "0.1.1",
+      "target_version": "0.1.1",
+      "standard_action": "add agentpm/1.0.0 declaration and pinned schema hint",
+      "dependency_updates": [
+        {
+          "field": "tools",
+          "identity": "@zack/slack-post-message",
+          "version": "0.1.1",
+          "new_version": "0.1.3"
+        }
+      ],
+      "reference_files": [
+        "skill-packages/slack-status-update/README.md",
+        "skill-packages/slack-status-update/agent.json"
+      ],
+      "specific_tasks": [
+        "Select the repaired published Slack Tool in a new Skill version; update dependency documentation and validate the actual Tool archive without executing live Slack actions."
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "target_version_availability": "Observed in ops-repair-batch/prepublication-recheck.json; availability is not a reservation.",
+      "scope_authorization": "Owner authorized implementation and preparation; publication remains owner-run.",
+      "prepared_archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "preparation_evidence": "ops-repair-batch/final-summary.json",
+      "implementation_started": true,
+      "source_changes_complete": true,
+      "source_scope_authorization": "Owner authorized four Tool repairs and Slack Skill preparation to the publish handoff; Python module entrypoint preference reconfirmed.",
+      "published_version": "0.1.1",
+      "published_artifact_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
+      "owner_publication_reported": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/ops-console",
@@ -188,15 +979,60 @@
           "field": "skills",
           "identity": "@zack/issue-triage-playbook",
           "version": "0.1.0",
-          "new_version": "0.1.2"
+          "new_version": "0.1.1"
         }
       ],
-      "reference_files": [
-        "agent-packages/ops-python/agent.json"
-      ],
+      "reference_files": ["agent-packages/ops-python/agent.json"],
       "specific_tasks": [
         "Update the selected Skill dependency and verify inherited Tools, existing phase bindings and Memory references against the new resolved graph. Preserve the other pinned packages and the operations workflow."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims",
+          "generated latest Card snippet"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": true,
+      "release_action": "republish",
+      "target_version": "0.1.6",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "prepared_archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "preparation_evidence": "remaining-agents/final-summary.json",
+      "api_validation_evidence": "ops-console/retry-api-publication-validation.json",
+      "preparation_completed_except_dependency_repairs": false,
+      "dependency_failures": [],
+      "card_snippet_source": "ops-console/card-snippet-source.json",
+      "resolved_evidence_status": "incomplete",
+      "remaining_legacy_origins": [
+        "@zack/conversation-continuity",
+        "@zack/incident-response-loop",
+        "@zack/incident-operator-style",
+        "@zack/incident-handoff-checklist"
+      ],
+      "current_build_directory": "ops-console/retry-build",
+      "published_version": "0.1.6",
+      "published_artifact_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "registry_version_id": 161,
+      "postpublication_evidence": "agent-closeout/publication-install-verification.json",
+      "owner_web_acceptance": true,
+      "owner_local_markdown_preview_acceptance": true,
+      "github_camo_verified": false,
+      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/research-console",
@@ -213,12 +1049,52 @@
           "new_version": "0.1.1"
         }
       ],
-      "reference_files": [
-        "agent-packages/research-node/agent.json"
-      ],
+      "reference_files": ["agent-packages/research-node/agent.json"],
       "specific_tasks": [
         "Update the selected research Skill and its inherited Tool graph. Preserve the valid no-Loop Agent and explicitly retain the honest not-runnable-by-Harness explanation; do not add a Loop merely to make this a starter."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims",
+          "generated latest Card snippet"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": true,
+      "release_action": "republish",
+      "target_version": "0.1.3",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "prepared_archive_sha256": "026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+      "preparation_evidence": "remaining-agents/final-summary.json",
+      "api_validation_evidence": "research-console/retry-api-publication-validation.json",
+      "preparation_completed_except_dependency_repairs": false,
+      "dependency_failures": [],
+      "card_snippet_source": "research-console/card-snippet-source.json",
+      "resolved_evidence_status": "conformant",
+      "remaining_legacy_origins": [],
+      "current_build_directory": "research-console/retry-build",
+      "published_version": "0.1.3",
+      "published_artifact_sha256": "026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+      "registry_version_id": 162,
+      "postpublication_evidence": "agent-closeout/publication-install-verification.json",
+      "owner_web_acceptance": true,
+      "owner_local_markdown_preview_acceptance": true,
+      "github_camo_verified": false,
+      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
     },
     {
       "identity": "@zack/cli-automation-worker",
@@ -232,7 +1108,13 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/document-convert",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
         }
       ],
       "reference_files": [
@@ -244,7 +1126,27 @@
       ],
       "specific_tasks": [
         "Update the Template dependency plus version-bearing commands in `template/scripts/run-daily-brief.sh`, README files and scaffold tests. Preserve CLI Tool execution and generated-project behavior."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1"
     },
     {
       "identity": "@zack/harness-minimal-agent",
@@ -269,7 +1171,27 @@
       "specific_tasks": [
         "Replace the old `devwork-copilot@0.1.6` pin in the Template and generated README with the planned new exact Agent. Reconcile the displayed Component graph with that version, including the summarizer; remove the stale claim that this Agent excludes it.",
         "Keep both Harness configs, consumer context and scope guidance truthful for the new graph. Verify preflight, TUI/headless instructions, missing-provider guidance and the supplied-text path; this Template ships no nested Agent manifest, so do not add an unnecessary one."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.2"
     },
     {
       "identity": "@zack/harness-provider-lab",
@@ -297,7 +1219,27 @@
       ],
       "specific_tasks": [
         "Update version-bearing payload references in `template/README.md`, Harness/provider configs, `template/runtime/` and `template/scripts/configure-agent-bindings.mjs` where they consume the selected Knowledge package. Preserve provider/SDK contracts, example vectors and existing dynamic binding behavior."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.2"
     },
     {
       "identity": "@zack/mcp-tool-server",
@@ -311,7 +1253,13 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/document-convert",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
         }
       ],
       "reference_files": [
@@ -322,7 +1270,27 @@
       ],
       "specific_tasks": [
         "Update the Template and version-bearing payload/README/test references to the new summarizer. Preserve MCP server behavior and environment guidance; scaffolding must not start the server or run authored commands automatically."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.1"
     },
     {
       "identity": "@zack/research-assistant-node",
@@ -336,7 +1304,37 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/web-page-extract",
+          "version": "0.1.2",
+          "new_version": "0.1.4"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/robots-aware-crawl",
+          "version": "0.1.0",
+          "new_version": "0.1.3"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/document-convert",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/table-extract",
+          "version": "0.1.0",
+          "new_version": "0.1.1"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/markdown-chunk",
+          "version": "0.1.0",
+          "new_version": "0.1.2"
         }
       ],
       "reference_files": [
@@ -345,7 +1343,27 @@
       ],
       "specific_tasks": [
         "Update the Template and any generated app/README/test references to the new summarizer. Keep the current Node orchestration, SDK interfaces and unselected Tool pins; do not blindly replace the separately customized research app with Template output."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.2"
     },
     {
       "identity": "@zack/support-assistant-workspace",
@@ -359,7 +1377,7 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
         },
         {
           "field": "agents",
@@ -378,7 +1396,27 @@
       "specific_tasks": [
         "Add `standard` and pinned `$schema` hints to `template/agents/answer-drafter.agent.json` and `template/agents/escalation-reviewer.agent.json`. They remain local generated Agent definitions at their own existing versions, not two additional Registry releases or Card identities.",
         "Update the Template dependency pins and `template/app/main.py::SUMMARY_SPEC`, README examples and scaffold tests. Keep the existing support Loop/Knowledge/Memory/Profile and local-role behavior; no recursive multi-agent execution feature is introduced."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.9"
     },
     {
       "identity": "@zack/triage-worker-python",
@@ -392,7 +1430,7 @@
           "field": "tools",
           "identity": "@zack/summarize-text",
           "version": "0.1.8",
-          "new_version": "0.1.12"
+          "new_version": "0.1.11"
         },
         {
           "field": "agents",
@@ -410,7 +1448,27 @@
       ],
       "specific_tasks": [
         "Update the Template Agent/Tool pins and every corresponding generated code, README and scaffold-test reference. Preserve the generated Python workflow and supported SDK flow."
-      ]
+      ],
+      "readme_completion_gate": {
+        "timing": "during this package work, before publication",
+        "scope": [
+          "package README",
+          "affected Template payload and consumer READMEs",
+          "agentpm-examples/README.md"
+        ],
+        "coverage": [
+          "purpose and composition",
+          "prerequisites and setup",
+          "build/install/run commands",
+          "manifest and version examples",
+          "links and readiness claims"
+        ],
+        "verification": "check affected documented commands/links or explicitly record no impact",
+        "defer_to_milestone_end": false
+      },
+      "card_required": false,
+      "release_action": "republish",
+      "target_version": "0.1.4"
     }
   ],
   "consumer_workspaces": {
@@ -418,14 +1476,58 @@
     "agent-app-node": "Update the selected Tool request/call references in `agent.json`, `src/main.ts` and README. Keep this app labeled legacy, not the recommended Node first-run path.",
     "agent-app-python": "Update the selected Tool request/call references in `agent.json`, `app/main.py` and README. Keep this app labeled legacy, not the recommended Python first-run path.",
     "agent-app-ops-python": "Update the selected Tool, package-root/workspace references and any expected versions in `agent.json`, `agentpm.workspace.json`, `app/tooling.py`, README and `tests/test_scaffold.py`. Preserve its existing LangChain orchestration.",
-    "agent-app-research-node": "Update the selected Skill request and its inherited Tool expectations in `agent.json`, README and `src/sdk-smoke.ts`. Preserve its direct OpenAI orchestration and any intentional customization beyond Template output.",
+    "agent-app-research-node": "Update the selected Skill request and its inherited Tool expectations in `agent.json`, README and `src/sdk-smoke.ts`. Preserve its direct OpenAI orchestration and any intentional customization beyond Template output. Verify all repaired Tool versions inherited from the updated Skill.",
     "agent-app-support-assistant-workspace": "Synchronize selected Agent/Tool pins in `agent.json`, `agentpm.workspace.json`, `app/main.py`, README and scaffold tests; add the declaration/hint to the two local `agents/*.agent.json` mirrors as well.",
-    "app-cli-automation-worker": "Update selected Tool pins in `agent.json`, `scripts/run-daily-brief.sh`, README and scaffold tests; retain its matching Template behavior.",
+    "app-cli-automation-worker": "Update selected Tool pins in `agent.json`, `scripts/run-daily-brief.sh`, README and scaffold tests; retain its matching Template behavior. Also select document-convert@0.1.1 and refresh generated README/tests when handled.",
     "app-harness-minimal-agent": "Refresh the installed Devwork root and generated `agentpm.workspace.json`/README graph for the new Agent, without inventing or hand-editing locked package digests.",
     "app-harness-provider-lab": "Update the selected Knowledge pin in `agent.json`, configs, `runtime/model-provider.mjs`, `runtime/reference-knowledge-runtime.mjs`, `scripts/configure-agent-bindings.mjs` and README; preserve its provider contracts.",
-    "app-mcp-tool-server": "Update selected Tool pins in `agent.json`, README and scaffold tests; preserve MCP behavior and explicit startup."
+    "app-mcp-tool-server": "Update selected Tool pins in `agent.json`, README and scaffold tests; preserve MCP behavior and explicit startup. Also select document-convert@0.1.1 and refresh generated README/tests when handled."
   },
   "versions_are_proposals_not_reservations": true,
   "initial_starter_candidate": "@zack/devwork-copilot@0.1.11",
-  "starter_selection_is_configurable_in_M15B_not_hardcoded": true
+  "starter_selection_is_configurable_in_M15B_not_hardcoded": true,
+  "execution_cadence": "Owner-authorized three-Agent preparation; four newly requested Tool repair tasks placed after Devwork, plus the required Slack Skill pin step. Repairs unstarted; publication is owner-run.",
+  "card_scope": "republished Agent Packages only, owner-confirmed 2026-12-09",
+  "card_package_identities": [
+    "@zack/devwork-copilot",
+    "@zack/ops-console",
+    "@zack/research-console"
+  ],
+  "planned_release_count": 27,
+  "verified_reuse_count": 2,
+  "release_counts_by_kind": {
+    "knowledge": 1,
+    "memory": 1,
+    "profile": 1,
+    "loop": 1,
+    "skill": 2,
+    "agent": 3,
+    "template": 7,
+    "tool": 11
+  },
+  "execution_status": "All 20 non-Template package entries through research-console are published/verified or reused; seven Templates and selected consumers remain. Owner web/local Markdown acceptance recorded. Shared real GitHub/Camo gate remains open for owner push before Templates.",
+  "publication_method": "owner-run direct CLI publish; prepare and validate each package, then stop for owner publication",
+  "github_release_tags_optional": true,
+  "normal_example_registry_selection": "Use released CLI production default, no redundant BASE_URL export or flag.",
+  "initial_plan_date": "2026-12-08",
+  "execution_updated_date": "2026-12-09",
+  "planned_release_identity_count": 25,
+  "intermediate_node_publications": {
+    "@zack/web-page-extract": {
+      "version": "0.1.3",
+      "artifact_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+      "observed_attested": true,
+      "source": "new-release-security.json"
+    },
+    "@zack/robots-aware-crawl": {
+      "version": "0.1.2",
+      "artifact_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+      "observed_attested": true,
+      "source": "new-release-security.json"
+    }
+  },
+  "completed_package_items": 20,
+  "remaining_package_items": 7,
+  "owner_new_version_publications_observed": 20,
+  "current_execution_evidence": "agent-closeout/final-summary.json"
 }

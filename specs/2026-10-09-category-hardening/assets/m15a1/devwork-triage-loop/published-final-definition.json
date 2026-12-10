@@ -1,0 +1,169 @@
+{
+  "tool_id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+  "tool_version_id": 146,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "devwork-triage-loop",
+  "tool_slug": "@zack/devwork-triage-loop",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "loop",
+    "loop": {
+      "limits": {
+        "max_steps": 10
+      },
+      "phases": [
+        {
+          "id": "inspect-issue",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "draft-comment",
+              "description": "The issue has enough context to prepare a maintainer-facing follow-up comment."
+            },
+            {
+              "id": "handoff",
+              "description": "The issue should hand off because the current maintainer does not have enough authority, context, or repository access to proceed."
+            }
+          ],
+          "objective": "Inspect the issue thread, current repository state, and maintainer context to decide whether there is enough evidence to draft a follow-up or whether the work should hand off."
+        },
+        {
+          "id": "draft-comment",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "ready-for-resolution",
+              "description": "The draft is ready for a final resolve-or-handoff decision."
+            },
+            {
+              "id": "needs-more-context",
+              "description": "The draft exposed a missing detail and the issue should return to inspection before a maintainer response is finalized."
+            }
+          ],
+          "objective": "Draft the next maintainer comment, summarize the current issue position, and capture any follow-up notes that should survive this review pass."
+        },
+        {
+          "id": "resolve-or-handoff",
+          "access": {
+            "tools": false,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "resolve",
+              "description": "The issue review pass is complete and the current maintainer decision can close the loop."
+            },
+            {
+              "id": "revise-comment",
+              "description": "The current comment needs another drafting pass before the maintainer decision is settled."
+            },
+            {
+              "id": "handoff",
+              "description": "The issue should hand off because the next step belongs to another maintainer or queue owner."
+            }
+          ],
+          "objective": "Decide whether to resolve the current review pass, revise the drafted comment, or hand the work off to another maintainer."
+        }
+      ],
+      "archetype": "maintainer-triage",
+      "entry_phase": "inspect-issue",
+      "transitions": [
+        {
+          "on": "draft-comment",
+          "to": "draft-comment",
+          "from": "inspect-issue"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "inspect-issue"
+        },
+        {
+          "on": "ready-for-resolution",
+          "to": "resolve-or-handoff",
+          "from": "draft-comment"
+        },
+        {
+          "on": "needs-more-context",
+          "to": "inspect-issue",
+          "from": "draft-comment"
+        },
+        {
+          "on": "resolve",
+          "to": "$end",
+          "from": "resolve-or-handoff"
+        },
+        {
+          "on": "revise-comment",
+          "to": "draft-comment",
+          "from": "resolve-or-handoff"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "resolve-or-handoff"
+        }
+      ],
+      "error_policy": {
+        "tool_failure": {
+          "action": "handoff"
+        },
+        "phase_failure": {
+          "action": "abort"
+        }
+      }
+    },
+    "name": "devwork-triage-loop",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "description": "Portable maintainer-review loop for inspecting issues, drafting follow-up comments, and deciding whether to resolve, revise, or hand off."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Portable maintainer-review loop for inspecting issues, drafting follow-up comments, and deciding whether to resolve, revise, or hand off.",
+  "latest_published_ts": "2026-12-10T00:06:22.573073Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 22,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

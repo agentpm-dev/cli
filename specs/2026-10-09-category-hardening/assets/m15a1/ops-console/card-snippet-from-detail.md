@@ -1,0 +1,1 @@
+[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)

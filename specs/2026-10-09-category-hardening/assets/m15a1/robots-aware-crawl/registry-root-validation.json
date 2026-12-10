@@ -1,0 +1,82 @@
+{
+  "publication_policy": "explicit-standard-at-finalize-no-grace-v1",
+  "evaluated_at": "2026-12-10T01:49:42.642220+00:00",
+  "status": "conformant",
+  "levels": {
+    "standalone": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "standalone",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  "runner_evaluated": false
+}

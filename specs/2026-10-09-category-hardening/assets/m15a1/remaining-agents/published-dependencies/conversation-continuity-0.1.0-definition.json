@@ -1,0 +1,263 @@
+{
+  "tool_id": "31c63d45-866d-4e33-94ba-fff309fef7d3",
+  "tool_version_id": 91,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "conversation-continuity",
+  "tool_slug": "@zack/conversation-continuity",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "memory",
+    "name": "conversation-continuity",
+    "memory": {
+      "scopes": {
+        "user": {
+          "description": "The end user whose continuity state is being retained."
+        },
+        "conversation": {
+          "description": "The active conversation thread."
+        }
+      },
+      "spaces": {
+        "saved_notes": {
+          "model": "collection",
+          "scope": [
+            "user",
+            "conversation"
+          ],
+          "retention": {
+            "ttl": "P180D",
+            "on_expire": "archive"
+          },
+          "retrieval": {
+            "modes": [
+              "filter",
+              "semantic"
+            ]
+          },
+          "constraints": {
+            "append_only": true
+          },
+          "description": "Sharable notes and follow-up facts for a conversation.",
+          "record_types": [
+            "saved_note"
+          ]
+        },
+        "conversation_state": {
+          "model": "document",
+          "scope": [
+            "user",
+            "conversation"
+          ],
+          "retention": {
+            "ttl": "P90D",
+            "on_expire": "archive"
+          },
+          "retrieval": {
+            "modes": [
+              "key",
+              "semantic"
+            ]
+          },
+          "description": "The current durable continuity snapshot for one conversation.",
+          "record_types": [
+            "conversation_summary"
+          ]
+        },
+        "recent_interactions": {
+          "model": "sequence",
+          "scope": [
+            "user",
+            "conversation"
+          ],
+          "capacity": {
+            "max_records": 40
+          },
+          "retention": {
+            "ttl": "P14D",
+            "on_expire": "delete"
+          },
+          "retrieval": {
+            "modes": [
+              "chronological",
+              "semantic"
+            ]
+          },
+          "constraints": {
+            "append_only": true
+          },
+          "description": "Short-term ordered interaction history for one active conversation.",
+          "record_types": [
+            "interaction"
+          ]
+        }
+      },
+      "operations": {
+        "refresh_saved_note": {
+          "type": "transform",
+          "inputs": [
+            {
+              "space": "saved_notes",
+              "record_type": "saved_note"
+            }
+          ],
+          "output": {
+            "space": "saved_notes",
+            "record_type": "saved_note"
+          },
+          "trigger": {
+            "type": "interval",
+            "every": "P7D"
+          },
+          "description": "Normalize one saved note in place to keep continuity facts current.",
+          "source_handling": "retain",
+          "preserve_provenance": true
+        },
+        "delete_conversation_continuity": {
+          "type": "delete",
+          "targets": [
+            {
+              "space": "recent_interactions"
+            },
+            {
+              "space": "conversation_state"
+            },
+            {
+              "space": "saved_notes"
+            }
+          ],
+          "trigger": {
+            "type": "external"
+          },
+          "description": "Delete continuity state for a conversation when an external workflow requests removal.",
+          "cascade_derived_records": true
+        },
+        "consolidate_recent_interactions": {
+          "type": "consolidate",
+          "inputs": [
+            {
+              "space": "recent_interactions",
+              "record_type": "interaction"
+            }
+          ],
+          "output": {
+            "space": "conversation_state",
+            "record_type": "conversation_summary"
+          },
+          "trigger": {
+            "type": "record_count",
+            "space": "recent_interactions",
+            "threshold": 12
+          },
+          "description": "Convert recent interactions into a durable conversation summary.",
+          "source_handling": "delete_after_success",
+          "preserve_provenance": true
+        }
+      },
+      "record_types": {
+        "saved_note": {
+          "schema": "schemas/saved-note.schema.json",
+          "version": "1.0.0",
+          "description": "A reusable note or follow-up fact attached to a conversation."
+        },
+        "interaction": {
+          "schema": "schemas/interaction.schema.json",
+          "version": "1.0.0",
+          "description": "One ordered interaction inside a conversation."
+        },
+        "conversation_summary": {
+          "schema": "schemas/conversation-summary.schema.json",
+          "version": "1.0.0",
+          "description": "Durable continuity snapshot for one conversation."
+        }
+      }
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "description": "Flagship multi-space Memory Blueprint for durable conversation continuity across recent interactions, summaries, and saved notes."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Flagship multi-space Memory Blueprint for durable conversation continuity across recent interactions, summaries, and saved notes.",
+  "latest_published_ts": "2026-08-22T23:50:04.830843Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 12,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": {
+    "type": "agentpm-memory-contracts",
+    "built_at": "2026-07-27T21:06:12Z",
+    "manifest_path": "agent.json",
+    "contract_count": 3,
+    "contracts_hash": "sha256:251b315ef30c00bf5c284b7c2a9d095198d4791e4a7bc6608292d366d196f039",
+    "format_version": 1,
+    "source_schemas": [
+      {
+        "path": "schemas/conversation-summary.schema.json",
+        "sha256": "sha256:c1bf2de8e06de762235b095ef907b093c8bc9f370fa56013e1c2573baefc8a6c"
+      },
+      {
+        "path": "schemas/interaction.schema.json",
+        "sha256": "sha256:7805c75d9b4a2cc631628c626edde9fe206c28abe84974a45514eca1b4d3d681"
+      },
+      {
+        "path": "schemas/saved-note.schema.json",
+        "sha256": "sha256:6c7517f1859b917ba9d8eb1b37052f9fe73ce460c98ccad1db76f86b141a20d8"
+      }
+    ],
+    "agentpm_version": "0.1.20",
+    "source_schemas_hash": "sha256:1bde407b21986a92e980b4f71eece4c62405b157fb32c11dc1cf512d35352a56",
+    "contracts_index_hash": "sha256:f4dd9f4a511131ebf98901f8719378e0322c46ab441cb0c82fab879c5aacfb5d",
+    "source_manifest_hash": "sha256:1c345c7d2c689a3360dc116335a742ba04332713d3c5cac79c82adb5bfbbc844",
+    "source_contract_inputs_hash": "sha256:2479d8def03e7abce8d53d3d529eb846f65b81b3aa43ffc3a76a8dcd497a0965"
+  },
+  "memory_contract_index": {
+    "type": "agentpm-memory-contract-index",
+    "contracts": [
+      {
+        "path": "memory/contracts/conversation_state.conversation_summary.schema.json",
+        "model": "document",
+        "space": "conversation_state",
+        "sha256": "sha256:0abfc4f219c450fd28991d42affecbc132c484c506c9289bcb36be88711a1b34",
+        "record_type": "conversation_summary",
+        "source_schema": "schemas/conversation-summary.schema.json",
+        "schema_version": "1.0.0"
+      },
+      {
+        "path": "memory/contracts/recent_interactions.interaction.schema.json",
+        "model": "sequence",
+        "space": "recent_interactions",
+        "sha256": "sha256:98f8f84f2855270ed8e9d6de0718ea0542c774ad057590994cd6b688d071cba1",
+        "record_type": "interaction",
+        "source_schema": "schemas/interaction.schema.json",
+        "schema_version": "1.0.0"
+      },
+      {
+        "path": "memory/contracts/saved_notes.saved_note.schema.json",
+        "model": "collection",
+        "space": "saved_notes",
+        "sha256": "sha256:6ec8c1396d8095dab508d7acca3de604d4c68f0b0c02f40366cf4bb38d985a75",
+        "record_type": "saved_note",
+        "source_schema": "schemas/saved-note.schema.json",
+        "schema_version": "1.0.0"
+      }
+    ],
+    "format_version": 1
+  }
+}

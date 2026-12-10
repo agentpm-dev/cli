@@ -1,0 +1,50 @@
+{
+  "observed_at": "2026-12-10T00:09:44.809733+00:00",
+  "anonymous_get_only": true,
+  "packages": [
+    {
+      "name": "robots-aware-crawl",
+      "id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "source_version": "0.1.1",
+      "published_versions": [
+        "0.1.0",
+        "0.1.1"
+      ]
+    },
+    {
+      "name": "web-page-extract",
+      "id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "source_version": "0.1.2",
+      "published_versions": [
+        "0.1.0",
+        "0.1.1",
+        "0.1.2"
+      ]
+    },
+    {
+      "name": "document-convert",
+      "id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "source_version": "0.1.0",
+      "published_versions": [
+        "0.1.0"
+      ]
+    },
+    {
+      "name": "markdown-chunk",
+      "id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "source_version": "0.1.1",
+      "published_versions": [
+        "0.1.0",
+        "0.1.1"
+      ]
+    },
+    {
+      "name": "table-extract",
+      "id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "source_version": "0.1.0",
+      "published_versions": [
+        "0.1.0"
+      ]
+    }
+  ]
+}

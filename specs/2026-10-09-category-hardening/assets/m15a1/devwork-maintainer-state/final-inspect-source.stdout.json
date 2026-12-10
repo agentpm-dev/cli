@@ -1,0 +1,350 @@
+{
+  "build_metadata": {
+    "agentpm_version": "0.1.47",
+    "built_at": "2026-12-09T23:46:53Z",
+    "contract_count": 3,
+    "contracts_hash": "sha256:d88165e7f6d8c0e00fff10f5626a4dd2fb3acadb193307db0d3b1390b73ca519",
+    "contracts_index_hash": "sha256:61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02",
+    "source_manifest_hash": "sha256:276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+    "source_schemas": [
+      {
+        "path": "schemas/follow-up-note.schema.json",
+        "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+      },
+      {
+        "path": "schemas/maintainer-preference.schema.json",
+        "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+      },
+      {
+        "path": "schemas/work-thread.schema.json",
+        "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+      }
+    ],
+    "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+    "type": "agentpm-memory-contracts"
+  },
+  "contract_index": {
+    "contracts": [
+      {
+        "model": "collection",
+        "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+        "record_type": "work_thread",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560",
+        "source_schema": "schemas/work-thread.schema.json",
+        "space": "active_work_threads"
+      },
+      {
+        "model": "collection",
+        "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+        "record_type": "follow_up_note",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba",
+        "source_schema": "schemas/follow-up-note.schema.json",
+        "space": "follow_up_notes"
+      },
+      {
+        "model": "document",
+        "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+        "record_type": "maintainer_preference",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8",
+        "source_schema": "schemas/maintainer-preference.schema.json",
+        "space": "maintainer_profile"
+      }
+    ],
+    "format_version": 1,
+    "type": "agentpm-memory-contract-index"
+  },
+  "contracts": [
+    {
+      "available": true,
+      "model": "collection",
+      "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+      "record_type": "work_thread",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560",
+      "source_schema": "schemas/work-thread.schema.json",
+      "space": "active_work_threads"
+    },
+    {
+      "available": true,
+      "model": "collection",
+      "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+      "record_type": "follow_up_note",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba",
+      "source_schema": "schemas/follow-up-note.schema.json",
+      "space": "follow_up_notes"
+    },
+    {
+      "available": true,
+      "model": "document",
+      "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+      "record_type": "maintainer_preference",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8",
+      "source_schema": "schemas/maintainer-preference.schema.json",
+      "space": "maintainer_profile"
+    }
+  ],
+  "expected_build_metadata": {
+    "agentpm_version": "0.1.47",
+    "built_at": "2026-12-09T23:56:24Z",
+    "contract_count": 3,
+    "contracts_hash": "sha256:d88165e7f6d8c0e00fff10f5626a4dd2fb3acadb193307db0d3b1390b73ca519",
+    "contracts_index_hash": "sha256:61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02",
+    "source_manifest_hash": "sha256:276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+    "source_schemas": [
+      {
+        "path": "schemas/follow-up-note.schema.json",
+        "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+      },
+      {
+        "path": "schemas/maintainer-preference.schema.json",
+        "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+      },
+      {
+        "path": "schemas/work-thread.schema.json",
+        "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+      }
+    ],
+    "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+    "type": "agentpm-memory-contracts"
+  },
+  "expected_contract_index": {
+    "contracts": [
+      {
+        "model": "collection",
+        "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+        "record_type": "work_thread",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560",
+        "source_schema": "schemas/work-thread.schema.json",
+        "space": "active_work_threads"
+      },
+      {
+        "model": "collection",
+        "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+        "record_type": "follow_up_note",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba",
+        "source_schema": "schemas/follow-up-note.schema.json",
+        "space": "follow_up_notes"
+      },
+      {
+        "model": "document",
+        "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+        "record_type": "maintainer_preference",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8",
+        "source_schema": "schemas/maintainer-preference.schema.json",
+        "space": "maintainer_profile"
+      }
+    ],
+    "format_version": 1,
+    "type": "agentpm-memory-contract-index"
+  },
+  "kind": "memory",
+  "memory": {
+    "operations": {
+      "consolidate_follow_up_notes": {
+        "description": "Consolidate accumulated maintainer notes into one current work-thread summary.",
+        "inputs": [
+          {
+            "record_type": "follow_up_note",
+            "space": "follow_up_notes"
+          }
+        ],
+        "output": {
+          "record_type": "work_thread",
+          "space": "active_work_threads"
+        },
+        "preserve_provenance": true,
+        "source_handling": "retain",
+        "trigger": {
+          "space": "follow_up_notes",
+          "threshold": 4,
+          "type": "record_count"
+        },
+        "type": "consolidate"
+      },
+      "delete_maintainer_state": {
+        "cascade_derived_records": true,
+        "description": "Delete maintainer workflow state for a repository when an external workflow requests removal.",
+        "targets": [
+          {
+            "space": "maintainer_profile"
+          },
+          {
+            "space": "active_work_threads"
+          },
+          {
+            "space": "follow_up_notes"
+          }
+        ],
+        "trigger": {
+          "type": "external"
+        },
+        "type": "delete"
+      },
+      "refresh_work_thread": {
+        "description": "Refresh one active work thread so the maintainer summary stays current.",
+        "inputs": [
+          {
+            "record_type": "work_thread",
+            "space": "active_work_threads"
+          }
+        ],
+        "output": {
+          "record_type": "work_thread",
+          "space": "active_work_threads"
+        },
+        "output_mode": "create",
+        "preserve_provenance": true,
+        "source_handling": "retain",
+        "trigger": {
+          "every": "P14D",
+          "type": "interval"
+        },
+        "type": "transform"
+      }
+    },
+    "record_types": {
+      "follow_up_note": {
+        "description": "A small follow-up note or decision cue attached to maintainer workflow.",
+        "schema": "schemas/follow-up-note.schema.json",
+        "version": "1.0.0"
+      },
+      "maintainer_preference": {
+        "description": "Durable maintainer preferences for triage and follow-through style.",
+        "schema": "schemas/maintainer-preference.schema.json",
+        "version": "1.0.0"
+      },
+      "work_thread": {
+        "description": "A durable summary of one active maintainer work thread.",
+        "schema": "schemas/work-thread.schema.json",
+        "version": "1.0.0"
+      }
+    },
+    "scopes": {
+      "repository": {
+        "description": "The repository where the maintainer workflow is happening."
+      },
+      "user": {
+        "description": "The maintainer whose working state is being retained."
+      }
+    },
+    "spaces": {
+      "active_work_threads": {
+        "capacity": null,
+        "constraints": null,
+        "description": "Current active maintainer threads for one repository.",
+        "model": "collection",
+        "record_types": [
+          "work_thread"
+        ],
+        "retention": {
+          "on_expire": "archive",
+          "ttl": "P90D"
+        },
+        "retrieval": {
+          "modes": [
+            "filter",
+            "semantic"
+          ]
+        },
+        "scope": [
+          "user",
+          "repository"
+        ]
+      },
+      "follow_up_notes": {
+        "capacity": {
+          "max_records": 50
+        },
+        "constraints": {
+          "append_only": true
+        },
+        "description": "Small maintainer notes that should survive across review sessions until acted on.",
+        "model": "collection",
+        "record_types": [
+          "follow_up_note"
+        ],
+        "retention": {
+          "on_expire": "delete",
+          "ttl": "P30D"
+        },
+        "retrieval": {
+          "modes": [
+            "filter",
+            "semantic"
+          ]
+        },
+        "scope": [
+          "user",
+          "repository"
+        ]
+      },
+      "maintainer_profile": {
+        "capacity": null,
+        "constraints": null,
+        "description": "The current durable maintainer profile for triage and review preferences.",
+        "model": "document",
+        "record_types": [
+          "maintainer_preference"
+        ],
+        "retention": {
+          "on_expire": "archive",
+          "ttl": "P365D"
+        },
+        "retrieval": {
+          "modes": [
+            "key",
+            "semantic"
+          ]
+        },
+        "scope": [
+          "user"
+        ]
+      }
+    }
+  },
+  "mismatches": [],
+  "name": "devwork-maintainer-state",
+  "source_schemas": [
+    {
+      "exists": true,
+      "path": "schemas/follow-up-note.schema.json",
+      "record_type": "follow_up_note",
+      "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+    },
+    {
+      "exists": true,
+      "path": "schemas/maintainer-preference.schema.json",
+      "record_type": "maintainer_preference",
+      "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+    },
+    {
+      "exists": true,
+      "path": "schemas/work-thread.schema.json",
+      "record_type": "work_thread",
+      "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+    }
+  ],
+  "status": "fresh",
+  "target": {
+    "build_path": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state/memory/build.json",
+    "contract_index_path": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state/memory/contracts/index.json",
+    "input": ".",
+    "manifest_path": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state/./agent.json",
+    "package_root": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state"
+  },
+  "version": "0.1.1"
+}

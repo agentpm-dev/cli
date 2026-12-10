@@ -1,0 +1,9 @@
+{
+  "tools-node/web-page-extract/README.md": "94428780c561628841dfd7f1adf001ccfd214f2706b8a0faa070e8f1108ec5d8",
+  "tools-node/web-page-extract/agent.json": "114a97c47a85da760b4a5f0d51d8b0e9829516d684753e7ac5208006891c3799",
+  "tools-node/web-page-extract/package-lock.json": "f0d9cab6ad5eab5234902b77a98bd0d02a4ea7bbbdc554d32b0963216876ced3",
+  "tools-node/web-page-extract/package.json": "e3a849b6bbb8538281027fa362038ddd2e0779149547ff4eba71fa063ee1ddb4",
+  "tools-node/web-page-extract/require-shim.js": "eeada19baded00f7b1cc9469042388dd19c31dc6ff56c7225dd23f95908be63a",
+  "tools-node/web-page-extract/src/index.js": "605ca20b5bbf1465b4e73033697227f6170372a7b875a05d6dba088fb78a0497",
+  "tools-node/web-page-extract/test/index.test.js": "ec0fccde674c759a3ab1bc67e98d7d6ea6bea2706c28089c8fc5834207724dee"
+}

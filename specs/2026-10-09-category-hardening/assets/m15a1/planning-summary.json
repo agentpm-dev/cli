@@ -1,5 +1,5 @@
 {
-  "status": "inventory_complete_implementation_not_started",
+  "status": "non_template_package_closeout_complete_postpush_card_gate_open",
   "date": "2026-12-08",
   "examples_head": "0c41db984e9abeeec7170d45db82e4d4cec5e77a",
   "manifest_files": 74,
@@ -9,10 +9,10 @@
   "templates_inspected": 11,
   "templates_with_embedded_manifests": 1,
   "embedded_template_manifests": 2,
-  "planned_package_releases": 17,
+  "planned_package_releases": 27,
   "package_counts_by_kind": {
-    "tool": 1,
-    "skill": 2,
+    "tool": 10,
+    "skill": 3,
     "knowledge": 1,
     "memory": 1,
     "profile": 1,
@@ -21,7 +21,7 @@
     "template": 7
   },
   "affected_consumer_workspaces": 10,
-  "remaining_unchanged_source_roots": 35,
+  "remaining_unchanged_source_roots": 25,
   "planning_probes": {
     "published_package_standalone_and_packaged_passes": 34,
     "consumer_declaration_only_passes": 4,
@@ -40,9 +40,119 @@
     "inventory_links_resolve": "pass"
   },
   "remaining": [
-    "Implement the unchecked package and consumer tasks only after the owner moves into M15A.1.",
-    "Recheck version availability and actual historical artifact/digest baselines before edits/publication.",
-    "Resolved new-version graphs, actual install/frozen/native/runtime checks, independent Registry validation and GitHub/Camo rendering are future implementation gates.",
-    "Implement separate configurable first-run selection and prove candidate cost/prerequisites in M15B."
-  ]
+    "Shared post-push GitHub/Camo rendering, narrow layout, destination, privacy and cache observation for the three Agent READMEs.",
+    "Seven selected Templates and ten consumer workspaces, plus already-recorded additional consumer scope decisions.",
+    "Shared milestone docs/config synchronization, Template compatibility and overall review/CI acceptance remain open."
+  ],
+  "readme_execution_clarification": {
+    "date": "2026-12-09",
+    "source": "owner request",
+    "per_package_gates": 17,
+    "root_readme_in_scope": true,
+    "before_each_publication": true,
+    "end_of_milestone_cleanup": false
+  },
+  "initially_proposed_package_releases": 17,
+  "verified_reused_existing_releases": {
+    "@zack/summarize-text": "0.1.11",
+    "@zack/issue-triage-playbook": "0.1.1"
+  },
+  "package_work_items": 27,
+  "publication_policy": "No new version without a material scoped content, packaging or dependency change.",
+  "source_changes_or_publications_for_first_two": false,
+  "reused_existing_count": 2,
+  "cards_scope": "three Agent Package READMEs only",
+  "current_evidence": "agent-closeout/final-summary.json",
+  "execution_updated": "2026-12-10T02:19:30.994985+00:00",
+  "prepared_new_releases": {
+    "@zack/devwork-maintainer-guide": "0.1.1",
+    "@zack/devwork-maintainer-state": "0.1.1",
+    "@zack/devwork-maintainer-style": "0.1.1",
+    "@zack/devwork-triage-loop": "0.1.1"
+  },
+  "new_publications": 0,
+  "execution_validation": {
+    "five_candidate_standalone_and_packaged_source_archive": "pass",
+    "five_old_trusted_installs_and_archive_hashes": "pass",
+    "research_resolved_graph": "conformant: exact six published repaired dependencies",
+    "source_scope": "ten selected new-release identities plus earlier publishing README; Agents, Templates and consumer source unstarted",
+    "research_dependency_content": "pass: real dependency_loader and all six verified archive bytes",
+    "tool_candidate_archives": "all five pass strict root/source/archive and full API dependency_loader validation, including size/hash verification",
+    "tool_candidate_cli": "21 unit tests; local CLI install/run fixtures and frozen lock pass; synthetic Python selection-state limits explicit",
+    "research_skill_source": "five repaired Tool pins and README updated; unchanged research procedure; owner-published 0.1.1",
+    "published_trusted_install_and_frozen": "pass for ten new identities and original historical graphs; actual production trust, no fixture sidecars",
+    "owner_web_acceptance": "confirmed for every package through research Skill"
+  },
+  "planned_release_identities": 25,
+  "prepared_tool_candidates": {
+    "@zack/web-page-extract": "0.1.4",
+    "@zack/robots-aware-crawl": "0.1.3",
+    "@zack/document-convert": "0.1.1",
+    "@zack/table-extract": "0.1.1",
+    "@zack/markdown-chunk": "0.1.2"
+  },
+  "intermediate_node_owner_publications": {
+    "@zack/web-page-extract": {
+      "version": "0.1.3",
+      "artifact_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+      "observed_attested": true,
+      "source": "new-release-security.json"
+    },
+    "@zack/robots-aware-crawl": {
+      "version": "0.1.2",
+      "artifact_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+      "observed_attested": true,
+      "source": "new-release-security.json"
+    }
+  },
+  "completed_package_items": 20,
+  "remaining_package_items": 7,
+  "new_publications_definition": "Builder publications; owner publications recorded separately.",
+  "owner_new_version_publications_observed": 20,
+  "published_new_identities": 18,
+  "published_new_releases": {
+    "@zack/devwork-maintainer-guide": "0.1.1",
+    "@zack/devwork-maintainer-state": "0.1.1",
+    "@zack/devwork-maintainer-style": "0.1.1",
+    "@zack/devwork-triage-loop": "0.1.1",
+    "@zack/web-page-extract": "0.1.4",
+    "@zack/robots-aware-crawl": "0.1.3",
+    "@zack/document-convert": "0.1.1",
+    "@zack/table-extract": "0.1.1",
+    "@zack/markdown-chunk": "0.1.2",
+    "@zack/research-brief-playbook": "0.1.1"
+  },
+  "prepared_agent_versions": {
+    "@zack/devwork-copilot": "0.1.11",
+    "@zack/ops-console": "0.1.6",
+    "@zack/research-console": "0.1.3"
+  },
+  "ready_agent_versions": {},
+  "blocked_agents": [],
+  "new_dependency_repair_tasks": 5,
+  "dependency_repair_implementation_started": true,
+  "prepared_repair_versions": {
+    "@zack/csv-query": "0.1.5",
+    "@zack/json-transform": "0.1.2",
+    "@zack/slack-post-message": "0.1.3",
+    "@zack/translate-text": "0.1.5",
+    "@zack/slack-status-update": "0.1.1"
+  },
+  "publication_started_owner_reported": true,
+  "publication_observations_during_preparation": {
+    "@zack/csv-query": {
+      "version": "0.1.5",
+      "prepared_digest_matches": true,
+      "postpublication_checks": "pending"
+    }
+  },
+  "dependency_repair_publication_verified": true,
+  "published_agent_versions": {
+    "@zack/devwork-copilot": "0.1.11",
+    "@zack/ops-console": "0.1.6",
+    "@zack/research-console": "0.1.3"
+  },
+  "owner_agent_web_acceptance": true,
+  "owner_local_readme_acceptance": true,
+  "github_camo_acceptance": "pending owner examples repo push, then verify before Templates"
 }

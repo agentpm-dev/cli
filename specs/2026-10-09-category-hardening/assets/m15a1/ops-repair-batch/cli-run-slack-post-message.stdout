@@ -1,0 +1,1 @@
+{"output":{"action":"post_message","channel":"C_FIXTURE","message":{"blocks":[],"text":"Local fixture only","user":"U_FIXTURE"},"metadata":{"threaded":false},"ok":true,"ts":"111.222"},"schema_version":1,"status":"success","tool":{"package":"@zack/slack-post-message","version":"0.1.3"}}

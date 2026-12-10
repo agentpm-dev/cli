@@ -1,0 +1,25 @@
+{
+  "identity": "@zack/markdown-chunk",
+  "package_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+  "old_version": "0.1.1",
+  "target_version": "0.1.2",
+  "target_available": true,
+  "old_artifact_digest": "sha256:95a8663baaa6252bab161e80d50e57507d84a7a918e3617675748cd033fdba53",
+  "old_signature_count": 1,
+  "old_registry_attested": true,
+  "directory": "tools-python/markdown-chunk",
+  "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+  "archive_bytes": 5158,
+  "archive_members": [
+    "agent.json",
+    "markdown_chunk/__main__.py",
+    "README.md",
+    "markdown_chunk/__init__.py",
+    "markdown_chunk/core.py",
+    "agentpm-artifact.json"
+  ],
+  "archive_matches_source": true,
+  "readme_in_archive": true,
+  "preparation_checks": "pass",
+  "published": false
+}

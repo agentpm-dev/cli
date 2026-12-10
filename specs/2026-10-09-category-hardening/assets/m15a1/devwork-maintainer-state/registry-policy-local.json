@@ -1,0 +1,101 @@
+{
+  "publication_policy": "explicit-standard-at-finalize-no-grace-v1",
+  "evaluated_at": "2026-12-10T00:00:14.420442+00:00",
+  "status": "conformant",
+  "levels": {
+    "standalone": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "standalone",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-006",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010",
+        "APDS-MEM-012"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  "runner_evaluated": false
+}

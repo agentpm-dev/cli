@@ -1,0 +1,205 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "devwork-maintainer-state-0.1.1.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:7af88210bc00439d35316056c74e9090a4b3455a94c4eebe2791d835573d5c99",
+  "artifact_size": 4786,
+  "manifest_digest": "sha256:45f75b7f37ac998b4226b670acd7dd429e4be6d45dd354259ae59b924422e4df",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Workflow-oriented Memory Blueprint for maintainer preferences, active work threads, and follow-up notes across repository review sessions.",
+      "kind": "memory",
+      "license": {
+        "spdx": "MIT"
+      },
+      "memory": {
+        "operations": {
+          "consolidate_follow_up_notes": {
+            "description": "Consolidate accumulated maintainer notes into one current work-thread summary.",
+            "inputs": [
+              {
+                "record_type": "follow_up_note",
+                "space": "follow_up_notes"
+              }
+            ],
+            "output": {
+              "record_type": "work_thread",
+              "space": "active_work_threads"
+            },
+            "preserve_provenance": true,
+            "source_handling": "retain",
+            "trigger": {
+              "space": "follow_up_notes",
+              "threshold": 4,
+              "type": "record_count"
+            },
+            "type": "consolidate"
+          },
+          "delete_maintainer_state": {
+            "cascade_derived_records": true,
+            "description": "Delete maintainer workflow state for a repository when an external workflow requests removal.",
+            "targets": [
+              {
+                "space": "maintainer_profile"
+              },
+              {
+                "space": "active_work_threads"
+              },
+              {
+                "space": "follow_up_notes"
+              }
+            ],
+            "trigger": {
+              "type": "external"
+            },
+            "type": "delete"
+          },
+          "refresh_work_thread": {
+            "description": "Refresh one active work thread so the maintainer summary stays current.",
+            "inputs": [
+              {
+                "record_type": "work_thread",
+                "space": "active_work_threads"
+              }
+            ],
+            "output": {
+              "record_type": "work_thread",
+              "space": "active_work_threads"
+            },
+            "preserve_provenance": true,
+            "source_handling": "retain",
+            "trigger": {
+              "every": "P14D",
+              "type": "interval"
+            },
+            "type": "transform"
+          }
+        },
+        "record_types": {
+          "follow_up_note": {
+            "description": "A small follow-up note or decision cue attached to maintainer workflow.",
+            "schema": "schemas/follow-up-note.schema.json",
+            "version": "1.0.0"
+          },
+          "maintainer_preference": {
+            "description": "Durable maintainer preferences for triage and follow-through style.",
+            "schema": "schemas/maintainer-preference.schema.json",
+            "version": "1.0.0"
+          },
+          "work_thread": {
+            "description": "A durable summary of one active maintainer work thread.",
+            "schema": "schemas/work-thread.schema.json",
+            "version": "1.0.0"
+          }
+        },
+        "scopes": {
+          "repository": {
+            "description": "The repository where the maintainer workflow is happening."
+          },
+          "user": {
+            "description": "The maintainer whose working state is being retained."
+          }
+        },
+        "spaces": {
+          "active_work_threads": {
+            "description": "Current active maintainer threads for one repository.",
+            "model": "collection",
+            "record_types": [
+              "work_thread"
+            ],
+            "retention": {
+              "on_expire": "archive",
+              "ttl": "P90D"
+            },
+            "retrieval": {
+              "modes": [
+                "filter",
+                "semantic"
+              ]
+            },
+            "scope": [
+              "user",
+              "repository"
+            ]
+          },
+          "follow_up_notes": {
+            "capacity": {
+              "max_records": 50
+            },
+            "constraints": {
+              "append_only": true
+            },
+            "description": "Small maintainer notes that should survive across review sessions until acted on.",
+            "model": "collection",
+            "record_types": [
+              "follow_up_note"
+            ],
+            "retention": {
+              "on_expire": "delete",
+              "ttl": "P30D"
+            },
+            "retrieval": {
+              "modes": [
+                "filter",
+                "semantic"
+              ]
+            },
+            "scope": [
+              "user",
+              "repository"
+            ]
+          },
+          "maintainer_profile": {
+            "description": "The current durable maintainer profile for triage and review preferences.",
+            "model": "document",
+            "record_types": [
+              "maintainer_preference"
+            ],
+            "retention": {
+              "on_expire": "archive",
+              "ttl": "P365D"
+            },
+            "retrieval": {
+              "modes": [
+                "key",
+                "semantic"
+              ]
+            },
+            "scope": [
+              "user"
+            ]
+          }
+        }
+      },
+      "name": "devwork-maintainer-state",
+      "readme": "README.md",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    "readme": {
+      "content": "# devwork-maintainer-state\n\n`devwork-maintainer-state` is an AgentPM Memory Blueprint package for maintainer workflow continuity across repository review sessions. Release `0.1.1` declares AgentPM APDS `1.0.0` and pins its manifest schema to the `apds-v1.0.0` tag.\n\nIt is intentionally the workflow-oriented Memory example in the examples repo. The point of this package is to show that a Memory Blueprint can hold stable maintainer preferences, active work-thread summaries, and follow-up notes without pretending AgentPM already owns runtime persistence or lifecycle execution.\n\nUse it for:\n\n- storing durable maintainer triage and review preferences\n- carrying active repository work threads across review sessions\n- keeping follow-up notes and decision cues available until they are acted on\n- demonstrating a maintainer-centric lifecycle policy with document and collection spaces\n\nThe package includes:\n\n- [schemas/maintainer-preference.schema.json](schemas/maintainer-preference.schema.json)\n- [schemas/work-thread.schema.json](schemas/work-thread.schema.json)\n- [schemas/follow-up-note.schema.json](schemas/follow-up-note.schema.json)\n- generated contracts under `memory/contracts/` after build\n- generated build metadata at `memory/build.json` after build\n\n## Local development\n\nUse an AgentPM CLI that supports APDS `1.0.0` and the `memory` commands. From this directory, validate the definition, regenerate contracts from the authored schemas, inspect the result, then validate and package the complete local payload:\n\n```bash\nagentpm lint --strict --apds standalone\nagentpm memory build\nagentpm memory inspect .\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe final command writes an archive and `package-build.json` under `target/agentpm/build/`; it does not publish a release. Rebuild after changing the manifest or source schemas so the generated contract IDs and provenance match the package inputs. This release preserves the three authored record schemas, scopes, spaces, retention policies, and lifecycle operations.\n\nThe package supplies definitions and generated contracts, not live Memory records or a persistence service. A consuming Agent and compatible Runner must bind the intended spaces and operations, supply the `user` scope (and `repository` for repository-scoped spaces), and provide storage and lifecycle execution. Successful lint, build, and inspection establish local package conformance, not runtime readiness or execution of retention, consolidation, refresh, or deletion policies.\n\nThe source for this Memory Blueprint can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/devwork-maintainer-state).\n",
+      "path": "README.md",
+      "sha256": "c1f027f127d7beb1b0ad6eab1b063c86cbb4e542812dd52355c67e7598dd06fc"
+    },
+    "sha256": "7af88210bc00439d35316056c74e9090a4b3455a94c4eebe2791d835573d5c99",
+    "size": 4786,
+    "skill_manual": null
+  }
+}

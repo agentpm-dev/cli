@@ -1,0 +1,189 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "ops-console-0.1.6.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:ab7031d339a977107c1aae5b8a8cb895dce27f9e99a6b87173ecbee9b627130e",
+  "artifact_size": 2633,
+  "manifest_digest": "sha256:7c6ab552cd58a4a07da6f1ad4c88f8cb5c5b8c7060b3e216344830fbdce4a3b2",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "bindings": {
+        "consumer_context": {
+          "file": "ops-context.md"
+        },
+        "global": {
+          "memory": [
+            {
+              "operations": [
+                "delete_conversation_continuity",
+                "consolidate_recent_interactions",
+                "refresh_saved_note"
+              ],
+              "package": "@zack/conversation-continuity"
+            }
+          ],
+          "profiles": [
+            "@zack/incident-operator-style"
+          ]
+        },
+        "mcp": [
+          {
+            "id": "incident-data",
+            "tools": [
+              "@zack/csv-query"
+            ]
+          },
+          {
+            "id": "incident-updates",
+            "tools": [
+              "@zack/json-transform"
+            ]
+          }
+        ],
+        "phases": {
+          "assess": {
+            "memory": [
+              {
+                "package": "@zack/conversation-continuity",
+                "spaces": [
+                  "conversation_state"
+                ]
+              }
+            ],
+            "skills": [
+              "@zack/issue-triage-playbook"
+            ],
+            "tools": [
+              "@zack/csv-query"
+            ]
+          },
+          "execute": {
+            "memory": [
+              {
+                "package": "@zack/conversation-continuity",
+                "spaces": [
+                  "recent_interactions",
+                  "saved_notes"
+                ]
+              }
+            ],
+            "skills": [
+              "@zack/slack-status-update"
+            ],
+            "tools": [
+              "@zack/csv-query",
+              "@zack/json-transform"
+            ]
+          },
+          "review": {
+            "memory": [
+              {
+                "package": "@zack/conversation-continuity",
+                "spaces": [
+                  "conversation_state",
+                  "saved_notes"
+                ]
+              }
+            ],
+            "skills": [
+              "@zack/incident-handoff-checklist"
+            ]
+          }
+        }
+      },
+      "description": "Operations assistant for incident assessment, execution, and review workflows, with packaged continuity memory, incident-response orchestration, and durable incident-operator communication style.",
+      "examples": [
+        {
+          "prompt": "Query recent operational data, transform it into a clean summary, and draft a Slack update for the team.",
+          "title": "Prepare an ops update"
+        },
+        {
+          "prompt": "Inspect recent issues, combine them with structured data, and produce a short operational briefing with next steps.",
+          "title": "Review incident follow-up"
+        },
+        {
+          "prompt": "Review the current incident state, identify the active owner and open risks, and decide whether the next step is active execution or handoff.",
+          "title": "Assess the next incident step"
+        },
+        {
+          "prompt": "Review the current incident thread and summarize what the next operator should know, including the current status, open risks, recent decisions, and anything that should carry forward.",
+          "title": "Prepare the next handoff"
+        },
+        {
+          "prompt": "Review the current execution result and decide whether the incident can close, needs another execution pass, or should hand off.",
+          "title": "Review whether work should continue"
+        }
+      ],
+      "kind": "agent",
+      "license": {
+        "spdx": "MIT"
+      },
+      "loop": "@zack/incident-response-loop@0.1.0",
+      "memory": [
+        {
+          "name": "@zack/conversation-continuity",
+          "version": "0.1.0"
+        }
+      ],
+      "name": "ops-console",
+      "profiles": [
+        {
+          "name": "@zack/incident-operator-style",
+          "version": "0.1.0"
+        }
+      ],
+      "readme": "README.md",
+      "skills": [
+        {
+          "name": "@zack/incident-handoff-checklist",
+          "version": "0.1.0"
+        },
+        {
+          "name": "@zack/slack-status-update",
+          "version": "0.1.0"
+        },
+        {
+          "name": "@zack/issue-triage-playbook",
+          "version": "0.1.1"
+        }
+      ],
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "tools": [
+        {
+          "name": "@zack/csv-query",
+          "version": "0.1.4"
+        },
+        {
+          "name": "@zack/json-transform",
+          "version": "0.1.0"
+        }
+      ],
+      "version": "0.1.6"
+    },
+    "readme": {
+      "content": "# ops-console\n\n[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)\n\n`ops-console` is an Agent Package for incident assessment, execution and review. Version **0.1.6** declares APDS **agentpm / 1.0.0** and selects `@zack/issue-triage-playbook@0.1.1`, which inherits `@zack/github-issues@0.1.2`.\n\n## Composition and workflow\n\n- `incident-response-loop@0.1.0` declares assess → execute → review, with revision and handoff paths.\n- Direct Tools remain `csv-query@0.1.4` and `json-transform@0.1.0`.\n- Skills remain `incident-handoff-checklist@0.1.0`, `slack-status-update@0.1.0`, and the corrected `issue-triage-playbook@0.1.1`. Their inherited Tools provide GitHub and Slack capabilities.\n- `conversation-continuity@0.1.0` describes conversation state, recent interactions and saved notes.\n- `incident-operator-style@0.1.0` provides authored communication guidance and boundaries.\n\nThe existing bindings retain global Profile and Memory-operation capabilities, phase-specific Tools/Skills/Memory spaces, and named `incident-data` / `incident-updates` MCP surfaces. `ops-context.md` is context supplied by the consuming workspace. A binding is not authorization, and an MCP grouping does not itself start a server.\n\nExample prompts include reviewing local incident data, preparing a status update, assessing the next incident step, and drafting an operator handoff. Review and authorize live GitHub/Slack actions separately.\n\n## Install and inspect\n\nUse the current released AgentPM CLI, Python **3.11+** and Node **20+** for the selected Tools. After this release is published:\n\n```bash\nmkdir ops-check\ncd ops-check\nagentpm init --name ops-check\nagentpm install @zack/ops-console@0.1.6\nagentpm install --frozen\nagentpm harness @zack/ops-console@0.1.6 --json\n```\n\nReview the installed manifests and generated `agent.lock`. Harness preflight does not execute a Run; missing local setup is reported separately from definition conformance. Execution requires a compatible configured Runner/model, supplied `ops-context.md`, appropriate user/conversation scopes, and supported Memory/provider capabilities. Installing a Memory Blueprint does not create stored conversations or schedule lifecycle operations.\n\nThe [Python operations consumer](../../agent-app-ops-python/README.md) documents its LangChain runtime, local incident fixture and provider setup. It retains its own pinned release until its separate update. Model requests can incur charges. `GITHUB_TOKEN` and `SLACK_BOT_TOKEN` are needed only for their respective live actions; published metadata does not authorize them.\n\n## Develop and publish\n\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-packages/ops-python)\n\nFrom this package directory:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine --output /tmp/ops-console-build\n```\n\nPublish the new prepared version through the normal namespace/signing flow after dependency-content checks pass. Preserve existing published releases and regenerate consumer locks through real installs after publication. Publishing does not execute operations or establish local runtime readiness.\n",
+      "path": "README.md",
+      "sha256": "1092e9ece9a1ae60d543c283a518c0e2fd5a4f5b609c85498e59085cb7bc02a7"
+    },
+    "sha256": "ab7031d339a977107c1aae5b8a8cb895dce27f9e99a6b87173ecbee9b627130e",
+    "size": 2633,
+    "skill_manual": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "observed_at": "2026-12-10T01:23:31.562700+00:00",
+  "packages": [
+    {
+      "identity": "@zack/web-page-extract",
+      "package_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "old_version": "0.1.2",
+      "target_version": "0.1.4",
+      "target_available": true,
+      "old_artifact_digest": "sha256:f3a90b433029008ae48ca91304941d9284477b97e5fd665d3f05ff4c12895568",
+      "old_signature_count": 1,
+      "old_registry_attested": true,
+      "directory": "tools-node/web-page-extract",
+      "intermediate_owner_publication": {
+        "version": "0.1.3",
+        "artifact_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+        "observed_attested": true,
+        "source": "new-release-security.json"
+      },
+      "followup_reason": "Owner authorized a further patch for corrected fresh-checkout pnpm setup instructions after the initial build was already published."
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "package_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "old_version": "0.1.1",
+      "target_version": "0.1.3",
+      "target_available": true,
+      "old_artifact_digest": "sha256:e3aecf574722e11ab38332db8c53a06fff2bb6aa25314515df6296ffefba5404",
+      "old_signature_count": 1,
+      "old_registry_attested": true,
+      "directory": "tools-node/robots-aware-crawl",
+      "intermediate_owner_publication": {
+        "version": "0.1.2",
+        "artifact_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+        "observed_attested": true,
+        "source": "new-release-security.json"
+      },
+      "followup_reason": "Owner authorized a further patch for corrected fresh-checkout pnpm setup instructions after the initial build was already published."
+    },
+    {
+      "identity": "@zack/document-convert",
+      "package_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "old_artifact_digest": "sha256:fccd8ba3dc971262fcf5f3fe06822c28d8db26810f374526bc5fe6be9f27ab0c",
+      "old_signature_count": 1,
+      "old_registry_attested": true,
+      "directory": "tools-python/document-convert"
+    },
+    {
+      "identity": "@zack/table-extract",
+      "package_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "old_artifact_digest": "sha256:4bbe74ea78e38c7e73269e9404d5b671620d3bb63eb8ae91900a8fa9e863771a",
+      "old_signature_count": 1,
+      "old_registry_attested": true,
+      "directory": "tools-python/table-extract"
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "package_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "target_available": true,
+      "old_artifact_digest": "sha256:95a8663baaa6252bab161e80d50e57507d84a7a918e3617675748cd033fdba53",
+      "old_signature_count": 1,
+      "old_registry_attested": true,
+      "directory": "tools-python/markdown-chunk"
+    }
+  ],
+  "anonymous_get_only": true
+}

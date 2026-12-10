@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "semantic_manifest_changes": [
+        "knowledge",
+        "loop",
+        "memory",
+        "profiles",
+        "tools",
+        "version"
+      ],
+      "bindings_examples_description_license_preserved": true,
+      "card_matches_production_detail_snippet": true,
+      "relative_links": [
+        "../../agent-app-devwork-python/README.md",
+        "../../app-harness-minimal-agent/README.md",
+        "../../publishing/README.md"
+      ],
+      "bash_blocks_syntax_checked": 4,
+      "runtime_execution": false
+    },
+    {
+      "identity": "@zack/ops-console",
+      "semantic_manifest_changes": ["$schema", "skills", "standard", "version"],
+      "bindings_examples_description_license_preserved": true,
+      "card_matches_production_detail_snippet": true,
+      "relative_links": ["../../agent-app-ops-python/README.md"],
+      "bash_blocks_syntax_checked": 2,
+      "runtime_execution": false
+    },
+    {
+      "identity": "@zack/research-console",
+      "semantic_manifest_changes": ["$schema", "skills", "standard", "version"],
+      "bindings_examples_description_license_preserved": true,
+      "card_matches_production_detail_snippet": true,
+      "relative_links": [
+        "../../agent-app-research-node/README.md",
+        "../../skill-packages/research-brief-playbook/SKILL.md"
+      ],
+      "bash_blocks_syntax_checked": 2,
+      "runtime_execution": false
+    }
+  ]
+}

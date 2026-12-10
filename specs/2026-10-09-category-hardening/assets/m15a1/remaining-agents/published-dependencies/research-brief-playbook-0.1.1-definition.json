@@ -1,0 +1,131 @@
+{
+  "tool_id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+  "tool_version_id": 154,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "research-brief-playbook",
+  "tool_slug": "@zack/research-brief-playbook",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "skill",
+    "name": "research-brief-playbook",
+    "skill": {
+      "scripts": [
+        "scripts/fetch-page.sh",
+        "scripts/crawl-site.sh",
+        "scripts/summarize-brief.sh"
+      ],
+      "entrypoint": "SKILL.md",
+      "references": [
+        "references/research-brief-template.md",
+        "references/source-quality-checks.md",
+        "references/tool-selection-guide.md"
+      ],
+      "compatibility": {
+        "runtimes": [
+          "agentpm-run"
+        ],
+        "model_families": [
+          "gpt-4o",
+          "gpt-4.1"
+        ]
+      }
+    },
+    "tools": [
+      {
+        "name": "@zack/web-page-extract",
+        "version": "0.1.4"
+      },
+      {
+        "name": "@zack/robots-aware-crawl",
+        "version": "0.1.3"
+      },
+      {
+        "name": "@zack/document-convert",
+        "version": "0.1.1"
+      },
+      {
+        "name": "@zack/table-extract",
+        "version": "0.1.1"
+      },
+      {
+        "name": "@zack/markdown-chunk",
+        "version": "0.1.2"
+      },
+      {
+        "name": "@zack/summarize-text",
+        "version": "0.1.11"
+      }
+    ],
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "description": "Multi-step workflow guidance for gathering sources and producing a concise research brief."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Multi-step workflow guidance for gathering sources and producing a concise research brief.",
+  "latest_published_ts": "2026-12-10T02:07:04.343482Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 14,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "tool_version_id": 149,
+      "tool_slug": "@zack/web-page-extract",
+      "version": "0.1.4"
+    },
+    {
+      "tool_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "tool_version_id": 150,
+      "tool_slug": "@zack/robots-aware-crawl",
+      "version": "0.1.3"
+    },
+    {
+      "tool_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "tool_version_id": 151,
+      "tool_slug": "@zack/document-convert",
+      "version": "0.1.1"
+    },
+    {
+      "tool_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "tool_version_id": 152,
+      "tool_slug": "@zack/table-extract",
+      "version": "0.1.1"
+    },
+    {
+      "tool_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "tool_version_id": 153,
+      "tool_slug": "@zack/markdown-chunk",
+      "version": "0.1.2"
+    },
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 139,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.11"
+    }
+  ],
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

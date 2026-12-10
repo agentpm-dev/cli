@@ -1,0 +1,36 @@
+{
+  "package": "@zack/devwork-maintainer-guide",
+  "version": "0.1.1",
+  "status": "locally_publish_ready_with_documented_retrieval_and_archive_limits",
+  "published": false,
+  "source_paths_changed": [
+    "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide/agent.json",
+    "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide/README.md"
+  ],
+  "evidence_directory": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide",
+  "artifact_path": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/build/devwork-maintainer-guide-0.1.1.tar.gz",
+  "descriptor_path": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/build/package-build.json",
+  "artifact_sha256": "sha256:2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+  "artifact_bytes": 4203,
+  "cli_version": "0.1.47",
+  "required_cli_checks_exit_code": 0,
+  "invariant_audit_exit_code": 0,
+  "preserved_knowledge_files": 8,
+  "source_count": 3,
+  "chunk_count": 6,
+  "vector_count": 6,
+  "dimensions": 4,
+  "index_count": 1,
+  "source_metadata_refreshed": false,
+  "dependencies": [],
+  "archive_limit": "Three authored source Markdown documents are repository-only; archive contains seven files and usable prepared chunk text. Original source paths remain informational and cannot be opened from installed package.",
+  "readme_environment_overrides": false,
+  "root_readme_impact": "No required edit: existing unversioned package directory link remains accurate; no root version or retrieval-readiness claim changes.",
+  "downstream_edits": false,
+  "publication_only_gates": [
+    "Owner publishes the saved build in namespace zack with an active trusted signing key.",
+    "Record independent Registry APDS validation, artifact/signature/attestation/scan state and published README/link verification.",
+    "Clean trusted install and frozen replay of 0.1.1; confirm old 0.1.0 digest and installability unchanged."
+  ],
+  "version_baseline": "Main/owner confirmed old 0.1.0 signed/attested and target 0.1.1 unused; no live Registry request made by this worker."
+}

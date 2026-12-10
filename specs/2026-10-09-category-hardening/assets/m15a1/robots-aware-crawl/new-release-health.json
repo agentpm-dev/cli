@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "package_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+  "kind": "tool",
+  "name": "@zack/robots-aware-crawl",
+  "version_id": 148,
+  "version": "0.1.2",
+  "published_at": "2026-12-10T01:32:46.741837Z",
+  "observed_at": "2026-12-10T01:36:54.593130Z",
+  "signals": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "declared",
+      "label": "APDS declaration",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared"
+      },
+      "reason": null,
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "passed",
+      "label": "Recorded APDS definition validation",
+      "value": {
+        "status": "conformant",
+        "levels": {
+          "packaged": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-ID-004",
+              "APDS-TOOL-002"
+            ],
+            "unevaluated": []
+          },
+          "resolved": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-002",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TOOL-002"
+            ],
+            "unevaluated": []
+          },
+          "standalone": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TOOL-002"
+            ],
+            "unevaluated": []
+          }
+        },
+        "runner_evaluated": false
+      },
+      "reason": null,
+      "explanation": "Recorded publication checks at the named levels; no Runner execution or current dependency pinning is implied.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": "2026-12-10T01:32:47.266071Z",
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "release_integrity",
+      "scope": "release",
+      "status": "not_applicable",
+      "label": "Logical release digest",
+      "value": {
+        "digest": null
+      },
+      "reason": null,
+      "explanation": "Registry recomputed metadata binding; archive bytes are not re-downloaded. Historical single archives have no logical release digest.",
+      "evidence": {
+        "source": "canonical release document and stored manifest/resolution/artifact inventory",
+        "observer": "Registry",
+        "check": "Release digest",
+        "trust_context": "Registry stored release metadata",
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "author_signature",
+      "scope": "release",
+      "status": "verified",
+      "label": "Author signature verified by Registry",
+      "value": {
+        "present_count": 1,
+        "verified_count": 1
+      },
+      "reason": null,
+      "explanation": "This is a Registry-performed check, not independent local verification by the reader or a safety guarantee.",
+      "evidence": {
+        "source": "stored provenance and Stage 1 verification contracts",
+        "observer": "Registry",
+        "check": "Author signature",
+        "trust_context": "Registry namespace signer history; Ed25519 and exact statement binding",
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": "2026-12-10T01:36:54.593130Z",
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "registry_attestation",
+      "scope": "release",
+      "status": "verified",
+      "label": "Registry attestation verified by Registry",
+      "value": {
+        "key_id": "apm-prod-1",
+        "root_key_id": "agentpm-root-1"
+      },
+      "reason": null,
+      "explanation": "This is a Registry-performed check, not independent local verification by the reader or a safety guarantee.",
+      "evidence": {
+        "source": "stored provenance and Stage 1 verification contracts",
+        "observer": "Registry",
+        "check": "Registry attestation",
+        "trust_context": "Root-signed Registry key set; exact origin, validity, key history and Ed25519 statement binding",
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": "2026-12-10T01:36:54.593130Z",
+        "valid_until": "2027-02-20T19:41:17Z",
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "malware_scan",
+      "scope": "release",
+      "status": "incomplete",
+      "label": "Recorded malware scan",
+      "value": {
+        "progress": "running",
+        "result": "unknown",
+        "coverage": {
+          "expected": 1,
+          "observed": 1
+        },
+        "started_at": "2026-12-10T01:35:00.187637Z",
+        "finished_at": null
+      },
+      "reason": null,
+      "explanation": "A completed clean scan reports no threats found in its covered artifacts; it is not a safety guarantee. Scanner version/report URL are unavailable.",
+      "evidence": {
+        "source": "version/artifact scan rows; GuardDuty tag polling",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "dependency_resolution",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Current authorized dependency resolution",
+      "value": {
+        "context": "current_resolution",
+        "nodes": [],
+        "edges": []
+      },
+      "reason": null,
+      "explanation": "Current selected versions and expected digests, not a historical lock or proof that dependency bytes were verified.",
+      "evidence": {
+        "source": "Registry install resolver and namespace authorization",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "dependency_integrity",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "Dependency byte integrity not evaluated",
+      "value": {},
+      "reason": null,
+      "explanation": "Use a local verified installation to check the exact graph's downloaded bytes.",
+      "evidence": {
+        "source": "Registry metadata only",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "license",
+      "scope": "release",
+      "status": "declared",
+      "label": "Declared license",
+      "value": {
+        "spdx": "MIT",
+        "text_digest": null
+      },
+      "reason": null,
+      "explanation": "Declared license metadata is not legal compliance or compatibility verification.",
+      "evidence": {
+        "source": "selected version license metadata",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "release_date",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Selected release publication date",
+      "value": {
+        "published_at": "2026-12-10T01:32:46.741837Z"
+      },
+      "reason": null,
+      "explanation": "Age alone does not establish quality, safety or maintenance commitment.",
+      "evidence": {
+        "source": "version.published_ts",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "withdrawal",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Recorded release availability",
+      "value": {
+        "status": "published",
+        "yanked_at": null
+      },
+      "reason": null,
+      "explanation": "Withdrawal is distinct from formal deprecation; private actors/reasons are withheld.",
+      "evidence": {
+        "source": "version.status and yanked_ts",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "deprecation",
+      "scope": "release",
+      "status": "unknown",
+      "label": "Deprecation data unavailable",
+      "value": {},
+      "reason": "deprecation_unavailable",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "No dedicated deprecation source",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "vulnerability_report",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "Vulnerability/SBOM evidence not evaluated",
+      "value": {},
+      "reason": "report_unavailable",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "No authoritative report writer in the current pipeline",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "tool_target_support",
+      "scope": "release",
+      "status": "unknown",
+      "label": "Tool artifact targets",
+      "value": {
+        "targets": []
+      },
+      "reason": null,
+      "explanation": "Available targets do not guarantee execution or enforce advisory compatibility.",
+      "evidence": {
+        "source": "selected release artifact inventory",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:36:54.593130Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "target": "legacy",
+      "digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+      "size_bytes": 5038,
+      "format": "tar.gz",
+      "signals": [
+        {
+          "signal_key": "artifact_integrity",
+          "scope": "artifact",
+          "status": "declared",
+          "label": "Recorded artifact digest",
+          "value": {
+            "expected_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+            "bytes_verified_now": false
+          },
+          "reason": null,
+          "explanation": "Expected stored digest; this request does not download or hash artifact bytes.",
+          "evidence": {
+            "source": "version artifact inventory",
+            "observer": "Registry",
+            "check": null,
+            "trust_context": null,
+            "observed_at": "2026-12-10T01:36:54.593130Z",
+            "evaluated_at": null,
+            "verified_at": null,
+            "valid_until": null,
+            "digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+            "report_url": null
+          }
+        },
+        {
+          "signal_key": "malware_scan",
+          "scope": "artifact",
+          "status": "incomplete",
+          "label": "Recorded malware scan",
+          "value": {
+            "progress": "running",
+            "result": "unknown",
+            "started_at": "2026-12-10T01:35:00.187637Z",
+            "finished_at": null
+          },
+          "reason": null,
+          "explanation": "A completed clean scan reports no threats found in its covered artifacts; it is not a safety guarantee. Scanner version/report URL are unavailable.",
+          "evidence": {
+            "source": "version/artifact scan rows; GuardDuty tag polling",
+            "observer": "Registry",
+            "check": null,
+            "trust_context": null,
+            "observed_at": "2026-12-10T01:36:54.593130Z",
+            "evaluated_at": null,
+            "verified_at": null,
+            "valid_until": null,
+            "digest": null,
+            "report_url": null
+          }
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "kind": "tool",
+    "status": "declared",
+    "execution_evaluated": false,
+    "runtime_type": "node",
+    "runtime_version": "20",
+    "compatibility_declared": false,
+    "python_resolution_present": false,
+    "runtime_provisioned": false,
+    "python_resolution_status": "not_evaluated",
+    "python_resolution_digest": null
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "kind": "tool",
+  "name": "summarize-text",
+  "version": "0.1.11",
+  "description": "Summarize long text to a concise abstract.",
+  "files": [
+    "summarize_text/__init__.py",
+    "summarize_text/__main__.py",
+    "README.md"
+  ],
+  "entrypoint": {
+    "command": "python",
+    "args": [
+      "-u",
+      "-m",
+      "summarize_text"
+    ],
+    "timeout_ms": 120000
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11",
+    "dependencies": [
+      "openai>=1.51.0,<2"
+    ]
+  },
+  "readme": "README.md",
+  "environment": {
+    "vars": {
+      "OPENAI_API_KEY": {
+        "required": true,
+        "description": "API key for OpenAI"
+      }
+    }
+  },
+  "inputs": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "The text to be summarized"
+      },
+      "max_words": {
+        "type": "integer",
+        "minimum": 50,
+        "maximum": 1000,
+        "default": 200
+      }
+    },
+    "required": [
+      "text"
+    ],
+    "additionalProperties": false
+  },
+  "outputs": {
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "const": true
+          },
+          "summary": {
+            "type": "string",
+            "description": "Summarized text"
+          }
+        },
+        "required": [
+          "ok",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "const": false
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)"
+              },
+              "message": {
+                "type": "string",
+                "description": "Human-readable error message"
+              },
+              "details": {
+                "type": "object",
+                "description": "Optional structured context"
+              }
+            },
+            "required": [
+              "message"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "ok",
+          "error"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  }
+}

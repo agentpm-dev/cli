@@ -1,0 +1,1 @@
+{"output":{"applied_operations":["pick"],"ok":true,"result":{"name":"Ada"},"validation_errors":[]},"schema_version":1,"status":"success","tool":{"package":"@zack/json-transform","version":"0.1.2"}}

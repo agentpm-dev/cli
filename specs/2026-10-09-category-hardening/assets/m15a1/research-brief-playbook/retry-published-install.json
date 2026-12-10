@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "consumer_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7",
+  "packages": [
+    {
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.4",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/web-page-extract/0.1.4",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/25a1f0037dc86981ead241475be3a2d207a1b1f6d210d7da2d1e42164cc133ed.tgz",
+      "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+      "lock_integrity": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+      "standard_origin": "declared"
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.3",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/robots-aware-crawl/0.1.3",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/1866653908c8dc3155833cdb7fd2eab261870a65b70be54014befda12a8e4d58.tgz",
+      "archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+      "lock_integrity": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+      "standard_origin": "declared"
+    },
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.1",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/document-convert/0.1.1",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/6a92c039b33a82406fd4b749484df5e31dcc8cd126f842a03ae17bb873ccc96f.tgz",
+      "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+      "lock_integrity": "a32e5b904213081f2432ba30ced78e84f4e5c2e1cf818d77a2fa4b343168aecf",
+      "standard_origin": "declared"
+    },
+    {
+      "identity": "@zack/table-extract",
+      "version": "0.1.1",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/table-extract/0.1.1",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/cb0546db8b10ae8d3ea7d4717dc96ab6c326d5ba2013cfb7e92b330597265f31.tgz",
+      "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+      "lock_integrity": "32552f496765c07f96566603718e55b46c13f51175330ef136d3b6a54cf65d41",
+      "standard_origin": "declared"
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.2",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/markdown-chunk/0.1.2",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/66181043941f5cfd73f444679ea311d603198ee4ba7c3376dda2e05a2698a8da.tgz",
+      "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+      "lock_integrity": "30d15e68717ce130dd55a846be60e4027413fa11692836c10f03c3e00d932ddb",
+      "standard_origin": "declared"
+    },
+    {
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "installed_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/tools/zack/summarize-text/0.1.11",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+      "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+      "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+      "standard_origin": "declared"
+    }
+  ],
+  "signatures_required": true,
+  "attestations_required": true,
+  "frozen_lock_byte_identical": true,
+  "local_selection_state": "produced by real verified CLI install; no fixture sidecars or lock editing",
+  "provider_calls": 0,
+  "tool_executions": 0,
+  "publications": 0
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "format",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm-web/node_modules/.bin/prettier --write agent.json README.md",
+    "exit_code": 0,
+    "stdout": "format.stdout.txt",
+    "stderr": "format.stderr.txt"
+  },
+  {
+    "name": "lint-standalone-pretty-output",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm lint --strict --apds standalone --format JSON",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "lint-standalone.stdout.txt",
+    "stderr": "lint-standalone.stderr.txt"
+  },
+  {
+    "name": "lint-packaged-source-pretty-output",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm lint --strict --apds packaged --package-root /Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style --format JSON",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "lint-packaged-source.stdout.txt",
+    "stderr": "lint-packaged-source.stderr.txt"
+  },
+  {
+    "name": "package",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm package --strict --machine --output /Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/build",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "package.stdout.json",
+    "stderr": "package.stderr.txt"
+  },
+  {
+    "name": "lint-standalone",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm lint --strict --apds standalone --format json",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "lint-standalone.stdout.json",
+    "stderr": "lint-standalone.stderr.txt"
+  },
+  {
+    "name": "lint-packaged-source",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm lint --strict --apds packaged --package-root /Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style --format json",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "lint-packaged-source.stdout.json",
+    "stderr": "lint-packaged-source.stderr.txt"
+  },
+  {
+    "name": "lint-packaged-archive",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/unpacked",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm lint --strict --apds packaged --package-root /Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/unpacked --format json",
+    "env": {
+      "AGENTPM_TELEMETRY": "0",
+      "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+    },
+    "exit_code": 0,
+    "stdout": "lint-packaged-archive.stdout.json",
+    "stderr": "lint-packaged-archive.stderr.txt"
+  },
+  {
+    "name": "format-check",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+    "command": "/Users/zackhine/projects/agentpm-project/agentpm-web/node_modules/.bin/prettier --check agent.json README.md",
+    "exit_code": 0,
+    "stdout": "format-check.stdout.txt",
+    "stderr": "format-check.stderr.txt"
+  },
+  {
+    "name": "diff-check",
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples",
+    "command": "git diff --check -- profile-packages/devwork-maintainer-style/agent.json profile-packages/devwork-maintainer-style/README.md",
+    "exit_code": 0,
+    "stdout": "diff-check.stdout.txt",
+    "stderr": "diff-check.stderr.txt"
+  }
+]

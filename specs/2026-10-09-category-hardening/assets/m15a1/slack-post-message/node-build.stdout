@@ -1,0 +1,4 @@
+
+> @agentpm-examples/slack-post-message@0.1.3 build /Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message
+> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js
+

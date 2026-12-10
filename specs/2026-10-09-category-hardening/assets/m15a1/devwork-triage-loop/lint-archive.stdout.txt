@@ -1,0 +1,33 @@
+[
+  {
+    "file": "agent.json",
+    "ok": true,
+    "issues": [],
+    "apds": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-LOOP-001",
+        "APDS-LOOP-002",
+        "APDS-LOOP-005",
+        "APDS-LOOP-006"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "devwork-copilot-0.1.11.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+  "artifact_size": 3505,
+  "manifest_digest": "sha256:909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "bindings": {
+        "consumer_context": {
+          "file": "maintainer-context.md"
+        },
+        "global": {
+          "memory": [
+            {
+              "operations": [
+                "delete_maintainer_state",
+                "refresh_work_thread",
+                "consolidate_follow_up_notes"
+              ],
+              "package": "@zack/devwork-maintainer-state"
+            }
+          ],
+          "profiles": [
+            "@zack/devwork-maintainer-style"
+          ]
+        },
+        "phases": {
+          "draft-comment": {
+            "knowledge": [
+              "@zack/devwork-maintainer-guide"
+            ],
+            "memory": [
+              {
+                "package": "@zack/devwork-maintainer-state",
+                "spaces": [
+                  "active_work_threads",
+                  "follow_up_notes"
+                ]
+              }
+            ],
+            "tools": [
+              "@zack/summarize-text"
+            ]
+          },
+          "inspect-issue": {
+            "knowledge": [
+              "@zack/devwork-maintainer-guide"
+            ],
+            "memory": [
+              {
+                "package": "@zack/devwork-maintainer-state",
+                "spaces": [
+                  "maintainer_profile",
+                  "active_work_threads"
+                ]
+              }
+            ],
+            "skills": [
+              "@zack/issue-triage-playbook"
+            ],
+            "tools": [
+              "@zack/summarize-text"
+            ]
+          },
+          "resolve-or-handoff": {
+            "memory": [
+              {
+                "package": "@zack/devwork-maintainer-state",
+                "spaces": [
+                  "maintainer_profile",
+                  "active_work_threads",
+                  "follow_up_notes"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "description": "Interactive GitHub maintainer copilot with explicit approval gates for write actions, packaged maintainer-review orchestration, workflow continuity, and a durable maintainer behavior profile.",
+      "examples": [
+        {
+          "prompt": "Review the latest GitHub issues for a repository, group them by theme, and summarize the highest-priority work.",
+          "title": "Summarize an issue queue"
+        },
+        {
+          "prompt": "Read a set of repository issues and produce a concise maintainer briefing with action items and open questions.",
+          "title": "Prepare maintainer notes"
+        },
+        {
+          "prompt": "Review an issue thread, pull the most relevant maintainer guidance from the installed Knowledge package, and use it to draft a concise next-step comment.",
+          "title": "Retrieve maintainer guidance"
+        },
+        {
+          "prompt": "Review the current repository issues and summarize what the next maintainer should know, including current priorities, open follow-ups, unresolved questions, and anything that should carry forward.",
+          "title": "Prepare the next maintainer handoff"
+        },
+        {
+          "prompt": "Inspect the issue thread, decide whether the next step is to draft a maintainer comment or hand the work off, and explain which packaged loop phase that maps to.",
+          "title": "Map the next maintainer step"
+        },
+        {
+          "prompt": "Review the issue thread, summarize the current maintainer position, and draft the next follow-up comment.",
+          "title": "Draft a maintainer follow-up"
+        }
+      ],
+      "kind": "agent",
+      "knowledge": [
+        {
+          "name": "@zack/devwork-maintainer-guide",
+          "version": "0.1.1"
+        }
+      ],
+      "license": {
+        "spdx": "MIT"
+      },
+      "loop": "@zack/devwork-triage-loop@0.1.1",
+      "memory": [
+        {
+          "name": "@zack/devwork-maintainer-state",
+          "version": "0.1.1"
+        }
+      ],
+      "name": "devwork-copilot",
+      "profiles": [
+        {
+          "name": "@zack/devwork-maintainer-style",
+          "version": "0.1.1"
+        }
+      ],
+      "readme": "README.md",
+      "skills": [
+        {
+          "name": "@zack/issue-triage-playbook",
+          "version": "0.1.1"
+        }
+      ],
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "tools": [
+        {
+          "name": "@zack/summarize-text",
+          "version": "0.1.11"
+        }
+      ],
+      "version": "0.1.11"
+    },
+    "readme": {
+      "content": "# devwork-copilot\n\n[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)\n\n`devwork-copilot` is an Agent Package for maintainer and repository review workflows. Version **0.1.11** declares APDS **agentpm / 1.0.0** and pins the following Components:\n\n| Component                        | Exact version | Purpose                                                    |\n| -------------------------------- | ------------- | ---------------------------------------------------------- |\n| `@zack/summarize-text`           | `0.1.11`      | Condense supplied issue text and maintainer notes          |\n| `@zack/issue-triage-playbook`    | `0.1.1`       | Issue triage procedure; inherits `github-issues@0.1.2`     |\n| `@zack/devwork-maintainer-guide` | `0.1.1`       | Maintainer guidance with illustrative retrieval vectors    |\n| `@zack/devwork-maintainer-state` | `0.1.1`       | Maintainer preferences, active threads and follow-up notes |\n| `@zack/devwork-maintainer-style` | `0.1.1`       | Authored communication guidance and approval boundaries    |\n| `@zack/devwork-triage-loop`      | `0.1.1`       | Inspect, draft and resolve/handoff, including revision     |\n\nThe authored bindings make the summarizer available during `inspect-issue` and `draft-comment`; `resolve-or-handoff` disables Tools. The Profile and selected Memory operations apply globally, while Tool, Skill, Knowledge and Memory-space bindings are phase-scoped. `maintainer-context.md` is supplied by the consuming workspace, not bundled private repository context or a capability grant.\n\nThe definition describes composition and workflow. Installation does not configure a retrieval service, store live Memory records, authorize GitHub writes or establish Runner readiness. Use a compatible configured Runner; authored approval boundaries still require runtime support and authorization.\n\n## Install and inspect\n\nUse the current released AgentPM CLI (at least **0.1.46** for declared README/license authoring), Python **3.11+**, and Node **20+** for the inherited GitHub Tool. After this version is published, start from a consumer workspace:\n\n```bash\nmkdir devwork-check\ncd devwork-check\nagentpm init --name devwork-check\nagentpm install @zack/devwork-copilot@0.1.11\nagentpm install --frozen\n```\n\nReview the generated `agent.lock` and installed manifests. Keep `.agentpm/` caches and runtime state out of source control. Commit portable consumer state only after a real install; do not invent integrity values or edit installed dependency versions by hand.\n\n## Supplied-text Harness check\n\nSupply the consumer context and a model configuration in the same workspace. Replace the example scope values with your own:\n\n```bash\ncat > maintainer-context.md <<'EOF'\nReview supplied maintainer notes. Do not fetch GitHub issues or perform write actions for this check. Hand off after producing the requested summary.\nEOF\ncat > agentpm.harness.json <<'EOF'\n{\n  \"version\": 1,\n  \"model\": {\"provider\": \"openai\", \"model\": \"gpt-4o-mini\"},\n  \"scopes\": {\"user\": \"local-maintainer\", \"repository\": \"example/repository\"},\n  \"runtime\": {\"state_dir\": \".agentpm-state\"},\n  \"trace\": {\"enabled\": true, \"level\": \"normal\", \"content\": \"redacted\"}\n}\nEOF\nexport OPENAI_API_KEY='your-key'\nagentpm harness @zack/devwork-copilot@0.1.11 --json\n```\n\nPreflight reports local readiness without starting a Run. Resolve any reported requirements before execution. The Knowledge package's example vectors and the Memory Blueprint alone do not provision compatible providers. The following direct Tool call and Harness Run use OpenAI and can incur charges:\n\n```bash\nagentpm run @zack/summarize-text@0.1.11 --input '{\"text\":\"The maintainer reproduced the bug and requested a regression test before merging.\",\"max_words\":60}'\nmkdir -p reports\nagentpm harness @zack/devwork-copilot@0.1.11 --headless --input 'During inspection, call summarize-text on this supplied note with a 60-word budget: The maintainer reproduced the bug and requested a regression test before merging. Hand off when the summary is complete.' --report reports/summarizer-check.json\n```\n\nConfirm the report/trace contains an actual `summarize-text` call, rather than only a model-written summary. The supplied-text check may hand off after inspection without entering later phases. `GITHUB_TOKEN` is needed for live GitHub actions; it is not needed to summarize supplied text. This package is a candidate for a configurable first-run example; it is not a permanent starter selection or a measured cost/success guarantee.\n\n## Develop and publish\n\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-packages/devwork-python) · [Python SDK consumer](../../agent-app-devwork-python/README.md) · [Harness workspace](../../app-harness-minimal-agent/README.md)\n\nConsumer examples retain their own exact published pins until updated and tested separately. The dependencies in the table are already published. From this package directory, inspect and build the composition without making a model request:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine --output /tmp/devwork-copilot-build\n```\n\nThe maintainer publishes the prepared new version through the normal namespace/signing flow. Publishing packages the composition; it does not create a consumer lock or execute the Agent. Preserve every existing published version. [Optional GitHub publication workflows](../../publishing/README.md) remain a separate release method.\n",
+      "path": "README.md",
+      "sha256": "b7457474c52edf046e81423a2fccc926fb952b58141272916259c8ca37a0023f"
+    },
+    "sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+    "size": 3505,
+    "skill_manual": null
+  }
+}

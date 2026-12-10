@@ -1,0 +1,31 @@
+{
+  "package": "@zack/devwork-maintainer-style@0.1.1",
+  "status": "locally validated and packaged; stopped before owner CLI publication",
+  "source_files_changed": [
+    "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style/agent.json",
+    "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style/README.md"
+  ],
+  "evidence_directory": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style",
+  "build_descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/build/package-build.json",
+  "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/build/devwork-maintainer-style-0.1.1.tar.gz",
+  "artifact_sha256": "53b660bedb454403e1f2d7bbb23c38222669a4d32b6809a95a887dc8e0679bd6",
+  "payload_preservation": "entire profile object deeply equal before/source/archive; formatter only reflowed two arrays",
+  "source_issues": [],
+  "packaged_issues": [],
+  "root_readme_impact": "No edit needed for this package: existing package-list link and publishable-source description remain accurate; no version-specific profile reference in root README. Main owns aggregate milestone/readiness copy.",
+  "consumer_impact": "Existing downstream pins remain untouched; main owns updates and exact consumer graph verification.",
+  "remaining_gates": [
+    "Main confirms 0.1.1 availability and prior published digest/installability baseline.",
+    "Owner authenticates, signs and publishes only 0.1.1 using direct CLI namespace flow.",
+    "Independent Registry APDS validation and artifact/signature/attestation/scan state verification.",
+    "Clean exact-version installation and frozen replay; verify published README and links.",
+    "Compare prior-version digests/installability after publication; keep historical bytes and APDS state unchanged."
+  ],
+  "not_run": [
+    "Publication, push, tags, paid model calls, live external actions.",
+    "Registry availability/history checks (delegated to main).",
+    "Install/frozen replay of unpublished 0.1.1 (publication-only gates).",
+    "Runtime/Runner/model enforcement checks (no executable Profile; not claimed)."
+  ],
+  "tests": "No new tests; metadata/copy-only change verified by strict conformance, artifact inspection and payload equality."
+}

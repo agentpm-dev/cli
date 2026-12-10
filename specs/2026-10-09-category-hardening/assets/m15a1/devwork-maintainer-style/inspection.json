@@ -1,0 +1,22 @@
+{
+  "archive_members": ["agent.json", "README.md"],
+  "artifact_sha256": "53b660bedb454403e1f2d7bbb23c38222669a4d32b6809a95a887dc8e0679bd6",
+  "artifact_size": 3155,
+  "changed_top_level_keys": ["$schema", "standard", "version"],
+  "entire_authored_profile_equal_before_source_archive": true,
+  "all_other_top_level_fields_unchanged": true,
+  "source_archive_manifest_semantics_equal": true,
+  "source_archive_manifest_bytes_equal": true,
+  "source_archive_readme_bytes_equal": true,
+  "dependencies": "none; no resolved graph applicable",
+  "dedicated_profile_build_inspect": "not applicable; profile is authored metadata; package archive built and inspected",
+  "source_issues": [],
+  "packaged_issues": [],
+  "descriptor_digest_matches_archive": true,
+  "descriptor_manifest_matches_source": true,
+  "descriptor_readme_matches_source": true,
+  "readme_local_links_valid": true,
+  "external_link_check": "existing source URL maps to this checked-in directory; not fetched (no external actions)",
+  "cards_present": false,
+  "canonical_profile_sha256": "1328ea9daa3258b08f2b8a361fe2f536911bb5ab0e14007b6fee623719dbbecc"
+}

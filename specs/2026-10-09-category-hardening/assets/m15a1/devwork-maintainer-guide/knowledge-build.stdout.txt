@@ -1,0 +1,7 @@
+Knowledge build complete: devwork-maintainer-guide@0.1.1
+Mode: vector
+Chunks: 6
+Sources: 3
+Vectors: 6
+Dimensions: 4
+Index: knowledge/indexes/default

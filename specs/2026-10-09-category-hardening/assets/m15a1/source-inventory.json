@@ -631,9 +631,7 @@
             "file": "maintainer-context.md"
           },
           "global": {
-            "profiles": [
-              "@zack/devwork-maintainer-style"
-            ],
+            "profiles": ["@zack/devwork-maintainer-style"],
             "memory": [
               {
                 "package": "@zack/devwork-maintainer-state",
@@ -647,39 +645,23 @@
           },
           "phases": {
             "inspect-issue": {
-              "tools": [
-                "@zack/summarize-text"
-              ],
-              "skills": [
-                "@zack/issue-triage-playbook"
-              ],
-              "knowledge": [
-                "@zack/devwork-maintainer-guide"
-              ],
+              "tools": ["@zack/summarize-text"],
+              "skills": ["@zack/issue-triage-playbook"],
+              "knowledge": ["@zack/devwork-maintainer-guide"],
               "memory": [
                 {
                   "package": "@zack/devwork-maintainer-state",
-                  "spaces": [
-                    "maintainer_profile",
-                    "active_work_threads"
-                  ]
+                  "spaces": ["maintainer_profile", "active_work_threads"]
                 }
               ]
             },
             "draft-comment": {
-              "tools": [
-                "@zack/summarize-text"
-              ],
-              "knowledge": [
-                "@zack/devwork-maintainer-guide"
-              ],
+              "tools": ["@zack/summarize-text"],
+              "knowledge": ["@zack/devwork-maintainer-guide"],
               "memory": [
                 {
                   "package": "@zack/devwork-maintainer-state",
-                  "spaces": [
-                    "active_work_threads",
-                    "follow_up_notes"
-                  ]
+                  "spaces": ["active_work_threads", "follow_up_notes"]
                 }
               ]
             },
@@ -806,10 +788,9 @@
       ],
       "planned_next_version": "0.1.11",
       "source_sha256": "553d01cdd29271887a50cc3d85f2b2d27a894eb2f337ccad99e0c314b09beed2",
-      "direct_template_consumers": [
-        "harness-minimal-agent"
-      ],
-      "featured_or_proposed_starter": true
+      "direct_template_consumers": ["harness-minimal-agent"],
+      "featured_or_proposed_starter": true,
+      "target_version": "0.1.11"
     },
     {
       "path": "agent-packages/ops-python/agent.json",
@@ -907,9 +888,7 @@
             "file": "ops-context.md"
           },
           "global": {
-            "profiles": [
-              "@zack/incident-operator-style"
-            ],
+            "profiles": ["@zack/incident-operator-style"],
             "memory": [
               {
                 "package": "@zack/conversation-continuity",
@@ -923,50 +902,31 @@
           },
           "phases": {
             "assess": {
-              "tools": [
-                "@zack/csv-query"
-              ],
-              "skills": [
-                "@zack/issue-triage-playbook"
-              ],
+              "tools": ["@zack/csv-query"],
+              "skills": ["@zack/issue-triage-playbook"],
               "memory": [
                 {
                   "package": "@zack/conversation-continuity",
-                  "spaces": [
-                    "conversation_state"
-                  ]
+                  "spaces": ["conversation_state"]
                 }
               ]
             },
             "execute": {
-              "tools": [
-                "@zack/csv-query",
-                "@zack/json-transform"
-              ],
-              "skills": [
-                "@zack/slack-status-update"
-              ],
+              "tools": ["@zack/csv-query", "@zack/json-transform"],
+              "skills": ["@zack/slack-status-update"],
               "memory": [
                 {
                   "package": "@zack/conversation-continuity",
-                  "spaces": [
-                    "recent_interactions",
-                    "saved_notes"
-                  ]
+                  "spaces": ["recent_interactions", "saved_notes"]
                 }
               ]
             },
             "review": {
-              "skills": [
-                "@zack/incident-handoff-checklist"
-              ],
+              "skills": ["@zack/incident-handoff-checklist"],
               "memory": [
                 {
                   "package": "@zack/conversation-continuity",
-                  "spaces": [
-                    "conversation_state",
-                    "saved_notes"
-                  ]
+                  "spaces": ["conversation_state", "saved_notes"]
                 }
               ]
             }
@@ -974,15 +934,11 @@
           "mcp": [
             {
               "id": "incident-data",
-              "tools": [
-                "@zack/csv-query"
-              ]
+              "tools": ["@zack/csv-query"]
             },
             {
               "id": "incident-updates",
-              "tools": [
-                "@zack/json-transform"
-              ]
+              "tools": ["@zack/json-transform"]
             }
           ]
         },
@@ -1077,7 +1033,8 @@
         "support-assistant-workspace",
         "triage-worker-python"
       ],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.6"
     },
     {
       "path": "agent-packages/research-node/agent.json",
@@ -1166,7 +1123,8 @@
       "planned_next_version": "0.1.3",
       "source_sha256": "e30c4cd6dc0e4b5de32fe49c9909468b3bd14d14cd12e5fab4886c613c48784b",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.3"
     },
     {
       "path": "app-cli-automation-worker/agent.json",
@@ -1278,9 +1236,7 @@
         "bindings": {
           "phases": {
             "reason": {
-              "knowledge": [
-                "@zack/agentpm-docs"
-              ]
+              "knowledge": ["@zack/agentpm-docs"]
             }
           }
         }
@@ -1359,10 +1315,7 @@
           "mcp": [
             {
               "id": "authored-tools",
-              "tools": [
-                "@zack/csv-query",
-                "@zack/json-transform"
-              ]
+              "tools": ["@zack/csv-query", "@zack/json-transform"]
             }
           ]
         }
@@ -1496,9 +1449,7 @@
               "memory": [
                 {
                   "package": "@zack/support-customer-state",
-                  "spaces": [
-                    "customer_state"
-                  ]
+                  "spaces": ["customer_state"]
                 }
               ]
             }
@@ -1974,10 +1925,9 @@
       "update_dependency_refs": [],
       "planned_next_version": "0.1.1",
       "source_sha256": "5a82613734c0e968e357dd4c362a7be74e20cb631bd4b283ed3505c31c32b7f1",
-      "direct_template_consumers": [
-        "harness-provider-lab"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["harness-provider-lab"],
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "knowledge-packages/m13-reference-corpus/agent.json",
@@ -2142,9 +2092,7 @@
         "bindings": {
           "phases": {
             "research": {
-              "knowledge": [
-                "@zack/m13-reference-corpus"
-              ]
+              "knowledge": ["@zack/m13-reference-corpus"]
             }
           }
         },
@@ -2395,9 +2343,7 @@
       "dependency_refs": [],
       "planned_republish": false,
       "source_sha256": "b47e7dc980a9779edf1064dfa29a7298e6f37d9b21e42dae3f09784c0f141796",
-      "direct_template_consumers": [
-        "support-assistant-workspace"
-      ],
+      "direct_template_consumers": ["support-assistant-workspace"],
       "featured_or_proposed_starter": false
     },
     {
@@ -2682,7 +2628,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "fe174fbac4f4b4da8f80537e04f01b67a6cbf36afa92df0612b091e90aab2bea",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "loop-packages/incident-response-loop/agent.json",
@@ -3504,9 +3451,7 @@
       "dependency_refs": [],
       "planned_republish": false,
       "source_sha256": "6839ccee134bfaa48df70fa71d2e5f8524df13c468f50d0c29e30befafaf80ff",
-      "direct_template_consumers": [
-        "support-assistant-workspace"
-      ],
+      "direct_template_consumers": ["support-assistant-workspace"],
       "featured_or_proposed_starter": false
     },
     {
@@ -3549,14 +3494,9 @@
             "recent_interactions": {
               "description": "Short-term ordered interaction history for one active conversation.",
               "model": "sequence",
-              "record_types": [
-                "interaction"
-              ],
+              "record_types": ["interaction"],
               "retrieval": {
-                "modes": [
-                  "chronological",
-                  "semantic"
-                ]
+                "modes": ["chronological", "semantic"]
               },
               "retention": {
                 "on_expire": "delete",
@@ -3568,43 +3508,27 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "conversation_state": {
               "description": "The current durable continuity snapshot for one conversation.",
               "model": "document",
-              "record_types": [
-                "conversation_summary"
-              ],
+              "record_types": ["conversation_summary"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "semantic"
-                ]
+                "modes": ["key", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "saved_notes": {
               "description": "Sharable notes and follow-up facts for a conversation.",
               "model": "collection",
-              "record_types": [
-                "saved_note"
-              ],
+              "record_types": ["saved_note"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
@@ -3613,10 +3537,7 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             }
           },
           "operations": {
@@ -3718,14 +3639,9 @@
             "recent_interactions": {
               "description": "Short-term ordered interaction history for one active conversation.",
               "model": "sequence",
-              "record_types": [
-                "interaction"
-              ],
+              "record_types": ["interaction"],
               "retrieval": {
-                "modes": [
-                  "chronological",
-                  "semantic"
-                ]
+                "modes": ["chronological", "semantic"]
               },
               "retention": {
                 "on_expire": "delete",
@@ -3737,43 +3653,27 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "conversation_state": {
               "description": "The current durable continuity snapshot for one conversation.",
               "model": "document",
-              "record_types": [
-                "conversation_summary"
-              ],
+              "record_types": ["conversation_summary"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "semantic"
-                ]
+                "modes": ["key", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "saved_notes": {
               "description": "Sharable notes and follow-up facts for a conversation.",
               "model": "collection",
-              "record_types": [
-                "saved_note"
-              ],
+              "record_types": ["saved_note"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
@@ -3782,10 +3682,7 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             }
           },
           "operations": {
@@ -3912,55 +3809,35 @@
             "maintainer_profile": {
               "description": "The current durable maintainer profile for triage and review preferences.",
               "model": "document",
-              "record_types": [
-                "maintainer_preference"
-              ],
+              "record_types": ["maintainer_preference"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "semantic"
-                ]
+                "modes": ["key", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P365D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "active_work_threads": {
               "description": "Current active maintainer threads for one repository.",
               "model": "collection",
-              "record_types": [
-                "work_thread"
-              ],
+              "record_types": ["work_thread"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user",
-                "repository"
-              ]
+              "scope": ["user", "repository"]
             },
             "follow_up_notes": {
               "description": "Small maintainer notes that should survive across review sessions until acted on.",
               "model": "collection",
-              "record_types": [
-                "follow_up_note"
-              ],
+              "record_types": ["follow_up_note"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "delete",
@@ -3972,10 +3849,7 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "repository"
-              ]
+              "scope": ["user", "repository"]
             }
           },
           "operations": {
@@ -4079,55 +3953,35 @@
             "maintainer_profile": {
               "description": "The current durable maintainer profile for triage and review preferences.",
               "model": "document",
-              "record_types": [
-                "maintainer_preference"
-              ],
+              "record_types": ["maintainer_preference"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "semantic"
-                ]
+                "modes": ["key", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P365D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "active_work_threads": {
               "description": "Current active maintainer threads for one repository.",
               "model": "collection",
-              "record_types": [
-                "work_thread"
-              ],
+              "record_types": ["work_thread"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user",
-                "repository"
-              ]
+              "scope": ["user", "repository"]
             },
             "follow_up_notes": {
               "description": "Small maintainer notes that should survive across review sessions until acted on.",
               "model": "collection",
-              "record_types": [
-                "follow_up_note"
-              ],
+              "record_types": ["follow_up_note"],
               "retrieval": {
-                "modes": [
-                  "filter",
-                  "semantic"
-                ]
+                "modes": ["filter", "semantic"]
               },
               "retention": {
                 "on_expire": "delete",
@@ -4139,10 +3993,7 @@
               "constraints": {
                 "append_only": true
               },
-              "scope": [
-                "user",
-                "repository"
-              ]
+              "scope": ["user", "repository"]
             }
           },
           "operations": {
@@ -4226,7 +4077,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "9d52bc1a1262454a955fb6628088f6fc4251480d5d5acef604635b9fae71da57",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "memory-packages/m16-reference-memory/agent.json",
@@ -4268,35 +4120,22 @@
             "current_note": {
               "description": "One current note document per user.",
               "model": "document",
-              "record_types": [
-                "note"
-              ],
+              "record_types": ["note"],
               "retrieval": {
-                "modes": [
-                  "key"
-                ]
+                "modes": ["key"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P30D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "notes": {
               "description": "Durable note collection.",
               "model": "collection",
-              "record_types": [
-                "note"
-              ],
+              "record_types": ["note"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "filter",
-                  "chronological",
-                  "full_text"
-                ]
+                "modes": ["key", "filter", "chronological", "full_text"]
               },
               "retention": {
                 "on_expire": "archive",
@@ -4305,21 +4144,14 @@
               "capacity": {
                 "max_records": 100
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "events": {
               "description": "Ordered conversation memory events.",
               "model": "sequence",
-              "record_types": [
-                "event"
-              ],
+              "record_types": ["event"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "chronological"
-                ]
+                "modes": ["key", "chronological"]
               },
               "constraints": {
                 "append_only": true
@@ -4327,32 +4159,20 @@
               "capacity": {
                 "max_records": 100
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "summaries": {
               "description": "Derived summaries created by lifecycle operations.",
               "model": "collection",
-              "record_types": [
-                "summary"
-              ],
+              "record_types": ["summary"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "filter",
-                  "chronological",
-                  "full_text"
-                ]
+                "modes": ["key", "filter", "chronological", "full_text"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             }
           },
           "operations": {
@@ -4457,35 +4277,22 @@
             "current_note": {
               "description": "One current note document per user.",
               "model": "document",
-              "record_types": [
-                "note"
-              ],
+              "record_types": ["note"],
               "retrieval": {
-                "modes": [
-                  "key"
-                ]
+                "modes": ["key"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P30D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "notes": {
               "description": "Durable note collection.",
               "model": "collection",
-              "record_types": [
-                "note"
-              ],
+              "record_types": ["note"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "filter",
-                  "chronological",
-                  "full_text"
-                ]
+                "modes": ["key", "filter", "chronological", "full_text"]
               },
               "retention": {
                 "on_expire": "archive",
@@ -4494,21 +4301,14 @@
               "capacity": {
                 "max_records": 100
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             },
             "events": {
               "description": "Ordered conversation memory events.",
               "model": "sequence",
-              "record_types": [
-                "event"
-              ],
+              "record_types": ["event"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "chronological"
-                ]
+                "modes": ["key", "chronological"]
               },
               "constraints": {
                 "append_only": true
@@ -4516,32 +4316,20 @@
               "capacity": {
                 "max_records": 100
               },
-              "scope": [
-                "user",
-                "conversation"
-              ]
+              "scope": ["user", "conversation"]
             },
             "summaries": {
               "description": "Derived summaries created by lifecycle operations.",
               "model": "collection",
-              "record_types": [
-                "summary"
-              ],
+              "record_types": ["summary"],
               "retrieval": {
-                "modes": [
-                  "key",
-                  "filter",
-                  "chronological",
-                  "full_text"
-                ]
+                "modes": ["key", "filter", "chronological", "full_text"]
               },
               "retention": {
                 "on_expire": "archive",
                 "ttl": "P90D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             }
           },
           "operations": {
@@ -4659,12 +4447,7 @@
               "memory": [
                 {
                   "package": "@zack/m16-reference-memory",
-                  "spaces": [
-                    "current_note",
-                    "notes",
-                    "events",
-                    "summaries"
-                  ],
+                  "spaces": ["current_note", "notes", "events", "summaries"],
                   "operations": [
                     "summarize_notes",
                     "refresh_current_note",
@@ -4844,21 +4627,15 @@
             "customer_state": {
               "description": "The current durable support state for one customer.",
               "model": "document",
-              "record_types": [
-                "customer_state"
-              ],
+              "record_types": ["customer_state"],
               "retrieval": {
-                "modes": [
-                  "key"
-                ]
+                "modes": ["key"]
               },
               "retention": {
                 "on_expire": "delete",
                 "ttl": "P365D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             }
           },
           "operations": {
@@ -4922,21 +4699,15 @@
             "customer_state": {
               "description": "The current durable support state for one customer.",
               "model": "document",
-              "record_types": [
-                "customer_state"
-              ],
+              "record_types": ["customer_state"],
               "retrieval": {
-                "modes": [
-                  "key"
-                ]
+                "modes": ["key"]
               },
               "retention": {
                 "on_expire": "delete",
                 "ttl": "P365D"
               },
-              "scope": [
-                "user"
-              ]
+              "scope": ["user"]
             }
           },
           "operations": {
@@ -5045,11 +4816,7 @@
             ]
           },
           "communication": {
-            "tone": [
-              "concise",
-              "pragmatic",
-              "maintainer-focused"
-            ],
+            "tone": ["concise", "pragmatic", "maintainer-focused"],
             "verbosity": "balanced",
             "guidelines": [
               "Lead with the current maintainer decision or highest-priority finding.",
@@ -5068,11 +4835,7 @@
                 "maintainer note",
                 "approval"
               ],
-              "avoid": [
-                "probably fine",
-                "just merge it",
-                "should be okay"
-              ]
+              "avoid": ["probably fine", "just merge it", "should be okay"]
             }
           },
           "boundaries": [
@@ -5122,7 +4885,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "48b2d30d22d6abe12c926653a998d35f5e757e14f778ceb804dc963223163012",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "profile-packages/incident-operator-style/agent.json",
@@ -5174,11 +4938,7 @@
             ]
           },
           "communication": {
-            "tone": [
-              "calm",
-              "precise",
-              "operational"
-            ],
+            "tone": ["calm", "precise", "operational"],
             "verbosity": "balanced",
             "guidelines": [
               "Lead with severity, current status, and owner when they are known.",
@@ -5197,11 +4957,7 @@
                 "owner",
                 "next checkpoint"
               ],
-              "avoid": [
-                "looks fine",
-                "should be okay",
-                "I think we're done"
-              ]
+              "avoid": ["looks fine", "should be okay", "I think we're done"]
             }
           },
           "boundaries": [
@@ -5300,11 +5056,7 @@
             ]
           },
           "communication": {
-            "tone": [
-              "calm",
-              "direct",
-              "empathetic"
-            ],
+            "tone": ["calm", "direct", "empathetic"],
             "verbosity": "balanced",
             "guidelines": [
               "Lead with the status or action the customer cares about most.",
@@ -5323,11 +5075,7 @@
                 "I'll follow up",
                 "escalate"
               ],
-              "avoid": [
-                "hopefully",
-                "ASAP",
-                "no worries"
-              ]
+              "avoid": ["hopefully", "ASAP", "no worries"]
             }
           },
           "boundaries": [
@@ -5373,9 +5121,7 @@
       "dependency_refs": [],
       "planned_republish": false,
       "source_sha256": "47f268682df83bf142c2a1edaf93744c43d2468b7d4e9dd54ec824cb35c9c05b",
-      "direct_template_consumers": [
-        "support-assistant-workspace"
-      ],
+      "direct_template_consumers": ["support-assistant-workspace"],
       "featured_or_proposed_starter": false
     },
     {
@@ -5400,15 +5146,9 @@
         },
         "entrypoint": {
           "command": "python",
-          "args": [
-            "tool.py"
-          ]
+          "args": ["tool.py"]
         },
-        "files": [
-          "tool.py",
-          "bin",
-          "README.md"
-        ],
+        "files": ["tool.py", "bin", "README.md"],
         "readme": "README.md",
         "license": {
           "spdx": "MIT"
@@ -5422,9 +5162,7 @@
               "maximum": 1000
             }
           },
-          "required": [
-            "value"
-          ],
+          "required": ["value"],
           "additionalProperties": false
         },
         "outputs": {
@@ -5434,9 +5172,7 @@
               "type": "integer"
             }
           },
-          "required": [
-            "value"
-          ],
+          "required": ["value"],
           "additionalProperties": false
         }
       },
@@ -5474,9 +5210,7 @@
         "tools": [],
         "skill": {
           "entrypoint": "SKILL.md",
-          "references": [
-            "references/handoff-template.md"
-          ]
+          "references": ["references/handoff-template.md"]
         },
         "readme": "README.md",
         "license": {
@@ -5539,9 +5273,7 @@
             "references/triage-decision-cues.md",
             "references/examples.md"
           ],
-          "scripts": [
-            "scripts/run.sh"
-          ]
+          "scripts": ["scripts/run.sh"]
         },
         "readme": "README.md",
         "license": {
@@ -5565,13 +5297,15 @@
           "version": "0.1.2"
         }
       ],
-      "planned_republish": true,
+      "planned_republish": false,
       "scope_reason": "initial selected set",
       "update_dependency_refs": [],
-      "planned_next_version": "0.1.2",
+      "planned_next_version": null,
       "source_sha256": "3ce8936ec7242ce4fa812befc7dcc4750fdc0bab80ee7a6e841c4f120ff410fa",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1",
+      "reuse_verified_existing": true
     },
     {
       "path": "skill-packages/research-brief-playbook/agent.json",
@@ -5655,13 +5389,8 @@
             "scripts/summarize-brief.sh"
           ],
           "compatibility": {
-            "model_families": [
-              "gpt-4o",
-              "gpt-4.1"
-            ],
-            "runtimes": [
-              "agentpm-run"
-            ]
+            "model_families": ["gpt-4o", "gpt-4.1"],
+            "runtimes": ["agentpm-run"]
           }
         },
         "readme": "README.md",
@@ -5720,7 +5449,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "d69e79f9980b3246b4726e70091ff22cbc42d61b064c650f630671a9445f2fda",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "skill-packages/slack-status-update/agent.json",
@@ -5757,15 +5487,9 @@
             "references/tool-contract.md",
             "references/examples.md"
           ],
-          "scripts": [
-            "scripts/run.sh"
-          ],
+          "scripts": ["scripts/run.sh"],
           "compatibility": {
-            "runtimes": [
-              "agentpm-run",
-              "node-sdk",
-              "python-sdk"
-            ]
+            "runtimes": ["agentpm-run", "node-sdk", "python-sdk"]
           }
         },
         "readme": "README.md",
@@ -5787,10 +5511,12 @@
           "version": "0.1.1"
         }
       ],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "11515759f047d562fc42a30b66acc2e28fb524b8545d63f4b3495cb0fa9286f8",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1",
+      "selection_reason": "Owner-requested tasks for concrete selected-dependency packaged-content failure; unstarted"
     },
     {
       "path": "skill-workflow-slack-post-message/agent.json",
@@ -5802,17 +5528,13 @@
       "schema": null,
       "readme": null,
       "dependencies": {
-        "tools": [
-          "@zack/slack-post-message@0.1.1"
-        ]
+        "tools": ["@zack/slack-post-message@0.1.1"]
       },
       "manifest": {
         "kind": "agent",
         "name": "skill-workflow-slack-post-message",
         "description": "Minimal example project for exporting a Slack notification skill from a published AgentPM tool.",
-        "tools": [
-          "@zack/slack-post-message@0.1.1"
-        ]
+        "tools": ["@zack/slack-post-message@0.1.1"]
       },
       "public_registry": null,
       "dependency_refs": [
@@ -5858,12 +5580,8 @@
         "template": {
           "display_name": "CLI Automation Worker",
           "use_case": "automation",
-          "execution_surfaces": [
-            "agentpm-run"
-          ],
-          "stack": [
-            "shell"
-          ],
+          "execution_surfaces": ["agentpm-run"],
+          "stack": ["shell"],
           "files_root": "template",
           "variables": [
             {
@@ -5956,7 +5674,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "7e7d364cbb02b7842d51e7790841408e7cd0ffb308e55ddd4096072bd809d3fe",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "template-packages/harness-embedding-provider/agent.json",
@@ -5987,14 +5706,8 @@
         "template": {
           "display_name": "Harness Embedding Provider",
           "use_case": "harness-embedding-provider",
-          "execution_surfaces": [
-            "node-sdk",
-            "agentpm-harness"
-          ],
-          "stack": [
-            "node",
-            "workspace"
-          ],
+          "execution_surfaces": ["node-sdk", "agentpm-harness"],
+          "stack": ["node", "workspace"],
           "files_root": "template",
           "variables": [
             {
@@ -6131,14 +5844,8 @@
         "template": {
           "display_name": "Harness MCP Bridge",
           "use_case": "harness-mcp-bridge",
-          "execution_surfaces": [
-            "agentpm-harness"
-          ],
-          "stack": [
-            "node",
-            "mcp",
-            "workspace"
-          ],
+          "execution_surfaces": ["agentpm-harness"],
+          "stack": ["node", "mcp", "workspace"],
           "files_root": "template",
           "variables": [
             {
@@ -6258,13 +5965,8 @@
         "template": {
           "display_name": "Minimal Harness Agent",
           "use_case": "harness-start",
-          "execution_surfaces": [
-            "agentpm-harness"
-          ],
-          "stack": [
-            "workspace",
-            "shell"
-          ],
+          "execution_surfaces": ["agentpm-harness"],
+          "stack": ["workspace", "shell"],
           "files_root": "template",
           "variables": [
             {
@@ -6369,7 +6071,8 @@
       "planned_next_version": "0.1.2",
       "source_sha256": "9f21466af6765fbccfb1eac7a2f2039d56782df0606b1814dbba8e553db8253c",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.2"
     },
     {
       "path": "template-packages/harness-provider-lab/agent.json",
@@ -6410,13 +6113,8 @@
         "template": {
           "display_name": "Harness Provider Lab",
           "use_case": "harness-provider-lab",
-          "execution_surfaces": [
-            "agentpm-harness"
-          ],
-          "stack": [
-            "node",
-            "workspace"
-          ],
+          "execution_surfaces": ["agentpm-harness"],
+          "stack": ["node", "workspace"],
           "files_root": "template",
           "variables": [
             {
@@ -6538,7 +6236,8 @@
       "planned_next_version": "0.1.2",
       "source_sha256": "dc1f153d2852ac884d7931fdd6f2438848649047d7eb60d59535a302a9760ee2",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.2"
     },
     {
       "path": "template-packages/harness-sdk-host-node/agent.json",
@@ -6563,14 +6262,8 @@
         "template": {
           "display_name": "Harness SDK Host Node",
           "use_case": "harness-sdk-host",
-          "execution_surfaces": [
-            "node-sdk",
-            "agentpm-harness"
-          ],
-          "stack": [
-            "node",
-            "workspace"
-          ],
+          "execution_surfaces": ["node-sdk", "agentpm-harness"],
+          "stack": ["node", "workspace"],
           "files_root": "template",
           "variables": [
             {
@@ -6669,14 +6362,8 @@
         "template": {
           "display_name": "Harness SDK Host Python",
           "use_case": "harness-sdk-host",
-          "execution_surfaces": [
-            "python-sdk",
-            "agentpm-harness"
-          ],
-          "stack": [
-            "python",
-            "workspace"
-          ],
+          "execution_surfaces": ["python-sdk", "agentpm-harness"],
+          "stack": ["python", "workspace"],
           "files_root": "template",
           "variables": [
             {
@@ -6787,12 +6474,8 @@
         "template": {
           "display_name": "MCP Tool Server",
           "use_case": "mcp",
-          "execution_surfaces": [
-            "agentpm-serve-mcp"
-          ],
-          "stack": [
-            "mcp"
-          ],
+          "execution_surfaces": ["agentpm-serve-mcp"],
+          "stack": ["mcp"],
           "files_root": "template",
           "variables": [
             {
@@ -6884,7 +6567,8 @@
       "planned_next_version": "0.1.1",
       "source_sha256": "4199af48580e32c8ce7dbf729bc4599986ab1ac6758a1d0a4635c99417c65e38",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.1"
     },
     {
       "path": "template-packages/research-assistant-node/agent.json",
@@ -6937,12 +6621,8 @@
         "template": {
           "display_name": "Node Research Assistant",
           "use_case": "research",
-          "execution_surfaces": [
-            "node-sdk"
-          ],
-          "stack": [
-            "node"
-          ],
+          "execution_surfaces": ["node-sdk"],
+          "stack": ["node"],
           "files_root": "template",
           "variables": [
             {
@@ -7067,7 +6747,8 @@
       "planned_next_version": "0.1.2",
       "source_sha256": "f154327d97705af0f58de9dd56890e4c9385e1054fefdd3dad1472c3f9396d54",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.2"
     },
     {
       "path": "template-packages/support-assistant-workspace/agent.json",
@@ -7120,12 +6801,8 @@
         "template": {
           "display_name": "Support Assistant Workspace",
           "use_case": "internal-support",
-          "execution_surfaces": [
-            "python-sdk"
-          ],
-          "stack": [
-            "python"
-          ],
+          "execution_surfaces": ["python-sdk"],
+          "stack": ["python"],
           "files_root": "template",
           "variables": [
             {
@@ -7264,7 +6941,8 @@
       "planned_next_version": "0.1.9",
       "source_sha256": "8a1a28f026ebc9c8b7879660c38747aa50623a9b23596082d5a0dc87573eb69a",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.9"
     },
     {
       "path": "template-packages/support-assistant-workspace/template/agents/answer-drafter.agent.json",
@@ -7398,12 +7076,8 @@
         "template": {
           "display_name": "Python Triage Worker",
           "use_case": "team-ops",
-          "execution_surfaces": [
-            "python-sdk"
-          ],
-          "stack": [
-            "python"
-          ],
+          "execution_surfaces": ["python-sdk"],
+          "stack": ["python"],
           "files_root": "template",
           "variables": [
             {
@@ -7506,7 +7180,8 @@
       "planned_next_version": "0.1.4",
       "source_sha256": "791cb96c5d35c5b8b68820d7bc86bd875b4fec8cb20e141656f2f426f0173ca5",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.4"
     },
     {
       "path": "tools-node/github-issues/agent.json",
@@ -7531,14 +7206,10 @@
         "name": "github-issues",
         "version": "0.1.2",
         "description": "Read and update GitHub issues using a compact, agent-friendly action surface.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -7587,10 +7258,7 @@
             },
             "state": {
               "type": "string",
-              "enum": [
-                "open",
-                "closed"
-              ],
+              "enum": ["open", "closed"],
               "description": "Issue state for list or update actions."
             },
             "per_page": {
@@ -7617,11 +7285,7 @@
               "description": "Issue body or comment body, depending on the action."
             }
           },
-          "required": [
-            "action",
-            "owner",
-            "repo"
-          ],
+          "required": ["action", "owner", "repo"],
           "additionalProperties": false
         },
         "outputs": {
@@ -7666,12 +7330,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "action",
-                "repository",
-                "metadata"
-              ],
+              "required": ["ok", "action", "repository", "metadata"],
               "additionalProperties": false
             },
             {
@@ -7699,17 +7358,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -7751,15 +7404,10 @@
         "name": "html-to-markdown",
         "version": "0.1.1",
         "description": "Convert raw HTML into Markdown and plain text, with optional main-content extraction.",
-        "files": [
-          "dist/",
-          "node_modules/"
-        ],
+        "files": ["dist/", "node_modules/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 60000
         },
         "runtime": {
@@ -7802,9 +7450,7 @@
               "default": false
             }
           },
-          "required": [
-            "html"
-          ],
+          "required": ["html"],
           "additionalProperties": false
         },
         "outputs": {
@@ -7843,11 +7489,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "markdown",
-                "text"
-              ],
+              "required": ["ok", "markdown", "text"],
               "additionalProperties": false
             },
             {
@@ -7873,16 +7515,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -7921,14 +7558,10 @@
         "name": "http-fetch",
         "version": "0.1.1",
         "description": "Make HTTP requests (GET/POST/etc.) and return normalized response metadata and content.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 60000
         },
         "runtime": {
@@ -8002,18 +7635,11 @@
             "response_type": {
               "type": "string",
               "description": "Hint for how the response body should be returned.",
-              "enum": [
-                "auto",
-                "text",
-                "json",
-                "bytes"
-              ],
+              "enum": ["auto", "text", "json", "bytes"],
               "default": "auto"
             }
           },
-          "required": [
-            "url"
-          ],
+          "required": ["url"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8064,11 +7690,7 @@
                   "description": "True if the response body was truncated due to max_bytes."
                 }
               },
-              "required": [
-                "ok",
-                "status",
-                "headers"
-              ],
+              "required": ["ok", "status", "headers"],
               "additionalProperties": false
             },
             {
@@ -8094,16 +7716,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -8142,14 +7759,10 @@
         "name": "resize-image",
         "version": "0.1.7",
         "description": "Resize an image from a URL. Returns base64 JPEG.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.cjs"
-          ],
+          "args": ["dist/index.cjs"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -8180,11 +7793,7 @@
               "description": "Whether to keep aspect while fitting within width x height (true), or to resize to the exact size as requested by the width and height inputs, no aspect preservation (false)"
             }
           },
-          "required": [
-            "url",
-            "width",
-            "height"
-          ],
+          "required": ["url", "width", "height"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8202,10 +7811,7 @@
                   "contentMediaType": "image/jpeg"
                 }
               },
-              "required": [
-                "ok",
-                "image_base64_jpeg"
-              ],
+              "required": ["ok", "image_base64_jpeg"],
               "additionalProperties": false
             },
             {
@@ -8230,16 +7836,11 @@
                       "description": "Optional structured context"
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -8279,14 +7880,10 @@
         "name": "robots-aware-crawl",
         "version": "0.1.1",
         "description": "Crawl a bounded set of pages while respecting robots.txt, depth limits, and URL filters.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 60000
         },
         "runtime": {
@@ -8354,9 +7951,7 @@
               }
             }
           },
-          "required": [
-            "start_urls"
-          ],
+          "required": ["start_urls"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8440,17 +8035,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -8468,12 +8057,11 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "5a348f31b80dcd83f74387b69b6ac66699d13dafc84d6df77e2488e2fd118d17",
-      "direct_template_consumers": [
-        "research-assistant-node"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["research-assistant-node"],
+      "featured_or_proposed_starter": false,
+      "planned_target_version": "0.1.3"
     },
     {
       "path": "tools-node/slack-post-message/agent.json",
@@ -8491,14 +8079,10 @@
         "name": "slack-post-message",
         "version": "0.1.2",
         "description": "Post or update Slack messages using a compact action surface for agent notifications.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -8523,10 +8107,7 @@
           "properties": {
             "action": {
               "type": "string",
-              "enum": [
-                "post_message",
-                "update_message"
-              ],
+              "enum": ["post_message", "update_message"],
               "description": "Slack message action to perform."
             },
             "channel": {
@@ -8555,11 +8136,7 @@
               }
             }
           },
-          "required": [
-            "action",
-            "channel",
-            "text"
-          ],
+          "required": ["action", "channel", "text"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8629,17 +8206,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -8657,10 +8228,12 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "6ace6c83d21762459c7da6340697c79b028b1f597905fcbf684244a730ffc131",
       "direct_template_consumers": [],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.3",
+      "selection_reason": "Owner-requested tasks for concrete selected-dependency packaged-content failure; unstarted"
     },
     {
       "path": "tools-node/translate-text/agent.json",
@@ -8678,14 +8251,10 @@
         "name": "translate-text",
         "version": "0.1.4",
         "description": "Translate text into a target language using LLM.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 120000
         },
         "runtime": {
@@ -8712,10 +8281,7 @@
               "description": "The language to translate the text into"
             }
           },
-          "required": [
-            "text",
-            "target_language"
-          ],
+          "required": ["text", "target_language"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8731,10 +8297,7 @@
                   "description": "The translated text"
                 }
               },
-              "required": [
-                "ok",
-                "translated"
-              ],
+              "required": ["ok", "translated"],
               "additionalProperties": false
             },
             {
@@ -8759,16 +8322,11 @@
                       "description": "Optional structured context"
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -8786,13 +8344,15 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "98fd11345bddca2378552bc3f2a05dab37ab5b10ba7351caa737c6ddcbeb1bec",
       "direct_template_consumers": [
         "mcp-tool-server",
         "research-assistant-node"
       ],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.5",
+      "selection_reason": "Owner-requested tasks for concrete selected-dependency packaged-content failure; unstarted"
     },
     {
       "path": "tools-node/web-page-extract/agent.json",
@@ -8810,14 +8370,10 @@
         "name": "web-page-extract",
         "version": "0.1.2",
         "description": "Fetch a web page and return cleaned content, metadata, and discovered links.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -8834,10 +8390,7 @@
             },
             "format": {
               "type": "string",
-              "enum": [
-                "markdown",
-                "text"
-              ],
+              "enum": ["markdown", "text"],
               "default": "markdown",
               "description": "Preferred output format for the extracted page body."
             },
@@ -8861,9 +8414,7 @@
               "description": "Maximum number of characters to return in the cleaned content."
             }
           },
-          "required": [
-            "url"
-          ],
+          "required": ["url"],
           "additionalProperties": false
         },
         "outputs": {
@@ -8926,9 +8477,7 @@
                         "description": "Absolute URL for the discovered link."
                       }
                     },
-                    "required": [
-                      "href"
-                    ],
+                    "required": ["href"],
                     "additionalProperties": false
                   }
                 },
@@ -8973,17 +8522,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9001,12 +8544,11 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "114a97c47a85da760b4a5f0d51d8b0e9829516d684753e7ac5208006891c3799",
-      "direct_template_consumers": [
-        "research-assistant-node"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["research-assistant-node"],
+      "featured_or_proposed_starter": false,
+      "planned_target_version": "0.1.4"
     },
     {
       "path": "tools-node/wikipedia-scrape/agent.json",
@@ -9024,14 +8566,10 @@
         "name": "wikipedia-scrape",
         "version": "0.1.5",
         "description": "Fetch a Wikipedia URL and return title, text, and image URLs.",
-        "files": [
-          "dist/"
-        ],
+        "files": ["dist/"],
         "entrypoint": {
           "command": "node",
-          "args": [
-            "dist/index.js"
-          ],
+          "args": ["dist/index.js"],
           "timeout_ms": 120000
         },
         "runtime": {
@@ -9047,9 +8585,7 @@
               "description": "Wikipedia URL to fetch"
             }
           },
-          "required": [
-            "url"
-          ],
+          "required": ["url"],
           "additionalProperties": false
         },
         "outputs": {
@@ -9077,12 +8613,7 @@
                   }
                 }
               },
-              "required": [
-                "ok",
-                "title",
-                "text",
-                "images"
-              ],
+              "required": ["ok", "title", "text", "images"],
               "additionalProperties": false
             },
             {
@@ -9107,16 +8638,11 @@
                       "description": "Optional structured context"
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9155,15 +8681,10 @@
         "name": "csv-query",
         "version": "0.1.4",
         "description": "Query CSV data with structured filter, sort, select, and aggregate operations.",
-        "files": [
-          "csv_query/"
-        ],
+        "files": ["csv_query/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "csv_query/__main__.py"
-          ],
+          "args": ["-u", "csv_query/__main__.py"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -9264,13 +8785,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "columns",
-                "rows",
-                "row_count",
-                "summary"
-              ],
+              "required": ["ok", "columns", "rows", "row_count", "summary"],
               "additionalProperties": false
             },
             {
@@ -9293,17 +8808,11 @@
                       "description": "Human-readable explanation of the failure."
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9318,12 +8827,12 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "371d814007132b564f99e75688c76466f4def776223d6f5e7541a70c9822459f",
-      "direct_template_consumers": [
-        "harness-mcp-bridge"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["harness-mcp-bridge"],
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.5",
+      "selection_reason": "Owner-requested tasks for concrete selected-dependency packaged-content failure; unstarted"
     },
     {
       "path": "tools-python/document-convert/agent.json",
@@ -9341,15 +8850,10 @@
         "name": "document-convert",
         "version": "0.1.0",
         "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
-        "files": [
-          "document_convert/"
-        ],
+        "files": ["document_convert/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "document_convert/__main__.py"
-          ],
+          "args": ["-u", "document_convert/__main__.py"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -9365,10 +8869,7 @@
             },
             "to_format": {
               "type": "string",
-              "enum": [
-                "markdown",
-                "text"
-              ],
+              "enum": ["markdown", "text"],
               "default": "markdown",
               "description": "Desired output format for the converted document."
             },
@@ -9378,9 +8879,7 @@
               "description": "Whether to include file and conversion metadata in the output."
             }
           },
-          "required": [
-            "path"
-          ],
+          "required": ["path"],
           "additionalProperties": false
         },
         "outputs": {
@@ -9410,13 +8909,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "path",
-                "media_type",
-                "content",
-                "metadata"
-              ],
+              "required": ["ok", "path", "media_type", "content", "metadata"],
               "additionalProperties": false
             },
             {
@@ -9439,17 +8932,11 @@
                       "description": "Human-readable explanation of the failure."
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9467,14 +8954,15 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "1e9c628ec440e23d113ed073787c0fe6d6529d8e4024ca9e17f0eec2bdbbeb16",
       "direct_template_consumers": [
         "cli-automation-worker",
         "mcp-tool-server",
         "research-assistant-node"
       ],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "planned_target_version": "0.1.1"
     },
     {
       "path": "tools-python/json-transform/agent.json",
@@ -9492,15 +8980,10 @@
         "name": "json-transform",
         "version": "0.1.1",
         "description": "Apply deterministic transformation operations to JSON objects and arrays.",
-        "files": [
-          "json_transform/"
-        ],
+        "files": ["json_transform/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "json_transform/__main__.py"
-          ],
+          "args": ["-u", "json_transform/__main__.py"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -9522,10 +9005,7 @@
               }
             }
           },
-          "required": [
-            "input",
-            "operations"
-          ],
+          "required": ["input", "operations"],
           "additionalProperties": false
         },
         "outputs": {
@@ -9585,17 +9065,11 @@
                       "description": "Human-readable explanation of the failure."
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9613,12 +9087,12 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "af03228c78b6c831426784ac343ff2cae8fc300fbd860536a977b71d32dbaa35",
-      "direct_template_consumers": [
-        "harness-mcp-bridge"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["harness-mcp-bridge"],
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.2",
+      "selection_reason": "Owner-requested tasks for concrete selected-dependency packaged-content failure; unstarted"
     },
     {
       "path": "tools-python/markdown-chunk/agent.json",
@@ -9636,15 +9110,10 @@
         "name": "markdown-chunk",
         "version": "0.1.1",
         "description": "Split markdown or text into deterministic chunks with heading context, overlap, and fallback subdivision for oversized content.",
-        "files": [
-          "markdown_chunk/"
-        ],
+        "files": ["markdown_chunk/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "markdown_chunk/__main__.py"
-          ],
+          "args": ["-u", "markdown_chunk/__main__.py"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -9660,11 +9129,7 @@
             },
             "strategy": {
               "type": "string",
-              "enum": [
-                "heading",
-                "paragraph",
-                "hybrid"
-              ],
+              "enum": ["heading", "paragraph", "hybrid"],
               "default": "hybrid",
               "description": "Chunking strategy: heading preserves section boundaries when possible, paragraph prefers paragraph breaks, hybrid mixes both before falling back further."
             },
@@ -9687,9 +9152,7 @@
               "description": "Optional stable identifier for the source document; copied into each chunk."
             }
           },
-          "required": [
-            "text"
-          ],
+          "required": ["text"],
           "additionalProperties": false
         },
         "outputs": {
@@ -9757,11 +9220,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "chunks",
-                "metadata"
-              ],
+              "required": ["ok", "chunks", "metadata"],
               "additionalProperties": false
             },
             {
@@ -9789,17 +9248,11 @@
                       "additionalProperties": true
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -9817,12 +9270,11 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "f13a7cc047839b9d60a77d2416a55f6a1665fbdd5d6537dfce15db1082d2e59c",
-      "direct_template_consumers": [
-        "research-assistant-node"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["research-assistant-node"],
+      "featured_or_proposed_starter": false,
+      "planned_target_version": "0.1.2"
     },
     {
       "path": "tools-python/pdf-to-text/agent.json",
@@ -9840,15 +9292,10 @@
         "name": "pdf-to-text",
         "version": "0.1.2",
         "description": "Extract text from PDFs, either from a URL or base64-encoded PDF data.",
-        "files": [
-          "pdf_to_text/"
-        ],
+        "files": ["pdf_to_text/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "pdf_to_text/__main__.py"
-          ],
+          "args": ["-u", "pdf_to_text/__main__.py"],
           "timeout_ms": 120000
         },
         "runtime": {
@@ -9884,10 +9331,7 @@
             "split_by": {
               "type": "string",
               "description": "How to split the extracted text. 'page' returns per-page text; 'chunk' additionally returns contiguous text chunks.",
-              "enum": [
-                "page",
-                "chunk"
-              ],
+              "enum": ["page", "chunk"],
               "default": "page"
             }
           },
@@ -9918,10 +9362,7 @@
                         "description": "Extracted text for this page."
                       }
                     },
-                    "required": [
-                      "page_number",
-                      "text"
-                    ],
+                    "required": ["page_number", "text"],
                     "additionalProperties": false
                   }
                 },
@@ -9952,10 +9393,7 @@
                         "description": "Chunk text."
                       }
                     },
-                    "required": [
-                      "index",
-                      "text"
-                    ],
+                    "required": ["index", "text"],
                     "additionalProperties": false
                   }
                 },
@@ -9983,11 +9421,7 @@
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "pages",
-                "raw_text"
-              ],
+              "required": ["ok", "pages", "raw_text"],
               "additionalProperties": false
             },
             {
@@ -10012,16 +9446,11 @@
                       "description": "Optional structured context (e.g. HTTP status, URL, page index)."
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -10060,15 +9489,10 @@
         "name": "sentiment-analysis",
         "version": "0.1.5",
         "description": "Sentiment analysis using VADER.",
-        "files": [
-          "sentiment_analysis/"
-        ],
+        "files": ["sentiment_analysis/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "sentiment_analysis/__main__.py"
-          ],
+          "args": ["-u", "sentiment_analysis/__main__.py"],
           "timeout_ms": 120000
         },
         "runtime": {
@@ -10083,9 +9507,7 @@
               "description": "The text to be analyzed for sentiment"
             }
           },
-          "required": [
-            "text"
-          ],
+          "required": ["text"],
           "additionalProperties": false
         },
         "outputs": {
@@ -10098,11 +9520,7 @@
                 },
                 "label": {
                   "type": "string",
-                  "enum": [
-                    "positive",
-                    "negative",
-                    "neutral"
-                  ],
+                  "enum": ["positive", "negative", "neutral"],
                   "description": "The sentiment label - positive, negative, or neutral"
                 },
                 "scores": {
@@ -10121,19 +9539,10 @@
                       "type": "number"
                     }
                   },
-                  "required": [
-                    "neg",
-                    "neu",
-                    "pos",
-                    "compound"
-                  ]
+                  "required": ["neg", "neu", "pos", "compound"]
                 }
               },
-              "required": [
-                "ok",
-                "label",
-                "scores"
-              ],
+              "required": ["ok", "label", "scores"],
               "additionalProperties": false
             },
             {
@@ -10158,16 +9567,11 @@
                       "description": "Optional structured context"
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -10220,19 +9624,13 @@
         ],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "-m",
-            "summarize_text"
-          ],
+          "args": ["-u", "-m", "summarize_text"],
           "timeout_ms": 120000
         },
         "runtime": {
           "type": "python",
           "version": "3.11",
-          "dependencies": [
-            "openai>=1.51.0,<2"
-          ]
+          "dependencies": ["openai>=1.51.0,<2"]
         },
         "readme": "README.md",
         "environment": {
@@ -10257,9 +9655,7 @@
               "default": 200
             }
           },
-          "required": [
-            "text"
-          ],
+          "required": ["text"],
           "additionalProperties": false
         },
         "outputs": {
@@ -10275,10 +9671,7 @@
                   "description": "Summarized text"
                 }
               },
-              "required": [
-                "ok",
-                "summary"
-              ],
+              "required": ["ok", "summary"],
               "additionalProperties": false
             },
             {
@@ -10303,16 +9696,11 @@
                       "description": "Optional structured context"
                     }
                   },
-                  "required": [
-                    "message"
-                  ],
+                  "required": ["message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -10329,10 +9717,10 @@
         }
       },
       "dependency_refs": [],
-      "planned_republish": true,
+      "planned_republish": false,
       "scope_reason": "initial selected set",
       "update_dependency_refs": [],
-      "planned_next_version": "0.1.12",
+      "planned_next_version": null,
       "source_sha256": "e8a0bc7428b6cbb2037fd2fb4e3f0e52671e8464736ee3e00e6081acc2998394",
       "direct_template_consumers": [
         "cli-automation-worker",
@@ -10341,7 +9729,9 @@
         "support-assistant-workspace",
         "triage-worker-python"
       ],
-      "featured_or_proposed_starter": false
+      "featured_or_proposed_starter": false,
+      "target_version": "0.1.11",
+      "reuse_verified_existing": true
     },
     {
       "path": "tools-python/table-extract/agent.json",
@@ -10359,15 +9749,10 @@
         "name": "table-extract",
         "version": "0.1.0",
         "description": "Extract structured tables from HTML or CSV sources into normalized rows and columns.",
-        "files": [
-          "table_extract/"
-        ],
+        "files": ["table_extract/"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "table_extract/__main__.py"
-          ],
+          "args": ["-u", "table_extract/__main__.py"],
           "timeout_ms": 30000
         },
         "runtime": {
@@ -10379,11 +9764,7 @@
           "properties": {
             "source_type": {
               "type": "string",
-              "enum": [
-                "auto",
-                "html",
-                "csv"
-              ],
+              "enum": ["auto", "html", "csv"],
               "default": "auto",
               "description": "Source type to extract tables from."
             },
@@ -10478,17 +9859,11 @@
                       "description": "Human-readable explanation of the failure."
                     }
                   },
-                  "required": [
-                    "code",
-                    "message"
-                  ],
+                  "required": ["code", "message"],
                   "additionalProperties": true
                 }
               },
-              "required": [
-                "ok",
-                "error"
-              ],
+              "required": ["ok", "error"],
               "additionalProperties": false
             }
           ]
@@ -10506,12 +9881,11 @@
         "latest_manifest_standard": null
       },
       "dependency_refs": [],
-      "planned_republish": false,
+      "planned_republish": true,
       "source_sha256": "b88eb07a81ed66b74d6533ef1caa7cd51cb7196532549004c13d021c29d6ed51",
-      "direct_template_consumers": [
-        "research-assistant-node"
-      ],
-      "featured_or_proposed_starter": false
+      "direct_template_consumers": ["research-assistant-node"],
+      "featured_or_proposed_starter": false,
+      "planned_target_version": "0.1.1"
     },
     {
       "path": "tools-python/validate-order/agent.json",
@@ -10529,24 +9903,16 @@
         "name": "validate-order",
         "version": "0.1.1",
         "description": "Validate a small order with Pydantic and calculate its rounded total.",
-        "files": [
-          "tool.py",
-          "README.md"
-        ],
+        "files": ["tool.py", "README.md"],
         "entrypoint": {
           "command": "python",
-          "args": [
-            "-u",
-            "tool.py"
-          ],
+          "args": ["-u", "tool.py"],
           "timeout_ms": 30000
         },
         "runtime": {
           "type": "python",
           "version": "3.11",
-          "dependencies": [
-            "pydantic==2.11.7"
-          ]
+          "dependencies": ["pydantic==2.11.7"]
         },
         "inputs": {
           "type": "object",
@@ -10562,10 +9928,7 @@
               "description": "Positive price per unit."
             }
           },
-          "required": [
-            "quantity",
-            "unit_price"
-          ],
+          "required": ["quantity", "unit_price"],
           "additionalProperties": false
         },
         "outputs": {
@@ -10576,9 +9939,7 @@
               "description": "Order total rounded to two decimal places."
             }
           },
-          "required": [
-            "total"
-          ],
+          "required": ["total"],
           "additionalProperties": false
         },
         "readme": "README.md",
@@ -10601,17 +9962,27 @@
     "@zack/devwork-maintainer-state",
     "@zack/devwork-maintainer-style",
     "@zack/devwork-triage-loop",
+    "@zack/document-convert",
     "@zack/harness-minimal-agent",
     "@zack/harness-provider-lab",
     "@zack/issue-triage-playbook",
+    "@zack/markdown-chunk",
     "@zack/mcp-tool-server",
     "@zack/ops-console",
     "@zack/research-assistant-node",
     "@zack/research-brief-playbook",
     "@zack/research-console",
+    "@zack/robots-aware-crawl",
     "@zack/summarize-text",
     "@zack/support-assistant-workspace",
-    "@zack/triage-worker-python"
+    "@zack/table-extract",
+    "@zack/triage-worker-python",
+    "@zack/web-page-extract",
+    "@zack/csv-query",
+    "@zack/json-transform",
+    "@zack/slack-post-message",
+    "@zack/translate-text",
+    "@zack/slack-status-update"
   ],
   "initial_selected_identities": [
     "@zack/devwork-copilot",
@@ -10623,5 +9994,60 @@
     "@zack/issue-triage-playbook",
     "@zack/summarize-text",
     "@zack/support-assistant-workspace"
+  ],
+  "republish_package_identities": [
+    "@zack/cli-automation-worker",
+    "@zack/devwork-copilot",
+    "@zack/devwork-maintainer-guide",
+    "@zack/devwork-maintainer-state",
+    "@zack/devwork-maintainer-style",
+    "@zack/devwork-triage-loop",
+    "@zack/document-convert",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
+    "@zack/markdown-chunk",
+    "@zack/mcp-tool-server",
+    "@zack/ops-console",
+    "@zack/research-assistant-node",
+    "@zack/research-brief-playbook",
+    "@zack/research-console",
+    "@zack/robots-aware-crawl",
+    "@zack/support-assistant-workspace",
+    "@zack/table-extract",
+    "@zack/triage-worker-python",
+    "@zack/web-page-extract",
+    "@zack/csv-query",
+    "@zack/json-transform",
+    "@zack/slack-post-message",
+    "@zack/translate-text",
+    "@zack/slack-status-update"
+  ],
+  "reused_existing_identities": [
+    "@zack/issue-triage-playbook",
+    "@zack/summarize-text"
+  ],
+  "owner_plan_update_2026_12_09": "Owner publications and post-publication checks complete through research Skill. Original manifests/source hashes remain the initial inventory baseline; current execution is in completed-through-research-skill.json.",
+  "current_execution_evidence": "agent-closeout/final-summary.json",
+  "completed_package_identities": [
+    "@zack/csv-query",
+    "@zack/devwork-copilot",
+    "@zack/devwork-maintainer-guide",
+    "@zack/devwork-maintainer-state",
+    "@zack/devwork-maintainer-style",
+    "@zack/devwork-triage-loop",
+    "@zack/document-convert",
+    "@zack/issue-triage-playbook",
+    "@zack/json-transform",
+    "@zack/markdown-chunk",
+    "@zack/ops-console",
+    "@zack/research-brief-playbook",
+    "@zack/research-console",
+    "@zack/robots-aware-crawl",
+    "@zack/slack-post-message",
+    "@zack/slack-status-update",
+    "@zack/summarize-text",
+    "@zack/table-extract",
+    "@zack/translate-text",
+    "@zack/web-page-extract"
   ]
 }

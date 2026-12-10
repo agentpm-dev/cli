@@ -1,0 +1,40 @@
+{
+  "bash_syntax_exit_code": 0,
+  "delegation_cases": [
+    {
+      "args": [],
+      "delegated_args": [
+        "run",
+        "@zack/github-issues"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "{\"action\":\"list_issues\"}"
+      ],
+      "delegated_args": [
+        "run",
+        "@zack/github-issues",
+        "--input",
+        "{\"action\":\"list_issues\"}"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "--input-file",
+        "input.json"
+      ],
+      "delegated_args": [
+        "run",
+        "@zack/github-issues",
+        "--input-file",
+        "input.json"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "unsupported_arity_exit_code": 1,
+  "real_GitHub_calls": 0
+}

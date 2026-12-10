@@ -1,0 +1,147 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "translate-text-0.1.5-node20.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+  "artifact_size": 162646,
+  "manifest_digest": "sha256:469e85336c079dd788f4097c33028344c7a560b3d70f03e92cd91c3a680be8df",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "content": "MIT License\n\nCopyright (c) 2025 AgentPM Examples\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+      "path": "LICENSE",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Translate text into a target language using LLM.",
+      "entrypoint": {
+        "args": [
+          "dist/index.js"
+        ],
+        "command": "node",
+        "timeout_ms": 120000
+      },
+      "environment": {
+        "vars": {
+          "OPENAI_API_KEY": {
+            "description": "API key for OpenAI",
+            "required": true
+          }
+        }
+      },
+      "files": [
+        "dist/",
+        "README.md",
+        "LICENSE"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "target_language": {
+            "description": "The language to translate the text into",
+            "type": "string"
+          },
+          "text": {
+            "description": "The text to be translated",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text",
+          "target_language"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "file": "LICENSE",
+        "spdx": "MIT"
+      },
+      "name": "translate-text",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "ok": {
+                "const": true
+              },
+              "translated": {
+                "description": "The translated text",
+                "type": "string"
+              }
+            },
+            "required": [
+              "ok",
+              "translated"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)",
+                    "type": "string"
+                  },
+                  "details": {
+                    "description": "Optional structured context",
+                    "type": "object"
+                  },
+                  "message": {
+                    "description": "Human-readable error message",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "node",
+        "version": "20"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.5"
+    },
+    "readme": {
+      "content": "# translate-text\n\nTranslate text into a target language using OpenAI. Version **0.1.5** declares APDS **agentpm / 1.0.0** and runs on Node **20+**.\n\n## Interface\n\n- Input: `text` and `target_language` strings.\n- Success output: `ok: true` and `translated`.\n- Failure output: `ok: false` with an `error` object. Unexpected/transport failures also return a nonzero process status.\n\nThe entrypoint reads JSON from standard input and emits one JSON object on standard output. Its provider, model and translation behavior are unchanged. `OPENAI_API_KEY` is required; real translation requests can incur OpenAI charges.\n\n## Develop and build\n\nFrom this package directory:\n\n```bash\npnpm install\npnpm build\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine --output /tmp/translate-text-build\n```\n\nThe archive contains the bundled `dist/index.js`, this README and the declared [MIT license](LICENSE). No separate Node dependency install is needed after AgentPM installs the bundled Tool.\n\n## Install and run\n\nAfter this version is published, run from a consumer workspace:\n\n```bash\nagentpm install @zack/translate-text@0.1.5\n```\n\nCreate `input.json`:\n\n```json\n{ \"text\": \"Hello world\", \"target_language\": \"Spanish\" }\n```\n\nThe following makes a real provider request and can incur charges:\n\n```bash\nexport OPENAI_API_KEY='your-key'\nagentpm run @zack/translate-text@0.1.5 --input-file input.json\n```\n\nFor local source execution after building, use the same input with:\n\n```bash\nnode dist/index.js < input.json\n```\n\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-node/translate-text). Existing releases remain immutable; installation does not establish provider readiness or start a translation request.\n",
+      "path": "README.md",
+      "sha256": "8743d3bc6232de4950f00e838fd5e70e5c6afa77793e3b908eac9dd168adb00a"
+    },
+    "sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+    "size": 162646,
+    "skill_manual": null
+  }
+}

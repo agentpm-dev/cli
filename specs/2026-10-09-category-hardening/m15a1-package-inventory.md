@@ -1,8 +1,18 @@
 # M15A.1 package inventory and execution scope
 
-**Planning only, 2026-12-08.** No example source, lock, README, package content or Registry data was changed. The first two inventory tasks are complete; all package implementation/publication tasks remain open in [tasks.md](tasks.md#milestone-15a1-republish-example-packages-and-templates-under-apds).
+**Initial inventory, 2026-12-08; execution updated 2026-12-09.** The first two packages were verified/reused without new releases. Four Component candidates have passing local checks; the research Skill is blocked by dependency packaging defects. Five Tool candidates now have passing local preparation and await owner publication; the research Skill remains unchanged. Owner publication verification is tracked separately. Per-package status is tracked in [tasks.md](tasks.md#milestone-15a1-republish-example-packages-and-templates-under-apds).
 
-The owner approved updating downstream consumers as well as the initially selected examples. That expands the original nine-package proposal to **17 package releases and ten checked-in consumer workspaces**. It does not authorize a sweep of unrelated packages or modification of existing published bytes.
+The owner approved updating downstream consumers as well as the initially selected examples. That expands the original nine-package proposal to **22 package work items and ten checked-in consumer workspaces**, including five owner-approved dependency packaging repairs. It does not authorize a sweep of unrelated packages or modification of existing published bytes.
+
+**Owner execution cadence (2026-12-09):** handle one package at a time in dependency order, with explicit owner authorization to prepare the five independent Components/Skill from `devwork-maintainer-guide` through `research-brief-playbook` in parallel. Every package has a README completion gate before publication, covering its own README, affected generated/consumer READMEs and the examples repository root README. Synchronize all sections affected by that package, including setup, composition, dependencies, commands, links and readiness claims, rather than only version strings. Verify the affected commands/links or record no impact. Shared READMEs are revisited as each package changes; this is not an end-of-milestone cleanup or a broad M17 rewrite.
+
+**Publication preference (2026-12-09):** the owner expects to publish this milestone through the CLI. Prepare a validated per-package handoff and exact namespace/signing command; do not publish on the owner's behalf. GitHub release tags/workflows are optional. The first two verified existing releases require no publish command.
+
+The five-candidate [verification and corrected owner CLI handoff](m15a1-batch-five-verification.md) records final artifacts, old-release baselines and the research Skill's legacy dependency limitation. Normal user instructions rely on the released CLI's production Registry default.
+
+**Publication correction:** the research Skill is blocked by missing README files in five historical Tool archives. Its earlier manifest-only replay did not cover the actual dependency-content gate. The five Tool repairs are now planned before the Skill, but the owner explicitly requested no implementation until ready. [Repair plan](m15a1-skill-dependency-repair-plan.md). Skill README migration commentary is removed; new pins/build and complete publication-path replay are pending.
+
+**Tool preparation update:** [Five-Tool handoff](m15a1-tool-batch-verification.md) records the final targets and all local checks. Two owner-published Node intermediate versions required two further owner-approved README patch versions; there are still 22 package identities (20 selected for new releases plus two verified reuses), now 22 planned new version publications in total. Actual Skill and consumer changes remain deferred.
 
 ## Sources and method
 
@@ -12,35 +22,40 @@ The owner approved updating downstream consumers as well as the initially select
 - The catalog is a current public metadata snapshot, not every historical version/artifact. Downloaded artifact/digest baselines, full exact-version dependency graphs, private/authorized state and new-release eligibility remain explicit implementation checks before publication. No POST, install-session creation, publication, GitHub write, provider/model call or production configuration change occurred.
 - Captured evidence: [source inventory](assets/m15a1/source-inventory.json), [public catalog](assets/m15a1/public-catalog.json), [version/dependency plan](assets/m15a1/package-plan.json), [consumer references](assets/m15a1/consumer-references.json), and [cross-repository references](assets/m15a1/cross-repo-references.json).
 
-## Selected package releases
+## Selected package work items
 
-Versions are proposed next patches, **not reservations**. Recheck all available/yanked historical versions before editing or publishing. Publish Components before dependent Skills/Agents/Templates, then refresh consumer locks using real Registry results. No hand-edited integrity values.
+Execution update, 2026-12-09: `summarize-text@0.1.11` and `issue-triage-playbook@0.1.1` are already declared and their rebuilt archives match published digests exactly. They are verified/reused with no version bump or Card. This leaves **20 identities selected for new releases and two verified existing releases** (22 new version publications including the two further Node patches). Remaining next-patch targets are not reservations; recheck availability and establish a real package change before publication. See [existing-release evidence](m15a1-existing-releases-verification.md).
 
-| Package                             | Kind      | Current public | Planned new | Reason                                              |
-| ----------------------------------- | --------- | -------------- | ----------- | --------------------------------------------------- |
-| `@zack/summarize-text`              | tool      | `0.1.11`       | `0.1.12`    | Selected Component coverage                         |
-| `@zack/issue-triage-playbook`       | skill     | `0.1.1`        | `0.1.2`     | Selected Component coverage                         |
-| `@zack/devwork-maintainer-guide`    | knowledge | `0.1.0`        | `0.1.1`     | Selected Component coverage                         |
-| `@zack/devwork-maintainer-state`    | memory    | `0.1.0`        | `0.1.1`     | Selected Component coverage                         |
-| `@zack/devwork-maintainer-style`    | profile   | `0.1.0`        | `0.1.1`     | Selected Component coverage                         |
-| `@zack/devwork-triage-loop`         | loop      | `0.1.0`        | `0.1.1`     | Selected Component coverage                         |
-| `@zack/research-brief-playbook`     | skill     | `0.1.0`        | `0.1.1`     | Downstream consumer of a selected release           |
-| `@zack/devwork-copilot`             | agent     | `0.1.10`       | `0.1.11`    | Featured/proposed starter; dependency refresh       |
-| `@zack/ops-console`                 | agent     | `0.1.5`        | `0.1.6`     | Downstream consumer of a selected release           |
-| `@zack/research-console`            | agent     | `0.1.2`        | `0.1.3`     | Downstream consumer of a selected release           |
-| `@zack/cli-automation-worker`       | template  | `0.1.0`        | `0.1.1`     | Downstream consumer of a selected release           |
-| `@zack/harness-minimal-agent`       | template  | `0.1.1`        | `0.1.2`     | First-run Template + dependency refresh             |
-| `@zack/harness-provider-lab`        | template  | `0.1.1`        | `0.1.2`     | Downstream consumer of a selected release           |
-| `@zack/mcp-tool-server`             | template  | `0.1.0`        | `0.1.1`     | Downstream consumer of a selected release           |
-| `@zack/research-assistant-node`     | template  | `0.1.1`        | `0.1.2`     | Downstream consumer of a selected release           |
-| `@zack/support-assistant-workspace` | template  | `0.1.8`        | `0.1.9`     | Required embedded-manifest fix + dependency refresh |
-| `@zack/triage-worker-python`        | template  | `0.1.3`        | `0.1.4`     | Downstream consumer of a selected release           |
+| Package                             | Kind      | Current public | Planned new      | Reason                                                 |
+| ----------------------------------- | --------- | -------------- | ---------------- | ------------------------------------------------------ |
+| `@zack/summarize-text`              | tool      | `0.1.11`       | `0.1.11` (reuse) | Verified existing; no new publication                  |
+| `@zack/issue-triage-playbook`       | skill     | `0.1.1`        | `0.1.1` (reuse)  | Verified existing; no new publication                  |
+| `@zack/devwork-maintainer-guide`    | knowledge | `0.1.0`        | `0.1.1`          | Selected Component coverage                            |
+| `@zack/devwork-maintainer-state`    | memory    | `0.1.0`        | `0.1.1`          | Selected Component coverage                            |
+| `@zack/devwork-maintainer-style`    | profile   | `0.1.0`        | `0.1.1`          | Selected Component coverage                            |
+| `@zack/devwork-triage-loop`         | loop      | `0.1.0`        | `0.1.1`          | Selected Component coverage                            |
+| `@zack/web-page-extract`            | tool      | `0.1.3`        | `0.1.4`          | Prepared for owner publication; Skill remains deferred |
+| `@zack/robots-aware-crawl`          | tool      | `0.1.2`        | `0.1.3`          | Prepared for owner publication; Skill remains deferred |
+| `@zack/document-convert`            | tool      | `0.1.0`        | `0.1.1`          | Prepared for owner publication; Skill remains deferred |
+| `@zack/table-extract`               | tool      | `0.1.0`        | `0.1.1`          | Prepared for owner publication; Skill remains deferred |
+| `@zack/markdown-chunk`              | tool      | `0.1.1`        | `0.1.2`          | Prepared for owner publication; Skill remains deferred |
+| `@zack/research-brief-playbook`     | skill     | `0.1.0`        | `0.1.1`          | Downstream consumer of a selected release              |
+| `@zack/devwork-copilot`             | agent     | `0.1.10`       | `0.1.11`         | Featured/proposed starter; dependency refresh          |
+| `@zack/ops-console`                 | agent     | `0.1.5`        | `0.1.6`          | Downstream consumer of a selected release              |
+| `@zack/research-console`            | agent     | `0.1.2`        | `0.1.3`          | Downstream consumer of a selected release              |
+| `@zack/cli-automation-worker`       | template  | `0.1.0`        | `0.1.1`          | Downstream consumer of a selected release              |
+| `@zack/harness-minimal-agent`       | template  | `0.1.1`        | `0.1.2`          | First-run Template + dependency refresh                |
+| `@zack/harness-provider-lab`        | template  | `0.1.1`        | `0.1.2`          | Downstream consumer of a selected release              |
+| `@zack/mcp-tool-server`             | template  | `0.1.0`        | `0.1.1`          | Downstream consumer of a selected release              |
+| `@zack/research-assistant-node`     | template  | `0.1.1`        | `0.1.2`          | Downstream consumer of a selected release              |
+| `@zack/support-assistant-workspace` | template  | `0.1.8`        | `0.1.9`          | Required embedded-manifest fix + dependency refresh    |
+| `@zack/triage-worker-python`        | template  | `0.1.3`        | `0.1.4`          | Downstream consumer of a selected release              |
 
-Every listed package has explicit implementation, validation, README/Card, publication, clean-install/frozen-replay, old-version immutability and real GitHub/Camo subtasks in the milestone. The three Agent Package READMEs are included. Cards for other selected kinds follow the existing all-republished-packages checklist using their actual generated kind/alt text. Local consumer/embedded Agent files have no separate Registry identity; do not invent Cards or publish them independently.
+Every listed package has explicit implementation, validation, README, publication, clean-install/frozen-replay and old-version immutability subtasks. **Owner clarification (2026-12-09): Cards apply only to the three Agent Package READMEs.** Other kinds get necessary README updates without Cards or new web share controls. Local consumer/embedded Agent files have no separate Registry identity; do not invent Cards or publish them independently.
 
 ## Dependency and consumer boundary
 
-The selected set is the least fixed point of the initial nine identities plus every source package that directly consumes a selected identity. Repeat until no identity is added: this yields 17. Every occurrence of a selected identity in an affected package must use its planned version, including version-bearing payload code and README commands. Source dependency fields and selected pin changes are captured in `package-plan.json`.
+The work set is the least fixed point of the initial nine identities plus every source package that consumes a selected identity. Two already-declared packages are now verified/reused, leaving 20 selected republication identities (22 new version publications including the two Node follow-ups). Repeat until no identity is added: the initial set yielded 17; the five owner-approved Tool repairs bring the total to 22. Every occurrence of a selected identity in an affected package must use its planned version, including version-bearing payload code and README commands. Source dependency fields and selected pin changes are captured in `package-plan.json`.
 
 **Unselected package pins remain intact.** Updating every unrelated old pin would be another scope change. A newer selected Skill can legitimately bring its own current inherited Tools; verify that exact graph and runtime requirements rather than assuming it is identical to the older Skill. The fact that a caller is updated does not authorize editing historical releases.
 
@@ -93,7 +108,7 @@ For the support Template, add the declaration/hint to both authored files before
 
 ## Every source package root
 
-Seventeen selected; **35 intentionally unchanged** (32 matched public roots plus three unlisted source fixtures/examples). Four unselected Templates still pin their current legacy dependency versions; they do not consume this release set. The unchanged set is an intentional legacy/compatibility corpus, not a checklist omission.
+Seventeen selected; **35 outside the work set** (32 matched public roots plus three unlisted source fixtures/examples). Four unselected Templates still pin their current legacy dependency versions; they do not consume this release set. The unchanged set is an intentional legacy/compatibility corpus, not a checklist omission.
 
 | Kind      | Source directory                                | Source version | Current public version          | Declaration | Disposition                                    |
 | --------- | ----------------------------------------------- | -------------- | ------------------------------- | ----------- | ---------------------------------------------- |
@@ -117,7 +132,7 @@ Seventeen selected; **35 intentionally unchanged** (32 matched public roots plus
 | profile   | `profile-packages/support-response-style`       | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `publishing/native-release-check`               | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
 | skill     | `skill-packages/incident-handoff-checklist`     | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
-| skill     | `skill-packages/issue-triage-playbook`          | `0.1.1`        | `0.1.1`                         | Declared    | New version                                    |
+| skill     | `skill-packages/issue-triage-playbook`          | `0.1.1`        | `0.1.1`                         | Declared    | Verify/reuse existing release                  |
 | skill     | `skill-packages/research-brief-playbook`        | `0.1.0`        | `0.1.0`                         | Absent      | New version                                    |
 | skill     | `skill-packages/slack-status-update`            | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
 | template  | `template-packages/cli-automation-worker`       | `0.1.0`        | `0.1.0`                         | Absent      | New version                                    |
@@ -135,19 +150,19 @@ Seventeen selected; **35 intentionally unchanged** (32 matched public roots plus
 | tool      | `tools-node/html-to-markdown`                   | `0.1.1`        | `0.1.1`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `tools-node/http-fetch`                         | `0.1.1`        | `0.1.1`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `tools-node/resize-image`                       | `0.1.7`        | `0.1.7`                         | Absent      | Leave source/publication unchanged             |
-| tool      | `tools-node/robots-aware-crawl`                 | `0.1.1`        | `0.1.1`                         | Absent      | Leave source/publication unchanged             |
+| tool      | `tools-node/robots-aware-crawl`                 | `0.1.1`        | `0.1.1`                         | Absent      | Selected repair; prepared `0.1.3`              |
 | tool      | `tools-node/slack-post-message`                 | `0.1.2`        | `0.1.2`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `tools-node/translate-text`                     | `0.1.4`        | `0.1.4`                         | Absent      | Leave source/publication unchanged             |
-| tool      | `tools-node/web-page-extract`                   | `0.1.2`        | `0.1.2`                         | Absent      | Leave source/publication unchanged             |
+| tool      | `tools-node/web-page-extract`                   | `0.1.2`        | `0.1.2`                         | Absent      | Selected repair; prepared `0.1.4`              |
 | tool      | `tools-node/wikipedia-scrape`                   | `0.1.5`        | `0.1.5`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `tools-python/csv-query`                        | `0.1.4`        | `0.1.4`                         | Absent      | Leave source/publication unchanged             |
-| tool      | `tools-python/document-convert`                 | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
+| tool      | `tools-python/document-convert`                 | `0.1.0`        | `0.1.0`                         | Absent      | Selected repair; prepared `0.1.1`              |
 | tool      | `tools-python/json-transform`                   | `0.1.1`        | `0.1.1`                         | Absent      | Leave source/publication unchanged             |
-| tool      | `tools-python/markdown-chunk`                   | `0.1.1`        | `0.1.1`                         | Absent      | Leave source/publication unchanged             |
+| tool      | `tools-python/markdown-chunk`                   | `0.1.1`        | `0.1.1`                         | Absent      | Selected repair; prepared `0.1.2`              |
 | tool      | `tools-python/pdf-to-text`                      | `0.1.2`        | `0.1.2`                         | Absent      | Leave source/publication unchanged             |
 | tool      | `tools-python/sentiment-analysis`               | `0.1.5`        | `0.1.5`                         | Absent      | Leave source/publication unchanged             |
-| tool      | `tools-python/summarize-text`                   | `0.1.11`       | `0.1.11`                        | Declared    | New version                                    |
-| tool      | `tools-python/table-extract`                    | `0.1.0`        | `0.1.0`                         | Absent      | Leave source/publication unchanged             |
+| tool      | `tools-python/summarize-text`                   | `0.1.11`       | `0.1.11`                        | Declared    | Verify/reuse existing release                  |
+| tool      | `tools-python/table-extract`                    | `0.1.0`        | `0.1.0`                         | Absent      | Selected repair; prepared `0.1.1`              |
 | tool      | `tools-python/validate-order`                   | `0.1.1`        | Not listed in anonymous catalog | Absent      | Unlisted reference/example; no new publication |
 
 ## Remaining tracked manifests
@@ -184,5 +199,9 @@ These complete the 74-file inventory. They are local/generated/reference definit
 - In disposable copies, added only the intended standard declaration and ran strict standalone and packaged validation for all 17 selected package roots: **34 passes**. This found no additional package functionality defect requiring a redesign.
 - Also tried nine existing consumer manifests with only the declaration: four strict-lint passes, five failures solely for a missing editor schema hint. Adding the planned pinned `$schema` in disposable copies clears all five. The new Devwork-app root is deliberately not created. See [initial final-scope probes](assets/m15a1/planning-validation-final-scope.json) and [hint follow-up](assets/m15a1/planning-schema-hint-followup.json). Original probe failures are retained as evidence, not reported as passing source files.
 - These are lint feasibility probes, not final implementation tests or publication acceptance. No package version/README/source/lock was changed, no proposed dependency graph installed, no Card pasted, no new release published, and no model called. New-version resolved graphs, regenerated content, independent Registry checks, native Tool builds, consumer tests, old/new CLI compatibility, historical digest preservation and actual README/Camo rendering remain unchecked implementation tasks.
-- The older nine-package probe reports are retained as the initial selection evidence; the 17-package plan and final-scope reports supersede their scope. Both recorded source HEAD and per-manifest SHA-256 values allow a later drift check. Public metadata/version availability must be refreshed before implementation.
-- M15A completion/CI is owner-confirmed separately. M15A.1 is inventoried and planned, not implemented.
+- The older nine-package probe reports are retained as the initial selection evidence; the initial 17-package plan and final-scope reports supersede their scope. The current 22-item plan additionally includes five owner-approved Tool packaging repairs that are not implemented or covered by those initial probes. Both recorded source HEAD and per-manifest SHA-256 values allow a later drift check. Public metadata/version availability must be refreshed before implementation.
+- M15A completion/CI is owner-confirmed separately. **Current M15A.1 execution:** the first 12 package items through research-brief-playbook are complete: two existing releases reused and ten identities owner-published, with actual Registry/trusted install/frozen/README/historical checks. Three Agents, seven Templates and ten selected consumer workspaces remain open and unstarted. See [current close-out](m15a1-completed-package-batch.md). Initial inventory/probe observations above remain historical baselines.
+
+## Three-Agent preparation follow-up
+
+[Current handoff](m15a1-agent-batch-verification.md) records Devwork ready and Ops/Research blocked on four selected historical Tool archives. The owner requested four unstarted Tool repair tasks immediately after Devwork; a Slack Skill pin release is additionally required before Ops. Active scope is now 27 package items (25 new-release identities and two reused releases; 27 planned versions including the two Node intermediates). Targets require fresh availability/artifact checks before implementation. Original inventory rows remain the source/version baseline. Additional MCP-bridge Template/workspace and Slack-workflow consumers were identified for an explicit scope decision before edits; the ten previously selected consumer workspaces are unchanged in this batch.

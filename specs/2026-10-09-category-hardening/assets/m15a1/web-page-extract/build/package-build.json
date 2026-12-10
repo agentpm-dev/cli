@@ -1,0 +1,225 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "web-page-extract-0.1.4-node20.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+  "artifact_size": 4802,
+  "manifest_digest": "sha256:e15ee511eec9a3a00677dbc3eb345818df5ec1428ef9bf17fcec2a20a4377c21",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Fetch a web page and return cleaned content, metadata, and discovered links.",
+      "entrypoint": {
+        "args": [
+          "dist/index.js"
+        ],
+        "command": "node",
+        "timeout_ms": 30000
+      },
+      "files": [
+        "dist/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "format": {
+            "default": "markdown",
+            "description": "Preferred output format for the extracted page body.",
+            "enum": [
+              "markdown",
+              "text"
+            ],
+            "type": "string"
+          },
+          "include_links": {
+            "default": true,
+            "description": "Whether to include normalized links discovered in the page body.",
+            "type": "boolean"
+          },
+          "max_chars": {
+            "default": 40000,
+            "description": "Maximum number of characters to return in the cleaned content.",
+            "maximum": 200000,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "timeout_ms": {
+            "default": 15000,
+            "description": "Fetch timeout in milliseconds.",
+            "maximum": 120000,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "url": {
+            "description": "HTTP(S) URL to fetch and extract.",
+            "format": "uri",
+            "type": "string"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "web-page-extract",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "byline": {
+                "description": "Best-effort author or byline extracted from page metadata.",
+                "type": "string"
+              },
+              "canonical_url": {
+                "description": "Canonical URL declared by the page, resolved against the fetched URL when present.",
+                "type": "string"
+              },
+              "content": {
+                "description": "Cleaned main page content in the requested format.",
+                "type": "string"
+              },
+              "excerpt": {
+                "description": "Short summary or description extracted from page metadata.",
+                "type": "string"
+              },
+              "final_url": {
+                "description": "Final URL after any redirects applied by the fetch layer.",
+                "type": "string"
+              },
+              "format": {
+                "description": "Output format used for the cleaned page body.",
+                "type": "string"
+              },
+              "links": {
+                "description": "Normalized links discovered in the page body when include_links is true.",
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "href": {
+                      "description": "Absolute URL for the discovered link.",
+                      "type": "string"
+                    },
+                    "text": {
+                      "description": "Visible link text associated with the discovered URL, when available.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "href"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "metadata": {
+                "additionalProperties": true,
+                "description": "Additional extraction metadata such as truncation state and source size.",
+                "type": "object"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when the page was fetched and parsed successfully."
+              },
+              "published_at": {
+                "description": "Best-effort publish timestamp extracted from page metadata.",
+                "type": "string"
+              },
+              "title": {
+                "description": "Best-effort page title derived from title tags or social metadata.",
+                "type": "string"
+              },
+              "url": {
+                "description": "Original URL requested by the caller.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "ok",
+              "url",
+              "final_url",
+              "format",
+              "content",
+              "metadata"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "details": {
+                    "additionalProperties": true,
+                    "description": "Optional structured context about the failure.",
+                    "type": "object"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when the request or extraction failed."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "node",
+        "version": "20"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.4"
+    },
+    "readme": {
+      "content": "# web-page-extract\n\nFetch a web page and return cleaned page content, metadata, and normalized links.\n\n## Why install it\n\nMost agent systems need a reliable first-step web ingestion primitive. This tool gives you one packageable contract for page fetch + cleaning instead of rebuilding the same fetch/parse glue inside every agent.\n\n## Inputs\n\n- `url`: page URL to fetch\n- `format`: `markdown` or `text`\n- `include_links`: include extracted links\n- `timeout_ms`: request timeout\n- `max_chars`: output content cap\n\n## Outputs\n\n- `url`: original requested URL\n- `final_url`: final fetched URL after redirects\n- `title`\n- `canonical_url`\n- `published_at`\n- `byline`\n- `excerpt`\n- `format`\n- `content`\n- `links`\n- `metadata`\n\n## Local development\n\nRequires Node.js **20 or newer**, pnpm and an APDS-aware AgentPM CLI. Install the repository workspace dependencies with `pnpm install` from the repository root, then run the commands below from this Tool directory.\n\nThe source code for this tool can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-node/web-page-extract)\n\nTest:\n\n```bash\npnpm test\n```\n\nBuild:\n\n```bash\npnpm build\n```\n\n## Example invocation\n\n```bash\nprintf '%s' '{\"url\":\"https://example.com\",\"format\":\"markdown\"}' | node dist/index.js\n```\n\n## Validate and package\n\nFrom this directory after building `dist/`:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe archive includes this README and the declared runtime files. Packaging does\nnot publish or execute the Tool.\n\n## Install and run\n\nFrom a consumer workspace after publication:\n\n```bash\nagentpm install @zack/web-page-extract@0.1.4\nagentpm run @zack/web-page-extract@0.1.4 --input-file input.json\n```\n\nUse input matching the example above. The URL-based Tool makes HTTP requests when explicitly run; use sources you are authorized to access.\n",
+      "path": "README.md",
+      "sha256": "d9e4b816bd986997b9b6ad672dca87ac687633c4408b6236df8beda28b9ba804"
+    },
+    "sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+    "size": 4802,
+    "skill_manual": null
+  }
+}

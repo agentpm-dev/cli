@@ -1,0 +1,105 @@
+{
+  "package_root": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "description": "Small vector-mode maintainer guide for issue triage, labeling, and review-comment drafting workflows.",
+    "kind": "knowledge",
+    "knowledge": {
+      "chunking": {
+        "chunk_size": 1,
+        "overlap": 0,
+        "strategy": "manual-authored-sections"
+      },
+      "corpus": {
+        "chunk_count": 6,
+        "chunks_path": "knowledge/chunks.jsonl",
+        "content_hash": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440",
+        "source_count": 3,
+        "sources_path": "knowledge/sources.jsonl"
+      },
+      "embedding": {
+        "dimensions": 4,
+        "id": "default",
+        "metric": "cosine",
+        "model": "example-normalized-4d",
+        "normalized": true,
+        "provider": "bring-your-own",
+        "vector_count": 6,
+        "vectors_hash": "sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6",
+        "vectors_path": "knowledge/embeddings/default.f32"
+      },
+      "indexes": [
+        {
+          "embedding_id": "default",
+          "generated_by": "agentpm knowledge build",
+          "id": "default",
+          "path": "knowledge/indexes/default",
+          "type": "agentpm-local"
+        }
+      ],
+      "mode": "vector",
+      "provenance": {
+        "builder": {
+          "name": "agentpm-examples-manual-curation",
+          "version": "2026-07-12"
+        },
+        "generated_at": "2026-07-12T00:00:00Z",
+        "sources_manifest_path": "knowledge/provenance/sources-manifest.json"
+      },
+      "retrieval": {
+        "default_score_threshold": 0.55,
+        "default_top_k": 3,
+        "return_citations": true,
+        "strategy": "vector"
+      }
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "name": "devwork-maintainer-guide",
+    "readme": "README.md",
+    "version": "0.1.0"
+  },
+  "files": {
+    "README.md": {
+      "sha256": "c6f91dbdc665da21d6760bfced7cf2b4a0a8af60c4da1b782de9f08134c017c7",
+      "bytes": 1158
+    },
+    "agent.json": {
+      "sha256": "5a82613734c0e968e357dd4c362a7be74e20cb631bd4b283ed3505c31c32b7f1",
+      "bytes": 1828
+    },
+    "knowledge/chunks.jsonl": {
+      "sha256": "e24285483542ef8c7ec2ef342135b6dda98628f3b559a8a219f44ab0aea720f2",
+      "bytes": 2137
+    },
+    "knowledge/embeddings/default.f32": {
+      "sha256": "5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6",
+      "bytes": 96
+    },
+    "knowledge/indexes/default/metadata.json": {
+      "sha256": "f0927ba8e82d83da7dbba67319150b29f2638a781bf0b421b072de16fa21e878",
+      "bytes": 840
+    },
+    "knowledge/provenance/sources-manifest.json": {
+      "sha256": "3120c293cf4c93bf8178f7ccb9bf6e369d0f774bba46699eb56b52260fe00064",
+      "bytes": 1141
+    },
+    "knowledge/source-docs/comment-style.md": {
+      "sha256": "99e3304449cc60900d18070dcd90160a004a74a59b83006318c7a1892e742a47",
+      "bytes": 511
+    },
+    "knowledge/source-docs/labeling-guide.md": {
+      "sha256": "52071439ce9dcb4fb5914e4e728a833043522a545e0f79fdf2983495f9a5b7ce",
+      "bytes": 518
+    },
+    "knowledge/source-docs/triage-rules.md": {
+      "sha256": "25810be5135b9bec886452e81e5240b2b45290930a8ebde1baf9770565885339",
+      "bytes": 533
+    },
+    "knowledge/sources.jsonl": {
+      "sha256": "1a4d4a1131e625f381fb47c0bdd7e227d79f88e703961bf713ecbbe9d45e55f7",
+      "bytes": 579
+    }
+  }
+}

@@ -1,0 +1,3 @@
+Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa/agent.json
+Agent Package created. Add Components as needed, then run agentpm lint.
+To run it with agentpm harness, first add a Loop dependency and configure a model.

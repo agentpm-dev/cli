@@ -1,0 +1,40 @@
+{
+  "code": "apds_nonconformant",
+  "message": "APDS packaged validation is nonconformant; inspect the rule and source paths.",
+  "details": {
+    "apds": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  }
+}

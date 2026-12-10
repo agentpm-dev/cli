@@ -1,0 +1,68 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "research-console-0.1.3.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:e2e247603609cb2f592700ecf7df4a9f154404a900639f65da11cf756b560b06",
+  "artifact_size": 1936,
+  "manifest_digest": "sha256:9107bac7e78556fd2081a2c67eee9b25f780a29ecdbe74822af1c9845f486872",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Research assistant for crawling public sources, extracting structured content, and producing concise summaries.",
+      "examples": [
+        {
+          "prompt": "Fetch a public article, extract the main content, and return a concise summary with key takeaways.",
+          "title": "Summarize a webpage"
+        },
+        {
+          "prompt": "Crawl a small set of public pages, convert useful documents, extract tables where relevant, and produce a structured research brief.",
+          "title": "Research a source set"
+        }
+      ],
+      "kind": "agent",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "research-console",
+      "readme": "README.md",
+      "skills": [
+        {
+          "name": "@zack/research-brief-playbook",
+          "version": "0.1.1"
+        }
+      ],
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "tools": [
+        {
+          "name": "@zack/translate-text",
+          "version": "0.1.4"
+        }
+      ],
+      "version": "0.1.3"
+    },
+    "readme": {
+      "content": "# research-console\n\n[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)\n\n`research-console` is an Agent Package for gathering public sources, extracting structured content and producing research briefs. Version **0.1.3** declares APDS **agentpm / 1.0.0** and selects `@zack/research-brief-playbook@0.1.1`.\n\n## Composition\n\nThe research Skill supplies the authored procedure and these exact inherited Tools:\n\n| Tool                       | Version  |\n| -------------------------- | -------- |\n| `@zack/web-page-extract`   | `0.1.4`  |\n| `@zack/robots-aware-crawl` | `0.1.3`  |\n| `@zack/document-convert`   | `0.1.1`  |\n| `@zack/table-extract`      | `0.1.1`  |\n| `@zack/markdown-chunk`     | `0.1.2`  |\n| `@zack/summarize-text`     | `0.1.11` |\n\nThe direct `@zack/translate-text@0.1.4` Tool remains available for multilingual output. Example tasks include summarizing a public article and assembling a brief from a small set of public sources, documents and tables.\n\nThis Agent deliberately has **no Loop**. It is a valid composition definition, but the built-in Harness cannot run it. Use a consumer that provides its own compatible orchestration; installing the package or its Skill does not start research or configure model credentials.\n\n## Install and inspect\n\nUse the current released AgentPM CLI, Node **20+** and Python **3.11+**. After this release is published:\n\n```bash\nmkdir research-check\ncd research-check\nagentpm init --name research-check\nagentpm install @zack/research-console@0.1.3\nagentpm install --frozen\nagentpm harness @zack/research-console@0.1.3 --json\n```\n\nThe last command is a diagnostic: expect a no-Loop/not-runnable result, not a successful execution. Inspect the installed Agent/Skill manifests, Skill manual and `agent.lock` for the exact selected graph. The [Node research consumer](../../agent-app-research-node/README.md) demonstrates independent model orchestration and Skill loading; its own pins are updated separately.\n\nPage extraction/crawling requires network access, while document conversion and chunking can use local inputs. Summarization and translation need their documented provider credentials and may incur model charges. Follow the [research Skill instructions](../../skill-packages/research-brief-playbook/SKILL.md); do not treat declared dependencies as evidence that local execution is ready.\n\n## Develop and publish\n\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-packages/research-node)\n\nFrom this package directory:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine --output /tmp/research-console-build\n```\n\nPublish the new prepared version through the normal namespace/signing flow after dependency-content checks pass. Keep old releases unchanged and regenerate consumer locks by real installation after publication. No Loop is added merely to make this composition appear runnable.\n",
+      "path": "README.md",
+      "sha256": "164793600f24a297da7ae725426edc9d407365065b7977392fd24aed7ca19ed7"
+    },
+    "sha256": "e2e247603609cb2f592700ecf7df4a9f154404a900639f65da11cf756b560b06",
+    "size": 1936,
+    "skill_manual": null
+  }
+}

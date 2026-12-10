@@ -1,0 +1,268 @@
+{
+  "status": "pass",
+  "consumer_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-tool-consumer-a91hlr10",
+  "local_registry": "http://127.0.0.1:64221",
+  "packages": [
+    {
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.4",
+      "installed_execution": "success",
+      "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021"
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.3",
+      "installed_execution": "success",
+      "archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e"
+    },
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.1",
+      "installed_execution": "success",
+      "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9"
+    },
+    {
+      "identity": "@zack/table-extract",
+      "version": "0.1.1",
+      "installed_execution": "success",
+      "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e"
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.2",
+      "installed_execution": "success",
+      "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176"
+    }
+  ],
+  "frozen_lock_unchanged": true,
+  "python_runtime": "/Users/zackhine/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11",
+  "python_entrypoints": "module invocation using candidate archive files and Python 3.11; no sys.path bootstrap",
+  "python_domain_error_contracts_checked": 3,
+  "python_selection_state": "fixture-only sidecars from actual descriptor metadata; not production-authenticated release state",
+  "trusted_new_format_install": "pending owner publication; shipping CLI correctly rejects an unaudited loopback Registry root",
+  "registry_requests": [
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/resolve",
+      "body": {
+        "items": [
+          {
+            "kind": "tool",
+            "name": "@zack/web-page-extract",
+            "range": "0.1.4"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/robots-aware-crawl",
+            "range": "0.1.3"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/document-convert",
+            "range": "0.1.1"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/table-extract",
+            "range": "0.1.1"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/markdown-chunk",
+            "range": "0.1.2"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/init",
+      "body": {
+        "consumer": {
+          "target": "aarch64-apple-darwin"
+        },
+        "items": [
+          {
+            "integrity": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+            "kind": "tool",
+            "name": "@zack/web-page-extract",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.4"
+          },
+          {
+            "integrity": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+            "kind": "tool",
+            "name": "@zack/robots-aware-crawl",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.3"
+          },
+          {
+            "integrity": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+            "kind": "tool",
+            "name": "@zack/document-convert",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+            "kind": "tool",
+            "name": "@zack/table-extract",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+            "kind": "tool",
+            "name": "@zack/markdown-chunk",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.2"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/robots-aware-crawl"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/document-convert"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/markdown-chunk"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/web-page-extract"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/table-extract"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/finalize",
+      "body": {
+        "session_id": "loopback-fixture-only"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/page"
+    },
+    {
+      "method": "GET",
+      "path": "/robots.txt"
+    },
+    {
+      "method": "GET",
+      "path": "/page"
+    },
+    {
+      "method": "GET",
+      "path": "/docs"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/init",
+      "body": {
+        "consumer": {
+          "target": "aarch64-apple-darwin"
+        },
+        "items": [
+          {
+            "integrity": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+            "kind": "tool",
+            "name": "@zack/document-convert",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+            "kind": "tool",
+            "name": "@zack/markdown-chunk",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.2"
+          },
+          {
+            "integrity": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+            "kind": "tool",
+            "name": "@zack/robots-aware-crawl",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.3"
+          },
+          {
+            "integrity": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+            "kind": "tool",
+            "name": "@zack/table-extract",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+            "kind": "tool",
+            "name": "@zack/web-page-extract",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.4"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/finalize",
+      "body": {
+        "session_id": "loopback-fixture-only"
+      }
+    }
+  ],
+  "production_requests": 0,
+  "production_signatures_or_attestations_claimed": false,
+  "live_external_network_calls": 0,
+  "provider_calls": 0,
+  "publications": 0
+}

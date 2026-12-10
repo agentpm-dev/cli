@@ -1,0 +1,11 @@
+{
+  "skill-packages/research-brief-playbook/README.md": "2f50f3fe3813bcdfbf5b8f810f9c3f6f6b23c8a900f362223a8032716c8d31fb",
+  "skill-packages/research-brief-playbook/SKILL.md": "eee57fca50bd9676bfb91b5fca1f4dd48f6fe7412d3c5b82f2b79b05a6a388bf",
+  "skill-packages/research-brief-playbook/agent.json": "12f24335d9c5bd2a9a71542656231a47ac4c5e8907ea4c67794bbad6eec50147",
+  "skill-packages/research-brief-playbook/references/research-brief-template.md": "ed06fe02745ffdb8092a977c0f1592f4cf3065a7eb5c5b7102527f191839e40d",
+  "skill-packages/research-brief-playbook/references/source-quality-checks.md": "cba0ff81814a5c30456ab3ce8d51eae2ca4c29050103d62d313b08c09cd8dc3b",
+  "skill-packages/research-brief-playbook/references/tool-selection-guide.md": "5210691349b26dc6f5d74fc7e9a53dd6436dadd562afc8a77ffda2b43fc50834",
+  "skill-packages/research-brief-playbook/scripts/crawl-site.sh": "34f5fb240b4166db3f4db2d1ab4396867ed92efa0558cb676d73cff184f32ce4",
+  "skill-packages/research-brief-playbook/scripts/fetch-page.sh": "f8f3cf5d98466e5fc0ac5195d4448d4b5b6362f31e17e571a6d6109a1d60d74d",
+  "skill-packages/research-brief-playbook/scripts/summarize-brief.sh": "d7c6b8193ce27fcc76c5b3aceee911ecba78d2894cb445de792d443833669775"
+}

@@ -1,0 +1,226 @@
+{
+  "tool_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+  "tool_version_id": 150,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "robots-aware-crawl",
+  "tool_slug": "@zack/robots-aware-crawl",
+  "version": "0.1.3",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "robots-aware-crawl",
+    "files": [
+      "dist/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "start_urls"
+      ],
+      "properties": {
+        "max_depth": {
+          "type": "integer",
+          "default": 1,
+          "maximum": 5,
+          "minimum": 0,
+          "description": "Maximum crawl depth relative to the start URLs."
+        },
+        "max_pages": {
+          "type": "integer",
+          "default": 10,
+          "maximum": 100,
+          "minimum": 1,
+          "description": "Maximum number of pages to fetch."
+        },
+        "start_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "description": "One absolute URL to begin crawling from."
+          },
+          "description": "Seed URLs used to start the crawl."
+        },
+        "respect_robots": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether to fetch and honor robots.txt disallow rules."
+        },
+        "allowed_domains": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "One allowed domain, such as example.com."
+          },
+          "description": "Optional domain allowlist for visited URLs."
+        },
+        "exclude_patterns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "One JavaScript regex pattern."
+          },
+          "description": "Optional regex patterns that prevent a URL from being crawled."
+        },
+        "include_patterns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "One JavaScript regex pattern."
+          },
+          "description": "Optional regex patterns that a URL must match to be crawled."
+        },
+        "same_origin_only": {
+          "type": "boolean",
+          "default": false,
+          "description": "Restrict crawled links to the same origin as the current seed URL."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "pages",
+            "visited_count",
+            "skipped",
+            "errors",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when the crawl completed successfully."
+            },
+            "pages": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "description": "One crawled page with extracted metadata and discovered links.",
+                "additionalProperties": true
+              },
+              "description": "Fetched pages in crawl order."
+            },
+            "errors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "description": "One crawl error entry.",
+                "additionalProperties": true
+              },
+              "description": "Fetch or parsing errors encountered during the crawl."
+            },
+            "skipped": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "description": "One skipped URL entry.",
+                "additionalProperties": true
+              },
+              "description": "URLs that were skipped, along with the reason."
+            },
+            "metadata": {
+              "type": "object",
+              "description": "Summary metadata about the crawl.",
+              "additionalProperties": true
+            },
+            "visited_count": {
+              "type": "integer",
+              "description": "Number of pages actually fetched."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when validation or the crawl setup failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context about the failure.",
+                  "additionalProperties": true
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "node",
+      "version": "20"
+    },
+    "version": "0.1.3",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "dist/index.js"
+      ],
+      "command": "node",
+      "timeout_ms": 60000
+    },
+    "description": "Crawl a bounded set of pages while respecting robots.txt, depth limits, and URL filters."
+  },
+  "runtime": {
+    "type": "node",
+    "version": "20"
+  },
+  "python_resolution": null,
+  "description": "Crawl a bounded set of pages while respecting robots.txt, depth limits, and URL filters.",
+  "latest_published_ts": "2026-12-10T01:40:48.614461Z",
+  "latest_version": "0.1.3",
+  "installs_last_7d": 0,
+  "installs_all_time": 18,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

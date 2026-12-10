@@ -1,0 +1,220 @@
+[
+  {
+    "name": "table-extract",
+    "version": "0.1.0",
+    "archive": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s/.agentpm/cache/3b4f2f0ee8d0ab2732b903897c706bf1173bbb359929bc8ffd5332b67efdcf13.tgz",
+    "readme": "README.md",
+    "readme_present": false,
+    "dependency_content_check": "fail",
+    "error": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  },
+  {
+    "name": "markdown-chunk",
+    "version": "0.1.1",
+    "archive": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s/.agentpm/cache/3a088184c967234b07a32c7d9dc87e3714f24a89dbd7341ca1db9ff08821765d.tgz",
+    "readme": "README.md",
+    "readme_present": false,
+    "dependency_content_check": "fail",
+    "error": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  },
+  {
+    "name": "document-convert",
+    "version": "0.1.0",
+    "archive": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s/.agentpm/cache/7b3dbd977f88c331410dc7687a3a7b4d4c9ea70aae7998b7d1d46553d35451d7.tgz",
+    "readme": "README.md",
+    "readme_present": false,
+    "dependency_content_check": "fail",
+    "error": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  },
+  {
+    "name": "web-page-extract",
+    "version": "0.1.2",
+    "archive": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s/.agentpm/cache/171d1f0f4c14fba7f05448abe553075d1d101a0550f3d32de2fd08cd288d903d.tgz",
+    "readme": "README.md",
+    "readme_present": false,
+    "dependency_content_check": "fail",
+    "error": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  },
+  {
+    "name": "robots-aware-crawl",
+    "version": "0.1.1",
+    "archive": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s/.agentpm/cache/fc94f5a8fff9164dbdff0a9047c54bc42530ae77c8ea96290b8aea570fd0e019.tgz",
+    "readme": "README.md",
+    "readme_present": false,
+    "dependency_content_check": "fail",
+    "error": {
+      "standard": null,
+      "level": "packaged",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-ID-004",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [
+        "APDS-ID-001"
+      ],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [
+        {
+          "file": "selected dependency/agent.json",
+          "instance_path": "/readme",
+          "rule_id": "APDS-ID-004",
+          "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+          "schema_path": "",
+          "level": "error"
+        }
+      ],
+      "notes": [
+        "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+      ]
+    }
+  },
+  {
+    "name": "summarize-text",
+    "version": "0.1.11",
+    "archive": "/private/tmp/agentpm-m15a1-summary-current-zy6xaaiy/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+    "readme": "README.md",
+    "readme_present": true,
+    "dependency_content_check": "pass"
+  }
+]

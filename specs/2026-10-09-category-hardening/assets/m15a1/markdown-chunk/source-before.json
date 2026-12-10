@@ -1,0 +1,9 @@
+{
+  "tools-python/markdown-chunk/README.md": "a14733c39d82504bf98fa9b840b556ac017d4d170716efb32769c9096ac1c8fd",
+  "tools-python/markdown-chunk/agent.json": "f13a7cc047839b9d60a77d2416a55f6a1665fbdd5d6537dfce15db1082d2e59c",
+  "tools-python/markdown-chunk/markdown_chunk/__init__.py": "9a2eef3f792527580df944c61e005680e346a6a265d1d08fc26ce1f681effdc9",
+  "tools-python/markdown-chunk/markdown_chunk/__main__.py": "da865cbadad54e4f16f48b7239a7f82359e59d31400c2950688bba830e933097",
+  "tools-python/markdown-chunk/markdown_chunk/core.py": "a1db1760fd3bc1e6225bcdceedf65a354bb1c74a35df30d412da1c480993f844",
+  "tools-python/markdown-chunk/pyproject.toml": "8475385a8aa95177c1e77ea20f3dde58fbdc11717766a4dade446215087da567",
+  "tools-python/markdown-chunk/tests/test_markdown_chunk.py": "8fb95e324dec57a4b59024f1a632fab5067b5d975e776288706f2e37a6a43725"
+}

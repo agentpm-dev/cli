@@ -1,0 +1,1 @@
+{"output":{"error":{"code":"INPUT_INVALID","message":"overlap must be smaller than max_chars"},"ok":false},"schema_version":1,"status":"success","tool":{"package":"@zack/markdown-chunk","version":"0.1.2"}}

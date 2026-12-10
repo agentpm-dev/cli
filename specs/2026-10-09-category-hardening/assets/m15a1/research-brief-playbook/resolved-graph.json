@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "artifacts": [
+    {
+      "id": "tool-0",
+      "identity": "@zack/web-page-extract",
+      "kind": "tool",
+      "version": "0.1.2",
+      "manifest": "resolved-manifests/web-page-extract-0.1.2.json"
+    },
+    {
+      "id": "tool-1",
+      "identity": "@zack/robots-aware-crawl",
+      "kind": "tool",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/robots-aware-crawl-0.1.1.json"
+    },
+    {
+      "id": "tool-2",
+      "identity": "@zack/document-convert",
+      "kind": "tool",
+      "version": "0.1.0",
+      "manifest": "resolved-manifests/document-convert-0.1.0.json"
+    },
+    {
+      "id": "tool-3",
+      "identity": "@zack/table-extract",
+      "kind": "tool",
+      "version": "0.1.0",
+      "manifest": "resolved-manifests/table-extract-0.1.0.json"
+    },
+    {
+      "id": "tool-4",
+      "identity": "@zack/markdown-chunk",
+      "kind": "tool",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/markdown-chunk-0.1.1.json"
+    },
+    {
+      "id": "tool-5",
+      "identity": "@zack/summarize-text",
+      "kind": "tool",
+      "version": "0.1.11",
+      "manifest": "resolved-manifests/summarize-text-0.1.11.json"
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "field": "/tools/0",
+      "to": "tool-0"
+    },
+    {
+      "from": "root",
+      "field": "/tools/1",
+      "to": "tool-1"
+    },
+    {
+      "from": "root",
+      "field": "/tools/2",
+      "to": "tool-2"
+    },
+    {
+      "from": "root",
+      "field": "/tools/3",
+      "to": "tool-3"
+    },
+    {
+      "from": "root",
+      "field": "/tools/4",
+      "to": "tool-4"
+    },
+    {
+      "from": "root",
+      "field": "/tools/5",
+      "to": "tool-5"
+    }
+  ]
+}

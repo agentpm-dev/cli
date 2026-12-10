@@ -1,0 +1,3 @@
+Created /private/tmp/agentpm-m15a1-skill-current-4jzh1u1_/agent.json
+Agent Package created. Add Components as needed, then run agentpm lint.
+To run it with agentpm harness, first add a Loop dependency and configure a model.

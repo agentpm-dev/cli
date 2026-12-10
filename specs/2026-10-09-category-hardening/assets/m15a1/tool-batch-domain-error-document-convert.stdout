@@ -1,0 +1,1 @@
+{"output":{"error":{"code":"INPUT_INVALID","message":"File does not exist: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-tool-consumer-a91hlr10/absent.md"},"ok":false},"schema_version":1,"status":"success","tool":{"package":"@zack/document-convert","version":"0.1.1"}}

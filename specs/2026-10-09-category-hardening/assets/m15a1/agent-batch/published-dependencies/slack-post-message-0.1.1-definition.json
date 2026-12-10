@@ -1,0 +1,198 @@
+{
+  "tool_id": "3774e2c9-4d78-48e5-a05a-82f1e6584278",
+  "tool_version_id": 49,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "slack-post-message",
+  "tool_slug": "@zack/slack-post-message",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "slack-post-message",
+    "files": [
+      "dist/"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "action",
+        "channel",
+        "text"
+      ],
+      "properties": {
+        "ts": {
+          "type": "string",
+          "description": "Slack timestamp of the message to update."
+        },
+        "text": {
+          "type": "string",
+          "description": "Primary message text."
+        },
+        "action": {
+          "enum": [
+            "post_message",
+            "update_message"
+          ],
+          "type": "string",
+          "description": "Slack message action to perform."
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "One Slack block object.",
+            "additionalProperties": true
+          },
+          "description": "Optional Slack block kit payload."
+        },
+        "channel": {
+          "type": "string",
+          "description": "Slack channel ID where the message will be posted or updated."
+        },
+        "thread_ts": {
+          "type": "string",
+          "description": "Optional Slack thread timestamp for posting a threaded reply."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "action",
+            "channel",
+            "ts",
+            "message",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when the Slack API call succeeded."
+            },
+            "ts": {
+              "type": "string",
+              "description": "Slack timestamp of the created or updated message."
+            },
+            "action": {
+              "type": "string",
+              "description": "Action that was executed."
+            },
+            "channel": {
+              "type": "string",
+              "description": "Slack channel ID returned by Slack."
+            },
+            "message": {
+              "type": "object",
+              "description": "Normalized Slack message payload.",
+              "additionalProperties": true
+            },
+            "metadata": {
+              "type": "object",
+              "description": "Additional request metadata such as whether a thread was targeted.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when validation or the Slack API call failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context about the failure.",
+                  "additionalProperties": true
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "node",
+      "version": "20"
+    },
+    "version": "0.1.1",
+    "entrypoint": {
+      "args": [
+        "dist/index.js"
+      ],
+      "command": "node",
+      "timeout_ms": 30000
+    },
+    "description": "Post or update Slack messages using a compact action surface for agent notifications.",
+    "environment": {
+      "vars": {
+        "SLACK_BOT_TOKEN": {
+          "required": true,
+          "description": "Slack bot token used for message API requests."
+        },
+        "SLACK_API_BASE_URL": {
+          "default": "https://slack.com/api",
+          "required": false,
+          "description": "Optional Slack API base URL. Defaults to https://slack.com/api."
+        }
+      }
+    }
+  },
+  "runtime": {
+    "type": "node",
+    "version": "20"
+  },
+  "python_resolution": null,
+  "description": "Post or update Slack messages using a compact action surface for agent notifications.",
+  "latest_published_ts": "2026-11-11T02:41:35.393935Z",
+  "latest_version": "0.1.2",
+  "installs_last_7d": 0,
+  "installs_all_time": 27,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

@@ -1,0 +1,29 @@
+{
+  "identity": "@zack/web-page-extract",
+  "package_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+  "old_version": "0.1.2",
+  "target_version": "0.1.4",
+  "target_available": true,
+  "old_artifact_digest": "sha256:f3a90b433029008ae48ca91304941d9284477b97e5fd665d3f05ff4c12895568",
+  "old_signature_count": 1,
+  "old_registry_attested": true,
+  "directory": "tools-node/web-page-extract",
+  "intermediate_owner_publication": {
+    "version": "0.1.3",
+    "artifact_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+    "observed_attested": true,
+    "source": "new-release-security.json"
+  },
+  "followup_reason": "Owner authorized a further patch for corrected fresh-checkout pnpm setup instructions after the initial build was already published.",
+  "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+  "archive_bytes": 4802,
+  "archive_members": [
+    "agent.json",
+    "dist/index.js",
+    "README.md"
+  ],
+  "archive_matches_source": true,
+  "readme_in_archive": true,
+  "preparation_checks": "pass",
+  "published": false
+}

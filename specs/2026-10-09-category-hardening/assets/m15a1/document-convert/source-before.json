@@ -1,0 +1,9 @@
+{
+  "tools-python/document-convert/README.md": "81d5823a123c6be1de78af6eea2ae8845d81fcc1321b3f5612770b8150e7aac4",
+  "tools-python/document-convert/agent.json": "1e9c628ec440e23d113ed073787c0fe6d6529d8e4024ca9e17f0eec2bdbbeb16",
+  "tools-python/document-convert/document_convert/__init__.py": "1253adbc78db279a60eacaa84675008c0b367f184ec9b8093d40952dd2d6a5bc",
+  "tools-python/document-convert/document_convert/__main__.py": "653fdebf5d88f05b6970cfc04094d1ad06db4df04776c71a4a83cea6d6720b1f",
+  "tools-python/document-convert/document_convert/core.py": "da20c074ad309d5cc0c71ef0d4f968056033bce38da2520fb67797a9d30d20d2",
+  "tools-python/document-convert/pyproject.toml": "69678928d7e3f70cc326784a8823e463a47956a73ba6e4601da8a34a23a0bf11",
+  "tools-python/document-convert/tests/test_document_convert.py": "6621bcd6a2fc538242b581b869bb8a41c0c7e4b2853919965e7db5f8da689110"
+}

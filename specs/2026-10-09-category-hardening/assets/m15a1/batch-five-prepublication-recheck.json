@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-09T23:56:47.925268+00:00",
+  "anonymous_get_only": true,
+  "packages": [
+    {
+      "package": "devwork-maintainer-guide",
+      "old_digest": "sha256:47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+      "unchanged": true,
+      "target_0_1_1_available": true
+    },
+    {
+      "package": "devwork-maintainer-state",
+      "old_digest": "sha256:ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+      "unchanged": true,
+      "target_0_1_1_available": true
+    },
+    {
+      "package": "devwork-maintainer-style",
+      "old_digest": "sha256:66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+      "unchanged": true,
+      "target_0_1_1_available": true
+    },
+    {
+      "package": "devwork-triage-loop",
+      "old_digest": "sha256:8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+      "unchanged": true,
+      "target_0_1_1_available": true
+    },
+    {
+      "package": "research-brief-playbook",
+      "old_digest": "sha256:489df46676a08fb7cdbed860345c8107623b3cd0456e721329e0a9820b8086a2",
+      "unchanged": true,
+      "target_0_1_1_available": true
+    }
+  ]
+}

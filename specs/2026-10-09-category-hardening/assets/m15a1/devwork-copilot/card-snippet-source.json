@@ -1,0 +1,6 @@
+{
+  "source": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.10/overview",
+  "observed_at": "2026-12-10T02:24:33.625097+00:00",
+  "method": "Read actual SSR Markdown snippet from the production detail page share control; no hand-assembled URL.",
+  "markdown": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)"
+}

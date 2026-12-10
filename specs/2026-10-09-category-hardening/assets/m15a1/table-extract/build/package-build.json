@@ -1,0 +1,205 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "table-extract-0.1.1-python311.release.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": "any",
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+  "artifact_size": 3762,
+  "manifest_digest": "sha256:497f8825228a219bf234178d6dc08610a191da7e3e2ae7505cb5f08f3ee601c7",
+  "python_resolution_digest": null,
+  "diagnostics": [
+    {
+      "code": "collection_omitted",
+      "severity": "info",
+      "path": "table_extract/__pycache__",
+      "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+      "help": "To include intentionally, list this exact file or directory in manifest.files.",
+      "rule": "environment_directory"
+    }
+  ],
+  "metadata": {
+    "artifact": {
+      "diagnostics": [
+        {
+          "code": "collection_omitted",
+          "help": "To include intentionally, list this exact file or directory in manifest.files.",
+          "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+          "path": "table_extract/__pycache__",
+          "rule": "environment_directory",
+          "severity": "info"
+        }
+      ],
+      "format": "tar.gz",
+      "target": "any"
+    },
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Extract structured tables from HTML or CSV sources into normalized rows and columns.",
+      "entrypoint": {
+        "args": [
+          "-u",
+          "-m",
+          "table_extract"
+        ],
+        "command": "python",
+        "timeout_ms": 30000
+      },
+      "files": [
+        "table_extract/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "csv_text": {
+            "description": "Optional raw CSV content to treat as a single table.",
+            "type": "string"
+          },
+          "header_row": {
+            "default": true,
+            "description": "Whether the first row should be treated as the header.",
+            "type": "boolean"
+          },
+          "html_text": {
+            "description": "Optional raw HTML content to extract tables from.",
+            "type": "string"
+          },
+          "path": {
+            "description": "Optional local file path containing HTML or CSV content.",
+            "type": "string"
+          },
+          "source_type": {
+            "default": "auto",
+            "description": "Source type to extract tables from.",
+            "enum": [
+              "auto",
+              "html",
+              "csv"
+            ],
+            "type": "string"
+          },
+          "table_index": {
+            "default": 0,
+            "description": "Zero-based HTML table index to return when multiple tables are present.",
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "table-extract",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "detected_count": {
+                "description": "Number of tables detected in the source.",
+                "type": "integer"
+              },
+              "metadata": {
+                "additionalProperties": true,
+                "description": "Summary metadata about the extraction.",
+                "type": "object"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when table extraction succeeded."
+              },
+              "tables": {
+                "description": "Extracted tables in normalized form.",
+                "items": {
+                  "additionalProperties": true,
+                  "description": "One extracted table with columns and rows.",
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "warnings": {
+                "description": "Warnings encountered during extraction.",
+                "items": {
+                  "description": "One warning message.",
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "ok",
+              "tables",
+              "detected_count",
+              "warnings",
+              "metadata"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when validation or extraction failed."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    "readme": {
+      "content": "# table-extract\n\nExtract structured tables from HTML or CSV sources into normalized rows and columns.\n\n## Why install it\n\nResearch workflows frequently encounter useful data trapped in tables. This tool gives agents a portable table extraction primitive without requiring a full scraping stack.\n\n## Inputs\n\n- `source_type`: `html`, `csv`, or `auto`\n- `path`: optional local file path for the source\n- `html_text`: optional raw HTML content\n- `csv_text`: optional raw CSV content\n- `table_index`: zero-based table index for HTML extraction\n- `header_row`: whether the first row should be treated as the header\n\n## Outputs\n\n- `tables`: extracted tables with columns and rows\n- `detected_count`: number of tables detected in the source\n- `warnings`: extraction warnings\n- `metadata`: summary metadata about the extraction\n\n## Local development\n\nRequires Python **3.11 or newer**, `uv`, and an APDS-aware AgentPM CLI. From this directory, `uv run` prepares the local development environment. The installed Tool uses Python's module entrypoint from its package root and has no third-party Python dependencies.\n\n```bash\nuv run python -m unittest discover -s tests -p 'test_*.py'\n```\n\n## Example invocation\n\n```bash\nuv run python -u -m table_extract < input.json\n```\n\nWith input.json containing:\n\n```json\n{\n  \"html_text\": \"<table><tr><th>Name</th></tr><tr><td>Ada</td></tr></table>\",\n  \"source_type\": \"html\"\n}\n```\n\n## Validate and package\n\nFrom this directory:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe archive includes this README and the declared runtime files. Packaging does\nnot publish or execute the Tool.\n\n## Install and run\n\nFrom a consumer workspace after publication:\n\n```bash\nagentpm install @zack/table-extract@0.1.1\nagentpm run @zack/table-extract@0.1.1 --input-file input.json\n```\n\nUse input matching the example above. Provide inline content as above, or use an absolute local file path as supported by the input schema.\n\n[Source package](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-python/table-extract)\n",
+      "path": "README.md",
+      "sha256": "a87983f168eb5c28c961ef91078d3c0648974d89d2859c6940beb8da9b6d14d2"
+    },
+    "sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+    "size": 3762,
+    "skill_manual": null
+  }
+}

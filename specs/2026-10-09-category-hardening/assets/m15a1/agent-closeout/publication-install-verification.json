@@ -1,0 +1,325 @@
+{
+  "status": "pass",
+  "observed_at": "2026-12-10T03:05:25.890395+00:00",
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "directory": "agent-packages/devwork-python",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "version": "0.1.11",
+      "registry_version_id": 155,
+      "published_archive_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "published_archive_matches_saved_build": true,
+      "all_published_files_match_source": ["agent.json", "README.md"],
+      "published_readme_matches_source": true,
+      "registry_apds_status": "conformant",
+      "standalone_packaged_conformant": true,
+      "resolved_status": "conformant",
+      "scan_status": "complete",
+      "scan_result": "clean",
+      "required_signature_and_attestation_real_install": "pass",
+      "clean_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-devwork-copilot-qqyifgof",
+      "frozen_lock_byte_identical": true,
+      "selected_graph_versions": {
+        "agent:@zack/devwork-copilot": "0.1.11",
+        "knowledge:@zack/devwork-maintainer-guide": "0.1.1",
+        "loop:@zack/devwork-triage-loop": "0.1.1",
+        "memory:@zack/devwork-maintainer-state": "0.1.1",
+        "profile:@zack/devwork-maintainer-style": "0.1.1",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/summarize-text": "0.1.11"
+      },
+      "old_artifact_digest": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "old_digest_preserved": true,
+      "old_agent_graph_frozen_replay": "pass",
+      "readiness_only_status": "failed",
+      "readiness_diagnostic_codes": [
+        "missing_consumer_context",
+        "profile_min_context_unverified",
+        "profile_required_capability_unavailable",
+        "profile_recommended_capability_unverified",
+        "model_not_configured",
+        "unresolved_runtime_scope",
+        "unresolved_runtime_scope",
+        "knowledge_backend_unavailable"
+      ],
+      "owner_web_acceptance": true,
+      "github_camo_verified": false
+    },
+    {
+      "identity": "@zack/ops-console",
+      "directory": "agent-packages/ops-python",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "version": "0.1.6",
+      "registry_version_id": 161,
+      "published_archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "published_archive_matches_saved_build": true,
+      "all_published_files_match_source": ["agent.json", "README.md"],
+      "published_readme_matches_source": true,
+      "registry_apds_status": "incomplete",
+      "standalone_packaged_conformant": true,
+      "resolved_status": "incomplete",
+      "scan_status": "queued",
+      "scan_result": "unknown",
+      "required_signature_and_attestation_real_install": "pass",
+      "clean_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-ops-console-98v_yloi",
+      "frozen_lock_byte_identical": true,
+      "selected_graph_versions": {
+        "agent:@zack/ops-console": "0.1.6",
+        "loop:@zack/incident-response-loop": "0.1.0",
+        "memory:@zack/conversation-continuity": "0.1.0",
+        "profile:@zack/incident-operator-style": "0.1.0",
+        "skill:@zack/incident-handoff-checklist": "0.1.0",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "skill:@zack/slack-status-update": "0.1.1",
+        "tool:@zack/csv-query": "0.1.5",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/json-transform": "0.1.2",
+        "tool:@zack/slack-post-message": "0.1.3"
+      },
+      "old_artifact_digest": "sha256:91a22b565757c3084e27120cfcb6ea8e7ec9dfbda6cea39cb9c0fb85d49154d4",
+      "old_digest_preserved": true,
+      "old_agent_graph_frozen_replay": "pass",
+      "readiness_only_status": "failed",
+      "readiness_diagnostic_codes": [
+        "legacy_standard_inferred",
+        "missing_consumer_context",
+        "profile_min_context_unverified",
+        "profile_required_capability_unavailable",
+        "profile_recommended_capability_unverified",
+        "model_not_configured",
+        "unresolved_runtime_scope",
+        "unresolved_runtime_scope"
+      ],
+      "owner_web_acceptance": true,
+      "github_camo_verified": false
+    },
+    {
+      "identity": "@zack/research-console",
+      "directory": "agent-packages/research-node",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "version": "0.1.3",
+      "registry_version_id": 162,
+      "published_archive_sha256": "026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+      "published_archive_matches_saved_build": true,
+      "all_published_files_match_source": ["agent.json", "README.md"],
+      "published_readme_matches_source": true,
+      "registry_apds_status": "conformant",
+      "standalone_packaged_conformant": true,
+      "resolved_status": "conformant",
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "required_signature_and_attestation_real_install": "pass",
+      "clean_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-research-console-es50iv0x",
+      "frozen_lock_byte_identical": true,
+      "selected_graph_versions": {
+        "agent:@zack/research-console": "0.1.3",
+        "skill:@zack/research-brief-playbook": "0.1.1",
+        "tool:@zack/document-convert": "0.1.1",
+        "tool:@zack/markdown-chunk": "0.1.2",
+        "tool:@zack/robots-aware-crawl": "0.1.3",
+        "tool:@zack/summarize-text": "0.1.11",
+        "tool:@zack/table-extract": "0.1.1",
+        "tool:@zack/translate-text": "0.1.5",
+        "tool:@zack/web-page-extract": "0.1.4"
+      },
+      "old_artifact_digest": "sha256:82259fc68bd91c92e28f06e7eb6836544cd3a2f66046b553ec63bfd6d4384209",
+      "old_digest_preserved": true,
+      "old_agent_graph_frozen_replay": "pass",
+      "readiness_only_status": "failed",
+      "readiness_diagnostic_codes": ["agent_missing_loop"],
+      "owner_web_acceptance": true,
+      "github_camo_verified": false
+    }
+  ],
+  "commands": [
+    {
+      "label": "devwork-copilot-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "published-agent-verification"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-devwork-copilot-qqyifgof",
+      "exit_code": 0
+    },
+    {
+      "label": "devwork-copilot-trusted-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-devwork-copilot-qqyifgof",
+      "exit_code": 0
+    },
+    {
+      "label": "devwork-copilot-trusted-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-devwork-copilot-qqyifgof",
+      "exit_code": 0
+    },
+    {
+      "label": "devwork-copilot-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-devwork-copilot-qqyifgof",
+      "exit_code": 1
+    },
+    {
+      "label": "devwork-copilot-old-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-devwork-copilot-tjl7gewr",
+      "exit_code": 0
+    },
+    {
+      "label": "ops-console-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "published-agent-verification"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-ops-console-98v_yloi",
+      "exit_code": 0
+    },
+    {
+      "label": "ops-console-trusted-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/ops-console@0.1.6",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-ops-console-98v_yloi",
+      "exit_code": 0
+    },
+    {
+      "label": "ops-console-trusted-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-ops-console-98v_yloi",
+      "exit_code": 0
+    },
+    {
+      "label": "ops-console-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/ops-console@0.1.6",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-ops-console-98v_yloi",
+      "exit_code": 1
+    },
+    {
+      "label": "ops-console-old-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-ops-console-he_eb5e3",
+      "exit_code": 0
+    },
+    {
+      "label": "research-console-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "published-agent-verification"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-research-console-es50iv0x",
+      "exit_code": 0
+    },
+    {
+      "label": "research-console-trusted-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/research-console@0.1.3",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-research-console-es50iv0x",
+      "exit_code": 0
+    },
+    {
+      "label": "research-console-trusted-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-research-console-es50iv0x",
+      "exit_code": 0
+    },
+    {
+      "label": "research-console-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/research-console@0.1.3",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-published-agent-research-console-es50iv0x",
+      "exit_code": 1
+    },
+    {
+      "label": "research-console-old-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-research-console-zmey8g_s",
+      "exit_code": 0
+    }
+  ],
+  "owner_publication_reported": true,
+  "owner_web_acceptance": true,
+  "builder_publications": 0,
+  "tool_or_provider_executions": 0
+}

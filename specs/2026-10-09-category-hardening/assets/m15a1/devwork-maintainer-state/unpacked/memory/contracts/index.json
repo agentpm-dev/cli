@@ -1,0 +1,33 @@
+{
+  "contracts": [
+    {
+      "model": "collection",
+      "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+      "record_type": "work_thread",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560",
+      "source_schema": "schemas/work-thread.schema.json",
+      "space": "active_work_threads"
+    },
+    {
+      "model": "collection",
+      "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+      "record_type": "follow_up_note",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba",
+      "source_schema": "schemas/follow-up-note.schema.json",
+      "space": "follow_up_notes"
+    },
+    {
+      "model": "document",
+      "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+      "record_type": "maintainer_preference",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8",
+      "source_schema": "schemas/maintainer-preference.schema.json",
+      "space": "maintainer_profile"
+    }
+  ],
+  "format_version": 1,
+  "type": "agentpm-memory-contract-index"
+}

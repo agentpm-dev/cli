@@ -1,0 +1,557 @@
+{
+  "status": "four_component_candidates_prepared_skill_blocked_dependency_packaging",
+  "packages": [
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "kind": "knowledge",
+      "directory": "knowledge-packages/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "status": "ready_for_owner_cli_publication",
+      "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "archive_bytes": 4203,
+      "archived_files": [
+        "agent.json",
+        "knowledge/chunks.jsonl",
+        "knowledge/sources.jsonl",
+        "knowledge/embeddings/default.f32",
+        "knowledge/indexes/default/metadata.json",
+        "knowledge/provenance/sources-manifest.json",
+        "README.md"
+      ],
+      "archived_files_match_source": true,
+      "authored_manifest_change_bounded": true,
+      "relative_readme_links_checked": [],
+      "public_examples_use_default_registry_url": true,
+      "cli_commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "standalone",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+          "exit_code": 0
+        },
+        {
+          "label": "inspect-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "knowledge",
+            "inspect",
+            ".",
+            "--json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-guide-bw397mwa",
+          "exit_code": 0
+        },
+        {
+          "label": "inspect-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "knowledge",
+            "inspect",
+            ".",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-guide-bw397mwa",
+          "exit_code": 0
+        }
+      ],
+      "published": false,
+      "old_0_1_0_archive_sha256": "47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+      "local_registry_publication_policy": "accepted",
+      "local_registry_resolved_status": "conformant"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "kind": "memory",
+      "directory": "memory-packages/devwork-maintainer-state",
+      "version": "0.1.1",
+      "status": "ready_for_owner_cli_publication",
+      "archive_sha256": "7af88210bc00439d35316056c74e9090a4b3455a94c4eebe2791d835573d5c99",
+      "archive_bytes": 4786,
+      "archived_files": [
+        "agent.json",
+        "schemas/work-thread.schema.json",
+        "schemas/follow-up-note.schema.json",
+        "schemas/maintainer-preference.schema.json",
+        "memory/build.json",
+        "memory/contracts/index.json",
+        "memory/contracts/active_work_threads.work_thread.schema.json",
+        "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+        "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+        "README.md"
+      ],
+      "archived_files_match_source": true,
+      "authored_manifest_change_bounded": true,
+      "relative_readme_links_checked": [
+        "schemas/maintainer-preference.schema.json",
+        "schemas/work-thread.schema.json",
+        "schemas/follow-up-note.schema.json"
+      ],
+      "public_examples_use_default_registry_url": true,
+      "cli_commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "standalone",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+          "exit_code": 0
+        },
+        {
+          "label": "inspect-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "memory",
+            "inspect",
+            ".",
+            "--json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-state/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-state-bnabk02i",
+          "exit_code": 0
+        },
+        {
+          "label": "inspect-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "memory",
+            "inspect",
+            ".",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-state-bnabk02i",
+          "exit_code": 0
+        }
+      ],
+      "published": false,
+      "old_0_1_0_archive_sha256": "ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+      "local_registry_publication_policy": "accepted",
+      "local_registry_resolved_status": "conformant"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "kind": "profile",
+      "directory": "profile-packages/devwork-maintainer-style",
+      "version": "0.1.1",
+      "status": "ready_for_owner_cli_publication",
+      "archive_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "archive_bytes": 3094,
+      "archived_files": ["agent.json", "README.md"],
+      "archived_files_match_source": true,
+      "authored_manifest_change_bounded": true,
+      "relative_readme_links_checked": [
+        "agent.json",
+        "README.md",
+        "agent.json"
+      ],
+      "public_examples_use_default_registry_url": true,
+      "cli_commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "standalone",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/profile-packages/devwork-maintainer-style",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-style-e8a_3krk",
+          "exit_code": 0
+        }
+      ],
+      "published": false,
+      "old_0_1_0_archive_sha256": "66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+      "local_registry_publication_policy": "accepted",
+      "local_registry_resolved_status": "conformant"
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "kind": "loop",
+      "directory": "loop-packages/devwork-triage-loop",
+      "version": "0.1.1",
+      "status": "ready_for_owner_cli_publication",
+      "archive_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "archive_bytes": 2545,
+      "archived_files": ["agent.json", "README.md"],
+      "archived_files_match_source": true,
+      "authored_manifest_change_bounded": true,
+      "relative_readme_links_checked": ["agent.json"],
+      "public_examples_use_default_registry_url": true,
+      "cli_commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "standalone",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/loop-packages/devwork-triage-loop",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/loop-packages/devwork-triage-loop",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-triage-loop/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/loop-packages/devwork-triage-loop",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-triage-loop-ojb6_xxc",
+          "exit_code": 0
+        }
+      ],
+      "published": false,
+      "old_0_1_0_archive_sha256": "8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+      "local_registry_publication_policy": "accepted",
+      "local_registry_resolved_status": "conformant"
+    },
+    {
+      "identity": "@zack/research-brief-playbook",
+      "kind": "skill",
+      "directory": "skill-packages/research-brief-playbook",
+      "version": "0.1.1",
+      "status": "blocked_dependency_packaging",
+      "archive_sha256": "4c4cbf48380f2c65be10a7249965ee074edf03cc64c3088af694fc6622a08915",
+      "archive_bytes": 4190,
+      "archived_files": [
+        "agent.json",
+        "SKILL.md",
+        "references/research-brief-template.md",
+        "references/source-quality-checks.md",
+        "references/tool-selection-guide.md",
+        "scripts/fetch-page.sh",
+        "scripts/crawl-site.sh",
+        "scripts/summarize-brief.sh",
+        "README.md"
+      ],
+      "archived_files_match_source": true,
+      "authored_manifest_change_bounded": true,
+      "relative_readme_links_checked": [
+        "SKILL.md",
+        "references/research-brief-template.md",
+        "references/source-quality-checks.md",
+        "references/tool-selection-guide.md",
+        "scripts/fetch-page.sh",
+        "scripts/crawl-site.sh",
+        "scripts/summarize-brief.sh"
+      ],
+      "public_examples_use_default_registry_url": true,
+      "cli_commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "standalone",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/research-brief-playbook",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/research-brief-playbook",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-brief-playbook/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/research-brief-playbook",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-research-brief-playbook-9u37vyx5",
+          "exit_code": 0
+        }
+      ],
+      "published": false,
+      "old_0_1_0_archive_sha256": "489df46676a08fb7cdbed860345c8107623b3cd0456e721329e0a9820b8086a2",
+      "local_registry_publication_policy": "manifest_only_replay_passed_but_full_dependency_content_failed",
+      "local_registry_resolved_status": "incomplete",
+      "saved_archive_is_current_handoff": false
+    }
+  ],
+  "strict_resolved_skill_graph": {
+    "status": "nonconformant_historical_dependency_declarations",
+    "expected_rule": "APDS-ID-001",
+    "missing_standard_count": 5,
+    "evidence": "research-brief-playbook/resolved-lint.stdout.json",
+    "other_resolved_issues": 0
+  },
+  "old_trusted_installs": [
+    {
+      "package": "devwork-maintainer-guide",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-maintainer-state",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-maintainer-style",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-triage-loop",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "research-brief-playbook",
+      "version": "0.1.0",
+      "exit_code": 0
+    }
+  ],
+  "all_five_old_archives_match_attested_digests": true,
+  "provider_calls": 0,
+  "remaining": [
+    "Wait for owner to start five newly planned Tool repairs; publish/verify them, then refresh Skill pins/README/archive and replay complete dependency-content publication validation.",
+    "Owner publication of five new versions",
+    "Independent Registry validation and signature/attestation/scan/README evidence",
+    "New exact-version trusted clean installs and frozen replay",
+    "Post-publication old-release digest and installability comparison",
+    "Later scoped downstream consumer and Agent README Card updates"
+  ],
+  "offline_registry_publication_policy_checks": "Earlier replay used a manifest-only dependency resolver; it did not cover dependency_loader packaged-content checks and cannot establish Skill publication readiness.",
+  "production_publication_or_configuration_writes": 0,
+  "dependency_content_recheck": {
+    "skill_blocked": true,
+    "failing_legacy_tools": [
+      "@zack/web-page-extract",
+      "@zack/robots-aware-crawl",
+      "@zack/document-convert",
+      "@zack/table-extract",
+      "@zack/markdown-chunk"
+    ],
+    "rule": "APDS-ID-004",
+    "missing_path": "README.md",
+    "summarizer_0_1_11": "pass",
+    "evidence": "research-brief-playbook/dependency-content-recheck.json"
+  },
+  "snapshot_role": "historical preparation snapshot; not the current publication state",
+  "superseded_by": "completed-through-research-skill.json",
+  "current_status": "published_verified"
+}

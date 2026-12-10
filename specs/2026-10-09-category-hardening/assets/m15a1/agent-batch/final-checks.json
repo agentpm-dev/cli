@@ -1,0 +1,906 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "commands": [
+        {
+          "label": "candidate-preflight",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu",
+          "exit_code": 1
+        },
+        {
+          "label": "old-consumer-init",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "init",
+            "--name",
+            "historical-agent-check"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-devwork-copilot-tjl7gewr",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "@zack/devwork-copilot@0.1.10",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-devwork-copilot-tjl7gewr",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-devwork-copilot-tjl7gewr",
+          "exit_code": 0
+        }
+      ],
+      "candidate_preflight": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "severity": "fatal",
+            "code": "model_provider_not_ready",
+            "message": "Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.",
+            "path": "agentpm.harness.json#/model/provider"
+          },
+          {
+            "severity": "suppressed",
+            "code": "knowledge_backend_unavailable",
+            "message": "Knowledge `@zack/devwork-maintainer-guide` is unavailable in this local runtime: installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true. This is not an APDS definition verdict.",
+            "path": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json"
+          }
+        ],
+        "mcp_exports": {
+          "enabled": true,
+          "host": "127.0.0.1",
+          "restart": {
+            "max_attempts": 1,
+            "backoff_ms": 250
+          },
+          "surfaces": []
+        },
+        "mcp_imports": {
+          "enabled": false,
+          "servers": []
+        },
+        "supported_standards": [
+          {
+            "id": "agentpm",
+            "version": "1.0.0"
+          }
+        ],
+        "apds": {
+          "status": "conformant",
+          "checked_levels": ["standalone", "resolved"],
+          "artifacts": [
+            {
+              "artifact_id": "knowledge:@zack/devwork-maintainer-guide@0.1.1",
+              "file": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-KNOW-001",
+                "APDS-KNOW-003"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "loop:@zack/devwork-triage-loop@0.1.1",
+              "file": ".agentpm/loops/zack/devwork-triage-loop/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-LOOP-001",
+                "APDS-LOOP-002",
+                "APDS-LOOP-005",
+                "APDS-LOOP-006"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "memory:@zack/devwork-maintainer-state@0.1.1",
+              "file": ".agentpm/memory/zack/devwork-maintainer-state/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-MEM-001",
+                "APDS-MEM-003",
+                "APDS-MEM-004",
+                "APDS-MEM-005",
+                "APDS-MEM-007",
+                "APDS-MEM-008",
+                "APDS-MEM-010"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "profile:@zack/devwork-maintainer-style@0.1.1",
+              "file": ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-PROFILE-001"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "local:agent",
+              "file": "agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-BIND-001",
+                "APDS-BIND-002",
+                "APDS-BIND-005",
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-002",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-KNOW-001",
+                "APDS-KNOW-003",
+                "APDS-LOOP-001",
+                "APDS-LOOP-002",
+                "APDS-LOOP-005",
+                "APDS-LOOP-006",
+                "APDS-MEM-001",
+                "APDS-MEM-003",
+                "APDS-MEM-004",
+                "APDS-MEM-005",
+                "APDS-MEM-007",
+                "APDS-MEM-008",
+                "APDS-MEM-010",
+                "APDS-PROFILE-001",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "skill:@zack/issue-triage-playbook@0.1.1",
+              "file": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/github-issues@0.1.2",
+              "file": ".agentpm/tools/zack/github-issues/0.1.2/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/summarize-text@0.1.11",
+              "file": ".agentpm/tools/zack/summarize-text/0.1.11/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            }
+          ],
+          "runner_evaluated": false
+        },
+        "harness_support": "limited",
+        "local_readiness": "not_ready"
+      },
+      "readiness_only_no_run": true,
+      "historical_agent_archive_sha256": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "historical_trusted_install": true,
+      "historical_frozen_byte_identical": true,
+      "old_digest_unchanged": true,
+      "old_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-devwork-copilot-tjl7gewr",
+      "public_card_image": {
+        "url": "https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png",
+        "png_bytes": 78997,
+        "width": 1200,
+        "height": 630,
+        "headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"c50569b10aad1d09f1f4991b277a0c304706b6c900396fb4f414009c0d33f8fb\""
+        },
+        "github_camo_verified": false
+      }
+    },
+    {
+      "identity": "@zack/ops-console",
+      "commands": [
+        {
+          "label": "candidate-preflight",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7",
+          "exit_code": 1
+        },
+        {
+          "label": "old-consumer-init",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "init",
+            "--name",
+            "historical-agent-check"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-ops-console-he_eb5e3",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "@zack/ops-console@0.1.5",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-ops-console-he_eb5e3",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-ops-console-he_eb5e3",
+          "exit_code": 0
+        }
+      ],
+      "candidate_preflight": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "severity": "info",
+            "code": "legacy_standard_inferred",
+            "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged."
+          },
+          {
+            "severity": "warning",
+            "code": "missing_consumer_context",
+            "message": "Consumer context `ops-context.md` is not present; Harness will continue without injecting it.",
+            "path": "/bindings/consumer_context/file"
+          },
+          {
+            "severity": "info",
+            "code": "profile_min_context_unverified",
+            "message": "Profile `@zack/incident-operator-style` requests at least 2000 context tokens, but the selected model context window is unverified."
+          },
+          {
+            "severity": "warning",
+            "code": "profile_required_capability_unavailable",
+            "message": "Profile `@zack/incident-operator-style` declares tool_use as unverified for the selected model."
+          },
+          {
+            "severity": "info",
+            "code": "profile_recommended_capability_unverified",
+            "message": "Profile `@zack/incident-operator-style` declares structured_output as unverified for the selected model."
+          },
+          {
+            "severity": "fatal",
+            "code": "model_not_configured",
+            "message": "Local runtime not ready: configure model.provider and model.model in agentpm.harness.json; noninteractive preflight cannot prompt. Use an interactive terminal for TUI model selection.",
+            "path": "agentpm.harness.json#/model"
+          },
+          {
+            "severity": "warning",
+            "code": "unresolved_runtime_scope",
+            "message": "Memory runtime scope `conversation` is required by active Memory bindings but has no configured value."
+          },
+          {
+            "severity": "warning",
+            "code": "unresolved_runtime_scope",
+            "message": "Memory runtime scope `user` is required by active Memory bindings but has no configured value."
+          }
+        ],
+        "mcp_exports": {
+          "enabled": true,
+          "host": "127.0.0.1",
+          "restart": {
+            "max_attempts": 1,
+            "backoff_ms": 250
+          },
+          "surfaces": [
+            {
+              "id": "incident-data",
+              "tools": ["@zack/csv-query"]
+            },
+            {
+              "id": "incident-updates",
+              "tools": ["@zack/json-transform"]
+            }
+          ]
+        },
+        "mcp_imports": {
+          "enabled": false,
+          "servers": []
+        },
+        "supported_standards": [
+          {
+            "id": "agentpm",
+            "version": "1.0.0"
+          }
+        ],
+        "apds": {
+          "status": "legacy_inferred",
+          "checked_levels": ["standalone", "resolved"],
+          "artifacts": [
+            {
+              "artifact_id": "loop:@zack/incident-response-loop@0.1.0",
+              "file": ".agentpm/loops/zack/incident-response-loop/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "memory:@zack/conversation-continuity@0.1.0",
+              "file": ".agentpm/memory/zack/conversation-continuity/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "profile:@zack/incident-operator-style@0.1.0",
+              "file": ".agentpm/profiles/zack/incident-operator-style/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "local:agent",
+              "file": "agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-BIND-001",
+                "APDS-BIND-002",
+                "APDS-BIND-005",
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-002",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-LOOP-001",
+                "APDS-LOOP-002",
+                "APDS-LOOP-005",
+                "APDS-LOOP-006",
+                "APDS-MEM-001",
+                "APDS-MEM-003",
+                "APDS-MEM-004",
+                "APDS-MEM-005",
+                "APDS-MEM-007",
+                "APDS-MEM-008",
+                "APDS-MEM-010",
+                "APDS-PROFILE-001",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "skill:@zack/incident-handoff-checklist@0.1.0",
+              "file": ".agentpm/skills/zack/incident-handoff-checklist/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "skill:@zack/issue-triage-playbook@0.1.1",
+              "file": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "skill:@zack/slack-status-update@0.1.0",
+              "file": ".agentpm/skills/zack/slack-status-update/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "tool:@zack/csv-query@0.1.4",
+              "file": ".agentpm/tools/zack/csv-query/0.1.4/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "tool:@zack/github-issues@0.1.2",
+              "file": ".agentpm/tools/zack/github-issues/0.1.2/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/json-transform@0.1.0",
+              "file": ".agentpm/tools/zack/json-transform/0.1.0/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "tool:@zack/slack-post-message@0.1.1",
+              "file": ".agentpm/tools/zack/slack-post-message/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            }
+          ],
+          "runner_evaluated": false
+        },
+        "harness_support": "supported",
+        "local_readiness": "not_ready"
+      },
+      "readiness_only_no_run": true,
+      "historical_agent_archive_sha256": "sha256:91a22b565757c3084e27120cfcb6ea8e7ec9dfbda6cea39cb9c0fb85d49154d4",
+      "historical_trusted_install": true,
+      "historical_frozen_byte_identical": true,
+      "old_digest_unchanged": true,
+      "old_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-ops-console-he_eb5e3",
+      "public_card_image": {
+        "url": "https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png",
+        "png_bytes": 75395,
+        "width": 1200,
+        "height": 630,
+        "headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"5a21a0c63be9006982035171b22078fa3a6c50da842b8a9f9a92e41141ff1904\""
+        },
+        "github_camo_verified": false
+      }
+    },
+    {
+      "identity": "@zack/research-console",
+      "commands": [
+        {
+          "label": "candidate-preflight",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn",
+          "exit_code": 1
+        },
+        {
+          "label": "old-consumer-init",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "init",
+            "--name",
+            "historical-agent-check"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-research-console-zmey8g_s",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "@zack/research-console@0.1.2",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-research-console-zmey8g_s",
+          "exit_code": 0
+        },
+        {
+          "label": "old-trusted-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-research-console-zmey8g_s",
+          "exit_code": 0
+        }
+      ],
+      "candidate_preflight": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "severity": "info",
+            "code": "legacy_standard_inferred",
+            "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged."
+          },
+          {
+            "severity": "fatal",
+            "code": "agent_missing_loop",
+            "message": "This Agent Package has no resolved Loop. A Loop is required by Harness, not by APDS; use another compatible Runner or add a Loop and run agentpm install.",
+            "path": "agent.lock"
+          }
+        ],
+        "mcp_exports": {
+          "enabled": true,
+          "host": "127.0.0.1",
+          "restart": {
+            "max_attempts": 1,
+            "backoff_ms": 250
+          },
+          "surfaces": []
+        },
+        "mcp_imports": {
+          "enabled": false,
+          "servers": []
+        },
+        "supported_standards": [
+          {
+            "id": "agentpm",
+            "version": "1.0.0"
+          }
+        ],
+        "apds": {
+          "status": "legacy_inferred",
+          "checked_levels": ["standalone", "resolved"],
+          "artifacts": [
+            {
+              "artifact_id": "local:agent",
+              "file": "agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-BIND-001",
+                "APDS-BIND-002",
+                "APDS-BIND-005",
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-002",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "skill:@zack/research-brief-playbook@0.1.1",
+              "file": ".agentpm/skills/zack/research-brief-playbook/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/document-convert@0.1.1",
+              "file": ".agentpm/tools/zack/document-convert/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/markdown-chunk@0.1.2",
+              "file": ".agentpm/tools/zack/markdown-chunk/0.1.2/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/robots-aware-crawl@0.1.3",
+              "file": ".agentpm/tools/zack/robots-aware-crawl/0.1.3/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/summarize-text@0.1.11",
+              "file": ".agentpm/tools/zack/summarize-text/0.1.11/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/table-extract@0.1.1",
+              "file": ".agentpm/tools/zack/table-extract/0.1.1/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            },
+            {
+              "artifact_id": "tool:@zack/translate-text@0.1.4",
+              "file": ".agentpm/tools/zack/translate-text/0.1.4/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "legacy_inferred",
+              "status": "legacy_inferred",
+              "evaluated_rules": [],
+              "unevaluated": ["APDS-ID-001"]
+            },
+            {
+              "artifact_id": "tool:@zack/web-page-extract@0.1.4",
+              "file": ".agentpm/tools/zack/web-page-extract/0.1.4/agent.json",
+              "standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "standard_origin": "declared",
+              "status": "conformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-001",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": []
+            }
+          ],
+          "runner_evaluated": false
+        },
+        "harness_support": "not_runnable",
+        "local_readiness": "not_evaluated"
+      },
+      "readiness_only_no_run": true,
+      "historical_agent_archive_sha256": "sha256:82259fc68bd91c92e28f06e7eb6836544cd3a2f66046b553ec63bfd6d4384209",
+      "historical_trusted_install": true,
+      "historical_frozen_byte_identical": true,
+      "old_digest_unchanged": true,
+      "old_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-agent-research-console-zmey8g_s",
+      "public_card_image": {
+        "url": "https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png",
+        "png_bytes": 63339,
+        "width": 1200,
+        "height": 630,
+        "headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"c131965a7224d2b2e22b0e2d501e828b1269b36665d8e4a8d1df6fdc721cbeaf\""
+        },
+        "github_camo_verified": false
+      }
+    }
+  ],
+  "provider_calls": 0,
+  "tool_executions": 0,
+  "publications": 0,
+  "observed_at": "2026-12-10T02:32:55.184492+00:00"
+}

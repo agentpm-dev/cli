@@ -1,0 +1,32 @@
+{
+  "consumer_directory": "/private/tmp/agentpm-m15a1-old-batch-we97ow_s",
+  "rows": [
+    {
+      "package": "devwork-maintainer-guide",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-maintainer-state",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-maintainer-style",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "devwork-triage-loop",
+      "version": "0.1.0",
+      "exit_code": 0
+    },
+    {
+      "package": "research-brief-playbook",
+      "version": "0.1.0",
+      "exit_code": 0
+    }
+  ],
+  "no_package_execution": true,
+  "provider_calls": 0
+}

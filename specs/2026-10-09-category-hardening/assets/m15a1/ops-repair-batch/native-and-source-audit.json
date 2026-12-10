@@ -1,0 +1,182 @@
+{
+  "status": "pass",
+  "python_comparisons": [
+    {
+      "tool": "csv-query",
+      "input": {
+        "csv_text": "name,score\nAda,5\n"
+      },
+      "exit_code": 0,
+      "output": {
+        "ok": true,
+        "columns": ["name", "score"],
+        "rows": [
+          {
+            "name": "Ada",
+            "score": "5"
+          }
+        ],
+        "row_count": 1,
+        "summary": {
+          "filtered": false
+        }
+      },
+      "original_and_module_execution_identical": true
+    },
+    {
+      "tool": "csv-query",
+      "input": {},
+      "exit_code": 0,
+      "output": {
+        "ok": false,
+        "error": {
+          "code": "INPUT_INVALID",
+          "message": "Provide exactly one of path or csv_text"
+        }
+      },
+      "original_and_module_execution_identical": true
+    },
+    {
+      "tool": "csv-query",
+      "input": {
+        "path": "/nonexistent/agentpm-fixture.csv"
+      },
+      "exit_code": 1,
+      "output": {
+        "ok": false,
+        "error": {
+          "code": "UNEXPECTED",
+          "message": "[Errno 2] No such file or directory: '/nonexistent/agentpm-fixture.csv'"
+        }
+      },
+      "original_and_module_execution_identical": true
+    },
+    {
+      "tool": "json-transform",
+      "input": {
+        "input": {
+          "name": "Ada"
+        },
+        "operations": [
+          {
+            "op": "pick",
+            "keys": ["name"]
+          }
+        ]
+      },
+      "exit_code": 0,
+      "output": {
+        "ok": true,
+        "result": {
+          "name": "Ada"
+        },
+        "applied_operations": ["pick"],
+        "validation_errors": []
+      },
+      "original_and_module_execution_identical": true
+    },
+    {
+      "tool": "json-transform",
+      "input": {
+        "input": [],
+        "operations": [
+          {
+            "op": "pick"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "output": {
+        "ok": true,
+        "result": [],
+        "applied_operations": [],
+        "validation_errors": ["pick requires object input"]
+      },
+      "original_and_module_execution_identical": true
+    },
+    {
+      "tool": "json-transform",
+      "input": {
+        "input": {},
+        "operations": [
+          {
+            "op": "set"
+          }
+        ]
+      },
+      "exit_code": 1,
+      "output": {
+        "ok": false,
+        "error": {
+          "code": "UNEXPECTED",
+          "message": "'path'"
+        }
+      },
+      "original_and_module_execution_identical": true
+    }
+  ],
+  "wrappers": [
+    {
+      "arguments": [],
+      "delegated": ["run", "@zack/slack-post-message"],
+      "status": "pass"
+    },
+    {
+      "arguments": ["{\"action\":\"post_message\"}"],
+      "delegated": [
+        "run",
+        "@zack/slack-post-message",
+        "--input",
+        "{\"action\":\"post_message\"}"
+      ],
+      "status": "pass"
+    },
+    {
+      "arguments": ["--input-file", "payload.json"],
+      "delegated": [
+        "run",
+        "@zack/slack-post-message",
+        "--input-file",
+        "payload.json"
+      ],
+      "status": "pass"
+    },
+    {
+      "arguments": ["--bad", "payload.json"],
+      "rejected": true,
+      "status": "pass"
+    },
+    {
+      "arguments": ["a", "b", "c"],
+      "rejected": true,
+      "status": "pass"
+    }
+  ],
+  "source_invariants": [
+    {
+      "identity": "@zack/csv-query",
+      "core_and_init_byte_identical": true,
+      "main_function_ast_identical": true,
+      "module_entrypoint_no_path_bootstrap": true
+    },
+    {
+      "identity": "@zack/json-transform",
+      "core_and_init_byte_identical": true,
+      "main_function_ast_identical": true,
+      "module_entrypoint_no_path_bootstrap": true
+    },
+    {
+      "directory": "tools-node/slack-post-message",
+      "implementation_byte_identical": true
+    },
+    {
+      "directory": "tools-node/translate-text",
+      "implementation_byte_identical": true
+    }
+  ],
+  "skill_manual_script_and_examples_unchanged": true,
+  "readme_relative_links_and_shell_syntax": "pass",
+  "business_input_output_environment_contracts_preserved": true,
+  "external_requests": 0,
+  "publications": 0
+}

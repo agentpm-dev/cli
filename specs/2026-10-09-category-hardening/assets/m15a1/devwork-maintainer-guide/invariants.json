@@ -1,0 +1,145 @@
+{
+  "archive": {
+    "all_present_files_identical_to_source": true,
+    "bytes": 4203,
+    "contents": [
+      {
+        "bytes": 1907,
+        "identical_to_source": true,
+        "path": "agent.json",
+        "sha256": "sha256:cc31808a55352b5d612aa63f1cdc6f659d9dfa806ae39d316779fbc0e90c02dd"
+      },
+      {
+        "bytes": 2137,
+        "identical_to_source": true,
+        "path": "knowledge/chunks.jsonl",
+        "sha256": "sha256:e24285483542ef8c7ec2ef342135b6dda98628f3b559a8a219f44ab0aea720f2"
+      },
+      {
+        "bytes": 579,
+        "identical_to_source": true,
+        "path": "knowledge/sources.jsonl",
+        "sha256": "sha256:1a4d4a1131e625f381fb47c0bdd7e227d79f88e703961bf713ecbbe9d45e55f7"
+      },
+      {
+        "bytes": 96,
+        "identical_to_source": true,
+        "path": "knowledge/embeddings/default.f32",
+        "sha256": "sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6"
+      },
+      {
+        "bytes": 840,
+        "identical_to_source": true,
+        "path": "knowledge/indexes/default/metadata.json",
+        "sha256": "sha256:f0927ba8e82d83da7dbba67319150b29f2638a781bf0b421b072de16fa21e878"
+      },
+      {
+        "bytes": 1141,
+        "identical_to_source": true,
+        "path": "knowledge/provenance/sources-manifest.json",
+        "sha256": "sha256:3120c293cf4c93bf8178f7ccb9bf6e369d0f774bba46699eb56b52260fe00064"
+      },
+      {
+        "bytes": 3879,
+        "identical_to_source": true,
+        "path": "README.md",
+        "sha256": "sha256:b0194e412bdcacee8403ce2d6ab2e8f105c567f8b18eec4ed4b14a165098dcbd"
+      }
+    ],
+    "file_count": 7,
+    "installed_source_paths_unavailable": true,
+    "path": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/build/devwork-maintainer-guide-0.1.1.tar.gz",
+    "repository_only_source_documents": [
+      "knowledge/source-docs/comment-style.md",
+      "knowledge/source-docs/labeling-guide.md",
+      "knowledge/source-docs/triage-rules.md"
+    ],
+    "sha256": "sha256:2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0"
+  },
+  "associations": [
+    {
+      "chunk_id": "chunk_triage_sequence",
+      "source_id": "src_triage_rules",
+      "source_path": "knowledge/source-docs/triage-rules.md",
+      "text_is_verbatim_source_passage": true
+    },
+    {
+      "chunk_id": "chunk_priority_signals",
+      "source_id": "src_triage_rules",
+      "source_path": "knowledge/source-docs/triage-rules.md",
+      "text_is_verbatim_source_passage": true
+    },
+    {
+      "chunk_id": "chunk_actionability_labels",
+      "source_id": "src_labeling_guide",
+      "source_path": "knowledge/source-docs/labeling-guide.md",
+      "text_is_verbatim_source_passage": true
+    },
+    {
+      "chunk_id": "chunk_ambiguity_labels",
+      "source_id": "src_labeling_guide",
+      "source_path": "knowledge/source-docs/labeling-guide.md",
+      "text_is_verbatim_source_passage": true
+    },
+    {
+      "chunk_id": "chunk_explain_decision",
+      "source_id": "src_comment_style",
+      "source_path": "knowledge/source-docs/comment-style.md",
+      "text_is_verbatim_source_passage": true
+    },
+    {
+      "chunk_id": "chunk_set_expectations",
+      "source_id": "src_comment_style",
+      "source_path": "knowledge/source-docs/comment-style.md",
+      "text_is_verbatim_source_passage": true
+    }
+  ],
+  "audit_exit_code": 0,
+  "chunk_count": 6,
+  "dimensions": 4,
+  "hashes": {
+    "chunks": "sha256:e24285483542ef8c7ec2ef342135b6dda98628f3b559a8a219f44ab0aea720f2",
+    "corpus": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440",
+    "sources": "sha256:1a4d4a1131e625f381fb47c0bdd7e227d79f88e703961bf713ecbbe9d45e55f7",
+    "vectors": "sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6"
+  },
+  "index_count": 1,
+  "knowledge_build_probe": {
+    "index_metadata_changes_only": {
+      "agentpm_version": {
+        "original": "0.1.18",
+        "probe": "0.1.47"
+      },
+      "built_at": {
+        "original": "2026-07-12T17:39:41Z",
+        "probe": "2026-12-09T23:48:09Z"
+      }
+    },
+    "manifest_semantically_identical": true,
+    "source_metadata_refresh_required": false,
+    "unchanged_build_inputs": true
+  },
+  "knowledge_files_byte_identical": [
+    "knowledge/chunks.jsonl",
+    "knowledge/embeddings/default.f32",
+    "knowledge/indexes/default/metadata.json",
+    "knowledge/provenance/sources-manifest.json",
+    "knowledge/source-docs/comment-style.md",
+    "knowledge/source-docs/labeling-guide.md",
+    "knowledge/source-docs/triage-rules.md",
+    "knowledge/sources.jsonl"
+  ],
+  "manifest_changes_only": ["$schema", "standard", "version"],
+  "reembedding_performed": false,
+  "retrieval_service_configured": false,
+  "source_count": 3,
+  "source_files_changed": ["README.md", "agent.json"],
+  "status": "pass_with_documented_archive_limit",
+  "vector_bytes": 96,
+  "vector_count": 6,
+  "vector_norms": [
+    1.0000000236263928, 1.0000000138047327, 0.9999999892036538,
+    1.0000000218538434, 0.9999999834288381, 1.0000000285777575
+  ],
+  "vector_to_chunk_association": "Vector row i corresponds to chunk line i; six finite normalized little-endian float32 rows."
+}

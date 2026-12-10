@@ -1,0 +1,2 @@
+✓ agent.json
+  APDS packaged scope: conformant; Runner behavior not evaluated.

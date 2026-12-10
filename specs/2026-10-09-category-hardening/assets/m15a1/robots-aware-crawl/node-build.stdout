@@ -1,0 +1,4 @@
+
+> @agentpm-examples/robots-aware-crawl@0.1.2 build /Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/robots-aware-crawl
+> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js
+

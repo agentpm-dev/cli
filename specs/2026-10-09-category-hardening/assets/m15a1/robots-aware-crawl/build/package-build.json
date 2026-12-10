@@ -1,0 +1,223 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "robots-aware-crawl-0.1.3-node20.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+  "artifact_size": 5024,
+  "manifest_digest": "sha256:d3eec0aecf59aa1956b5acf3e3c68915ea27c6a867f75f222aae31b812a04c37",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Crawl a bounded set of pages while respecting robots.txt, depth limits, and URL filters.",
+      "entrypoint": {
+        "args": [
+          "dist/index.js"
+        ],
+        "command": "node",
+        "timeout_ms": 60000
+      },
+      "files": [
+        "dist/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "allowed_domains": {
+            "description": "Optional domain allowlist for visited URLs.",
+            "items": {
+              "description": "One allowed domain, such as example.com.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "exclude_patterns": {
+            "description": "Optional regex patterns that prevent a URL from being crawled.",
+            "items": {
+              "description": "One JavaScript regex pattern.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "include_patterns": {
+            "description": "Optional regex patterns that a URL must match to be crawled.",
+            "items": {
+              "description": "One JavaScript regex pattern.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "max_depth": {
+            "default": 1,
+            "description": "Maximum crawl depth relative to the start URLs.",
+            "maximum": 5,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "max_pages": {
+            "default": 10,
+            "description": "Maximum number of pages to fetch.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "respect_robots": {
+            "default": true,
+            "description": "Whether to fetch and honor robots.txt disallow rules.",
+            "type": "boolean"
+          },
+          "same_origin_only": {
+            "default": false,
+            "description": "Restrict crawled links to the same origin as the current seed URL.",
+            "type": "boolean"
+          },
+          "start_urls": {
+            "description": "Seed URLs used to start the crawl.",
+            "items": {
+              "description": "One absolute URL to begin crawling from.",
+              "format": "uri",
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "start_urls"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "robots-aware-crawl",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "errors": {
+                "description": "Fetch or parsing errors encountered during the crawl.",
+                "items": {
+                  "additionalProperties": true,
+                  "description": "One crawl error entry.",
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "metadata": {
+                "additionalProperties": true,
+                "description": "Summary metadata about the crawl.",
+                "type": "object"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when the crawl completed successfully."
+              },
+              "pages": {
+                "description": "Fetched pages in crawl order.",
+                "items": {
+                  "additionalProperties": true,
+                  "description": "One crawled page with extracted metadata and discovered links.",
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "skipped": {
+                "description": "URLs that were skipped, along with the reason.",
+                "items": {
+                  "additionalProperties": true,
+                  "description": "One skipped URL entry.",
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "visited_count": {
+                "description": "Number of pages actually fetched.",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "ok",
+              "pages",
+              "visited_count",
+              "skipped",
+              "errors",
+              "metadata"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "details": {
+                    "additionalProperties": true,
+                    "description": "Optional structured context about the failure.",
+                    "type": "object"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when validation or the crawl setup failed."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "node",
+        "version": "20"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.3"
+    },
+    "readme": {
+      "content": "# robots-aware-crawl\n\nCrawl a small set of pages with depth/page limits, optional robots.txt handling, and normalized page output.\n\n## Why install it\n\nResearch and ingestion agents often need more than a single fetch. This tool packages the basic crawl loop, link normalization, and robots-aware filtering into one reusable primitive.\n\n## Inputs\n\n- `start_urls`: seed URLs to begin crawling from\n- `allowed_domains`: optional list of domains the crawler may visit\n- `max_pages`: maximum number of pages to fetch\n- `max_depth`: maximum crawl depth from the start URLs\n- `same_origin_only`: restrict links to the same origin as the seed URL\n- `respect_robots`: whether to consult `robots.txt`\n- `include_patterns`: optional regex patterns a URL must match to be crawled\n- `exclude_patterns`: optional regex patterns that disqualify a URL\n\n## Outputs\n\n- `pages`: fetched pages with title, excerpt, depth, and discovered links\n- `visited_count`: number of pages actually fetched\n- `skipped`: skipped URLs with reasons\n- `errors`: fetch or parse failures encountered during the crawl\n- `metadata`: crawl summary information\n\n## Local development\n\nRequires Node.js **20 or newer**, pnpm and an APDS-aware AgentPM CLI. Install the repository workspace dependencies with `pnpm install` from the repository root, then run the commands below from this Tool directory.\n\nThe source code for this tool can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-node/robots-aware-crawl)\n\nTest:\n\n```bash\npnpm test\n```\n\nBuild:\n\n```bash\npnpm build\n```\n\n## Example invocation\n\n```bash\nprintf '%s' '{\"start_urls\":[\"https://example.com/docs\"],\"max_pages\":5,\"max_depth\":1,\"respect_robots\":true}' | node dist/index.js\n```\n\n## Validate and package\n\nFrom this directory after building `dist/`:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe archive includes this README and the declared runtime files. Packaging does\nnot publish or execute the Tool.\n\n## Install and run\n\nFrom a consumer workspace after publication:\n\n```bash\nagentpm install @zack/robots-aware-crawl@0.1.3\nagentpm run @zack/robots-aware-crawl@0.1.3 --input-file input.json\n```\n\nUse input matching the example above. The URL-based Tool makes HTTP requests when explicitly run; use sources you are authorized to access.\n",
+      "path": "README.md",
+      "sha256": "4c001e75fe4f6571f42dd0704f180abbfe262e280dc67e8b75b86e731a5a1122"
+    },
+    "sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+    "size": 5024,
+    "skill_manual": null
+  }
+}

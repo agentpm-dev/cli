@@ -2328,7 +2328,7 @@ alternatives while focusing on AgentPM as the product.
 **Inventory refresh (2026-12-08):** `agentpm-examples` has 74 tracked manifest files, 52 package roots
 across all eight kinds, and four existing `standard` declarations. This supersedes the original
 ~150/none-declared estimate. The owner-approved [M15A.1 plan](m15a1-package-inventory.md) includes
-17 package releases and ten checked-in consumer workspaces after tracing affected downstream consumers.
+27 package work items (25 identities selected for new releases and two verified existing releases; 27 new versions in total including two owner-approved Node follow-up patches) plus ten checked-in consumer workspaces after tracing affected downstream consumers. This includes five owner-approved Tool packaging repairs added after the research Skill publication exposed missing declared README files in its historical dependencies; those first repairs and the research Skill are now published and verified. Three-Agent preparation additionally exposed four selected Tool archive defects; the owner requested their repair tasks after Devwork, with the required Slack Skill pin step also tracked. All twenty non-Template package entries are now published/verified or deliberately reused, including the three Agents. Their actual new/old trusted installs, exact archived content and owner web/local Markdown acceptance are recorded. The owner explicitly schedules actual GitHub/Camo README acceptance after the upcoming examples repo push, before Templates. Seven Templates and the selected consumer workspaces remain future work. See the [package close-out](m15a1-agent-closeout.md). See [Agent batch evidence](m15a1-agent-batch-verification.md).
 Templates are the blocking case: a Template ships scaffolded manifests **inside** its
 `files_root`, and `agentpm new` validates generated manifests through a blocking check
 (`commands/new.rs::validate_generated_manifests_blocking`). So once strict lint lands, `agentpm new
@@ -2342,7 +2342,7 @@ Scope the republication deliberately rather than sweeping the corpus:
 |---|---|---|
 | Templates whose `files_root` ships manifests | **Required** new version with `standard` in scaffolded files | `agentpm new` → `lint` must pass; otherwise Journey C and S2-AC-19 fail |
 | The M15B starter Agent Package | **Required** new version | The Try journey should show a declared, verified standard, not legacy inference |
-| One package per kind | **Recommended** new version | Health/standard/detail surfaces need non-legacy states to render, or all eight kinds display "inferred" |
+| One package per kind | **Recommended** declared published example; reuse an unchanged already-conformant release, otherwise publish a new version | Health/standard/detail surfaces need non-legacy states to render, or all eight kinds display "inferred" |
 | Affected downstream consumers (owner request, 2026-12-08) | New versions for consuming packages/Templates; refresh checked-in app/code/lock references to the selected releases | Avoid publishing new versions while active examples continue consuming superseded versions; preserve unrelated pins and historical fixtures |
 | Everything else | **Leave published as-is** | Still installable; the most realistic corpus for legacy-inference fixtures and the M1A inventory |
 

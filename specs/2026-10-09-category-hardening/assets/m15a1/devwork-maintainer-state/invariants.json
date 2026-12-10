@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "memory_declaration_unchanged": true,
+  "source_schemas_byte_unchanged": true,
+  "source_contract_inputs_hash_unchanged": true,
+  "source_schemas_hash_unchanged": true,
+  "generated_contract_semantic_changes": "only $id package version 0.1.0 -> 0.1.1",
+  "source_changes": [
+    "README.md",
+    "agent.json",
+    "memory/build.json",
+    "memory/contracts/active_work_threads.work_thread.schema.json",
+    "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+    "memory/contracts/index.json",
+    "memory/contracts/maintainer_profile.maintainer_preference.schema.json"
+  ],
+  "build": {
+    "agentpm_version": "0.1.47",
+    "built_at": "2026-12-09T23:46:53Z",
+    "contract_count": 3,
+    "contracts_hash": "sha256:d88165e7f6d8c0e00fff10f5626a4dd2fb3acadb193307db0d3b1390b73ca519",
+    "contracts_index_hash": "sha256:61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02",
+    "source_manifest_hash": "sha256:276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+    "source_schemas": [
+      {
+        "path": "schemas/follow-up-note.schema.json",
+        "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+      },
+      {
+        "path": "schemas/maintainer-preference.schema.json",
+        "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+      },
+      {
+        "path": "schemas/work-thread.schema.json",
+        "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+      }
+    ],
+    "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+    "type": "agentpm-memory-contracts"
+  },
+  "archive_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+  "archive_members": {
+    "agent.json": {
+      "matches_source_bytes": true,
+      "sha256": "276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70"
+    },
+    "schemas/follow-up-note.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+    },
+    "schemas/maintainer-preference.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+    },
+    "schemas/work-thread.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+    },
+    "memory/build.json": {
+      "matches_source_bytes": true,
+      "sha256": "8b42ec2a17804a51ef8fdbe728bec9080181ab8448ac1637334f9a0f80eb954f"
+    },
+    "memory/contracts/index.json": {
+      "matches_source_bytes": true,
+      "sha256": "61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9"
+    },
+    "memory/contracts/active_work_threads.work_thread.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560"
+    },
+    "memory/contracts/follow_up_notes.follow_up_note.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba"
+    },
+    "memory/contracts/maintainer_profile.maintainer_preference.schema.json": {
+      "matches_source_bytes": true,
+      "sha256": "f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8"
+    },
+    "README.md": {
+      "matches_source_bytes": true,
+      "sha256": "c1f027f127d7beb1b0ad6eab1b063c86cbb4e542812dd52355c67e7598dd06fc"
+    }
+  },
+  "source_file_count": 10,
+  "archive_file_count": 10,
+  "dependencies": "none; no composed graph",
+  "live_records": "none"
+}
