@@ -8,7 +8,8 @@ There is no separate hub. Builder verification is complete. The owner confirms
 Claude review passed with no more findings. [Review record](assets/m16a/claude-review.json).
 Owner visual acceptance also passed. The owner will schedule the separate
 walkthrough and explicitly makes it nonblocking for this milestone and release;
-no session is claimed. Only hosted CI remains pending. Production rechecks belong
+no session is claimed. The owner confirms all hosted CI passed. **M16A is complete.**
+CI acceptance is owner-reported; no run/SHA was independently fetched. Production rechecks belong
 to Release Band 5. [Owner acceptance](assets/m16a/owner-acceptance.json).
 
 ## Delivered behavior
@@ -154,9 +155,10 @@ Deployment order is API/config and docs ingestion, then web. Release Band 5 must
 verify anonymous selected Template availability, all homepage/Guides links,
 selection independence, actual advertised workflow and existing featured placement.
 
-## Open acceptance
+## Acceptance and follow-up
 
-- Hosted CI for this changeset.
+- Claude review, owner visual acceptance and hosted CI have passed (owner-reported).
+  M16A is complete.
 - Owner-scheduled separate walkthrough is an unperformed, nonblocking follow-up,
   by explicit owner direction. It does not block M16A or release; M16B retains
   its broader script/evidence/handoff work.

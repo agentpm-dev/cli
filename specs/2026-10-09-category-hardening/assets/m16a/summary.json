@@ -1,8 +1,8 @@
 {
   "milestone": "M16A",
-  "status": "review_and_visual_accepted_pending_hosted_ci",
+  "status": "milestone_complete",
   "observed_at": "2026-12-11T22:29:52.323825+00:00",
-  "milestone_complete": false,
+  "milestone_complete": true,
   "decision": "D15: existing homepage paths and Guides sidebar; no new hub",
   "journey_inventory": "../../m16a-journey-map.md",
   "production_template": {
@@ -39,7 +39,7 @@
   "deployments": 0,
   "schema_or_sdk_changes": false,
   "new_analytics_events": 0,
-  "remaining_acceptance": ["Hosted CI for this changeset"],
+  "remaining_acceptance": [],
   "release_checks": "Production and native-device rechecks remain Release Band 5.",
   "risks": [
     "Template commands require a Bash-compatible shell or WSL; native Windows/Linux paid execution is unverified.",
@@ -67,5 +67,6 @@
       "blocking_release": false,
       "performed": false
     }
-  ]
+  ],
+  "hosted_ci": "passed"
 }
