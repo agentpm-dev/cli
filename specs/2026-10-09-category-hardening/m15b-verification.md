@@ -1,6 +1,6 @@
 # M15B builder handoff
 
-M15B implements an independently configurable first-run Agent selection and a real install/configure/run guide. The initial selection is the existing `@zack/devwork-copilot@0.1.11`. [D14](m15b-d14-starter-decision.md) records the candidate decision, natural task, observed behavior and limits. Builder verification is complete. The owner forwarded Claude’s no-findings review, including the clean newcomer walkthrough, and approved visual acceptance. Only hosted CI remains pending. [Review](assets/m15b/claude-review.json) and [owner acceptance](assets/m15b/owner-acceptance.json).
+M15B implements an independently configurable first-run Agent selection and a real install/configure/run guide. The initial selection is the existing `@zack/devwork-copilot@0.1.11`. [D14](m15b-d14-starter-decision.md) records the candidate decision, natural task, observed behavior and limits. Builder verification is complete. The owner forwarded Claude’s no-findings review, including the clean newcomer walkthrough, and approved visual acceptance. The owner confirms all hosted CI passed. **M15B is complete.** CI acceptance is owner-reported; no run/SHA was independently fetched. [Review](assets/m15b/claude-review.json) and [owner acceptance](assets/m15b/owner-acceptance.json).
 
 ## Delivered behavior
 
@@ -26,7 +26,7 @@ Production compilation is checked in an isolated snapshot to avoid sharing the d
 
 No Agent schema, SDK contract, lock format, published package bytes, model execution semantics, authentication behavior or discovery ranking changed. No new package publication or deployment was performed. Startup/deployment uses the established docs ingestion and tracked config patterns; deploy the API before the consuming web update. Operator selection/disable/local-override/rollback steps are in `agentpm-api/config/README.md`.
 
-Independent review/newcomer walkthrough and owner visual acceptance have passed. The remaining milestone gate is hosted CI for the final changeset. Existing report Agent identity labeling, model variability, limited optional Knowledge support and untested optional GitHub/other-platform live runs are the concrete limits recorded in D14. Broader onboarding work remains M16A.
+Independent review/newcomer walkthrough and owner visual acceptance have passed. The owner confirms hosted CI passed for the final changeset; all milestone gates are complete. Production rechecks remain Release Band 5. Existing report Agent identity labeling, model variability, limited optional Knowledge support and untested optional GitHub/other-platform live runs are the concrete limits recorded in D14. Broader onboarding work remains M16A.
 
 ## CLI version clarification
 

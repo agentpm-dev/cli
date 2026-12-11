@@ -25,4 +25,4 @@ Live execution was verified on macOS arm64, CLI 0.1.47, Node 20.20.2 and uv-mana
 
 Existing Harness Run reports label the Agent `synthetic-agent/0.0.0`. The command, preflight and genuine locked graph identify the actual selected release; the report's Tool/action/status evidence is real. This pre-existing report-label issue is recorded rather than silently rewriting CLI behavior outside M15B. See `harness_engine/lifecycle.rs` and [clean-run record](assets/m15b/final-first-user.json).
 
-No publication, broad candidate-corpus rewrite, new CMS, model proxy or ranking fallback is introduced. Full cross-product Try/Build/Template wiring stays M16A. Claude’s independent newcomer walkthrough and owner visual acceptance have passed. Hosted CI remains the final external gate.
+No publication, broad candidate-corpus rewrite, new CMS, model proxy or ranking fallback is introduced. Full cross-product Try/Build/Template wiring stays M16A. Claude’s independent newcomer walkthrough and owner visual acceptance have passed. The owner confirms all hosted CI passed. M15B is complete; production rechecks remain Release Band 5.
