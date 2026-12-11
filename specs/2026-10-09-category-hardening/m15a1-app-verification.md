@@ -1,6 +1,6 @@
 # M15A.1: ten consumer workspaces
 
-**Subsequent shared closeout:** The six scoped docs and extra-example scope decision are complete; the owner confirms featured config and Card privacy/cache verification. Only final milestone review/CI remain. See [Shared closeout](m15a1-shared-closeout.md). The app verification and runtime limits below remain unchanged.
+**Subsequent shared closeout:** The six scoped docs and extra-example scope decision are complete; the owner confirms featured config and Card privacy/cache verification. The owner subsequently confirms final milestone review and all hosted CI passed; M15A.1 is complete. See [Shared closeout](m15a1-shared-closeout.md). The app verification and runtime limits below remain unchanged.
 
 All ten owner-selected consumers now use the verified published releases. No app needs a Registry publication. Authored manifests and workspace requests were updated in place; every `agent.lock` and installed package record was produced by actual `agentpm` commands, never fabricated or edited directly.
 

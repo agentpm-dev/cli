@@ -96,10 +96,15 @@
   "native_test_history": "native-tests.json",
   "native_corrective_rechecks": "native-rechecks.json",
   "legacy_decisions": "legacy-compatibility-decisions.json",
-  "remaining_milestone_work": [
-    "Whole-milestone independent Claude review",
-    "Hosted CI for the final changeset"
-  ],
-  "milestone_complete": false,
-  "subsequent_shared_closeout": "../docs/summary.json"
+  "remaining_milestone_work": [],
+  "milestone_complete": true,
+  "subsequent_shared_closeout": "../docs/summary.json",
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
 }

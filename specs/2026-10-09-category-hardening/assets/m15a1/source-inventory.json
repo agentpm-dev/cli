@@ -10077,7 +10077,7 @@
     "original_inventory_rows_preserved": true
   },
   "package_phase_complete": true,
-  "milestone_complete": false,
+  "milestone_complete": true,
   "package_closeout_no_release_decisions": "package-closeout/no-release-decisions.json",
   "consumer_phase_complete": true,
   "completed_consumer_workspaces": 10,
@@ -10086,5 +10086,13 @@
   "additional_example_scope": "additional-example-scope-decision.json",
   "featured_config_owner_complete": true,
   "card_privacy_cache_owner_verified": true,
-  "builder_verification_complete": true
+  "builder_verification_complete": true,
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
 }

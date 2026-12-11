@@ -1663,7 +1663,7 @@
     "template": 7,
     "tool": 12
   },
-  "execution_status": "All28 package items, ten consumers and six scoped docs complete; additional examples explicitly excluded. Owner confirms featured config and Card privacy/cache verification. Final whole-milestone review/CI remain.",
+  "execution_status": "M15A.1 complete: all28 package items, ten consumers, six scoped docs and shared gates complete; owner confirms independent review and all hosted CI passed. Release Band5 retains production rechecks.",
   "publication_method": "owner-run direct CLI publish; prepare and validate each package, then stop for owner publication",
   "github_release_tags_optional": true,
   "normal_example_registry_selection": "Use released CLI production default, no redundant BASE_URL export or flag.",
@@ -1705,7 +1705,7 @@
     "historical_inventory_preserved": true
   },
   "package_phase_complete": true,
-  "milestone_complete": false,
+  "milestone_complete": true,
   "consumer_phase_complete": true,
   "completed_consumer_workspaces": 10,
   "consumer_execution_evidence": "apps/summary.json",
@@ -1713,5 +1713,13 @@
   "additional_example_scope": "additional-example-scope-decision.json",
   "featured_config_owner_complete": true,
   "card_privacy_cache_owner_verified": true,
-  "builder_verification_complete": true
+  "builder_verification_complete": true,
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
 }

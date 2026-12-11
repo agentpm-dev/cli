@@ -1,5 +1,5 @@
 {
-  "status": "builder_complete_pending_milestone_review_ci",
+  "status": "milestone_complete",
   "date": "2026-12-08",
   "examples_head": "0c41db984e9abeeec7170d45db82e4d4cec5e77a",
   "manifest_files": 74,
@@ -39,10 +39,7 @@
     "planning_only_checkboxes": "pass",
     "inventory_links_resolve": "pass"
   },
-  "remaining": [
-    "Whole-milestone independent Claude review",
-    "Hosted CI for the final changeset"
-  ],
+  "remaining": [],
   "readme_execution_clarification": {
     "date": "2026-12-09",
     "source": "owner request",
@@ -189,7 +186,7 @@
     "state": "published and independently verified; support0.1.9 ready"
   },
   "package_phase_complete": true,
-  "milestone_complete": false,
+  "milestone_complete": true,
   "owner_package_web_acceptance": true,
   "consumer_phase_complete": true,
   "completed_consumer_workspaces": 10,
@@ -198,5 +195,13 @@
   "additional_example_scope": "additional-example-scope-decision.json",
   "featured_config_owner_complete": true,
   "card_privacy_cache_owner_verified": true,
-  "builder_verification_complete": true
+  "builder_verification_complete": true,
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
 }

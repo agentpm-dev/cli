@@ -1807,9 +1807,9 @@ block the next milestone. M15A.1 retains its separate actual-README verification
 
 - [x] Inventory `agentpm-examples`: every manifest by kind, published version, and whether it is reachable through a Template `files_root`, the first-run journey, or a featured/detail surface. **Planning inventory complete:** 74 tracked manifests, 52 package roots, 49 matched public identities and four existing declarations; see the dated inventory.
 - [x] Identify every Template whose `files_root` ships `agent.json`/`*.agent.json` files and list the scaffolded manifests needing `standard`. **All eleven inspected:** only `support-assistant-workspace` embeds two such files (`answer-drafter` and `escalation-reviewer`).
-- [x] Trace downstream consumers of selected republishes to a fixed point and list affected checked-in workspaces/code/locks/docs, per owner request on 2026-12-08. Inventory complete. All selected package/Agent/Template publications are now verified; the ten selected checked-in consumers remain in their own open tasks.
+- [x] Trace downstream consumers of selected republishes to a fixed point and list affected checked-in workspaces/code/locks/docs, per owner request on 2026-12-08. Inventory complete. All selected package/Agent/Template publications are now verified; the ten selected checked-in consumers and six scoped docs are also complete.
 
-**Package-by-package execution plan — all 28 package items complete; consumer work remains**
+**Package-by-package execution plan — all 28 package items and ten consumers complete**
 
 **Execution cadence:** work one package at a time in dependency order, except for the owner-authorized parallel preparation of the five independent Components/Skill from `devwork-maintainer-guide` through `research-brief-playbook`. Complete its manifest/dependency changes, affected package/consumer/root README updates, applicable checks and publication/verification checklist before considering that package done. Revisit shared README sections with each affected package; there is no deferred end-of-milestone README cleanup. This is scoped synchronization, not the broad M17 documentation rewrite.
 
@@ -2251,7 +2251,7 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 - [x] Old/new CLI Template compatibility, independent Registry results and all recorded prior-artifact digests are verified for the complete package batch. Actual GitHub README Card appearance for the selected three Agents is owner-approved. [Closeout evidence](m15a1-package-closeout.md).
 - [x] Owner confirms the remaining Card privacy/cache verification is complete. This is separately recorded owner acceptance, not an inferred extension of earlier GitHub appearance signoff or fabricated builder measurements. [Owner acceptance](assets/m15a1/shared-owner-acceptance.json).
 
-**Shared milestone acceptance checks — package and consumer gates complete; shared release gates remain**
+**Shared milestone acceptance checks — complete**
 
 [Closeout audit](m15a1-package-closeout.md) records all 28 exact receipts, all eight declared-kind examples, 26 original and two intermediate digests, seven Template compatibility/public-generation checks, owner web acceptance and the 24 unselected roots/two reuse decisions. That audit predates app implementation; the ten subsequent consumer updates are now verified separately in [App verification](m15a1-app-verification.md).
 
@@ -2275,7 +2275,7 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 
 - [x] Owner-requested README language audit: remove13 internal planning-prose references and three internal report pointers from the ten editable app READMEs and publishing guide. All82 local READMEs are now clear of planning labels; all49 live latest public example READMEs have no matches. Historical published versions were not scanned and package content remains unchanged. [List and evidence](m15a1-shared-closeout.md#readme-planning-language-audit).
 
-**Final milestone gate:** Implementation and builder verification are complete. Whole-milestone Claude review and hosted CI for the final changeset remain pending. [Shared closeout](m15a1-shared-closeout.md).
+**Final milestone gate: passed. M15A.1 is complete.** The owner confirms independent review and all hosted CI passed. Acceptance is owner-reported; no CI run/SHA was independently fetched. Release Band5 retains its production rechecks. [Shared closeout](m15a1-shared-closeout.md).
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 

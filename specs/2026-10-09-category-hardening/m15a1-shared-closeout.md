@@ -1,6 +1,6 @@
 # M15A.1 shared closeout
 
-Implementation and builder verification are complete. All 28 package work items, ten selected consumers and six scoped documentation updates are closed. Final whole-milestone Claude review and hosted CI for the delivered changeset remain pending.
+**M15A.1 is complete.** All 28 package work items, ten selected consumers and six scoped documentation updates are closed. The owner confirms independent review and all hosted CI passed. This acceptance is owner-reported; no CI run/SHA was independently fetched. [Acceptance record](assets/m15a1/shared-owner-acceptance.json).
 
 ## Scoped docs
 
@@ -72,6 +72,6 @@ Original line numbers refer to the saved before audit. The replacement app copy 
 
 Also fetched all 49 latest public READMEs corresponding to Registry-matched example identities. All 49 contained README bodies, and none matched the planning-language check. This checks each current latest version, not every historical published version. No published package source or stored README was changed. [Original findings](assets/m15a1/docs/readme-language-audit-before.json), [cleanup](assets/m15a1/docs/readme-language-cleanup.json) and [public README audit](assets/m15a1/docs/published-readme-language-audit.json).
 
-## Remaining gate
+## Final acceptance
 
-Whole-milestone independent Claude review and hosted CI remain. Broader docs architecture/terminology work and the packaged docs Knowledge refresh remain M17; live first-run Agent selection/execution remains M15B. No additional publication is planned for this completed scope.
+The owner confirms whole-milestone independent review and all hosted CI passed. There are no remaining M15A.1 acceptance items. Release Band5 retains its post-deployment production rechecks. Broader docs architecture/terminology work and the packaged docs Knowledge refresh remain M17; live first-run Agent selection/execution remains M15B. No additional publication is planned for this completed scope.

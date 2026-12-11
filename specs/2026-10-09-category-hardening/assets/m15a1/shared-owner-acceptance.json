@@ -18,5 +18,13 @@
     "status": "verified_owner_reported",
     "independent_new_measurements": false,
     "details": "Owner reports the remaining verification complete; no cache timing, private artifact or crawler measurements supplied or invented."
+  },
+  "final_milestone_review_and_ci": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
   }
 }

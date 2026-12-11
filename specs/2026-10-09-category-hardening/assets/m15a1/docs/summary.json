@@ -1,5 +1,5 @@
 {
-  "status": "implementation_and_builder_verification_complete",
+  "status": "milestone_complete",
   "observed_at": "2026-12-11T03:58:35.083957+00:00",
   "docs_pages_updated": 6,
   "docs_metadata_link_content_tests_passed": 5,
@@ -11,12 +11,9 @@
   "registry_publications": 0,
   "additional_example_scope_decision": "../additional-example-scope-decision.json",
   "featured_and_card_owner_acceptance": "../shared-owner-acceptance.json",
-  "remaining": [
-    "Whole-milestone independent Claude review",
-    "Hosted CI for the final changeset"
-  ],
+  "remaining": [],
   "release_band5": "Production featured configuration/hero/explainer recheck after activation",
-  "milestone_complete": false,
+  "milestone_complete": true,
   "readme_language_audit": {
     "local_readmes_scanned": 82,
     "planning_prose_occurrences_removed": 13,
@@ -26,5 +23,13 @@
     "published_matches": 0,
     "historical_versions_scanned": false,
     "evidence": "published-readme-language-audit.json"
+  },
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
   }
 }
