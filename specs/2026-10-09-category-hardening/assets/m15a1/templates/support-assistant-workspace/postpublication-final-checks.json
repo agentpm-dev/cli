@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "commands": [
+    {
+      "label": "uv-sync",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project"
+    },
+    {
+      "label": "uv-tests",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project"
+    },
+    {
+      "label": "sdk-no-key",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project"
+    },
+    {
+      "label": "selected-python-frozen-provision",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project"
+    },
+    {
+      "label": "sentiment-real-run",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project"
+    },
+    {
+      "label": "old-frozen-after-support-publication",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-support-assistant-workspace-v5z7tu5y/old-workspace"
+    }
+  ],
+  "actual_public_template_sdk_no_key_path": "pass",
+  "actual_installed_sentiment": "pass",
+  "new_lock_unchanged_after_runtime": true,
+  "old_published_template_graph_frozen_after_new_template_publication": "pass",
+  "builder_publications": 0,
+  "live_model_or_saas_calls": 0
+}

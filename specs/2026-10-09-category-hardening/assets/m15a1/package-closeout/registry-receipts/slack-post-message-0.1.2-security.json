@@ -1,0 +1,105 @@
+{
+  "tool_version_id": 138,
+  "sha_256": "4ed3\u20269faf",
+  "author_signatures": [
+    {
+      "signer_id": "9cc324c1-ecbe-4155-85e9-f7aa464ad97d",
+      "label": "Zack M4 Pro",
+      "public_key_b64": "1osVSP3nzNJyLhy6SwxgCYEv0SjtuWL8rBWYnzUUDb8=",
+      "is_active": true,
+      "revoked_ts": null,
+      "signature_b64": "x/XP91qe9dEcIIoTXbXbiJoEwMqHekGKrkgOkvDN3d5Ia0rD9daTr6cqMVtQRBKuFqJGM+QETR7czpPpPSa1Aw==",
+      "statement_json": {
+        "kind": "tool",
+        "name": "slack-post-message",
+        "type": "agentpm.package.signature.v1",
+        "version": "0.1.2",
+        "createdAt": "2026-11-11T02:41:34.659215+00:00",
+        "artifactDigest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf"
+      },
+      "key_id": "zCdRgK49FKVEATb2"
+    }
+  ],
+  "registry_attested": true,
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "standard_origin": "legacy_inferred",
+  "apds_validation": null,
+  "apds_evidence": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Legacy APDS interpretation",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      },
+      "reason": "legacy_inferred",
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T03:15:43.753718Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "APDS validation not evaluated",
+      "value": {},
+      "reason": "legacy_inferred",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T03:15:43.753718Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "release_format": null,
+  "release_digest": null,
+  "artifacts": [],
+  "registry_attestation": {
+    "registry_key_id": "apm-prod-1",
+    "algo": "ed25519",
+    "signature_b64": "YG049GAEsvMcreH5JB2KukiWrfs7e43HgZDDeqr2BK/KCdA6ijGDbENJX2Wk/rT3aw7GhA6obm5jOXphLGuaCQ==",
+    "statement_json": {
+      "kind": "tool",
+      "name": "slack-post-message",
+      "type": "agentpm.registry.attestation.v2",
+      "version": "0.1.2",
+      "storedAt": "2026-11-11T02:41:36.033862+00:00",
+      "namespace": "zack",
+      "registryKeyId": "apm-prod-1",
+      "artifactDigest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf",
+      "publishedByAccountId": "user_34DFHbf8pFAKvvnCcmxPzplgEHw"
+    }
+  },
+  "scan_status": "complete",
+  "scan_malware_status": "clean",
+  "scan_notes": "GuardDutyMalwareScanStatus=NO_THREATS_FOUND",
+  "license_spdx": "MIT",
+  "license_text": null,
+  "license_sha256": null
+}

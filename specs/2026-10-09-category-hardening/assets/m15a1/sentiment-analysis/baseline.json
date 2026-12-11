@@ -1,0 +1,17 @@
+{
+  "kind": "tool",
+  "identity": "@zack/sentiment-analysis",
+  "version": "0.1.5",
+  "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-support-assistant-workspace-ke5rstio/generated-project/.agentpm/cache/3d705f437d6350aa2c62a5a4e5a19518e655f96583037dcbafb71c6314e166dd.tgz",
+  "archive_sha256": "547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76",
+  "lock_integrity": "547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76",
+  "standard_origin": "legacy_inferred",
+  "old_version": "0.1.5",
+  "target_version": "0.1.6",
+  "directory": "tools-python/sentiment-analysis",
+  "package_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+  "owner_authorized": true,
+  "observed_at": "2026-12-11T02:51:38.793010+00:00",
+  "target_unused": true,
+  "old_attested_digest": "sha256:547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76"
+}

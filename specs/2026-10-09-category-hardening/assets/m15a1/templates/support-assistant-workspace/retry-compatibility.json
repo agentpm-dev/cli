@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "observed_at": "2026-12-11T03:07:02.902620+00:00",
+  "released_cli": "/opt/homebrew/bin/agentpm",
+  "released_client_generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project",
+  "commands": [
+    {
+      "label": "released-generate",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo"
+    },
+    {
+      "label": "released-lint-agent",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "released-lint-answer-drafter.agent",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "released-lint-escalation-reviewer.agent",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "released-tests",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "released-trusted-install",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "released-frozen",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-released-client-3hn38_eo/generated-project"
+    },
+    {
+      "label": "old-published-frozen",
+      "exit_code": 0,
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-support-assistant-workspace-v5z7tu5y/old-workspace"
+    }
+  ],
+  "all_three_generated_manifests_strict_lint": "pass",
+  "scaffold_tests": 3,
+  "trusted_install_and_frozen": "pass",
+  "frozen_lock_byte_identical": true,
+  "same_selected_graph_as_builder": true,
+  "original_template_version": "0.1.8",
+  "original_digest_preserved": true,
+  "original_published_graph_frozen_after_tool_publication": "pass",
+  "target_unused": true,
+  "builder_publications": 0
+}

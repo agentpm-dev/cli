@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-11T02:29:29.574785+00:00",
+  "kind": "template",
+  "name": "harness-provider-lab",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-provider-lab-zh_iv7hl",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "default_user_scope": "provider-lab-user",
+    "project_name": "generated-project",
+    "workspace_label": "Harness Provider Lab"
+  },
+  "version": "0.1.2"
+}

@@ -1,5 +1,7 @@
 # M15A.1 package inventory and execution scope
 
+> **Package phase complete:** all 28 selected package work items are published/verified or deliberately reused. All seven actual public Templates pass both-CLI generation/lint/tests/trusted install/frozen checks; owner accepts their web appearance. Handoff publication commands below are historical; do not rerun them. Apps and shared milestone gates remain open. See [current closeout](m15a1-package-closeout.md).
+
 **Initial inventory, 2026-12-08; execution updated 2026-12-09.** The first two packages were verified/reused without new releases. Four Component candidates have passing local checks; the research Skill is blocked by dependency packaging defects. Five Tool candidates now have passing local preparation and await owner publication; the research Skill remains unchanged. Owner publication verification is tracked separately. Per-package status is tracked in [tasks.md](tasks.md#milestone-15a1-republish-example-packages-and-templates-under-apds).
 
 The owner approved updating downstream consumers as well as the initially selected examples. That expands the original nine-package proposal to **22 package work items and ten checked-in consumer workspaces**, including five owner-approved dependency packaging repairs. It does not authorize a sweep of unrelated packages or modification of existing published bytes.
@@ -205,3 +207,18 @@ These complete the 74-file inventory. They are local/generated/reference definit
 ## Three-Agent preparation follow-up
 
 [Current handoff](m15a1-agent-batch-verification.md) records Devwork ready and Ops/Research blocked on four selected historical Tool archives. The owner requested four unstarted Tool repair tasks immediately after Devwork; a Slack Skill pin release is additionally required before Ops. Active scope is now 27 package items (25 new-release identities and two reused releases; 27 planned versions including the two Node intermediates). Targets require fresh availability/artifact checks before implementation. Original inventory rows remain the source/version baseline. Additional MCP-bridge Template/workspace and Slack-workflow consumers were identified for an explicit scope decision before edits; the ten previously selected consumer workspaces are unchanged in this batch.
+
+## Owner-approved sentiment repair (2026-12-10)
+
+The support Template’s packaged local `escalation-reviewer` selects
+`sentiment-analysis0.1.5`, whose original archive omits its declared README and
+license. The owner approved its repair immediately before support. Active scope
+is now **28 package work items**: 26 new-release identities and two reused
+releases, with 28 planned new versions including the two Node intermediates.
+The dated source/version inventory above remains the original baseline.
+
+The owner-published `sentiment-analysis@0.1.6` now passes actual Registry,
+archive/README, real trusted install/runtime/frozen and historical-preservation
+checks. Support selects it and its `0.1.9` retry is ready for owner publication.
+Three existing consumer workspace updates remain separately tracked. See
+[support retry handoff](m15a1-support-retry-verification.md).

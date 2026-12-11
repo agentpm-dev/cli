@@ -1,0 +1,9 @@
+Created project: generated-project
+Next: run `agentpm lint` from generated-project, then review generated-project/README.md before running the generated entrypoints.
+Create local env file: cp .env.local.example .env.local
+Install Node dependencies: pnpm install
+Configure local Agent bindings: pnpm setup:bindings
+Check Harness readiness: agentpm harness --json
+Open the Harness TUI: agentpm harness
+Run one provider-lab prompt: pnpm run harness:headless -- "Use the provider lab to verify every configured provider bridge."
+Run scaffold tests: pnpm test

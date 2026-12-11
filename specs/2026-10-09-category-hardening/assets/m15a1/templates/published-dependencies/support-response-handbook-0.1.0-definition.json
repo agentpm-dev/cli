@@ -1,0 +1,84 @@
+{
+  "tool_id": "2bae5ffb-cf25-4bdd-bc6f-e251f1b56751",
+  "tool_version_id": 84,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "support-response-handbook",
+  "tool_slug": "@zack/support-response-handbook",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "knowledge",
+    "name": "support-response-handbook",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "knowledge": {
+      "mode": "context",
+      "context": {
+        "total_bytes": 4717,
+        "content_hash": "sha256:6d1bdc762b4469df4f2a320d223afad243245c6c8c8731ef63a64fdc27e23d58",
+        "document_count": 3
+      },
+      "documents": [
+        {
+          "path": "knowledge/docs/response-principles.md",
+          "role": "context",
+          "bytes": 1661,
+          "sha256": "sha256:8fe07112ebec2bee9824f6174e41d7324891796c6b49749c7c06bbf961baffd3",
+          "description": "Core support-response principles for tone, structure, and next-step clarity.",
+          "content_type": "text/markdown"
+        },
+        {
+          "path": "knowledge/docs/escalation-guidelines.md",
+          "role": "reference",
+          "bytes": 1868,
+          "sha256": "sha256:10184d5e21948b13fc2b0cc46bc1a9d38bd85c8c13e832e799ce563165d05b9d",
+          "description": "Escalation thresholds and handoff guidance for billing, outage, and account-risk cases.",
+          "content_type": "text/markdown"
+        },
+        {
+          "path": "knowledge/docs/message-templates.md",
+          "role": "reference",
+          "bytes": 1188,
+          "sha256": "sha256:5a1cfa37356dd484ed18b8100a8f5bd30550f84a7a4ed256b4f9a3c95fc60fd1",
+          "description": "Reusable message patterns for acknowledgements, follow-ups, and escalation notices.",
+          "content_type": "text/markdown"
+        }
+      ],
+      "provenance": {
+        "builder": {
+          "name": "agentpm-examples-manual-curation",
+          "version": "2026-07-12"
+        },
+        "generated_at": "2026-07-12T00:00:00Z",
+        "sources_manifest_path": "knowledge/provenance/sources-manifest.json"
+      }
+    },
+    "description": "Multi-file support response handbook for direct context loading across drafting, escalation, and customer messaging workflows."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Multi-file support response handbook for direct context loading across drafting, escalation, and customer messaging workflows.",
+  "latest_published_ts": "2026-07-12T17:23:32.996773Z",
+  "latest_version": "0.1.0",
+  "installs_last_7d": 0,
+  "installs_all_time": 13,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

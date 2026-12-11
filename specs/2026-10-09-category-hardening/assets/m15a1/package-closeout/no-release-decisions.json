@@ -1,0 +1,261 @@
+{
+  "status": "recorded",
+  "unchanged_unselected_roots": [
+    {
+      "directory": "knowledge-packages/agentpm-docs",
+      "kind": "knowledge",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": "@zack/agentpm-docs",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "knowledge-packages/m13-reference-corpus",
+      "kind": "knowledge",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": null,
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "knowledge-packages/support-response-handbook",
+      "kind": "knowledge",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/support-response-handbook",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "loop-packages/incident-response-loop",
+      "kind": "loop",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/incident-response-loop",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "loop-packages/react-loop",
+      "kind": "loop",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/react-loop",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "loop-packages/support-escalation-loop",
+      "kind": "loop",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/support-escalation-loop",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "memory-packages/conversation-continuity",
+      "kind": "memory",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": "@zack/conversation-continuity",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "memory-packages/m16-reference-memory",
+      "kind": "memory",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": null,
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "memory-packages/support-customer-state",
+      "kind": "memory",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/support-customer-state",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "profile-packages/incident-operator-style",
+      "kind": "profile",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/incident-operator-style",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "profile-packages/support-response-style",
+      "kind": "profile",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/support-response-style",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "publishing/native-release-check",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/native-release-check",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "skill-packages/incident-handoff-checklist",
+      "kind": "skill",
+      "source_version_at_inventory": "0.1.0",
+      "public_identity": "@zack/incident-handoff-checklist",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "template-packages/harness-embedding-provider",
+      "kind": "template",
+      "source_version_at_inventory": "0.1.2",
+      "public_identity": "@zack/harness-embedding-provider",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "template-packages/harness-mcp-bridge",
+      "kind": "template",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": "@zack/harness-mcp-bridge",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": "MCP-bridge/Slack related consumer scope remains explicitly pending; no extra Template or app work has been authorized."
+    },
+    {
+      "directory": "template-packages/harness-sdk-host-node",
+      "kind": "template",
+      "source_version_at_inventory": "0.1.2",
+      "public_identity": "@zack/harness-sdk-host-node",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "template-packages/harness-sdk-host-python",
+      "kind": "template",
+      "source_version_at_inventory": "0.1.2",
+      "public_identity": "@zack/harness-sdk-host-python",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-node/github-issues",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.2",
+      "public_identity": "@zack/github-issues",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-node/html-to-markdown",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": "@zack/html-to-markdown",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-node/http-fetch",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": "@zack/http-fetch",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-node/resize-image",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.7",
+      "public_identity": "@zack/resize-image",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-node/wikipedia-scrape",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.5",
+      "public_identity": "@zack/wikipedia-scrape",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-python/pdf-to-text",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.2",
+      "public_identity": "@zack/pdf-to-text",
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    },
+    {
+      "directory": "tools-python/validate-order",
+      "kind": "tool",
+      "source_version_at_inventory": "0.1.1",
+      "public_identity": null,
+      "source_manifest_digest_preserved": true,
+      "tracked_source_changes": false,
+      "decision": "No release in the approved28-package set; preserve existing public releases, unselected pins and legacy/fixture examples.",
+      "followup": null
+    }
+  ],
+  "reused_selected_releases": [
+    {
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "reason": "Already declared/conformant; verified unchanged source archive matches the existing public release. No material scoped change, so no new version or tag."
+    },
+    {
+      "identity": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "reason": "Already declared/conformant; verified unchanged source archive matches the existing public release. No material scoped change, so no new version or tag."
+    }
+  ],
+  "unselected_root_count": 24,
+  "reused_release_count": 2,
+  "initial_inventory_rows_preserved": true,
+  "outside_scope_followups_remain_open": true
+}

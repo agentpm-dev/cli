@@ -1,0 +1,171 @@
+{
+  "status": "pass",
+  "commands": [
+    {
+      "label": "python-sdk-consumer-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "python-sdk-consumer-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "python-sdk-consumer-smoke",
+      "argv": [
+        "uv",
+        "run",
+        "--python",
+        "3.11",
+        "python",
+        "-B",
+        "-m",
+        "app.sdk_smoke",
+        "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-docs-jg_9l2zo/python-sdk-consumer"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "node-sdk-consumer-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/research-brief-playbook@0.1.1",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "node-sdk-consumer-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/research-brief-playbook@0.1.1",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "node-sdk-consumer-smoke",
+      "argv": [
+        "pnpm",
+        "sdk:smoke",
+        "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-docs-jg_9l2zo/node-sdk-consumer"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "quickstart-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--kind",
+        "agent",
+        "--name",
+        "research-assistant",
+        "--description",
+        "Assistant composed of multiple tools"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "quickstart-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/summarize-text@0.1.11",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "quickstart-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/summarize-text@0.1.11",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "quickstart-strict-lint",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "quickstart-sdk-no-key",
+      "argv": [
+        "uv",
+        "run",
+        "--python",
+        "3.11",
+        "python",
+        "-B",
+        "-c",
+        "import os;os.chdir('/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-docs-jg_9l2zo/quickstart');from agentpm import load;result=load(\"@zack/summarize-text@0.1.11\",env={\"OPENAI_API_KEY\":\"\"})({\"text\":\"AgentPM makes tools portable across stacks.\"});assert result[\"error\"][\"code\"]==\"INPUT_MISSING_API_KEY\";print(result)"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "consumers": [
+    {
+      "name": "python-sdk-consumer",
+      "selected": "@zack/devwork-copilot@0.1.11",
+      "lock_sha256": "db264ae9c6e9b0b4d396c7ec8850e60b29ce226a02d78014e13ff97618817ffd",
+      "package_count": 8,
+      "frozen_byte_identical": true,
+      "provider_calls": 0
+    },
+    {
+      "name": "node-sdk-consumer",
+      "selected": "@zack/research-brief-playbook@0.1.1",
+      "lock_sha256": "df7b0ee14a3737813e76a3857b867a90ceca6b19f87d61057e47bf003e272d32",
+      "package_count": 7,
+      "frozen_byte_identical": true,
+      "provider_calls": 0
+    },
+    {
+      "name": "quickstart",
+      "selected": "@zack/summarize-text@0.1.11",
+      "lock_sha256": "9b43f7d96a2c80c461f9b3d191997e4d15f3cb899f619795eee464e7377a81e6",
+      "package_count": 1,
+      "frozen_byte_identical": true,
+      "provider_calls": 0
+    }
+  ],
+  "provider_calls": 0,
+  "registry_publications": 0
+}

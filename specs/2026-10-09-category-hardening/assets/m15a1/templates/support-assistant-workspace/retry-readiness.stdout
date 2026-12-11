@@ -1,0 +1,38 @@
+{
+  "status": "selection_required",
+  "diagnostics": [
+    {
+      "severity": "fatal",
+      "code": "agent_selection_required",
+      "message": "multiple runnable Agents are available; pass `agentpm harness <agent>` to select one.",
+      "path": "agent.lock"
+    }
+  ],
+  "mcp_exports": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "restart": {
+      "max_attempts": 1,
+      "backoff_ms": 250
+    },
+    "surfaces": []
+  },
+  "mcp_imports": {
+    "enabled": false,
+    "servers": []
+  },
+  "supported_standards": [
+    {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  ],
+  "apds": {
+    "status": "not_evaluated",
+    "checked_levels": [],
+    "artifacts": [],
+    "runner_evaluated": false
+  },
+  "harness_support": "not_evaluated",
+  "local_readiness": "not_evaluated"
+}

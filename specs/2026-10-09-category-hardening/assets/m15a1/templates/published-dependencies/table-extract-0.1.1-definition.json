@@ -1,0 +1,185 @@
+{
+  "tool_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+  "tool_version_id": 152,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "table-extract",
+  "tool_slug": "@zack/table-extract",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "table-extract",
+    "files": [
+      "table_extract/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Optional local file path containing HTML or CSV content."
+        },
+        "csv_text": {
+          "type": "string",
+          "description": "Optional raw CSV content to treat as a single table."
+        },
+        "html_text": {
+          "type": "string",
+          "description": "Optional raw HTML content to extract tables from."
+        },
+        "header_row": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether the first row should be treated as the header."
+        },
+        "source_type": {
+          "enum": [
+            "auto",
+            "html",
+            "csv"
+          ],
+          "type": "string",
+          "default": "auto",
+          "description": "Source type to extract tables from."
+        },
+        "table_index": {
+          "type": "integer",
+          "default": 0,
+          "minimum": 0,
+          "description": "Zero-based HTML table index to return when multiple tables are present."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "tables",
+            "detected_count",
+            "warnings",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when table extraction succeeded."
+            },
+            "tables": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "description": "One extracted table with columns and rows.",
+                "additionalProperties": true
+              },
+              "description": "Extracted tables in normalized form."
+            },
+            "metadata": {
+              "type": "object",
+              "description": "Summary metadata about the extraction.",
+              "additionalProperties": true
+            },
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "One warning message."
+              },
+              "description": "Warnings encountered during extraction."
+            },
+            "detected_count": {
+              "type": "integer",
+              "description": "Number of tables detected in the source."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when validation or extraction failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "-u",
+        "-m",
+        "table_extract"
+      ],
+      "command": "python",
+      "timeout_ms": 30000
+    },
+    "description": "Extract structured tables from HTML or CSV sources into normalized rows and columns."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Extract structured tables from HTML or CSV sources into normalized rows and columns.",
+  "latest_published_ts": "2026-12-10T01:53:30.520576Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 29,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

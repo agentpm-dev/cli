@@ -1,0 +1,12 @@
+
+> agentpm-examples-agent-app-node@0.1.0 build /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node
+> tsup src/main.ts --out-dir dist --format esm --clean
+
+CLI Building entry: src/main.ts
+CLI Using tsconfig: tsconfig.json
+CLI tsup v8.5.1
+CLI Target: es2022
+CLI Cleaning output folder
+ESM Build start
+ESM dist/main.js 476.83 KB
+ESM ⚡️ Build success in 100ms

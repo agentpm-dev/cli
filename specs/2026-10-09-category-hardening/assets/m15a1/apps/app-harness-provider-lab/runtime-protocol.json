@@ -1,0 +1,79 @@
+[
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "service": "knowledge",
+    "kind": "initialized",
+    "id": "init",
+    "result": {
+      "registry_id": "reference-knowledge",
+      "ready": true,
+      "capabilities": {
+        "modes": [
+          "vector_query"
+        ],
+        "features": [
+          "citations"
+        ],
+        "packages": [
+          {
+            "package": "@zack/devwork-maintainer-guide",
+            "version": "0.1.1",
+            "corpus": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440",
+            "ready": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "service": "knowledge",
+    "kind": "response",
+    "id": "new",
+    "result": {
+      "ok": true,
+      "package": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "mode": "vector_query",
+      "query": "maintainer guidance",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.91,
+          "chunk_id": "provider-lab-reference-1",
+          "source_id": "provider-lab-maintainer-guide",
+          "source_title": "Devwork Maintainer Guide Provider Pattern",
+          "source_uri": "agentpm://examples/devwork-maintainer-guide",
+          "text": "External KnowledgeRuntime providers answer Harness retrieve requests using the package, version, corpus, mode, query, and citation contract.",
+          "chunk_metadata": {
+            "package": "@zack/devwork-maintainer-guide",
+            "version": "0.1.1",
+            "corpus": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440"
+          }
+        }
+      ],
+      "citations": [
+        {
+          "chunk_id": "provider-lab-reference-1",
+          "source_id": "provider-lab-maintainer-guide",
+          "title": "Devwork Maintainer Guide Provider Pattern",
+          "uri": "agentpm://examples/devwork-maintainer-guide"
+        }
+      ]
+    }
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "service": "knowledge",
+    "kind": "error",
+    "id": "old",
+    "error": {
+      "code": "knowledge_provider_error",
+      "message": "request version 0.1.0 does not match 0.1.1",
+      "retryable": false
+    }
+  }
+]

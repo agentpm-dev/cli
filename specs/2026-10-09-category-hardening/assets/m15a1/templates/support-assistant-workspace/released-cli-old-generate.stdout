@@ -1,0 +1,10 @@
+Created project: old-workspace
+Next: run `agentpm lint` from old-workspace, then review old-workspace/README.md before running the generated entrypoints.
+Local manifests missing `standard`:
+  Review these local files and add `"standard":{"id":"agentpm","version":"1.0.0"}`, then lint each from the generated project:
+  agents/answer-drafter.agent.json: agentpm lint agents/answer-drafter.agent.json
+  agents/escalation-reviewer.agent.json: agentpm lint agents/escalation-reviewer.agent.json
+Create local env file: cp .env.example .env.local
+Install Python app dependencies: uv sync
+Run the workspace example: uv run python app/main.py
+Review workspace topology: cat agentpm.workspace.json

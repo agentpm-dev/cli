@@ -4,7 +4,7 @@
   "owner_readme_visual_acceptance": true,
   "owner_readme_visual_surface": "local Markdown preview",
   "owner_web_acceptance": true,
-  "github_camo_acceptance": "explicitly deferred by owner until examples repo push, before Templates",
+  "github_camo_acceptance": "Completed after source push: owner confirms all three Cards look good on GitHub.",
   "github_write_operations": 0,
   "packages": [
     {
@@ -88,5 +88,21 @@
       "github_camo_checked": false,
       "proxy_cache_note": "Direct image headers observed; GitHub Camo cache not measured yet."
     }
-  ]
+  ],
+  "owner_github_readme_acceptance": {
+    "status": "accepted",
+    "source": "owner-reported",
+    "owner_statement": "Verified, and all 3 cards look good on Github",
+    "recorded_at": "2026-12-10T03:14:30.640059+00:00",
+    "surface": "actual GitHub README rendering",
+    "agent_identities": [
+      "@zack/devwork-copilot",
+      "@zack/ops-console",
+      "@zack/research-console"
+    ],
+    "builder_browser_verification": false,
+    "exact_camo_cache_timings_supplied": false,
+    "additional_private_or_viewport_checks_reported": false
+  },
+  "builder_github_camo_verification": false
 }

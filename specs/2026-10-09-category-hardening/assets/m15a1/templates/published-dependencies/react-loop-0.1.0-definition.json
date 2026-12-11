@@ -1,0 +1,170 @@
+{
+  "tool_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+  "tool_version_id": 109,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "react-loop",
+  "tool_slug": "@zack/react-loop",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "loop",
+    "loop": {
+      "limits": {
+        "max_steps": 10
+      },
+      "phases": [
+        {
+          "id": "reason",
+          "access": {
+            "tools": false,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "act",
+              "description": "The next step is clear enough to move into execution."
+            },
+            {
+              "id": "reason-more",
+              "description": "The loop should continue reasoning because the next action plan is not yet strong enough."
+            },
+            {
+              "id": "handoff",
+              "description": "The work should hand off because the current runtime lacks authority, context, or the right surface to continue."
+            }
+          ],
+          "objective": "Assess the current context, form the next action plan, and decide whether to proceed into execution, continue reasoning, or hand off."
+        },
+        {
+          "id": "act",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "objective": "Execute the current plan, gather the new observations, and update working state so the next reflection pass has concrete results to inspect."
+        },
+        {
+          "id": "reflect",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "complete",
+              "description": "The loop has enough result quality and evidence to finish cleanly."
+            },
+            {
+              "id": "reason-more",
+              "description": "The loop should return to reasoning because another plan/action pass is needed."
+            },
+            {
+              "id": "handoff",
+              "description": "The work should hand off because reflection surfaced a boundary another owner should resolve."
+            }
+          ],
+          "objective": "Evaluate the latest action result, decide whether the work is complete, needs another reasoning pass, or should hand off."
+        }
+      ],
+      "archetype": "react",
+      "checkpoints": [
+        {
+          "id": "approve-next-action",
+          "type": "approval",
+          "on_reject": "reason",
+          "before_phase": "act"
+        }
+      ],
+      "entry_phase": "reason",
+      "transitions": [
+        {
+          "on": "act",
+          "to": "act",
+          "from": "reason"
+        },
+        {
+          "on": "reason-more",
+          "to": "reason",
+          "from": "reason"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "reason"
+        },
+        {
+          "on": "complete",
+          "to": "reflect",
+          "from": "act"
+        },
+        {
+          "on": "complete",
+          "to": "$end",
+          "from": "reflect"
+        },
+        {
+          "on": "reason-more",
+          "to": "reason",
+          "from": "reflect"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "reflect"
+        }
+      ],
+      "error_policy": {
+        "tool_failure": {
+          "action": "retry",
+          "max_retries": 2,
+          "on_exhausted": "fail_phase"
+        },
+        "phase_failure": {
+          "action": "handoff"
+        }
+      }
+    },
+    "name": "react-loop",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "description": "Portable ReAct loop for reasoning over context, taking actions, reflecting on results, and iterating until completion or handoff."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Portable ReAct loop for reasoning over context, taking actions, reflecting on results, and iterating until completion or handoff.",
+  "latest_published_ts": "2026-08-16T17:37:34.741516Z",
+  "latest_version": "0.1.0",
+  "installs_last_7d": 0,
+  "installs_all_time": 43,
+  "star_count": 1,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

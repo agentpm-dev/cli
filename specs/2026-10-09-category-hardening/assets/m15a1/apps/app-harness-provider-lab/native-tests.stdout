@@ -1,0 +1,24 @@
+
+> app-harness-provider-lab@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab
+> node --test tests/*.mjs
+
+TAP version 13
+# Subtest: harness config wires all process provider bridges without literal secrets
+ok 1 - harness config wires all process provider bridges without literal secrets
+  ---
+  duration_ms: 0.76325
+  ...
+# Subtest: template runtime services exist
+ok 2 - template runtime services exist
+  ---
+  duration_ms: 0.082958
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35.768333

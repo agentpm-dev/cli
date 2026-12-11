@@ -1,0 +1,70 @@
+{
+  "generated": "2026-12-11T02:29:29.565567Z",
+  "lockfile_version": 4,
+  "packages": {
+    "knowledge:@zack/agentpm-docs@0.1.1": {
+      "integrity": "aefe7fb3cb019e4e42dd791ecddfad84e8bd9b356cf6a95140c5d858a51616ef",
+      "kind": "knowledge",
+      "name": "@zack/agentpm-docs",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "legacy_inferred",
+      "version": "0.1.1"
+    },
+    "knowledge:@zack/devwork-maintainer-guide@0.1.1": {
+      "integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "kind": "knowledge",
+      "name": "@zack/devwork-maintainer-guide",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "declared",
+      "version": "0.1.1"
+    },
+    "loop:@zack/react-loop@0.1.0": {
+      "integrity": "6f5b639b35a617c3a9cea3195da89c616df94766c897b28b1ecf62679b44d828",
+      "kind": "loop",
+      "name": "@zack/react-loop",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "legacy_inferred",
+      "version": "0.1.0"
+    },
+    "memory:@zack/support-customer-state@0.1.0": {
+      "integrity": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+      "kind": "memory",
+      "name": "@zack/support-customer-state",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "legacy_inferred",
+      "version": "0.1.0"
+    }
+  },
+  "roots": {
+    "local:agent": {
+      "knowledge": [
+        "knowledge:@zack/agentpm-docs@0.1.1",
+        "knowledge:@zack/devwork-maintainer-guide@0.1.1"
+      ],
+      "loop": "loop:@zack/react-loop@0.1.0",
+      "memory": [
+        "memory:@zack/support-customer-state@0.1.0"
+      ],
+      "name": "generated-project",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "declared",
+      "tools": [],
+      "version": "0.1.0"
+    }
+  }
+}

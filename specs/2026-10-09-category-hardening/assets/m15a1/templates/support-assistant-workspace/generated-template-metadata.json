@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-11T02:31:07.303740+00:00",
+  "kind": "template",
+  "name": "support-assistant-workspace",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-support-assistant-workspace-nyc5ni3t",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "project_name": "generated-project",
+    "sample_thread_path": "sample-inputs/support-thread.md",
+    "workspace_label": "Local Support Workspace"
+  },
+  "version": "0.1.9"
+}

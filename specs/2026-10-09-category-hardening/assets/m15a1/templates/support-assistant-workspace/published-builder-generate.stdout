@@ -1,0 +1,6 @@
+Created project: generated-project
+Next: run `agentpm lint` from generated-project, then review generated-project/README.md before running the generated entrypoints.
+Create local env file: cp .env.example .env.local
+Install Python app dependencies: uv sync
+Run the workspace example: uv run python app/main.py
+Review workspace topology: cat agentpm.workspace.json

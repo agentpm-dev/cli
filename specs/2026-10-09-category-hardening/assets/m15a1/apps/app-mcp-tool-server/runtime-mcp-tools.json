@@ -1,0 +1,84 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "tools": [
+      {
+        "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "extract_metadata": {
+              "default": true,
+              "description": "Whether to include file and conversion metadata in the output.",
+              "type": "boolean"
+            },
+            "path": {
+              "description": "Path to the local document to convert.",
+              "type": "string"
+            },
+            "to_format": {
+              "default": "markdown",
+              "description": "Desired output format for the converted document.",
+              "enum": [
+                "markdown",
+                "text"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "type": "object"
+        },
+        "name": "zack__document_convert"
+      },
+      {
+        "description": "Summarize long text to a concise abstract.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "max_words": {
+              "default": 200,
+              "maximum": 1000,
+              "minimum": 50,
+              "type": "integer"
+            },
+            "text": {
+              "description": "The text to be summarized",
+              "type": "string"
+            }
+          },
+          "required": [
+            "text"
+          ],
+          "type": "object"
+        },
+        "name": "zack__summarize_text"
+      },
+      {
+        "description": "Translate text into a target language using LLM.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "target_language": {
+              "description": "The language to translate the text into",
+              "type": "string"
+            },
+            "text": {
+              "description": "The text to be translated",
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "target_language"
+          ],
+          "type": "object"
+        },
+        "name": "zack__translate_text"
+      }
+    ]
+  }
+}

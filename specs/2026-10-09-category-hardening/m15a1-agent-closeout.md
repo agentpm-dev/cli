@@ -2,7 +2,7 @@
 
 **2026-12-09, America/Denver.** All **20 non-Template package entries** through `@zack/research-console` are complete. This includes eighteen newly published identities, two verified existing releases reused unchanged, and twenty observed new-version publications including the two Node follow-up patches. Zack confirms that all of these packages are published and look correct on the website.
 
-Zack also accepts the Agent Cards in **local Markdown preview**. He explicitly plans to push the examples repository next, then inspect actual GitHub rendering before starting Templates. Accordingly, package publication/install subtasks are closed, and the real **GitHub/Camo check remains one shared post-push checkpoint**, with one row for each Agent README. No GitHub push or other external write was performed by the builder.
+Zack accepts the Cards in both local Markdown preview and actual GitHub README rendering. His subsequent confirmation, “Verified, and all 3 cards look good on Github,” closes the shared post-push visual checkpoint for all three Agent READMEs. Acceptance is owner-reported. No GitHub push or other external write was performed by the builder.
 
 ## Three published Agents
 
@@ -26,24 +26,25 @@ At observation, Devwork's recorded malware scan was complete/clean; Ops was queu
 
 All three published READMEs contain the exact **latest-stable** snippets originally read from their public detail-page controls. Direct anonymous Card projections select the newly published versions; PNG URLs return valid images, and their detail destinations return HTTP 200. Direct image response cache headers and sizes are recorded. No claim is made about GitHub's cache before that proxy is actually exercised.
 
-After Zack pushes the examples changes, verify these actual rendered files:
+Owner accepted these actual rendered files:
 
 - [Devwork README](https://github.com/agentpm-dev/agentpm-examples/blob/main/agent-packages/devwork-python/README.md).
 - [Ops README](https://github.com/agentpm-dev/agentpm-examples/blob/main/agent-packages/ops-python/README.md).
 - [Research README](https://github.com/agentpm-dev/agentpm-examples/blob/main/agent-packages/research-node/README.md).
 
-Confirm the rendered image resolves through GitHub/Camo, reaches the correct detail destination and fits narrow/common README widths. Record the proxy's actual cache behavior; do not assume an immediate image refresh. Retain the existing shared Card privacy check for inaccessible/private subjects. Report any rendering failure as a Card defect. These checks are explicitly pending, not replaced by local preview or direct PNG availability.
+The shared rendered-README visual checkpoint is complete. Exact Camo cache timing, additional viewport measurements and new private-subject checks were not supplied, so no such observations are invented. Existing broader privacy/cache regression coverage remains separately tracked.
 
 ## Checklist disposition
 
-All package-specific preparation, publication, Registry/README evidence, actual trusted new/old install/frozen and owner web acceptance subtasks through Research are checked off. The per-Agent Card clauses point to the single shared post-push gate, following the owner's requested sequence. Shared Card inclusion/scope/generated-snippet tasks are complete.
+All package-specific preparation, publication, Registry/README evidence, actual trusted new/old install/frozen and owner web acceptance subtasks through Research are checked off. The per-Agent Card clauses and shared post-push rendering checkpoint now record owner acceptance for all three GitHub READMEs. Shared Card inclusion/scope/generated-snippet tasks are complete.
 
 Seven selected Templates and ten selected consumer workspaces remain unstarted, alongside the already recorded additional consumer scope decisions and shared documentation/config synchronization. The Template compatibility and overall milestone review/CI gates remain open. This close-out does not start Template work, alter featured/starter configuration, push source, or declare all of M15A.1 complete.
 
 ## Evidence
 
-- [Close-out summary and pending shared gate](assets/m15a1/agent-closeout/final-summary.json).
+- [Close-out summary and completed shared rendering gate](assets/m15a1/agent-closeout/final-summary.json).
 - [Actual Agent publication/files/trusted install/frozen/old digest verification](assets/m15a1/agent-closeout/publication-install-verification.json).
+- [Owner GitHub README acceptance](assets/m15a1/agent-closeout/github-readme-owner-acceptance.json).
 - [Direct latest Cards/detail checks and owner web/local Markdown acceptance](assets/m15a1/agent-closeout/card-and-owner-acceptance.json).
 - [Five published Tool/Slack Skill repairs](assets/m15a1/ops-repair-batch/postpublication-verification.json).
 - [Earlier Component/Skill/Tool close-out](m15a1-completed-package-batch.md), [Agent retry implementation](m15a1-remaining-agents-verification.md), and [current checklist](tasks.md#milestone-15a1-republish-example-packages-and-templates-under-apds).

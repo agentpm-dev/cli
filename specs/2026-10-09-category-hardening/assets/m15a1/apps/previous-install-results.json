@@ -1,0 +1,777 @@
+{
+  "status": "needs_correction",
+  "workspaces": [
+    {
+      "workspace": "agent-app-devwork-python",
+      "commands": [
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "@zack/devwork-copilot@0.1.11",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "@zack/devwork-copilot@0.1.11",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "df3b8f005e36269df1a1dfb7bdaf1e60a1d50d25287a5f54e18ff4b65179afae",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "agent:@zack/devwork-copilot": "0.1.11",
+        "knowledge:@zack/devwork-maintainer-guide": "0.1.1",
+        "loop:@zack/devwork-triage-loop": "0.1.1",
+        "memory:@zack/devwork-maintainer-state": "0.1.1",
+        "profile:@zack/devwork-maintainer-style": "0.1.1",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/summarize-text": "0.1.11"
+      },
+      "lock_roots": {
+        "agent:@zack/devwork-copilot@0.1.11": {
+          "knowledge": [
+            "knowledge:@zack/devwork-maintainer-guide@0.1.1"
+          ],
+          "loop": "loop:@zack/devwork-triage-loop@0.1.1",
+          "memory": [
+            "memory:@zack/devwork-maintainer-state@0.1.1"
+          ],
+          "profiles": [
+            "profile:@zack/devwork-maintainer-style@0.1.1"
+          ],
+          "skills": [
+            "skill:@zack/issue-triage-playbook@0.1.1"
+          ],
+          "tools": [
+            "tool:@zack/summarize-text@0.1.11"
+          ]
+        }
+      },
+      "strict_local_manifests": "no manifest by design"
+    },
+    {
+      "workspace": "agent-app-node",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 1
+        }
+      ],
+      "status": "needs_correction",
+      "error": "('install', '{\"error\":{\"category\":\"install_failed\",\"details\":null,\"message\":\"extracting @zack/html-to-markdown@0.1.1: archive contains unsupported symlink/hardlink or entry type\"},\"schema_version\":1,\"status\":\"error\"}\\n', 'Error: extracting @zack/html-to-markdown@0.1.1\\n\\nCaused by:\\n    archive contains unsupported symlink/hardlink or entry type\\n')"
+    },
+    {
+      "workspace": "agent-app-python",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 5,
+      "lock_sha256": "5a239390051c4550ca3af50976c5cef194f2cb561e53d839cf97f2901409d0f7",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "tool:@zack/resize-image": "0.1.7",
+        "tool:@zack/sentiment-analysis": "0.1.6",
+        "tool:@zack/summarize-text": "0.1.11",
+        "tool:@zack/translate-text": "0.1.5",
+        "tool:@zack/wikipedia-scrape": "0.1.5"
+      },
+      "lock_roots": {
+        "local:agent": {
+          "name": "research-assistant",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/wikipedia-scrape@0.1.5",
+            "tool:@zack/translate-text@0.1.5",
+            "tool:@zack/resize-image@0.1.7",
+            "tool:@zack/sentiment-analysis@0.1.6",
+            "tool:@zack/summarize-text@0.1.11"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "agent-app-ops-python",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 12,
+      "lock_sha256": "f3ffcbcfaffc6ff09272913f79807ad178b7def5d45e213e22dcdff13175259e",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "agent:@zack/ops-console": "0.1.6",
+        "loop:@zack/incident-response-loop": "0.1.0",
+        "memory:@zack/conversation-continuity": "0.1.0",
+        "profile:@zack/incident-operator-style": "0.1.0",
+        "skill:@zack/incident-handoff-checklist": "0.1.0",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "skill:@zack/slack-status-update": "0.1.1",
+        "tool:@zack/csv-query": "0.1.5",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/json-transform": "0.1.2",
+        "tool:@zack/slack-post-message": "0.1.3",
+        "tool:@zack/summarize-text": "0.1.11"
+      },
+      "lock_roots": {
+        "agent:@zack/ops-console@0.1.6": {
+          "loop": "loop:@zack/incident-response-loop@0.1.0",
+          "memory": [
+            "memory:@zack/conversation-continuity@0.1.0"
+          ],
+          "profiles": [
+            "profile:@zack/incident-operator-style@0.1.0"
+          ],
+          "skills": [
+            "skill:@zack/incident-handoff-checklist@0.1.0",
+            "skill:@zack/slack-status-update@0.1.1",
+            "skill:@zack/issue-triage-playbook@0.1.1"
+          ],
+          "tools": [
+            "tool:@zack/csv-query@0.1.5",
+            "tool:@zack/json-transform@0.1.2"
+          ]
+        },
+        "local:agent": {
+          "name": "agent-app-ops-python",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/summarize-text@0.1.11"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "agent-app-research-node",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "355441c4696b026bd5192977e4a68fe72c4d9b3d123bc2d769eb46609744be52",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "skill:@zack/research-brief-playbook": "0.1.1",
+        "tool:@zack/document-convert": "0.1.1",
+        "tool:@zack/markdown-chunk": "0.1.2",
+        "tool:@zack/robots-aware-crawl": "0.1.3",
+        "tool:@zack/summarize-text": "0.1.11",
+        "tool:@zack/table-extract": "0.1.1",
+        "tool:@zack/translate-text": "0.1.5",
+        "tool:@zack/web-page-extract": "0.1.4"
+      },
+      "lock_roots": {
+        "local:agent": {
+          "name": "agent-app-research-node",
+          "skills": [
+            "skill:@zack/research-brief-playbook@0.1.1"
+          ],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/translate-text@0.1.5"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "agent-app-support-assistant-workspace",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "lint-answer-drafter.agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/answer-drafter.agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "lint-escalation-reviewer.agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/escalation-reviewer.agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 18,
+      "lock_sha256": "957481f7a2d9ba44071da52fed409bf5f1d7cb1bc200c5fc852cba55414adf6b",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "agent:@zack/ops-console": "0.1.6",
+        "knowledge:@zack/support-response-handbook": "0.1.0",
+        "loop:@zack/incident-response-loop": "0.1.0",
+        "loop:@zack/support-escalation-loop": "0.1.0",
+        "memory:@zack/conversation-continuity": "0.1.0",
+        "memory:@zack/support-customer-state": "0.1.0",
+        "profile:@zack/incident-operator-style": "0.1.0",
+        "profile:@zack/support-response-style": "0.1.0",
+        "skill:@zack/incident-handoff-checklist": "0.1.0",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "skill:@zack/slack-status-update": "0.1.1",
+        "tool:@zack/csv-query": "0.1.5",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/json-transform": "0.1.2",
+        "tool:@zack/sentiment-analysis": "0.1.6",
+        "tool:@zack/slack-post-message": "0.1.3",
+        "tool:@zack/summarize-text": "0.1.11",
+        "tool:@zack/translate-text": "0.1.5"
+      },
+      "lock_roots": {
+        "agent:@zack/ops-console@0.1.6": {
+          "loop": "loop:@zack/incident-response-loop@0.1.0",
+          "memory": [
+            "memory:@zack/conversation-continuity@0.1.0"
+          ],
+          "profiles": [
+            "profile:@zack/incident-operator-style@0.1.0"
+          ],
+          "skills": [
+            "skill:@zack/incident-handoff-checklist@0.1.0",
+            "skill:@zack/slack-status-update@0.1.1",
+            "skill:@zack/issue-triage-playbook@0.1.1"
+          ],
+          "tools": [
+            "tool:@zack/csv-query@0.1.5",
+            "tool:@zack/json-transform@0.1.2"
+          ]
+        },
+        "local:agent": {
+          "knowledge": [
+            "knowledge:@zack/support-response-handbook@0.1.0"
+          ],
+          "loop": "loop:@zack/support-escalation-loop@0.1.0",
+          "memory": [
+            "memory:@zack/support-customer-state@0.1.0"
+          ],
+          "name": "agent-app-support-assistant-workspace",
+          "profiles": [
+            "profile:@zack/support-response-style@0.1.0"
+          ],
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/summarize-text@0.1.11"
+          ],
+          "version": "0.1.0"
+        },
+        "local:agent:agents/answer-drafter.agent.json": {
+          "name": "answer-drafter",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/translate-text@0.1.5"
+          ],
+          "version": "0.1.0"
+        },
+        "local:agent:agents/escalation-reviewer.agent.json": {
+          "name": "escalation-reviewer",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/sentiment-analysis@0.1.6"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 2,
+      "lock_sha256": "06b24342eb71b9e24700ac860d673ef8c920b77f6fedb95a4f8b78ce4358b7f3",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "tool:@zack/document-convert": "0.1.1",
+        "tool:@zack/summarize-text": "0.1.11"
+      },
+      "lock_roots": {
+        "local:agent": {
+          "name": "app-cli-automation-worker",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/document-convert@0.1.1",
+            "tool:@zack/summarize-text@0.1.11"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "app-harness-minimal-agent",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "77fe35c52df1312477fe2171ce784fd7ee48612956bddf83481485dd8ff13238",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "agent:@zack/devwork-copilot": "0.1.11",
+        "knowledge:@zack/devwork-maintainer-guide": "0.1.1",
+        "loop:@zack/devwork-triage-loop": "0.1.1",
+        "memory:@zack/devwork-maintainer-state": "0.1.1",
+        "profile:@zack/devwork-maintainer-style": "0.1.1",
+        "skill:@zack/issue-triage-playbook": "0.1.1",
+        "tool:@zack/github-issues": "0.1.2",
+        "tool:@zack/summarize-text": "0.1.11"
+      },
+      "lock_roots": {
+        "agent:@zack/devwork-copilot@0.1.11": {
+          "knowledge": [
+            "knowledge:@zack/devwork-maintainer-guide@0.1.1"
+          ],
+          "loop": "loop:@zack/devwork-triage-loop@0.1.1",
+          "memory": [
+            "memory:@zack/devwork-maintainer-state@0.1.1"
+          ],
+          "profiles": [
+            "profile:@zack/devwork-maintainer-style@0.1.1"
+          ],
+          "skills": [
+            "skill:@zack/issue-triage-playbook@0.1.1"
+          ],
+          "tools": [
+            "tool:@zack/summarize-text@0.1.11"
+          ]
+        },
+        "local:agent": {
+          "name": "app-harness-minimal-agent",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "app-harness-provider-lab",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 4,
+      "lock_sha256": "bb74089513d983f36805596372a413d668fee23ca397e2b1aa2fb1ed8cb2091f",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "knowledge:@zack/agentpm-docs": "0.1.1",
+        "knowledge:@zack/devwork-maintainer-guide": "0.1.1",
+        "loop:@zack/react-loop": "0.1.0",
+        "memory:@zack/support-customer-state": "0.1.0"
+      },
+      "lock_roots": {
+        "local:agent": {
+          "knowledge": [
+            "knowledge:@zack/agentpm-docs@0.1.1",
+            "knowledge:@zack/devwork-maintainer-guide@0.1.1"
+          ],
+          "loop": "loop:@zack/react-loop@0.1.0",
+          "memory": [
+            "memory:@zack/support-customer-state@0.1.0"
+          ],
+          "name": "app-harness-provider-lab",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    },
+    {
+      "workspace": "app-mcp-tool-server",
+      "commands": [
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "status": "pass",
+      "package_count": 3,
+      "lock_sha256": "c552d1d0cfc14881b79ed43acd5f350d35535722294032825f433d74dd18aa2e",
+      "frozen_lock_byte_identical": true,
+      "selected_graph": {
+        "tool:@zack/document-convert": "0.1.1",
+        "tool:@zack/summarize-text": "0.1.11",
+        "tool:@zack/translate-text": "0.1.5"
+      },
+      "lock_roots": {
+        "local:agent": {
+          "name": "app-mcp-tool-server",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [
+            "tool:@zack/document-convert@0.1.1",
+            "tool:@zack/summarize-text@0.1.11",
+            "tool:@zack/translate-text@0.1.5"
+          ],
+          "version": "0.1.0"
+        }
+      },
+      "strict_local_manifests": "pass"
+    }
+  ],
+  "builder_publications": 0,
+  "locks_written_by": "actual agentpm install only",
+  "handwritten_installed_records": false
+}

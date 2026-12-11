@@ -1,0 +1,150 @@
+{
+  "tool_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+  "tool_version_id": 120,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "harness-provider-lab",
+  "tool_slug": "@zack/harness-provider-lab",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "harness-provider-lab",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "template": {
+      "stack": [
+        "node",
+        "workspace"
+      ],
+      "use_case": "harness-provider-lab",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "harness-provider-lab",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "workspace_label",
+          "default": "Harness Provider Lab",
+          "required": true,
+          "description": "Human-readable label shown in the generated README, Harness config, and terminal output."
+        },
+        {
+          "name": "default_user_scope",
+          "default": "provider-lab-user",
+          "required": true,
+          "description": "Default user scope used by agentpm.harness.json."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Create local env file",
+          "command": "cp .env.local.example .env.local"
+        },
+        {
+          "label": "Install Node dependencies",
+          "command": "pnpm install"
+        },
+        {
+          "label": "Configure local Agent bindings",
+          "command": "pnpm setup:bindings"
+        },
+        {
+          "label": "Check Harness readiness",
+          "command": "agentpm harness --json"
+        },
+        {
+          "label": "Open the Harness TUI",
+          "command": "agentpm harness"
+        },
+        {
+          "label": "Run one provider-lab prompt",
+          "command": "pnpm run harness:headless -- \"Use the provider lab to verify every configured provider bridge.\""
+        },
+        {
+          "label": "Run scaffold tests",
+          "command": "pnpm test"
+        }
+      ],
+      "dependencies": {
+        "loop": "@zack/react-loop@0.1.0",
+        "tools": [],
+        "agents": [],
+        "memory": [
+          {
+            "name": "@zack/support-customer-state",
+            "version": "0.1.0"
+          }
+        ],
+        "knowledge": [
+          {
+            "name": "@zack/agentpm-docs",
+            "version": "0.1.1"
+          },
+          {
+            "name": "@zack/devwork-maintainer-guide",
+            "version": "0.1.0"
+          }
+        ]
+      },
+      "display_name": "Harness Provider Lab",
+      "execution_surfaces": [
+        "agentpm-harness"
+      ]
+    },
+    "description": "AgentPM Harness lab for process-hosted model, embedding, KnowledgeRuntime, and MemoryRuntime providers."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "AgentPM Harness lab for process-hosted model, embedding, KnowledgeRuntime, and MemoryRuntime providers.",
+  "latest_published_ts": "2026-10-11T22:54:10.268858Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 3,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [],
+  "resolved_agent_dependencies": [],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [
+    {
+      "tool_id": "d599305f-aae0-4223-a465-8b5c1e900f34",
+      "tool_version_id": 115,
+      "tool_slug": "@zack/agentpm-docs",
+      "version": "0.1.1"
+    },
+    {
+      "tool_id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+      "tool_version_id": 86,
+      "tool_slug": "@zack/devwork-maintainer-guide",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_memory_dependencies": [
+    {
+      "tool_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+      "tool_version_id": 89,
+      "tool_slug": "@zack/support-customer-state",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": {
+    "tool_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+    "tool_version_id": 109,
+    "tool_slug": "@zack/react-loop",
+    "version": "0.1.0"
+  },
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

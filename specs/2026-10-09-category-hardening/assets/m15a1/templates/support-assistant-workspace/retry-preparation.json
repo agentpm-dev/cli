@@ -1,0 +1,434 @@
+{
+  "identity": "@zack/support-assistant-workspace",
+  "directory": "template-packages/support-assistant-workspace",
+  "old_version": "0.1.8",
+  "target_version": "0.1.9",
+  "id": "5973a426-7300-481c-8f00-349587e410e1",
+  "old_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+  "tracked_files": 10,
+  "target_unused": true,
+  "status": "ready_for_owner_publication",
+  "observed_at": "2026-12-11T03:05:07.679753+00:00",
+  "commands": [
+    {
+      "label": "standalone",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+      "exit_code": 0
+    },
+    {
+      "label": "packaged-source",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "packaged",
+        "--package-root",
+        ".",
+        "--format",
+        "json"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+      "exit_code": 0
+    },
+    {
+      "label": "package",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "package",
+        "--strict",
+        "--machine",
+        "--output",
+        "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/support-assistant-workspace/retry-build"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+      "exit_code": 0
+    },
+    {
+      "label": "packaged-archive",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "packaged",
+        "--package-root",
+        ".",
+        "--format",
+        "json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+      "exit_code": 0
+    },
+    {
+      "label": "generate",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "new",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+        "--var",
+        "workspace_label=Support Workspace"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se",
+      "exit_code": 0
+    },
+    {
+      "label": "lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "lint-answer-drafter.agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agents/answer-drafter.agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "lint-escalation-reviewer.agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agents/escalation-reviewer.agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "trusted-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "source-tests",
+      "argv": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace/template",
+      "exit_code": 0
+    },
+    {
+      "label": "generated-tests",
+      "argv": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "uv-sync",
+      "argv": [
+        "uv",
+        "sync",
+        "--python",
+        "3.11"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "uv-tests",
+      "argv": [
+        "uv",
+        "run",
+        "--python",
+        "3.11",
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "sdk-no-key-smoke",
+      "argv": [
+        "uv",
+        "run",
+        "--python",
+        "3.11",
+        "python",
+        "-B",
+        "app/main.py"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "sentiment-installed-run",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\":\"This support experience is wonderful!\"}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 0
+    },
+    {
+      "label": "readiness",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "exit_code": 1
+    }
+  ],
+  "dependency_archives": [
+    {
+      "kind": "skill",
+      "identity": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+      "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+      "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/csv-query",
+      "version": "0.1.5",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/f4d224cf4f3c8afd987da9023b2d7403b6492f8740bf8e857dcfe77e071df911.tgz",
+      "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "lock_integrity": "0c489fcefcdd5d515ecca4dfa5893aecccbf9868511864f7a4edaec5f8be061b",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "profile",
+      "identity": "@zack/support-response-style",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/b727078688f0b9a539a90ce892242074708863f13111d287d370cc166d9b4d2d.tgz",
+      "archive_sha256": "b825663e34941c7233547327df6bc63c9986682ee11bf7e392f37ae601b46642",
+      "lock_integrity": "b825663e34941c7233547327df6bc63c9986682ee11bf7e392f37ae601b46642",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "memory",
+      "identity": "@zack/conversation-continuity",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/4751f288f0d4216eb74e24b39f7e36a08cb3e1a53bf565c2484852a2e436ee0e.tgz",
+      "archive_sha256": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+      "lock_integrity": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/slack-post-message",
+      "version": "0.1.3",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/f153757f353b105c3dafe4a49337e01113e3d2b9cf3eb1ca1ca8859d7294c677.tgz",
+      "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "lock_integrity": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "memory",
+      "identity": "@zack/support-customer-state",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/104e273800cc56410817f6b184bd957547fb98c0a02e6a0d47afc9c003d2d47b.tgz",
+      "archive_sha256": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+      "lock_integrity": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/json-transform",
+      "version": "0.1.2",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/45b2ef84fa7d0f170d576734bfdd0afec91c11e31b516f92865a0ab2b813ac92.tgz",
+      "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "lock_integrity": "d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "loop",
+      "identity": "@zack/incident-response-loop",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/5647f002d6ba5a92386b243c59ad17c44758d727e1445d0f07153456abb08bc4.tgz",
+      "archive_sha256": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+      "lock_integrity": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+      "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+      "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/translate-text",
+      "version": "0.1.5",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/953bf8cd92f6fbf1ccf0ec1fb3e12535f888c1d6c1b2213f8cce4e8d9c340f32.tgz",
+      "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "lock_integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/sentiment-analysis",
+      "version": "0.1.6",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/81600d8b0095ee1a5e170b094121a867fa87e0cc3d9787632e623bdd6f33ad3d.tgz",
+      "archive_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+      "lock_integrity": "8b307b1761bc064df8137c8c3421a4206a703abda02b00b9a5565b47517739c9",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "profile",
+      "identity": "@zack/incident-operator-style",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/119e641a19df389c81b17005beb3d75892321ebb1a2c3acb0927f874f955ac11.tgz",
+      "archive_sha256": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+      "lock_integrity": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "knowledge",
+      "identity": "@zack/support-response-handbook",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/60f6e56dcf2bacaeca9c645a223751673d03a09eda54560c100646bd02879c36.tgz",
+      "archive_sha256": "ab126646b8a9860cc4fd03bc1402d24769ecc6f377e91004168bcd4c46c91568",
+      "lock_integrity": "ab126646b8a9860cc4fd03bc1402d24769ecc6f377e91004168bcd4c46c91568",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "tool",
+      "identity": "@zack/github-issues",
+      "version": "0.1.2",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+      "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+      "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "skill",
+      "identity": "@zack/slack-status-update",
+      "version": "0.1.1",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/8d697f237c9797b98683ec9f56adb53ca1836e475aa73c494559b031e5eef0e8.tgz",
+      "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "lock_integrity": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "agent",
+      "identity": "@zack/ops-console",
+      "version": "0.1.6",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/8b28e789f786a500d76deb5e0ce102f1d03f679a120a06e9cc4eb78259be3073.tgz",
+      "archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "lock_integrity": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "standard_origin": "declared"
+    },
+    {
+      "kind": "skill",
+      "identity": "@zack/incident-handoff-checklist",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/6c988b7378a548f5c1444e4fda13cd30ef4c5922feb3b4ba7ed863c6a45fed07.tgz",
+      "archive_sha256": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+      "lock_integrity": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "kind": "loop",
+      "identity": "@zack/support-escalation-loop",
+      "version": "0.1.0",
+      "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/d032dab278adbcdfeaab4a05b128810aa765b182193077fa02223d322ef32bdf.tgz",
+      "archive_sha256": "4f5c0fe7f65e60b214e34b4b9999e54cf119a1755b865391464d65e5613ff2cf",
+      "lock_integrity": "4f5c0fe7f65e60b214e34b4b9999e54cf119a1755b865391464d65e5613ff2cf",
+      "standard_origin": "legacy_inferred"
+    }
+  ],
+  "builder_publications": 0,
+  "live_provider_calls": 0,
+  "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/support-assistant-workspace/retry-build/support-assistant-workspace-0.1.9.tar.gz",
+  "archive_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+  "archive_bytes": 5748,
+  "archive_members": [
+    "agent.json",
+    "template/app/main.py",
+    "template/pyproject.toml",
+    "template/tests/test_scaffold.py",
+    "template/agents/escalation-reviewer.agent.json",
+    "template/agents/answer-drafter.agent.json",
+    "template/sample-inputs/support-thread.md",
+    "template/README.md",
+    "template/.env.example",
+    "README.md"
+  ],
+  "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+  "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+  "frozen_lock_byte_identical": true,
+  "ready_for_owner_publication": true,
+  "current_build_directory": "retry-build"
+}

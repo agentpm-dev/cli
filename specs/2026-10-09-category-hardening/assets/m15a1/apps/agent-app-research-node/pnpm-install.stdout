@@ -1,0 +1,34 @@
+@types/node is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/@types+node@22.20.1/node_modules/@types/node
+tsup is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/tsup@8.5.1_tsx@4.23.12_typescript@5.9.3_yaml@2.9.0/node_modules/tsup
+tsx is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/tsx@4.23.12/node_modules/tsx
+@agentpm/sdk is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/@agentpm+sdk@0.1.15_@langchain+core@0.2.36_openai@4.104.0_ws@8.21.3_zod@3.25.76__/node_modules/@agentpm/sdk
+dotenv is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/dotenv@16.6.1/node_modules/dotenv
+typescript is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript
+openai is linked to /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules from /Users/zackhine/projects/agentpm-project/agentpm-examples/node_modules/.pnpm/openai@4.104.0_ws@8.21.3_zod@3.25.76/node_modules/openai
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: node-domexception@1.0.0
+Packages: +92
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 167, reused 92, downloaded 0, added 91
+Progress: resolved 167, reused 92, downloaded 0, added 92, done
+
+dependencies:
++ @agentpm/sdk 0.1.18
++ dotenv 16.6.1 (18.0.10 is available)
++ openai 4.104.0 (7.72.0 is available)
+
+devDependencies:
++ @types/node 22.20.8 (26.6.12 is available)
++ tsup 8.5.1 (9.0.0 is available)
++ tsx 4.23.15
++ typescript 5.9.3 (7.0.2 is available)
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1.3s using pnpm v10.15.0

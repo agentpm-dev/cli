@@ -1,6 +1,6 @@
 {
-  "status": "package_closeout_complete_shared_postpush_card_gate_open",
-  "updated_at": "2026-12-10T03:09:59.645758+00:00",
+  "status": "package_closeout_complete_github_readme_owner_accepted",
+  "updated_at": "2026-12-10T03:14:30.640059+00:00",
   "completed_package_items": 20,
   "remaining_template_package_items": 7,
   "remaining_consumer_workspaces": 10,
@@ -9,15 +9,16 @@
   "verified_reused_existing_releases": 2,
   "owner_web_acceptance": true,
   "owner_local_markdown_preview_acceptance": true,
-  "github_camo_verified": false,
-  "github_camo_schedule": "Owner explicitly plans examples repo push after package closeout; verify all three real rendered READMEs before Templates.",
+  "github_camo_verified": true,
+  "github_camo_schedule": "Completed: owner confirms all three Cards look good on GitHub.",
   "publication_verification": "publication-install-verification.json",
   "card_link_and_local_acceptance": "card-and-owner-acceptance.json",
   "builder_publications": 0,
   "github_writes_or_pushes": 0,
   "remaining": [
-    "Shared post-push GitHub/Camo rendering, narrow layout, destination, privacy and cache observation for the three Agent READMEs.",
     "Seven selected Templates and ten consumer workspaces, plus already-recorded additional consumer scope decisions.",
     "Shared milestone docs/config synchronization, Template compatibility and overall review/CI acceptance remain open."
-  ]
+  ],
+  "github_camo_verification_source": "owner-reported actual GitHub rendering acceptance",
+  "github_acceptance_evidence": "github-readme-owner-acceptance.json"
 }

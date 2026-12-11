@@ -1,0 +1,42 @@
+{
+  "observed_at": "2026-12-11T03:27:47.492188+00:00",
+  "workspaces": [
+    "agent-app-devwork-python",
+    "agent-app-node",
+    "agent-app-python",
+    "agent-app-ops-python",
+    "agent-app-research-node",
+    "agent-app-support-assistant-workspace",
+    "app-cli-automation-worker",
+    "app-harness-minimal-agent",
+    "app-harness-provider-lab",
+    "app-mcp-tool-server"
+  ],
+  "version_map": {
+    "@zack/summarize-text": "0.1.11",
+    "@zack/issue-triage-playbook": "0.1.1",
+    "@zack/devwork-maintainer-guide": "0.1.1",
+    "@zack/devwork-maintainer-state": "0.1.1",
+    "@zack/devwork-maintainer-style": "0.1.1",
+    "@zack/devwork-triage-loop": "0.1.1",
+    "@zack/web-page-extract": "0.1.4",
+    "@zack/robots-aware-crawl": "0.1.3",
+    "@zack/document-convert": "0.1.1",
+    "@zack/table-extract": "0.1.1",
+    "@zack/markdown-chunk": "0.1.2",
+    "@zack/research-brief-playbook": "0.1.1",
+    "@zack/devwork-copilot": "0.1.11",
+    "@zack/csv-query": "0.1.5",
+    "@zack/json-transform": "0.1.2",
+    "@zack/slack-post-message": "0.1.3",
+    "@zack/translate-text": "0.1.5",
+    "@zack/slack-status-update": "0.1.1",
+    "@zack/ops-console": "0.1.6",
+    "@zack/research-console": "0.1.3",
+    "@zack/sentiment-analysis": "0.1.6",
+    "@zack/github-issues": "0.1.2"
+  },
+  "package_phase_evidence": "../package-closeout/final-summary.json",
+  "agentpm_lock_or_installed_state_edited_by_builder": false,
+  "publications": 0
+}

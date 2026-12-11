@@ -1,0 +1,159 @@
+{
+  "status": "pass",
+  "observed_at": "2026-12-11T03:03:02.245659+00:00",
+  "identity": "@zack/sentiment-analysis",
+  "version": "0.1.6",
+  "owner_publication_reported": true,
+  "artifact_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+  "published_artifact_matches_source_and_saved_build": true,
+  "archive_members": [
+    "agent.json",
+    "agentpm-python.json",
+    "sentiment_analysis/__main__.py",
+    "LICENSE",
+    "README.md",
+    "sentiment_analysis/__init__.py",
+    "agentpm-artifact.json"
+  ],
+  "readme_matches_source": true,
+  "registry_all_scopes": "conformant",
+  "author_signature_and_registry_attestation_recorded": true,
+  "genuine_required_signature_attestation_install": "pass",
+  "no_fixture_selection_sidecar": true,
+  "frozen_lock_byte_identical": true,
+  "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+  "trusted_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv/.agentpm/cache/81600d8b0095ee1a5e170b094121a867fa87e0cc3d9787632e623bdd6f33ad3d.tgz",
+  "release_digest": "sha256:8b307b1761bc064df8137c8c3421a4206a703abda02b00b9a5565b47517739c9",
+  "registry_version_id": 169,
+  "python_resolution_digest": "4225a250d8a7718959876cede02ae310b7171c3d3efd2560d1fda03fb74ef4b7",
+  "python_distributions": 6,
+  "results": [
+    {
+      "label": "positive",
+      "ok": true,
+      "scores": {
+        "compound": 0.8478,
+        "neg": 0.0,
+        "neu": 0.379,
+        "pos": 0.621
+      }
+    },
+    {
+      "label": "negative",
+      "ok": true,
+      "scores": {
+        "compound": -0.7959,
+        "neg": 0.587,
+        "neu": 0.413,
+        "pos": 0.0
+      }
+    },
+    {
+      "label": "neutral",
+      "ok": true,
+      "scores": {
+        "compound": 0.0,
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0
+      }
+    }
+  ],
+  "commands": [
+    {
+      "check": "init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "published-sentiment-verification"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/sentiment-analysis@0.1.6",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "run-positive",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"This is wonderful and I love it!\"}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "run-negative",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"This is terrible and I hate it!\"}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "run-neutral",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"The box is on the table.\"}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-published-trusted-8ebaz4pv",
+      "exit_code": 0
+    },
+    {
+      "check": "historical-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-old-trusted-0h8dm1vr",
+      "exit_code": 0
+    }
+  ],
+  "old_digest_preserved": true,
+  "old_frozen_after_publication": "pass",
+  "scan_status": "queued",
+  "scan_result": "unknown",
+  "builder_publications": 0,
+  "live_provider_calls": 0
+}

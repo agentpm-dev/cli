@@ -1,0 +1,103 @@
+{
+  "tool_version_id": 34,
+  "sha_256": "5477\u20260c76",
+  "author_signatures": [
+    {
+      "signer_id": "693918e8-50f3-4e23-8144-1746a3a21315",
+      "label": "Zack Prod",
+      "public_key_b64": "ibhMkxFLm77dX34phkWNozl9pnyA0Al319/6POOJA9s=",
+      "is_active": true,
+      "revoked_ts": null,
+      "signature_b64": "kUaWry5Y6Hi5Z0zP+VxNuM7RVS9+TOKXRHDCpkEy5JXxYjEllvRWW5I8YpY8k47sA6sLu9oyAMHMoAfUauHbDQ==",
+      "statement_json": {
+        "name": "sentiment-analysis",
+        "type": "agentpm.tool.signature.v1",
+        "version": "0.1.5",
+        "createdAt": "2025-11-08T01:39:03.797910+00:00",
+        "artifactDigest": "sha256:547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76"
+      },
+      "key_id": "ZPVjHbC9CN0-cKTk"
+    }
+  ],
+  "registry_attested": true,
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "standard_origin": "legacy_inferred",
+  "apds_validation": null,
+  "apds_evidence": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Legacy APDS interpretation",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      },
+      "reason": "legacy_inferred",
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T02:31:50.822343Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "APDS validation not evaluated",
+      "value": {},
+      "reason": "legacy_inferred",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T02:31:50.822343Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "release_format": null,
+  "release_digest": null,
+  "artifacts": [],
+  "registry_attestation": {
+    "registry_key_id": "apm-prod-1",
+    "algo": "ed25519",
+    "signature_b64": "Dj97rd1A385phUb6XCcnh69VCX07Uk3HxGSM3Uthaj2Bijfh8nW0Rup9C/gk1qsAtoaprRY4paddnkM1geDmDQ==",
+    "statement_json": {
+      "name": "sentiment-analysis",
+      "type": "agentpm.registry.attestation.v1",
+      "version": "0.1.5",
+      "storedAt": "2025-11-08T01:39:11.803158+00:00",
+      "namespace": "zack",
+      "registryKeyId": "apm-prod-1",
+      "artifactDigest": "sha256:547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76",
+      "publishedByAccountId": "user_34DFHbf8pFAKvvnCcmxPzplgEHw"
+    }
+  },
+  "scan_status": "complete",
+  "scan_malware_status": "clean",
+  "scan_notes": "GuardDutyMalwareScanStatus=NO_THREATS_FOUND",
+  "license_spdx": null,
+  "license_text": "MIT License\n\nCopyright (c) 2025 AgentPM Examples\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+  "license_sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6"
+}

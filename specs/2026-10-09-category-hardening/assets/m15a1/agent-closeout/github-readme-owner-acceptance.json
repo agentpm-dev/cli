@@ -1,0 +1,15 @@
+{
+  "status": "accepted",
+  "source": "owner-reported",
+  "owner_statement": "Verified, and all 3 cards look good on Github",
+  "recorded_at": "2026-12-10T03:14:30.640059+00:00",
+  "surface": "actual GitHub README rendering",
+  "agent_identities": [
+    "@zack/devwork-copilot",
+    "@zack/ops-console",
+    "@zack/research-console"
+  ],
+  "builder_browser_verification": false,
+  "exact_camo_cache_timings_supplied": false,
+  "additional_private_or_viewport_checks_reported": false
+}

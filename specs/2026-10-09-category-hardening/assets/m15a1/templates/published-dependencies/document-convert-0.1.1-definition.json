@@ -1,0 +1,164 @@
+{
+  "tool_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+  "tool_version_id": 151,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "document-convert",
+  "tool_slug": "@zack/document-convert",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "document-convert",
+    "files": [
+      "document_convert/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "path"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Path to the local document to convert."
+        },
+        "to_format": {
+          "enum": [
+            "markdown",
+            "text"
+          ],
+          "type": "string",
+          "default": "markdown",
+          "description": "Desired output format for the converted document."
+        },
+        "extract_metadata": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether to include file and conversion metadata in the output."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "path",
+            "media_type",
+            "content",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when document conversion succeeded."
+            },
+            "path": {
+              "type": "string",
+              "description": "Original file path supplied to the tool."
+            },
+            "content": {
+              "type": "string",
+              "description": "Converted document content."
+            },
+            "metadata": {
+              "type": "object",
+              "description": "File and conversion metadata.",
+              "additionalProperties": true
+            },
+            "media_type": {
+              "type": "string",
+              "description": "Detected media type for the input file."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when validation or conversion failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "-u",
+        "-m",
+        "document_convert"
+      ],
+      "command": "python",
+      "timeout_ms": 30000
+    },
+    "description": "Convert local documents into normalized markdown or plain text with lightweight metadata."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
+  "latest_published_ts": "2026-12-10T01:52:22.248951Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 43,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

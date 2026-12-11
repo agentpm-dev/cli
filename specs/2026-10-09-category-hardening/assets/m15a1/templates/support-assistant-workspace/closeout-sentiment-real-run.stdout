@@ -1,0 +1,1 @@
+{"output":{"label":"positive","ok":true,"scores":{"compound":0.7712,"neg":0.0,"neu":0.31,"pos":0.69}},"schema_version":1,"status":"success","tool":{"package":"@zack/sentiment-analysis","version":"0.1.6"}}

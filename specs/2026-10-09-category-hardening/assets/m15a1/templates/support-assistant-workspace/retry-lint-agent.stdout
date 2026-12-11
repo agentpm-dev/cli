@@ -1,0 +1,32 @@
+[
+  {
+    "file": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agent.json",
+    "ok": true,
+    "issues": [],
+    "apds": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "standalone",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-BIND-001",
+        "APDS-BIND-002",
+        "APDS-BIND-005",
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "notes": []
+    }
+  }
+]

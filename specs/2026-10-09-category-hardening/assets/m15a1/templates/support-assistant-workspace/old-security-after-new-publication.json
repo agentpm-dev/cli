@@ -1,0 +1,105 @@
+{
+  "tool_version_id": 134,
+  "sha_256": "2957\u20261831",
+  "author_signatures": [
+    {
+      "signer_id": "9cc324c1-ecbe-4155-85e9-f7aa464ad97d",
+      "label": "Zack M4 Pro",
+      "public_key_b64": "1osVSP3nzNJyLhy6SwxgCYEv0SjtuWL8rBWYnzUUDb8=",
+      "is_active": true,
+      "revoked_ts": null,
+      "signature_b64": "LJNRWDWx/Ed8JfAaDoIkuxBvakt7Ssc5RGZkfAjrSRcytAjN6b+Iqm/8XS3cFJwRpE5Zrd1DJoL0OMl6V7kXBw==",
+      "statement_json": {
+        "kind": "template",
+        "name": "support-assistant-workspace",
+        "type": "agentpm.package.signature.v1",
+        "version": "0.1.8",
+        "createdAt": "2026-11-10T02:45:21.353581+00:00",
+        "artifactDigest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831"
+      },
+      "key_id": "zCdRgK49FKVEATb2"
+    }
+  ],
+  "registry_attested": true,
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "standard_origin": "legacy_inferred",
+  "apds_validation": null,
+  "apds_evidence": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Legacy APDS interpretation",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      },
+      "reason": "legacy_inferred",
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T03:12:25.880881Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "APDS validation not evaluated",
+      "value": {},
+      "reason": "legacy_inferred",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T03:12:25.880881Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "release_format": null,
+  "release_digest": null,
+  "artifacts": [],
+  "registry_attestation": {
+    "registry_key_id": "apm-prod-1",
+    "algo": "ed25519",
+    "signature_b64": "MYWxHlIlusyCFwGIKqYvqIg9DcMHe2Kz5LsMVpvmn8XbH61wD5Jz5oi/pn25VqLVPBcjdp4y7m6p0xWKU872BA==",
+    "statement_json": {
+      "kind": "template",
+      "name": "support-assistant-workspace",
+      "type": "agentpm.registry.attestation.v2",
+      "version": "0.1.8",
+      "storedAt": "2026-11-10T02:45:22.814844+00:00",
+      "namespace": "zack",
+      "registryKeyId": "apm-prod-1",
+      "artifactDigest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+      "publishedByAccountId": "user_34DFHbf8pFAKvvnCcmxPzplgEHw"
+    }
+  },
+  "scan_status": "complete",
+  "scan_malware_status": "clean",
+  "scan_notes": "GuardDutyMalwareScanStatus=NO_THREATS_FOUND",
+  "license_spdx": "MIT",
+  "license_text": null,
+  "license_sha256": null
+}

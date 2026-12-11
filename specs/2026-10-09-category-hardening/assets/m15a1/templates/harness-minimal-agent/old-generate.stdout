@@ -1,0 +1,7 @@
+Created project: old-workspace
+Next: run `agentpm lint` from old-workspace, then review old-workspace/README.md before running the generated entrypoints.
+Create local env file: cp .env.local.example .env.local
+Export local env for this shell: set -a; source .env.local; set +a
+Check Harness readiness: agentpm harness --json
+Open the Harness TUI: agentpm harness
+Run one headless prompt: agentpm harness --headless --input "Review this generated workspace and summarize what the installed Agent can do." --report reports/first-run.json

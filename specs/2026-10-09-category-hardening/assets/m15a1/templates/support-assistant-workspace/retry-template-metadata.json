@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-11T03:05:10.689968+00:00",
+  "kind": "template",
+  "name": "support-assistant-workspace",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "project_name": "generated-project",
+    "sample_thread_path": "sample-inputs/support-thread.md",
+    "workspace_label": "Support Workspace"
+  },
+  "version": "0.1.9"
+}

@@ -9982,7 +9982,8 @@
     "@zack/json-transform",
     "@zack/slack-post-message",
     "@zack/translate-text",
-    "@zack/slack-status-update"
+    "@zack/slack-status-update",
+    "@zack/sentiment-analysis"
   ],
   "initial_selected_identities": [
     "@zack/devwork-copilot",
@@ -10020,15 +10021,17 @@
     "@zack/json-transform",
     "@zack/slack-post-message",
     "@zack/translate-text",
-    "@zack/slack-status-update"
+    "@zack/slack-status-update",
+    "@zack/sentiment-analysis"
   ],
   "reused_existing_identities": [
     "@zack/issue-triage-playbook",
     "@zack/summarize-text"
   ],
   "owner_plan_update_2026_12_09": "Owner publications and post-publication checks complete through research Skill. Original manifests/source hashes remain the initial inventory baseline; current execution is in completed-through-research-skill.json.",
-  "current_execution_evidence": "agent-closeout/final-summary.json",
+  "current_execution_evidence": "docs/summary.json",
   "completed_package_identities": [
+    "@zack/cli-automation-worker",
     "@zack/csv-query",
     "@zack/devwork-copilot",
     "@zack/devwork-maintainer-guide",
@@ -10036,18 +10039,52 @@
     "@zack/devwork-maintainer-style",
     "@zack/devwork-triage-loop",
     "@zack/document-convert",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
     "@zack/issue-triage-playbook",
     "@zack/json-transform",
     "@zack/markdown-chunk",
+    "@zack/mcp-tool-server",
     "@zack/ops-console",
+    "@zack/research-assistant-node",
     "@zack/research-brief-playbook",
     "@zack/research-console",
     "@zack/robots-aware-crawl",
+    "@zack/sentiment-analysis",
     "@zack/slack-post-message",
     "@zack/slack-status-update",
     "@zack/summarize-text",
+    "@zack/support-assistant-workspace",
     "@zack/table-extract",
     "@zack/translate-text",
+    "@zack/triage-worker-python",
     "@zack/web-page-extract"
-  ]
+  ],
+  "template_execution_status": {
+    "date": "2026-12-10",
+    "prepared": 7,
+    "published_verified": 7,
+    "ready_for_owner_publication": 0,
+    "held_nested_dependency": 0,
+    "evidence": "package-closeout/final-summary.json",
+    "historical_inventory_preserved": true
+  },
+  "sentiment_repair_execution": {
+    "owner_authorized": "2026-12-10",
+    "version": "0.1.6",
+    "status": "published_verified",
+    "evidence": "sentiment-analysis/postpublication-verification.json",
+    "original_inventory_rows_preserved": true
+  },
+  "package_phase_complete": true,
+  "milestone_complete": false,
+  "package_closeout_no_release_decisions": "package-closeout/no-release-decisions.json",
+  "consumer_phase_complete": true,
+  "completed_consumer_workspaces": 10,
+  "consumer_execution_evidence": "apps/summary.json",
+  "shared_docs_complete": true,
+  "additional_example_scope": "additional-example-scope-decision.json",
+  "featured_config_owner_complete": true,
+  "card_privacy_cache_owner_verified": true,
+  "builder_verification_complete": true
 }

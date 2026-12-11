@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-12-11T02:48:51.109301+00:00",
+  "final_archives_match_published_digests_and_source": true,
+  "published_template_count": 7,
+  "support_held": false,
+  "target_versions_unused_at_baseline": true,
+  "target_versions_published_during_handoff": [
+    "@zack/cli-automation-worker",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
+    "@zack/mcp-tool-server",
+    "@zack/research-assistant-node",
+    "@zack/triage-worker-python"
+  ],
+  "old_artifact_digests_preserved": true,
+  "old_frozen_graphs_after_publication": "pass",
+  "formatter_checks": "Prettier and Black pass",
+  "git_diff_checks": "pass in three repos",
+  "web_targeted_tests": 21,
+  "web_typecheck": "pass",
+  "web_targeted_lint": "pass",
+  "builder_publications": 0,
+  "support_retry_ready": false,
+  "support_retry_evidence": "support-assistant-workspace/retry-final-summary.json",
+  "support_current_archive_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+  "support_published_verified": true,
+  "current_closeout": "../package-closeout/final-summary.json"
+}

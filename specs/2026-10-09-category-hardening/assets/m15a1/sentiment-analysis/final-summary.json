@@ -1,0 +1,40 @@
+{
+  "status": "published_verified",
+  "identity": "@zack/sentiment-analysis",
+  "version": "0.1.6",
+  "observed_at": "2026-12-11T02:58:59.434168+00:00",
+  "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/sentiment-analysis/build/sentiment-analysis-0.1.6-python311.release.tar.gz",
+  "archive_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+  "archive_bytes": 6506,
+  "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/sentiment-analysis/build/package-build.json",
+  "readme_sha256": "159f3644158052c9dc9fb9ac169f4bbdeb85a34876e48a50fe2e801a80a44e73",
+  "python_resolution_digest": "4225a250d8a7718959876cede02ae310b7171c3d3efd2560d1fda03fb74ef4b7",
+  "python_distributions": 6,
+  "unit_tests": 5,
+  "original_vs_module_comparisons": 9,
+  "api_all_scopes": "conformant",
+  "actual_dependency_loader": "pass",
+  "historical_negative_control": "missing declared README/license rejected",
+  "installed_cli_cases": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "fixture_frozen_lock_byte_identical": true,
+  "fixture_not_production_trust": true,
+  "historical_real_trusted_install_and_frozen": "pass",
+  "old_digest_preserved": true,
+  "target_unused_at_last_check": true,
+  "source_readmes_updated_during_work": true,
+  "support_payload_repin_or_rebuild": true,
+  "consumer_source_changes": false,
+  "builder_publications": 0,
+  "live_provider_calls": 0,
+  "still_open": [
+    "Separate checked-in consumer updates remain in their existing tasks."
+  ],
+  "published_version": "0.1.6",
+  "owner_publication_reported": true,
+  "production_verification": "postpublication-verification.json",
+  "genuine_trusted_runtime_and_frozen": true
+}

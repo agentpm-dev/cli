@@ -1,0 +1,118 @@
+{
+  "tool_id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+  "tool_version_id": 69,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "mcp-tool-server",
+  "tool_slug": "@zack/mcp-tool-server",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "mcp-tool-server",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "template": {
+      "stack": [
+        "mcp"
+      ],
+      "use_case": "mcp",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "mcp-tool-server",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "server_label",
+          "required": true,
+          "description": "Human-readable label used in the generated README and sample MCP requests."
+        },
+        {
+          "name": "sample_doc_path",
+          "default": "sample-inputs/hello.md",
+          "required": true,
+          "description": "Sample local document path used in the generated README tool-call examples."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Create local env file",
+          "command": "cp .env.example .env.local"
+        },
+        {
+          "label": "Start the MCP server",
+          "command": "agentpm serve --mcp"
+        }
+      ],
+      "dependencies": {
+        "tools": [
+          {
+            "name": "@zack/document-convert",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.8"
+          },
+          {
+            "name": "@zack/translate-text",
+            "version": "0.1.4"
+          }
+        ],
+        "agents": []
+      },
+      "display_name": "MCP Tool Server",
+      "execution_surfaces": [
+        "agentpm-serve-mcp"
+      ]
+    },
+    "description": "Starter MCP tool server backed by a curated local AgentPM tool set."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Starter MCP tool server backed by a curated local AgentPM tool set.",
+  "latest_published_ts": "2026-06-07T01:10:07.732668Z",
+  "latest_version": "0.1.0",
+  "installs_last_7d": 0,
+  "installs_all_time": 1,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "tool_version_id": 56,
+      "tool_slug": "@zack/document-convert",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 35,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.8"
+    },
+    {
+      "tool_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "tool_version_id": 32,
+      "tool_slug": "@zack/translate-text",
+      "version": "0.1.4"
+    }
+  ],
+  "resolved_agent_dependencies": [],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

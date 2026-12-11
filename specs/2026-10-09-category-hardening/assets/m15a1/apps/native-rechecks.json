@@ -1,0 +1,57 @@
+[
+  {
+    "workspace": "agent-app-python",
+    "label": "uv-sync",
+    "exit_code": 0,
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ]
+  },
+  {
+    "workspace": "agent-app-python",
+    "label": "orchestration-imports",
+    "exit_code": 0,
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-c",
+      "from langchain.agents import AgentExecutor, create_react_agent; from langchain import hub; import app.callbacks"
+    ]
+  },
+  {
+    "workspace": "agent-app-node",
+    "label": "build",
+    "exit_code": 0,
+    "argv": [
+      "pnpm",
+      "build"
+    ]
+  },
+  {
+    "workspace": "agent-app-node",
+    "label": "typecheck",
+    "exit_code": 0,
+    "argv": [
+      "pnpm",
+      "exec",
+      "tsc",
+      "--noEmit"
+    ]
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "sdk-smoke",
+    "exit_code": 0,
+    "argv": [
+      "pnpm",
+      "sdk:smoke"
+    ]
+  }
+]

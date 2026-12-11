@@ -1,0 +1,294 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/cli-automation-worker",
+      "version": "0.1.1",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-cli-automation-worker-builder-7wwhhtx3/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-cli-automation-worker-released-gn21imcn/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "version": "0.1.2",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-harness-minimal-agent-builder-8c19ke6g/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-harness-minimal-agent-released-k1eg8o8y/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "version": "0.1.2",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-harness-provider-lab-builder-au372v8f/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-harness-provider-lab-released-45fpxk3c/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "version": "0.1.1",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "scan_status": "queued",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-mcp-tool-server-builder-zd0fp5z_/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-mcp-tool-server-released-vtkl1x5j/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "version": "0.1.2",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "scan_status": "queued",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-research-assistant-node-builder-4e6i0wur/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-research-assistant-node-released-y9_3cjoe/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "version": "0.1.4",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "scan_status": "queued",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-triage-worker-python-builder-qukxmm4b/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-triage-worker-python-released-_aip6djq/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "version": "0.1.9",
+      "published_digest_matches_tested_archive": true,
+      "readme_matches_source": true,
+      "registry_author_signature_and_attestation": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "old_digest_preserved": true,
+      "clients": [
+        {
+          "client": "builder",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-builder-097fv52p/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "both_local_agents_strict_lint": "pass",
+          "sentiment_pin": "0.1.6",
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        },
+        {
+          "client": "released",
+          "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-support-assistant-workspace-released-z3uocz3o/generated-project",
+          "generated_archive_integrity_matches": true,
+          "root_standard_explicit": true,
+          "both_local_agents_strict_lint": "pass",
+          "sentiment_pin": "0.1.6",
+          "strict_lint": "pass",
+          "scaffold_tests": "pass",
+          "trusted_install": "pass",
+          "frozen_lock_byte_identical": true,
+          "selected_graph_matches_prepared_candidate": true
+        }
+      ]
+    }
+  ],
+  "package_count": 7,
+  "builder_and_released_cli_each": true,
+  "owner_publication_reported": true,
+  "owner_web_acceptance": true,
+  "scope": "Seven exact public Template releases; original per-Template command logs remain in the linked source evidence.",
+  "source_evidence": [
+    "postpublication-verification.json",
+    "support-assistant-workspace/postpublication-verification.json",
+    "support-assistant-workspace/postpublication-final-checks.json"
+  ],
+  "builder_publications": 0,
+  "live_provider_calls": 0
+}

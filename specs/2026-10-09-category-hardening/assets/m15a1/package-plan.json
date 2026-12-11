@@ -1,9 +1,9 @@
 {
   "planning_only": false,
   "owner_requested_transitive_consumer_updates": true,
-  "package_count": 27,
+  "package_count": 28,
   "package_counts_by_kind": {
-    "tool": 10,
+    "tool": 11,
     "skill": 3,
     "knowledge": 1,
     "memory": 1,
@@ -51,7 +51,8 @@
       "verification_status": "complete",
       "release_reason": "Already declares APDS; no Card applies; unchanged source builds byte-identical published content.",
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/issue-triage-playbook",
@@ -91,7 +92,8 @@
       "verification_status": "complete",
       "release_reason": "Already declares APDS; no Card applies; unchanged source builds byte-identical published content.",
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/devwork-maintainer-guide",
@@ -137,7 +139,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
       "registry_version_id": 143,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/devwork-maintainer-state",
@@ -180,7 +183,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
       "registry_version_id": 144,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/devwork-maintainer-style",
@@ -223,7 +227,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
       "registry_version_id": 145,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/devwork-triage-loop",
@@ -266,7 +271,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
       "registry_version_id": 146,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/web-page-extract",
@@ -320,7 +326,8 @@
       "published_version": "0.1.4",
       "published_artifact_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
       "registry_version_id": 149,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/robots-aware-crawl",
@@ -374,7 +381,8 @@
       "published_version": "0.1.3",
       "published_artifact_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
       "registry_version_id": 150,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/document-convert",
@@ -424,7 +432,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
       "registry_version_id": 151,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/table-extract",
@@ -474,7 +483,8 @@
       "published_version": "0.1.1",
       "published_artifact_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
       "registry_version_id": 152,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/markdown-chunk",
@@ -524,7 +534,8 @@
       "published_version": "0.1.2",
       "published_artifact_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
       "registry_version_id": 153,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/research-brief-playbook",
@@ -614,7 +625,8 @@
       "registry_version_id": 154,
       "prepared_archive_sha256": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
       "publication_state": "published; no pending publish handoff",
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/devwork-copilot",
@@ -698,10 +710,13 @@
       "postpublication_evidence": "agent-closeout/publication-install-verification.json",
       "owner_web_acceptance": true,
       "owner_local_markdown_preview_acceptance": true,
-      "github_camo_verified": false,
-      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "github_camo_verified": true,
+      "github_camo_gate": "Completed: owner verified all three Cards on GitHub.",
       "postpublication_old_digest_preserved": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "github_camo_verification_source": "owner-reported",
+      "github_acceptance_evidence": "agent-closeout/github-readme-owner-acceptance.json",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/csv-query",
@@ -753,7 +768,8 @@
       "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
       "owner_publication_reported": true,
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/json-transform",
@@ -805,7 +821,8 @@
       "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
       "owner_publication_reported": true,
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/slack-post-message",
@@ -856,7 +873,8 @@
       "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
       "owner_publication_reported": true,
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/translate-text",
@@ -907,7 +925,8 @@
       "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
       "owner_publication_reported": true,
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/slack-status-update",
@@ -965,7 +984,8 @@
       "postpublication_evidence": "ops-repair-batch/postpublication-verification.json",
       "owner_publication_reported": true,
       "owner_web_acceptance": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/ops-console",
@@ -1029,10 +1049,13 @@
       "postpublication_evidence": "agent-closeout/publication-install-verification.json",
       "owner_web_acceptance": true,
       "owner_local_markdown_preview_acceptance": true,
-      "github_camo_verified": false,
-      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "github_camo_verified": true,
+      "github_camo_gate": "Completed: owner verified all three Cards on GitHub.",
       "postpublication_old_digest_preserved": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "github_camo_verification_source": "owner-reported",
+      "github_acceptance_evidence": "agent-closeout/github-readme-owner-acceptance.json",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/research-console",
@@ -1091,10 +1114,13 @@
       "postpublication_evidence": "agent-closeout/publication-install-verification.json",
       "owner_web_acceptance": true,
       "owner_local_markdown_preview_acceptance": true,
-      "github_camo_verified": false,
-      "github_camo_gate": "Shared post-push acceptance; explicitly deferred by owner before Templates",
+      "github_camo_verified": true,
+      "github_camo_gate": "Completed: owner verified all three Cards on GitHub.",
       "postpublication_old_digest_preserved": true,
-      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website."
+      "owner_web_acceptance_source": "Owner confirms all packages through research-console are published and look correct on the website.",
+      "github_camo_verification_source": "owner-reported",
+      "github_acceptance_evidence": "agent-closeout/github-readme-owner-acceptance.json",
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/cli-automation-worker",
@@ -1146,7 +1172,17 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.1"
+      "target_version": "0.1.1",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.1",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/harness-minimal-agent",
@@ -1191,7 +1227,17 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.2"
+      "target_version": "0.1.2",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.2",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/harness-provider-lab",
@@ -1239,7 +1285,17 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.2"
+      "target_version": "0.1.2",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "3d937c77a155ac20873ba4dc77a5152d95dae0a028abd799677a6738b02d384e",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.2",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/mcp-tool-server",
@@ -1260,6 +1316,12 @@
           "identity": "@zack/document-convert",
           "version": "0.1.0",
           "new_version": "0.1.1"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/translate-text",
+          "version": "0.1.4",
+          "new_version": "0.1.5"
         }
       ],
       "reference_files": [
@@ -1269,7 +1331,8 @@
         "template-packages/mcp-tool-server/template/tests/test_scaffold.py"
       ],
       "specific_tasks": [
-        "Update the Template and version-bearing payload/README/test references to the new summarizer. Preserve MCP server behavior and environment guidance; scaffolding must not start the server or run authored commands automatically."
+        "Update the Template and version-bearing payload/README/test references to the new summarizer. Preserve MCP server behavior and environment guidance; scaffolding must not start the server or run authored commands automatically.",
+        "Synchronize already-published translate-text0.1.5 in this Template or its local Agent payload, preserving all unselected pins."
       ],
       "readme_completion_gate": {
         "timing": "during this package work, before publication",
@@ -1290,7 +1353,17 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.1"
+      "target_version": "0.1.1",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "b433e5615222e6bddce0d83d40ab56350b857ce20108471271ee88c46bf1dc0f",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.1",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/research-assistant-node",
@@ -1335,6 +1408,12 @@
           "identity": "@zack/markdown-chunk",
           "version": "0.1.0",
           "new_version": "0.1.2"
+        },
+        {
+          "field": "tools",
+          "identity": "@zack/translate-text",
+          "version": "0.1.4",
+          "new_version": "0.1.5"
         }
       ],
       "reference_files": [
@@ -1342,7 +1421,8 @@
         "template-packages/research-assistant-node/agent.json"
       ],
       "specific_tasks": [
-        "Update the Template and any generated app/README/test references to the new summarizer. Keep the current Node orchestration, SDK interfaces and unselected Tool pins; do not blindly replace the separately customized research app with Template output."
+        "Update the Template and any generated app/README/test references to the new summarizer. Keep the current Node orchestration, SDK interfaces and unselected Tool pins; do not blindly replace the separately customized research app with Template output.",
+        "Synchronize already-published translate-text0.1.5 in this Template or its local Agent payload, preserving all unselected pins."
       ],
       "readme_completion_gate": {
         "timing": "during this package work, before publication",
@@ -1363,7 +1443,49 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.2"
+      "target_version": "0.1.2",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "df8879f584ea6d68b1d0e0591ed004001c1bf448045f0e0b8b579db312b77bc9",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.2",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
+    },
+    {
+      "identity": "@zack/sentiment-analysis",
+      "kind": "tool",
+      "directory": "tools-python/sentiment-analysis",
+      "current_published_version": "0.1.5",
+      "proposed_new_version": "0.1.6",
+      "target_version": "0.1.6",
+      "release_action": "republish",
+      "standard_action": "add explicit agentpm / 1.0.0 and pinned schema",
+      "dependency_updates": [],
+      "specific_tasks": [
+        "Repair missing declared README/LICENSE in archive.",
+        "Use module entrypoint without path injection; preserve VADER I/O and score thresholds.",
+        "Declare VADER Python runtime dependency and prepare portable lock.",
+        "Prepare and validate final archive, then stop for owner CLI publication.",
+        "After publication/verification, update support local Agent; existing consumer updates stay in their own steps."
+      ],
+      "card_required": false,
+      "verification_status": "complete",
+      "owner_authorization": "User requests this repair task immediately above support and preparation only, 2026-12-10.",
+      "preparation_evidence": "sentiment-analysis/final-summary.json",
+      "prepared_archive_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+      "published_new_version": true,
+      "execution_status": "published_verified",
+      "published_version": "0.1.6",
+      "published_artifact_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+      "registry_version_id": 169,
+      "postpublication_evidence": "sentiment-analysis/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     },
     {
       "identity": "@zack/support-assistant-workspace",
@@ -1384,6 +1506,18 @@
           "identity": "@zack/ops-console",
           "version": "0.1.1",
           "new_version": "0.1.6"
+        },
+        {
+          "field": "template/agents/answer-drafter.agent.json/tools",
+          "identity": "@zack/translate-text",
+          "version": "0.1.4",
+          "new_version": "0.1.5"
+        },
+        {
+          "field": "template/agents/escalation-reviewer.agent.json/tools",
+          "identity": "@zack/sentiment-analysis",
+          "version": "0.1.5",
+          "new_version": "0.1.6"
         }
       ],
       "reference_files": [
@@ -1395,7 +1529,8 @@
       ],
       "specific_tasks": [
         "Add `standard` and pinned `$schema` hints to `template/agents/answer-drafter.agent.json` and `template/agents/escalation-reviewer.agent.json`. They remain local generated Agent definitions at their own existing versions, not two additional Registry releases or Card identities.",
-        "Update the Template dependency pins and `template/app/main.py::SUMMARY_SPEC`, README examples and scaffold tests. Keep the existing support Loop/Knowledge/Memory/Profile and local-role behavior; no recursive multi-agent execution feature is introduced."
+        "Update the Template dependency pins and `template/app/main.py::SUMMARY_SPEC`, README examples and scaffold tests. Keep the existing support Loop/Knowledge/Memory/Profile and local-role behavior; no recursive multi-agent execution feature is introduced.",
+        "Synchronize already-published translate-text0.1.5 in this Template or its local Agent payload, preserving all unselected pins."
       ],
       "readme_completion_gate": {
         "timing": "during this package work, before publication",
@@ -1416,7 +1551,20 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.9"
+      "target_version": "0.1.9",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/support-assistant-workspace/retry-final-summary.json",
+      "prepared_archive_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+      "verification_status": "complete",
+      "dependency_failures": [],
+      "current_build_directory": "templates/support-assistant-workspace/retry-build",
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json",
+      "published_new_version": true,
+      "published_version": "0.1.9",
+      "published_artifact_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+      "postpublication_evidence": "templates/support-assistant-workspace/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true
     },
     {
       "identity": "@zack/triage-worker-python",
@@ -1468,7 +1616,17 @@
       },
       "card_required": false,
       "release_action": "republish",
-      "target_version": "0.1.4"
+      "target_version": "0.1.4",
+      "execution_status": "published_verified",
+      "preparation_evidence": "templates/final-summary.json",
+      "prepared_archive_sha256": "a96ec637b7af4ffe01b9e6e06ff522c4e82bc1181fec8672d5acd8cd15c7bbc2",
+      "verification_status": "complete",
+      "published_new_version": true,
+      "published_version": "0.1.4",
+      "postpublication_evidence": "templates/postpublication-verification.json",
+      "postpublication_old_digest_preserved": true,
+      "owner_web_acceptance": true,
+      "owner_web_acceptance_evidence": "package-closeout/owner-web-acceptance.json"
     }
   ],
   "consumer_workspaces": {
@@ -1486,14 +1644,14 @@
   "versions_are_proposals_not_reservations": true,
   "initial_starter_candidate": "@zack/devwork-copilot@0.1.11",
   "starter_selection_is_configurable_in_M15B_not_hardcoded": true,
-  "execution_cadence": "Owner-authorized three-Agent preparation; four newly requested Tool repair tasks placed after Devwork, plus the required Slack Skill pin step. Repairs unstarted; publication is owner-run.",
+  "execution_cadence": "Owner-authorized seven-Template batch prepared; six owner-published versions verified, support held. Additional Tool repair remains unstarted pending scope decision.",
   "card_scope": "republished Agent Packages only, owner-confirmed 2026-12-09",
   "card_package_identities": [
     "@zack/devwork-copilot",
     "@zack/ops-console",
     "@zack/research-console"
   ],
-  "planned_release_count": 27,
+  "planned_release_count": 28,
   "verified_reuse_count": 2,
   "release_counts_by_kind": {
     "knowledge": 1,
@@ -1503,15 +1661,15 @@
     "skill": 2,
     "agent": 3,
     "template": 7,
-    "tool": 11
+    "tool": 12
   },
-  "execution_status": "All 20 non-Template package entries through research-console are published/verified or reused; seven Templates and selected consumers remain. Owner web/local Markdown acceptance recorded. Shared real GitHub/Camo gate remains open for owner push before Templates.",
+  "execution_status": "All28 package items, ten consumers and six scoped docs complete; additional examples explicitly excluded. Owner confirms featured config and Card privacy/cache verification. Final whole-milestone review/CI remain.",
   "publication_method": "owner-run direct CLI publish; prepare and validate each package, then stop for owner publication",
   "github_release_tags_optional": true,
   "normal_example_registry_selection": "Use released CLI production default, no redundant BASE_URL export or flag.",
   "initial_plan_date": "2026-12-08",
-  "execution_updated_date": "2026-12-09",
-  "planned_release_identity_count": 25,
+  "execution_updated_date": "2026-12-10",
+  "planned_release_identity_count": 26,
   "intermediate_node_publications": {
     "@zack/web-page-extract": {
       "version": "0.1.3",
@@ -1526,8 +1684,34 @@
       "source": "new-release-security.json"
     }
   },
-  "completed_package_items": 20,
-  "remaining_package_items": 7,
-  "owner_new_version_publications_observed": 20,
-  "current_execution_evidence": "agent-closeout/final-summary.json"
+  "completed_package_items": 28,
+  "remaining_package_items": 0,
+  "owner_new_version_publications_observed": 28,
+  "current_execution_evidence": "docs/summary.json",
+  "template_preparation_status": {
+    "prepared": 7,
+    "published_verified": 7,
+    "ready_for_owner_publication": 0,
+    "held": 0,
+    "evidence": "package-closeout/final-summary.json"
+  },
+  "template_execution_status": {
+    "date": "2026-12-10",
+    "prepared": 7,
+    "published_verified": 7,
+    "ready_for_owner_publication": 0,
+    "held_nested_dependency": 0,
+    "evidence": "package-closeout/final-summary.json",
+    "historical_inventory_preserved": true
+  },
+  "package_phase_complete": true,
+  "milestone_complete": false,
+  "consumer_phase_complete": true,
+  "completed_consumer_workspaces": 10,
+  "consumer_execution_evidence": "apps/summary.json",
+  "shared_docs_complete": true,
+  "additional_example_scope": "additional-example-scope-decision.json",
+  "featured_config_owner_complete": true,
+  "card_privacy_cache_owner_verified": true,
+  "builder_verification_complete": true
 }

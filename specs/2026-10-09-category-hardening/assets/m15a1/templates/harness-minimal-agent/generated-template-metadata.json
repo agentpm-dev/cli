@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-11T02:29:19.533695+00:00",
+  "kind": "template",
+  "name": "harness-minimal-agent",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-minimal-agent-8_6fwjd2",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "default_repository_scope": "agentpm-dev/agentpm-examples",
+    "default_user_scope": "local-maintainer",
+    "ollama_model": "llama3.1",
+    "openai_model": "gpt-4o-mini",
+    "project_name": "generated-project",
+    "workspace_label": "Minimal Harness Agent"
+  },
+  "version": "0.1.2"
+}

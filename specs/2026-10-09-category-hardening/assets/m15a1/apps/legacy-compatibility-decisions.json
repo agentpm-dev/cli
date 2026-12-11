@@ -1,0 +1,19 @@
+{
+  "legacy_python": "Bound existing LangChain/adapter requirements below1 to preserve existing AgentExecutor/ReAct APIs.",
+  "legacy_node": "Correct callback types and prompt generic; explicitly declare core0.2 and use its compatible OpenAI0.2 adapter. Fresh independent pnpm install, build, strict typecheck and five real SDK Tools pass; keep actual orchestration.",
+  "unused_declarations_removed": [
+    {
+      "name": "@zack/html-to-markdown"
+    },
+    {
+      "name": "@zack/http-fetch"
+    },
+    {
+      "name": "@zack/pdf-to-text"
+    }
+  ],
+  "reason": "The documented/implemented Node workflow loads exactly five other Tools. Unused historical html-to-markdown0.1.1 fails safe CLI extraction; no newer public release exists. Removing unused declarations aligns the app manifest without adding a new package publication.",
+  "registry_artifacts_modified": false,
+  "agentpm_security_checks_bypassed": false,
+  "legacy_node_direct_dependency": "Declare @langchain/core ^0.2.36 because the existing app imports its tools, callbacks and prompts directly; do not depend on incidental workspace hoisting."
+}

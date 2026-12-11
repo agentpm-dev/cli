@@ -1,0 +1,9 @@
+Using CPython 3.11.16
+Creating virtual environment at: .venv
+Resolved 5 packages in 461ms
+Prepared 2 packages in 121ms
+Installed 4 packages in 4ms
+ + agentpm==0.1.18
+ + click==8.5.1
+ + python-dotenv==1.2.4
+ + semver==3.2.1

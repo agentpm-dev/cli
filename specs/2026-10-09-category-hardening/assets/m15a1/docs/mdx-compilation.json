@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "pages": [
+    {
+      "file": "advanced/environment-variables.mdx",
+      "status": "pass"
+    },
+    {
+      "file": "advanced/harness-config.mdx",
+      "status": "pass"
+    },
+    {
+      "file": "advanced/harness-providers.mdx",
+      "status": "pass"
+    },
+    {
+      "file": "cli/harness.mdx",
+      "status": "pass"
+    },
+    {
+      "file": "examples/example-project.mdx",
+      "status": "pass"
+    },
+    {
+      "file": "getting-started/quickstart.mdx",
+      "status": "pass"
+    }
+  ]
+}

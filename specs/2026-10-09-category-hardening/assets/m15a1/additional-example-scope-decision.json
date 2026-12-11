@@ -1,0 +1,34 @@
+{
+  "status": "recorded",
+  "observed_at": "2026-12-11T03:58:35.083957+00:00",
+  "decision": "Keep the additional MCP-bridge Template/workspace and Slack export workflow outside the approved28-package/ten-consumer scope. No further publication, repin or source change in this milestone.",
+  "authorization": "Owner requested completion of the remaining scope decision; existing approved scope and no-expansion requirement remain authoritative.",
+  "rationale": "These are additional examples outside the selected publication and consumer inventory. Existing legacy versions/pins are preserved. Future refresh requires a separate explicit scope; no automatic new milestone assignment.",
+  "examples": [
+    {
+      "directory": "template-packages/harness-mcp-bridge",
+      "manifest_sha256": "13c6c66011c28014a134202c870f02618a346214f7f47e3e597b96eef0c8e4e1",
+      "matches_original_inventory": true,
+      "tracked_worktree_unchanged": true,
+      "action": "exclude_from_M15A.1",
+      "publish_or_repin": false
+    },
+    {
+      "directory": "app-harness-mcp-bridge",
+      "manifest_sha256": "051c44841b760f6a9fa482ddbc26de11cf9a215130a670cf374a3c948a76ec7a",
+      "matches_original_inventory": true,
+      "tracked_worktree_unchanged": true,
+      "action": "exclude_from_M15A.1",
+      "publish_or_repin": false
+    },
+    {
+      "directory": "skill-workflow-slack-post-message",
+      "manifest_sha256": "a70c83be0b1371efbd0385fa2980748223dec924a316a91d4e2363a5876d1839",
+      "matches_original_inventory": true,
+      "tracked_worktree_unchanged": true,
+      "action": "exclude_from_M15A.1",
+      "publish_or_repin": false
+    }
+  ],
+  "existing_doc_index_links": "Preserved as historical/additional examples; not represented as newly refreshed or newly APDS-verified."
+}

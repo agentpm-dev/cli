@@ -1,5 +1,5 @@
 {
-  "status": "non_template_package_closeout_complete_postpush_card_gate_open",
+  "status": "builder_complete_pending_milestone_review_ci",
   "date": "2026-12-08",
   "examples_head": "0c41db984e9abeeec7170d45db82e4d4cec5e77a",
   "manifest_files": 74,
@@ -40,9 +40,8 @@
     "inventory_links_resolve": "pass"
   },
   "remaining": [
-    "Shared post-push GitHub/Camo rendering, narrow layout, destination, privacy and cache observation for the three Agent READMEs.",
-    "Seven selected Templates and ten consumer workspaces, plus already-recorded additional consumer scope decisions.",
-    "Shared milestone docs/config synchronization, Template compatibility and overall review/CI acceptance remain open."
+    "Whole-milestone independent Claude review",
+    "Hosted CI for the final changeset"
   ],
   "readme_execution_clarification": {
     "date": "2026-12-09",
@@ -105,11 +104,11 @@
       "source": "new-release-security.json"
     }
   },
-  "completed_package_items": 20,
-  "remaining_package_items": 7,
+  "completed_package_items": 28,
+  "remaining_package_items": 0,
   "new_publications_definition": "Builder publications; owner publications recorded separately.",
-  "owner_new_version_publications_observed": 20,
-  "published_new_identities": 18,
+  "owner_new_version_publications_observed": 28,
+  "published_new_identities": 26,
   "published_new_releases": {
     "@zack/devwork-maintainer-guide": "0.1.1",
     "@zack/devwork-maintainer-state": "0.1.1",
@@ -120,7 +119,23 @@
     "@zack/document-convert": "0.1.1",
     "@zack/table-extract": "0.1.1",
     "@zack/markdown-chunk": "0.1.2",
-    "@zack/research-brief-playbook": "0.1.1"
+    "@zack/research-brief-playbook": "0.1.1",
+    "@zack/devwork-copilot": "0.1.11",
+    "@zack/csv-query": "0.1.5",
+    "@zack/json-transform": "0.1.2",
+    "@zack/slack-post-message": "0.1.3",
+    "@zack/translate-text": "0.1.5",
+    "@zack/slack-status-update": "0.1.1",
+    "@zack/ops-console": "0.1.6",
+    "@zack/research-console": "0.1.3",
+    "@zack/cli-automation-worker": "0.1.1",
+    "@zack/harness-minimal-agent": "0.1.2",
+    "@zack/harness-provider-lab": "0.1.2",
+    "@zack/mcp-tool-server": "0.1.1",
+    "@zack/research-assistant-node": "0.1.2",
+    "@zack/sentiment-analysis": "0.1.6",
+    "@zack/support-assistant-workspace": "0.1.9",
+    "@zack/triage-worker-python": "0.1.4"
   },
   "prepared_agent_versions": {
     "@zack/devwork-copilot": "0.1.11",
@@ -154,5 +169,34 @@
   },
   "owner_agent_web_acceptance": true,
   "owner_local_readme_acceptance": true,
-  "github_camo_acceptance": "pending owner examples repo push, then verify before Templates"
+  "github_camo_acceptance": "Owner-reported actual GitHub rendering accepted for all three Agent READMEs.",
+  "github_acceptance_evidence": "agent-closeout/github-readme-owner-acceptance.json",
+  "template_execution_status": {
+    "date": "2026-12-10",
+    "prepared": 7,
+    "published_verified": 7,
+    "ready_for_owner_publication": 0,
+    "held_nested_dependency": 0,
+    "evidence": "package-closeout/final-summary.json",
+    "historical_inventory_preserved": true
+  },
+  "current_execution_evidence": "docs/summary.json",
+  "sentiment_repair_authorization": {
+    "date": "2026-12-10",
+    "identity": "@zack/sentiment-analysis",
+    "version": "0.1.6",
+    "position": "before support-assistant-workspace",
+    "state": "published and independently verified; support0.1.9 ready"
+  },
+  "package_phase_complete": true,
+  "milestone_complete": false,
+  "owner_package_web_acceptance": true,
+  "consumer_phase_complete": true,
+  "completed_consumer_workspaces": 10,
+  "consumer_execution_evidence": "apps/summary.json",
+  "shared_docs_complete": true,
+  "additional_example_scope": "additional-example-scope-decision.json",
+  "featured_config_owner_complete": true,
+  "card_privacy_cache_owner_verified": true,
+  "builder_verification_complete": true
 }

@@ -1,0 +1,5 @@
+
+> agentpm-examples-agent-app-research-node@0.1.0 sdk:smoke /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node
+> tsx src/sdk-smoke.ts /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-docs-jg_9l2zo/node-sdk-consumer
+
+{"skill":"0.1.1","tool":"@zack/summarize-text@0.1.11","output":{"error":{"code":"INPUT_MISSING_API_KEY","message":"OPENAI_API_KEY is not set"},"ok":false}}
