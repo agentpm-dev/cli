@@ -1,0 +1,516 @@
+{
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z",
+  "candidate": "@zack/devwork-copilot@0.1.11",
+  "commands": [
+    {
+      "label": "candidate-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 6.379
+    },
+    {
+      "label": "candidate-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.229
+    },
+    {
+      "label": "candidate-no-key-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.279
+    },
+    {
+      "label": "candidate-live-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.258
+    },
+    {
+      "label": "candidate-live-run",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--headless",
+        "--input-file",
+        "starter-prompt.txt",
+        "--report",
+        "reports/first-run.json"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 9.86
+    }
+  ],
+  "publications": 0,
+  "no_key_preflight": {
+    "status": "failed",
+    "diagnostics": [
+      {
+        "severity": "fatal",
+        "code": "model_provider_not_ready",
+        "message": "Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.",
+        "path": "agentpm.harness.json#/model/provider"
+      },
+      {
+        "severity": "suppressed",
+        "code": "knowledge_backend_unavailable",
+        "message": "Knowledge `@zack/devwork-maintainer-guide` is unavailable in this local runtime: installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true. This is not an APDS definition verdict.",
+        "path": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json"
+      }
+    ],
+    "mcp_exports": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "restart": {
+        "max_attempts": 1,
+        "backoff_ms": 250
+      },
+      "surfaces": []
+    },
+    "mcp_imports": {
+      "enabled": false,
+      "servers": []
+    },
+    "supported_standards": [
+      {
+        "id": "agentpm",
+        "version": "1.0.0"
+      }
+    ],
+    "apds": {
+      "status": "conformant",
+      "checked_levels": ["standalone", "resolved"],
+      "artifacts": [
+        {
+          "artifact_id": "knowledge:@zack/devwork-maintainer-guide@0.1.1",
+          "file": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-KNOW-001",
+            "APDS-KNOW-003"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "loop:@zack/devwork-triage-loop@0.1.1",
+          "file": ".agentpm/loops/zack/devwork-triage-loop/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-LOOP-001",
+            "APDS-LOOP-002",
+            "APDS-LOOP-005",
+            "APDS-LOOP-006"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "memory:@zack/devwork-maintainer-state@0.1.1",
+          "file": ".agentpm/memory/zack/devwork-maintainer-state/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-MEM-001",
+            "APDS-MEM-003",
+            "APDS-MEM-004",
+            "APDS-MEM-005",
+            "APDS-MEM-007",
+            "APDS-MEM-008",
+            "APDS-MEM-010"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "profile:@zack/devwork-maintainer-style@0.1.1",
+          "file": ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-PROFILE-001"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "agent:@zack/devwork-copilot@0.1.11",
+          "file": ".agentpm/agents/zack/devwork-copilot/0.1.11/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-BIND-001",
+            "APDS-BIND-002",
+            "APDS-BIND-005",
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-002",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-KNOW-001",
+            "APDS-KNOW-003",
+            "APDS-LOOP-001",
+            "APDS-LOOP-002",
+            "APDS-LOOP-005",
+            "APDS-LOOP-006",
+            "APDS-MEM-001",
+            "APDS-MEM-003",
+            "APDS-MEM-004",
+            "APDS-MEM-005",
+            "APDS-MEM-007",
+            "APDS-MEM-008",
+            "APDS-MEM-010",
+            "APDS-PROFILE-001",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "skill:@zack/issue-triage-playbook@0.1.1",
+          "file": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "tool:@zack/github-issues@0.1.2",
+          "file": ".agentpm/tools/zack/github-issues/0.1.2/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "tool:@zack/summarize-text@0.1.11",
+          "file": ".agentpm/tools/zack/summarize-text/0.1.11/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        }
+      ],
+      "runner_evaluated": false
+    },
+    "harness_support": "limited",
+    "local_readiness": "not_ready"
+  },
+  "live_preflight": {
+    "status": "ready",
+    "diagnostics": [
+      {
+        "severity": "suppressed",
+        "code": "knowledge_backend_unavailable",
+        "message": "Knowledge `@zack/devwork-maintainer-guide` is unavailable in this local runtime: installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true. This is not an APDS definition verdict.",
+        "path": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json"
+      }
+    ],
+    "mcp_exports": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "restart": {
+        "max_attempts": 1,
+        "backoff_ms": 250
+      },
+      "surfaces": []
+    },
+    "mcp_imports": {
+      "enabled": false,
+      "servers": []
+    },
+    "supported_standards": [
+      {
+        "id": "agentpm",
+        "version": "1.0.0"
+      }
+    ],
+    "apds": {
+      "status": "conformant",
+      "checked_levels": ["standalone", "resolved"],
+      "artifacts": [
+        {
+          "artifact_id": "knowledge:@zack/devwork-maintainer-guide@0.1.1",
+          "file": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-KNOW-001",
+            "APDS-KNOW-003"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "loop:@zack/devwork-triage-loop@0.1.1",
+          "file": ".agentpm/loops/zack/devwork-triage-loop/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-LOOP-001",
+            "APDS-LOOP-002",
+            "APDS-LOOP-005",
+            "APDS-LOOP-006"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "memory:@zack/devwork-maintainer-state@0.1.1",
+          "file": ".agentpm/memory/zack/devwork-maintainer-state/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-MEM-001",
+            "APDS-MEM-003",
+            "APDS-MEM-004",
+            "APDS-MEM-005",
+            "APDS-MEM-007",
+            "APDS-MEM-008",
+            "APDS-MEM-010"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "profile:@zack/devwork-maintainer-style@0.1.1",
+          "file": ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-PROFILE-001"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "agent:@zack/devwork-copilot@0.1.11",
+          "file": ".agentpm/agents/zack/devwork-copilot/0.1.11/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-BIND-001",
+            "APDS-BIND-002",
+            "APDS-BIND-005",
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-002",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-KNOW-001",
+            "APDS-KNOW-003",
+            "APDS-LOOP-001",
+            "APDS-LOOP-002",
+            "APDS-LOOP-005",
+            "APDS-LOOP-006",
+            "APDS-MEM-001",
+            "APDS-MEM-003",
+            "APDS-MEM-004",
+            "APDS-MEM-005",
+            "APDS-MEM-007",
+            "APDS-MEM-008",
+            "APDS-MEM-010",
+            "APDS-PROFILE-001",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "skill:@zack/issue-triage-playbook@0.1.1",
+          "file": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "tool:@zack/github-issues@0.1.2",
+          "file": ".agentpm/tools/zack/github-issues/0.1.2/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        },
+        {
+          "artifact_id": "tool:@zack/summarize-text@0.1.11",
+          "file": ".agentpm/tools/zack/summarize-text/0.1.11/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "evaluated_rules": [
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-TOOL-002"
+          ],
+          "unevaluated": []
+        }
+      ],
+      "runner_evaluated": false
+    },
+    "harness_support": "limited",
+    "local_readiness": "limited"
+  },
+  "run_report_path": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z/reports/first-run.json",
+  "lock_sha256": "193df3190b043de6b6eff20909210cc6f3f7c0dad9e9de88c115c2b3ed1dbc49",
+  "status": "evaluated"
+}

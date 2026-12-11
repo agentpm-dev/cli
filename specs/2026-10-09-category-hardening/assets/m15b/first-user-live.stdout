@@ -1,0 +1,5 @@
+{
+  "next_action": "Add a regression test before merging a fix to ensure this behavior doesn't recur.",
+  "problem": "Changing search filters sometimes causes all results to disappear. This issue can be reproduced on both mobile and desktop versions of the application.",
+  "workaround": "Refreshing the page restores the search results."
+}

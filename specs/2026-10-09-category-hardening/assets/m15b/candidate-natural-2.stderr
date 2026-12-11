@@ -1,0 +1,29 @@
+AgentPM Harness preflight
+Harness supported APDS standards: agentpm / 1.0.0
+APDS definition (standalone/resolved checks): conformant; Runner behavior not evaluated.
+Harness support: limited; local runtime readiness: limited.
+Workspace: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z
+Lockfile: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z/agent.lock
+State dir: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z/.agentpm-state
+Config: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z/agentpm.harness.json
+Agent: @zack/devwork-copilot@0.1.11
+Loop: @zack/devwork-triage-loop@0.1.1
+Resolved packages: 8
+Runtime scopes: 2
+Consumer context: maintainer-context.md (Available), 250 bytes, ~63 tokens, sha256:7901596c313b02908aa142d51103032c7053aa553f6492c42971cf3152797102
+
+Static capabilities:
+- available: 5
+- pending runtime activation: 2
+
+MCP exports:
+- enabled: true
+- host: 127.0.0.1
+- restart: max_attempts=1, backoff_ms=250
+- surfaces: none
+
+Diagnostics:
+- [suppressed] knowledge_backend_unavailable (.agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json) — Knowledge `@zack/devwork-maintainer-guide` is unavailable in this local runtime: installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true. This is not an APDS definition verdict.
+
+Status: Ready
+Execution: starting one-shot headless run after preflight.

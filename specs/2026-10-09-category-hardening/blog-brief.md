@@ -314,3 +314,7 @@ M15A.1 remaining-Agent retry: the five repairs are now genuinely published, with
 
 
 M15A.1 package close-out through Research: twenty non-Template package items are now published/verified or reused, with actual new-Agent trusted installs/frozen replay and immutable original graphs. Ops retains honest legacy incomplete evidence; Research remains valid without a Loop. Owner website/local Markdown preview acceptance is complete. GitHub/Camo is an explicitly deferred shared checkpoint after the source push and before Templates, so do not claim that acceptance, the whole milestone or a first-run outcome yet.
+
+## First-run Agent guide follow-up
+
+Potential later angle: an owner-curated, replaceable first-run Agent can use a natural developer task without forcing Tool calls. Keep natural-run evidence separate from explicit Component capability checks; explain install/definition support versus local readiness and show measured setup/cost honestly. The builder implemented the guide and independent selector; independent fresh-user review remains pending. This is an engineering content lead for the planning pipeline, not a drafted blog or a claim of adoption.

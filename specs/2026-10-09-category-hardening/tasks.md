@@ -2296,23 +2296,25 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 
 **Implementation checklist**
 
-- [ ] Inventory example repo and Registry candidates against first-run requirements.
-- [ ] Choose or create a useful Agent Package with small understandable composition.
-- [ ] Implement owner-controlled, exact-version **first-run Agent selection**, following the existing featured-Agent configuration pattern; keep its selection independent of `landing_hero`. No hardcoded package ID/name/version in UI or CLI logic, ranking fallback or new CMS is required.
-- [ ] Start evaluation with the republished `devwork-copilot` supplied-text flow from the M15A.1 plan. Confirm its model/Tool credentials, consumer context/scopes, actual Tool call, bounded requests/cost/latency and expected handoff/completion; the candidate remains replaceable, not permanently selected by this inventory.
-- [ ] Route applicable first-run entry points and generated snippets through the selected exact release; test changing the configured package **and** version without application-code edits, plus empty/missing/private/yanked/unsupported/no-Loop cases. Use a generic unavailable state for inaccessible selections, or manual guidance; never silently choose another package or ranking fallback. Expose honest requirements without claiming local Runner readiness.
-- [ ] Document the owner config/deploy/swap procedure and preserve published example/README bytes and explicit historical tutorial pins when selection changes. Never silently change the homepage's independently curated Agent.
-- [ ] Ensure Loop is compatible with currently shipped Harness if demonstrating run.
-- [ ] Avoid mandatory external SaaS credentials besides clearly explained model provider where feasible.
-- [ ] Document required model selection and estimated short-run cost/latency.
-- [ ] Write a short starting prompt and representative expected output shape.
-- [ ] Install fresh workspace from the public/authorized Registry and verify exact closure.
-- [ ] Run through supported Harness TUI or headless path and capture evidence.
-- [ ] Test missing provider/credential case and actionable remediation.
-- [ ] Pin working package version in tutorial/demo codeboxes.
-- [ ] Keep first-run selection data-driven and independent of featured selection; swap either example through its own curation data, not JSX rewrites.
-- [ ] Record why the example is useful and what it demonstrates about Components.
-- [ ] Claude independently follows try flow without unstated setup assumptions.
+- [x] Inventory example repo and Registry candidates against first-run requirements.
+- [x] Choose or create a useful Agent Package with small understandable composition.
+- [x] Implement owner-controlled, exact-version **first-run Agent selection**, following the existing featured-Agent configuration pattern; keep its selection independent of `landing_hero`. No hardcoded package ID/name/version in UI or CLI logic, ranking fallback or new CMS is required.
+- [x] Start evaluation with the republished `devwork-copilot` supplied-text flow from the M15A.1 plan. Confirm its model/Tool credentials, consumer context/scopes, actual Tool call, bounded requests/cost/latency and expected handoff/completion; the candidate remains replaceable, not permanently selected by this inventory.
+- [x] Route applicable first-run entry points and generated snippets through the selected exact release; test changing the configured package **and** version without application-code edits, plus empty/missing/private/yanked/unsupported/no-Loop cases. Use a generic unavailable state for inaccessible selections, or manual guidance; never silently choose another package or ranking fallback. Expose honest requirements without claiming local Runner readiness.
+- [x] Document the owner config/deploy/swap procedure and preserve published example/README bytes and explicit historical tutorial pins when selection changes. Never silently change the homepage's independently curated Agent.
+- [x] Ensure Loop is compatible with currently shipped Harness if demonstrating run.
+- [x] Avoid mandatory external SaaS credentials besides clearly explained model provider where feasible.
+- [x] Document required model selection and estimated short-run cost/latency.
+- [x] Write a short starting prompt and representative expected output shape.
+- [x] Install fresh workspace from the public/authorized Registry and verify exact closure.
+- [x] Run through supported Harness TUI or headless path and capture evidence.
+- [x] Test missing provider/credential case and actionable remediation.
+- [x] Pin working package version in tutorial/demo codeboxes.
+- [x] Keep first-run selection data-driven and independent of featured selection; swap either example through its own curation data, not JSX rewrites.
+- [x] Record why the example is useful and what it demonstrates about Components.
+- [x] Claude independently follows try flow without unstated setup assumptions. Owner forwarded the no-findings review; the newcomer walkthrough and context-path mutation check pass. [Review record](assets/m15b/claude-review.json).
+
+**Builder evidence:** [D14 decision](m15b-d14-starter-decision.md) and [verification](m15b-verification.md). Existing Devwork0.1.11 is selected through independent config. The default prompt is natural and does not force Tools; genuine capability checks are separately recorded. Headless live runs, missing-key/frozen checks, TUI startup, selector/negative tests and responsive/copy checks pass. Optional GitHub access is documented, not executed. Local override is ignored and follows the local featured Agent. Claude review/newcomer walkthrough passed with no findings, and the owner approves visual acceptance. Only hosted CI remains pending; M15B is not yet closed. [Owner acceptance](assets/m15b/owner-acceptance.json).
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -2325,10 +2327,12 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 
 **Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
 
+
 ## Milestone 16A: Connect Try, Build and Template Journeys Across the Product
 > **Scope note:** Turn homepage, Explore, package/Template details and CLI into three explicit paths with meaningful completion. Outside this milestone: forced account wizard, mandatory Developer assistant and dead destination.
 > **Implementation notes:**
 > - Prefer contextual onboarding plus perhaps a concise Get Started hub if useful. User chooses path; default experience encourages actually running an Agent Package.
+> - **Owner direction (2026-12-11):** new hands-on walkthrough docs belong in the **Guides** sidebar section introduced by M15B, including Try/Build/Template guides. Keep introductory/installation content in Getting started; preserve existing URLs and defer broad docs migration to M17.
 > - **Dependencies:** M12–M15; Stage 1 analytics if deployed.
 > - **Decisions:** D15. **Acceptance:** S2-AC-19.
 

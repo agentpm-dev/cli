@@ -1,0 +1,87 @@
+{
+  "action_summaries": [
+    {
+      "action_kind": "agentpm_tool",
+      "identity": "@zack/summarize-text",
+      "status": "completed"
+    }
+  ],
+  "agent": {
+    "name": "synthetic-agent",
+    "version": "0.0.0"
+  },
+  "approval_summary": {
+    "checkpoints": 0
+  },
+  "cancellation_summary": {},
+  "checkpoint_summaries": [],
+  "consumer_context": {
+    "approximate_tokens": 53,
+    "byte_size": 209,
+    "content_included": false,
+    "path": "maintainer-context.md",
+    "sha256": "sha256:40a9d94a285819facea5f9cc7aa3fecd7d27ac2596460903579de005e857e9c2",
+    "status": "loaded"
+  },
+  "diagnostics": [],
+  "duration_ms": 4957,
+  "ended_at": "2026-12-11T14:48:29.504898Z",
+  "error_count": 0,
+  "knowledge_summaries": [],
+  "loop_package": {
+    "name": "devwork-triage-loop",
+    "version": "0.1.1"
+  },
+  "mcp_summaries": [],
+  "memory_summaries": [],
+  "phase_summaries": [
+    {
+      "outcome": "handoff",
+      "phase_execution_id": "phase-exec-1",
+      "phase_id": "inspect-issue",
+      "status": "completed"
+    }
+  ],
+  "preflight_status": "ready",
+  "repair_count": 0,
+  "report_version": 1,
+  "retry_count": 0,
+  "run_id": "run-18f03a701ebb56d0-2",
+  "runtime": {},
+  "runtime_sources": {},
+  "scope_summaries": [],
+  "session_id": "sess-18f03a701ebb4348-1",
+  "started_at": "2026-12-11T14:48:24.547640Z",
+  "terminal_output": {
+    "summary": "The maintainer identified a bug causing search results to vanish upon filter changes. A regression test is required to ensure this issue is resolved before proceeding with the merge."
+  },
+  "terminal_status": "handed_off",
+  "tool_summaries": [
+    {
+      "count": 1,
+      "identity": "@zack/summarize-text",
+      "operation_kind": "agentpm_tool",
+      "status": "completed"
+    }
+  ],
+  "trace_path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-devwork-b2digs3z/.agentpm-state/runs/run-18f03a701ebb56d0-2/events.jsonl",
+  "usage": {
+    "accepted_semantic_actions": 2,
+    "cost": {
+      "amount": null,
+      "currency": null
+    },
+    "duration_ms": 4957,
+    "embedding_requests": 0,
+    "knowledge_requests": 0,
+    "memory_requests": 0,
+    "model_calls": 2,
+    "tokens": {
+      "input_tokens": 6683,
+      "output_tokens": 105,
+      "total_tokens": 6788
+    },
+    "tool_calls": 1,
+    "tool_retries": 0
+  }
+}

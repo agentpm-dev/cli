@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-12-11T15:52:38.577988+00:00",
+  "source": "Owner forwarded Claude review",
+  "status": "passed",
+  "findings": [],
+  "fresh_user_walkthrough": "passed; Claude traced landing Try \u2192 install/preflight \u2192 setup guide without unstated assumptions. This does not claim a separate paid-provider Run by Claude.",
+  "reported_checks": {
+    "web_tests": 1135,
+    "api_tests": 1069,
+    "typecheck": "clean"
+  },
+  "mutation_check": "Removing selected-manifest context_path cross-check fails the malformed/unavailable selection regression test.",
+  "cli_version_clarification": "0.1.36 is the existing publication-tolerance floor shown by PackageCliGuidance. 0.1.47+ is the first-run guide requirement and evaluated CLI version; these are different claims."
+}

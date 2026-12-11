@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "model": {
+    "provider": "openai",
+    "model": "gpt-4o-mini"
+  },
+  "scopes": {
+    "user": "local-maintainer",
+    "repository": "example/repository"
+  },
+  "runtime": {
+    "limits": {
+      "max_steps": 3,
+      "max_model_calls_per_phase": 3,
+      "max_actions_per_phase": 4,
+      "max_tool_call_repairs": 0,
+      "max_structured_output_repairs": 0,
+      "max_memory_operation_repairs": 0
+    }
+  },
+  "trace": {
+    "enabled": true,
+    "level": "normal",
+    "content": "redacted"
+  }
+}

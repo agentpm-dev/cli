@@ -1,0 +1,8 @@
+{
+  "model": "gpt-4o-mini",
+  "source": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+  "input_per_million_usd": 0.15,
+  "output_per_million_usd": 0.6,
+  "observed_date": "2026-12-11",
+  "note": "Harness usage excludes the summarizer model request. Guide gives a conservative estimate, not an exact measured bill."
+}

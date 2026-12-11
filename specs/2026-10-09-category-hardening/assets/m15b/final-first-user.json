@@ -1,0 +1,97 @@
+{
+  "status": "pass",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "cli_version": "agentpm 0.1.47",
+  "node_version": "v20.20.2",
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-first-user-ndl2ccet",
+  "commands": [
+    {
+      "label": "first-user-install",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--require-signature",
+        "--require-attestation"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.759
+    },
+    {
+      "label": "first-user-frozen",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.208
+    },
+    {
+      "label": "first-user-no-key",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.132
+    },
+    {
+      "label": "first-user-preflight",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.097
+    },
+    {
+      "label": "first-user-live",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--headless",
+        "--input-file",
+        "starter-prompt.txt",
+        "--report",
+        "first-run.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.16
+    }
+  ],
+  "configuration_source": "Owner config rendered by FirstRunAgentGuide; no provider options or forced Tool instruction.",
+  "lock_sha256": "deb672293af11dc04816674df2edce540ee20dc44f0d153a3f5458b2f3abecfd",
+  "installed_packages": 8,
+  "preflight_agent": null,
+  "terminal_status": "handed_off",
+  "usage": {
+    "accepted_semantic_actions": 1,
+    "cost": {
+      "amount": null,
+      "currency": null
+    },
+    "duration_ms": 3029,
+    "embedding_requests": 0,
+    "knowledge_requests": 0,
+    "memory_requests": 0,
+    "model_calls": 1,
+    "tokens": {
+      "input_tokens": 3268,
+      "output_tokens": 75,
+      "total_tokens": 3343
+    },
+    "tool_calls": 0,
+    "tool_retries": 0
+  },
+  "live_github_or_slack_calls": 0,
+  "successful_run_report_identity_limitation": "Existing Harness report uses synthetic-agent/0.0.0; actual command, preflight and locked graph identify the selected release. No Harness report-format change in this milestone."
+}

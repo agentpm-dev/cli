@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-12-11T14:45:56.081046+00:00",
+  "repositories": {
+    "agentpm": {
+      "head": "5d552c3eaddafb12d0acfd0921198f0dfcb5775e",
+      "worktree": ""
+    },
+    "agentpm-api": {
+      "head": "b3788c7336ca503ff33b275e536db111fc39bdfc",
+      "worktree": ""
+    },
+    "agentpm-web": {
+      "head": "047692b22d4a9693d95dca36ad406790a6591245",
+      "worktree": ""
+    },
+    "agentpm-examples": {
+      "head": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c",
+      "worktree": ""
+    }
+  }
+}
