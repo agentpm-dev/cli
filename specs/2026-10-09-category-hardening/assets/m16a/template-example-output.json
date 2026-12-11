@@ -1,0 +1,4 @@
+{
+  "markdown": "# Daily Brief\n\nSource: sample-inputs/daily-notes.md\n\nThis morning's support queue experienced higher volume due to two deployment-related regressions. The engineering team swiftly addressed the API gateway issue, but the billing worker backlog remains elevated. The customer impact was moderate, including delays in outbound Slack notifications for certain updates, intermittent failures in account settings for some users, and timeouts for document conversion requests during peak processing times.\n\nRecommended follow-up actions include: \n\n1. Confirming that the billing backlog is decreasing.\n2. Reviewing the error rates for account settings following the mitigation efforts.\n3. Monitoring the document conversion retry queue to ensure it is shrinking by the end of the day.\n",
+  "sha256": "5fdbd943f292b73c41c9f208494b7c72f1c6fe183e63b468fdeeb47f452933e5"
+}

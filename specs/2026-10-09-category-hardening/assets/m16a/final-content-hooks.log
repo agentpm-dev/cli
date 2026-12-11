@@ -1,0 +1,10 @@
+black................................................(no files to check)Skipped
+isort................................................(no files to check)Skipped
+flake8...............................................(no files to check)Skipped
+mypy.................................................(no files to check)Skipped
+pylint...............................................(no files to check)Skipped
+bandit...............................................(no files to check)Skipped
+pyupgrade............................................(no files to check)Skipped
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check for merge conflicts................................................Passed

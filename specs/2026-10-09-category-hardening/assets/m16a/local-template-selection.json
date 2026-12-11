@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "selected": "@zack/m4a-20261118021301-3daef3-cli-template",
+  "version": "0.1.0",
+  "live_local_database_eligibility": "pass",
+  "run_command": "cat README.md",
+  "local_execution_scope": "Scaffold inspection only; no Agent or model Run.",
+  "transport": "Loopback anonymous proxy forwards public GET and normal install resolve/init/finalize calls to the local API, stripping credential headers. No cached credential is changed; no authorization or public eligibility is bypassed.",
+  "new_exit_code": 0,
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m16a-local-template-afl4dsoe/my-project",
+  "authored_inspection_exit_code": 0
+}

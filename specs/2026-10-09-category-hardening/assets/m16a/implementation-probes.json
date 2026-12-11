@@ -1,0 +1,12 @@
+{
+  "scope": "Initial diagnostic commands, not successful guide steps or final verification.",
+  "probes": [
+    {
+      "label": "template-lint",
+      "argv": ["/opt/homebrew/bin/agentpm", "lint", "--scope", "resolved"],
+      "exit_code": 2,
+      "elapsed_seconds": 0.013
+    }
+  ],
+  "additional_probe": "Current lint --apds resolved without its required explicit graph reported incomplete; the reader guide uses standalone lint and exercises installation, Registry validation and actual execution separately."
+}

@@ -318,3 +318,8 @@ M15A.1 package close-out through Research: twenty non-Template package items are
 ## First-run Agent guide follow-up
 
 Potential later angle: an owner-curated, replaceable first-run Agent can use a natural developer task without forcing Tool calls. Keep natural-run evidence separate from explicit Component capability checks; explain install/definition support versus local readiness and show measured setup/cost honestly. The builder implemented the guide and independent selector; independent fresh-user review remains pending. This is an engineering content lead for the planning pipeline, not a drafted blog or a claim of adoption.
+
+
+## M16A engineering handoff
+
+Potential future content: three complete entry paths using the same package contracts. A Template can demonstrate shell orchestration of individual Tools, while Build composes a reader-owned Agent definition and Try consumes a curated published Agent. Independent exact-version config keeps onboarding replaceable without ranking or UI rewrites. Evidence includes real generated/customized output, a composed Agent Run and local staged publication. No blog authored; broader newcomer comprehension and market validation are not established here.

@@ -1,0 +1,7 @@
+error: unexpected argument '--scope' found
+
+  tip: a similar argument exists: '--schema'
+
+Usage: agentpm lint --schema <PATH> [PATHS]...
+
+For more information, try '--help'.

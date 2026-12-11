@@ -2336,32 +2336,39 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 > - **Owner direction (2026-12-11):** new hands-on walkthrough docs belong in the **Guides** sidebar section introduced by M15B, including Try/Build/Template guides. Keep introductory/installation content in Getting started; preserve existing URLs and defer broad docs migration to M17.
 > - **Owner direction (2026-12-11, Template guide):** use an owner-controlled `first-run-template.json` selecting an exact published Template version, with an ignored `first-run-template.local.json` override for local testing. Keep selection independent of the first-run Agent and featured Agent; reuse the proven M15B configuration pattern. Generate version-specific guide instructions from the selected manifest where possible, with any additional recipe covering variables, destination directory, setup requirements, supported execution surface/command and expected result. Switching the selection must not leave stale package-specific prose or commands in the guide.
 > - **Build guide distinction:** no first-run package selector is needed because the reader creates their own Agent Package. Use explicit, tested Component/Loop version pins where needed and maintain those examples as documentation.
+> - **Owner direction (2026-12-11, landing entry point):** the homepage “Start from where you are” section is the visible entrance to the three Guides. Update Try/Build/Template guide links accordingly, preserving the established Try treatment. Add a copyable Template command block using the configured exact first-run Template (`agentpm new <selected-template>@<version> my-project`, then `cd my-project` where appropriate); keep the destination and subsequent guide commands consistent. Use the shared code-block/copy treatment and verify mobile layout. Include these changes in the owner-facing change inventory.
 > - **Dependencies:** M12–M15; Stage 1 analytics if deployed.
 > - **Decisions:** D15. **Acceptance:** S2-AC-19.
 
 **Implementation checklist**
 
-- [ ] Map Try journey: discover → install → provider/configure → Harness run.
-- [ ] Map Build journey: default init → compose → lint/install → test → publish.
-- [ ] Map Template journey: choose → `agentpm new` → customize → run via supported surface.
-- [ ] Evaluate existing published Templates and choose the production first-run Template with the owner during M16A; record the exact version, rationale, prerequisites and successful scaffold/customize/run evidence, then populate the production configuration. Do not leave production selection as an unresolved release-time decision.
-- [ ] Populate the ignored local override with any suitable available local Template and verify its guide/scaffolding flow independently; it need not match the production choice. Production deployment remains in the applicable release band.
-- [ ] Implement independent owner-controlled exact Template selection in `first-run-template.json` and an ignored local override, following M15B's deployment/local isolation and eligibility conventions; document selection, replacement and disable procedures.
-- [ ] Render the Template guide from the selected version and validated recipe: variables, chosen destination directory, setup requirements, supported execution surface/command and expected result. Derive authored facts from the manifest where possible; ensure suggested commands run in the generated directory.
-- [ ] Verify Template selection replacement updates all affected guide instructions, local overrides cannot affect production, and missing/invalid/unavailable selections produce an honest unavailable state without falling back to Agent selections. Exercise the chosen Template end to end with real AgentPM commands.
-- [ ] Write the Build guide without a first-run package selector; use and verify explicit Component/Loop version pins and keep package-specific examples accurate as documentation.
-- [ ] Identify exact current routes/commands and first meaningful success for each path.
-- [ ] Prepare and share the exact contextual-link, next-step and empty-state change inventory before implementing those changes; identify each location, current/proposed copy or behavior and destination, including existing links that already satisfy the journey.
-- [ ] Link homepage CTAs, Explore, package detail and Template detail contextually.
-- [ ] Make valid-but-not-runnable default init's next step explicit.
-- [ ] Ensure successful CLI publish still provides Registry URL and page loads.
-- [ ] Give creators a next step to author/share after successfully running existing package.
-- [ ] Use copyable AgentPM Developer prompts only where tool is actually available.
-- [ ] Provide manual/Template alternative where Developer isn't ready.
-- [ ] Improve no-result and empty states without hiding clear/search controls.
-- [ ] Decide and document whether small Get Started hub is worth introducing (D15).
-- [ ] Test mobile/accessibility, signed-out and no-permission states and all CTAs.
-- [ ] Use Stage 1 metrics only within privacy-approved instrumentation scope.
+- [x] Map Try journey: discover → install → provider/configure → Harness run.
+- [x] Map Build journey: default init → compose → lint/install → test → publish.
+- [x] Map Template journey: choose → `agentpm new` → customize → run via supported surface.
+- [x] Evaluate existing published Templates and choose the production first-run Template with the owner during M16A; record the exact version, rationale, prerequisites and successful scaffold/customize/run evidence, then populate the production configuration. Do not leave production selection as an unresolved release-time decision.
+- [x] Populate the ignored local override with any suitable available local Template and verify its guide/scaffolding flow independently; it need not match the production choice. Production deployment remains in the applicable release band.
+- [x] Implement independent owner-controlled exact Template selection in `first-run-template.json` and an ignored local override, following M15B's deployment/local isolation and eligibility conventions; document selection, replacement and disable procedures.
+- [x] Render the Template guide from the selected version and validated recipe: variables, chosen destination directory, setup requirements, supported execution surface/command and expected result. Derive authored facts from the manifest where possible; ensure suggested commands run in the generated directory.
+- [x] Verify Template selection replacement updates all affected guide instructions, local overrides cannot affect production, and missing/invalid/unavailable selections produce an honest unavailable state without falling back to Agent selections. Exercise the chosen Template end to end with real AgentPM commands.
+- [x] Write the Build guide without a first-run package selector; use and verify explicit Component/Loop version pins and keep package-specific examples accurate as documentation.
+- [x] Identify exact current routes/commands and first meaningful success for each path.
+- [x] Prepare and share the exact contextual-link, next-step and empty-state change inventory before implementing those changes; identify each location, current/proposed copy or behavior and destination, including existing links that already satisfy the journey.
+- [x] Link homepage CTAs, Explore, package detail and Template detail contextually.
+- [x] Update the homepage “Start from where you are” Try/Build/Template links to the corresponding Guides; add a copyable selected-version `agentpm new` command and generated-directory step to the Template path. Source the selection from first-run Template config, keep commands consistent with the guide, and verify selection changes, unavailable states, copy accuracy and narrow-screen layout.
+- [x] Align the three “Start from where you are” cards when displayed horizontally on desktop: preserve aligned headings/text starts, start all code blocks at the same vertical position despite differing description lengths, and align all action links despite differing code-block heights. Verify with wrapped descriptions and multiline commands; preserve natural stacking and usable copying on mobile.
+- [x] Make valid-but-not-runnable default init's next step explicit.
+- [x] Ensure successful CLI publish still provides Registry URL and page loads.
+- [x] Give creators a next step to author/share after successfully running existing package.
+- [x] Use copyable AgentPM Developer prompts only where tool is actually available.
+- [x] Provide manual/Template alternative where Developer isn't ready.
+- [x] Improve no-result and empty states without hiding clear/search controls.
+- [x] Decide and document whether small Get Started hub is worth introducing (D15).
+- [x] Test mobile/accessibility, signed-out and no-permission states and all CTAs.
+- [x] Use Stage 1 metrics only within privacy-approved instrumentation scope.
+
+- [ ] **Owner follow-up, nonblocking (2026-12-11):** Zack will schedule and record the separate technical-developer comprehension walkthrough. The owner explicitly directs that it does not hold up this milestone or release. No session or comprehension result is claimed; M16B retains its script/evidence/handoff work.
+
+**Builder status:** Implementation and local verification are complete. [Exact UI inventory and D15 journey map](m16a-journey-map.md), [verification and open acceptance](m16a-verification.md). The owner selected CLI Automation Worker0.1.1 for production; ignored local selection is independently verified. Real Template and Build Runs, actual staged archive finalization, native suites and production-route browser checks are recorded. The owner confirms Claude review passed with no more findings. [Review record](assets/m16a/claude-review.json). The owner also approves visual acceptance and owns the separate walkthrough as a nonblocking follow-up; it is not claimed performed. [Owner acceptance](assets/m16a/owner-acceptance.json). Only hosted CI remains pending. **M16A is not closed.**
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
@@ -2415,12 +2422,13 @@ Covered milestones: 15A–16B (including 15A.1).
 
 This gives the CLI explicit Agent Package Manager/Management identity, one real economical starter Agent Package, and three actionable Try/Build/Template journeys across web and CLI. The guided user-owned idea→AgentPM Developer→optional publish→share journey is handed to its future stage, not implemented prematurely.
 
-- [ ] After deployment, recheck the owner-selected Devwork `0.1.11` featured config on both the landing hero and category explainer; confirm the future first-run selection remains independent. The tracked config update is complete in M15A.1.
+- [ ] After deployment, recheck the owner-selected Devwork `0.1.11` featured config on both the landing hero and category explainer; confirm the first-run Agent and Template selections remain independent. The tracked config update is complete in M15A.1.
 - [ ] Follow Try from anonymous Explore/detail to real install, configuration and Harness run.
 - [ ] Follow Build from default Agent init to APDS lint and publish, preserving existing Registry link.
 - [ ] Follow Template from scaffold to advertised supported execution surface, and confirm the scaffolded workspace passes strict `agentpm lint` from a republished Template version.
+- [ ] Deploy `first-run-template.json` and ingest the three Guides before web. Verify anonymous `/stats/first-run-template`, the configured CLI Automation Worker0.1.1 homepage command/guide, Try/Build/Template links and independence from both Agent selections. Run the advertised Template workflow on the deployed selection; workstation overrides must remain ignored in production.
 - [ ] Confirm republished example/Template versions are conformant while their prior published versions remain byte-identical and installable.
-- [ ] Review beginner comprehension and deliver a self-contained future AgentPM Developer handoff including README card follow-up.
+- [ ] Review available beginner-comprehension evidence and deliver a self-contained future AgentPM Developer handoff including README card follow-up. The separate walkthrough is owner-scheduled and explicitly nonblocking for the milestone/release; record missing observations honestly.
 
 ---
 
@@ -2467,6 +2475,7 @@ This gives the CLI explicit Agent Package Manager/Management identity, one real 
 
 - [ ] Rewrite Introduction around problem, Agent Package definition, Manager/Registry/APDS/Runner roles.
 - [ ] Rewrite Quickstart with working starter install/configure/Harness commands.
+- [ ] **Resolve the stale package pins in `quickstart.mdx`, and sweep every copyable command for the same class of defect.** Found during M16A review, 2026-12-11; pre-existing, not introduced by that milestone. `docs/v0.1/getting-started/quickstart.mdx` references **`@zack/support-agent@0.1.0`** three times — once as a copyable `agentpm install` command and twice in a Node SDK `loadAgent` snippet — and that package **does not exist in the Registry** (verified against the live search API during that review). A reader following the Quickstart hits a failing install on an early command, which is the worst place for it. The nearest real example is `agentpm-examples/agent-app-support-assistant-workspace`, but do not guess the replacement: use whichever Agent Package M15A.1 actually republishes, pinned to the exact version it publishes rather than a remembered one. Treat this as one instance of a general check — **every copyable `agentpm install` / `agentpm new` / SDK `load*` reference in the rewritten docs must resolve against the live Registry at the time of the rewrite**, not against what existed when the page was written. `@zack/summarize-text@0.1.11` on the same page currently does resolve; re-verify it rather than assuming it still will.
 - [ ] Provide manual Build path with `agentpm init` new Agent default and optional Loop.
 - [ ] Provide Template starter with `agentpm new` semantics, not Agent install conflation.
 - [ ] Update Component guides for Tool, Skill, Knowledge, Memory, Profile, Loop roles.

@@ -66,7 +66,7 @@ The table below lets Codex and Claude find the relevant **named tests** without 
 | M15A — CLI help | T-ONB-01 + T-CLI-01–06 | Exact category words; Tool `run` vs Agent Harness |
 | M15A.1 — examples republish | T-ONB-09 | [Verification](m15a1-shared-closeout.md): scoped packages, Templates, consumers and docs verified; prior versions preserved. Owner confirms independent review and all hosted CI passed. **M15A.1 is complete.** |
 | M15B — starter | T-ONB-02,05 | [Builder verification](m15b-verification.md): independent exact config, natural supplied-note live run, genuine trusted install/frozen/missing-key checks, TUI startup and selector/copy/reflow negatives. Claude review/newcomer walkthrough, owner visual acceptance and hosted CI passed (owner-reported). M15B is complete. |
-| M16A — journeys | T-ONB-02–04,06 | Try/Build/Template actionable, no nonexistent Developer link |
+| M16A — journeys | T-ONB-02–04,06 | [Verification](m16a-verification.md), [D15 and exact journey/UI map](m16a-journey-map.md): independent Template curation, real Template/Build runs, staged Registry validation, privacy/recipe negatives, copy/reflow/navigation and desktop alignment. Claude review passed with no more findings (owner-reported). Owner visual acceptance passed. The separate walkthrough is owner-scheduled and nonblocking for milestone/release, with no unperformed result claimed. Only hosted CI remains pending. |
 | M16B — comprehension/handoff | T-ONB-07–08 | User-owned idea, optional publishing, observed confusion logged |
 | M17A — docs gate | T-DOCS-01 | Entire Stage 1 complete before comprehensive rewrite |
 | M17B — docs rewrite | T-DOCS-02–03 + T-APDS-21 | Canonical readable standard linked, no authored README rewrite |

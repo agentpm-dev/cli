@@ -1,0 +1,167 @@
+[
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/docs/[version]/[[...slug]]/page.tsx",
+    "sha256": "32a7956838658182085d25a0f23aaccf8a0b1b631e8f45494e0082007a424791"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/explore/CatalogResults.onboarding.test.tsx",
+    "sha256": "7a14ecd942f22a4b4d17ad74862abff13ceb6ef3562eabd2d2609c625cd70d57"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/explore/CatalogResults.tsx",
+    "sha256": "fe38014374fa05f8124cd90830366b71ce1d10003e8b574f5c92ed5278bde376"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/explore/ExploreFiltersRail.test.tsx",
+    "sha256": "ec78c3011cf2c01c4b79fb2b1f9131d9bf7439a3858212cedbf5be2c082849b3"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/explore/page.test.tsx",
+    "sha256": "11ad0bcd5623be9f0b82d7a0c82a1c314649264cdc54672b53b85ae437febf3e"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/explore/page.tsx",
+    "sha256": "b19d5c1fd9470e8fb78620aa40a4d151942c17268fe43a0a08be05aba1faa586"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/landing-acceptance.test.tsx",
+    "sha256": "5eab4446cbf7cdf5eafd1d5dcd2a8a64ca67fbb5d9208f37d302b15899312d3f"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/page.test.tsx",
+    "sha256": "96e11b91d963ad56ce6bde1c2e57ba56cdbf4599403ea42f27993bbbd8613380"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/app/page.tsx",
+    "sha256": "cced5ecde811cdd5690229729a7c236937f6b9aabb3373da6dd72ea9e13a97b6"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/docs/BuildAgentCredentials.tsx",
+    "sha256": "e35c496dddd20149f1ebc8568d3c531e6abfda14d453a22c1484bd2d208ba278"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/docs/FirstRunAgentGuide.test.tsx",
+    "sha256": "69f662bac3bd6903212a7bedbe4c9e94e620d7043baa9bc435be28b684893f49"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/docs/FirstRunAgentGuide.tsx",
+    "sha256": "142ef05969ec5923c722e37df2b2d01dc4e13d5bfea1c065ac7247f6cf899661"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/docs/FirstRunTemplateGuide.test.tsx",
+    "sha256": "e366cfc2d0cf8da18dda732b5917972e0044d09048b67af5c76abc533529e864"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/docs/FirstRunTemplateGuide.tsx",
+    "sha256": "c79e1d2f47efd19b63b34010849033d4b6bf8311082082351f014dac7ca434be"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/landing/StarterPaths.tsx",
+    "sha256": "1ffc6c7c6463b13cd22efbf02a084df032d6b17ec3c0fe7c1b47b605673db27e"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/packages/AgentActions.test.tsx",
+    "sha256": "43abd5e453b23cb83e0c83f855eb2542679ce2c42f4398b12ee3e336fc145da0"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/packages/AgentGetStarted.tsx",
+    "sha256": "ebdd10ecdc7a587b51386cd07b677e4563a642661a44de4059104111b1b06d4f"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/packages/ComponentGetStarted.tsx",
+    "sha256": "3d951da18e59c5a74514a14badc2994e6d6eee7a4dc83a1e7fcf0a874b882aab"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/components/packages/ToolActions.test.tsx",
+    "sha256": "23480288c85c00ec50ffa91b1b956eb777181b679cc2b5918722d17c7ac539e3"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/lib/get-first-run-template.test.ts",
+    "sha256": "f5d6856a8d7d74fa4e03a519c007033e09e235cb3c6153a1dd7d86401d6a30b9"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/lib/get-first-run-template.ts",
+    "sha256": "8eab4f8d1a735f912d935b45d74c09660fa441e40cb877e5ff5f1611d4315594"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/lib/template-guide-command.ts",
+    "sha256": "251d4377ed979f38d8cf461daa19a871e8c8cd5f2256cf7d0ee12c25fef860c0"
+  },
+  {
+    "repository": "agentpm-web",
+    "path": "src/test-fixtures/m16a/first-run-template.json",
+    "sha256": "52b8b89faad14fd3d607db7ac91b6ca36eb4c40014314504177bb8af05449310"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": ".gitignore",
+    "sha256": "be651a59548c938b374cf5299e89d172506b6b9de037e30a5d81f510e949e4a1"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "app/config.py",
+    "sha256": "090b403f3da1624823344611e3eeb34df5f5cc828dc701cfe97c028380c778fb"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "app/stats/application/first_run_template.py",
+    "sha256": "73c62cc335cee30c4727370c7ee504a07f64413a9e45849804637c97eec19096"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "app/stats/stats_routes.py",
+    "sha256": "033e28da7f03d5bce33450dec7a91fb92354b63ad7c70780d876233792549879"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "config/README.md",
+    "sha256": "c779e27d24d0c787287ddc1fbe5c5cb1089ce21a7b8b787336b78d9aafe8651a"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "config/first-run-template.json",
+    "sha256": "f040c8c95e38830d90c2c5f1e67b6e88e57b132ee736953b25b74cd8f339f082"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "docs/v0.1/getting-started/build-an-agent.mdx",
+    "sha256": "629fe66856541bd5ef2849aad29d39b8dbbe3baac71c26a09fead7fa469076d3"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "docs/v0.1/getting-started/start-from-a-template.mdx",
+    "sha256": "52bff383b58df046406674b2a01dbfb31237190d76ffadfe8545803e504d0b54"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "docs/v0.1/getting-started/try-an-agent.mdx",
+    "sha256": "3200767c150b62321a1e17ae16a71f845272e22535d734d1f8419c5ec8aa7bb7"
+  },
+  {
+    "repository": "agentpm-api",
+    "path": "tests/test_first_run_template.py",
+    "sha256": "51c98540a91c3fbb72a8d591603cad228b02d877d12fb08471595b0b8c70e6d9"
+  }
+]

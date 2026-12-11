@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "command": ["bash", "scripts/run-daily-brief.sh"],
+  "exit_code": 0,
+  "elapsed_seconds": 2.497,
+  "input_sha256": "eca4717a3a1a47ed55d767628d9c505d5aede2a91f398eb40814e30b7081ebf5",
+  "output_sha256": "307934639f5275cbbdafb193662521d038daf5394e9245b3176578770dc2f9c3",
+  "scope": "Reader-owned input edited, same generated workflow rerun; output reflects the new note. One additional paid summarization request."
+}

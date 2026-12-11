@@ -1,0 +1,78 @@
+.......F.                                   [100%]
+=================================== FAILURES ===================================
+_ FirstRunTemplateTests.test_recipe_must_fit_selected_manifest_and_all_required_variables (manifest={'standard': {'id': 'agentpm', 'version': '1.0.0'}, 'kind': 'template', 'name': 'starter', 'version': '1.0.0', ...}) _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_recipe_must_fit_selected_manifest_and_all_required_variables>
+
+    def test_recipe_must_fit_selected_manifest_and_all_required_variables(self):
+        original = self.selected_manifest()
+        changes = [
+            {**original, "kind": "agent"},
+            {**original, "name": "wrong"},
+            {**original, "version": "9.0.0"},
+            {**original, "standard": {"id": "future", "version": "1.0.0"}},
+            {key: value for key, value in original.items() if key != "standard"},
+            {
+                **original,
+                "template": {
+                    **original["template"],
+                    "execution_surfaces": ["python-sdk"],
+                },
+            },
+            {**original, "template": {**original["template"], "variables": []}},
+            {
+                **original,
+                "template": {
+                    **original["template"],
+                    "variables": [
+                        *original["template"]["variables"],
+                        {"name": "other", "description": "Required input", "required": True},
+                    ],
+                },
+            },
+            {**original, "template": {**original["template"], "entrypoints": []}},
+            {
+                **original,
+                "template": {
+                    **original["template"],
+                    "entrypoints": [{"label": "Run", "command": "echo {{ missing }}"}],
+                },
+            },
+        ]
+        for manifest in changes:
+            with self.subTest(
+                manifest=manifest
+            ), self.conn.begin_nested() as transaction:
+                self.conn.execute(
+                    text(
+                        "UPDATE tool_versions SET manifest=:manifest WHERE tool_id=:id"
+                    ),
+                    {"id": self.ids[0], "manifest": json.dumps(manifest)},
+                )
+>               self.assertEqual(self.invoke(), EMPTY)
+E               AssertionError: {'pla[38 chars]te': {'package_id': '33333333-3333-4333-8333-3[2821 chars]ief'} != {'pla[38 chars]te': None, 'guide': None, 'run_command': None}
+E               Diff is 6018 characters long. Set self.maxDiff to None to see it.
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:225: AssertionError
+_ FirstRunTemplateTests.test_unused_required_variable_without_value_or_default_is_rejected _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_unused_required_variable_without_value_or_default_is_rejected>
+
+    def test_unused_required_variable_without_value_or_default_is_rejected(self):
+        manifest = self.selected_manifest()
+        manifest["template"]["variables"].append(
+            {"name": "required_input", "description": "An additional input", "required": True}
+        )
+        # Valid APDS, complete required metadata, and no entrypoint reference:
+        # neither validation nor unresolved substitution can reject this first.
+        self.assertEqual(starter.evaluate(manifest).status, "conformant")
+        guide = starter.TemplateGuide.model_validate(self.guide)
+>       with self.assertRaisesRegex(ValueError, "Recipe omits required variable"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: ValueError not raised
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:362: AssertionError
+=========================== short test summary info ============================
+SUBFAILED(manifest={'standard': {'id': 'agentpm', 'version': '1.0.0'}, 'kind': 'template', 'name': 'starter', 'version': '1.0.0', ...}) ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_recipe_must_fit_selected_manifest_and_all_required_variables
+FAILED ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_unused_required_variable_without_value_or_default_is_rejected
+2 failed, 8 passed, 28 subtests passed in 0.21s

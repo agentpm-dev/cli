@@ -1,0 +1,14 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/page.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/app/page.test.tsx (9 tests) 370ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  15:33:50
+   Duration  1.53s (transform 195ms, setup 52ms, collect 436ms, tests 370ms, environment 358ms, prepare 36ms)
+

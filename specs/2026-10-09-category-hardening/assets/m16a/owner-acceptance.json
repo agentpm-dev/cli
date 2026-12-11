@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-12-11T22:35:29.366661+00:00",
+  "source": "owner-reported",
+  "visual_acceptance": "passed",
+  "statement": "Ok, with that Visual sign off is also passed, and the separate walkthrough confirmation is on me to schedule, but won't hold up this milestone or release.",
+  "walkthrough": {
+    "owner": "Zack",
+    "status": "owner_to_schedule",
+    "blocking_milestone": false,
+    "blocking_release": false,
+    "performed": false
+  }
+}

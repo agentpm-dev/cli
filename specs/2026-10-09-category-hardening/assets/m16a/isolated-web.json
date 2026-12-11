@@ -1,0 +1,7 @@
+{
+  "snapshot": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m16a-web-qul_zqxp",
+  "fixture_api_port": 58717,
+  "browser_port": 4328,
+  "scope": "Actual production Next routes backed by local fixtures; real model/CLI evidence is separate.",
+  "build_exit_code": 0
+}

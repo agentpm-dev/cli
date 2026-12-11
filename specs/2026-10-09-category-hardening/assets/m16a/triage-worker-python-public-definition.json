@@ -1,0 +1,124 @@
+{
+  "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+  "tool_version_id": 168,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "triage-worker-python",
+  "tool_slug": "@zack/triage-worker-python",
+  "version": "0.1.4",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "triage-worker-python",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.4",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "template": {
+      "stack": ["python"],
+      "use_case": "team-ops",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "triage-worker",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "worker_label",
+          "required": true,
+          "description": "Human-readable label used in the generated README and terminal banner."
+        },
+        {
+          "name": "team_name",
+          "default": "Operations",
+          "required": true,
+          "description": "Team name referenced in the generated README, prompts, and system instructions."
+        },
+        {
+          "name": "input_path",
+          "default": "fixtures/incidents.csv",
+          "required": true,
+          "description": "Default local incident fixture path referenced in the generated README and runtime prompt examples."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Install Python dependencies",
+          "command": "uv sync"
+        },
+        {
+          "label": "Create local env file",
+          "command": "cp .env.example .env.local"
+        },
+        {
+          "label": "Run the triage worker",
+          "command": "uv run python -m dotenv -f .env.local run -- python -m app.main"
+        },
+        {
+          "label": "Run the scaffold tests",
+          "command": "uv run python -m unittest discover -s tests -p 'test_*.py'"
+        }
+      ],
+      "dependencies": {
+        "tools": [
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.11"
+          }
+        ],
+        "agents": [
+          {
+            "name": "@zack/ops-console",
+            "version": "0.1.6"
+          }
+        ]
+      },
+      "display_name": "Python Triage Worker",
+      "execution_surfaces": ["python-sdk"]
+    },
+    "description": "Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool.",
+  "latest_published_ts": "2026-12-11T02:42:39.808599Z",
+  "latest_version": "0.1.4",
+  "installs_last_7d": 0,
+  "installs_all_time": 6,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 139,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.11"
+    }
+  ],
+  "resolved_agent_dependencies": [
+    {
+      "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "tool_version_id": 161,
+      "tool_slug": "@zack/ops-console",
+      "version": "0.1.6"
+    }
+  ],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

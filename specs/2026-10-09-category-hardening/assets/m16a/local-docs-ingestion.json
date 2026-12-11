@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "scope": "Only three local docs pages through existing upsert; no startup/migration or package edits.",
+  "pages": [
+    {
+      "slug": "getting-started/try-an-agent",
+      "section": "Guides",
+      "sha256": "e697f92e83ddde6c960ec7b9c6d10f4f41918ec280196825c4a09e30fef5b6b0"
+    },
+    {
+      "slug": "getting-started/build-an-agent",
+      "section": "Guides",
+      "sha256": "e22ac5d20e41de884ae867edaa7a6ab6122eacec783527cafab6c11008bbcb27"
+    },
+    {
+      "slug": "getting-started/start-from-a-template",
+      "section": "Guides",
+      "sha256": "ebc2dd93af6d2783742b86c4c9141f6ecb65bfe93b41d09a4b1c222b9a2be38c"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "status": "pass",
+  "engine": "Chrome",
+  "scope": "Actual isolated production Next routes with local fixtures; not a real account/model session.",
+  "checks": [
+    {
+      "width": 1440,
+      "desktop_alignment": [
+        {
+          "heading": 396,
+          "description": 428,
+          "code": 485.5,
+          "action": 543
+        },
+        {
+          "heading": 396,
+          "description": 428,
+          "code": 485.5,
+          "action": 543
+        },
+        {
+          "heading": 396,
+          "description": 428,
+          "code": 485.5,
+          "action": 543
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "homepage_links": "pass",
+      "template_create_env_run_inspect_copy": "pass",
+      "build_toggle_and_tui": "pass",
+      "explore_recovery_guidance": "pass",
+      "viewport_overflow": false
+    },
+    {
+      "width": 1024,
+      "desktop_alignment": [
+        {
+          "heading": 384.25,
+          "description": 416.25,
+          "code": 496.5,
+          "action": 554
+        },
+        {
+          "heading": 384.25,
+          "description": 416.25,
+          "code": 496.5,
+          "action": 554
+        },
+        {
+          "heading": 384.25,
+          "description": 416.25,
+          "code": 496.5,
+          "action": 554
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "homepage_links": "pass",
+      "template_create_env_run_inspect_copy": "pass",
+      "build_toggle_and_tui": "pass",
+      "explore_recovery_guidance": "pass",
+      "viewport_overflow": false
+    },
+    {
+      "width": 390,
+      "swap_and_empty": "pass",
+      "agent_selection_independent": "pass"
+    },
+    {
+      "width": 390,
+      "homepage_links": "pass",
+      "template_create_env_run_inspect_copy": "pass",
+      "build_toggle_and_tui": "pass",
+      "explore_recovery_guidance": "pass",
+      "viewport_overflow": false
+    },
+    {
+      "width": 320,
+      "long_package_names_wrap_on_both_guides": "pass"
+    },
+    {
+      "width": 320,
+      "homepage_links": "pass",
+      "template_create_env_run_inspect_copy": "pass",
+      "build_toggle_and_tui": "pass",
+      "explore_recovery_guidance": "pass",
+      "viewport_overflow": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Created project: my-project
+Next: run `agentpm lint` from my-project, then review my-project/README.md before running the generated entrypoints.
+Review generated scaffold: cat README.md

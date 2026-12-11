@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "scope": "Isolated temporary app copy; delivered production source is never mutated.",
+  "production_source_sha256": "73c62cc335cee30c4727370c7ee504a07f64413a9e45849804637c97eec19096",
+  "delivered_source_unchanged": true,
+  "mutations": [
+    {
+      "mutation": "truthy_local_override",
+      "applied": true,
+      "mutated_source_sha256": "d40650b8a91404f3b2b13dda9c97dfd51113ffa15730601cc02918b91d32b9a6",
+      "exit_code": 1,
+      "killed_by_named_regression": true,
+      "regression": "test_truthy_string_cannot_enable_local_override"
+    },
+    {
+      "mutation": "undeclared_recipe_variable",
+      "applied": true,
+      "mutated_source_sha256": "e63340e2912c61efd5d4a65910f713a95c4f43dc97c9e3cf659eb48f1ef5883e",
+      "exit_code": 1,
+      "killed_by_named_regression": true,
+      "regression": "test_unused_undeclared_recipe_variable_is_rejected"
+    },
+    {
+      "mutation": "missing_required_recipe_variable",
+      "applied": true,
+      "mutated_source_sha256": "03c0087abe6cd3dc761dbfaa3ac509d32f624222b669a9bb4e923f95f22b83e3",
+      "exit_code": 1,
+      "killed_by_named_regression": true,
+      "regression": "test_unused_required_variable_without_value_or_default_is_rejected"
+    }
+  ],
+  "test_file_sha256": "51c98540a91c3fbb72a8d591603cad228b02d877d12fb08471595b0b8c70e6d9"
+}

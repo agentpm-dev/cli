@@ -1,0 +1,118 @@
+{
+  "tool_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+  "tool_version_id": 163,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "cli-automation-worker",
+  "tool_slug": "@zack/cli-automation-worker",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "cli-automation-worker",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "template": {
+      "stack": ["shell"],
+      "use_case": "automation",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "cli-automation-worker",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "workflow_label",
+          "required": true,
+          "description": "Human-readable label used in the generated README and output report."
+        },
+        {
+          "name": "source_path",
+          "default": "sample-inputs/daily-notes.md",
+          "required": true,
+          "description": "Default local source document processed by the generated automation script."
+        },
+        {
+          "name": "output_path",
+          "default": "outputs/daily-brief.md",
+          "required": true,
+          "description": "Default markdown report path written by the generated automation script."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Create local env file",
+          "command": "cp .env.example .env.local"
+        },
+        {
+          "label": "Run the automation worker",
+          "command": "bash scripts/run-daily-brief.sh"
+        },
+        {
+          "label": "Review the generated brief",
+          "command": "cat {{ output_path }}"
+        }
+      ],
+      "dependencies": {
+        "tools": [
+          {
+            "name": "@zack/document-convert",
+            "version": "0.1.1"
+          },
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.11"
+          }
+        ],
+        "agents": []
+      },
+      "display_name": "CLI Automation Worker",
+      "execution_surfaces": ["agentpm-run"]
+    },
+    "description": "Shell-first automation starter that chains AgentPM tools with agentpm run --input-file."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Shell-first automation starter that chains AgentPM tools with agentpm run --input-file.",
+  "latest_published_ts": "2026-12-11T02:36:22.820209Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 6,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "tool_version_id": 151,
+      "tool_slug": "@zack/document-convert",
+      "version": "0.1.1"
+    },
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 139,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.11"
+    }
+  ],
+  "resolved_agent_dependencies": [],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}
