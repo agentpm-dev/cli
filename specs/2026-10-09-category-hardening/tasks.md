@@ -2331,8 +2331,11 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 ## Milestone 16A: Connect Try, Build and Template Journeys Across the Product
 > **Scope note:** Turn homepage, Explore, package/Template details and CLI into three explicit paths with meaningful completion. Outside this milestone: forced account wizard, mandatory Developer assistant and dead destination.
 > **Implementation notes:**
-> - Prefer contextual onboarding plus perhaps a concise Get Started hub if useful. User chooses path; default experience encourages actually running an Agent Package.
+> - **Owner direction (2026-12-11, D15):** connect the existing homepage Try/Build/Template paths directly to the Guides and make the guides clearly discoverable. Start without a separate Get Started hub; consider one only if implementation reveals a concrete discovery gap. User chooses path; default experience encourages actually running an Agent Package.
+> - **Owner visibility requirement (2026-12-11):** before implementing contextual links/guidance or next-step/empty-state changes, present an exact change inventory to the owner: each page/route and section/state, current behavior or copy, proposed behavior or copy, and destination link. Record the inventory with the journey map and keep it current as implementation changes. This is a communication checkpoint, not a new approval gate.
 > - **Owner direction (2026-12-11):** new hands-on walkthrough docs belong in the **Guides** sidebar section introduced by M15B, including Try/Build/Template guides. Keep introductory/installation content in Getting started; preserve existing URLs and defer broad docs migration to M17.
+> - **Owner direction (2026-12-11, Template guide):** use an owner-controlled `first-run-template.json` selecting an exact published Template version, with an ignored `first-run-template.local.json` override for local testing. Keep selection independent of the first-run Agent and featured Agent; reuse the proven M15B configuration pattern. Generate version-specific guide instructions from the selected manifest where possible, with any additional recipe covering variables, destination directory, setup requirements, supported execution surface/command and expected result. Switching the selection must not leave stale package-specific prose or commands in the guide.
+> - **Build guide distinction:** no first-run package selector is needed because the reader creates their own Agent Package. Use explicit, tested Component/Loop version pins where needed and maintain those examples as documentation.
 > - **Dependencies:** M12–M15; Stage 1 analytics if deployed.
 > - **Decisions:** D15. **Acceptance:** S2-AC-19.
 
@@ -2341,7 +2344,14 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 - [ ] Map Try journey: discover → install → provider/configure → Harness run.
 - [ ] Map Build journey: default init → compose → lint/install → test → publish.
 - [ ] Map Template journey: choose → `agentpm new` → customize → run via supported surface.
+- [ ] Evaluate existing published Templates and choose the production first-run Template with the owner during M16A; record the exact version, rationale, prerequisites and successful scaffold/customize/run evidence, then populate the production configuration. Do not leave production selection as an unresolved release-time decision.
+- [ ] Populate the ignored local override with any suitable available local Template and verify its guide/scaffolding flow independently; it need not match the production choice. Production deployment remains in the applicable release band.
+- [ ] Implement independent owner-controlled exact Template selection in `first-run-template.json` and an ignored local override, following M15B's deployment/local isolation and eligibility conventions; document selection, replacement and disable procedures.
+- [ ] Render the Template guide from the selected version and validated recipe: variables, chosen destination directory, setup requirements, supported execution surface/command and expected result. Derive authored facts from the manifest where possible; ensure suggested commands run in the generated directory.
+- [ ] Verify Template selection replacement updates all affected guide instructions, local overrides cannot affect production, and missing/invalid/unavailable selections produce an honest unavailable state without falling back to Agent selections. Exercise the chosen Template end to end with real AgentPM commands.
+- [ ] Write the Build guide without a first-run package selector; use and verify explicit Component/Loop version pins and keep package-specific examples accurate as documentation.
 - [ ] Identify exact current routes/commands and first meaningful success for each path.
+- [ ] Prepare and share the exact contextual-link, next-step and empty-state change inventory before implementing those changes; identify each location, current/proposed copy or behavior and destination, including existing links that already satisfy the journey.
 - [ ] Link homepage CTAs, Explore, package detail and Template detail contextually.
 - [ ] Make valid-but-not-runnable default init's next step explicit.
 - [ ] Ensure successful CLI publish still provides Registry URL and page loads.
