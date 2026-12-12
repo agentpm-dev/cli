@@ -6,13 +6,13 @@
 
 > This document follows the **Stage 1 Immediate Hardening** task conventions: numbered **Release Bands**, numbered **Milestones** with A/B/C subtasks when a domain needs smaller slices (plus `.1` decimal inserts where one landed between existing slices), explicit **Scope notes**, implementation notes, checkboxes, and a band integration gate. Each milestone tells an implementer what *changes*, what is *not included*, its dependencies, the tests/evidence, and the acceptance conditions.
 >
-> **Each milestone has exactly one task list.** Its **Implementation checklist** is the work. Its **Binding requirements** are the authoritative constraints from `spec.md` that the work must satisfy — reference material, deliberately not checkboxes, so nothing is tracked twice. The four evidence requirements that apply to every milestone are stated once under [Per-milestone evidence requirements](#per-milestone-evidence-requirements) rather than repeated 39 times; each milestone's own **Decisions/Acceptance** line carries the IDs it must map.
+> **Each milestone has exactly one task list.** Its **Implementation checklist** is the work. Its **Binding requirements** are the authoritative constraints from `spec.md` that the work must satisfy — reference material, deliberately not checkboxes, so nothing is tracked twice. The four evidence requirements that apply to every milestone are stated once under [Per-milestone evidence requirements](#per-milestone-evidence-requirements) rather than repeated at every milestone; each milestone's own **Decisions/Acceptance** line carries the IDs it must map.
 
 ## How to use this implementation plan
 
 - **Read `spec.md` first.** It is fully self-contained; do not assume access to its planning chat. Especially read the detailed APDS chapter blueprint and cases A–P before changing schema or validation. The blueprint guides the *authoring* of `semantics.md`; AgentPM implementation notes in that blueprint must not be copied into the normative standard.
 - **APDS is human-first.** The versioned `README.md` must be a short, navigable introduction and `semantics.md` must be precise without becoming dense or repetitive. Short rules, examples when useful, links to schema/fixtures, and a dedicated newcomer editorial review are **required** alongside technical conformance. Do not sacrifice accuracy for brevity or reproduce the entire Stage 2 implementation spec in the published standard.
-- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D23 decisions; escalate only product-semantic or high-impact compatibility conflicts.
+- `REQUIRED / AGREED` is not optional. `PREFERRED` is our strong suggested approach but Codex may improve it with evidence. `INVESTIGATE / EXPERIMENT` requires a documented outcome even when the feature itself is deferred. Claude reviews all normal D01–D24 decisions; escalate only product-semantic or high-impact compatibility conflicts.
 - Each `Milestone X[A/B/C]` should normally fit a focused PR or review unit. Split again if necessary rather than merging unrelated backend/UI migrations into a giant change. A **Release Band** is a coherent integration/deployment boundary; parallel development within a band is fine with explicit dependencies.
 - **Stage 1 owns** search correctness/facets/ranking/stars/trending, namespace pins/scoped search, shared detail shell, technical SEO, CLI scaffold/lint/output hardening, analytics, Python portability, lockfile v4, multi-artifact publishing, digest/signature/attestation and CI. Review actual landed/in-flight Stage 1 work before any overlapping change; do not implement a competing version.
 - **Ship M1A.1 first, and early.** The old-client tolerance release has no dependencies and no gate: it is one permissive schema field so every already-released CLI can accept and round-trip `standard` before anything emits it. Without it, publishing a package with `standard` makes `agentpm lint` hard-fail (exit 1) on every CLI in the wild, and `agentpm new` fail during scaffolding. Ship it during Stage 1, in parallel.
@@ -46,7 +46,7 @@ Each milestone then closes with its own **Exit gate**, which is the review bound
 | **3 — Inspectable packages and objective Health** | Health evidence; immutable spec links; **global layout/shell system**; visual composition/Loop pages; specialized detail pages | M7A–M10B |
 | **4 — Product/category website and discovery** | Data-driven featured content/cards; homepage; Explore; namespace; category/pricing/SEO copy | M11A–M14C (including M12C) |
 | **5 — CLI/first-use adoption** | Category-first help; republished example/Template versions; beginner example; try/build/template journeys; future Developer handoff | M15A–M16B |
-| **6 — Final docs and overall review** | Full docs/READMEs, command verification and independent approval **after Stage 1** | M17A–M17C |
+| **6 — Final docs and overall review** | Full docs/READMEs, command verification and independent approval **after Stage 1** | M17A–M17F |
 
 ---
 
@@ -420,7 +420,7 @@ The freeze records approval of the reviewed candidate. Before publication, delib
 - Handle unsupported/missing standard in newly authored files strictly. Investigate explicit opt-in local migration/legacy lint helper; **D04** decision must explain migration UX and why it does not make silent bypass the default.
 - Preserve Tool execution `agentpm run`, Template `agentpm new` and `agentpm publish` existing behavior at this milestone; top-level category help/copy polishing is later M15.
 - Tests: no-flags init, all eight explicit kinds, dangerous escape characters/Unicode, no-dependency Agent lint, old manifests, unknown standard, direct semantic rule failures; use Stage 1 CLI golden-output conventions.
-- Document any authored artifact migration notes needed **now** to avoid developer dead ends; defer broad docs rewrite to M17A–M17C.
+- Document any authored artifact migration notes needed **now** to avoid developer dead ends; defer broad docs rewrite to M17A–M17F.
 
 **Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
 
@@ -2245,7 +2245,7 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 - [x] Published-package release/version instructions and per-package/root/publishing README updates are complete for the28-package batch. Existing release-tag fixtures use dynamic current manifests and need no source edits; both selector/verification tests pass. Historical tag examples are explicitly labeled completed, not instructions to republish. Further app README updates remain in each consumer task. No new release platform was introduced.
 - [x] Update exact-version usage references in the six scoped API docs, preserving their existing flows. Five metadata/link/content tests, all six MDX compilations and formatting/content checks pass. Three fresh consumers install actual trusted artifacts, frozen-replay unchanged locks and run no-model SDK checks. Python smoke selects Devwork0.1.11; Node smoke selects Research Skill0.1.1. Broad terminology/Quickstart rewrites remain M17. [Verification](m15a1-shared-closeout.md).
 - [x] Owner completed the featured-Agent config update. Tracked `agentpm-api/config/featured-agent.json` confirms Devwork0.1.11 with the same owner-selected UUID; the builder did not rewrite it. Production activation and hero/explainer rechecks remain Release Band5. First-run selection remains independent. [Owner acceptance](assets/m15a1/shared-owner-acceptance.json).
-- [x] Leave immutable published READMEs, historical blog examples, compatibility fixtures, APDS bundles and the packaged `agentpm-docs` Knowledge corpus unchanged. Its source refresh/re-embedding/republication remains M17B; documentation references are not executable package consumers.
+- [x] Leave immutable published READMEs, historical blog examples, compatibility fixtures, APDS bundles and the packaged `agentpm-docs` Knowledge corpus unchanged. Its source refresh/re-embedding/republication remains M17E; documentation references are not executable package consumers.
 - [x] Published in dependency order: verified unchanged summarizer/triage Skill, repaired Components, dependent Skills, Agents, consuming Templates and the sentiment-before-support repair. All selected releases now exist and are independently verified.
 - [x] Refresh checked-in consumers after these verified publications; audit affected manifest/code/test/workspace/lock/README references against the inventory during the app phase.
 - [x] Old/new CLI Template compatibility, independent Registry results and all recorded prior-artifact digests are verified for the complete package batch. Actual GitHub README Card appearance for the selected three Agents is owner-approved. [Closeout evidence](m15a1-package-closeout.md).
@@ -2445,122 +2445,200 @@ separate participant walkthrough remains owner-scheduled, unverified and nonbloc
 
 ---
 
-## Milestone 17A: Inventory and Reorganize Docs After Stage 1 Is Fully Complete
-> **Scope note:** After the hard Stage 1 completion gate, define a single category-consistent documentation architecture across AgentPM-owned repos. Outside this milestone: Do not begin while any Stage 1 milestone remains incomplete; no author README rewriting.
+## Milestone 17A: Approve Documentation v0.2 IA, Content Inventory and Technical Contracts
+
+> **Scope note:** Final Stage 2 architecture/design milestone. Audit all AgentPM-controlled information, identify gaps and migration destinations, approve a developer-friendly v0.2 experience, and specify infrastructure/verification contracts **before cross-repo implementation**. Outside this milestone: publishing v0.2, mutating docs ingestion/renderer, rewriting hosted author READMEs or claiming the preview is running product.
 > **Implementation notes:**
-> - This is the final Stage 2 milestone family. Earlier normative APDS files and feature-local notes are allowed, but broad docs/README cleanup waits for the final Stage 1 contract.
-> - Owner-directed preparation: [starting gates and shipped contract baseline](m17a-starting-gates.md) are verified. ChatGPT owns the remaining inventory/IA planning work; this audit does not complete M17A or start M17B. Existing nonblocking operational/participant follow-ups remain separately recorded.
-> - **Dependencies:** ALL Stage 1 work complete; all prior Stage 2 feature contracts stabilized.
-> - **Decisions:** D18. **Acceptance:** S2-AC-22.
+> - All Stage 1 and preceding Stage 2 Release Bands 1–5 gates were accepted before this work; [starting gates/baseline](m17a-starting-gates.md) records released CLI 0.1.48, SDKs 0.1.18, package/lock/APDS contracts and reviewed evidence. Existing owner-scheduled participant/operational follow-ups remain nonblocking and unverified where stated.
+> - **Exact owner-supplied M17A inputs:** `M17A_documentation_content_audit_2026-12-12.md` (58 MDX files, six roots, nested examples, gaps), `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` (§§9–15 authoritative owner-approved design/guide contracts), and `M17A_v0.2_docs_high_level_mock.html` (**required visual/interaction reference for M17B/C**). `M17A_release_band6_review_brief_2026-12-12.md` is the existing Claude review brief to reconcile before independent review. These are exact filenames, not interchangeable drafts: verify they are present in the spec/project tree, link them from review evidence, and do **not** treat HTML mock copy/package pins as executable or deployed proof.
+> - **Dependencies:** ALL Stage 1 milestones complete; Stage 2 Release Bands 1–5 contracts stable.
+> - **Decisions:** D24, aligned with D18/D22/D23. **Acceptance:** S2-AC-22 (design gate), S2-AC-22a (plan only).
 
 **Implementation checklist**
 
-- [x] Verify Stage 1 complete including M17 SDK compatibility and M18 documentation and migration. The accepted Stage 1 closeout covers all milestones and Release Bands 1–14, with zero unchecked task boxes; specific M17/M18 release, review, CI and deployed acceptance records are linked in the starting-gate record.
-- [x] Confirm all prior Stage 2 feature contracts and Release Bands 1–5 are accepted/stable before comprehensive docs planning. Band 5's deployed/released-CLI checks pass; owner-scheduled comprehension and operational monitoring remain explicitly nonblocking, not invented completed observations.
-- [x] Record exact released CLI, lockfile, publish, Python portability, signing and search contracts. [Baseline](m17a-starting-gates.md) records CLI 0.1.48, SDKs 0.1.18, source fingerprints, actual distribution metadata and passing APDS/shared-SDK checks; API/web source heads are not mislabeled as fetched deployment SHAs.
-- [ ] Inventory CLI, website/Registry, Node/Python SDK, examples and owned READMEs.
-- [ ] Map docs Introduction/Quickstart/navigation and current Tool-first dead ends.
-- [ ] Identify user-authored Registry READMEs and explicitly exclude modification.
-- [ ] Propose category-first docs IA with Try, Build, Templates, Components and reference.
-- [ ] Ensure APDS immutable spec remains canonical rather than paraphrased alternate source.
-- [ ] Plan route changes/redirects and protect existing docs deep links.
-- [ ] List all command snippets needing executable proof and package version pinning.
-- [ ] Review draft IA with Claude before cross-repo editing begins.
+- [x] Verify Stage 1 complete including M17 SDK compatibility and M18 documentation/migration. The accepted Stage 1 closeout and baseline are recorded in `m17a-starting-gates.md`.
+- [x] Confirm prior Stage 2 Release Bands 1–5 shipped/accepted, distinguishing separately scheduled participant and operations follow-ups from successful tests.
+- [x] Record released CLI/SDK/APDS/lockfile/publish/search/security contracts and fingerprints as the pre-rewrite baseline.
+- [x] Perform the source-based v0.1 docs audit across all **58** tracked MDX pages; enumerate content to keep, split, relocate, correct or redirect and record missing-coverage candidates. This is a **draft source audit**, not approved information architecture.
+- [x] Review all six repository root READMEs, public/private visibility and representative maintained nested example READMEs; record need for full owned-README inventory and OSS contributor updates in M17D.
+- [x] Produce proposed v0.2 group hierarchy, Read/Do/Understand journeys and an interactive high-level mock for owner feedback; the owner approved its high-level visual direction, not yet the full technical contract.
+- [x] Approve the **source coverage and ownership boundary** from the 58-MDX audit and six-repository Git tree: six root READMEs plus maintained nested examples are in scope; archival CLI spec/test fixtures, frozen APDS sources and authored Registry package READMEs are not an indiscriminate rewrite target. Inventory candidate copy surfaces (docs, homepage first-use, CLI help, Registry/package codeboxes, SDKs, examples, contributor/security guidance). **M17C/D perform the exhaustive live/link/snippet/maintained-README checks and document individual ownership; M17A does not claim those checks executed.** Preserve the user-authored Registry README boundary.
+- [x] Approve the **complete 58-route v0.1 → canonical v0.2 page-ID/slug/type map**, 28 candidate-gap dispositions and goal-based example-catalog mapping in `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` §§9–11. Preserve concrete v0.1 routes; use explicit `latest` migration and historical fragment-alias policy (D24 §14), not duplicate learning-journey bodies. **M17B enumerates every existing heading fragment, authors/verifies the actual machine-readable route+anchor migration, and tests redirects against the final v0.2 content; this exhaustive inventory is not represented as already done in M17A.**
+- [x] Record **owner-aligned D24 architecture selection and implementation contracts** in `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` §14: Git-owned edition/page-ID manifest → Registry API → website; docs search/content types; semantic snippet/learning/media primitives; unified MDX+JSON heading IDs; staged/published/current state, promotion/cache/rollback and historical recipe baseline; transactional scoped reconcile/prune, explicit route/fragment migration; mobile/a11y/SEO/scroll invariants; ownership/test matrix. **Decision recorded, not implemented or independently Claude-approved.** The exact first-run JSON/text-export schema, full anchor inventory and remaining M17A gates stay unchecked.
+- [x] Record the **owner-approved structured JSON-first Try/Template and complete text-export architecture** in `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` §15: one immutable recipe authority; exact release/manifest snapshot; live selection pointers separate from versioned docs; strict typed steps/actions; build-time normalized guide IR → SSR UI + deterministic Markdown export + headings/search; historical v0.1 baseline; integrity/provenance and contract tests. **Architecture recorded only; M17B implementation, M17C content/execution, M17E corpus and independent Claude review remain unchecked.**
+- [x] Record the **owner-selected `agentpm-docs` general-purpose corpus inclusion and source-precedence policy** below for D24/S2-AC-22d. This is a **planning source list only**: M17E must validate each inclusion and license, compile/export/capture provenance, build chunks/vectors/index, test retrieval, publish a new immutable version, and explicitly exclude blocked examples. No source has been ingested or republished by M17A.
+  - **Include — official v0.2 documentation:** all published canonical v0.2 concept/guide/reference text, including the complete compiler-generated Try/Template Markdown exports (not raw `<FirstRunAgent />`/`<FirstRunTemplate />` JSX tags) and the normalized Build guide/other MDX content. One canonical page ID per topic; do not add separate duplicate learning-journey bodies. Only the frozen, publicly approved edition is eligible.
+  - **Include — category explainer:** a stable, complete text extraction/snapshot of the public `/agent-package-management` explanation, sourced from `agentpm-dev/website/src/app/agent-package-management/page.tsx`. Preserve meaningful headings/links; exclude dynamic featured-package state, UI-only implementation details and duplicated sidebar/marketing chrome. It explains the category but cannot override APDS rules or released product contracts.
+  - **Include — immutable normative APDS 1.0.0:** pinned `agentpm-dev/cli/standards/agentpm/1.0.0/README.md`, `manifest.schema.json`, `semantics.md` and `conformance/rule-index.md`; include the conformance README/semantic cases and a **curated, faithful, source-linked representation** of representative fixture cases (including the eight kinds, optional/no-Loop Agent and important rejected cases). The original unchanged version-pinned APDS files remain normative; normalized schema/fixture text is a retrieval aid, not a rewritten standard. Do not bulk-embed opaque fixture trees or claim all fixtures were evaluated.
+  - **Include conditionally — a small set of owner-controlled, maintained, VERIFIED example guides:** start with `agentpm-dev/agentpm-examples/app-harness-minimal-agent/README.md`, `app-harness-sdk-host-node/README.md`, `app-harness-sdk-host-python/README.md`, `agent-app-devwork-python/README.md`, and `app-harness-mcp-bridge/README.md`. These cover a Harness first run, SDK hosting in both languages, non-Harness Agent Package consumption and MCP integration. M17C/D must verify the published artifact pins, setup commands, editorial freshness and source ownership; M17E must confirm explicit redistribution rights/license before inclusion. If a candidate fails, **omit it with a recorded reason**, not an unverified fallback; do not index both its published package README and an identical source/generated README as peers. Additional examples require a separately documented source-list amendment.
+  - **Exclude from the general corpus:** v0.1/historical docs as current guidance; unreviewed public READMEs and arbitrary third-party/publisher-owned Registry READMEs; test fixtures beyond the approved APDS representation; entire CLI/SDK source trees, private Registry/website internals, deployment/runbooks, credentials, secrets, environment files, transient model traces, analytics, unverified generated output, raw JSX and cached live selector state. Historical editions remain available at their own URLs but are not silently blended with current instructions.
+  - **Defer to a separately planned AgentPM Developer-specific Knowledge set:** carefully selected current CLI/SDK source/API definitions, authoring templates, deeper integration/provider examples, internal implementation guides when appropriate and permitted, specialized validation/evaluation fixtures, and agent-authoring workflows. Record potential sources in `agentpm-developer-handoff.md`; do not create/merge that corpus in Stage 2.
+  - **Authority and conflict policy (scope-specific, not one blanket ranking):** frozen APDS 1.0.0 schema/semantics are normative for APDS shape and portable meaning; final v0.2 official documentation and released CLI/SDK/Registry behavior govern AgentPM product usage within their stated versions; the edition-pinned compiled guide is the sole authority for its tutorial steps; the category explainer supplies non-normative framing; tested examples are illustrative and never redefine supported contracts. If two sources disagree within the same scope, flag and resolve the conflict **before ingestion** rather than selecting the higher vector score or silently privileging newer prose. Duplicate passages use one canonical source with cross-links/aliases, not competing chunks.
+  - **Required source manifest per included item:** stable source ID and role (`normative`, `official-product-guide`, `category-explainer`, `tested-example`), owner/repository/path, exact Git commit or immutable release/ref, source and normalized-content hashes, public canonical URI and heading anchors, docs edition/recipe/package-version provenance where applicable, redistribution permission/license determination, transformation/compiler version and relation to any canonical duplicate. No private source becomes public simply because the repo owner can read it. Build must fail or explicitly exclude a blocked/unverifiable source; maintain an inclusion/exclusion report for Claude and owner review.
+- [x] Establish **documentation example-verification requirements** and identify known broken/high-risk references from the M17A audit, including the **nine** nonexistent `@zack/…` packages recorded as GAP-05a (not only `@zack/support-agent@0.1.0`; see the audit's "Unresolvable package references" section), Tool-to-Node mid-tutorial switches, outdated locks/CLI flags and package/version pins. Distinguish executable, illustrative, expected-output and intentionally invalid snippets; require stated CLI/SDK/runtime versions, prerequisites and results. **Delegate register format, population, fixture integration, automated checks and negative tests to M17C; M17F supplies independent clean-room/live-run evidence.** M17A did not execute all snippets or build a register.
+- [x] Finalize cross-file integration of D24 §§14–15 and S2-AC-22a–22e across `spec.md`, `tasks.md`, `test-plan.md`, `review-checklist.md`, the M17A review brief, and `agentpm-developer-handoff.md` (future multi-source Knowledge only); retain D01–D23, S2-AC-01–24 and all earlier evidence unchanged. The exact named sources are `M17A_documentation_content_audit_2026-12-12.md`, `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md`, `M17A_v0.2_docs_high_level_mock.html` (**M17B/C visual reference**), and `M17A_release_band6_review_brief_2026-12-12.md`. **The full-file updates for `spec.md`, `tasks.md`, and the M17A review brief are prepared. Apply `M17A_apply_review_alignment.py` to the current repository copies of `test-plan.md`, `review-checklist.md`, and `agentpm-developer-handoff.md`; review the generated complete-file diffs, then mark this item complete before requesting Claude review. This is plan alignment, not passed tests or implementation evidence.**
+- [ ] Obtain **independent Claude architecture review**, resolve blocking findings, and record owner approval of the final D24 IA/technical boundaries before M17B begins. Mark the milestone complete **only then**.
 
-**Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
+**M17A design handoff status (2026-12-12):** Owner-approved IA/content-map and D24 contracts are defined, with a bounded README source inventory and conditional corpus-source list. The actual legacy heading-alias file, final per-page link/README ownership audits and snippet register are **M17B/C/D implementation evidence**, not prerequisites to an independent architecture review. Complete `test-plan.md` / `review-checklist.md` / `agentpm-developer-handoff.md` updates using the supplied repository-update artifact before requesting Claude's review. **Only independent Claude architecture findings and owner final signoff remain as M17A acceptance gates after artifact integration.**
 
-- Verify Stage 1 fully complete and record which final CLI/Registry/lock/provenance/search/SEO contracts actually shipped. If not fully done, **do not start** comprehensive rewrite; keep normative APDS docs and functionality notes already written.
-- Inventory all AgentPM-controlled user-facing docs and README sources, including CLI repository, Registry/website, SDKs, examples, homepage onboarding, docs Introduction/Quickstart/IA and in-repo READMEs. Do not rewrite package-author READMEs in the hosted Registry.
-- Restructure docs navigation around: what is an Agent Package and why it matters; install/run first; build/publish; Components (six kinds); Templates; APDS schema/semantics and conformance; Registry/versions; Harness Runner and model prerequisites; Node/Python SDK integration; compatibility/Health/security and truthful limitation statements.
+**Binding requirements** — authoritative constraints from `spec.md`; not additional tracked tasks.
 
-**Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
+- Preserve Stage 1 gating and implemented APDS/Registry/Manager/Runner contracts. No normative APDS mutation, implicit publication of draft docs, unsupported security guarantees or mandatory Harness claim.
+- The new IA must give novice and experienced developers direct, truthful access to Agent Packages, six independently useful Components, Templates, guides and exact references, plus source-based future AgentPM Developer retrieval.
+- Any visual mock is illustrative; contents, public package IDs and commands must be independently verified before publication. No hosted author-owned README rewrite.
 
-**Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
+**Verification:** the four standard evidence requirements apply; see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Link the audit, IA, approved mock, decision record, source inventory, unresolved risks and Claude review.
 
-## Milestone 17B: Rewrite Introduction, Quickstart, Guides and AgentPM-owned READMEs
+**Exit gate:** D24 content and platform contracts, source ownership, gap disposition and planned tests are explicitly owner/Claude-approved; **not** merely drafted.
 
-> **Scope note:** Publish one consistent Agent Package-first explanation across docs, help, website and repository-owned READMEs. Outside this milestone: Do not replace technical depth with marketing blurbs or claim universal Runner support.
-> **Implementation notes:**
->
-> - Quickstart should show a real first Agent Package installation and Harness run before making users learn all six Components. Preserve alternate authoring/Template paths.
-> - **Dependencies:** M17A approved IA and completed Stage 1 prerequisite.
-> - **Decisions:** D18. **Acceptance:** S2-AC-22.
+## Milestone 17B: Build the Versioned, Data-driven Documentation Platform
 
-**Implementation checklist**
-
-- [ ] Rewrite Introduction around problem, Agent Package definition, Manager/Registry/APDS/Runner roles.
-- [ ] Rewrite Quickstart with working starter install/configure/Harness commands.
-- [ ] **Resolve the stale package pins in `quickstart.mdx`, and sweep every copyable command for the same class of defect.** Found during M16A review, 2026-12-11; pre-existing, not introduced by that milestone. `docs/v0.1/getting-started/quickstart.mdx` references **`@zack/support-agent@0.1.0`** three times — once as a copyable `agentpm install` command and twice in a Node SDK `loadAgent` snippet — and that package **does not exist in the Registry** (verified against the live search API during that review). A reader following the Quickstart hits a failing install on an early command, which is the worst place for it. The nearest real example is `agentpm-examples/agent-app-support-assistant-workspace`, but do not guess the replacement: use whichever Agent Package M15A.1 actually republishes, pinned to the exact version it publishes rather than a remembered one. Treat this as one instance of a general check — **every copyable `agentpm install` / `agentpm new` / SDK `load*` reference in the rewritten docs must resolve against the live Registry at the time of the rewrite**, not against what existed when the page was written. `@zack/summarize-text@0.1.11` on the same page currently does resolve; re-verify it rather than assuming it still will.
-- [ ] Provide manual Build path with `agentpm init` new Agent default and optional Loop.
-- [ ] Provide Template starter with `agentpm new` semantics, not Agent install conflation.
-- [ ] Update Component guides for Tool, Skill, Knowledge, Memory, Profile, Loop roles.
-- [ ] Update APDS authoring/schema/semantics links and version support info; distinguish published normative semantics from AgentPM-specific CLI/Registry/Harness implementation guidance.
-- [ ] Update publish, install/lock, legacy migration, frozen and release provenance guidance.
-- [ ] Update Harness Runner and Node/Python SDK integration help with realistic prerequisites.
-- [ ] Update CLI, Registry, SDK, examples and website owned README positioning.
-- [ ] After the final docs rewrite, regenerate `agentpm-examples/knowledge-packages/agentpm-docs` from `agentpm-api/docs/v0.1` using its existing corpus/embedding pipeline; refresh copied sources, chunks, provenance, vectors and CLI-generated Knowledge metadata together. Bump the package version consistently, including the prep script's version constant, validate with `agentpm lint`, `agentpm knowledge build`/`inspect` and a publish dry-run, and arrange a new published version. Never hand-edit the vendored pages or replace an existing published version.
-- [ ] Use Agent Package for artifact, Agent for runtime entity; no blind global replace.
-- [ ] Preserve existing technical references and backwards-compatible docs redirects.
-- [ ] Cross-check every reference link and current CLI syntax with actual shipped code.
-- [ ] Separate objective Package Health facts from trust/quality/compatibility promises.
-
-**Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
-
-- Rewrite Introduction and Quickstart to show a real Agent Package-first path instead of leading with Tool creation/use. Provide alternate manual build and Template routes, clear `init` default Agent Package, package-vs-component taxonomy and exact CLI commands.
-- Unify all AgentPM-controlled README positioning with current website and CLI help: Agent Package Manager; Agent Package Management; Agent Packages; Components; Templates; APDS; Registry; Harness reference Runner; portability without universal interoperability claim.
-- Cross-link immutable versioned APDS schema+semantics/fixtures and Registry `/standards/...` page. Do not make README/docs another moving authority for normative semantics; normative contract remains version-pinned.
-- Update guides for publication enforcement, explicit/legacy standards, lockfile v4 + frozen behavior, Python target compatibility, provenance verification, Package Health signals, and common errors based on actual Stage 1+2 shipped behavior.
-
-**Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
-
-**Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
-
-## Milestone 17C: Run Final End-to-end Documentation and Cross-product Verification
-
-> **Scope note:** Prove every public first-use example actually works and all Stage 2 contracts agree after the complete docs rewrite. Outside this milestone: unexecuted tests claimed as passed; no changes to settled product semantics just for wording.
-> **Implementation notes:**
->
-> - The release gate spans Rust CLI, Python Registry, Node/Python SDKs, Next website and real starter. Claude reviews before marking Stage 2 complete.
-> - **Dependencies:** M17A/B; entire Stage 1 and Stage 2 completion.
-> - **Decisions:** D01–D23 closure. **Acceptance:** S2-AC-01, S2-AC-02, S2-AC-03, S2-AC-04, S2-AC-05, S2-AC-06, S2-AC-07, S2-AC-08, S2-AC-09, S2-AC-10, S2-AC-11, S2-AC-12, S2-AC-13, S2-AC-14, S2-AC-15, S2-AC-16, S2-AC-17, S2-AC-18, S2-AC-19, S2-AC-20, S2-AC-21, S2-AC-22, S2-AC-23, S2-AC-24.
+> **Scope note:** Implement the content infrastructure and renderer capabilities required by the approved v0.2 IA, without rewriting all content or promoting the draft edition. Outside this milestone: automatic public v0.2 cutover, arbitrary CMS deployment, new user-progress accounts or second hard-coded website navigation tree.
+> **Implementation notes:** Implement D24 §§14–15 from `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md`, using `M17A_v0.2_docs_high_level_mock.html` as the **actual approved high-level Docs home, navigation, guided article, catalog and responsive UI reference** (not pixel-perfect or a source of tested commands). Infrastructure remains Git-owned MDX/JSON → Registry/Postgres/API → website. Versioned Try/Template pages are structured JSON, Build may remain MDX. Stage does not mean public; preserve historical v0.1 and do not promote docs by version ordering.
+> - **Dependencies:** M17A owner/Claude approval.
+> - **Decisions:** D24, D22, D23. **Acceptance:** S2-AC-22a.
 
 **Implementation checklist**
 
-- [ ] Run actual docs commands for install/try, build/lint/publish and Template flows.
-- [ ] Check missing credential and no-Loop valid-but-not-runnable documentation.
-- [ ] Cross-verify docs and homepage code boxes reference the same selected version.
-- [ ] Verify the newly published `agentpm-docs` Knowledge package in a clean consumer: copied sources and retrieved chunks reflect the final docs (including Tool scaffolding and standard selection), vectors/counts/provenance/build hashes agree, and the prior published version remains byte-identical and installable. Record the new version, source revision and query evidence.
-- [ ] Verify all APDS standard/manifest/fixture URLs refer to immutable v1.0.0.
-- [ ] Recheck old/new legacy publication and install behavior after all migrations.
-- [ ] Verify eight kind detail views, Health states and anonymous/private visibility.
-- [ ] Verify Stage 1 search/SEO/lock/provenance regressions remain green.
-- [ ] Capture final screenshots and ensure current brand palette/elevation preserved.
-- [ ] Map all S2-AC criteria to tests/screenshots/report links.
-- [ ] Close all D01–D23 with written reviewed decisions, not ambiguous unresolved choices.
-- [ ] Provide Claude independent review package and resolve blocking findings.
-- [ ] Record legitimate scope deferrals, future Developer handoff and open category-learning questions.
-- [ ] Do not declare Stage 2 complete if Stage 1 hard gate or integration tests are outstanding.
+- [ ] Implement **D24 §14.1–14.2**: Git-owned v0.2 edition manifest with stable page IDs, source/slug/type, nested nav, journeys and catalog references; enforce missing-source, duplicate/cyclic and invalid-reference checks. Registry remains the authority and exposes a versioned nested navigation projection while preserving existing v0.1 `/sidebar` and page API compatibility. Website renders Docs home, sidebar, breadcrumbs, journeys and catalog without a second hardcoded route tree; retain server-rendered/no-JS content.
+- [ ] Implement **D24 §14.3**: Registry-owned staged/published/current docs state, explicit approved-content-revision promotion (never semver auto-promotion), protected staging preview, atomic `/docs/latest` switch, idempotent promotion and explicit rollback. Keep v0.1 concrete URLs and approved historical guide baseline intact; staged editions cannot leak through public versions, pages, Docs search, metadata/canonicals/sitemap or caches.
+- [ ] Implement **D24 §14.4**: schema/source/slug/route/anchor validation first; machine- and human-readable per-edition reconcile dry-run (`create/update/retain/prune/redirect`); transactionally apply complete staged changes with locking and rollback on failure. Protect all other editions and archived published data, including a transiently missing source directory; require an explicit reviewed revision procedure for changes to a current published edition.
+- [ ] Implement explicit redirect/legacy-fragment mapping for moved/merged routes, including `publish-a-tool/pubilsh`; handle `/docs/latest/*` versus concrete `/docs/v0.1/*` correctly, guard loops and preserve SEO canonicals/scroll/focus D22 behavior.
+- [ ] Implement **D24 §14.5 and §15.3–15.4** unified **compiler-produced heading index** used by rendered MDX/structured Try+Template guide headings and TOC; store exact `{id,text,level,source}` rather than independent Registry regex / website slugify. Guarantee IR/Markdown/SSR step-and-heading parity; preserve v0.1 concrete anchors and test `&`, Unicode, punctuation, duplicate headings, sticky-header clearance, history, keyboard/mobile and right rail.
+- [ ] Implement **D24 §15** Registry-owned **recipe v2 compilation**: migrate live `config/first-run-agent.json` and `config/first-run-template.json` to approved immutable recipe references (with v1 compatibility only as a controlled rollout adapter); preserve validation in `app/stats/application/first_run.py` and `first_run_template.py`; generate one exact-release-bound IR + complete deterministic Markdown/heading/source-digest sidecar per versioned Try/Template page at ingest/build time. Replace `agentpm-dev/website/src/components/docs/FirstRunAgentGuide.tsx` and `agentpm-dev/website/src/components/docs/FirstRunTemplateGuide.tsx` instructional hardcoding and `agentpm-dev/website/src/lib/template-guide-command.ts` divergent command generation with rendering of the compiled IR. Test live selector fail-closed and no changed published edition after pointer swaps.
+- [ ] Implement **D24 §14.6** enumerated reusable content primitives for guide steps, prerequisites, checkpoints, next steps, diagrams with complete text and optional short recordings/transcripts; support stable semantic snippet IDs, roles and source/test-fixture metadata. Use the interaction/content treatments shown in **`M17A_v0.2_docs_high_level_mock.html`** for Docs home/guide/CLI-reference/example catalog/mobile as high-level targets, while deriving actual content/routes from the IA manifest, not mock text. Ensure visible role labels, copy behavior, SSR/no-JS reading, accessible alternatives and no color-only or falsely verified status. Do not build a generic page-builder/CMS.
+- [ ] Implement **D24 §14.7 and §15.4** edition/type/heading-aware Docs search over canonical normalized MDX **and compiled structured guide Markdown text**, returning canonical page IDs/anchors and safe excerpts; reuse Registry/Postgres search infrastructure where practical and keep it separate from Registry package search. Do not index or reveal staged editions on public endpoints.
+- [ ] Build **D24 §§14.8 and 15.6 contract tests**: invalid/cyclic manifests, duplicate slugs/missing sources; strict recipe v2 schemas and duplicate step/unknown action failures; exact package/Template surface/binding validation; shell quoting and no-secret outputs; deterministic IR/Markdown compiler with SSR/TOC/Quickstart parity; homepage/archived edition isolation and historical v0.1 recipe baseline; anonymous draft exclusion, atomic promotion/rollback and cache coherence; dry-run/prune rollback; legacy routes/anchors; Docs search, no-JS, snippet labels, keyboard/mobile/scroll, Stage 1 SEO regressions. Record real test names and evidence; contract labels in the IA are proposed, not preexisting files.
+- [ ] Produce M17B verification showing staged v0.2 sample pages and all infra behaviors working **without** changing the public default; obtain Claude review.
 
-**Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
+**Binding requirements** — from `spec.md`.
 
-- Ensure agentpm-examples golden starter, README snippets, homepage codeboxes, docs and CLI help all pass exact-command smoke tests (with appropriate sandbox/test credentials); distinguish `agentpm run` Tool from Harness Agent.
-- Verify all public links/canonicals, README badges/Card status, docs version consistency, searchability, accessibility and no regressions from final naming pass. No blind filewide Agent→Agent Package replacements.
-- Have Claude independently review docs from a developer's perspective, verify tests/evidence and record unresolved follow-up topics instead of implying they're shipped.
+- The source stays Git/MDX/data-driven and the normative APDS bundle stays separate. No new CMS, no hidden second table of contents, no public promotion before acceptance.
+- Preserve original v0.1 archive behavior, public links, product shell, D22/D23 accessibility, authored first-run data ownership and cross-version isolation.
 
-**Verification:** the standard four evidence requirements apply — see [Per-milestone evidence requirements](#per-milestone-evidence-requirements). Map the AC and decision IDs listed in this milestone's header.
+**Verification:** the four standard evidence requirements apply; record source diff, API responses, test results, browser/mobile/keyboard evidence and Claude review.
 
-**Exit gate:** The scoped deliverable works against real source contracts; the binding requirements are satisfied, the standard evidence requirements are met, and Claude review has passed.
+**Exit gate:** new platform and staged v0.2 can coexist with a still-public v0.1 latest without stale rows, broken anchors or leaking draft content.
 
-## Release Band 6: Final Documentation, Full Integration and Independent Approval
+## Milestone 17C: Rewrite Documentation and Deliver Guided Learning, Examples and References
 
-Covered milestones: 17A–17C.
+> **Scope note:** Author the substantive v0.2 content and learning experiences against the approved platform, preserving accurate technical references and independent Component paths. Outside this milestone: changing product runtime semantics or republishing hosted author-owned READMEs.
+> - **Dependencies:** M17B platform; M17A IA and example verification plan.
+> - **Decisions:** D24, D18. **Acceptance:** S2-AC-22b.
 
-This gives the finished AgentPM ecosystem one accurate Agent Package-first documentation story across docs, CLI, Registry, SDKs and owned READMEs, based on stabilized Stage 1 and Stage 2 contracts. The whole stage is only complete after the high-risk lifecycle and UX matrices pass and Claude has reviewed the evidence.
+**Implementation checklist**
 
-- [ ] Document that Stage 1, including its M18 docs work, was fully complete before M17A began.
-- [ ] Execute actual install/run/build/Template documentation commands, not just link checks.
-- [ ] Map S2-AC-01–24 and D01–D23 to concrete evidence and reviewed decisions.
-- [ ] Resolve blocking Claude findings and record deferred category-market questions and future-stage work.
+- [ ] Migrate/redistribute the 58 audited v0.1 MDX files into the approved v0.2 canonical page map, marking each kept, split, merged, replaced or redirected; preserve technical substance, establish original-source traceability and ensure no unexplained missing subject.
+- [ ] Implement the concise docs landing/shortest **self-contained** Quickstart (includes CLI installation, supported model/credential prerequisites, a real pinned published Agent Package, preflight, useful Run outcome and full Try link). Fix all stale package IDs, particularly historical `@zack/support-agent@0.1.0`, from verified live releases.
+- [ ] Improve the Try and Template guides by **authoring complete v2 JSON recipes** and consuming **the M17B compiled IR/Markdown output** (D24 §15), with exact selected package/Template manifests, shell-aware setup, all preflight/credentials/cost/optional steps and expected outcomes; make incremental MDX Build’s credential component text-exportable. Keep Quickstart on the same pinned Try recipe/commands, not another copied Run. Teach installation vs definition loading vs Agent execution, and add **Understand your first Run** and Read → Do → Understand transitions.
+- [ ] Teach **Choosing the right Component** with real independent Component scenarios and their potential use in Agent Package composition; reorganize six Components, Template authoring, dependencies/bindings/Skill inheritance/Loop access, Knowledge vs Memory, package lifecycle and validity/readiness into clear concept, guide and reference destinations.
+- [ ] Replace Tool-specific publish tutorial with kind-neutral **Publish your first package** and distinct version-updating and CI paths. Explicitly compare `agentpm package`, `publish --dry-run` and `publish --build`; explain `init` vs `new`, Tool `run` vs Harness `harness` and SDK metadata loading vs SDK-run Harness.
+- [ ] Restructure complete CLI reference (17 families), Node/Python/Harness SDK API reference, manifest/APDS gateway, Harness config/protocol/provider, Registry, Package Health, security and Python dependency references for fast lookup; avoid duplicating tutorial bodies. No new unsupported spec promises.
+- [ ] Deliver a goal-based maintained **examples catalog** with source/expected outcome, tested revision, prerequisites, skill level and model/service costs. Preserve tested Tool/MCP/Skill interoperability and independent Tool consumption paths, not only Harness examples.
+- [ ] Add meaningful diagrams (composition, Loop branches, Knowledge/Memory, Manager/Registry/Runner, SDK/Harness), accessible captions and text equivalents; optional reproducible short Harness recordings with transcripts. Use semantic code snippet roles and reusable guide blocks from M17B, not per-page React forks.
+- [ ] **Resolve every unresolvable package reference, and make pin resolution a build-blocking check.** GAP-05a records **nine** `@zack/…` packages cited in the v0.1 docs that do not exist in the Registry, across **13 files**; **seven appear in copyable `agentpm install` / `agentpm run` commands**, so they fail at a reader's first use. Four files carry most of it — `agent.json/agents.mdx` (six unresolvable packages) and `cli/install-cmd.mdx`, `sdks/node.mdx`, `sdks/python.mdx` (five each). **Each needs a decision, not a find-and-replace**: republish under M15A.1, substitute a real package whose shape fits the surrounding prose, or rewrite the example — swapping a name without reading the explanation leaves prose that no longer describes the package. Pins that resolve today are not permanently safe, so add extraction-plus-resolution of every `@zack/<name>@<version>` against the Registry search API to the snippet verification below, failing the build on any unresolved pin.
+- [ ] Create/implement deterministic **snippet verification** and source-backed fixtures: CLI flag/command parser checks, APDS manifests, Node type-check/runner, Python syntax/runner, APIs, documented failure cases and static links; record actual pinned release and expected result. Separate illustrative text from executable snippets; verify core real-service journeys in M17F.
+- [ ] Recheck all deep links, source/version references, `v0.1` redirect matrix, search/excerpts, accessibility/no-JS text, current UI/Package Health labels and Stage 1 / Stage 2 semantics. Obtain independent Claude content/technical review and record deficiencies before marking docs editorially frozen for M17E.
+
+**Binding requirements** — from `spec.md`.
+
+- Intro should not function as a changelog. The docs are multi-path and human/agent-friendly, not a mandatory Harness course; one canonical page per topic with optional journey links.
+- Exact examples, terminology, SDK/CLI compatibility, signing/scan/readiness claims and normative APDS links are grounded in released implementation and verified source, not mock/example fiction.
+
+**Verification:** the four standard evidence requirements apply; report v0.2 content map, full coverage, snippet checks, tested examples, a11y/visual evidence and Claude review.
+
+**Exit gate:** complete **staged** v0.2 editorial content, no unaudited missing docs, and all advertised executable instructions have tested evidence or explicit illustrative qualification.
+
+## Milestone 17D: Rewrite AgentPM-owned READMEs and Improve Public OSS Entry Points
+
+> **Scope note:** Professionally rewrite public project READMEs, maintained nested example/Template READMEs and private maintainer README guidance to match the approved terminology and tested docs; do not edit hosted user-authored Registry READMEs or historical published artifacts.
+> - **Dependencies:** M17A IA/terminology; coordinate content and snippet source with M17C; M17B components as needed for linked paths.
+> - **Decisions:** D24. **Acceptance:** S2-AC-22c.
+
+**Implementation checklist**
+
+- [ ] Complete a tracked inventory of all AgentPM-owned root/nested README and contributor/support/security surfaces; confirm public/private visibility before choosing style and destination; explicitly exclude hosted author-controlled Registry READMEs.
+- [ ] Rewrite **public** CLI, Node SDK, Python SDK and Examples root READMEs with professional concise purpose, accurate Agent Package/Component/Template framing, one minimal validated first-use example, prerequisites, links to canonical docs/APDS/SDK and example reference, and no decorative emoji-led feature catalogs.
+- [ ] Retain/focus **private** Registry/API and website READMEs on reproducible local setup, content ingest/promotion, architecture, testing, migrations, operational caveats and appropriate contributor instructions without publishing private configuration or secrets.
+- [ ] Improve representative maintained nested examples (Try/Build/Template, SDK consumer, Harness minimal/host/provider/MCP, Knowledge corpus) so each clearly states its intended user, package/template identity, prerequisites, exact source/pin, expected outcome, tested commands and limitations; do not bulk-rewrite every historical example without a reason.
+- [ ] Create or consolidate relevant `CONTRIBUTING.md`, issue/PR templates and a responsible security-reporting path when missing, grounded in actual team contacts/processes; provide a useful community entry point without inventing support commitments or policy badges.
+- [ ] Reuse canonical, tested snippet/test fixtures where feasible rather than maintaining divergent standalone examples; verify README installation, sample commands, license/support links, version references, contribution steps and clean checkout flows.
+- [ ] Align Examples README and website goal-based catalog metadata, preserving actual source ownership and author/package README boundaries; review all public facing copy for non-inflated portability/security claims.
+- [ ] Record a repo-by-repo before/after and link/command verification report; obtain Claude OSS/editorial review. Change source-owned published example artifacts only via new version as applicable.
+
+**Binding requirements** — from `spec.md`.
+
+- Public READMEs are concise OSS introductions, not full docs or milestone history; private READMEs are accurate maintainer aids. No false promise of supported runtimes, native platform targets, security guarantees or contributor policies.
+- All owned examples use valid, versioned behavior, and no hosted user-authored README or immutable published version is rewritten.
+
+**Verification:** the four standard evidence requirements apply; include six repository reviews, selected nested source diffs, test/setup evidence and independent Claude review.
+
+**Exit gate:** public repositories present coherent, tested, contribution-ready entry points and private maintainer instructions match the final v0.2 content/release architecture.
+
+## Milestone 17E: Regenerate and Publish the Multi-source `agentpm-docs` Knowledge Package
+
+> **Scope note:** Build a new, immutable Knowledge version from the approved v0.2 docs **and approved non-doc authoritative sources**, with readable JSON-driven guide exports and provenance. Outside this milestone: changing past published Knowledge bytes, using private operations as public sources or implementing the future AgentPM Developer.
+> - **Dependencies:** M17C v0.2 content editorial freeze; M17D approved owned example/README source selection; M17B structured export/preview contracts.
+> - **Decisions:** D24. **Acceptance:** S2-AC-22d.
+
+**Implementation checklist**
+
+- [ ] Implement the **M17A-approved `agentpm-docs` source list, exclusions, scope-specific authority and conflict policy** above: verify the final v0.2/JSON export snapshot, source ownership, exact APDS source revisions, category-explainer text extraction, selected maintained example pins and redistribution rights; materialize the complete source-owner/authority/provenance and inclusion/exclusion register. If any candidate or source license fails verification, exclude it transparently and obtain approval for a replacement instead of silently adding unrelated content or inventing permission.
+- [ ] Extend `agentpm-examples/knowledge-packages/agentpm-docs/scripts/build_corpus.py` beyond pinned `docs/v0.1` to the approved v0.2 edition and explicit non-doc source manifest. Ingest the **already compiler-generated, frozen §15 Markdown exports** for Try/Template (not JSX tags, React scraping, or a second guide renderer), plus normalized Build/MDX text; retain exact edition/page/recipe/release/heading provenance, prerequisites and expected outcomes.
+- [ ] Copy/transform approved source texts to stable version-pinned source paths, generate correctly attributed `sources.jsonl`, `chunks.jsonl`, source manifests, deduplicated authority metadata and public provenance/citation URIs; ensure chunk text does not consist of unexplained JSX or only diagrams/images.
+- [ ] Recompute embeddings, vector file, source/chunk/index hashes and built local indexes; bump `agentpm-docs` `agent.json`, pipeline constant and provenance publication version consistently. Validate with supported CLI `lint`, `knowledge build`, `knowledge inspect/query` and `publish --dry-run`.
+- [ ] Run retrieval probes for Quickstart, every Try/Build/Template path, Component choice, composition/bindings/inherited Tools, Agent definition vs Harness Run, Knowledge/Memory, `package`/`publish` and APDS/Runners, checking actual source/answer correctness and citations (not merely nonempty nearest neighbors).
+- [ ] Publish **a fresh version** under authorized namespace after review, then clean-install/retrieve it and compare source revision/content counts/hashes with generated corpus. Confirm prior published version and source archive remain immutable and independently installable.
+- [ ] Append explicitly deferred Knowledge-source requirements and source precedence choices to `agentpm-developer-handoff.md`; do not implement agent authoring assistant/UI/monitoring as a side effect. Obtain Claude review with exact publisher/consumer evidence.
+
+**Binding requirements** — from `spec.md`.
+
+- Preserve complete JSON-guided instruction content, APDS normative precedence and source/revision provenance. General-purpose Knowledge and future Developer corpus remain distinct when their scope differs.
+- Do not republish existing version, incorporate non-public operational secrets or claim untested retrieval effectiveness.
+
+**Verification:** the four standard evidence requirements apply; include source manifest, build metadata, query traces, old/new digests, new publication/consumer receipt and Claude review.
+
+**Exit gate:** a new, correct, retrievable, source-attributed `agentpm-docs` version is published and checked by a clean consumer without mutating historical versions.
+
+## Milestone 17F: Final Documentation Release, Integration Verification and Stage 2 Signoff
+
+> **Scope note:** Independently verify all M17A–E outputs, deliberately promote v0.2 to the public latest edition and close the complete Stage 2 acceptance/evidence matrix. Outside this milestone: unsupported claims of passed tests, changing settled product semantics for prose, or treating draft/staging as production success.
+> - **Dependencies:** M17A–E accepted; all prior Stage 1 and Stage 2 gates preserved.
+> - **Decisions:** D01–D24 closure, with D24 docs signoff. **Acceptance:** S2-AC-01–S2-AC-24 and S2-AC-22a–22e (including S2-AC-13a).
+
+**Implementation checklist**
+
+- [ ] Verify required Stage 1/Stage 2 deployments, actual released CLI/SDK/Registry/web versions and repo/source commits; identify stale or unexecuted checks honestly. Reconcile test-plan, review-checklist and final D01–D24/S2-AC matrix.
+- [ ] Execute a real **shortest Quickstart** and full Try, incremental Build, Template, standalone Component, SDK invocation/Agent-load/Harness-host, package/dry-run/CI and publishing paths in fresh isolated workspaces with exact verified package versions. Capture useful outputs and no-Loop/missing-key/unsupported-host/ambiguous-version/frozen/private-access negative cases as applicable.
+- [ ] Run automated CLI/manifest/Node/Python/reference snippet checks and bounded live-model tests, verifying documented inputs/outputs and correct error categories. Cross-check website codeboxes, Guide JSON, README snippets and examples with source truth; note nonportable/platform-specific prerequisites.
+- [ ] Verify v0.2 staging hidden from public until approval; direct v0.1 historical paths and its explicitly labeled cutover guide baseline; §15 historical/live-selector isolation and IR/SSR/Markdown/search/TOC parity; redirects/legacy anchors, correct TOC with `&` and duplicate headings; Docs search, canonicals/sitemap, no 404s, mobile/reflow, keyboard/screen readers and reduced motion, D22/D23 history/scroll. Compare Docs home, guided page, CLI reference, example catalog and mobile interaction against **`M17A_v0.2_docs_high_level_mock.html`** as an approved structural reference, without treating it as a tested runtime.
+- [ ] Verify the maintained Examples catalog, README contribution paths/links and Package Health/legacy/security/integrity outcomes; rerun Stage 1 search/SEO/trending/pins/lock/SDK compatibility and Stage 2 APDS/Registry/Runner regression evidence as needed without claiming to rerun suites not executed.
+- [ ] Clean-install the new `agentpm-docs` Knowledge version, test text-export completeness and actual retrieval/citations from docs and non-doc sources, and verify provenance/embeddings/hashes plus old published version byte identity.
+- [ ] Obtain **independent Claude release review** and owner approval of the final v0.2 UX, cross-product evidence and the **explicit promote-latest action**. Resolve blocking findings; record legitimate deferrals and unverified owner-scheduled participant observations separately.
+- [ ] Promote v0.2 only after signoff; verify deployed public `/docs/latest`, v0.2 canonicals/version selector/search/sitemap and archived v0.1 after release. Capture post-cutover checks/evidence and rollback plan before declaring Stage 2 complete.
+- [ ] Close S2-AC-01–24, S2-AC-13a, S2-AC-22a–22e and D01–D24 in a single linked review package. Do not mark Stage 2 complete when any blocking release/integration/security issue remains.
+
+**Binding requirements** — from `spec.md`.
+
+- Final acceptance is **released, verified behavior**, including concrete immutable v0.1 docs and Knowledge, owner-approved v0.2 publication and a complete evidence map; staging/mock success is not a substitute.
+- Preserve strict APDS/Runner/Registry/Health distinctions, anonymous/private access, practical first-run requirements and Stage 1 SEO/navigation contracts without rewriting product semantics.
+
+**Verification:** the four standard evidence requirements apply; include version/route matrix, actual command/test output, browser accessibility checks, new/old Knowledge evidence, Claude review and owner release approval.
+
+**Exit gate:** v0.2 is deliberately promoted and observed live, all blocking findings resolved, and the complete Stage 2 release evidence/decision map is signed off.
+
+## Release Band 6: Documentation v0.2, Owned OSS READMEs, Knowledge and Final Independent Approval
+
+Covered milestones: **17A–17F**.
+
+This is the **final Stage 2 release band**, after all Stage 1 work and stabilized earlier Stage 2 contracts. It delivers one coherent Agent Package-first learning/reference system, usable by developers and retrievable by future AgentPM Developer; professional public OSS entry points; and a new source-attributed Knowledge snapshot. The architecture/preview are planning evidence, **not** a shipped product or permission to change historical content. Stage 2 is complete only after the final public edition and cross-product checks are independently reviewed.
+
+- [ ] Record M17A D24/IA/source ownership and approved technical contracts, including review of the existing 58-page audit, high-level mock and missing-documentation register.
+- [ ] Demonstrate staged, data-driven v0.2 coexistence, safe per-version pruning/redirects, accessible guide/TOC and version-correct `latest` publication controls.
+- [ ] Demonstrate short accurate Quickstart, progressive Try/Build/Template/Component/Harness learning, focused CLI/SDK/APDS reference and actually verified snippets.
+- [ ] Complete professional AgentPM-owned public/maintainer README updates, examples entry points and grounded contribution guidance while preserving hosted author-owned data.
+- [ ] Publish and clean-consumer-test the new `agentpm-docs` Knowledge corpus with selected non-doc sources and historical byte preservation.
+- [ ] Record owner approval and Claude independent technical/editorial verification, deliberately promote v0.2, verify deployed/historical links and close S2-AC-01–24, S2-AC-22a–22e and D01–D24.
 
 ---
 

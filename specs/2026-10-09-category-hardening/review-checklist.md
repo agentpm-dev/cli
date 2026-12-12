@@ -38,7 +38,7 @@ For each milestone/release band, Claude should return:
 
 1. **Verdict:** approve / approve with nonblocking follow-ups / changes required / blocked by prerequisite.
 2. **Blocking findings first**, each with severity, impacted `S2-AC-xx`, milestone, reproducible file/line/path and failing test or manual reproduction. Explicitly separate spec violation from optional recommendation.
-3. **Implementation discretion review:** which D01–D23 decision records were due, whether preferences were considered, and why the chosen alternatives are better or worse.
+3. **Implementation discretion review:** which D01–D24 decision records were due, whether preferences were considered, and why the chosen alternatives are better or worse.
 4. **Regression/Stage 1 impacts:** all affected interfaces, migrations, feature-flag/cutover and rollout safety.
 5. **Evidence:** executed tests/CI status; fixtures/sample payloads; screenshots/URLs; provenance claims and unavailable checks.
 6. **Final status:** accepted contracts, residual risk, follow-up tasks and whether any issue needs Zack's decision.
@@ -49,9 +49,9 @@ Do not mark a checklist item passed solely because Codex asserted it. Cite code/
 
 ---
 
-### Reviewer navigation: six numbered release bands, 40 scoped milestones
+### Reviewer navigation: six numbered release bands, M1A–M17F
 
-The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**, **M12C**, **M14C** and **M15A.1** (43 independently reviewable units), grouped into release bands 1–6. For each milestone review its **scope note**, its **implementation checklist** (the work), its **binding requirements** (the authoritative constraints from `spec.md` that the work must satisfy — reference, not a second task list), its evidence against the shared per-milestone evidence requirements, and its dependencies. Do not treat the broad M1–M17 groupings as single PRs.
+The implementation is split into **M1A–M17F**, including **M1A.1**, **M8B.1**, **M12C**, **M14C** and **M15A.1** (M17A–C was expanded into six separate Release Band 6 milestones), grouped into release bands 1–6. For each milestone review its **scope note**, its **implementation checklist** (the work), its **binding requirements** (the authoritative constraints from `spec.md` that the work must satisfy — reference, not a second task list), its evidence against the shared per-milestone evidence requirements, and its dependencies. Do not treat the broad M1–M17 groupings as single PRs.
 
 | Band | Milestone focus | Claude must challenge |
 |---|---|---|
@@ -60,7 +60,7 @@ The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**,
 | **3** | M7A universal evidence; M7B kind-specific Health; M8A standard reference; M8B cards; M8B.1 global layout/shell; M9A composition; M9B phases/actions; M10A specialized detail; M10B Health UI | Does every UI assertion have authoritative evidence? Was the global shell built once and adopted, not forked per page? Does Overview show exact direct/transitive graph and keep specialized tabs? |
 | **4** | M11A featured data; M11B Card/embed investigation; M12A/B homepage; M13A/B Explore/namespace; M14A/B category/pricing/SEO | Does existing brand survive? Is Featured data-driven/private-safe? Are Stage 1 ranking, pins, search URLs and pricing intact? |
 | **5** | M15A category CLI help; M15A.1 example/Template republication; M15B starter Agent; M16A journeys; M16B comprehension/Developer handoff | Can a new developer really run a low-cost package? Are all three journeys complete? Is future Developer work documented but not incorrectly shipped? |
-| **6** | M17A docs gate; M17B rewrite; M17C final verification | Was Stage 1 entirely finished before docs? Do working examples and all contracts agree across repos? |
+| **6** | M17A owner/Claude IA & architecture; M17B Docs platform; M17C content & journeys; M17D OSS READMEs; M17E multi-source Knowledge; M17F released verification/promotion | Does source-driven v0.2 satisfy D24 §§14–15, preserve v0.1 and frozen APDS, verify real examples, produce complete attributed Knowledge, and promote only after evidence and owner consent? |
 
 **Release Band 5 completion:** [Readiness and rollout](release-band5-verification.md)
 records the CLI 0.1.48/status update and current regression/source evidence. Fresh
@@ -68,7 +68,7 @@ CI and all releases are owner-confirmed; independent deployed selection/guide,
 actual released-CLI journeys, staged publication and historical checks pass.
 Release Band 5 is complete. Keep those observations distinct from the actual
 newcomer walkthrough, which remains unperformed and owner-scheduled/nonblocking.
-Developer implementation and M17 docs work are outside this release audit.
+AgentPM Developer implementation remains deferred; M17A–F documentation work is Release Band 6 and must have its own D24 review and verification gates.
 
 ## Contract surfaces
 
@@ -236,6 +236,20 @@ owner acceptance into invented participant findings. The owner confirms M16B ind
 
 ---
 
+### 10a. D24 documentation v0.2 owner and independent review (M17A–F)
+
+**Required, named design inputs:** `M17A_documentation_content_audit_2026-12-12.md`, `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` (**§§9–11 page map, §14 docs platform, §15 JSON guide/text export**), `M17A_v0.2_docs_high_level_mock.html` (**high-level M17B/C UI and responsive interaction reference**), and `M17A_release_band6_review_brief_2026-12-12.md`. Confirm actual files exist in the project before approving architecture; **the mock contains no verified commands**.
+
+- [ ] **M17A design gate:** 58 old routes and 28 candidate-gap dispositions are documented, canonical page IDs/types and source ownership are agreed, independently useful Components/SDKs and Agent Package terminology are preserved; exhaustive final anchors and maintained nested README/snippet records are explicitly delegated to M17B/C/D, not falsely checked as executed.
+- [ ] **M17A D24 approval:** Claude separately challenges §§14–15 against real Registry/website/CLI/SDK code and records blocking findings, resolutions and owner's explicit decision; absent approval M17B does not start.
+- [ ] **M17B source model:** Git-owned edition manifest/MDX or JSON recipe is sole source; nested navigation, page roles/journeys and example catalog are Registry-served. The Next website does not hardcode another document tree or instructional commands.
+- [ ] **M17B staging/redirects:** v0.2 protected preview is absent from public versions/pages/search/canonicals/sitemap/cache; explicit atomic promote/rollback, per-version reconcile/dry-run/prune, v0.1 concrete routes and historical recipe baseline, `/latest` old-slug and stable heading-fragment aliases all have tests. Compare heading IDs to actual SSR/TOC, including `&`/Unicode/duplicates and D22 scroll.
+- [ ] **M17B JSON-guides:** Try/Template first-class immutable exact-release recipe+manifest digest; one validated build-time guide IR drives SSR, TOC and complete Markdown/text retrieval; no React-only essential instructions or JSX scraping, no live homepage selection changing published docs; Template’s actual surface (Tool script versus Harness) is honored.
+- [ ] **M17C content/examples:** short complete Quickstart (including CLI install/credentials), Try/Build/Template, choose-the-Component, Package/Agent semantics, SDK load versus Harness execution, `agentpm package` vs `publish --dry-run` vs real `publish`; every required codebox has role, provenance, pinned tested version or an explicit illustrative/negative label.
+- [ ] **M17D OSS:** four public root READMEs and appropriate maintained nested owned READMEs support contribution/testing/security without decorative AI boilerplate; historical fixtures, private maintainer docs and hosted user/publisher READMEs are treated by their actual ownership and permissions.
+- [ ] **M17E public Knowledge:** exactly approved v0.2, exported guides, category explainer, immutable APDS and individually licensed/verified example sources; no private/third-party dump, source authority conflicts, stale duplicated chunks, fake provenance or changes to existing published `agentpm-docs` bytes. Verify real retrieval citations and version linkage.
+- [ ] **M17F released evidence:** actual CLI/SDK/Registry/web outputs, bounded real Harness/Template tasks, negative/legacy cases, no-JS and mobile/keyboard/assistive states, SEO/search/Health and historical regressions, owner-approved promotion and Claude release review before Stage 2 closeout. Cite actual `T-DOCS-05–12` test paths/results, not only this checklist.
+
 ## Regressions
 
 ### 11. Stage 1 boundaries — mandatory at every release band
@@ -248,7 +262,7 @@ owner acceptance into invented participant findings. The owner confirms M16B ind
 - [ ] Stage 1 Tool scaffolding and template Harness execution surface not broken by changing init default Agent.
 - [ ] Stage 1 CLI error/success/machine format remains functional; help changes don't inadvertently alter flags/subcommands.
 - [ ] Stage 1 technical SEO/canonical/indexing works after new category/reference routes; no accidental crawl of search queries.
-- [ ] **Final-doc gate:** Comprehensive documentation and AgentPM-owned README overhaul was **the last Stage 2 milestone** and started **after Stage 1 was entirely complete**, including Stage 1 M17 SDK compatibility and M18 documentation. Normative APDS technical docs were allowed earlier; do not confuse them with final docs.
+- [ ] **Final-doc gate:** Release Band 6 M17A–F documentation, owned README and Knowledge work is the **last Stage 2 release band**, started **after all Stage 1 milestones** (including Stage 1 M17 SDK compatibility and M18 documentation). M17A is approved planning only; M17B–F need real implementation/release evidence. Normative APDS technical docs were permitted earlier and stay frozen.
 
 ### 12. Legacy, privacy and adverse states
 
@@ -287,7 +301,12 @@ owner acceptance into invented participant findings. The owner confirms M16B ind
 | **S2-AC-10–12** | Eight-kind Health applicability/source matrix, Agent composition, standard vs manifest link, legacy-status screenshot |
 | **S2-AC-13–17** (incl. **13a**) | Single-shell audit and route adoption order; token diff vs production; real-data homepage, detail/card UI, Explore/namespace regression/curation change, category reference, SEO/pricing consistency |
 | **S2-AC-18–21** | CLI help literals + correct commands, starter try/build/template flows, Developer future-stage brief, lightweight comprehension outcomes |
-| **S2-AC-22** | Proof all Stage 1 milestones complete before final docs pass; links/snippets and README/Introduction/Quickstart alignment |
+| **S2-AC-22** | Proof all Stage 1 milestones complete before Release Band 6; full v0.2/OSS/Knowledge cross-product evidence, not a mock |
+| **S2-AC-22a** | D24 §§14–15: canonical source/IA/learning, hidden staging, explicit `latest` promotion, protected v0.1/redirect/anchors, JSON-guide IR→SSR/Markdown/TOC and no-JS/accessible UI; compare to `M17A_v0.2_docs_high_level_mock.html` structurally |
+| **S2-AC-22b** | Correct category terms and short complete first-run, distinct component/integration paths, exact CLI/SDK/APDS refs, command/pin/code verification and expected outcomes |
+| **S2-AC-22c** | Four public OSS roots + maintained nested examples and private maintainer README correctness, actual contribution/support/security links; no hosted author README rewrite |
+| **S2-AC-22d** | Approved public docs + category explainer + immutable APDS + conditional tested/licensed example corpus, provenance/authority/digests/embeddings, genuine cited retrieval and old version preserved |
+| **S2-AC-22e** | M17F clean-room/released-flow and negative tests, history/SEO/mobile/keyboard, Claude/owner final gate and explicit v0.2 promotion |
 
 ---
 
@@ -303,13 +322,13 @@ owner acceptance into invented participant findings. The owner confirms M16B ind
 - [ ] Health architecture avoids duplicating Stage 1 release integrity computation and avoids requiring Tool metadata on unrelated kinds.
 - [ ] Site design extends established visual system, not a detached rebrand; mobile diagrams and source availability make sense.
 - [ ] No claim “one command and runnable” for valid no-Loop Agent or a starter without configured provider. Documentation teaches distinctions plainly.
-- [ ] Every **D01–D23** preferred approach considered; if diverged, Codex's rationale and tradeoffs are specific and reviewer-approved. Preferences do not become unreviewed product-scope changes.
+- [ ] Every **D01–D24** preferred approach considered; if diverged, Codex's rationale and tradeoffs are specific and reviewer-approved. Preferences do not become unreviewed product-scope changes.
 
 ---
 
 ## Notes for reviewer
 
-### 16. D01–D23 design-decision review register
+### 16. D01–D24 design-decision review register
 
 Claude should explicitly mark each decision as *documented / evidence adequate / needs changes*. These are design outcomes, not questions to send back to Zack reflexively.
 
@@ -338,6 +357,7 @@ Claude should explicitly mark each decision as *documented / evidence adequate /
 | **D21** | Explicit adopt/adapt/reject pass over open mockup elements/styling, signed off before the shell is built; per-kind color, generated package identity, copy and displayed values excluded as already settled | Does a signed list exist and predate implementation? Is each call reasoned? Does what shipped match the list rather than the images? Were clearly-better mockup treatments surfaced as conscious choices instead of quietly dropped? |
 | **D22** | Intent-specific global navigation/scroll ownership | Does Back/Forward restore reading position without an old hash or mount effect overriding it? Do direct tab clicks align content? Do repeated identical Pixel/Android and iOS Safari gesture journeys retain attempt/failure counts and first-paint/settling traces, rather than accepting a single success or retry-until-green? |
 | **D23** | Applicable WCAG 2.2 A/AA route/state coverage | Are actual backgrounds/states and shared fixes checked? Are manual keyboard/screen-reader, zoom and real-session coverage explicit, with third-party limitations and no inflated certification claim? |
+| **D24** | Versioned Docs v0.2 content/platform and Knowledge model; see exact IA §§9–15 | Does the manifest/Registry/version-state/recipe compiler own source truth, or does the website invent a second nav/guide? Are staged pages private, v0.1 stable, redirects/fragments correct, full JSON guide text retrievable, snippet roles/accessibility true, examples tested and multi-source Knowledge permitted? |
 
 ### 17. Additional reviewer questions
 
@@ -407,7 +427,7 @@ Approve | Approve with follow-ups | Changes required | Blocked
 ## Blocking findings (ordered by severity)
 1. [severity] [AC ID / M ID] path:line — evidence, expected behavior, reproduction, required fix
 
-## D01–D23 decision records
+## D01–D24 decision records
 - Complete/accepted:
 - Incomplete or unjustified:
 
@@ -427,7 +447,7 @@ Approve | Approve with follow-ups | Changes required | Blocked
 - Remaining risks / owner:
 ```
 
-**Final stage sign-off:** Claim “Stage 2 done” only if `S2-AC-01` through `S2-AC-24` are evidenced (including the APDS human-readability gate), `D01`–`D23` have reviewed decisions, every release band's critical path is verified, and the final documentation milestone occurred after Stage 1 completed. Passing unit tests but shipping unreadable normative documentation or misleading category/Health claims is **not** successful Stage 2 completion.
+**Final stage sign-off:** Claim “Stage 2 done” only if `S2-AC-01` through `S2-AC-24` are evidenced (including the APDS human-readability gate), `D01`–`D24` have reviewed decisions, every release band's critical path is verified, and the final documentation milestone occurred after Stage 1 completed. Passing unit tests but shipping unreadable normative documentation or misleading category/Health claims is **not** successful Stage 2 completion.
 
 
 ### M11A review focus — single owner-controlled placement
