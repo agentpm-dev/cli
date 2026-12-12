@@ -1,0 +1,26 @@
+AgentPM Harness preflight
+Harness supported APDS standards: agentpm / 1.0.0
+APDS definition (standalone/resolved checks): conformant; Runner behavior not evaluated.
+Harness support: supported; local runtime readiness: ready.
+Workspace: /private/tmp/agentpm-band5-live-ddzy87ue/journeys/build
+Lockfile: /private/tmp/agentpm-band5-live-ddzy87ue/journeys/build/agent.lock
+State dir: /private/tmp/agentpm-band5-live-ddzy87ue/journeys/build/.agentpm-state
+Config: /private/tmp/agentpm-band5-live-ddzy87ue/journeys/build/agentpm.harness.json
+Agent: my-note-assistant@0.1.0
+Loop: @zack/devwork-triage-loop@0.1.1
+Resolved packages: 3
+Runtime scopes: 0
+Consumer context: maintainer-context.md (Available), 163 bytes, ~41 tokens, sha256:564aa7074c3a4060d385800619f5bdd8d8a36bb761748998cade4077ae68bcc8
+
+Static capabilities:
+- available: 2
+- pending runtime activation: 1
+
+MCP exports:
+- enabled: true
+- host: 127.0.0.1
+- restart: max_attempts=1, backoff_ms=250
+- surfaces: none
+
+Status: Ready
+Execution: starting one-shot headless run after preflight.

@@ -1,0 +1,5 @@
+{
+  "nextAction": "Implement a regression test for search filters before merging any fix.",
+  "problem": "Changing search filters sometimes hides all results on mobile and desktop.",
+  "workaround": "Refreshing the page restores the hidden results."
+}

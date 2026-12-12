@@ -62,12 +62,13 @@ The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**,
 | **5** | M15A category CLI help; M15A.1 example/Template republication; M15B starter Agent; M16A journeys; M16B comprehension/Developer handoff | Can a new developer really run a low-cost package? Are all three journeys complete? Is future Developer work documented but not incorrectly shipped? |
 | **6** | M17A docs gate; M17B rewrite; M17C final verification | Was Stage 1 entirely finished before docs? Do working examples and all contracts agree across repos? |
 
-**Release Band 5 candidate:** [Readiness and rollout](release-band5-verification.md)
-records the CLI 0.1.48/status update and current regression/source evidence. Keep
-the earlier accepted milestone work separate from fresh hosted CI on this
-metadata change and from still-open deployed first-use/selection/history checks.
-The actual newcomer walkthrough remains owner-scheduled/nonblocking; Developer
-implementation and M17 docs work are outside this release audit.
+**Release Band 5 completion:** [Readiness and rollout](release-band5-verification.md)
+records the CLI 0.1.48/status update and current regression/source evidence. Fresh
+CI and all releases are owner-confirmed; independent deployed selection/guide,
+actual released-CLI journeys, staged publication and historical checks pass.
+Release Band 5 is complete. Keep those observations distinct from the actual
+newcomer walkthrough, which remains unperformed and owner-scheduled/nonblocking.
+Developer implementation and M17 docs work are outside this release audit.
 
 ## Contract surfaces
 

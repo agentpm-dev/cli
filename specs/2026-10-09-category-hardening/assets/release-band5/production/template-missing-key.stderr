@@ -1,0 +1,4 @@
+Error: preparing @zack/summarize-text
+
+Caused by:
+    missing required environment variables for @zack/summarize-text: OPENAI_API_KEY

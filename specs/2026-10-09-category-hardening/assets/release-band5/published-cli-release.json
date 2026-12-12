@@ -1,0 +1,58 @@
+{
+  "tag": "v0.1.48",
+  "published_at": "2026-12-12T01:37:34Z",
+  "draft": false,
+  "prerelease": false,
+  "url": "https://github.com/agentpm-dev/cli/releases/tag/v0.1.48",
+  "source": "GitHub plugin release API",
+  "assets": [
+    {
+      "name": "agentpm-aarch64-apple-darwin.sha256",
+      "size": 107,
+      "digest": "sha256:a29e9468d6f0ea4ecd8a6018ad5a04975a361b7390fda3f2b6a442f452948725",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-aarch64-apple-darwin.sha256"
+    },
+    {
+      "name": "agentpm-aarch64-apple-darwin.tar.gz",
+      "size": 10963381,
+      "digest": "sha256:8d62efa1660ec725245fb96380ea3494d2861175addac1dfc770b126175c0b59",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-aarch64-apple-darwin.tar.gz"
+    },
+    {
+      "name": "agentpm-x86_64-apple-darwin.sha256",
+      "size": 106,
+      "digest": "sha256:b5e4b5a7233dcc790d008fff7f79f79c854a588e3bb2681ea9af382a8eeca520",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-apple-darwin.sha256"
+    },
+    {
+      "name": "agentpm-x86_64-apple-darwin.tar.gz",
+      "size": 11612775,
+      "digest": "sha256:8d47de1702602a354f19ce855d46450715e0d05033873e6b2beb5645a5c8cde5",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-apple-darwin.tar.gz"
+    },
+    {
+      "name": "agentpm-x86_64-pc-windows-msvc.sha256",
+      "size": 107,
+      "digest": "sha256:73320c5d97c5b4caf89a92028701b1ee7711ff4ed887987e200f9641d71c8c97",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-pc-windows-msvc.sha256"
+    },
+    {
+      "name": "agentpm-x86_64-pc-windows-msvc.zip",
+      "size": 10589815,
+      "digest": "sha256:8dc87e1ab89c591bfeda049cae515fedd30dc9f19eb12662b15998963466f12b",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-pc-windows-msvc.zip"
+    },
+    {
+      "name": "agentpm-x86_64-unknown-linux-gnu.sha256",
+      "size": 111,
+      "digest": "sha256:2f300ab06822b366f802644f9efa3451840909b3e2798705e9e4f0ff572329d5",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-unknown-linux-gnu.sha256"
+    },
+    {
+      "name": "agentpm-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 12442872,
+      "digest": "sha256:68c442684515c6f50393da2c3af736c5874a11eac17e00a70eeeebb449f54277",
+      "url": "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-unknown-linux-gnu.tar.gz"
+    }
+  ]
+}

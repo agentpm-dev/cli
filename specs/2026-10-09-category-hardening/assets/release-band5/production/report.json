@@ -1,0 +1,252 @@
+{
+  "observed_utc": "2026-12-12T01:58:24.624Z",
+  "status": "pass",
+  "api": [
+    {
+      "path": "/stats/featured-agent",
+      "status": 200
+    },
+    {
+      "path": "/stats/first-run-agent",
+      "status": 200
+    },
+    {
+      "path": "/stats/first-run-template",
+      "status": 200
+    },
+    {
+      "path": "/docs/versions/latest/sidebar",
+      "status": 200
+    },
+    {
+      "path": "/docs/versions/latest/pages/getting-started/try-an-agent",
+      "status": 200,
+      "content_sha256": "e697f92e83ddde6c960ec7b9c6d10f4f41918ec280196825c4a09e30fef5b6b0"
+    },
+    {
+      "path": "/docs/versions/latest/pages/getting-started/build-an-agent",
+      "status": 200,
+      "content_sha256": "e22ac5d20e41de884ae867edaa7a6ab6122eacec783527cafab6c11008bbcb27"
+    },
+    {
+      "path": "/docs/versions/latest/pages/getting-started/start-from-a-template",
+      "status": 200,
+      "content_sha256": "ebc2dd93af6d2783742b86c4c9141f6ecb65bfe93b41d09a4b1c222b9a2be38c"
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/agent-package-management",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/status",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/try-an-agent",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/build-an-agent",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/start-from-a-template",
+      "width": 1440,
+      "status": 200,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/agent-package-management",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/status",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/try-an-agent",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/build-an-agent",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/start-from-a-template",
+      "width": 390,
+      "status": 200,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "path": "/agent-package-management",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "path": "/status",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/try-an-agent",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/build-an-agent",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "path": "/docs/latest/getting-started/start-from-a-template",
+      "width": 320,
+      "status": 200,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    },
+    {
+      "method": "POST",
+      "path": "/api/analytics"
+    }
+  ],
+  "scope": "Anonymous production API/content and Chrome desktop/mobile viewport checks; not native-device, authenticated or model execution evidence."
+}

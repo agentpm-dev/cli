@@ -1,0 +1,10 @@
+{
+  "source": "owner-reported",
+  "owner_statement": "CI passed. CLI, Registry, and Web all released.",
+  "hosted_ci": "passed",
+  "cli_release": "0.1.48",
+  "registry_released": true,
+  "web_released": true,
+  "deployment_and_ci_shas_independently_fetched": false,
+  "participant_walkthrough_claimed": false
+}

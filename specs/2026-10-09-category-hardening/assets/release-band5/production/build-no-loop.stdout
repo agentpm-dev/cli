@@ -1,0 +1,38 @@
+{
+  "status": "failed",
+  "diagnostics": [
+    {
+      "severity": "fatal",
+      "code": "missing_lock",
+      "message": "agent.lock is required before running the Harness; run `agentpm install` first.",
+      "path": "agent.lock"
+    }
+  ],
+  "mcp_exports": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "restart": {
+      "max_attempts": 1,
+      "backoff_ms": 250
+    },
+    "surfaces": []
+  },
+  "mcp_imports": {
+    "enabled": false,
+    "servers": []
+  },
+  "supported_standards": [
+    {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  ],
+  "apds": {
+    "status": "not_evaluated",
+    "checked_levels": [],
+    "artifacts": [],
+    "runner_evaluated": false
+  },
+  "harness_support": "not_evaluated",
+  "local_readiness": "not_evaluated"
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Actual anonymous production link navigation; no authenticated writes",
+  "entries": [
+    {
+      "path": "Explore search → selected Agent detail → Try Guide",
+      "status": "pass",
+      "destination": "https://agentpackagemanager.com/docs/latest/getting-started/try-an-agent"
+    },
+    {
+      "path": "Homepage → build-an-agent",
+      "status": "pass",
+      "destination": "https://agentpackagemanager.com/docs/latest/getting-started/build-an-agent"
+    },
+    {
+      "path": "Homepage → start-from-a-template",
+      "status": "pass",
+      "destination": "https://agentpackagemanager.com/docs/latest/getting-started/start-from-a-template"
+    }
+  ],
+  "status": "pass"
+}

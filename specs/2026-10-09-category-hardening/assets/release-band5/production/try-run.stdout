@@ -1,0 +1,5 @@
+{
+  "next_action": "Add a regression test to ensure this issue is addressed prior to merging any fix.",
+  "problem": "Changing search filters can cause all results to disappear across both mobile and desktop platforms.",
+  "workaround": "Refreshing the page restores the search results until a permanent fix is implemented."
+}

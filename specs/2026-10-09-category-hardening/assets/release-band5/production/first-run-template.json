@@ -1,0 +1,123 @@
+{
+  "placement": "first_run_template",
+  "template": {
+    "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+    "version": "0.1.1",
+    "name": "cli-automation-worker",
+    "package_slug": "@zack/cli-automation-worker",
+    "published_ts": "2026-12-11T02:36:22.820209Z",
+    "manifest": {
+      "kind": "template",
+      "name": "cli-automation-worker",
+      "readme": "README.md",
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "license": {
+        "spdx": "MIT"
+      },
+      "version": "0.1.1",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "template": {
+        "stack": ["shell"],
+        "use_case": "automation",
+        "variables": [
+          {
+            "name": "project_name",
+            "default": "cli-automation-worker",
+            "required": true,
+            "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+          },
+          {
+            "name": "workflow_label",
+            "required": true,
+            "description": "Human-readable label used in the generated README and output report."
+          },
+          {
+            "name": "source_path",
+            "default": "sample-inputs/daily-notes.md",
+            "required": true,
+            "description": "Default local source document processed by the generated automation script."
+          },
+          {
+            "name": "output_path",
+            "default": "outputs/daily-brief.md",
+            "required": true,
+            "description": "Default markdown report path written by the generated automation script."
+          }
+        ],
+        "files_root": "template",
+        "entrypoints": [
+          {
+            "label": "Create local env file",
+            "command": "cp .env.example .env.local"
+          },
+          {
+            "label": "Run the automation worker",
+            "command": "bash scripts/run-daily-brief.sh"
+          },
+          {
+            "label": "Review the generated brief",
+            "command": "cat {{ output_path }}"
+          }
+        ],
+        "dependencies": {
+          "tools": [
+            {
+              "name": "@zack/document-convert",
+              "version": "0.1.1"
+            },
+            {
+              "name": "@zack/summarize-text",
+              "version": "0.1.11"
+            }
+          ],
+          "agents": []
+        },
+        "display_name": "CLI Automation Worker",
+        "execution_surfaces": ["agentpm-run"]
+      },
+      "description": "Shell-first automation starter that chains AgentPM tools with agentpm run --input-file."
+    }
+  },
+  "guide": {
+    "title": "Turn local notes into a daily brief",
+    "destination": "my-project",
+    "variables": {
+      "project_name": "my-project",
+      "workflow_label": "Daily Brief"
+    },
+    "execution_surface": "agentpm-run",
+    "run_entrypoint": 1,
+    "requirements": [
+      "Current AgentPM CLI (0.1.47 or later) and Python 3.11+ available as python3.",
+      "A Bash-compatible shell on macOS/Linux, or WSL on Windows. Use these commands inside that shell.",
+      "An OpenAI API key for the summarization Tool."
+    ],
+    "steps": [
+      {
+        "title": "Inspect and test the generated project",
+        "explanation": "agentpm new has already installed the declared dependencies and recorded agent.lock. Inspect agent.json and README.md; the scaffold uses two individual Tools, not a Harness-run Agent Package. These tests check the scaffold without making a model request.",
+        "command": "agentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'"
+      },
+      {
+        "title": "Customize the input",
+        "explanation": "Read the supplied sample below, then edit sample-inputs/daily-notes.md with your own non-sensitive notes before running. Keep the file path for this first walkthrough.",
+        "command": "cat sample-inputs/daily-notes.md"
+      }
+    ],
+    "environment_variables": [
+      {
+        "name": "OPENAI_API_KEY",
+        "description": "Used by the summarization Tool.",
+        "placeholder": "your-key"
+      }
+    ],
+    "expected_output": "The workflow converts the local notes, summarizes them, and writes outputs/daily-brief.md. Look for a Daily Brief heading, the sample source path and a concise summary. This is a generated shell workflow that calls two Tools; it is not an Agent Package Run.",
+    "example_output": "# Daily Brief\n\nSource: sample-inputs/daily-notes.md\n\nA concise summary of the notes you supplied.",
+    "inspect_command": "cat outputs/daily-brief.md",
+    "cost_note": "The document conversion is local. Summarization makes a paid model request; budget under US$0.01 for the short supplied sample and allow several seconds. Actual usage and wording vary; longer input costs more."
+  },
+  "run_command": "bash scripts/run-daily-brief.sh"
+}
