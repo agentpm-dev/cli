@@ -1,0 +1,136 @@
+{
+  "milestone": "M16B",
+  "date": "2026-12-11",
+  "status": "review_passed_awaiting_ci",
+  "product_code_changed": false,
+  "scope": "Internal comprehension materials and standalone future Developer planning handoff only",
+  "checks": [
+    {
+      "name": "web-focused",
+      "repository": "agentpm-web",
+      "command": [
+        "pnpm",
+        "test",
+        "src/app/landing-acceptance.test.tsx",
+        "src/components/docs/FirstRunAgentGuide.test.tsx",
+        "src/components/docs/FirstRunTemplateGuide.test.tsx",
+        "src/lib/get-first-run-agent.test.ts",
+        "src/lib/get-first-run-template.test.ts",
+        "src/lib/package-card-renderer.test.tsx",
+        "src/lib/package-card-cache.test.tsx",
+        "src/components/packages/PackageCardFace.test.tsx",
+        "src/app/agents/[agentId]/[version]/overview/page.test.tsx"
+      ],
+      "exit_code": 0,
+      "passed": 85,
+      "files": 9,
+      "log": "web-tests.log"
+    },
+    {
+      "name": "api-focused",
+      "repository": "agentpm-api",
+      "environment": {
+        "PYTHONPATH": ".:tests",
+        "REGISTRY_PRIVATE_KEY_B64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+      },
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_public_card.py",
+        "tests/test_first_run_agent.py",
+        "tests/test_first_run_template.py"
+      ],
+      "exit_code": 0,
+      "passed": 23,
+      "subtests_passed": 71,
+      "log": "api-tests.log"
+    },
+    {
+      "name": "cli-help-authoring",
+      "repository": "agentpm",
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "agentpm-cli",
+        "--test",
+        "help",
+        "--test",
+        "authoring"
+      ],
+      "exit_code": 0,
+      "passed": 20,
+      "log": "cli-tests.log"
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "initial-api-collection",
+      "exit_code": 2,
+      "reason": "Required test REGISTRY_PRIVATE_KEY_B64 absent; no tests ran",
+      "log": "api-initial-collection.log",
+      "resolution": "Reran successfully with existing CI dummy key"
+    }
+  ],
+  "participant_sessions": 0,
+  "S2-AC-20": "brief_prepared_builder_verified_review_passed",
+  "S2-AC-21": "empirical_comprehension_unverified",
+  "walkthrough": {
+    "owner": "Zack",
+    "status": "owner_to_schedule",
+    "blocking_milestone": false,
+    "blocking_release": false,
+    "performed": false
+  },
+  "independent_review": "passed_owner_reported",
+  "hosted_ci": "not_reported_for_M16B",
+  "future_only": [
+    "Explore creation entry placement",
+    "Harness/TUI-first continuity design and potentially substantial separately scoped Runner prerequisite",
+    "Supporting Tool and other package inventory for ChatGPT planning",
+    "AgentPM Developer implementation and existing Card-sharing orchestration"
+  ],
+  "carried_forward_evidence": {
+    "M16A": "../m16a/summary.json",
+    "github_readme_appearance": "../m15a1/agent-closeout/github-readme-owner-acceptance.json"
+  },
+  "document_checks": "document-checks.json",
+  "document_verification": {
+    "reference_command": [
+      "node",
+      "specs/2026-10-09-category-hardening/assets/m16b/check-documents.mjs"
+    ],
+    "reference_working_directory": "agentpm",
+    "format_command": [
+      "pnpm",
+      "exec",
+      "prettier",
+      "--write",
+      "../agentpm/specs/2026-10-09-category-hardening/agentpm-developer-handoff.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-comprehension-walkthrough.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-observations.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-verification.md",
+      "../agentpm/specs/2026-10-09-category-hardening/assets/m16b/*.json",
+      "../agentpm/specs/2026-10-09-category-hardening/assets/m16b/check-documents.mjs"
+    ],
+    "format_check_command": [
+      "pnpm",
+      "exec",
+      "prettier",
+      "--check",
+      "../agentpm/specs/2026-10-09-category-hardening/agentpm-developer-handoff.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-comprehension-walkthrough.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-observations.md",
+      "../agentpm/specs/2026-10-09-category-hardening/m16b-verification.md",
+      "../agentpm/specs/2026-10-09-category-hardening/assets/m16b/*.json",
+      "../agentpm/specs/2026-10-09-category-hardening/assets/m16b/check-documents.mjs"
+    ],
+    "formatter_working_directory": "agentpm-web",
+    "exit_code": 0,
+    "coverage": "Four new Markdown documents, the evidence script and three JSON records; existing large spec documents retain their surrounding formatting",
+    "diff_whitespace_command": ["git", "diff", "--check"]
+  },
+  "review_record": "claude-review.json"
+}

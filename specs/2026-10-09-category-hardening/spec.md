@@ -2354,6 +2354,11 @@ version; see §4's old-client compatibility requirement.
 
 ### 16. AgentPM Developer future-stage handoff
 
+M16B's standalone deliverable is [AgentPM Developer: future implementation handoff](agentpm-developer-handoff.md).
+It preserves the owner's Explore entry proposals and Harness/TUI-first direction,
+including assessment of cross-Run continuity as a potentially substantial,
+separately scoped Harness prerequisite. No assistant or Runner change is implemented here.
+
 - Stage 2 **prepares** copyable prompts/CTAs only where valid and an actual AgentPM Developer feature is
   available; authoring manually or from Template must remain fully supported.
 - Write a self-contained handoff brief for the **AgentPM Developer stage**, in planning docs or a
@@ -2497,6 +2502,15 @@ Guardrails:
 supply/cold start), inputs the future Agent will need (standard, lint, Registry, templates,
 discoverability, card), potential acceptance criteria and deferred open questions. This should be portable
 to a separate planning chat without this conversation.
+
+The [M16B brief](agentpm-developer-handoff.md) records existing Cards as delivered
+infrastructure and future Developer sharing as orchestration of that behavior.
+The owner prefers Harness, primarily the TUI, as the first surface. Assess what
+existing Runs, workspace state and Memory support before designing iterative
+authoring; native conversation/resume support may require a substantial, separately
+approved Harness prerequisite. Explore may eventually offer creation after an
+unsuccessful search or quietly after results; no placement or new CTA is shipped
+by this documentation milestone.
 
 #### Positioning validation without requiring market proof to ship
 
@@ -2714,6 +2728,9 @@ IDs are stable requirement references for `tasks.md`, `test-plan.md`, and review
 - **S2-AC-21** — Comprehension and first-run acceptance checks demonstrate that an unfamiliar technically
   sophisticated developer can follow the category model and complete a simple flow; record usability issues
   and fixes, not ungrounded proof of market validation.
+  Current M16B disposition: [script and recording are ready](m16b-observations.md),
+  but zero participant sessions means empirical comprehension is unverified.
+  Actual sessions are owner-scheduled and nonblocking for milestone/release by explicit direction.
 - **S2-AC-22** — **Final** Stage 2 milestone (and no earlier broad docs rewrite) comprehensively aligns
   public docs and AgentPM-owned READMEs with implemented Stage 2 contracts, only after all Stage 1
   milestones are complete.
@@ -2788,8 +2805,8 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D12** | Package Health representation | Universal evidence record + kind-specific extensions; concise release summary and deeper detail, reuse Security. | Data type, API envelope, tab/section placement; demonstrate support and correct statuses for all eight kinds. |
 | **D13** | CLI description prompt context | Small reproducible A/B, keep only if meaningful outcomes improve and avoid duplication. | Experimental prompts/metrics/sample selection; report evidence even if decision is no change. |
 | **D14** | First-run Agent Package | Owner-controlled exact starter, independent of featured selection. Initial Devwork0.1.11 supplied-note handoff uses a natural prompt and model-only credentials. | [Decision and limits](m15b-d14-starter-decision.md); [builder verification](m15b-verification.md). Live headless completion and TUI startup verified; independent review/newcomer walkthrough and owner visual acceptance passed. All hosted CI passed (owner-reported). M15B is complete. |
-| **D15** | Contextual onboarding vs Get Started page | Use existing homepage Try/Build/Template entries and the Guides sidebar; no separate hub or wizard. | Owner-directed M16A decision and exact locations: [journey map](m16a-journey-map.md); [verification/open acceptance](m16a-verification.md). |
-| **D16** | README-embeddable Agent Package Card | Implement dynamic v1 under the explicit M11B owner additions: one shared face and public PNG, latest stable by default, optional exact pin, anonymous eligibility before cache, fixed dimensions and bounded work. | [Builder decision/prototype](m11b-d16-card-decision.md), [verification](m11b-verification.md). No prior dynamic image service existed; Next ImageResponse is reused. All eight kinds receive selected-release OG previews. GitHub/Camo is eventually current. Independent Claude review passed with no new findings and all hosted CI passed (user-confirmed 2026-11-29); the Release Band 4 live external check remains pending. |
+| **D15** | Contextual onboarding vs Get Started page | Use existing homepage Try/Build/Template entries and the Guides sidebar; no separate hub or wizard. | Owner-directed M16A decision and exact locations: [journey map](m16a-journey-map.md); [verification/open acceptance](m16a-verification.md). [M16B handoff](agentpm-developer-handoff.md) preserves Explore no-result/after-results entry proposals for the future Harness/TUI-first Developer stage; no current CTA added. |
+| **D16** | README-embeddable Agent Package Card | Implement dynamic v1 under the explicit M11B owner additions: one shared face and public PNG, latest stable by default, optional exact pin, anonymous eligibility before cache, fixed dimensions and bounded work. | [Builder decision/prototype](m11b-d16-card-decision.md), [verification](m11b-verification.md). No prior dynamic image service existed; Next ImageResponse is reused. All eight kinds receive selected-release OG previews. Independent Claude review and hosted CI passed (user-confirmed 2026-11-29). [M16B reconciliation](m16b-verification.md#d16-reconciliation-and-follow-on-location) carries forward M14B image refinements and M15A.1 owner-confirmed GitHub appearance; external-cache freshness/capacity remain separate operational limits. Future Developer sharing reuses delivered Cards. |
 | **D17** | Component/Template Health UX | Consistent shared evidence semantics with kind-specific content, preserve specialized detail views. | Shared API/component extension model vs per-kind adapters; no uniform meaningless checklist. |
 | **D18** | Category explainer and SEO copy | Product-centered homepage + deeper `/agent-package-management` page; no inflated category claims. | M14A rationale and terminology/claims audit recorded in [verification](m14a-verification.md), using the `06` HTML and handoff. Claude review passed with no findings and owner visual inspection passed (user-confirmed 2026-12-01). Reader comprehension/copy completion and all hosted CI passes are user-confirmed on 2026-12-01; M14A is complete. M14B pricing/SEO implementation and release follow-ups are recorded in [verification](m14b-verification.md). Claude review passed with no findings, owner visual inspection is approved and all hosted CI passed (user-confirmed 2026-12-07); M14B is complete. The deployed auth-form smoke remains in Release Band 4 by owner direction. |
 | **D19** | APDS declaration/status schema in Registry/lock/UI | Distinct `declared` vs `legacy_inferred`, conformance level/status, source evidence; avoid conflation. | [Registry selection 2026-11-17](m4a-verification.md#d19-declaration-provenance-and-scoped-evidence): nullable version identity/origin observed even with enforcement off, plus separate scoped validation JSON; historical rows remain null and inferred dependencies are not certified. Resolve/lock/Harness/Health/UI integration remains with its owning milestones. [M4B history policy](m4b-verification.md#d19-observed-declarations-versus-inferred-historical-compatibility): explicit verified-archive observation and atomic missing-metadata backfill; absent declarations are inferred without certification, actual declarations retained, immutable references unchanged. Production history inspection/backfill and unchanged-reference verification were operator-confirmed on 2026-11-19 for 138 inferred versions; capacity and enforcement activation remain pending. User confirmed full Claude review passed with no remaining findings on 2026-11-17 and real-local manual tests passed on 2026-11-18, completing M4A. |

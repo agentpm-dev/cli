@@ -1,0 +1,86 @@
+
+==================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_public_card.py __________________
+tests/test_public_card.py:9: in <module>
+    import test_featured_agent as featured_fixtures
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+.venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py:188: in exec_module
+    exec(co, module.__dict__)
+tests/test_featured_agent.py:15: in <module>
+    from app.stats.application import featured
+app/stats/__init__.py:4: in <module>
+    from . import stats_routes
+app/stats/stats_routes.py:8: in <module>
+    from app.tools.serialization import serialize_search_page
+app/tools/__init__.py:4: in <module>
+    from . import (
+app/tools/install_routes.py:7: in <module>
+    from app.tools.application import CliService
+app/tools/application/__init__.py:1: in <module>
+    from .cli import CliService
+app/tools/application/cli.py:75: in <module>
+    raise RuntimeError("REGISTRY_PRIVATE_KEY_B64 not set")
+E   RuntimeError: REGISTRY_PRIVATE_KEY_B64 not set
+________________ ERROR collecting tests/test_first_run_agent.py ________________
+tests/test_first_run_agent.py:9: in <module>
+    import test_featured_agent as fixtures
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+.venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py:188: in exec_module
+    exec(co, module.__dict__)
+tests/test_featured_agent.py:15: in <module>
+    from app.stats.application import featured
+app/stats/__init__.py:4: in <module>
+    from . import stats_routes
+app/stats/stats_routes.py:8: in <module>
+    from app.tools.serialization import serialize_search_page
+app/tools/__init__.py:4: in <module>
+    from . import (
+app/tools/install_routes.py:7: in <module>
+    from app.tools.application import CliService
+app/tools/application/__init__.py:1: in <module>
+    from .cli import CliService
+app/tools/application/cli.py:75: in <module>
+    raise RuntimeError("REGISTRY_PRIVATE_KEY_B64 not set")
+E   RuntimeError: REGISTRY_PRIVATE_KEY_B64 not set
+______________ ERROR collecting tests/test_first_run_template.py _______________
+tests/test_first_run_template.py:9: in <module>
+    import test_featured_agent as fixtures
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+.venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py:188: in exec_module
+    exec(co, module.__dict__)
+tests/test_featured_agent.py:15: in <module>
+    from app.stats.application import featured
+app/stats/__init__.py:4: in <module>
+    from . import stats_routes
+app/stats/stats_routes.py:8: in <module>
+    from app.tools.serialization import serialize_search_page
+app/tools/__init__.py:4: in <module>
+    from . import (
+app/tools/install_routes.py:7: in <module>
+    from app.tools.application import CliService
+app/tools/application/__init__.py:1: in <module>
+    from .cli import CliService
+app/tools/application/cli.py:75: in <module>
+    raise RuntimeError("REGISTRY_PRIVATE_KEY_B64 not set")
+E   RuntimeError: REGISTRY_PRIVATE_KEY_B64 not set
+=========================== short test summary info ============================
+ERROR tests/test_public_card.py - RuntimeError: REGISTRY_PRIVATE_KEY_B64 not set
+ERROR tests/test_first_run_agent.py - RuntimeError: REGISTRY_PRIVATE_KEY_B64 ...
+ERROR tests/test_first_run_template.py - RuntimeError: REGISTRY_PRIVATE_KEY_B...
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+3 errors in 0.85s

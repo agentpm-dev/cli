@@ -204,6 +204,18 @@ M7A review entrypoint: [source inventory](m7a-health-evidence-inventory.md) and 
 
 ### 10. CLI and developer adoption (M15A–M16B)
 
+**M16B builder handoff:** Read the [standalone Developer brief](agentpm-developer-handoff.md)
+as if this chat/spec were unavailable, then check [verification](m16b-verification.md),
+the [walkthrough](m16b-comprehension-walkthrough.md) and [observations](m16b-observations.md).
+Challenge current command/guide/Card contracts, useful completion, accessibility,
+optional publication and public-only sharing. Harness/TUI is the owner's intended
+first surface; potentially substantial cross-Run continuity work is a separately
+scoped future prerequisite, not an implemented capability or implied refactor.
+Explore no-result/after-results entry ideas remain future placement decisions.
+Zero participant sessions means comprehension is unverified; the owner explicitly
+makes scheduling nonblocking for milestone/release. Do not convert technical or
+owner acceptance into invented participant findings. The owner confirms M16B independent Claude review passed; hosted CI confirmation is pending.
+
 - [ ] CLI top-level help explicitly identifies AgentPM as **Agent Package Manager**, names **Agent Package Management** and shows working first-use commands.
 - [ ] `agentpm init` default Agent Package and explicit Tool/other kinds; `agentpm new` Template scaffolding; `agentpm run` Tool; `agentpm harness` built-in Agent Package Runner; `install`, `lint`, `publish` aligned without renaming public flags or destabilizing script consumers.
 - [ ] **Three usable journeys:** Try/install/configure/Harness run; Build/init/compose/lint/test/publish; Template/new/customize/run. Each has a real start and reasonable next action, not merely decorative flow badges.

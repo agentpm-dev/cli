@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "command": "node specs/2026-10-09-category-hardening/assets/m16b/check-documents.mjs",
+  "working_directory": "agentpm",
+  "documents": [
+    "agentpm-developer-handoff.md",
+    "m16b-comprehension-walkthrough.md",
+    "m16b-observations.md",
+    "m16b-verification.md"
+  ],
+  "relative_links_checked": 21,
+  "public_doc_routes_with_local_sources": [
+    "cli/harness",
+    "cli/init",
+    "cli/lint",
+    "cli/publish",
+    "getting-started/build-an-agent",
+    "getting-started/sharing-agent-packages",
+    "getting-started/start-from-a-template",
+    "getting-started/try-an-agent",
+    "sdks/harness",
+    "sdks/node",
+    "sdks/python"
+  ],
+  "source_hashes_matched": 31,
+  "limitations": "Offline reference/source integrity only; not public availability, participant comprehension or independent review."
+}

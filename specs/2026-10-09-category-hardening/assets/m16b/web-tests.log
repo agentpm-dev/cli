@@ -1,0 +1,23 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/app/landing-acceptance.test.tsx" "src/components/docs/FirstRunAgentGuide.test.tsx" "src/components/docs/FirstRunTemplateGuide.test.tsx" "src/lib/get-first-run-agent.test.ts" "src/lib/get-first-run-template.test.ts" "src/lib/package-card-renderer.test.tsx" "src/lib/package-card-cache.test.tsx" "src/components/packages/PackageCardFace.test.tsx" "src/app/agents/[agentId]/[version]/overview/page.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 9ms
+ ✓ src/lib/get-first-run-template.test.ts (16 tests) 15ms
+ ✓ src/lib/get-first-run-agent.test.ts (26 tests) 18ms
+ ✓ src/components/docs/FirstRunAgentGuide.test.tsx (3 tests) 142ms
+ ✓ src/components/docs/FirstRunTemplateGuide.test.tsx (4 tests) 163ms
+ ✓ src/components/packages/PackageCardFace.test.tsx (4 tests) 222ms
+ ✓ src/app/agents/[agentId]/[version]/overview/page.test.tsx (8 tests) 250ms
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 275ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2410ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 376ms
+
+ Test Files  9 passed (9)
+      Tests  85 passed (85)
+   Start at  17:50:37
+   Duration  3.08s (transform 571ms, setup 551ms, collect 2.15s, tests 3.50s, environment 3.10s, prepare 374ms)
+

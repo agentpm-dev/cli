@@ -323,3 +323,14 @@ Potential later angle: an owner-curated, replaceable first-run Agent can use a n
 ## M16A engineering handoff
 
 Potential future content: three complete entry paths using the same package contracts. A Template can demonstrate shell orchestration of individual Tools, while Build composes a reader-owned Agent definition and Try consumes a curated published Agent. Independent exact-version config keeps onboarding replaceable without ranking or UI rewrites. Evidence includes real generated/customized output, a composed Agent Run and local staged publication. No blog authored; broader newcomer comprehension and market validation are not established here.
+
+## M16B planning handoff
+
+No new product or adoption claim to announce. The standalone future Developer
+brief preserves user-owned creation, optional publication/sharing and reuse of
+existing Cards. Harness/TUI-first iterative authoring requires an explicit
+continuity assessment and may need substantial separately scoped Runner work.
+Explore creation entries are proposals only. The newcomer script is ready, but
+zero participant sessions leaves comprehension unverified; owner scheduling is
+nonblocking. Hand this context to the strategy pipeline if later real usage or
+research supports content; do not present the brief as a shipped assistant.

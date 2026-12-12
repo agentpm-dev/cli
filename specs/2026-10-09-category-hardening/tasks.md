@@ -2386,26 +2386,31 @@ All ten consumers are complete. Locks came from real signature/attestation-requi
 > **Scope note:** Check basic category comprehension and preserve the future user-owned creation/publishing adoption loop in a standalone brief. Outside this milestone: Do not implement the full AgentPM Developer wizard or assert category-market fit was proven.
 > **Implementation notes:**
 > - The user is learning Deploy Empathy and intends to discuss customer conversations separately. This milestone asks for lightweight comprehension evidence, not a full research program.
+> - Owner direction carried forward from M16A: Zack schedules the actual newcomer walkthrough; it is nonblocking for this milestone and release. Zero sessions are recorded. Observation tasks remain unverified owner follow-ups, not implicit passes.
+> - Builder documents: [future Developer brief](agentpm-developer-handoff.md), [walkthrough script](m16b-comprehension-walkthrough.md), [observations](m16b-observations.md), [verification/evidence](m16b-verification.md). The owner confirms Claude review passed for M16B. Hosted CI acceptance is pending; the owner-scheduled walkthrough remains nonblocking and unverified.
 > - **Dependencies:** M16A journeys; M11B card investigation.
 > - **Decisions:** D15, D16. **Acceptance:** S2-AC-20, S2-AC-21.
 
 **Implementation checklist**
 
-- [ ] Prepare a short newcomer comprehension script for Agent Package versus Component/Template.
-- [ ] Include APDS versus Harness compatibility versus local runtime readiness questions.
-- [ ] Observe ability to find/inspect the full `agent.json` and immutable standard.
-- [ ] Observe ability to install/run first package with disclosed model requirements.
-- [ ] Observe ability to find Build and Publish paths without founder guidance.
-- [ ] Record concrete misunderstandings and fix material UX/copy blockers.
-- [ ] Document participation and evidence honestly; if no user sessions occur, mark unverified.
-- [ ] Write self-contained AgentPM Developer stage brief with cold-start supply rationale.
-- [ ] Describe bring-your-own-idea assisted authoring and optional publication.
-- [ ] Describe user-owned ideas rather than tutorial clone generation.
-- [ ] Include Registry link + future README Agent Package Card as optional sharing outcome.
-- [ ] State AgentPM Developer scope: help build AgentPM artifacts, not general coding.
-- [ ] Define meaningful reuse/runs as success signals, not raw publication count.
-- [ ] Link D16 README card investigation and outstanding future decisions.
-- [ ] Claude reviews handoff for portability to a new chat without this conversation.
+- [x] Prepare a short newcomer comprehension script for Agent Package versus Component/Template. First impressions precede facilitator answer notes.
+- [x] Include APDS versus Harness compatibility versus local runtime readiness questions.
+- [ ] Observe ability to find/inspect the full `agent.json` and immutable standard. Owner-scheduled, nonblocking; unverified.
+- [ ] Observe ability to install/run first package with disclosed model requirements. Owner-scheduled, nonblocking; unverified.
+- [ ] Observe ability to find Build and Publish paths without founder guidance. Owner-scheduled, nonblocking; unverified.
+- [ ] Record concrete misunderstandings and fix material UX/copy blockers. Owner follow-up after actual sessions; none invented. Builder source review found no new material blocker; prior owner feedback is attributed separately.
+- [x] Document participation and evidence honestly; if no user sessions occur, mark unverified. Zero participant sessions; S2-AC-21 remains empirically unverified.
+- [x] Write self-contained AgentPM Developer stage brief with cold-start supply rationale.
+- [x] Describe bring-your-own-idea assisted authoring and optional publication.
+- [x] Describe user-owned ideas rather than tutorial clone generation.
+- [x] Include Registry link + future README Agent Package Card as optional sharing outcome. Existing Card infrastructure is delivered; only Developer orchestration is future work.
+- [x] State AgentPM Developer scope: help build AgentPM artifacts, not general coding.
+- [x] Define meaningful reuse/runs as success signals, not raw publication count.
+- [x] Link D16 README card investigation and outstanding future decisions. Reconcile M14B image refinements and M15A.1 owner-reported GitHub rendering; preserve unmeasured external-cache timing/capacity limits.
+- [x] Preserve owner-proposed Explore creation entries in the future brief: no results and/or a quiet action after results. Leave placement/context transfer to that stage; no new CTA now.
+- [x] Preserve Harness/TUI as the intended primary Developer surface. Assess cross-Run conversation/project continuity versus supported Memory; potentially substantial Harness changes require a separately scoped prerequisite, not an implicit refactor in this milestone.
+- [x] Require the future ChatGPT planning session to inventory all supporting capabilities/packages: existing reuse/updates, new Tools and other kinds, contracts, tests/docs/publication work and dependency order, with host changes scoped separately. Package choices remain open; no new packages are implemented here.
+- [x] Claude reviews handoff for portability to a new chat without this conversation. Owner confirms M16B review passed; [review record](assets/m16b/claude-review.json).
 
 **Binding requirements** — authoritative constraints from `spec.md` for this milestone. These are requirements to satisfy and verify, not a second task list; the work itself is in the implementation checklist above.
 
