@@ -1,0 +1,29 @@
+{
+  "build": {
+    "chunk_count": 6,
+    "corpus_hash": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440",
+    "dimensions": 4,
+    "source_count": 3,
+    "vector_count": 6,
+    "vectors_hash": "sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6"
+  },
+  "index": {
+    "agentpm_version": "0.1.47",
+    "algorithm": "exact",
+    "built_at": "2026-12-09T23:48:09Z",
+    "format_version": 1,
+    "fresh": true,
+    "metadata_path": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/knowledge-build-probe/knowledge/indexes/default/metadata.json",
+    "mismatches": [],
+    "path": "knowledge/indexes/default",
+    "type": "agentpm-local"
+  },
+  "manifest_metadata_fresh": true,
+  "manifest_metadata_mismatches": [],
+  "manifest_path": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/knowledge-build-probe/./agent.json",
+  "mode": "vector",
+  "name": "devwork-maintainer-guide",
+  "package_root": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/knowledge-build-probe",
+  "target": ".",
+  "version": "0.1.1"
+}

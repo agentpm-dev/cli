@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "pages": [
+    {
+      "page": "advanced/environment-variables.mdx",
+      "before_sha256": "bfc2721d0d1d5c8fee2cdd5f1780a71fc67a32aafc240285c47f57c23d5b367a",
+      "after_sha256": "d66fa8bf49dc7fd6dbb7208b4ab94a9d7fec5ae859095a44aae5a13fbe288867",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    },
+    {
+      "page": "advanced/harness-config.mdx",
+      "before_sha256": "f24440d434194b98d3f97e63450013171f12169ad66b9ff57dd8a7ca79150210",
+      "after_sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    },
+    {
+      "page": "advanced/harness-providers.mdx",
+      "before_sha256": "61c1b243e707a306e3844048847527a01d48244fd92a410f1b3745beab0047b6",
+      "after_sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    },
+    {
+      "page": "cli/harness.mdx",
+      "before_sha256": "f1d16b4b936f9dee87f858d5cb15a2b0205d725c16aa84eb0cd5b2f8bd79a656",
+      "after_sha256": "550bbb868d7a786b07bfd70c95a6720e42ff84a0d16666e20380424e543e3746",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    },
+    {
+      "page": "examples/example-project.mdx",
+      "before_sha256": "0902bfa580fe2d90236a9f984626faa949832187093ed194d2979774de392059",
+      "after_sha256": "da77e0776de1167c7f5f1d1e0d013a3f49e5f4158e61f1883605ff8b7637fca6",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    },
+    {
+      "page": "getting-started/quickstart.mdx",
+      "before_sha256": "4b0f836b437ed30ba6e1b093e3bb4e17af66f6eb2e275fd36167f2a1152049aa",
+      "after_sha256": "6bc879b2b782621dc7a9a574a7da53c21b7c5a0f0b623773119915fc1f0492b6",
+      "frontmatter_preserved": true,
+      "trailing_whitespace_eof_merge_markers": "pass"
+    }
+  ],
+  "checks_equivalent_to_content_hooks": [
+    "trailing-whitespace",
+    "end-of-file-fixer",
+    "check-merge-conflict"
+  ],
+  "docs_content_tests": {
+    "command": "REGISTRY_PRIVATE_KEY_B64=<dummy key> PYTHONPATH=.:tests .venv/bin/python -m unittest discover -s tests -p test_docs_content.py",
+    "passed": 5
+  }
+}

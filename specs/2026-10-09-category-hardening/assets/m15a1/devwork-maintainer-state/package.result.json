@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+    "package",
+    "--strict",
+    "--machine",
+    "--output",
+    "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-state/build"
+  ],
+  "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+  "environment": {
+    "AGENTPM_TELEMETRY": "0",
+    "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+  },
+  "started_at": "2026-12-09T23:47:34.145887+00:00",
+  "finished_at": "2026-12-09T23:47:34.190443+00:00",
+  "exit_code": 0
+}

@@ -35,8 +35,37 @@ Add a hosts entry if you want a pretty domain:
 (on macOS: edit /etc/hosts, then sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder)
  */
 
+const GET_STARTED: &str = "Get started (in a new workspace):
+  agentpm init
+  agentpm lint
+  agentpm init --kind tool --out-dir my-tool
+  agentpm init --kind template --out-dir my-template
+  agentpm new ./my-template my-project
+
+Registry examples (replace the placeholder identities with published packages):
+  # Agent Package
+  agentpm install @namespace/agent-name@1.0.0
+  agentpm harness @namespace/agent-name@1.0.0
+
+  # Tool (install this Tool first)
+  agentpm run @namespace/tool-name@1.0.0 --input-file input.json
+
+Harness requires an installed compatible Agent Package, a Loop and configured model.
+Tool input.json must contain input for the installed Tool.
+SDKs load installed definitions and agent.lock; loading alone does not start a Run.
+Use agentpm <command> --help for command details.";
+
+fn help_footer() -> String {
+    format!("{GET_STARTED}\n\n{}", telemetry::DISCLOSURE)
+}
+
 #[derive(Parser)]
-#[command(name = "agentpm", version, about = "AgentPM CLI", after_help = telemetry::DISCLOSURE)]
+#[command(
+    name = "agentpm",
+    version,
+    about = "AgentPM™ — Agent Package Manager\n\nAgent Package Management: create, validate, publish, install and reuse Agent Packages, Components and Templates.",
+    after_help = help_footer()
+)]
 struct Cli {
     /// API base URL (env: AGENTPM_BASE_URL)
     #[arg(
@@ -50,6 +79,9 @@ struct Cli {
     #[command(subcommand)]
     command: commands::Commands,
 }
+
+#[cfg(test)]
+mod help_tests;
 
 fn default_base_url() -> String {
     if cfg!(debug_assertions) {

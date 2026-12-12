@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-11T02:29:10.442670+00:00",
+  "kind": "template",
+  "name": "cli-automation-worker",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-cli-automation-worker-26nlvhes",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "output_path": "outputs/daily-brief.md",
+    "project_name": "generated-project",
+    "source_path": "sample-inputs/daily-notes.md",
+    "workflow_label": "Local Daily Brief"
+  },
+  "version": "0.1.1"
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "status": "verified_reuse_no_publication_needed",
+  "versions": {
+    "@zack/summarize-text": "0.1.11",
+    "@zack/issue-triage-playbook": "0.1.1"
+  },
+  "package_sources_unchanged": true,
+  "local_archives_byte_identical_to_published": true,
+  "summarizer_unit_tests_passed": 5,
+  "maintained_release_contract_tests_passed": 11,
+  "strict_standalone_and_packaged_lint_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trusted_installs_and_frozen_replays": "pass for both exact versions",
+  "installed_summarizer_mock_provider": "pass; one loopback request",
+  "skill_inherited_github_tool": "0.1.2",
+  "skill_wrapper_checks": "syntax + three argument modes + rejected unsupported arity",
+  "new_publications": 0,
+  "new_release_tags": 0,
+  "paid_provider_calls": 0,
+  "live_GitHub_actions": 0,
+  "source_documentation_change": "publishing/README.md marks current versions as already published; package/root READMEs require no content changes",
+  "scope_after_decision": {
+    "package_work_items": 17,
+    "proposed_republications": 15,
+    "verified_existing_releases": 2,
+    "consumer_workspaces": 10,
+    "Agent_Card_READMEs": 3
+  },
+  "publication_method_for_remaining_packages": "owner direct CLI publish; no mandatory release-tag workflow",
+  "limitations": [
+    "Current platform is Apple Silicon macOS; other native platforms were not rerun for unchanged releases.",
+    "No model inference quality or live GitHub action was tested.",
+    "Remaining 15 package changes/publications and their downstream consumer updates are still open."
+  ]
+}

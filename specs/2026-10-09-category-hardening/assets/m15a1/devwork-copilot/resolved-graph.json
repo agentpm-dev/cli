@@ -1,0 +1,91 @@
+{
+  "complete": true,
+  "artifacts": [
+    {
+      "id": "dep-0",
+      "kind": "knowledge",
+      "identity": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/devwork-maintainer-guide-0.1.1.json"
+    },
+    {
+      "id": "dep-1",
+      "kind": "skill",
+      "identity": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/issue-triage-playbook-0.1.1.json"
+    },
+    {
+      "id": "dep-2",
+      "kind": "memory",
+      "identity": "@zack/devwork-maintainer-state",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/devwork-maintainer-state-0.1.1.json"
+    },
+    {
+      "id": "dep-3",
+      "kind": "loop",
+      "identity": "@zack/devwork-triage-loop",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/devwork-triage-loop-0.1.1.json"
+    },
+    {
+      "id": "dep-4",
+      "kind": "tool",
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "manifest": "resolved-manifests/summarize-text-0.1.11.json"
+    },
+    {
+      "id": "dep-5",
+      "kind": "tool",
+      "identity": "@zack/github-issues",
+      "version": "0.1.2",
+      "manifest": "resolved-manifests/github-issues-0.1.2.json"
+    },
+    {
+      "id": "dep-6",
+      "kind": "profile",
+      "identity": "@zack/devwork-maintainer-style",
+      "version": "0.1.1",
+      "manifest": "resolved-manifests/devwork-maintainer-style-0.1.1.json"
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "field": "/tools/0",
+      "to": "dep-4"
+    },
+    {
+      "from": "root",
+      "field": "/skills/0",
+      "to": "dep-1"
+    },
+    {
+      "from": "root",
+      "field": "/knowledge/0",
+      "to": "dep-0"
+    },
+    {
+      "from": "root",
+      "field": "/memory/0",
+      "to": "dep-2"
+    },
+    {
+      "from": "root",
+      "field": "/profiles/0",
+      "to": "dep-6"
+    },
+    {
+      "from": "root",
+      "field": "/loop",
+      "to": "dep-3"
+    },
+    {
+      "from": "dep-1",
+      "field": "/tools/0",
+      "to": "dep-5"
+    }
+  ]
+}

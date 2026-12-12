@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "tool_version_id": 47,
+      "version": "0.1.0"
+    },
+    {
+      "tool_version_id": 49,
+      "version": "0.1.1"
+    },
+    {
+      "tool_version_id": 138,
+      "version": "0.1.2"
+    }
+  ]
+}

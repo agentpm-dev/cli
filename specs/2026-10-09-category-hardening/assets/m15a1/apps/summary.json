@@ -1,0 +1,110 @@
+{
+  "status": "all_ten_consumer_updates_complete",
+  "observed_at": "2026-12-11T03:48:29.141425+00:00",
+  "workspaces": [
+    {
+      "workspace": "agent-app-devwork-python",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "df3b8f005e36269df1a1dfb7bdaf1e60a1d50d25287a5f54e18ff4b65179afae",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-node",
+      "status": "pass",
+      "package_count": 5,
+      "lock_sha256": "2c192fe508a70202ccc35b7740a99ee6e6b9078cf2e0e4a1b84ec441509bb3f0",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-python",
+      "status": "pass",
+      "package_count": 5,
+      "lock_sha256": "5a239390051c4550ca3af50976c5cef194f2cb561e53d839cf97f2901409d0f7",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-ops-python",
+      "status": "pass",
+      "package_count": 12,
+      "lock_sha256": "f3ffcbcfaffc6ff09272913f79807ad178b7def5d45e213e22dcdff13175259e",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-research-node",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "355441c4696b026bd5192977e4a68fe72c4d9b3d123bc2d769eb46609744be52",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-support-assistant-workspace",
+      "status": "pass",
+      "package_count": 18,
+      "lock_sha256": "957481f7a2d9ba44071da52fed409bf5f1d7cb1bc200c5fc852cba55414adf6b",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "status": "pass",
+      "package_count": 2,
+      "lock_sha256": "06b24342eb71b9e24700ac860d673ef8c920b77f6fedb95a4f8b78ce4358b7f3",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-harness-minimal-agent",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "77fe35c52df1312477fe2171ce784fd7ee48612956bddf83481485dd8ff13238",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-harness-provider-lab",
+      "status": "pass",
+      "package_count": 4,
+      "lock_sha256": "bb74089513d983f36805596372a413d668fee23ca397e2b1aa2fb1ed8cb2091f",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-mcp-tool-server",
+      "status": "pass",
+      "package_count": 3,
+      "lock_sha256": "c552d1d0cfc14881b79ed43acd5f350d35535722294032825f433d74dd18aa2e",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    }
+  ],
+  "native_tests_passed": 25,
+  "all_agentpm_packages_installed_by_real_cli": true,
+  "trust_requirements": ["signature", "attestation"],
+  "frozen_replay_byte_identical": true,
+  "manually_generated_locks_or_installed_records": false,
+  "app_registry_publications": 0,
+  "live_model_or_saas_calls": 0,
+  "runtime_checks": "runtime-checks.json",
+  "final_checks": "final-verification.json",
+  "published_source_audit": "published-source-audit.json",
+  "native_test_history": "native-tests.json",
+  "native_corrective_rechecks": "native-rechecks.json",
+  "legacy_decisions": "legacy-compatibility-decisions.json",
+  "remaining_milestone_work": [],
+  "milestone_complete": true,
+  "subsequent_shared_closeout": "../docs/summary.json",
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
+}

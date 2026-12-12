@@ -1,0 +1,30 @@
+Resolved 44 packages in 626ms
+Downloading sqlalchemy (2.4MiB)
+Downloading openai (1.6MiB)
+ Downloaded sqlalchemy
+ Downloaded openai
+Prepared 6 packages in 342ms
+Uninstalled 14 packages in 139ms
+Installed 8 packages in 38ms
+ - httpcore2==2.12.0
+ - httpx2==2.12.0
+ - langchain==1.3.18
+ + langchain==0.3.30
+ - langchain-core==1.6.1
+ + langchain-core==0.3.86
+ - langchain-openai==1.6.0
+ + langchain-openai==0.3.35
+ - langchain-protocol==0.0.19
+ + langchain-text-splitters==0.3.11
+ - langgraph==1.2.11
+ - langgraph-checkpoint==4.2.0
+ - langgraph-prebuilt==1.1.0
+ - langgraph-sdk==0.4.4
+ - openai==3.6.0
+ + openai==2.54.0
+ - ormsgpack==1.12.2
+ - packaging==26.3
+ + packaging==25.0
+ + sqlalchemy==2.1.10
+ + tqdm==4.70.1
+ - truststore==0.10.4

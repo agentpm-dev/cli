@@ -1,0 +1,179 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "json-transform-0.1.2-python311.release.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": "any",
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+  "artifact_size": 3521,
+  "manifest_digest": "sha256:341366fca18bfc89cff7e45422a75f8ca34973c07dcece8410f3c3934dacfafc",
+  "python_resolution_digest": null,
+  "diagnostics": [
+    {
+      "code": "collection_omitted",
+      "severity": "info",
+      "path": "json_transform/__pycache__",
+      "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+      "help": "To include intentionally, list this exact file or directory in manifest.files.",
+      "rule": "environment_directory"
+    }
+  ],
+  "metadata": {
+    "artifact": {
+      "diagnostics": [
+        {
+          "code": "collection_omitted",
+          "help": "To include intentionally, list this exact file or directory in manifest.files.",
+          "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+          "path": "json_transform/__pycache__",
+          "rule": "environment_directory",
+          "severity": "info"
+        }
+      ],
+      "format": "tar.gz",
+      "target": "any"
+    },
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Apply deterministic transformation operations to JSON objects and arrays.",
+      "entrypoint": {
+        "args": [
+          "-u",
+          "-m",
+          "json_transform"
+        ],
+        "command": "python",
+        "timeout_ms": 30000
+      },
+      "files": [
+        "json_transform/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "input": {
+            "description": "Input JSON value to transform. Can be an object, array, or primitive."
+          },
+          "operations": {
+            "description": "Ordered list of transformation operations to apply to the input value.",
+            "items": {
+              "description": "An operation object such as pick, rename, set, delete, flatten, pluck, or filter_array.",
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "input",
+          "operations"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "json-transform",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "applied_operations": {
+                "description": "Names of transformation operations that were applied successfully.",
+                "items": {
+                  "description": "Name of an applied operation.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when all requested transformations were processed."
+              },
+              "result": {
+                "description": "Final transformed JSON value."
+              },
+              "validation_errors": {
+                "description": "Validation or application errors collected while processing operations.",
+                "items": {
+                  "description": "One validation or processing error message.",
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "ok",
+              "result",
+              "applied_operations",
+              "validation_errors"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when the tool could not process the transformation request."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.2"
+    },
+    "readme": {
+      "content": "# json-transform\n\nVersion **0.1.2** declares APDS **agentpm / 1.0.0**. The Tool uses Python 3.11+ and has no third-party Python dependencies.\n\nApply deterministic transformation operations to JSON objects and arrays.\n\n## Why install it\n\nAgents constantly need to reshape API responses and intermediate data. This tool gives you a stable transformation surface instead of bespoke glue code in every workflow.\n\n## Inputs\n\n- `input`: input JSON value to transform\n- `operations`: ordered list of transformation operations to apply\n\n## Outputs\n\n- `result`: final transformed JSON value\n- `applied_operations`: operations that were applied successfully\n- `validation_errors`: collected validation or application errors\n\n## Supported operations\n\n- `pick`: keep only the specified top-level keys from an object\n- `rename`: rename one top-level key to another name\n- `set`: assign a value at a dot-path, creating nested objects as needed\n- `delete`: remove a value at a dot-path if it exists\n- `flatten`: collapse a nested object into dot-path keys\n- `pluck`: extract a single value from a dot-path into a new object\n- `filter_array`: keep only array items whose field matches a given value\n\n## Develop and test\n\nFrom this package directory, use uv for the local Python environment. The module entrypoint uses normal package imports; no path bootstrap is required.\n\n```bash\nuv sync --python 3.11\nuv run python -m unittest discover -s tests -p 'test_*.py'\n```\n\nCreate `input.json`:\n\n```json\n{\n  \"input\": {\n    \"user\": {\n      \"name\": \"Ada\",\n      \"role\": \"admin\"\n    }\n  },\n  \"operations\": [\n    {\n      \"op\": \"pluck\",\n      \"path\": \"user.name\",\n      \"as\": \"name\"\n    }\n  ]\n}\n```\n\n```bash\nuv run python -u -m json_transform < input.json\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine --output /tmp/json-transform-build\n```\n\n## Install and run\n\nAfter this version is published, run from a consumer workspace:\n\n```bash\nagentpm install @zack/json-transform@0.1.2\nagentpm run @zack/json-transform@0.1.2 --input-file input.json\n```\n\nThe CLI runs the installed Tool in its own directory. No model key or network service is needed for this Tool. Operation validation issues appear in `validation_errors` and can accompany `ok: true`. Unexpected failures emit `ok: false` with a structured error and a nonzero process status; inspect both the JSON response and the exit status.\n\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-python/json-transform). Published older versions remain unchanged. Installing this Tool does not run it or update other workspaces' pinned versions.\n",
+      "path": "README.md",
+      "sha256": "ce6d7bb74a4268f9d9c506682766f1cda916e3d87346835d085c45b36aa7f42b"
+    },
+    "sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+    "size": 3521,
+    "skill_manual": null
+  }
+}

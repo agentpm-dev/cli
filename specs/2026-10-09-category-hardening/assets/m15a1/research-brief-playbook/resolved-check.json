@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+    "lint",
+    "--strict",
+    "--apds",
+    "resolved",
+    "--graph",
+    "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-brief-playbook/resolved-graph.json",
+    "--format",
+    "json"
+  ],
+  "exit_code": 1,
+  "issues": 5,
+  "all_expected_legacy_missing_standard": true,
+  "manifest_snapshots_byte_identical_to_verified_installs": true
+}

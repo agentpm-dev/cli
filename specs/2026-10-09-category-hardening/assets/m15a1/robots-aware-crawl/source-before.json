@@ -1,0 +1,8 @@
+{
+  "tools-node/robots-aware-crawl/README.md": "1c1bc3072d267a2a8bb57a412066e2248f3a14804d78650f404e6fa844d3d580",
+  "tools-node/robots-aware-crawl/agent.json": "5a348f31b80dcd83f74387b69b6ac66699d13dafc84d6df77e2488e2fd118d17",
+  "tools-node/robots-aware-crawl/package.json": "a01cccb728232ec071c14be6a6e289a2a6d075a00b6fd80d3ced9c67cba514cf",
+  "tools-node/robots-aware-crawl/require-shim.js": "eeada19baded00f7b1cc9469042388dd19c31dc6ff56c7225dd23f95908be63a",
+  "tools-node/robots-aware-crawl/src/index.js": "2f4365c03b339d3d2aaf09d29e1de88979a3f568616e13c99c1754ec9527dc6e",
+  "tools-node/robots-aware-crawl/test/index.test.js": "ae2ce429f33b240765025056122fe7b0872b7597f427e79bcf1e7f926255b477"
+}

@@ -1,0 +1,5 @@
+Info: markdown_chunk/__pycache__: skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.
+To include intentionally, list this exact file or directory in manifest.files.
+✓ Tool payload: any (format: tar.gz)
+✓ README: "README.md" (sha256 a7dcb46ae7f5dffb1179fe29995d4ece9f40dd31d81307c5c062e8d0499149d7)
+✓ License: MIT

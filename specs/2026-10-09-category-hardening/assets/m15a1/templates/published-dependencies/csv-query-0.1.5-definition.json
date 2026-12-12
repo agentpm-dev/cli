@@ -1,0 +1,201 @@
+{
+  "tool_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+  "tool_version_id": 156,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "csv-query",
+  "tool_slug": "@zack/csv-query",
+  "version": "0.1.5",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "csv-query",
+    "files": [
+      "csv_query/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Path to a local CSV file to query. Provide either path or csv_text."
+        },
+        "sort": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A sort object with column and optional direction fields."
+          },
+          "description": "Sort operations applied in order."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum number of rows to return after all other operations."
+        },
+        "filter": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A filter object with at least column, op, and value fields."
+          },
+          "description": "Filter conditions applied before grouping, sorting, and limiting."
+        },
+        "select": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Name of a CSV column to include in the output."
+          },
+          "description": "Subset of columns to keep in the returned rows."
+        },
+        "csv_text": {
+          "type": "string",
+          "description": "Raw CSV content to query directly. Provide either csv_text or path."
+        },
+        "group_by": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Name of a CSV column to group rows by."
+          },
+          "description": "Columns to group by before computing aggregations."
+        },
+        "aggregations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "An aggregation object such as count, sum, avg, min, or max."
+          },
+          "description": "Aggregate computations to run over the filtered rows or groups."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "columns",
+            "rows",
+            "row_count",
+            "summary"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when the CSV query completed successfully."
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "description": "One result row represented as a JSON object."
+              },
+              "description": "Query result rows after filters, grouping, sorting, and selection."
+            },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "Name of an output column."
+              },
+              "description": "Column names present in the returned rows."
+            },
+            "summary": {
+              "type": "object",
+              "description": "Summary information about the query, such as grouping metadata or aggregate results.",
+              "additionalProperties": true
+            },
+            "row_count": {
+              "type": "integer",
+              "description": "Number of rows returned in the result set."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when the query failed validation or execution."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.5",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "-u",
+        "-m",
+        "csv_query"
+      ],
+      "command": "python",
+      "timeout_ms": 30000
+    },
+    "description": "Query CSV data with structured filter, sort, select, and aggregate operations."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Query CSV data with structured filter, sort, select, and aggregate operations.",
+  "latest_published_ts": "2026-12-10T02:50:13.241174Z",
+  "latest_version": "0.1.5",
+  "installs_last_7d": 0,
+  "installs_all_time": 55,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": null,
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

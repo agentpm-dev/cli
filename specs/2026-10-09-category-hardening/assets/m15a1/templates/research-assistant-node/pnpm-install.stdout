@@ -1,0 +1,36 @@
+Progress: resolved 1, reused 0, downloaded 0, added 0
+
+   ╭───────────────────────────────────────────────╮
+   │                                               │
+   │     Update available! 10.15.0 → 12.29.0.      │
+   │     Changelog: https://pnpm.io/v/12.29.0      │
+   │   To update, run: corepack use pnpm@12.29.0   │
+   │                                               │
+   ╰───────────────────────────────────────────────╯
+
+Progress: resolved 165, reused 84, downloaded 6, added 0
+ WARN  1 deprecated subdependencies found: node-domexception@1.0.0
+Packages: +92
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 167, reused 85, downloaded 7, added 92, done
+
+dependencies:
++ @agentpm/sdk 0.1.18
++ dotenv 16.6.1 (18.0.10 is available)
++ openai 4.104.0 (7.72.0 is available)
+
+devDependencies:
++ @types/node 22.20.8 (26.6.12 is available)
++ tsup 8.5.1 (9.0.0 is available)
++ tsx 4.23.15
++ typescript 5.9.3 (7.0.2 is available)
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1.6s using pnpm v10.15.0

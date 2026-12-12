@@ -1,0 +1,6 @@
+Created project: old-workspace
+Next: run `agentpm lint` from old-workspace, then review old-workspace/README.md before running the generated entrypoints.
+Install Node dependencies: pnpm install
+Create local env file: cp .env.example .env.local
+Run the research assistant: pnpm dev
+Build and run the compiled app: pnpm build && pnpm start

@@ -1,0 +1,91 @@
+{
+  "tool_id": "d599305f-aae0-4223-a465-8b5c1e900f34",
+  "tool_version_id": 115,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "agentpm-docs",
+  "tool_slug": "@zack/agentpm-docs",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "knowledge",
+    "name": "agentpm-docs",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "knowledge": {
+      "mode": "vector",
+      "corpus": {
+        "chunk_count": 615,
+        "chunks_path": "knowledge/chunks.jsonl",
+        "content_hash": "sha256:ad4791eac0657a76c0f6b52d31d1066d451e50b15f88fb4fa618b48172c6d5e3",
+        "source_count": 46,
+        "sources_path": "knowledge/sources.jsonl"
+      },
+      "indexes": [
+        {
+          "id": "default",
+          "path": "knowledge/indexes/default",
+          "type": "agentpm-local",
+          "embedding_id": "default",
+          "generated_by": "agentpm knowledge build"
+        }
+      ],
+      "chunking": {
+        "overlap": 150,
+        "strategy": "langchain-markdown-headers-plus-recursive-character",
+        "chunk_size": 1200
+      },
+      "embedding": {
+        "id": "default",
+        "model": "text-embedding-3-small",
+        "metric": "cosine",
+        "provider": "openai",
+        "dimensions": 1536,
+        "normalized": true,
+        "vector_count": 615,
+        "vectors_hash": "sha256:66f6747e488ac861343d330a1304ffdf088c7e9c31bffeb124f2839961415a0e",
+        "vectors_path": "knowledge/embeddings/default.f32"
+      },
+      "retrieval": {
+        "strategy": "vector",
+        "default_top_k": 5,
+        "return_citations": true,
+        "default_score_threshold": 0.35
+      },
+      "provenance": {
+        "builder": {
+          "name": "agentpm-examples-agentpm-docs-pipeline",
+          "version": "2026-09-27"
+        },
+        "generated_at": "2026-09-27T00:00:00Z",
+        "sources_manifest_path": "knowledge/provenance/sources-manifest.json"
+      }
+    },
+    "description": "Prepared vector-mode retrieval corpus built from the public AgentPM v0.1 docs set."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Prepared vector-mode retrieval corpus built from the public AgentPM v0.1 docs set.",
+  "latest_published_ts": "2026-09-27T19:08:20.942385Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 20,
+  "star_count": 1,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

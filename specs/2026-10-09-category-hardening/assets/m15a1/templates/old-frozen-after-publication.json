@@ -1,0 +1,44 @@
+[
+  {
+    "identity": "@zack/cli-automation-worker",
+    "original_template_version": "0.1.0",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-cli-automation-worker-rlph9zp6/old-workspace"
+  },
+  {
+    "identity": "@zack/harness-minimal-agent",
+    "original_template_version": "0.1.1",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-harness-minimal-agent-tjz_7ke1/old-workspace"
+  },
+  {
+    "identity": "@zack/harness-provider-lab",
+    "original_template_version": "0.1.1",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-harness-provider-lab-1r_q9i9q/old-workspace"
+  },
+  {
+    "identity": "@zack/mcp-tool-server",
+    "original_template_version": "0.1.0",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-mcp-tool-server-9e7zq_hq/old-workspace"
+  },
+  {
+    "identity": "@zack/research-assistant-node",
+    "original_template_version": "0.1.1",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-research-assistant-node-az0t384x/old-workspace"
+  },
+  {
+    "identity": "@zack/triage-worker-python",
+    "original_template_version": "0.1.3",
+    "frozen_replay_after_new_publication": "pass",
+    "lock_byte_identical": true,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-triage-worker-python-m8djc02b/old-workspace"
+  }
+]

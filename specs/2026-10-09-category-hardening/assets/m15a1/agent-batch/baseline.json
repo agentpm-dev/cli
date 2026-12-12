@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-10T02:24:35.809560+00:00",
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "directory": "agent-packages/devwork-python",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "old_version": "0.1.10",
+      "target_version": "0.1.11",
+      "old_archive_sha256": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "target_unused": true,
+      "card_snippet": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)"
+    },
+    {
+      "identity": "@zack/ops-console",
+      "directory": "agent-packages/ops-python",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "old_version": "0.1.5",
+      "target_version": "0.1.6",
+      "old_archive_sha256": "sha256:91a22b565757c3084e27120cfcb6ea8e7ec9dfbda6cea39cb9c0fb85d49154d4",
+      "target_unused": true,
+      "card_snippet": "[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)"
+    },
+    {
+      "identity": "@zack/research-console",
+      "directory": "agent-packages/research-node",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "old_version": "0.1.2",
+      "target_version": "0.1.3",
+      "old_archive_sha256": "sha256:82259fc68bd91c92e28f06e7eb6836544cd3a2f66046b553ec63bfd6d4384209",
+      "target_unused": true,
+      "card_snippet": "[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)"
+    }
+  ],
+  "publications": 0
+}

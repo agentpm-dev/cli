@@ -1,0 +1,24 @@
+{
+  "status": "package_closeout_complete_github_readme_owner_accepted",
+  "updated_at": "2026-12-10T03:14:30.640059+00:00",
+  "completed_package_items": 20,
+  "remaining_template_package_items": 7,
+  "remaining_consumer_workspaces": 10,
+  "owner_new_version_publications_observed": 20,
+  "new_published_identities": 18,
+  "verified_reused_existing_releases": 2,
+  "owner_web_acceptance": true,
+  "owner_local_markdown_preview_acceptance": true,
+  "github_camo_verified": true,
+  "github_camo_schedule": "Completed: owner confirms all three Cards look good on GitHub.",
+  "publication_verification": "publication-install-verification.json",
+  "card_link_and_local_acceptance": "card-and-owner-acceptance.json",
+  "builder_publications": 0,
+  "github_writes_or_pushes": 0,
+  "remaining": [
+    "Seven selected Templates and ten consumer workspaces, plus already-recorded additional consumer scope decisions.",
+    "Shared milestone docs/config synchronization, Template compatibility and overall review/CI acceptance remain open."
+  ],
+  "github_camo_verification_source": "owner-reported actual GitHub rendering acceptance",
+  "github_acceptance_evidence": "github-readme-owner-acceptance.json"
+}

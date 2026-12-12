@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "check": "web-tests",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "test"],
+      "exit_code": 0
+    },
+    {
+      "check": "web-typecheck",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "typecheck"],
+      "exit_code": 0
+    },
+    {
+      "check": "web-lint",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "lint"],
+      "exit_code": 0
+    },
+    {
+      "check": "api-tests",
+      "repository": "agentpm-api",
+      "command": [".venv/bin/python", "-m", "pytest", "-q"],
+      "exit_code": 0
+    },
+    {
+      "check": "cli-help-authoring",
+      "repository": "agentpm",
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "agentpm-cli",
+        "--test",
+        "help",
+        "--test",
+        "authoring"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

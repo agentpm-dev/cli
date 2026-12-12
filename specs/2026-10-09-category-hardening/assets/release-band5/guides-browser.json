@@ -1,0 +1,97 @@
+{
+  "status": "pass",
+  "scope": "Isolated production web build with local Registry selections; not production or participant/model acceptance",
+  "results": [
+    {
+      "width": 1440,
+      "slug": "try-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 1440,
+      "slug": "build-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 1440,
+      "slug": "start-from-a-template",
+      "expanded": true,
+      "geometry": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 390,
+      "slug": "try-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 390,
+      "slug": "build-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 390,
+      "slug": "start-from-a-template",
+      "expanded": true,
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 320,
+      "slug": "try-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 320,
+      "slug": "build-an-agent",
+      "expanded": true,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "axe_violations": 0
+    },
+    {
+      "width": 320,
+      "slug": "start-from-a-template",
+      "expanded": true,
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "axe_violations": 0
+    }
+  ],
+  "status_page_cli": "0.1.48"
+}

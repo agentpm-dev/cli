@@ -90,11 +90,11 @@ pub struct HarnessArgs {
     #[arg(long = "scope", value_name = "KEY=VALUE", value_parser = parse_scope)]
     pub scopes: Vec<(String, String)>,
 
-    /// Use the machine/SDK protocol surface for readiness classification
+    /// Use the machine-readable protocol for SDK and host integrations
     #[arg(long, conflicts_with = "headless")]
     pub machine: bool,
 
-    /// Use the plain non-TUI script surface for readiness classification
+    /// Execute one Run without the interactive terminal UI
     #[arg(long, conflicts_with = "machine")]
     pub headless: bool,
 

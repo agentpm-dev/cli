@@ -1,0 +1,13 @@
+{
+  "local_links": [
+    "schemas/maintainer-preference.schema.json",
+    "schemas/work-thread.schema.json",
+    "schemas/follow-up-note.schema.json"
+  ],
+  "local_links_exist": true,
+  "external_links": [
+    "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/devwork-maintainer-state"
+  ],
+  "external_links_live_checked": false,
+  "root_readme_impact": "No package-specific edit needed: the existing Memory Blueprint description and directory link remain accurate. Shared README and downstream updates remain owned by main."
+}

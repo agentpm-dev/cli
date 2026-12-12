@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "skill_version": "0.1.1",
+  "archive_sha256": "sha256:9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+  "archive_bytes": 3979,
+  "archive_members": [
+    "agent.json",
+    "SKILL.md",
+    "references/research-brief-template.md",
+    "references/source-quality-checks.md",
+    "references/tool-selection-guide.md",
+    "scripts/fetch-page.sh",
+    "scripts/crawl-site.sh",
+    "scripts/summarize-brief.sh",
+    "README.md"
+  ],
+  "all_archive_members_match_source": true,
+  "actual_verified_published_dependency_archives": [
+    "web-page-extract-0.1.4.tar.gz",
+    "robots-aware-crawl-0.1.3.tar.gz",
+    "document-convert-0.1.1.tar.gz",
+    "table-extract-0.1.1.tar.gz",
+    "markdown-chunk-0.1.2.tar.gz",
+    "summarize-text-0.1.11.tar.gz"
+  ],
+  "full_dependency_loader_reads": 6,
+  "standalone_packaged_resolved": "all conformant; no issues/unevaluated rules",
+  "actual_production_publication": false,
+  "provider_calls": 0
+}

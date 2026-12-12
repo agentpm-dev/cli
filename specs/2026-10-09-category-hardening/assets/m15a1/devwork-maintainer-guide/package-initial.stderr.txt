@@ -1,0 +1,2 @@
+✓ README: "README.md" (sha256 e6a4b45b758625faa4b79c1d66c816b4e25eda75ae61fde0b518b8838eda0fdf)
+✓ License: MIT

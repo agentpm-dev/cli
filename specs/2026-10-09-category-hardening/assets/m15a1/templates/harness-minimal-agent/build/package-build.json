@@ -1,0 +1,127 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "harness-minimal-agent-0.1.2.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+  "artifact_size": 4710,
+  "manifest_digest": "sha256:92c99af338516a480f3987c2a9b4955cd4f9d538bdda5d9b87554652302b5a08",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Minimal AgentPM Harness starter that installs one published Agent package and runs it through the reference Harness TUI or headless CLI.",
+      "kind": "template",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "harness-minimal-agent",
+      "readme": "README.md",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "template": {
+        "dependencies": {
+          "agents": [
+            {
+              "name": "@zack/devwork-copilot",
+              "version": "0.1.11"
+            }
+          ],
+          "tools": []
+        },
+        "display_name": "Minimal Harness Agent",
+        "entrypoints": [
+          {
+            "command": "cp .env.local.example .env.local",
+            "label": "Create local env file"
+          },
+          {
+            "command": "set -a; source .env.local; set +a",
+            "label": "Export local env for this shell"
+          },
+          {
+            "command": "agentpm harness --json",
+            "label": "Check Harness readiness"
+          },
+          {
+            "command": "agentpm harness",
+            "label": "Open the Harness TUI"
+          },
+          {
+            "command": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json",
+            "label": "Run one headless prompt"
+          }
+        ],
+        "execution_surfaces": [
+          "agentpm-harness"
+        ],
+        "files_root": "template",
+        "stack": [
+          "workspace",
+          "shell"
+        ],
+        "use_case": "harness-start",
+        "variables": [
+          {
+            "default": "harness-minimal-agent",
+            "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+            "name": "project_name",
+            "required": true
+          },
+          {
+            "default": "Minimal Harness Agent",
+            "description": "Human-readable label shown in the generated README and Harness TUI header.",
+            "name": "workspace_label",
+            "required": true
+          },
+          {
+            "default": "local-maintainer",
+            "description": "Default local user scope value used by the sample Harness config.",
+            "name": "default_user_scope",
+            "required": true
+          },
+          {
+            "default": "agentpm-dev/agentpm-examples",
+            "description": "Default local repository scope value used by the sample Harness config.",
+            "name": "default_repository_scope",
+            "required": true
+          },
+          {
+            "default": "gpt-4o-mini",
+            "description": "Default OpenAI model identifier used by agentpm.harness.json. Set credentials at runtime, not as a template variable.",
+            "name": "openai_model",
+            "required": true
+          },
+          {
+            "default": "llama3.1",
+            "description": "Default local Ollama model identifier used by agentpm.ollama.harness.json.",
+            "name": "ollama_model",
+            "required": true
+          }
+        ]
+      },
+      "version": "0.1.2"
+    },
+    "readme": {
+      "content": "# harness-minimal-agent\n\n`harness-minimal-agent` is the smallest Harness starter in this template family.\n\nIt generates a workspace that installs one published Agent package, `@zack/devwork-copilot@0.1.11`, and runs that Agent through `agentpm harness`.\n\n## What gets generated\n\nThe scaffold includes:\n\n- `README.md`\n- `.gitignore`\n- `.env.local.example`\n- `agentpm.harness.json`\n- `agentpm.ollama.harness.json`\n- `maintainer-context.md`\n- `reports/.gitkeep`\n- `tests/test_scaffold.py`\n\n`agentpm new` also synthesizes the generated root `agent.json`, `agent.lock`, and `agentpm.workspace.json`.\n\n## Dependency model\n\nThis template has one direct Template dependency:\n\n- `@zack/devwork-copilot@0.1.11`\n\nThat Agent package pulls in the rest of the package graph:\n\n- Loop: `@zack/devwork-triage-loop@0.1.1`\n- Skill: `@zack/issue-triage-playbook@0.1.1`\n- Tool through the Skill: `@zack/github-issues@0.1.2`\n- Knowledge: `@zack/devwork-maintainer-guide@0.1.1`\n- Memory: `@zack/devwork-maintainer-state@0.1.1`\n- Profile: `@zack/devwork-maintainer-style@0.1.1`\n\nThe Agent also declares the direct Tool `@zack/summarize-text@0.1.11`. It is model-backed and requires `OPENAI_API_KEY` when invoked.\n\n## Local development\n\nFrom this template package directory:\n\n```bash\nagentpm lint\n```\n\nTo verify file rendering locally before publish:\n\n```bash\nagentpm new . ../../harness-minimal-agent-test\n```\n\nAfter this Template version is published:\n\n```bash\nagentpm new @zack/harness-minimal-agent@0.1.2 my-harness-agent\ncd my-harness-agent\nagentpm harness --json\n```\n\n## Release dependency pins\n\n- `@zack/devwork-copilot@0.1.11`\n\nThese are the exact published package versions requested by this Template.\n`agentpm new` installs dependencies and records the resolved workspace; it does\nnot execute the suggested commands or configure provider credentials.\n\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\nAgent definitions retain their own identities; scaffolding does not make them\nRunner-ready. Existing generated projects are updated separately.\n\nThe supplied model configs preserve the existing consumer context and scopes.\nThe installed Agent also needs a compatible runtime for its illustrative\n4-dimensional Knowledge corpus. Run preflight before attempting a Run; merely\nsetting a model key does not satisfy that Knowledge requirement.\n",
+      "path": "README.md",
+      "sha256": "7b6020a08af019d0f9542c750aa554611e17c5194c400142af26efcfc716dc40"
+    },
+    "sha256": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+    "size": 4710,
+    "skill_manual": null
+  }
+}

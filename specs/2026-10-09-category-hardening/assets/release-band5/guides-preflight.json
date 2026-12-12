@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "scope": "Current source compile and metadata; production ingestion still required",
+  "pages": [
+    {
+      "slug": "getting-started/try-an-agent",
+      "sha256": "3200767c150b62321a1e17ae16a71f845272e22535d734d1f8419c5ec8aa7bb7",
+      "compile": "pass",
+      "section": "Guides"
+    },
+    {
+      "slug": "getting-started/build-an-agent",
+      "sha256": "629fe66856541bd5ef2849aad29d39b8dbbe3baac71c26a09fead7fa469076d3",
+      "compile": "pass",
+      "section": "Guides"
+    },
+    {
+      "slug": "getting-started/start-from-a-template",
+      "sha256": "52bff383b58df046406674b2a01dbfb31237190d76ffadfe8545803e504d0b54",
+      "compile": "pass",
+      "section": "Guides"
+    }
+  ]
+}

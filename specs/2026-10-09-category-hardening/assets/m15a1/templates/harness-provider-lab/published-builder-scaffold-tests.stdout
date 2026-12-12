@@ -1,0 +1,24 @@
+
+> generated-project@0.1.0 test /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-public-template-harness-provider-lab-builder-au372v8f/generated-project
+> node --test tests/*.mjs
+
+TAP version 13
+# Subtest: harness config wires all process provider bridges without literal secrets
+ok 1 - harness config wires all process provider bridges without literal secrets
+  ---
+  duration_ms: 0.671709
+  ...
+# Subtest: template runtime services exist
+ok 2 - template runtime services exist
+  ---
+  duration_ms: 0.068
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 33.033958

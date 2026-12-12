@@ -1,0 +1,11 @@
+{
+  "provider_requests": [
+    {
+      "path": "/v1/chat/completions",
+      "model": "gpt-4o-mini"
+    }
+  ],
+  "live_provider_calls": 0,
+  "all_tools_executed_by_real_agentpm": true,
+  "fixture_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-cli-app-fixture-ir_luzxp"
+}

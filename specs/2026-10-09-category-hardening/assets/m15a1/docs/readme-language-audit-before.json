@@ -1,0 +1,70 @@
+{
+  "readme_files_scanned": 82,
+  "matches": [
+    {
+      "file": "agent-app-devwork-python/README.md",
+      "line": 157,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "agent-app-node/README.md",
+      "line": 106,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "agent-app-ops-python/README.md",
+      "line": 126,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "agent-app-python/README.md",
+      "line": 141,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "agent-app-research-node/README.md",
+      "line": 130,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "agent-app-support-assistant-workspace/README.md",
+      "line": 144,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "app-cli-automation-worker/README.md",
+      "line": 85,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "app-harness-minimal-agent/README.md",
+      "line": 170,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "app-harness-provider-lab/README.md",
+      "line": 127,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "app-mcp-tool-server/README.md",
+      "line": 162,
+      "text": "This checked-in consumer uses the verified published M15A.1 releases. The"
+    },
+    {
+      "file": "publishing/README.md",
+      "line": 171,
+      "text": "are already public. Do not push their release tags again. M15A.1 verification"
+    },
+    {
+      "file": "publishing/README.md",
+      "line": 173,
+      "text": "published artifacts, so neither needs a new version just for this milestone."
+    },
+    {
+      "file": "publishing/README.md",
+      "line": 280,
+      "text": "## M15A.1 Template preparation"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "tool_id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+  "tool_version_id": 144,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "devwork-maintainer-state",
+  "tool_slug": "@zack/devwork-maintainer-state",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "memory",
+    "name": "devwork-maintainer-state",
+    "memory": {
+      "scopes": {
+        "user": {
+          "description": "The maintainer whose working state is being retained."
+        },
+        "repository": {
+          "description": "The repository where the maintainer workflow is happening."
+        }
+      },
+      "spaces": {
+        "follow_up_notes": {
+          "model": "collection",
+          "scope": [
+            "user",
+            "repository"
+          ],
+          "capacity": {
+            "max_records": 50
+          },
+          "retention": {
+            "ttl": "P30D",
+            "on_expire": "delete"
+          },
+          "retrieval": {
+            "modes": [
+              "filter",
+              "semantic"
+            ]
+          },
+          "constraints": {
+            "append_only": true
+          },
+          "description": "Small maintainer notes that should survive across review sessions until acted on.",
+          "record_types": [
+            "follow_up_note"
+          ]
+        },
+        "maintainer_profile": {
+          "model": "document",
+          "scope": [
+            "user"
+          ],
+          "retention": {
+            "ttl": "P365D",
+            "on_expire": "archive"
+          },
+          "retrieval": {
+            "modes": [
+              "key",
+              "semantic"
+            ]
+          },
+          "description": "The current durable maintainer profile for triage and review preferences.",
+          "record_types": [
+            "maintainer_preference"
+          ]
+        },
+        "active_work_threads": {
+          "model": "collection",
+          "scope": [
+            "user",
+            "repository"
+          ],
+          "retention": {
+            "ttl": "P90D",
+            "on_expire": "archive"
+          },
+          "retrieval": {
+            "modes": [
+              "filter",
+              "semantic"
+            ]
+          },
+          "description": "Current active maintainer threads for one repository.",
+          "record_types": [
+            "work_thread"
+          ]
+        }
+      },
+      "operations": {
+        "refresh_work_thread": {
+          "type": "transform",
+          "inputs": [
+            {
+              "space": "active_work_threads",
+              "record_type": "work_thread"
+            }
+          ],
+          "output": {
+            "space": "active_work_threads",
+            "record_type": "work_thread"
+          },
+          "trigger": {
+            "type": "interval",
+            "every": "P14D"
+          },
+          "description": "Refresh one active work thread so the maintainer summary stays current.",
+          "source_handling": "retain",
+          "preserve_provenance": true
+        },
+        "delete_maintainer_state": {
+          "type": "delete",
+          "targets": [
+            {
+              "space": "maintainer_profile"
+            },
+            {
+              "space": "active_work_threads"
+            },
+            {
+              "space": "follow_up_notes"
+            }
+          ],
+          "trigger": {
+            "type": "external"
+          },
+          "description": "Delete maintainer workflow state for a repository when an external workflow requests removal.",
+          "cascade_derived_records": true
+        },
+        "consolidate_follow_up_notes": {
+          "type": "consolidate",
+          "inputs": [
+            {
+              "space": "follow_up_notes",
+              "record_type": "follow_up_note"
+            }
+          ],
+          "output": {
+            "space": "active_work_threads",
+            "record_type": "work_thread"
+          },
+          "trigger": {
+            "type": "record_count",
+            "space": "follow_up_notes",
+            "threshold": 4
+          },
+          "description": "Consolidate accumulated maintainer notes into one current work-thread summary.",
+          "source_handling": "retain",
+          "preserve_provenance": true
+        }
+      },
+      "record_types": {
+        "work_thread": {
+          "schema": "schemas/work-thread.schema.json",
+          "version": "1.0.0",
+          "description": "A durable summary of one active maintainer work thread."
+        },
+        "follow_up_note": {
+          "schema": "schemas/follow-up-note.schema.json",
+          "version": "1.0.0",
+          "description": "A small follow-up note or decision cue attached to maintainer workflow."
+        },
+        "maintainer_preference": {
+          "schema": "schemas/maintainer-preference.schema.json",
+          "version": "1.0.0",
+          "description": "Durable maintainer preferences for triage and follow-through style."
+        }
+      }
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "description": "Workflow-oriented Memory Blueprint for maintainer preferences, active work threads, and follow-up notes across repository review sessions."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Workflow-oriented Memory Blueprint for maintainer preferences, active work threads, and follow-up notes across repository review sessions.",
+  "latest_published_ts": "2026-12-10T00:03:32.741100Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 36,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": {
+    "type": "agentpm-memory-contracts",
+    "built_at": "2026-12-09T23:46:53Z",
+    "manifest_path": "agent.json",
+    "contract_count": 3,
+    "contracts_hash": "sha256:d88165e7f6d8c0e00fff10f5626a4dd2fb3acadb193307db0d3b1390b73ca519",
+    "format_version": 1,
+    "source_schemas": [
+      {
+        "path": "schemas/follow-up-note.schema.json",
+        "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+      },
+      {
+        "path": "schemas/maintainer-preference.schema.json",
+        "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+      },
+      {
+        "path": "schemas/work-thread.schema.json",
+        "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+      }
+    ],
+    "agentpm_version": "0.1.47",
+    "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+    "contracts_index_hash": "sha256:61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9",
+    "source_manifest_hash": "sha256:276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+    "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02"
+  },
+  "memory_contract_index": {
+    "type": "agentpm-memory-contract-index",
+    "contracts": [
+      {
+        "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+        "model": "collection",
+        "space": "active_work_threads",
+        "sha256": "sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560",
+        "record_type": "work_thread",
+        "source_schema": "schemas/work-thread.schema.json",
+        "schema_version": "1.0.0"
+      },
+      {
+        "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+        "model": "collection",
+        "space": "follow_up_notes",
+        "sha256": "sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba",
+        "record_type": "follow_up_note",
+        "source_schema": "schemas/follow-up-note.schema.json",
+        "schema_version": "1.0.0"
+      },
+      {
+        "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+        "model": "document",
+        "space": "maintainer_profile",
+        "sha256": "sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8",
+        "record_type": "maintainer_preference",
+        "source_schema": "schemas/maintainer-preference.schema.json",
+        "schema_version": "1.0.0"
+      }
+    ],
+    "format_version": 1
+  }
+}

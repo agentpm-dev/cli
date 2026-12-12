@@ -1,0 +1,33 @@
+{
+  "version": "0.1.1",
+  "consumer_directory": "/private/tmp/agentpm-m15a1-skill-current-4jzh1u1_",
+  "trusted_install_exit_code": 0,
+  "frozen_exit_code": 0,
+  "artifact_digest": "sha256:0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+  "source_archive_matches_published": true,
+  "packages": [
+    {
+      "name": "@zack/issue-triage-playbook",
+      "kind": "skill",
+      "version": "0.1.1",
+      "integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "declared"
+    },
+    {
+      "name": "@zack/github-issues",
+      "kind": "tool",
+      "version": "0.1.2",
+      "integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "declared"
+    }
+  ],
+  "live_GitHub_calls": 0
+}

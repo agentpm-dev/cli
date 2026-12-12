@@ -1,0 +1,30 @@
+{
+  "observed_at": "2026-12-11T03:58:35.083957+00:00",
+  "source": "owner-reported",
+  "owner_statement": "I did 2 already. 3 is verified as well. Go ahead and do what's needed for 1 and 4",
+  "featured_config": {
+    "status": "complete_owner_reported",
+    "tracked_selection_confirmed": {
+      "schema_version": 1,
+      "landing_hero": {
+        "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+        "version": "0.1.11"
+      }
+    },
+    "config_edited_by_builder_in_this_followup": false,
+    "production_activation_and_recheck": "Retained under Release Band5; no new deployment observation fabricated."
+  },
+  "broader_card_privacy_cache": {
+    "status": "verified_owner_reported",
+    "independent_new_measurements": false,
+    "details": "Owner reports the remaining verification complete; no cache timing, private artifact or crawler measurements supplied or invented."
+  },
+  "final_milestone_review_and_ci": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
+}

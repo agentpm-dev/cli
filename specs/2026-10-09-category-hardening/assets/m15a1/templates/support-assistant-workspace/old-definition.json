@@ -1,0 +1,163 @@
+{
+  "tool_id": "5973a426-7300-481c-8f00-349587e410e1",
+  "tool_version_id": 134,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "support-assistant-workspace",
+  "tool_slug": "@zack/support-assistant-workspace",
+  "version": "0.1.8",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "support-assistant-workspace",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.8",
+    "template": {
+      "stack": [
+        "python"
+      ],
+      "use_case": "internal-support",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "support-assistant-workspace",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "workspace_label",
+          "required": true,
+          "description": "Human-readable label used in the generated README and code comments."
+        },
+        {
+          "name": "sample_thread_path",
+          "default": "sample-inputs/support-thread.md",
+          "required": true,
+          "description": "Default local support thread used in the generated workspace example."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Create local env file",
+          "command": "cp .env.example .env.local"
+        },
+        {
+          "label": "Install Python app dependencies",
+          "command": "uv sync"
+        },
+        {
+          "label": "Run the workspace example",
+          "command": "uv run python app/main.py"
+        },
+        {
+          "label": "Review workspace topology",
+          "command": "cat agentpm.workspace.json"
+        }
+      ],
+      "dependencies": {
+        "loop": "@zack/support-escalation-loop@0.1.0",
+        "tools": [
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.8"
+          }
+        ],
+        "agents": [
+          {
+            "name": "@zack/ops-console",
+            "version": "0.1.1"
+          }
+        ],
+        "memory": [
+          {
+            "name": "@zack/support-customer-state",
+            "version": "0.1.0"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "@zack/support-response-style",
+            "version": "0.1.0"
+          }
+        ],
+        "knowledge": [
+          {
+            "name": "@zack/support-response-handbook",
+            "version": "0.1.0"
+          }
+        ]
+      },
+      "display_name": "Support Assistant Workspace",
+      "execution_surfaces": [
+        "python-sdk"
+      ]
+    },
+    "description": "Multi-agent workspace starter that combines one published agent root, a support loop, support knowledge, support memory, one published support instruction profile, and local generated agent manifests."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Multi-agent workspace starter that combines one published agent root, a support loop, support knowledge, support memory, one published support instruction profile, and local generated agent manifests.",
+  "latest_published_ts": "2026-11-10T02:45:22.061028Z",
+  "latest_version": "0.1.8",
+  "installs_last_7d": 0,
+  "installs_all_time": 1,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 35,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.8"
+    }
+  ],
+  "resolved_agent_dependencies": [
+    {
+      "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "tool_version_id": 78,
+      "tool_slug": "@zack/ops-console",
+      "version": "0.1.1"
+    }
+  ],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [
+    {
+      "tool_id": "2bae5ffb-cf25-4bdd-bc6f-e251f1b56751",
+      "tool_version_id": 84,
+      "tool_slug": "@zack/support-response-handbook",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_memory_dependencies": [
+    {
+      "tool_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+      "tool_version_id": 89,
+      "tool_slug": "@zack/support-customer-state",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_profile_dependencies": [
+    {
+      "tool_id": "d0dc08a6-a772-49a4-b357-24c7617fb93f",
+      "tool_version_id": 95,
+      "tool_slug": "@zack/support-response-style",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_loop_dependency": {
+    "tool_id": "043800f9-3af7-4325-a724-c8025ae357e5",
+    "tool_version_id": 101,
+    "tool_slug": "@zack/support-escalation-loop",
+    "version": "0.1.0"
+  },
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

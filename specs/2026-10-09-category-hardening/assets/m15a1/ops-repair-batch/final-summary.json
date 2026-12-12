@@ -1,0 +1,619 @@
+{
+  "status": "ready_for_ordered_owner_publication",
+  "updated_at": "2026-12-10T02:52:09.895776+00:00",
+  "packages": [
+    {
+      "identity": "@zack/csv-query",
+      "kind": "tool",
+      "directory": "tools-python/csv-query",
+      "old_version": "0.1.4",
+      "target_version": "0.1.5",
+      "package_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+      "old_artifact_digest": "sha256:908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+      "target_unused": true,
+      "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2/.agentpm/cache/03add1cd8e50bff4b89d6d7de8b5a0f098850a35f53d43a5f3d8145addef0ead.tgz",
+      "historical_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2",
+      "historical_frozen_lock_unchanged": true,
+      "commands": [
+        {
+          "label": "unit-tests",
+          "argv": [
+            "uv",
+            "run",
+            "--offline",
+            "--python",
+            "3.11",
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/csv-query",
+          "exit_code": 0
+        },
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/csv-query",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/csv-query",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/csv-query/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/csv-query",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-csv-query-2wzpuqkt",
+          "exit_code": 0
+        }
+      ],
+      "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "archive_bytes": 4224,
+      "archive_members": [
+        "agent.json",
+        "csv_query/__main__.py",
+        "README.md",
+        "csv_query/__init__.py",
+        "csv_query/core.py",
+        "agentpm-artifact.json"
+      ],
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-csv-query-2wzpuqkt",
+      "all_archive_members_match_source": true,
+      "root_validation": "conformant",
+      "published": true,
+      "status": "owner_publication_observed_postchecks_pending",
+      "publication_observation": {
+        "identity": "@zack/csv-query",
+        "target_version": "0.1.5",
+        "target_unused": false,
+        "published_matches_candidate": true,
+        "published_digest": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+        "old_version": "0.1.4",
+        "old_digest_unchanged": true,
+        "old_artifact_digest": "sha256:908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+        "final_archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+        "final_archive_bytes": 4224,
+        "descriptor_matches_source": true
+      },
+      "skill_dependency_currently_public": null
+    },
+    {
+      "identity": "@zack/json-transform",
+      "kind": "tool",
+      "directory": "tools-python/json-transform",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "package_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+      "old_artifact_digest": "sha256:9307c32f2b7effa1109aec15c728932d835c4fdb86a98f5efbe4e325a8acf50a",
+      "target_unused": true,
+      "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2/.agentpm/cache/cd4baf3a617aa26b12f67352675c31e28b7c5f66d96c3411f55a12c41aa037e2.tgz",
+      "historical_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2",
+      "historical_frozen_lock_unchanged": true,
+      "commands": [
+        {
+          "label": "unit-tests",
+          "argv": [
+            "uv",
+            "run",
+            "--offline",
+            "--python",
+            "3.11",
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/json-transform",
+          "exit_code": 0
+        },
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/json-transform",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/json-transform",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/json-transform/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/json-transform",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-json-transform-hhrnj4s9",
+          "exit_code": 0
+        },
+        {
+          "label": "package-final-readme",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/json-transform/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-python/json-transform",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-final-readme",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-json-archive-qfpwhube",
+          "exit_code": 0
+        }
+      ],
+      "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "archive_bytes": 3521,
+      "archive_members": [
+        "agent.json",
+        "json_transform/__main__.py",
+        "README.md",
+        "json_transform/__init__.py",
+        "json_transform/core.py",
+        "agentpm-artifact.json"
+      ],
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-json-archive-qfpwhube",
+      "all_archive_members_match_source": true,
+      "root_validation": "conformant",
+      "published": false,
+      "status": "ready_for_owner_cli_publication",
+      "publication_observation": {
+        "identity": "@zack/json-transform",
+        "target_version": "0.1.2",
+        "target_unused": true,
+        "published_matches_candidate": null,
+        "published_digest": null,
+        "old_version": "0.1.1",
+        "old_digest_unchanged": true,
+        "old_artifact_digest": "sha256:9307c32f2b7effa1109aec15c728932d835c4fdb86a98f5efbe4e325a8acf50a",
+        "final_archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+        "final_archive_bytes": 3521,
+        "descriptor_matches_source": true
+      },
+      "skill_dependency_currently_public": null
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "kind": "tool",
+      "directory": "tools-node/slack-post-message",
+      "old_version": "0.1.2",
+      "target_version": "0.1.3",
+      "package_id": "3774e2c9-4d78-48e5-a05a-82f1e6584278",
+      "old_artifact_digest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf",
+      "target_unused": true,
+      "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2/.agentpm/cache/538b0b4614424953e280708d2373e2d12360b0db22840f0d30e863788cf397b8.tgz",
+      "historical_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2",
+      "historical_frozen_lock_unchanged": true,
+      "commands": [
+        {
+          "label": "unit-tests",
+          "argv": ["pnpm", "test"],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message",
+          "exit_code": 0
+        },
+        {
+          "label": "node-build",
+          "argv": ["pnpm", "build"],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message",
+          "exit_code": 0
+        },
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/slack-post-message/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/slack-post-message",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-slack-post-message-wu909lh0",
+          "exit_code": 0
+        }
+      ],
+      "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "archive_bytes": 3657,
+      "archive_members": ["agent.json", "dist/index.js", "README.md"],
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-slack-post-message-wu909lh0",
+      "all_archive_members_match_source": true,
+      "root_validation": "conformant",
+      "published": false,
+      "status": "ready_for_owner_cli_publication",
+      "publication_observation": {
+        "identity": "@zack/slack-post-message",
+        "target_version": "0.1.3",
+        "target_unused": true,
+        "published_matches_candidate": null,
+        "published_digest": null,
+        "old_version": "0.1.2",
+        "old_digest_unchanged": true,
+        "old_artifact_digest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf",
+        "final_archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+        "final_archive_bytes": 3657,
+        "descriptor_matches_source": true
+      },
+      "skill_dependency_currently_public": null
+    },
+    {
+      "identity": "@zack/translate-text",
+      "kind": "tool",
+      "directory": "tools-node/translate-text",
+      "old_version": "0.1.4",
+      "target_version": "0.1.5",
+      "package_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "old_artifact_digest": "sha256:bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+      "target_unused": true,
+      "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2/.agentpm/cache/cd6d091da3628eed2fd8368ace97bb5597b6de93b9c2fc282d45c6a5db447755.tgz",
+      "historical_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2",
+      "historical_frozen_lock_unchanged": true,
+      "commands": [
+        {
+          "label": "node-build",
+          "argv": ["pnpm", "build"],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/translate-text",
+          "exit_code": 0
+        },
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/translate-text",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/translate-text",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/translate-text/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/translate-text",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-translate-text-l1x_arad",
+          "exit_code": 0
+        }
+      ],
+      "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "archive_bytes": 162646,
+      "archive_members": [
+        "agent.json",
+        "dist/index.js",
+        "README.md",
+        "LICENSE"
+      ],
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-translate-text-l1x_arad",
+      "all_archive_members_match_source": true,
+      "root_validation": "conformant",
+      "published": false,
+      "status": "ready_for_owner_cli_publication",
+      "publication_observation": {
+        "identity": "@zack/translate-text",
+        "target_version": "0.1.5",
+        "target_unused": true,
+        "published_matches_candidate": null,
+        "published_digest": null,
+        "old_version": "0.1.4",
+        "old_digest_unchanged": true,
+        "old_artifact_digest": "sha256:bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+        "final_archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+        "final_archive_bytes": 162646,
+        "descriptor_matches_source": true
+      },
+      "skill_dependency_currently_public": null
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "kind": "skill",
+      "directory": "skill-packages/slack-status-update",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "package_id": "39803431-7deb-46d2-9dd9-abcbb30147ff",
+      "old_artifact_digest": "sha256:810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+      "target_unused": true,
+      "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-skill-ld5scvzq/.agentpm/cache/6eec07b47cb893f3f7c024023c57b0f77f9c659d4fff2f0ba4ba34e425a26cb5.tgz",
+      "historical_consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-skill-ld5scvzq",
+      "historical_frozen_lock_unchanged": true,
+      "commands": [
+        {
+          "label": "wrapper-syntax",
+          "argv": ["bash", "-n", "scripts/run.sh"],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/slack-status-update",
+          "exit_code": 0
+        },
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/slack-status-update",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/slack-status-update",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/slack-status-update/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/slack-status-update",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-slack-status-update-t340d3m8",
+          "exit_code": 0
+        }
+      ],
+      "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "archive_bytes": 3026,
+      "archive_members": [
+        "agent.json",
+        "SKILL.md",
+        "references/tool-contract.md",
+        "references/examples.md",
+        "scripts/run.sh",
+        "README.md"
+      ],
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-archive-slack-status-update-t340d3m8",
+      "all_archive_members_match_source": true,
+      "root_validation": "conformant",
+      "published": false,
+      "status": "prepared_publish_after_dependency",
+      "publication_observation": {
+        "identity": "@zack/slack-status-update",
+        "target_version": "0.1.1",
+        "target_unused": true,
+        "published_matches_candidate": null,
+        "published_digest": null,
+        "old_version": "0.1.0",
+        "old_digest_unchanged": true,
+        "old_artifact_digest": "sha256:810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+        "final_archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+        "final_archive_bytes": 3026,
+        "descriptor_matches_source": true
+      },
+      "skill_dependency_currently_public": false
+    }
+  ],
+  "unit_tests_passed": 12,
+  "node_builds_passed": 2,
+  "python_old_new_runtime_comparisons": 6,
+  "full_api_archive_and_dependency_loader_validation": "pass for four Tools and actual Slack Skill candidate",
+  "old_archive_negative_controls": 4,
+  "installed_cli_runtime_fixture": "four Tools, four preserved error/validation surfaces, frozen lock unchanged; explicit fixture-only Python selection sidecars",
+  "wrapper_modes_passed": 3,
+  "wrapper_invalid_arities_rejected": 2,
+  "builder_publications": 0,
+  "external_provider_calls": 0,
+  "live_slack_messages": 0,
+  "platform": "Apple Silicon macOS; Python3.11 and Node20",
+  "publish_order": [
+    "Four Tool releases, independently",
+    "slack-status-update0.1.1 after slack-post-message0.1.3 is public and passes the real Registry dependency checks"
+  ],
+  "remaining": [
+    "Owner publication/receipts and independent production APDS/signature/attestation/scan/README checks.",
+    "Real trusted new-version clean installs/frozen replay after publication; local unsigned fixtures are not production trust.",
+    "Ops/Research exact dependency/README pins and rebuilt complete validation remain later work.",
+    "Selected Template/consumer updates and additional MCP-bridge/Slack-workflow scope decisions remain separate."
+  ],
+  "snapshot_role": "Historical publication handoff; all five releases now verified public.",
+  "superseded_by": "postpublication-verification.json"
+}

@@ -1,0 +1,757 @@
+{
+  "source_head": "0c41db984e9abeeec7170d45db82e4d4cec5e77a",
+  "selected_package_identities": [
+    "@zack/cli-automation-worker",
+    "@zack/devwork-copilot",
+    "@zack/devwork-maintainer-guide",
+    "@zack/devwork-maintainer-state",
+    "@zack/devwork-maintainer-style",
+    "@zack/devwork-triage-loop",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
+    "@zack/issue-triage-playbook",
+    "@zack/mcp-tool-server",
+    "@zack/ops-console",
+    "@zack/research-assistant-node",
+    "@zack/research-brief-playbook",
+    "@zack/research-console",
+    "@zack/summarize-text",
+    "@zack/support-assistant-workspace",
+    "@zack/triage-worker-python"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "references": [
+        "@zack/cli-automation-worker",
+        "@zack/devwork-copilot",
+        "@zack/harness-minimal-agent",
+        "@zack/mcp-tool-server",
+        "@zack/research-assistant-node",
+        "@zack/support-assistant-workspace",
+        "@zack/triage-worker-python"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-devwork-python/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-devwork-python/agent.lock",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-devwork-python/app/sdk_smoke.py",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-devwork-python/app/tooling.py",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-devwork-python/tests/test_manifest.py",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-node/README.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-node/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-app-node/agent.lock",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-node/src/main.ts",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-ops-python/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/triage-worker-python"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-ops-python/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-app-ops-python/agent.lock",
+      "references": [
+        "@zack/issue-triage-playbook",
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-ops-python/agentpm.workspace.json",
+      "references": [
+        "@zack/ops-console"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-ops-python/app/tooling.py",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-ops-python/tests/test_scaffold.py",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-python/README.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-python/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-app-python/agent.lock",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-python/app/main.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-research-node/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/research-assistant-node",
+        "@zack/research-brief-playbook"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-research-node/agent.json",
+      "references": [
+        "@zack/research-brief-playbook"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-app-research-node/agent.lock",
+      "references": [
+        "@zack/research-brief-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-research-node/src/sdk-smoke.ts",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/support-assistant-workspace"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/agent.lock",
+      "references": [
+        "@zack/issue-triage-playbook",
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/agentpm.workspace.json",
+      "references": [
+        "@zack/ops-console"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/app/main.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-app-support-assistant-workspace/tests/test_scaffold.py",
+      "references": [
+        "@zack/ops-console"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-packages/devwork-python/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "agent-packages/devwork-python/agent.json",
+      "references": [
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-packages/ops-python/agent.json",
+      "references": [
+        "@zack/issue-triage-playbook"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "agent-packages/research-node/agent.json",
+      "references": [
+        "@zack/research-brief-playbook"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "app-cli-automation-worker/README.md",
+      "references": [
+        "@zack/cli-automation-worker",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-cli-automation-worker/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "app-cli-automation-worker/agent.lock",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "app-cli-automation-worker/scripts/run-daily-brief.sh",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-cli-automation-worker/tests/test_scaffold.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-minimal-agent/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/harness-minimal-agent",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-minimal-agent/agent.lock",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/issue-triage-playbook"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "app-harness-minimal-agent/agentpm.workspace.json",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-provider-lab/README.md",
+      "references": [
+        "@zack/devwork-maintainer-guide",
+        "@zack/harness-provider-lab"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-provider-lab/agent.json",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "app-harness-provider-lab/agent.lock",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "app-harness-provider-lab/agentpm.harness.json",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-provider-lab/runtime/model-provider.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-provider-lab/runtime/reference-knowledge-runtime.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-harness-provider-lab/scripts/configure-agent-bindings.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-mcp-tool-server/README.md",
+      "references": [
+        "@zack/mcp-tool-server",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "app-mcp-tool-server/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "app-mcp-tool-server/agent.lock",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "lock"
+    },
+    {
+      "path": "app-mcp-tool-server/tests/test_scaffold.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "knowledge-packages/agentpm-docs/knowledge/chunks.jsonl",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "knowledge-packages/agentpm-docs/knowledge/source-docs/v0.1/examples/example-project.mdx",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "knowledge-packages/devwork-maintainer-guide/knowledge/provenance/sources-manifest.json",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "publishing/README.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "skill-packages/research-brief-playbook/README.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "skill-packages/research-brief-playbook/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "skill-packages/research-brief-playbook/references/tool-selection-guide.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "skill-packages/research-brief-playbook/scripts/summarize-brief.sh",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/cli-automation-worker/README.md",
+      "references": [
+        "@zack/cli-automation-worker",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/cli-automation-worker/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/cli-automation-worker/template/README.md",
+      "references": [
+        "@zack/cli-automation-worker",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/cli-automation-worker/template/scripts/run-daily-brief.sh",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/cli-automation-worker/template/tests/test_scaffold.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-minimal-agent/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/harness-minimal-agent",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-minimal-agent/agent.json",
+      "references": [
+        "@zack/devwork-copilot"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/harness-minimal-agent/template/README.md",
+      "references": [
+        "@zack/devwork-copilot",
+        "@zack/devwork-maintainer-guide",
+        "@zack/devwork-maintainer-state",
+        "@zack/devwork-maintainer-style",
+        "@zack/devwork-triage-loop",
+        "@zack/issue-triage-playbook",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/README.md",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/agent.json",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/template/README.md",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/template/agentpm.harness.json",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/template/runtime/model-provider.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/template/runtime/reference-knowledge-runtime.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/harness-provider-lab/template/scripts/configure-agent-bindings.mjs",
+      "references": [
+        "@zack/devwork-maintainer-guide"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/mcp-tool-server/README.md",
+      "references": [
+        "@zack/mcp-tool-server",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/mcp-tool-server/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/mcp-tool-server/template/README.md",
+      "references": [
+        "@zack/mcp-tool-server",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/mcp-tool-server/template/tests/test_scaffold.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/research-assistant-node/README.md",
+      "references": [
+        "@zack/research-assistant-node",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/research-assistant-node/agent.json",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/support-assistant-workspace/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/support-assistant-workspace"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/support-assistant-workspace/agent.json",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/support-assistant-workspace/template/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/support-assistant-workspace"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/support-assistant-workspace/template/app/main.py",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/support-assistant-workspace/template/tests/test_scaffold.py",
+      "references": [
+        "@zack/ops-console"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/triage-worker-python/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/triage-worker-python"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/triage-worker-python/agent.json",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "manifest"
+    },
+    {
+      "path": "template-packages/triage-worker-python/template/README.md",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text",
+        "@zack/triage-worker-python"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/triage-worker-python/template/app/tooling.py",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "template-packages/triage-worker-python/template/tests/test_scaffold.py",
+      "references": [
+        "@zack/ops-console",
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    },
+    {
+      "path": "tools-python/summarize-text/README.md",
+      "references": [
+        "@zack/summarize-text"
+      ],
+      "role": "usage_or_documentation"
+    }
+  ]
+}

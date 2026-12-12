@@ -1,0 +1,34 @@
+[
+  {
+    "label": "resolved",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "lint",
+      "--strict",
+      "--apds",
+      "resolved",
+      "--graph",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-brief-playbook/retry-resolved-graph.json",
+      "--format",
+      "json"
+    ],
+    "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/skill-packages/research-brief-playbook",
+    "exit_code": 0
+  },
+  {
+    "label": "packaged-archive",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "lint",
+      "--strict",
+      "--apds",
+      "packaged",
+      "--package-root",
+      ".",
+      "--format",
+      "json"
+    ],
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-research-skill-retry-4ym24u7i",
+    "exit_code": 0
+  }
+]

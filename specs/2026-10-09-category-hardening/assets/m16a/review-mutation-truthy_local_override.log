@@ -1,0 +1,92 @@
+.........                                   [100%]
+=================================== FAILURES ===================================
+_ FirstRunTemplateTests.test_truthy_string_cannot_enable_local_override (config='Config') _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_truthy_string_cannot_enable_local_override>
+
+    def test_truthy_string_cannot_enable_local_override(self):
+        local = self.path.with_name("first-run-template.local.json")
+        self.select(self.ids[1], "2.0.0")
+        local.write_bytes(self.path.read_bytes())
+        self.select()
+        tracked = self.path.read_bytes()
+        for configuration in [Config, DevConfig, ProdConfig, LocalConfig]:
+            app = Flask(__name__)
+            app.config.from_object(configuration)
+            app.config["FIRST_RUN_TEMPLATE_LOCAL_OVERRIDE"] = "true"
+            with self.subTest(config=configuration.__name__), app.app_context():
+>               self.assertEqual(self.invoke()["template"]["package_id"], self.ids[0])
+E               AssertionError: '44444444-4444-4444-8444-444444444444' != '33333333-3333-4333-8333-333333333333'
+E               - 44444444-4444-4444-8444-444444444444
+E               + 33333333-3333-4333-8333-333333333333
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:330: AssertionError
+_ FirstRunTemplateTests.test_truthy_string_cannot_enable_local_override (config='DevConfig') _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_truthy_string_cannot_enable_local_override>
+
+    def test_truthy_string_cannot_enable_local_override(self):
+        local = self.path.with_name("first-run-template.local.json")
+        self.select(self.ids[1], "2.0.0")
+        local.write_bytes(self.path.read_bytes())
+        self.select()
+        tracked = self.path.read_bytes()
+        for configuration in [Config, DevConfig, ProdConfig, LocalConfig]:
+            app = Flask(__name__)
+            app.config.from_object(configuration)
+            app.config["FIRST_RUN_TEMPLATE_LOCAL_OVERRIDE"] = "true"
+            with self.subTest(config=configuration.__name__), app.app_context():
+>               self.assertEqual(self.invoke()["template"]["package_id"], self.ids[0])
+E               AssertionError: '44444444-4444-4444-8444-444444444444' != '33333333-3333-4333-8333-333333333333'
+E               - 44444444-4444-4444-8444-444444444444
+E               + 33333333-3333-4333-8333-333333333333
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:330: AssertionError
+_ FirstRunTemplateTests.test_truthy_string_cannot_enable_local_override (config='ProdConfig') _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_truthy_string_cannot_enable_local_override>
+
+    def test_truthy_string_cannot_enable_local_override(self):
+        local = self.path.with_name("first-run-template.local.json")
+        self.select(self.ids[1], "2.0.0")
+        local.write_bytes(self.path.read_bytes())
+        self.select()
+        tracked = self.path.read_bytes()
+        for configuration in [Config, DevConfig, ProdConfig, LocalConfig]:
+            app = Flask(__name__)
+            app.config.from_object(configuration)
+            app.config["FIRST_RUN_TEMPLATE_LOCAL_OVERRIDE"] = "true"
+            with self.subTest(config=configuration.__name__), app.app_context():
+>               self.assertEqual(self.invoke()["template"]["package_id"], self.ids[0])
+E               AssertionError: '44444444-4444-4444-8444-444444444444' != '33333333-3333-4333-8333-333333333333'
+E               - 44444444-4444-4444-8444-444444444444
+E               + 33333333-3333-4333-8333-333333333333
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:330: AssertionError
+_ FirstRunTemplateTests.test_truthy_string_cannot_enable_local_override (config='LocalConfig') _
+
+self = <test_first_run_template.FirstRunTemplateTests testMethod=test_truthy_string_cannot_enable_local_override>
+
+    def test_truthy_string_cannot_enable_local_override(self):
+        local = self.path.with_name("first-run-template.local.json")
+        self.select(self.ids[1], "2.0.0")
+        local.write_bytes(self.path.read_bytes())
+        self.select()
+        tracked = self.path.read_bytes()
+        for configuration in [Config, DevConfig, ProdConfig, LocalConfig]:
+            app = Flask(__name__)
+            app.config.from_object(configuration)
+            app.config["FIRST_RUN_TEMPLATE_LOCAL_OVERRIDE"] = "true"
+            with self.subTest(config=configuration.__name__), app.app_context():
+>               self.assertEqual(self.invoke()["template"]["package_id"], self.ids[0])
+E               AssertionError: '44444444-4444-4444-8444-444444444444' != '33333333-3333-4333-8333-333333333333'
+E               - 44444444-4444-4444-8444-444444444444
+E               + 33333333-3333-4333-8333-333333333333
+
+/Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py:330: AssertionError
+=========================== short test summary info ============================
+SUBFAILED(config='Config') ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_truthy_string_cannot_enable_local_override
+SUBFAILED(config='DevConfig') ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_truthy_string_cannot_enable_local_override
+SUBFAILED(config='ProdConfig') ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_truthy_string_cannot_enable_local_override
+SUBFAILED(config='LocalConfig') ../../../../../../../Users/zackhine/projects/agentpm-project/agentpm-api/tests/test_first_run_template.py::FirstRunTemplateTests::test_truthy_string_cannot_enable_local_override
+4 failed, 9 passed, 25 subtests passed in 0.21s

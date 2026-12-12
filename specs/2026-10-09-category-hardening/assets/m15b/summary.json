@@ -1,0 +1,61 @@
+{
+  "status": "milestone_complete",
+  "observed_at": "2026-12-11T15:39:19.363493+00:00",
+  "milestone": "M15B",
+  "initial_selection": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+  "version": "0.1.11",
+  "first_run_and_featured_independent": true,
+  "publications": 0,
+  "published_sources_changed": false,
+  "natural_prompt": true,
+  "forced_tool_instruction_in_default_prompt": false,
+  "optional_github_followup_documented": true,
+  "github_or_slack_requests": 0,
+  "live_natural_runs_passed": 3,
+  "separate_tool_capability_runs_passed": 2,
+  "real_installed_packages": 8,
+  "missing_key_and_frozen_checks": "pass",
+  "tui_startup_exit_without_run": "pass",
+  "native_checks": "native-checks.json",
+  "web_tests": {
+    "passed": 1135,
+    "files": 140
+  },
+  "api_tests": {
+    "passed": 1069,
+    "skipped": 218,
+    "subtests_passed": 489
+  },
+  "cli_help_authoring_tests_passed": 20,
+  "browser": {
+    "status": "pass",
+    "widths": [1440, 390, 320],
+    "source": "Isolated real production Next routes with API fixtures, not a live model run."
+  },
+  "build": "pass_isolated_production",
+  "local_override": {
+    "ignored": true,
+    "same_as_local_featured": true,
+    "live_local_database_eligibility": "pass",
+    "actual_local_website_full_test": "Not claimed: local dev process returned transient500 during an auxiliary check. Isolated production-route checks are authoritative."
+  },
+  "docs_section": "Guides",
+  "stable_docs_slug": "getting-started/try-an-agent",
+  "rollout": "API before web; existing docs ingestion and config deployment. No deployment performed.",
+  "risks": [
+    "Live provider behavior and costs vary; Windows/Linux paid-provider execution not verified.",
+    "Optional4-D Knowledge remains unavailable without a compatible backend; natural task does not request it.",
+    "Existing Harness Run report uses synthetic-agent/0.0.0 identity; command, preflight and lock prove the actual selected release."
+  ],
+  "remaining_acceptance": [],
+  "milestone_complete": true,
+  "expected_output_presentation": "Labeled illustrative handoff; report mechanics collapsed",
+  "tui_alternative": "Documented and real PTY startup verified",
+  "pre_commit": "all applicable hooks passed",
+  "local_selection_evidence": "local-selection-check.json",
+  "independent_review": "passed",
+  "owner_visual_acceptance": "passed",
+  "review_evidence": "claude-review.json",
+  "owner_acceptance_evidence": "owner-acceptance.json",
+  "hosted_ci": "passed"
+}

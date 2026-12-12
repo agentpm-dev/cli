@@ -1,0 +1,115 @@
+[
+  {
+    "label": "init",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "init",
+      "--name",
+      "repair-candidate-smoke"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "install",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "install",
+      "--machine"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "run-csv-query",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/csv-query@0.1.5",
+      "--machine",
+      "--input",
+      "{\"csv_text\": \"name,score\\nAda,5\\nBen,2\", \"filter\": [{\"column\": \"score\", \"op\": \"gt\", \"value\": \"3\"}]}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "run-json-transform",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--machine",
+      "--input",
+      "{\"input\": {\"name\": \"Ada\", \"role\": \"admin\"}, \"operations\": [{\"op\": \"pick\", \"keys\": [\"name\"]}]}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "run-slack-post-message",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/slack-post-message@0.1.3",
+      "--machine",
+      "--input",
+      "{\"action\": \"post_message\", \"channel\": \"C_FIXTURE\", \"text\": \"Local fixture only\"}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "run-translate-text",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/translate-text@0.1.5",
+      "--machine",
+      "--input",
+      "{\"text\": \"Hello world\", \"target_language\": \"Spanish\"}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "csv-domain-error",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/csv-query@0.1.5",
+      "--machine",
+      "--input",
+      "{}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "json-validation-error",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--machine",
+      "--input",
+      "{\"input\": [], \"operations\": [{\"op\": \"pick\", \"keys\": [\"name\"]}]}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "slack-domain-error",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "run",
+      "@zack/slack-post-message@0.1.3",
+      "--machine",
+      "--input",
+      "{\"action\": \"update_message\", \"channel\": \"C_FIXTURE\", \"text\": \"Local fixture only\"}"
+    ],
+    "exit_code": 0
+  },
+  {
+    "label": "frozen",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "install",
+      "--frozen",
+      "--machine"
+    ],
+    "exit_code": 0
+  }
+]

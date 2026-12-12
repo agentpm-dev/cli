@@ -1,0 +1,19 @@
+{
+  "platform": "aarch64-apple-darwin",
+  "version": "0.1.11",
+  "consumer_directory": "/private/tmp/agentpm-m15a1-summary-current-zy6xaaiy",
+  "trusted_signature_and_attestation_install_exit_code": 0,
+  "frozen_replay_exit_code": 0,
+  "portable_lock_sha256": "3e40b0b26d15e24fc6c7aaa7fbf5c2655111f69db2620068613905e4415b8270",
+  "lock_unchanged_after_frozen": true,
+  "installed_tool_mock_success": true,
+  "loopback_provider_requests": [
+    {
+      "path": "/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "input_word_budget_mentioned": true
+    }
+  ],
+  "paid_provider_calls": 0,
+  "notes": "Actual installed Tool and managed Python environment; model response is a loopback fixture, not an inference-quality claim."
+}

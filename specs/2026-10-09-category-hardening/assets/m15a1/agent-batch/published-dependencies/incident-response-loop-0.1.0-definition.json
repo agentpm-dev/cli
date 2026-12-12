@@ -1,0 +1,152 @@
+{
+  "tool_id": "7479eca7-74d5-4a15-be5d-9c5db79276db",
+  "tool_version_id": 104,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "incident-response-loop",
+  "tool_slug": "@zack/incident-response-loop",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "loop",
+    "loop": {
+      "limits": {
+        "max_steps": 12
+      },
+      "phases": [
+        {
+          "id": "assess",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "proceed",
+              "description": "The incident has enough context to move into active execution."
+            },
+            {
+              "id": "handoff",
+              "description": "The incident should be handed off immediately because ownership, authority, or context is insufficient."
+            }
+          ],
+          "objective": "Review the current incident state, identify the active owner and primary risks, and decide whether work should proceed or hand off immediately."
+        },
+        {
+          "id": "execute",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "objective": "Carry out the current operational work, update the working state, and prepare the evidence needed for the next review pass."
+        },
+        {
+          "id": "review",
+          "access": {
+            "tools": true,
+            "memory": {
+              "read": true,
+              "write": true
+            },
+            "knowledge": true
+          },
+          "outcomes": [
+            {
+              "id": "complete",
+              "description": "The incident is resolved enough to close the loop cleanly."
+            },
+            {
+              "id": "needs-more-work",
+              "description": "The current result is incomplete and another execution pass is required."
+            },
+            {
+              "id": "handoff",
+              "description": "The work should hand off because progress is blocked, ownership changed, or escalation is required."
+            }
+          ],
+          "objective": "Review the current execution result, decide whether the incident can close, whether another execution pass is needed, or whether the work should hand off."
+        }
+      ],
+      "archetype": "incident-response",
+      "entry_phase": "assess",
+      "transitions": [
+        {
+          "on": "proceed",
+          "to": "execute",
+          "from": "assess"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "assess"
+        },
+        {
+          "on": "complete",
+          "to": "review",
+          "from": "execute"
+        },
+        {
+          "on": "complete",
+          "to": "$end",
+          "from": "review"
+        },
+        {
+          "on": "needs-more-work",
+          "to": "execute",
+          "from": "review"
+        },
+        {
+          "on": "handoff",
+          "to": "$handoff",
+          "from": "review"
+        }
+      ],
+      "error_policy": {
+        "tool_failure": {
+          "action": "retry",
+          "max_retries": 2,
+          "on_exhausted": "fail_phase"
+        },
+        "phase_failure": {
+          "action": "handoff"
+        }
+      }
+    },
+    "name": "incident-response-loop",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "description": "Portable incident-response loop for assess, execute, review, and revision-driven operational follow-through."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Portable incident-response loop for assess, execute, review, and revision-driven operational follow-through.",
+  "latest_published_ts": "2026-08-16T01:32:35.605164Z",
+  "latest_version": "0.1.0",
+  "installs_last_7d": 0,
+  "installs_all_time": 6,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

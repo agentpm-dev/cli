@@ -1,0 +1,1 @@
+{"agent": "0.1.11", "tool": "@zack/summarize-text@0.1.11", "output": {"error": {"code": "INPUT_MISSING_API_KEY", "message": "OPENAI_API_KEY is not set"}, "ok": false}}

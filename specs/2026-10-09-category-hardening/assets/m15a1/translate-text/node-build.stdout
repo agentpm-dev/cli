@@ -1,0 +1,4 @@
+
+> @agentpm-examples/translate-text@0.1.5 build /Users/zackhine/projects/agentpm-project/agentpm-examples/tools-node/translate-text
+> esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js
+

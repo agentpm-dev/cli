@@ -1,0 +1,108 @@
+{
+  "identity": "@zack/devwork-maintainer-guide",
+  "kind": "knowledge",
+  "directory": "knowledge-packages/devwork-maintainer-guide",
+  "version": "0.1.1",
+  "status": "ready_for_owner_cli_publication",
+  "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+  "archive_bytes": 4203,
+  "archived_files": [
+    "agent.json",
+    "knowledge/chunks.jsonl",
+    "knowledge/sources.jsonl",
+    "knowledge/embeddings/default.f32",
+    "knowledge/indexes/default/metadata.json",
+    "knowledge/provenance/sources-manifest.json",
+    "README.md"
+  ],
+  "archived_files_match_source": true,
+  "authored_manifest_change_bounded": true,
+  "relative_readme_links_checked": [],
+  "public_examples_use_default_registry_url": true,
+  "cli_commands": [
+    {
+      "label": "standalone",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "standalone",
+        "--format",
+        "json"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+      "exit_code": 0
+    },
+    {
+      "label": "packaged-source",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "packaged",
+        "--package-root",
+        ".",
+        "--format",
+        "json"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+      "exit_code": 0
+    },
+    {
+      "label": "inspect-source",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+      "exit_code": 0
+    },
+    {
+      "label": "package",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "package",
+        "--strict",
+        "--machine",
+        "--output",
+        "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/build"
+      ],
+      "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/knowledge-packages/devwork-maintainer-guide",
+      "exit_code": 0
+    },
+    {
+      "label": "packaged-archive",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "packaged",
+        "--package-root",
+        ".",
+        "--format",
+        "json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-guide-bw397mwa",
+      "exit_code": 0
+    },
+    {
+      "label": "inspect-archive",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-final-devwork-maintainer-guide-bw397mwa",
+      "exit_code": 0
+    }
+  ],
+  "published": false
+}

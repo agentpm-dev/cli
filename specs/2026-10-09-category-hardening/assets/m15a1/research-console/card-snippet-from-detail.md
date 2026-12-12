@@ -1,0 +1,1 @@
+[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)

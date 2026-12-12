@@ -1,0 +1,5 @@
+
+> app-harness-provider-lab@0.1.0 setup:bindings /Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab
+> node scripts/configure-agent-bindings.mjs
+
+Configured provider lab Knowledge and Memory bindings for the reason phase.

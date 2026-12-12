@@ -1,0 +1,218 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/summarize-text",
+      "archive_available": true,
+      "files_compared": 4,
+      "generated_sidecars": [
+        "agentpm-python.json",
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/issue-triage-playbook",
+      "archive_available": true,
+      "files_compared": 7,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "archive_available": true,
+      "files_compared": 7,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "archive_available": false,
+      "files_compared": 0,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "archive_available": true,
+      "files_compared": 2,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "archive_available": true,
+      "files_compared": 2,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/web-page-extract",
+      "archive_available": true,
+      "files_compared": 3,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "archive_available": true,
+      "files_compared": 3,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/document-convert",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/table-extract",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/research-brief-playbook",
+      "archive_available": true,
+      "files_compared": 9,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/devwork-copilot",
+      "archive_available": true,
+      "files_compared": 2,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/csv-query",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/json-transform",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "archive_available": true,
+      "files_compared": 3,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/translate-text",
+      "archive_available": true,
+      "files_compared": 4,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "archive_available": true,
+      "files_compared": 6,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/ops-console",
+      "archive_available": true,
+      "files_compared": 2,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/research-console",
+      "archive_available": true,
+      "files_compared": 2,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/cli-automation-worker",
+      "archive_available": true,
+      "files_compared": 9,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "archive_available": true,
+      "files_compared": 10,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "archive_available": true,
+      "files_compared": 17,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "archive_available": true,
+      "files_compared": 6,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "archive_available": true,
+      "files_compared": 8,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/sentiment-analysis",
+      "archive_available": true,
+      "files_compared": 5,
+      "generated_sidecars": [
+        "agentpm-python.json",
+        "agentpm-artifact.json"
+      ],
+      "differences": []
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "archive_available": true,
+      "files_compared": 10,
+      "generated_sidecars": [],
+      "differences": []
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "archive_available": true,
+      "files_compared": 12,
+      "generated_sidecars": [],
+      "differences": []
+    }
+  ],
+  "note": "Compares source with saved published archive bytes; no archive is extracted or rewritten."
+}

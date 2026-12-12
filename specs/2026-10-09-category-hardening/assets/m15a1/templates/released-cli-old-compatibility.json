@@ -1,0 +1,86 @@
+[
+  {
+    "identity": "@zack/cli-automation-worker",
+    "version": "0.1.0",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-cli-automation-worker-rlph9zp6/old-workspace",
+    "expected_old_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/harness-minimal-agent",
+    "version": "0.1.1",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-harness-minimal-agent-tjz_7ke1/old-workspace",
+    "expected_old_digest": "sha256:59f7291ba647fe309bef060f21c5dbc0c2aa97e8d11a58a00948c92c423b2b24",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/harness-provider-lab",
+    "version": "0.1.1",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-harness-provider-lab-1r_q9i9q/old-workspace",
+    "expected_old_digest": "sha256:25135915bf454450f57723210c70d6aeb8d23c4185c9905b9ff75cef589c79f8",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/mcp-tool-server",
+    "version": "0.1.0",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-mcp-tool-server-9e7zq_hq/old-workspace",
+    "expected_old_digest": "sha256:6efc373d8eded134880105f4b664746e99c348e594d2ffcad7ddd6ba522bfac0",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/research-assistant-node",
+    "version": "0.1.1",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-research-assistant-node-az0t384x/old-workspace",
+    "expected_old_digest": "sha256:7fe52e0fbf8380d5b8e599a8262ebdbd6600cd802c8ead567e6171e747815454",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/support-assistant-workspace",
+    "version": "0.1.8",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-support-assistant-workspace-v5z7tu5y/old-workspace",
+    "expected_old_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  },
+  {
+    "identity": "@zack/triage-worker-python",
+    "version": "0.1.3",
+    "cli": "0.1.47 released Homebrew build (pre-Stage-2 CLI)",
+    "exit_code": 0,
+    "workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-old-template-triage-worker-python-m8djc02b/old-workspace",
+    "expected_old_digest": "sha256:b94c53bc2cfc4fd76a5f8f0d530c848a82637dc94a1d6b738534bdaf9bdb35ec",
+    "actual_downloaded_digest_matches_baseline": true,
+    "strict_lint_exit_code": 0,
+    "frozen_exit_code": 0,
+    "frozen_lock_byte_identical": true
+  }
+]

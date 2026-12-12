@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "requested_url": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+  "final_url": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+  "http_status": 200,
+  "exact_existing_public_identity_and_version_present": true,
+  "scope": "Anonymous smoke of an existing real published Agent detail route. The guide-built Agent is validated in disposable staging separately; no production publication."
+}

@@ -21,7 +21,7 @@ use std::sync::atomic::{AtomicU64, Ordering};
 
 #[derive(Args, Debug, Clone)]
 pub struct ExportArgs {
-    /// Generate a starter skill scaffold from the installed tool
+    /// Generate a starter Skill scaffold from an installed or published Tool
     #[arg(long, value_name = "PACKAGE_REF")]
     pub skill: String,
 

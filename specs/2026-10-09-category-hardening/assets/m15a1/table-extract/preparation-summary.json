@@ -1,0 +1,25 @@
+{
+  "identity": "@zack/table-extract",
+  "package_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+  "old_version": "0.1.0",
+  "target_version": "0.1.1",
+  "target_available": true,
+  "old_artifact_digest": "sha256:4bbe74ea78e38c7e73269e9404d5b671620d3bb63eb8ae91900a8fa9e863771a",
+  "old_signature_count": 1,
+  "old_registry_attested": true,
+  "directory": "tools-python/table-extract",
+  "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+  "archive_bytes": 3762,
+  "archive_members": [
+    "agent.json",
+    "table_extract/__main__.py",
+    "README.md",
+    "table_extract/__init__.py",
+    "table_extract/core.py",
+    "agentpm-artifact.json"
+  ],
+  "archive_matches_source": true,
+  "readme_in_archive": true,
+  "preparation_checks": "pass",
+  "published": false
+}

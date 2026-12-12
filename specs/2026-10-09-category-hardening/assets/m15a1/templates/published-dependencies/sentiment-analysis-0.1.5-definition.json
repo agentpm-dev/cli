@@ -1,0 +1,157 @@
+{
+  "tool_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+  "tool_version_id": 34,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "sentiment-analysis",
+  "tool_slug": "@zack/sentiment-analysis",
+  "version": "0.1.5",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "sentiment-analysis",
+    "files": [
+      "sentiment_analysis/"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The text to be analyzed for sentiment"
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "file": "LICENSE"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "label",
+            "scores"
+          ],
+          "properties": {
+            "ok": {
+              "const": true
+            },
+            "label": {
+              "enum": [
+                "positive",
+                "negative",
+                "neutral"
+              ],
+              "type": "string",
+              "description": "The sentiment label - positive, negative, or neutral"
+            },
+            "scores": {
+              "type": "object",
+              "required": [
+                "neg",
+                "neu",
+                "pos",
+                "compound"
+              ],
+              "properties": {
+                "neg": {
+                  "type": "number"
+                },
+                "neu": {
+                  "type": "number"
+                },
+                "pos": {
+                  "type": "number"
+                },
+                "compound": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)"
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable error message"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.5",
+    "entrypoint": {
+      "args": [
+        "-u",
+        "sentiment_analysis/__main__.py"
+      ],
+      "command": "python",
+      "timeout_ms": 120000
+    },
+    "description": "Sentiment analysis using VADER."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Sentiment analysis using VADER.",
+  "latest_published_ts": "2025-11-08T01:39:10.598392Z",
+  "latest_version": "0.1.5",
+  "installs_last_7d": 0,
+  "installs_all_time": 43,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": null,
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

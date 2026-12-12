@@ -1,0 +1,70 @@
+{
+  "tool_id": "6fc3b173-8bea-4486-b2cb-0dbddc6945c9",
+  "tool_version_id": 141,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "issue-triage-playbook",
+  "tool_slug": "@zack/issue-triage-playbook",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "skill",
+    "name": "issue-triage-playbook",
+    "skill": {
+      "scripts": [
+        "scripts/run.sh"
+      ],
+      "entrypoint": "SKILL.md",
+      "references": [
+        "references/tool-contract.md",
+        "references/triage-decision-cues.md",
+        "references/examples.md"
+      ]
+    },
+    "tools": [
+      {
+        "name": "@zack/github-issues",
+        "version": "0.1.2"
+      }
+    ],
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "description": "Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through.",
+  "latest_published_ts": "2026-11-20T04:49:32.961589Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 75,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "fd28a1ca-6bb4-4ef4-ab4d-f3678c535db5",
+      "tool_version_id": 140,
+      "tool_slug": "@zack/github-issues",
+      "version": "0.1.2"
+    }
+  ],
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

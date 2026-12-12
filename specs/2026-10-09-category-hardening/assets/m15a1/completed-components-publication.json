@@ -1,0 +1,54 @@
+{
+  "observed_at": "2026-12-10T02:10:46.924894+00:00",
+  "owner_web_acceptance": true,
+  "packages": [
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "package_id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+      "kind": "knowledge",
+      "version": "0.1.1",
+      "old_version": "0.1.0",
+      "old_digest": "sha256:47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+      "new_digest": "sha256:2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "apds": "conformant",
+      "scan_status": "complete",
+      "scan_result": "clean"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "package_id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+      "kind": "memory",
+      "version": "0.1.1",
+      "old_version": "0.1.0",
+      "old_digest": "sha256:ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+      "new_digest": "sha256:271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+      "apds": "conformant",
+      "scan_status": "complete",
+      "scan_result": "clean"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "kind": "profile",
+      "version": "0.1.1",
+      "old_version": "0.1.0",
+      "old_digest": "sha256:66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+      "new_digest": "sha256:7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "apds": "conformant",
+      "scan_status": "complete",
+      "scan_result": "clean"
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "package_id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+      "kind": "loop",
+      "version": "0.1.1",
+      "old_version": "0.1.0",
+      "old_digest": "sha256:8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+      "new_digest": "sha256:95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "apds": "conformant",
+      "scan_status": "complete",
+      "scan_result": "clean"
+    }
+  ]
+}

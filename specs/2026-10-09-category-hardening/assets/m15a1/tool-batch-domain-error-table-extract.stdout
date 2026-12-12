@@ -1,0 +1,1 @@
+{"output":{"error":{"code":"INPUT_INVALID","message":"table_index 4 is out of range for 1 tables"},"ok":false},"schema_version":1,"status":"success","tool":{"package":"@zack/table-extract","version":"0.1.1"}}

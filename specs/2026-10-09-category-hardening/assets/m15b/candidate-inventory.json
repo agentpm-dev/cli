@@ -1,0 +1,120 @@
+{
+  "scope": "Maintained source Agent Packages and their exact public Registry releases; no automatic ranking/selection.",
+  "candidates": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "version": "0.1.11",
+      "anonymous_public_read": "pass",
+      "standard_origin": "declared",
+      "loop": "@zack/devwork-triage-loop@0.1.1",
+      "component_fields": {
+        "tools": [
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.11"
+          }
+        ],
+        "skills": [
+          {
+            "name": "@zack/issue-triage-playbook",
+            "version": "0.1.1"
+          }
+        ],
+        "knowledge": [
+          {
+            "name": "@zack/devwork-maintainer-guide",
+            "version": "0.1.1"
+          }
+        ],
+        "memory": [
+          {
+            "name": "@zack/devwork-maintainer-state",
+            "version": "0.1.1"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "@zack/devwork-maintainer-style",
+            "version": "0.1.1"
+          }
+        ]
+      },
+      "decision": "Selected supplied-note task; model-only credentials, valid Loop, qualified optional Knowledge limitation."
+    },
+    {
+      "identity": "@zack/ops-console",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "version": "0.1.6",
+      "anonymous_public_read": "pass",
+      "standard_origin": "declared",
+      "loop": "@zack/incident-response-loop@0.1.0",
+      "component_fields": {
+        "tools": [
+          {
+            "name": "@zack/csv-query",
+            "version": "0.1.5"
+          },
+          {
+            "name": "@zack/json-transform",
+            "version": "0.1.2"
+          }
+        ],
+        "skills": [
+          {
+            "name": "@zack/incident-handoff-checklist",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/slack-status-update",
+            "version": "0.1.1"
+          },
+          {
+            "name": "@zack/issue-triage-playbook",
+            "version": "0.1.1"
+          }
+        ],
+        "knowledge": null,
+        "memory": [
+          {
+            "name": "@zack/conversation-continuity",
+            "version": "0.1.0"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "@zack/incident-operator-style",
+            "version": "0.1.0"
+          }
+        ]
+      },
+      "decision": "Larger operations graph with extra scopes and external-action surface; not the first-run choice."
+    },
+    {
+      "identity": "@zack/research-console",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "version": "0.1.3",
+      "anonymous_public_read": "pass",
+      "standard_origin": "declared",
+      "loop": null,
+      "component_fields": {
+        "tools": [
+          {
+            "name": "@zack/translate-text",
+            "version": "0.1.5"
+          }
+        ],
+        "skills": [
+          {
+            "name": "@zack/research-brief-playbook",
+            "version": "0.1.1"
+          }
+        ],
+        "knowledge": null,
+        "memory": null,
+        "profiles": null
+      },
+      "decision": "No Loop: valid composition but not Harness-runnable."
+    }
+  ]
+}

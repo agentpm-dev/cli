@@ -1,0 +1,252 @@
+{
+  "status": "pass",
+  "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-ops-repair-consumer-41hnadb_",
+  "packages": [
+    {
+      "identity": "@zack/csv-query",
+      "installed_cli_execution": "pass"
+    },
+    {
+      "identity": "@zack/json-transform",
+      "installed_cli_execution": "pass"
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "installed_cli_execution": "pass"
+    },
+    {
+      "identity": "@zack/translate-text",
+      "installed_cli_execution": "pass"
+    }
+  ],
+  "application_errors_checked": [
+    "CSV INPUT_INVALID / exit 0",
+    "JSON validation_errors / ok true",
+    "Slack INPUT_INVALID / exit 0",
+    "Translation UNEXPECTED / exit 1"
+  ],
+  "frozen_lock_byte_identical": true,
+  "local_registry": "http://127.0.0.1:55615",
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/resolve",
+      "body": {
+        "items": [
+          {
+            "kind": "tool",
+            "name": "@zack/csv-query",
+            "range": "0.1.5"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/json-transform",
+            "range": "0.1.2"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/slack-post-message",
+            "range": "0.1.3"
+          },
+          {
+            "kind": "tool",
+            "name": "@zack/translate-text",
+            "range": "0.1.5"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/init",
+      "body": {
+        "consumer": {
+          "target": "aarch64-apple-darwin"
+        },
+        "items": [
+          {
+            "integrity": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+            "kind": "tool",
+            "name": "@zack/csv-query",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.5"
+          },
+          {
+            "integrity": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+            "kind": "tool",
+            "name": "@zack/json-transform",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.2"
+          },
+          {
+            "integrity": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+            "kind": "tool",
+            "name": "@zack/slack-post-message",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.3"
+          },
+          {
+            "integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+            "kind": "tool",
+            "name": "@zack/translate-text",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.5"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/csv-query"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/json-transform"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/translate-text"
+    },
+    {
+      "method": "GET",
+      "path": "/artifact/slack-post-message"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/finalize",
+      "body": {
+        "session_id": "loopback-fixture-only"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/chat.postMessage",
+      "body": {
+        "channel": "C_FIXTURE",
+        "text": "Local fixture only"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "body": {
+        "model": "gpt-4o-mini",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You translate succinctly into the requested language. Keep meaning; preserve names; no explanations."
+          },
+          {
+            "role": "user",
+            "content": "Translate into Spanish:\n\nHello world"
+          }
+        ],
+        "temperature": 0.2
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "body": {
+        "model": "gpt-4o-mini",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You translate succinctly into the requested language. Keep meaning; preserve names; no explanations."
+          },
+          {
+            "role": "user",
+            "content": "Translate into Spanish:\n\nFAIL_FIXTURE"
+          }
+        ],
+        "temperature": 0.2
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/init",
+      "body": {
+        "consumer": {
+          "target": "aarch64-apple-darwin"
+        },
+        "items": [
+          {
+            "integrity": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+            "kind": "tool",
+            "name": "@zack/csv-query",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.5"
+          },
+          {
+            "integrity": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+            "kind": "tool",
+            "name": "@zack/json-transform",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.2"
+          },
+          {
+            "integrity": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+            "kind": "tool",
+            "name": "@zack/slack-post-message",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.3"
+          },
+          {
+            "integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+            "kind": "tool",
+            "name": "@zack/translate-text",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "version": "0.1.5"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tools/install/finalize",
+      "body": {
+        "session_id": "loopback-fixture-only"
+      }
+    }
+  ],
+  "production_trust_claimed": false,
+  "python_selection_sidecars": "explicit fixture-only state from candidate descriptor metadata; real cryptographic installation remains after publication",
+  "real_slack_messages": 0,
+  "external_provider_calls": 0,
+  "production_publications": 0
+}

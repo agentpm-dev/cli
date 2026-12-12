@@ -1,0 +1,235 @@
+{
+  "tool_version_id": 163,
+  "sha_256": "713c\u202620b0",
+  "author_signatures": [
+    {
+      "signer_id": "9cc324c1-ecbe-4155-85e9-f7aa464ad97d",
+      "label": "Zack M4 Pro",
+      "public_key_b64": "1osVSP3nzNJyLhy6SwxgCYEv0SjtuWL8rBWYnzUUDb8=",
+      "is_active": true,
+      "revoked_ts": null,
+      "signature_b64": "BsLEIdTHJz0iks/GpeFq7Qj28lMiOWcJtunvvbQy8vbtYuZ/IOjT1Q7cCBDObs03YnPj0yRgr1yO6Fm/BmzgAQ==",
+      "statement_json": {
+        "kind": "template",
+        "name": "cli-automation-worker",
+        "type": "agentpm.package.signature.v1",
+        "version": "0.1.1",
+        "createdAt": "2026-12-11T02:36:22.146005+00:00",
+        "artifactDigest": "sha256:713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0"
+      },
+      "key_id": "zCdRgK49FKVEATb2"
+    }
+  ],
+  "registry_attested": true,
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "standard_origin": "declared",
+  "apds_validation": {
+    "levels": {
+      "packaged": {
+        "level": "packaged",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TEMPLATE-001"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "resolved": {
+        "level": "resolved",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-002",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TEMPLATE-001",
+          "APDS-TOOL-002"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "standalone": {
+        "level": "standalone",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TEMPLATE-001"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      }
+    },
+    "status": "conformant",
+    "evaluated_at": "2026-12-11T02:36:23.791170+00:00",
+    "runner_evaluated": false,
+    "publication_policy": "explicit-standard-at-finalize-no-grace-v1"
+  },
+  "apds_evidence": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "declared",
+      "label": "APDS declaration",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared"
+      },
+      "reason": null,
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T02:44:04.387188Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "passed",
+      "label": "Recorded APDS definition validation",
+      "value": {
+        "status": "conformant",
+        "levels": {
+          "packaged": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TEMPLATE-001"
+            ],
+            "unevaluated": []
+          },
+          "resolved": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-002",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TEMPLATE-001",
+              "APDS-TOOL-002"
+            ],
+            "unevaluated": []
+          },
+          "standalone": {
+            "status": "conformant",
+            "issues": [],
+            "diagnostic_details": "withheld",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TEMPLATE-001"
+            ],
+            "unevaluated": []
+          }
+        },
+        "runner_evaluated": false
+      },
+      "reason": null,
+      "explanation": "Recorded publication checks at the named levels; no Runner execution or current dependency pinning is implied.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-11T02:44:04.387188Z",
+        "evaluated_at": "2026-12-11T02:36:23.791170Z",
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "release_format": null,
+  "release_digest": null,
+  "artifacts": [],
+  "registry_attestation": {
+    "registry_key_id": "apm-prod-1",
+    "algo": "ed25519",
+    "signature_b64": "5Wdg9CcZKldvIoGfGXRAEUswE3u8z5UBZVVG+/2KNenuY+rdFNJf1rk3uc+f05lbqNc2phY2XiYN/mKsitHlBQ==",
+    "statement_json": {
+      "kind": "template",
+      "name": "cli-automation-worker",
+      "type": "agentpm.registry.attestation.v2",
+      "version": "0.1.1",
+      "storedAt": "2026-12-11T02:36:24.071399+00:00",
+      "namespace": "zack",
+      "registryKeyId": "apm-prod-1",
+      "artifactDigest": "sha256:713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "publishedByAccountId": "user_34DFHbf8pFAKvvnCcmxPzplgEHw"
+    }
+  },
+  "scan_status": "running",
+  "scan_malware_status": "unknown",
+  "scan_notes": null,
+  "license_spdx": "MIT",
+  "license_text": null,
+  "license_sha256": null
+}

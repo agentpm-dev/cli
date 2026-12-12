@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m16a-build-smc0k36x",
+  "commands": [
+    {
+      "label": "build-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "my-note-assistant"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.027
+    },
+    {
+      "label": "build-default-lint",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.015
+    },
+    {
+      "label": "build-default-not-runnable",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "--json"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.007
+    },
+    {
+      "label": "build-composed-lint",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.02
+    },
+    {
+      "label": "build-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.844
+    },
+    {
+      "label": "build-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.437
+    },
+    {
+      "label": "build-no-key",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "--json"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.17
+    },
+    {
+      "label": "build-preflight",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "--json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.143
+    },
+    {
+      "label": "build-live",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "harness",
+        "--headless",
+        "--input-file",
+        "prompt.txt",
+        "--report",
+        "first-run.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.034
+    },
+    {
+      "label": "build-package-dry-run",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.035
+    }
+  ],
+  "terminal_status": "handed_off",
+  "usage": {
+    "accepted_semantic_actions": 1,
+    "cost": {
+      "amount": null,
+      "currency": null
+    },
+    "duration_ms": 1882,
+    "embedding_requests": 0,
+    "knowledge_requests": 0,
+    "memory_requests": 0,
+    "model_calls": 1,
+    "tokens": {
+      "input_tokens": 1224,
+      "output_tokens": 62,
+      "total_tokens": 1286
+    },
+    "tool_calls": 0,
+    "tool_retries": 0
+  },
+  "lock_sha256": "e307ce4b582623ad55d768b18d842becf7fb9427101b4811f02341958f709d23",
+  "publication": "No Registry publication; dry-run only so far."
+}

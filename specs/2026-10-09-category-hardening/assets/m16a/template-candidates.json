@@ -1,0 +1,23 @@
+[
+  {
+    "name": "cli-automation-worker",
+    "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+    "version": "0.1.1",
+    "url": "https://api.agentpackagemanager.com/tools/8b738be0-596e-404f-b053-086ff4d7cfea/0.1.1",
+    "public_read": true
+  },
+  {
+    "name": "harness-minimal-agent",
+    "package_id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+    "version": "0.1.2",
+    "url": "https://api.agentpackagemanager.com/tools/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/0.1.2",
+    "public_read": true
+  },
+  {
+    "name": "triage-worker-python",
+    "package_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "version": "0.1.4",
+    "url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.4",
+    "public_read": true
+  }
+]

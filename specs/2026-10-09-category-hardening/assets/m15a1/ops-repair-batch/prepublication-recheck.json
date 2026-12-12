@@ -1,0 +1,73 @@
+{
+  "observed_at": "2026-12-10T02:50:44.793665+00:00",
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/csv-query",
+      "target_version": "0.1.5",
+      "target_unused": false,
+      "published_matches_candidate": true,
+      "published_digest": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "old_version": "0.1.4",
+      "old_digest_unchanged": true,
+      "old_artifact_digest": "sha256:908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+      "final_archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "final_archive_bytes": 4224,
+      "descriptor_matches_source": true
+    },
+    {
+      "identity": "@zack/json-transform",
+      "target_version": "0.1.2",
+      "target_unused": true,
+      "published_matches_candidate": null,
+      "published_digest": null,
+      "old_version": "0.1.1",
+      "old_digest_unchanged": true,
+      "old_artifact_digest": "sha256:9307c32f2b7effa1109aec15c728932d835c4fdb86a98f5efbe4e325a8acf50a",
+      "final_archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "final_archive_bytes": 3521,
+      "descriptor_matches_source": true
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "target_version": "0.1.3",
+      "target_unused": true,
+      "published_matches_candidate": null,
+      "published_digest": null,
+      "old_version": "0.1.2",
+      "old_digest_unchanged": true,
+      "old_artifact_digest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf",
+      "final_archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "final_archive_bytes": 3657,
+      "descriptor_matches_source": true
+    },
+    {
+      "identity": "@zack/translate-text",
+      "target_version": "0.1.5",
+      "target_unused": true,
+      "published_matches_candidate": null,
+      "published_digest": null,
+      "old_version": "0.1.4",
+      "old_digest_unchanged": true,
+      "old_artifact_digest": "sha256:bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+      "final_archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "final_archive_bytes": 162646,
+      "descriptor_matches_source": true
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "target_version": "0.1.1",
+      "target_unused": true,
+      "published_matches_candidate": null,
+      "published_digest": null,
+      "old_version": "0.1.0",
+      "old_digest_unchanged": true,
+      "old_artifact_digest": "sha256:810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+      "final_archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "final_archive_bytes": 3026,
+      "descriptor_matches_source": true
+    }
+  ],
+  "anonymous_get_only": true,
+  "publications": 0
+}

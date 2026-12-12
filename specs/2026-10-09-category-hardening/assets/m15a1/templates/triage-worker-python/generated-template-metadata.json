@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-11T02:31:18.493606+00:00",
+  "kind": "template",
+  "name": "triage-worker-python",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-triage-worker-python-fppdooks",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "input_path": "fixtures/incidents.csv",
+    "project_name": "generated-project",
+    "team_name": "Operations",
+    "worker_label": "Local Triage Worker"
+  },
+  "version": "0.1.4"
+}

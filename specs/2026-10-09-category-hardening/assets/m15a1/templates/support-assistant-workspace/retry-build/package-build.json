@@ -1,0 +1,127 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "support-assistant-workspace-0.1.9.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": null,
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+  "artifact_size": 5748,
+  "manifest_digest": "sha256:1686b732c276b5650b5c2f1bb782d3fb6a5c3df5a06e83e1a64295a2d21aa39a",
+  "python_resolution_digest": null,
+  "diagnostics": [],
+  "metadata": {
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Multi-agent workspace starter that combines one published agent root, a support loop, support knowledge, support memory, one published support instruction profile, and local generated agent manifests.",
+      "kind": "template",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "support-assistant-workspace",
+      "readme": "README.md",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "template": {
+        "dependencies": {
+          "agents": [
+            {
+              "name": "@zack/ops-console",
+              "version": "0.1.6"
+            }
+          ],
+          "knowledge": [
+            {
+              "name": "@zack/support-response-handbook",
+              "version": "0.1.0"
+            }
+          ],
+          "loop": "@zack/support-escalation-loop@0.1.0",
+          "memory": [
+            {
+              "name": "@zack/support-customer-state",
+              "version": "0.1.0"
+            }
+          ],
+          "profiles": [
+            {
+              "name": "@zack/support-response-style",
+              "version": "0.1.0"
+            }
+          ],
+          "tools": [
+            {
+              "name": "@zack/summarize-text",
+              "version": "0.1.11"
+            }
+          ]
+        },
+        "display_name": "Support Assistant Workspace",
+        "entrypoints": [
+          {
+            "command": "cp .env.example .env.local",
+            "label": "Create local env file"
+          },
+          {
+            "command": "uv sync",
+            "label": "Install Python app dependencies"
+          },
+          {
+            "command": "uv run python app/main.py",
+            "label": "Run the workspace example"
+          },
+          {
+            "command": "cat agentpm.workspace.json",
+            "label": "Review workspace topology"
+          }
+        ],
+        "execution_surfaces": [
+          "python-sdk"
+        ],
+        "files_root": "template",
+        "stack": [
+          "python"
+        ],
+        "use_case": "internal-support",
+        "variables": [
+          {
+            "default": "support-assistant-workspace",
+            "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+            "name": "project_name",
+            "required": true
+          },
+          {
+            "description": "Human-readable label used in the generated README and code comments.",
+            "name": "workspace_label",
+            "required": true
+          },
+          {
+            "default": "sample-inputs/support-thread.md",
+            "description": "Default local support thread used in the generated workspace example.",
+            "name": "sample_thread_path",
+            "required": true
+          }
+        ]
+      },
+      "version": "0.1.9"
+    },
+    "readme": {
+      "content": "# support-assistant-workspace\n\n`support-assistant-workspace` is a published AgentPM workflow template for bootstrapping a multi-manifest support workspace.\n\nIt generates a local project that:\n\n- synthesizes the root `agent.json` as a normal single-agent manifest\n- synthesizes the root `agent.json` with a published support Loop dependency\n- installs a published context-mode Knowledge package for support-response guidance\n- installs a published Memory Blueprint for durable support-state structure\n- installs a published Instruction Profile for durable support-response behavior\n- adds extra local agent manifests under `agents/`\n- records a published agent root in `agentpm.workspace.json`\n- writes a workspace-level `agent.lock`\n- includes a small Python entrypoint plus `pyproject.toml` for the workspace example\n- gives users a structured starting point for future app-level orchestration without pretending AgentPM already has recursive agent orchestration semantics\n\n## SDK compatibility update\n\nVersion **0.1.9** generates apps with SDK **0.1.17+** and requires AgentPM CLI\n**0.1.43+** on PATH (or configured through `AGENTPM`). This release preserves the SDK interfaces and updates the declared package dependencies.\n\n## Workspace shape\n\nThe generated project includes:\n\n- root `agent.json`\n- `agentpm.workspace.json`\n- `agent.lock`\n- `agents/answer-drafter.agent.json`\n- `agents/escalation-reviewer.agent.json`\n- `app/main.py`\n- `sample-inputs/support-thread.md`\n\n## Published and local roles\n\nThis template intentionally combines:\n\n- a published Loop package:\n  - `@zack/support-escalation-loop@0.1.0`\n- a published Knowledge package:\n  - `@zack/support-response-handbook@0.1.0`\n- a published Memory Blueprint package:\n  - `@zack/support-customer-state@0.1.0`\n- a published Instruction Profile package:\n  - `@zack/support-response-style@0.1.0`\n- a published agent root:\n  - `@zack/ops-console@0.1.6`\n- local generated agents:\n  - `answer-drafter`\n  - `escalation-reviewer`\n\nThat demonstrates the real AgentPM workspace model:\n\n- template-declared Loop, Knowledge, Memory, and Profile dependencies are installed and synthesized into the generated root `agent.json`\n- published agent roots live in `agentpm.workspace.json`\n- local agents live under `agents/`\n- normal `kind: \"agent\"` manifests do not gain recursive `agents[]`\n\n## Variables\n\nThis template currently uses:\n\n- `project_name`\n- `workspace_label`\n- `sample_thread_path`\n\n## Local development\n\nFrom this template package directory:\n\n```bash\nagentpm lint\n```\n\nTo verify the scaffold locally before publish:\n\n```bash\nagentpm new . ../support-assistant-workspace-test --var workspace_label=\"Support Workspace\"\n```\n\nAfter publish, generate a test project with:\n\n```bash\nagentpm new @zack/support-assistant-workspace@0.1.9 my-support-workspace --var workspace_label=\"Support Workspace\"\n```\n\n## Release dependency pins\n\n- `@zack/summarize-text@0.1.11`\n- `@zack/support-response-handbook@0.1.0`\n- `@zack/support-customer-state@0.1.0`\n- `@zack/support-escalation-loop@0.1.0`\n- `@zack/support-response-style@0.1.0`\n- `@zack/ops-console@0.1.6`\n\nThe packaged local Agent definitions also select:\n\n- `answer-drafter`: `@zack/translate-text@0.1.5`\n- `escalation-reviewer`: `@zack/sentiment-analysis@0.1.6`\n\nThe local role definitions retain their own `0.1.0` versions. Workspace\ninstallation resolves these Tools alongside the root and published Agent graph;\nincluding local roles does not execute or recursively orchestrate them.\n\nThese are the exact published package versions requested by this Template.\n`agentpm new` installs dependencies and records the resolved workspace; it does\nnot execute the suggested commands or configure provider credentials.\n\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\nAgent definitions retain their own identities; scaffolding does not make them\nRunner-ready. Existing generated projects are updated separately.\n",
+      "path": "README.md",
+      "sha256": "ebb05c1cd8167c2bb27c4aca3ba53cde7042d88dcbcdc3402cd3f575ef8907c0"
+    },
+    "sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+    "size": 5748,
+    "skill_manual": null
+  }
+}

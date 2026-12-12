@@ -1,0 +1,76 @@
+{
+  "observed_at": "2026-12-11T02:26:52.353556+00:00",
+  "packages": [
+    {
+      "identity": "@zack/cli-automation-worker",
+      "directory": "template-packages/cli-automation-worker",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "old_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+      "tracked_files": 9,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "directory": "template-packages/harness-minimal-agent",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+      "old_digest": "sha256:59f7291ba647fe309bef060f21c5dbc0c2aa97e8d11a58a00948c92c423b2b24",
+      "tracked_files": 10,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "directory": "template-packages/harness-provider-lab",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+      "old_digest": "sha256:25135915bf454450f57723210c70d6aeb8d23c4185c9905b9ff75cef589c79f8",
+      "tracked_files": 17,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "directory": "template-packages/mcp-tool-server",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+      "old_digest": "sha256:6efc373d8eded134880105f4b664746e99c348e594d2ffcad7ddd6ba522bfac0",
+      "tracked_files": 6,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "directory": "template-packages/research-assistant-node",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+      "old_digest": "sha256:7fe52e0fbf8380d5b8e599a8262ebdbd6600cd802c8ead567e6171e747815454",
+      "tracked_files": 8,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "directory": "template-packages/support-assistant-workspace",
+      "old_version": "0.1.8",
+      "target_version": "0.1.9",
+      "id": "5973a426-7300-481c-8f00-349587e410e1",
+      "old_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+      "tracked_files": 10,
+      "target_unused": true
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "directory": "template-packages/triage-worker-python",
+      "old_version": "0.1.3",
+      "target_version": "0.1.4",
+      "id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+      "old_digest": "sha256:b94c53bc2cfc4fd76a5f8f0d530c848a82637dc94a1d6b738534bdaf9bdb35ec",
+      "tracked_files": 12,
+      "target_unused": true
+    }
+  ],
+  "publications": 0
+}

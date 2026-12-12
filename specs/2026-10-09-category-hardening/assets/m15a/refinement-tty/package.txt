@@ -1,0 +1,31 @@
+Build an archive and package-build.json descriptor for an Agent Package, Component or Template without authenticating or publishing. Keep the archive and descriptor together for later publication with agentpm publish --build.
+
+Python dependencies require a prepared agent.lock. Unlike package, agentpm publish --dry-run can prepare missing or stale Python dependency resolution while validating and preparing a local artifact.
+
+Usage: agentpm package [OPTIONS]
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL)
+          
+          [env: AGENTPM_BASE_URL=https://registry.example.invalid]
+          [default: http://api.agentpackagemanager.local]
+
+      --manifest <MANIFEST>
+          Manifest to package; Python dependencies require a prepared agent.lock
+          
+          [default: agent.json]
+
+      --strict
+          Treat manifest-lint warnings as errors
+
+      --output <OUTPUT>
+          Bundle directory containing package-build.json and its archive
+          
+          [default: target/agentpm/build]
+
+      --machine
+          Emit one JSON result on stdout; progress and warnings stay on stderr
+
+  -h, --help
+          Print help (see a summary with '-h')

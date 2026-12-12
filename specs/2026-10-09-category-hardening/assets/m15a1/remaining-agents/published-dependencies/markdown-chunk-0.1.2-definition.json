@@ -1,0 +1,219 @@
+{
+  "tool_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+  "tool_version_id": 153,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "markdown-chunk",
+  "tool_slug": "@zack/markdown-chunk",
+  "version": "0.1.2",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "markdown-chunk",
+    "files": [
+      "markdown_chunk/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Markdown or plain text to chunk."
+        },
+        "overlap": {
+          "type": "integer",
+          "default": 150,
+          "maximum": 5000,
+          "minimum": 0,
+          "description": "Number of trailing characters to carry into the next chunk for continuity."
+        },
+        "strategy": {
+          "enum": [
+            "heading",
+            "paragraph",
+            "hybrid"
+          ],
+          "type": "string",
+          "default": "hybrid",
+          "description": "Chunking strategy: heading preserves section boundaries when possible, paragraph prefers paragraph breaks, hybrid mixes both before falling back further."
+        },
+        "max_chars": {
+          "type": "integer",
+          "default": 1200,
+          "maximum": 50000,
+          "minimum": 100,
+          "description": "Target maximum number of characters per chunk. Oversized sections fall back through paragraph, sentence, and window splitting."
+        },
+        "source_id": {
+          "type": "string",
+          "description": "Optional stable identifier for the source document; copied into each chunk."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "chunks",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when chunk generation succeeded."
+            },
+            "chunks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "text",
+                  "heading_path",
+                  "start_offset",
+                  "end_offset",
+                  "char_count"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Deterministic chunk identifier derived from offsets and content."
+                  },
+                  "text": {
+                    "type": "string",
+                    "description": "Chunk text content."
+                  },
+                  "source_id": {
+                    "type": "string",
+                    "description": "Optional source identifier copied from the input."
+                  },
+                  "char_count": {
+                    "type": "integer",
+                    "description": "Character count of the chunk text."
+                  },
+                  "end_offset": {
+                    "type": "integer",
+                    "description": "Character offset in the source text where this chunk ends."
+                  },
+                  "heading_path": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "description": "One heading segment in the heading path."
+                    },
+                    "description": "Heading ancestry active at the point this chunk was generated."
+                  },
+                  "start_offset": {
+                    "type": "integer",
+                    "description": "Character offset in the source text where this chunk begins."
+                  }
+                },
+                "additionalProperties": false
+              },
+              "description": "Ordered list of generated chunks."
+            },
+            "metadata": {
+              "type": "object",
+              "description": "Summary metadata about the chunking run, including fallback behavior used to respect max_chars.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when input validation or chunk generation failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context about the failure.",
+                  "additionalProperties": true
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.2",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "-u",
+        "-m",
+        "markdown_chunk"
+      ],
+      "command": "python",
+      "timeout_ms": 30000
+    },
+    "description": "Split markdown or text into deterministic chunks with heading context, overlap, and fallback subdivision for oversized content."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Split markdown or text into deterministic chunks with heading context, overlap, and fallback subdivision for oversized content.",
+  "latest_published_ts": "2026-12-10T01:54:01.097610Z",
+  "latest_version": "0.1.2",
+  "installs_last_7d": 0,
+  "installs_all_time": 22,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

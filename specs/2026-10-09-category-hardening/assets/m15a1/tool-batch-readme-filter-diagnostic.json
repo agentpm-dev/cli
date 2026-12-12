@@ -1,0 +1,51 @@
+{
+  "observed_at": "2026-12-10T01:47:04.649311+00:00",
+  "endpoint": "https://api.agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/0.1.11/health",
+  "safety": "POST to GET-only Health route; no credentials; no publication endpoint, mutation handler or package content write",
+  "results": [
+    {
+      "case": "baseline",
+      "status": 405,
+      "content_type": "text/html; charset=utf-8",
+      "server": "cloudflare",
+      "ray_id": "a6789456ca13db4b-DEN",
+      "title": [
+        "405 Method Not Allowed"
+      ],
+      "body_prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n"
+    },
+    {
+      "case": "document-convert",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "cloudflare",
+      "ray_id": "a6789457cdef7c25-DEN",
+      "title": [
+        "Blocked"
+      ],
+      "body_prefix": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url(\"data:font/woff2;base64,d09GMk9UVE8AAKewAAwAAAABa6QAAKdfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYKmehqCHhuC4UocpRQGYACLBgE2AiQDkygEBgWFRwcgW8pqkQKZcr0u0nk2H+"
+    },
+    {
+      "case": "table-extract",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "cloudflare",
+      "ray_id": "a6789458cef21f24-DEN",
+      "title": [
+        "Blocked"
+      ],
+      "body_prefix": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url(\"data:font/woff2;base64,d09GMk9UVE8AAKewAAwAAAABa6QAAKdfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYKmehqCHhuC4UocpRQGYACLBgE2AiQDkygEBgWFRwcgW8pqkQKZcr0u0nk2H+"
+    },
+    {
+      "case": "markdown-chunk",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "cloudflare",
+      "ray_id": "a6789459ce827c1f-DEN",
+      "title": [
+        "Blocked"
+      ],
+      "body_prefix": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url(\"data:font/woff2;base64,d09GMk9UVE8AAKewAAwAAAABa6QAAKdfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYKmehqCHhuC4UocpRQGYACLBgE2AiQDkygEBgWFRwcgW8pqkQKZcr0u0nk2H+"
+    }
+  ]
+}

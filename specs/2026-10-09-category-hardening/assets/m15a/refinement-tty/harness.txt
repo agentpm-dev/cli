@@ -1,0 +1,49 @@
+Preflight and run an installed Agent Package with AgentPM Harness, the built-in reference Runner. Requires a compatible Loop and configured provider/model; an APDS-valid definition alone is not sufficient.
+
+The default surface is an interactive terminal UI. Use --headless with --input or --input-file for a one-shot Run, or --machine for the SDK protocol. --json emits the preflight report without starting a Run.
+
+Usage: agentpm harness [OPTIONS] [AGENT]
+
+Arguments:
+  [AGENT]
+          Agent package identity to run, for example @owner/name or @owner/name@version
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL)
+          
+          [env: AGENTPM_BASE_URL=https://registry.example.invalid]
+          [default: http://api.agentpackagemanager.local]
+
+      --config <FILE>
+          Path to agentpm.harness.json
+
+      --state-dir <DIR>
+          Override runtime.state_dir for this Harness session
+
+      --scope <KEY=VALUE>
+          Resolve a runtime scope value, for example --scope user=user_123
+
+      --machine
+          Use the machine-readable protocol for SDK and host integrations
+
+      --headless
+          Execute one Run without the interactive terminal UI
+
+      --json
+          Emit the preflight report as JSON
+
+      --verbose
+          Include detailed human-readable preflight sections
+
+      --input <TEXT>
+          Run input text for one-shot --headless execution
+
+      --input-file <FILE>
+          File containing Run input for one-shot --headless execution
+
+      --report <FILE>
+          Override the generated run report path for one-shot --headless execution
+
+  -h, --help
+          Print help (see a summary with '-h')

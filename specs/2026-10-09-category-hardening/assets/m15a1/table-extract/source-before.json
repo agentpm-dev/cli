@@ -1,0 +1,9 @@
+{
+  "tools-python/table-extract/README.md": "58618c256c9344052e0fab057ef543876d501df50453f784bfe846d00dfbe422",
+  "tools-python/table-extract/agent.json": "b88eb07a81ed66b74d6533ef1caa7cd51cb7196532549004c13d021c29d6ed51",
+  "tools-python/table-extract/pyproject.toml": "b55df29fe9ea4292beccd3993283f2354e6a00081b9cf3886fde53f96ef25c44",
+  "tools-python/table-extract/table_extract/__init__.py": "489d0347807938a7ef7794f35d02e0786def5207a495ee72d0d32563ccdf7637",
+  "tools-python/table-extract/table_extract/__main__.py": "009dca946b6743570e83546228e00790831b609dc0afb9c1ffe530b8b5c7b1e8",
+  "tools-python/table-extract/table_extract/core.py": "3dd55dfb605b3fbce5149c3611751374578147ce6507c14fbdac9cf73b44be71",
+  "tools-python/table-extract/tests/test_table_extract.py": "66c56701891736a3d04e63d80397837fba6b3e603678794d15a2f699837f1d06"
+}

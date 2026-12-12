@@ -1,0 +1,475 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "label": "prettier",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm-web/node_modules/.bin/prettier",
+        "--write",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/package.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/src/main.ts",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/src/sdk-smoke.ts",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/answer-drafter.agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/escalation-reviewer.agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/runtime/reference-knowledge-runtime.mjs",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/agent.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "black",
+      "argv": [
+        "uv",
+        "tool",
+        "run",
+        "black",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/app/sdk_smoke.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/app/tooling.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/tests/test_manifest.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/app/main.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/app/tooling.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/tests/test_scaffold.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/app/main.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "black-check",
+      "argv": [
+        "uv",
+        "tool",
+        "run",
+        "black",
+        "--check",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/app/sdk_smoke.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/app/tooling.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/tests/test_manifest.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/app/main.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/app/tooling.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/tests/test_scaffold.py",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/app/main.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "prettier-check",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm-web/node_modules/.bin/prettier",
+        "--check",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-devwork-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/package.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/src/main.ts",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/src/sdk-smoke.ts",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/answer-drafter.agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/escalation-reviewer.agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agentpm.workspace.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/agent.json",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/runtime/reference-knowledge-runtime.mjs",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/README.md",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/agent.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "legacy-node-build",
+      "argv": ["pnpm", "build"],
+      "exit_code": 0
+    },
+    {
+      "label": "legacy-node-typecheck",
+      "argv": ["pnpm", "exec", "tsc", "--noEmit"],
+      "exit_code": 0
+    },
+    {
+      "label": "legacy-node-sdk",
+      "argv": ["pnpm", "exec", "tsx", "/private/tmp/m15a1-legacy-node-sdk.mts"],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-devwork-python-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-node-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-node/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-node-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-python-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-python/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-python-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-ops-python-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-ops-python/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-ops-python-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-research-node-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-research-node-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-support-assistant-workspace-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-support-assistant-workspace-lint-answer-drafter.agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/answer-drafter.agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-support-assistant-workspace-lint-escalation-reviewer.agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/agents/escalation-reviewer.agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "agent-app-support-assistant-workspace-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-cli-automation-worker-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-cli-automation-worker/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-cli-automation-worker-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-harness-minimal-agent-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-minimal-agent/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-harness-minimal-agent-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-harness-provider-lab-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-harness-provider-lab/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-harness-provider-lab-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-mcp-tool-server-lint-agent",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "lint",
+        "/Users/zackhine/projects/agentpm-project/agentpm-examples/app-mcp-tool-server/agent.json",
+        "--strict",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "app-mcp-tool-server-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "support-current-sdk-no-key",
+      "exit_code": 0,
+      "workspace": "agent-app-support-assistant-workspace",
+      "live_provider_calls": 0
+    }
+  ],
+  "workspaces": [
+    {
+      "workspace": "agent-app-devwork-python",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "df3b8f005e36269df1a1dfb7bdaf1e60a1d50d25287a5f54e18ff4b65179afae",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-node",
+      "status": "pass",
+      "package_count": 5,
+      "lock_sha256": "2c192fe508a70202ccc35b7740a99ee6e6b9078cf2e0e4a1b84ec441509bb3f0",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-python",
+      "status": "pass",
+      "package_count": 5,
+      "lock_sha256": "5a239390051c4550ca3af50976c5cef194f2cb561e53d839cf97f2901409d0f7",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-ops-python",
+      "status": "pass",
+      "package_count": 12,
+      "lock_sha256": "f3ffcbcfaffc6ff09272913f79807ad178b7def5d45e213e22dcdff13175259e",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-research-node",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "355441c4696b026bd5192977e4a68fe72c4d9b3d123bc2d769eb46609744be52",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "agent-app-support-assistant-workspace",
+      "status": "pass",
+      "package_count": 18,
+      "lock_sha256": "957481f7a2d9ba44071da52fed409bf5f1d7cb1bc200c5fc852cba55414adf6b",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "status": "pass",
+      "package_count": 2,
+      "lock_sha256": "06b24342eb71b9e24700ac860d673ef8c920b77f6fedb95a4f8b78ce4358b7f3",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-harness-minimal-agent",
+      "status": "pass",
+      "package_count": 8,
+      "lock_sha256": "77fe35c52df1312477fe2171ce784fd7ee48612956bddf83481485dd8ff13238",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-harness-provider-lab",
+      "status": "pass",
+      "package_count": 4,
+      "lock_sha256": "bb74089513d983f36805596372a413d668fee23ca397e2b1aa2fb1ed8cb2091f",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    },
+    {
+      "workspace": "app-mcp-tool-server",
+      "status": "pass",
+      "package_count": 3,
+      "lock_sha256": "c552d1d0cfc14881b79ed43acd5f350d35535722294032825f433d74dd18aa2e",
+      "frozen_lock_byte_identical": true,
+      "local_identity_and_version_preserved": true
+    }
+  ],
+  "observed_at": "2026-12-11T03:46:38.019236+00:00",
+  "published_package_manifest_versions_and_readme_hashes_preserved": 28,
+  "app_publications": 0,
+  "live_provider_calls": 0,
+  "locks_edited_manually": false
+}

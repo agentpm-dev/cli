@@ -1,5 +1,7 @@
 # Review Checklist
 
+**M16A builder handoff:** Review [verification](m16a-verification.md) and the [exact UI/journey map](m16a-journey-map.md). Challenge independent owner-controlled Template selection/local isolation, exact release/recipe binding, zero/multiple environment variables, actual authored run and output steps, long-name mobile wrapping, aligned desktop cards and unchanged search recovery/permissions. Distinguish real CLI/model/staged Registry evidence from browser API fixtures and unperformed native/production checks. Follow all three journeys for the small technical comprehension check; the owner confirms Claude review passed with no more findings. Visual acceptance also passed. The owner will schedule the separate walkthrough as a nonblocking follow-up; no unfamiliar-user session is claimed.
+
 **M12B builder handoff (2026-11-29):** Review [verification](m12b-verification.md) and `assets/m12b/after/report.json`. The approved homepage hierarchy/ranking/compact Components link remain. Challenge contrast on the shared Card caption and starter labels, inset search/link indicators, full-label keyboard scrolling at 320px, complete native Tab coverage and sticky-header clearance. Keep the actual anonymous browser, static SSR fixtures (explicitly scrolled for style inspection), simulated server sessions and owner-confirmed real signed-in check distinct. Inspect screenshot geometry/background sampling limitations. Card renderer v2 must replace old ETags while retaining anonymous eligibility before conditional handling. M13A owns populated group journeys. All local native checks pass. Zack confirmed independent M12B Claude review passed with no findings and all hosted CI passed on 2026-11-29. M12B is complete.
 
 **M12A builder handoff (2026-11-29):** Review [D08](m12a-d08-homepage-decision.md), [verification](m12a-verification.md), the approved landing HTML/comments/handoff and actual before/after captures. Challenge one exact curated release across hero/thesis/preflight; full shared Card, absent-feature fallback, bounded authored families, finite/reduced-motion/no-script rendering, and unchanged global shell. The new anonymous homepage feed must rank globally without kind quotas, use genuine global recency below its documented floor, and exclude live private/unpublished/yanked data. Numeric `trending_score` is install-only and is not described as composite. Check independent score/star/total/UUID ordering guards, real serialized fixture parity, API-before-web rollout, and user-directed JSON/alignment refinements. Zack confirmed homepage visual acceptance on 2026-11-29. M12B remains open; its checklist credits completed M12A work and names partial checks. Independent M12A Claude review passed with no findings (user-confirmed 2026-11-29); all hosted CI passed (user-confirmed 2026-11-29). M12A is complete. M12B’s subsequent accessibility/account-state evidence is recorded separately above.
@@ -59,6 +61,13 @@ The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**,
 | **4** | M11A featured data; M11B Card/embed investigation; M12A/B homepage; M13A/B Explore/namespace; M14A/B category/pricing/SEO | Does existing brand survive? Is Featured data-driven/private-safe? Are Stage 1 ranking, pins, search URLs and pricing intact? |
 | **5** | M15A category CLI help; M15A.1 example/Template republication; M15B starter Agent; M16A journeys; M16B comprehension/Developer handoff | Can a new developer really run a low-cost package? Are all three journeys complete? Is future Developer work documented but not incorrectly shipped? |
 | **6** | M17A docs gate; M17B rewrite; M17C final verification | Was Stage 1 entirely finished before docs? Do working examples and all contracts agree across repos? |
+
+**Release Band 5 candidate:** [Readiness and rollout](release-band5-verification.md)
+records the CLI 0.1.48/status update and current regression/source evidence. Keep
+the earlier accepted milestone work separate from fresh hosted CI on this
+metadata change and from still-open deployed first-use/selection/history checks.
+The actual newcomer walkthrough remains owner-scheduled/nonblocking; Developer
+implementation and M17 docs work are outside this release audit.
 
 ## Contract surfaces
 
@@ -201,6 +210,18 @@ M7A review entrypoint: [source inventory](m7a-health-evidence-inventory.md) and 
 - [ ] Category explainer supports AgentPM, APDS versioned technical route distinct; H1/SEO/canonical/OG/robots/sitemap driven by Stage 1 infrastructure. Pricing messaging accurate without billing changes.
 
 ### 10. CLI and developer adoption (M15A–M16B)
+
+**M16B builder handoff:** Read the [standalone Developer brief](agentpm-developer-handoff.md)
+as if this chat/spec were unavailable, then check [verification](m16b-verification.md),
+the [walkthrough](m16b-comprehension-walkthrough.md) and [observations](m16b-observations.md).
+Challenge current command/guide/Card contracts, useful completion, accessibility,
+optional publication and public-only sharing. Harness/TUI is the owner's intended
+first surface; potentially substantial cross-Run continuity work is a separately
+scoped future prerequisite, not an implemented capability or implied refactor.
+Explore no-result/after-results entry ideas remain future placement decisions.
+Zero participant sessions means comprehension is unverified; the owner explicitly
+makes scheduling nonblocking for milestone/release. Do not convert technical or
+owner acceptance into invented participant findings. The owner confirms M16B independent Claude review and all CI passed. M16B is complete; the newcomer walkthrough remains an unverified, nonblocking owner follow-up.
 
 - [ ] CLI top-level help explicitly identifies AgentPM as **Agent Package Manager**, names **Agent Package Management** and shows working first-use commands.
 - [ ] `agentpm init` default Agent Package and explicit Tool/other kinds; `agentpm new` Template scaffolding; `agentpm run` Tool; `agentpm harness` built-in Agent Package Runner; `install`, `lint`, `publish` aligned without renaming public flags or destabilizing script consumers.

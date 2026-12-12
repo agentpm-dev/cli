@@ -1,0 +1,236 @@
+{
+  "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+  "tool_version_id": 106,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "ops-console",
+  "tool_slug": "@zack/ops-console",
+  "version": "0.1.5",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "agent",
+    "loop": "@zack/incident-response-loop@0.1.0",
+    "name": "ops-console",
+    "tools": [
+      {
+        "name": "@zack/csv-query",
+        "version": "0.1.4"
+      },
+      {
+        "name": "@zack/json-transform",
+        "version": "0.1.0"
+      }
+    ],
+    "memory": [
+      {
+        "name": "@zack/conversation-continuity",
+        "version": "0.1.0"
+      }
+    ],
+    "readme": "README.md",
+    "skills": [
+      {
+        "name": "@zack/incident-handoff-checklist",
+        "version": "0.1.0"
+      },
+      {
+        "name": "@zack/slack-status-update",
+        "version": "0.1.0"
+      },
+      {
+        "name": "@zack/issue-triage-playbook",
+        "version": "0.1.0"
+      }
+    ],
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.5",
+    "bindings": {
+      "mcp": [
+        {
+          "id": "incident-data",
+          "tools": [
+            "@zack/csv-query"
+          ]
+        },
+        {
+          "id": "incident-updates",
+          "tools": [
+            "@zack/json-transform"
+          ]
+        }
+      ],
+      "global": {
+        "memory": [
+          {
+            "package": "@zack/conversation-continuity",
+            "operations": [
+              "delete_conversation_continuity",
+              "consolidate_recent_interactions",
+              "refresh_saved_note"
+            ]
+          }
+        ],
+        "profiles": [
+          "@zack/incident-operator-style"
+        ]
+      },
+      "phases": {
+        "assess": {
+          "tools": [
+            "@zack/csv-query"
+          ],
+          "memory": [
+            {
+              "spaces": [
+                "conversation_state"
+              ],
+              "package": "@zack/conversation-continuity"
+            }
+          ],
+          "skills": [
+            "@zack/issue-triage-playbook"
+          ]
+        },
+        "review": {
+          "memory": [
+            {
+              "spaces": [
+                "conversation_state",
+                "saved_notes"
+              ],
+              "package": "@zack/conversation-continuity"
+            }
+          ],
+          "skills": [
+            "@zack/incident-handoff-checklist"
+          ]
+        },
+        "execute": {
+          "tools": [
+            "@zack/csv-query",
+            "@zack/json-transform"
+          ],
+          "memory": [
+            {
+              "spaces": [
+                "recent_interactions",
+                "saved_notes"
+              ],
+              "package": "@zack/conversation-continuity"
+            }
+          ],
+          "skills": [
+            "@zack/slack-status-update"
+          ]
+        }
+      },
+      "consumer_context": {
+        "file": "ops-context.md"
+      }
+    },
+    "examples": [
+      {
+        "title": "Prepare an ops update",
+        "prompt": "Query recent operational data, transform it into a clean summary, and draft a Slack update for the team."
+      },
+      {
+        "title": "Review incident follow-up",
+        "prompt": "Inspect recent issues, combine them with structured data, and produce a short operational briefing with next steps."
+      },
+      {
+        "title": "Assess the next incident step",
+        "prompt": "Review the current incident state, identify the active owner and open risks, and decide whether the next step is active execution or handoff."
+      },
+      {
+        "title": "Prepare the next handoff",
+        "prompt": "Review the current incident thread and summarize what the next operator should know, including the current status, open risks, recent decisions, and anything that should carry forward."
+      },
+      {
+        "title": "Review whether work should continue",
+        "prompt": "Review the current execution result and decide whether the incident can close, needs another execution pass, or should hand off."
+      }
+    ],
+    "profiles": [
+      {
+        "name": "@zack/incident-operator-style",
+        "version": "0.1.0"
+      }
+    ],
+    "description": "Operations assistant for incident assessment, execution, and review workflows, with packaged continuity memory, incident-response orchestration, and durable incident-operator communication style."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Operations assistant for incident assessment, execution, and review workflows, with packaged continuity memory, incident-response orchestration, and durable incident-operator communication style.",
+  "latest_published_ts": "2026-08-16T02:55:54.992342Z",
+  "latest_version": "0.1.5",
+  "installs_last_7d": 0,
+  "installs_all_time": 22,
+  "star_count": 1,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+      "tool_version_id": 55,
+      "tool_slug": "@zack/csv-query",
+      "version": "0.1.4"
+    },
+    {
+      "tool_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+      "tool_version_id": 57,
+      "tool_slug": "@zack/json-transform",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": [
+    {
+      "tool_id": "045c4e70-8773-403f-8b7c-d741a8f6fa5f",
+      "tool_version_id": 73,
+      "tool_slug": "@zack/incident-handoff-checklist",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "39803431-7deb-46d2-9dd9-abcbb30147ff",
+      "tool_version_id": 74,
+      "tool_slug": "@zack/slack-status-update",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "6fc3b173-8bea-4486-b2cb-0dbddc6945c9",
+      "tool_version_id": 75,
+      "tool_slug": "@zack/issue-triage-playbook",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [
+    {
+      "tool_id": "31c63d45-866d-4e33-94ba-fff309fef7d3",
+      "tool_version_id": 91,
+      "tool_slug": "@zack/conversation-continuity",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_profile_dependencies": [
+    {
+      "tool_id": "94c8089b-0824-4fa5-83ae-f0829d27c21e",
+      "tool_version_id": 97,
+      "tool_slug": "@zack/incident-operator-style",
+      "version": "0.1.0"
+    }
+  ],
+  "resolved_loop_dependency": {
+    "tool_id": "7479eca7-74d5-4a15-be5d-9c5db79276db",
+    "tool_version_id": 104,
+    "tool_slug": "@zack/incident-response-loop",
+    "version": "0.1.0"
+  },
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

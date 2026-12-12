@@ -1,0 +1,118 @@
+{
+  "status": "pass",
+  "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-installed-fixture-lvkv1xmc",
+  "commands": [
+    {
+      "label": "init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "sentiment-candidate-consumer"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--machine"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "run-positive",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"This is wonderful and I love it!\"}"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "run-negative",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"This is terrible and I hate it!\"}"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "run-neutral",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/sentiment-analysis@0.1.6",
+        "--machine",
+        "--input",
+        "{\"text\": \"The box is on the table.\"}"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--machine"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "results": [
+    {
+      "label": "positive",
+      "ok": true,
+      "scores": {
+        "compound": 0.8478,
+        "neg": 0.0,
+        "neu": 0.379,
+        "pos": 0.621
+      }
+    },
+    {
+      "label": "negative",
+      "ok": true,
+      "scores": {
+        "compound": -0.7959,
+        "neg": 0.587,
+        "neu": 0.413,
+        "pos": 0.0
+      }
+    },
+    {
+      "label": "neutral",
+      "ok": true,
+      "scores": {
+        "compound": 0.0,
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0
+      }
+    }
+  ],
+  "requests": [
+    "/v1/tools/install/resolve",
+    "/v1/tools/install/init",
+    "/v1/tools/install/finalize",
+    "/v1/tools/install/init",
+    "/v1/tools/install/finalize"
+  ],
+  "frozen_lock_byte_identical": true,
+  "python_runtime_resolution": "4225a250d8a7718959876cede02ae310b7171c3d3efd2560d1fda03fb74ef4b7",
+  "python_distributions": 6,
+  "python_interpreter": "/Users/zackhine/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11",
+  "production_trust_claimed": false,
+  "selection_sidecar": "explicit loopback-only state for the candidate; genuine signed/attested release installation remains post-publication",
+  "live_provider_calls": 0,
+  "publications": 0
+}

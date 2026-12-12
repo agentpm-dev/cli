@@ -1,0 +1,5 @@
+Info: table_extract/__pycache__: skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.
+To include intentionally, list this exact file or directory in manifest.files.
+✓ Tool payload: any (format: tar.gz)
+✓ README: "README.md" (sha256 a87983f168eb5c28c961ef91078d3c0648974d89d2859c6940beb8da9b6d14d2)
+✓ License: MIT

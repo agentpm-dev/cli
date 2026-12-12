@@ -1,0 +1,125 @@
+[
+  {
+    "template": "research-assistant-node",
+    "label": "pnpm-install",
+    "argv": [
+      "pnpm",
+      "install"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project"
+  },
+  {
+    "template": "research-assistant-node",
+    "label": "pnpm-build",
+    "argv": [
+      "pnpm",
+      "build"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project"
+  },
+  {
+    "template": "research-assistant-node",
+    "label": "typescript",
+    "argv": [
+      "pnpm",
+      "exec",
+      "tsc",
+      "--noEmit"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project"
+  },
+  {
+    "template": "research-assistant-node",
+    "label": "pnpm-test",
+    "argv": [
+      "pnpm",
+      "test"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project"
+  },
+  {
+    "template": "support-assistant-workspace",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-support-assistant-workspace-ke5rstio/generated-project"
+  },
+  {
+    "template": "support-assistant-workspace",
+    "label": "uv-tests",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-support-assistant-workspace-ke5rstio/generated-project"
+  },
+  {
+    "template": "support-assistant-workspace",
+    "label": "sdk-no-key-smoke",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "app/main.py"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-support-assistant-workspace-ke5rstio/generated-project"
+  },
+  {
+    "template": "triage-worker-python",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project"
+  },
+  {
+    "template": "triage-worker-python",
+    "label": "uv-tests",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0,
+    "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project"
+  }
+]

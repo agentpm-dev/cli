@@ -1,0 +1,140 @@
+{
+  "tool_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+  "tool_version_id": 32,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "translate-text",
+  "tool_slug": "@zack/translate-text",
+  "version": "0.1.4",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "translate-text",
+    "files": [
+      "dist/"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "text",
+        "target_language"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The text to be translated"
+        },
+        "target_language": {
+          "type": "string",
+          "description": "The language to translate the text into"
+        }
+      },
+      "additionalProperties": false
+    },
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "file": "LICENSE",
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "translated"
+          ],
+          "properties": {
+            "ok": {
+              "const": true
+            },
+            "translated": {
+              "type": "string",
+              "description": "The translated text"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)"
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable error message"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "node",
+      "version": "20"
+    },
+    "version": "0.1.4",
+    "entrypoint": {
+      "args": [
+        "dist/index.js"
+      ],
+      "command": "node",
+      "timeout_ms": 120000
+    },
+    "description": "Translate text into a target language using LLM.",
+    "environment": {
+      "vars": {
+        "OPENAI_API_KEY": {
+          "required": true,
+          "description": "API key for OpenAI"
+        }
+      }
+    }
+  },
+  "runtime": {
+    "type": "node",
+    "version": "20"
+  },
+  "python_resolution": null,
+  "description": "Translate text into a target language using LLM.",
+  "latest_published_ts": "2025-11-08T01:22:13.900487Z",
+  "latest_version": "0.1.4",
+  "installs_last_7d": 0,
+  "installs_all_time": 53,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

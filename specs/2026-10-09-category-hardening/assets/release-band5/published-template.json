@@ -1,0 +1,21 @@
+{
+  "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "package_version_id": 163,
+  "kind": "template",
+  "name": "cli-automation-worker",
+  "package_slug": "@zack/cli-automation-worker",
+  "version": "0.1.1",
+  "description": "Shell-first automation starter that chains AgentPM tools with agentpm run --input-file.",
+  "published_ts": "2026-12-11T02:36:22.820209Z",
+  "manifest": {
+    "kind": "template",
+    "name": "cli-automation-worker",
+    "version": "0.1.1",
+    "standard": { "id": "agentpm", "version": "1.0.0" }
+  },
+  "signed": true,
+  "installs_all_time": 6,
+  "star_count": 0,
+  "visibility": "public"
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "file": "agent.json",
+    "ok": false,
+    "issues": [
+      {
+        "file": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-console/resolved-manifests/translate-text-0.1.4.json",
+        "level": "error",
+        "message": "Required field `standard` is missing.",
+        "instance_path": "/standard",
+        "schema_path": "",
+        "rule_id": "APDS-ID-001"
+      }
+    ],
+    "apds": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "nonconformant",
+      "evaluated_rules": [
+        "APDS-BIND-001",
+        "APDS-BIND-002",
+        "APDS-BIND-005",
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-TOOL-002"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "notes": []
+    }
+  }
+]

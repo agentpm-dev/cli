@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+    "memory",
+    "inspect",
+    ".",
+    "--json"
+  ],
+  "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+  "environment": {
+    "AGENTPM_TELEMETRY": "0",
+    "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+  },
+  "started_at": "2026-12-09T23:47:34.084683+00:00",
+  "finished_at": "2026-12-09T23:47:34.122840+00:00",
+  "exit_code": 0
+}

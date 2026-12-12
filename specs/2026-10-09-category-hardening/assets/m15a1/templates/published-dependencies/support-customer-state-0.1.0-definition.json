@@ -1,0 +1,144 @@
+{
+  "tool_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+  "tool_version_id": 89,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "support-customer-state",
+  "tool_slug": "@zack/support-customer-state",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "memory",
+    "name": "support-customer-state",
+    "memory": {
+      "scopes": {
+        "user": {
+          "description": "The customer whose support state is being retained."
+        }
+      },
+      "spaces": {
+        "customer_state": {
+          "model": "document",
+          "scope": [
+            "user"
+          ],
+          "retention": {
+            "ttl": "P365D",
+            "on_expire": "delete"
+          },
+          "retrieval": {
+            "modes": [
+              "key"
+            ]
+          },
+          "description": "The current durable support state for one customer.",
+          "record_types": [
+            "customer_state"
+          ]
+        }
+      },
+      "operations": {
+        "delete_customer_state": {
+          "type": "delete",
+          "targets": [
+            {
+              "space": "customer_state"
+            }
+          ],
+          "trigger": {
+            "type": "external"
+          },
+          "description": "Delete the durable customer state when an external workflow requests removal.",
+          "cascade_derived_records": false
+        },
+        "refresh_customer_state": {
+          "type": "transform",
+          "inputs": [
+            {
+              "space": "customer_state",
+              "record_type": "customer_state"
+            }
+          ],
+          "output": {
+            "space": "customer_state",
+            "record_type": "customer_state"
+          },
+          "trigger": {
+            "type": "interval",
+            "every": "P30D"
+          },
+          "description": "Refresh the durable customer state from the current structured record.",
+          "source_handling": "retain",
+          "preserve_provenance": true
+        }
+      },
+      "record_types": {
+        "customer_state": {
+          "schema": "schemas/customer-state.schema.json",
+          "version": "1.0.0",
+          "description": "Durable structured support context for one customer."
+        }
+      }
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.0",
+    "description": "Simple support-facing Memory Blueprint for one durable customer state document with light lifecycle policy."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Simple support-facing Memory Blueprint for one durable customer state document with light lifecycle policy.",
+  "latest_published_ts": "2026-07-27T17:13:46.163314Z",
+  "latest_version": "0.1.0",
+  "installs_last_7d": 0,
+  "installs_all_time": 23,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": {
+    "type": "agentpm-memory-contracts",
+    "built_at": "2026-07-27T17:11:37Z",
+    "manifest_path": "agent.json",
+    "contract_count": 1,
+    "contracts_hash": "sha256:78f6e783fdf877e1332e5874a33766108cd58430c729f69faf2a17996802e4be",
+    "format_version": 1,
+    "source_schemas": [
+      {
+        "path": "schemas/customer-state.schema.json",
+        "sha256": "sha256:11460c8c5385fa2ad6a85566ceb64ef7f6bffdfe52916c4d8809c8d1aa024c05"
+      }
+    ],
+    "agentpm_version": "0.1.20",
+    "source_schemas_hash": "sha256:9ad1dd0eba48f55af3e090f8c52f6522f8b3b6960a520553ab5eefb2fa53d595",
+    "contracts_index_hash": "sha256:7abb08d8a609b2ca115b740c43b02c4f8d812ed0072fc4aa9e0f7527e626ce20",
+    "source_manifest_hash": "sha256:bdd8d38400233731f74f93a8cd9b4ab099fd110ee3e7637da74e3b0429d95660",
+    "source_contract_inputs_hash": "sha256:47d1e671b2122eb6e11a66a3fc37b477b16fe8b897aa29a0c09fc64797ba7253"
+  },
+  "memory_contract_index": {
+    "type": "agentpm-memory-contract-index",
+    "contracts": [
+      {
+        "path": "memory/contracts/customer_state.customer_state.schema.json",
+        "model": "document",
+        "space": "customer_state",
+        "sha256": "sha256:ab8eb7e071121d8907246f5cd11f3b446cee3a3fd3481ac6af1847ed783fc7ed",
+        "record_type": "customer_state",
+        "source_schema": "schemas/customer-state.schema.json",
+        "schema_version": "1.0.0"
+      }
+    ],
+    "format_version": 1
+  }
+}

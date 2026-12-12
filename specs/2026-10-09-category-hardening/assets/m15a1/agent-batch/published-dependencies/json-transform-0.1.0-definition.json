@@ -1,0 +1,153 @@
+{
+  "tool_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+  "tool_version_id": 57,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "json-transform",
+  "tool_slug": "@zack/json-transform",
+  "version": "0.1.0",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "json-transform",
+    "files": [
+      "json_transform/"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "input",
+        "operations"
+      ],
+      "properties": {
+        "input": {
+          "description": "Input JSON value to transform. Can be an object, array, or primitive."
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "An operation object such as pick, rename, set, delete, flatten, pluck, or filter_array."
+          },
+          "description": "Ordered list of transformation operations to apply to the input value."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "result",
+            "applied_operations",
+            "validation_errors"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when all requested transformations were processed."
+            },
+            "result": {
+              "description": "Final transformed JSON value."
+            },
+            "validation_errors": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "One validation or processing error message."
+              },
+              "description": "Validation or application errors collected while processing operations."
+            },
+            "applied_operations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "Name of an applied operation."
+              },
+              "description": "Names of transformation operations that were applied successfully."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when the tool could not process the transformation request."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "version": "0.1.0",
+    "entrypoint": {
+      "args": [
+        "-u",
+        "json_transform/__main__.py"
+      ],
+      "command": "python",
+      "timeout_ms": 30000
+    },
+    "description": "Apply deterministic transformation operations to JSON objects and arrays."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11"
+  },
+  "python_resolution": null,
+  "description": "Apply deterministic transformation operations to JSON objects and arrays.",
+  "latest_published_ts": "2026-04-25T16:44:34.363984Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 32,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

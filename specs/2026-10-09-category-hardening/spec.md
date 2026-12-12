@@ -2316,14 +2316,20 @@ alternatives while focusing on AgentPM as the product.
   that can be installed and run through Harness with clearly documented provider/model configuration. Not
   the future flagship AgentPM Developer Agent; realistic examples and expected results, minimize API calls.
   If all candidate examples require credentials/network, explain requirements honestly.
+- **Owner clarification (2026-12-08):** the first-run Agent is an owner-controlled exact-version
+  configuration choice, following the featured-Agent pattern while remaining independent of the
+  homepage selection. M15B must support replacing that choice without hardcoding its identity in UI/CLI
+  logic; requirements, private/missing/withdrawn states and historical tutorial pins remain explicit.
 - For onboarding, an APDS-valid but nonrunnable blank Agent from `init` needs accurate next steps to add a
   Loop and execution setup rather than falsely promising immediate Harness compatibility.
 
 ### 15.1 Example and Template corpus republication
 
-**REQUIRED:** `agentpm-examples` holds roughly 150 published manifests across all eight kinds (59 tool, 23
-agent, 16 loop, 13 skill, 11 template, 10 memory, 10 knowledge, 7 profile), none of which declare
-`standard`. Templates are the blocking case: a Template ships scaffolded manifests **inside** its
+**Inventory refresh (2026-12-08):** `agentpm-examples` has 74 tracked manifest files, 52 package roots
+across all eight kinds, and four existing `standard` declarations. This supersedes the original
+~150/none-declared estimate. The owner-approved [M15A.1 plan](m15a1-package-inventory.md) includes
+28 package work items (26 identities selected for new releases and two verified existing releases; 28 new versions in total including two owner-approved Node follow-up patches) plus ten checked-in consumer workspaces after tracing affected downstream consumers. This includes five owner-approved Tool packaging repairs added after the research Skill publication exposed missing declared README files in its historical dependencies; those first repairs and the research Skill are now published and verified. Three-Agent preparation additionally exposed four selected Tool archive defects; the owner requested their repair tasks after Devwork, with the required Slack Skill pin step also tracked. All twenty non-Template package entries are now published/verified or deliberately reused, including the three Agents. Their actual new/old trusted installs, exact archived content and owner web/local Markdown acceptance are recorded. The owner subsequently verified all three Cards on GitHub, completing the shared post-push rendered-README visual acceptance before Templates. Seven Template candidates now have updated sources, strict archive/generated-project checks and old-client compatibility evidence: six are now published and verified on both CLI builds, including the support retry after its verified sentiment-analysis0.1.6 repair. The owner subsequently authorized sentiment-analysis0.1.6 as the 28th package work item, immediately before support, to repair its nested dependency; that Tool and the support Template are now published/verified. All 28 package work items are closed. The ten selected consumer workspaces are also updated and verified through real trusted CLI installs/frozen replay, native checks and bounded local runtime checks; six scoped docs and the extra-example exclusion decision are complete, and the owner confirms the featured config and broader Card checks. The owner confirms independent review and all hosted CI passed; M15A.1 is complete. Production config rechecks stay in Release Band5. See [Shared closeout](m15a1-shared-closeout.md). See [App verification](m15a1-app-verification.md). See the [package-phase closeout](m15a1-package-closeout.md). See the [Template handoff](m15a1-template-verification.md). See the [package close-out](m15a1-agent-closeout.md). See [Agent batch evidence](m15a1-agent-batch-verification.md).
+Templates are the blocking case: a Template ships scaffolded manifests **inside** its
 `files_root`, and `agentpm new` validates generated manifests through a blocking check
 (`commands/new.rs::validate_generated_manifests_blocking`). So once strict lint lands, `agentpm new
 <template>` **fails during scaffolding itself** — not at a later `agentpm lint` — and Journey C breaks end to
@@ -2336,7 +2342,8 @@ Scope the republication deliberately rather than sweeping the corpus:
 |---|---|---|
 | Templates whose `files_root` ships manifests | **Required** new version with `standard` in scaffolded files | `agentpm new` → `lint` must pass; otherwise Journey C and S2-AC-19 fail |
 | The M15B starter Agent Package | **Required** new version | The Try journey should show a declared, verified standard, not legacy inference |
-| One package per kind | **Recommended** new version | Health/standard/detail surfaces need non-legacy states to render, or all eight kinds display "inferred" |
+| One package per kind | **Recommended** declared published example; reuse an unchanged already-conformant release, otherwise publish a new version | Health/standard/detail surfaces need non-legacy states to render, or all eight kinds display "inferred" |
+| Affected downstream consumers (owner request, 2026-12-08) | New versions for consuming packages/Templates; refresh checked-in app/code/lock references to the selected releases | Avoid publishing new versions while active examples continue consuming superseded versions; preserve unrelated pins and historical fixtures |
 | Everything else | **Leave published as-is** | Still installable; the most realistic corpus for legacy-inference fixtures and the M1A inventory |
 
 Prior published versions MUST remain byte-identical and installable, and republication MUST NOT mark legacy
@@ -2346,6 +2353,11 @@ generated workspace must resolve and install. An older CLI must still be able to
 version; see §4's old-client compatibility requirement.
 
 ### 16. AgentPM Developer future-stage handoff
+
+M16B's standalone deliverable is [AgentPM Developer: future implementation handoff](agentpm-developer-handoff.md).
+It preserves the owner's Explore entry proposals and Harness/TUI-first direction,
+including assessment of cross-Run continuity as a potentially substantial,
+separately scoped Harness prerequisite. No assistant or Runner change is implemented here.
 
 - Stage 2 **prepares** copyable prompts/CTAs only where valid and an actual AgentPM Developer feature is
   available; authoring manually or from Template must remain fully supported.
@@ -2490,6 +2502,15 @@ Guardrails:
 supply/cold start), inputs the future Agent will need (standard, lint, Registry, templates,
 discoverability, card), potential acceptance criteria and deferred open questions. This should be portable
 to a separate planning chat without this conversation.
+
+The [M16B brief](agentpm-developer-handoff.md) records existing Cards as delivered
+infrastructure and future Developer sharing as orchestration of that behavior.
+The owner prefers Harness, primarily the TUI, as the first surface. Assess what
+existing Runs, workspace state and Memory support before designing iterative
+authoring; native conversation/resume support may require a substantial, separately
+approved Harness prerequisite. Explore may eventually offer creation after an
+unsuccessful search or quietly after results; no placement or new CTA is shipped
+by this documentation milestone.
 
 #### Positioning validation without requiring market proof to ship
 
@@ -2707,6 +2728,9 @@ IDs are stable requirement references for `tasks.md`, `test-plan.md`, and review
 - **S2-AC-21** — Comprehension and first-run acceptance checks demonstrate that an unfamiliar technically
   sophisticated developer can follow the category model and complete a simple flow; record usability issues
   and fixes, not ungrounded proof of market validation.
+  Current M16B disposition: [script and recording are ready](m16b-observations.md),
+  but zero participant sessions means empirical comprehension is unverified.
+  Actual sessions are owner-scheduled and nonblocking for milestone/release by explicit direction.
 - **S2-AC-22** — **Final** Stage 2 milestone (and no earlier broad docs rewrite) comprehensively aligns
   public docs and AgentPM-owned READMEs with implemented Stage 2 contracts, only after all Stage 1
   milestones are complete.
@@ -2780,9 +2804,9 @@ altering an AGREED requirement. The complete list is retained so none are silent
 | **D11** | Explore no-query state | Approved populated cross-kind Trending rows with honest low-activity fallback and clear Component/Template paths; retain query relevance. | [M13A builder decision and evidence](m13a-verification.md): live shared rows, scoped automatic Newest fallback, explicit Trending retained, unchanged text-query ranking/cursors. No featured gallery or Agent boost; independent Claude review, including Stage 1 parity, passed with no findings (user-confirmed). Final owner visual acceptance is approved (user-confirmed). All hosted CI passed after the Registry driver fix (user-confirmed); M13A is complete. Release Band 4 deployment/native-device checks remain open. [M13B namespace builder adoption](m13b-verification.md) reuses the same catalog controls/rows with the final namespace mock and existing scoped sort/auth/pin contracts. Independent Claude review passed with no findings and owner visual inspection is approved (user-confirmed 2026-12-01); Zack also confirmed the signed-in pinning/moving/removing flow (2026-12-01). All hosted CI passed after the cross-spawn fix (user-confirmed 2026-12-01); M13B is complete. Release Band 4 checks remain open. |
 | **D12** | Package Health representation | Universal evidence record + kind-specific extensions; concise release summary and deeper detail, reuse Security. | Data type, API envelope, tab/section placement; demonstrate support and correct statuses for all eight kinds. |
 | **D13** | CLI description prompt context | Small reproducible A/B, keep only if meaningful outcomes improve and avoid duplication. | Experimental prompts/metrics/sample selection; report evidence even if decision is no change. |
-| **D14** | First-run Agent Package | Simple useful example with low credentials/cost and reliable Harness loop; not AgentPM Developer. | Existing package vs create new example, exact use case and publishing time; deliver at least one working route. |
-| **D15** | Contextual onboarding vs Get Started page | Contextual entry points + perhaps concise Get Started hub; no wizard. | Choose navigation/IA based on proven first-run flow; record how all three paths stay discoverable. |
-| **D16** | README-embeddable Agent Package Card | Implement dynamic v1 under the explicit M11B owner additions: one shared face and public PNG, latest stable by default, optional exact pin, anonymous eligibility before cache, fixed dimensions and bounded work. | [Builder decision/prototype](m11b-d16-card-decision.md), [verification](m11b-verification.md). No prior dynamic image service existed; Next ImageResponse is reused. All eight kinds receive selected-release OG previews. GitHub/Camo is eventually current. Independent Claude review passed with no new findings and all hosted CI passed (user-confirmed 2026-11-29); the Release Band 4 live external check remains pending. |
+| **D14** | First-run Agent Package | Owner-controlled exact starter, independent of featured selection. Initial Devwork0.1.11 supplied-note handoff uses a natural prompt and model-only credentials. | [Decision and limits](m15b-d14-starter-decision.md); [builder verification](m15b-verification.md). Live headless completion and TUI startup verified; independent review/newcomer walkthrough and owner visual acceptance passed. All hosted CI passed (owner-reported). M15B is complete. |
+| **D15** | Contextual onboarding vs Get Started page | Use existing homepage Try/Build/Template entries and the Guides sidebar; no separate hub or wizard. | Owner-directed M16A decision and exact locations: [journey map](m16a-journey-map.md); [verification/open acceptance](m16a-verification.md). [M16B handoff](agentpm-developer-handoff.md) preserves Explore no-result/after-results entry proposals for the future Harness/TUI-first Developer stage; no current CTA added. |
+| **D16** | README-embeddable Agent Package Card | Implement dynamic v1 under the explicit M11B owner additions: one shared face and public PNG, latest stable by default, optional exact pin, anonymous eligibility before cache, fixed dimensions and bounded work. | [Builder decision/prototype](m11b-d16-card-decision.md), [verification](m11b-verification.md). No prior dynamic image service existed; Next ImageResponse is reused. All eight kinds receive selected-release OG previews. Independent Claude review and hosted CI passed (user-confirmed 2026-11-29). [M16B reconciliation](m16b-verification.md#d16-reconciliation-and-follow-on-location) carries forward M14B image refinements and M15A.1 owner-confirmed GitHub appearance; external-cache freshness/capacity remain separate operational limits. Future Developer sharing reuses delivered Cards. |
 | **D17** | Component/Template Health UX | Consistent shared evidence semantics with kind-specific content, preserve specialized detail views. | Shared API/component extension model vs per-kind adapters; no uniform meaningless checklist. |
 | **D18** | Category explainer and SEO copy | Product-centered homepage + deeper `/agent-package-management` page; no inflated category claims. | M14A rationale and terminology/claims audit recorded in [verification](m14a-verification.md), using the `06` HTML and handoff. Claude review passed with no findings and owner visual inspection passed (user-confirmed 2026-12-01). Reader comprehension/copy completion and all hosted CI passes are user-confirmed on 2026-12-01; M14A is complete. M14B pricing/SEO implementation and release follow-ups are recorded in [verification](m14b-verification.md). Claude review passed with no findings, owner visual inspection is approved and all hosted CI passed (user-confirmed 2026-12-07); M14B is complete. The deployed auth-form smoke remains in Release Band 4 by owner direction. |
 | **D19** | APDS declaration/status schema in Registry/lock/UI | Distinct `declared` vs `legacy_inferred`, conformance level/status, source evidence; avoid conflation. | [Registry selection 2026-11-17](m4a-verification.md#d19-declaration-provenance-and-scoped-evidence): nullable version identity/origin observed even with enforcement off, plus separate scoped validation JSON; historical rows remain null and inferred dependencies are not certified. Resolve/lock/Harness/Health/UI integration remains with its owning milestones. [M4B history policy](m4b-verification.md#d19-observed-declarations-versus-inferred-historical-compatibility): explicit verified-archive observation and atomic missing-metadata backfill; absent declarations are inferred without certification, actual declarations retained, immutable references unchanged. Production history inspection/backfill and unchanged-reference verification were operator-confirmed on 2026-11-19 for 138 inferred versions; capacity and enforcement activation remain pending. User confirmed full Claude review passed with no remaining findings on 2026-11-17 and real-local manual tests passed on 2026-11-18, completing M4A. |

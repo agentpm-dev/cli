@@ -1,0 +1,757 @@
+{
+  "status": "devwork_ready_ops_and_research_blocked_dependency_content",
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "directory": "agent-packages/devwork-python",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "old_version": "0.1.10",
+      "target_version": "0.1.11",
+      "old_archive_sha256": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "target_unused": true,
+      "card_snippet": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)",
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/devwork-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/devwork-python",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-copilot/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/devwork-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-archive-devwork-copilot-wyk9a217",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu",
+          "exit_code": 0
+        },
+        {
+          "label": "resolved",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "resolved",
+            "--graph",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-copilot/resolved-graph.json",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/devwork-python",
+          "exit_code": 0
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "knowledge",
+          "identity": "@zack/devwork-maintainer-guide",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/51adc81512d50f774e52623f9130d68b4bbb5c9fab14a6dc3cd073eb5ec0a380.tgz",
+          "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "lock_integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/issue-triage-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+          "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/devwork-maintainer-state",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/7d6ef8272ef35d6b4d890c188364a09373ecb7d50512592306e212010ec75726.tgz",
+          "archive_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+          "lock_integrity": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/devwork-triage-loop",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/da0439dd826133342685ee107555a23dca06c3a87cd035dc266c24f901406f8a.tgz",
+          "archive_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+          "lock_integrity": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/github-issues",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+          "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/devwork-maintainer-style",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu/.agentpm/cache/ad5142068e0273ac3aebf39816f5feeba4b6c87a3513b5850f3ad69b2fd65495.tgz",
+          "archive_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+          "lock_integrity": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "archive_bytes": 3505,
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-devwork-copilot-uywiaqbu",
+      "frozen_lock_byte_identical": true,
+      "resolved_exit_code": 0,
+      "root_packaged": "conformant",
+      "ready_for_owner_publication": true,
+      "publication_blockers": []
+    },
+    {
+      "identity": "@zack/ops-console",
+      "directory": "agent-packages/ops-python",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "old_version": "0.1.5",
+      "target_version": "0.1.6",
+      "old_archive_sha256": "sha256:91a22b565757c3084e27120cfcb6ea8e7ec9dfbda6cea39cb9c0fb85d49154d4",
+      "target_unused": true,
+      "card_snippet": "[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)",
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/ops-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/ops-python",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/ops-console/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/ops-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-archive-ops-console-4zknivu1",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7",
+          "exit_code": 0
+        },
+        {
+          "label": "resolved",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "resolved",
+            "--graph",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/ops-console/resolved-graph.json",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/ops-python",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "skill",
+          "identity": "@zack/issue-triage-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+          "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/conversation-continuity",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/4751f288f0d4216eb74e24b39f7e36a08cb3e1a53bf565c2484852a2e436ee0e.tgz",
+          "archive_sha256": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "lock_integrity": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/incident-response-loop",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/5647f002d6ba5a92386b243c59ad17c44758d727e1445d0f07153456abb08bc4.tgz",
+          "archive_sha256": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "lock_integrity": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/slack-post-message",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/a9327a81154e6986797d1a5d1822fd557b6b3e644b5166de89c701d381defb72.tgz",
+          "archive_sha256": "b72d2c239da44b1e1dfd40b8a6a0a53f958d29ba26f55d9625e85e1652426991",
+          "lock_integrity": "b72d2c239da44b1e1dfd40b8a6a0a53f958d29ba26f55d9625e85e1652426991",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/json-transform",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/b407c03f9741a895b82e5d26a47e78cad7a48ea10b8cbab3850ce7a89b35018f.tgz",
+          "archive_sha256": "d217cd3555aeea0f1b5baad3674b03a90d562f3bb2ce6ad0d57e08ea6265a76f",
+          "lock_integrity": "d217cd3555aeea0f1b5baad3674b03a90d562f3bb2ce6ad0d57e08ea6265a76f",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/incident-operator-style",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/119e641a19df389c81b17005beb3d75892321ebb1a2c3acb0927f874f955ac11.tgz",
+          "archive_sha256": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "lock_integrity": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/github-issues",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+          "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/slack-status-update",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/6eec07b47cb893f3f7c024023c57b0f77f9c659d4fff2f0ba4ba34e425a26cb5.tgz",
+          "archive_sha256": "810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+          "lock_integrity": "810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/csv-query",
+          "version": "0.1.4",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/03add1cd8e50bff4b89d6d7de8b5a0f098850a35f53d43a5f3d8145addef0ead.tgz",
+          "archive_sha256": "908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+          "lock_integrity": "908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/incident-handoff-checklist",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7/.agentpm/cache/6c988b7378a548f5c1444e4fda13cd30ef4c5922feb3b4ba7ed863c6a45fed07.tgz",
+          "archive_sha256": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "lock_integrity": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "standard_origin": "legacy_inferred"
+        }
+      ],
+      "archive_sha256": "ab7031d339a977107c1aae5b8a8cb895dce27f9e99a6b87173ecbee9b627130e",
+      "archive_bytes": 2633,
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-ops-console-toe0llc7",
+      "frozen_lock_byte_identical": true,
+      "resolved_exit_code": 1,
+      "root_packaged": "conformant",
+      "ready_for_owner_publication": false,
+      "publication_blockers": [
+        {
+          "identity": "@zack/slack-post-message",
+          "version": "0.1.1",
+          "code": "apds_nonconformant",
+          "message": "APDS packaged validation is nonconformant; inspect the rule and source paths.",
+          "details": {
+            "apds": {
+              "standard": null,
+              "level": "packaged",
+              "status": "nonconformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-ID-004",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": ["APDS-ID-001"],
+              "supported_standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "runner_evaluated": false,
+              "issues": [
+                {
+                  "file": "selected dependency/agent.json",
+                  "instance_path": "/readme",
+                  "rule_id": "APDS-ID-004",
+                  "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+                  "schema_path": "",
+                  "level": "error"
+                }
+              ],
+              "notes": [
+                "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+              ]
+            }
+          }
+        },
+        {
+          "identity": "@zack/json-transform",
+          "version": "0.1.0",
+          "code": "apds_nonconformant",
+          "message": "APDS packaged validation is nonconformant; inspect the rule and source paths.",
+          "details": {
+            "apds": {
+              "standard": null,
+              "level": "packaged",
+              "status": "nonconformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-ID-004",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": ["APDS-ID-001"],
+              "supported_standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "runner_evaluated": false,
+              "issues": [
+                {
+                  "file": "selected dependency/agent.json",
+                  "instance_path": "/readme",
+                  "rule_id": "APDS-ID-004",
+                  "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+                  "schema_path": "",
+                  "level": "error"
+                }
+              ],
+              "notes": [
+                "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+              ]
+            }
+          }
+        },
+        {
+          "identity": "@zack/csv-query",
+          "version": "0.1.4",
+          "code": "apds_nonconformant",
+          "message": "APDS packaged validation is nonconformant; inspect the rule and source paths.",
+          "details": {
+            "apds": {
+              "standard": null,
+              "level": "packaged",
+              "status": "nonconformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-ID-004",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": ["APDS-ID-001"],
+              "supported_standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "runner_evaluated": false,
+              "issues": [
+                {
+                  "file": "selected dependency/agent.json",
+                  "instance_path": "/readme",
+                  "rule_id": "APDS-ID-004",
+                  "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/README.md'",
+                  "schema_path": "",
+                  "level": "error"
+                }
+              ],
+              "notes": [
+                "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "@zack/research-console",
+      "directory": "agent-packages/research-node",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "old_version": "0.1.2",
+      "target_version": "0.1.3",
+      "old_archive_sha256": "sha256:82259fc68bd91c92e28f06e7eb6836544cd3a2f66046b553ec63bfd6d4384209",
+      "target_unused": true,
+      "card_snippet": "[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)",
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/research-node",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/research-node",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-console/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/research-node",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-archive-research-console-in2k_789",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn",
+          "exit_code": 0
+        },
+        {
+          "label": "dependencies-frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn",
+          "exit_code": 0
+        },
+        {
+          "label": "resolved",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "resolved",
+            "--graph",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-console/resolved-graph.json",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-packages/research-node",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "tool",
+          "identity": "@zack/robots-aware-crawl",
+          "version": "0.1.3",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/1866653908c8dc3155833cdb7fd2eab261870a65b70be54014befda12a8e4d58.tgz",
+          "archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+          "lock_integrity": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/table-extract",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/cb0546db8b10ae8d3ea7d4717dc96ab6c326d5ba2013cfb7e92b330597265f31.tgz",
+          "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+          "lock_integrity": "32552f496765c07f96566603718e55b46c13f51175330ef136d3b6a54cf65d41",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/markdown-chunk",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/66181043941f5cfd73f444679ea311d603198ee4ba7c3376dda2e05a2698a8da.tgz",
+          "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+          "lock_integrity": "30d15e68717ce130dd55a846be60e4027413fa11692836c10f03c3e00d932ddb",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/document-convert",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/6a92c039b33a82406fd4b749484df5e31dcc8cd126f842a03ae17bb873ccc96f.tgz",
+          "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+          "lock_integrity": "a32e5b904213081f2432ba30ced78e84f4e5c2e1cf818d77a2fa4b343168aecf",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/research-brief-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/10f911ee60210e8beb8b242d22238ce261933ce6f9fa03e8694a0166304a0440.tgz",
+          "archive_sha256": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+          "lock_integrity": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/translate-text",
+          "version": "0.1.4",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/cd6d091da3628eed2fd8368ace97bb5597b6de93b9c2fc282d45c6a5db447755.tgz",
+          "archive_sha256": "bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+          "lock_integrity": "bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/web-page-extract",
+          "version": "0.1.4",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn/.agentpm/cache/25a1f0037dc86981ead241475be3a2d207a1b1f6d210d7da2d1e42164cc133ed.tgz",
+          "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+          "lock_integrity": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "e2e247603609cb2f592700ecf7df4a9f154404a900639f65da11cf756b560b06",
+      "archive_bytes": 1936,
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-agent-dependencies-research-console-726mu7kn",
+      "frozen_lock_byte_identical": true,
+      "resolved_exit_code": 1,
+      "root_packaged": "conformant",
+      "ready_for_owner_publication": false,
+      "publication_blockers": [
+        {
+          "identity": "@zack/translate-text",
+          "version": "0.1.4",
+          "code": "apds_nonconformant",
+          "message": "APDS packaged validation is nonconformant; inspect the rule and source paths.",
+          "details": {
+            "apds": {
+              "standard": null,
+              "level": "packaged",
+              "status": "nonconformant",
+              "evaluated_rules": [
+                "APDS-GRAPH-001",
+                "APDS-GRAPH-003",
+                "APDS-ID-002",
+                "APDS-ID-003",
+                "APDS-ID-004",
+                "APDS-TOOL-002"
+              ],
+              "unevaluated": ["APDS-ID-001"],
+              "supported_standard": {
+                "id": "agentpm",
+                "version": "1.0.0"
+              },
+              "runner_evaluated": false,
+              "issues": [
+                {
+                  "file": "selected dependency/agent.json",
+                  "instance_path": "/license/file",
+                  "rule_id": "APDS-ID-004",
+                  "message": "Required packaged content is missing or unsafe: [Errno 2] No such file or directory: '/privatedependency artifact/LICENSE'",
+                  "schema_path": "",
+                  "level": "error"
+                }
+              ],
+              "notes": [
+                "Selected historical dependencies have legacy-inferred, unverified standard declarations."
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "publications": 0,
+  "provider_calls": 0,
+  "tool_executions": 0,
+  "snapshot_role": "Historical preparation snapshot; published Agent closeout is now recorded separately.",
+  "superseded_by": "../agent-closeout/final-summary.json"
+}

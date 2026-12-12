@@ -1,0 +1,25 @@
+{
+  "identity": "@zack/document-convert",
+  "package_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+  "old_version": "0.1.0",
+  "target_version": "0.1.1",
+  "target_available": true,
+  "old_artifact_digest": "sha256:fccd8ba3dc971262fcf5f3fe06822c28d8db26810f374526bc5fe6be9f27ab0c",
+  "old_signature_count": 1,
+  "old_registry_attested": true,
+  "directory": "tools-python/document-convert",
+  "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+  "archive_bytes": 3627,
+  "archive_members": [
+    "agent.json",
+    "document_convert/__main__.py",
+    "README.md",
+    "document_convert/__init__.py",
+    "document_convert/core.py",
+    "agentpm-artifact.json"
+  ],
+  "archive_matches_source": true,
+  "readme_in_archive": true,
+  "preparation_checks": "pass",
+  "published": false
+}

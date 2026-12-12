@@ -1,0 +1,103 @@
+{
+  "tool_version_id": 48,
+  "sha_256": "f3a9\u20265568",
+  "author_signatures": [
+    {
+      "signer_id": "df03c756-ea30-420b-bdd0-eecf4d8e47d5",
+      "label": "Prod Key Seed",
+      "public_key_b64": "CiO8b/rIdnD3HZhEHe4nf003EBiliuSqEdGbRQXfB3A=",
+      "is_active": true,
+      "revoked_ts": null,
+      "signature_b64": "yu6DauNO8hIsqZecHOvUObia0hAtNn2VModCcKOsSUYxGHmOrUCoTM7Yb4n8tM51erAkJ5A+boVPTLV93VU8Cg==",
+      "statement_json": {
+        "name": "web-page-extract",
+        "type": "agentpm.tool.signature.v1",
+        "version": "0.1.2",
+        "createdAt": "2026-04-25T00:34:42.824036+00:00",
+        "artifactDigest": "sha256:f3a90b433029008ae48ca91304941d9284477b97e5fd665d3f05ff4c12895568"
+      },
+      "key_id": "p0BwB_FxcozPFbY6"
+    }
+  ],
+  "registry_attested": true,
+  "standard": {
+    "id": "agentpm",
+    "version": "1.0.0"
+  },
+  "standard_origin": "legacy_inferred",
+  "apds_validation": null,
+  "apds_evidence": [
+    {
+      "signal_key": "apds_declaration",
+      "scope": "release",
+      "status": "advisory",
+      "label": "Legacy APDS interpretation",
+      "value": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      },
+      "reason": "legacy_inferred",
+      "explanation": "Inference is not an authored declaration; declaration is not conformance.",
+      "evidence": {
+        "source": "version.manifest.standard and reconciled version.standard_*",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:23:29.882037Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    },
+    {
+      "signal_key": "apds_conformance",
+      "scope": "release",
+      "status": "not_evaluated",
+      "label": "APDS validation not evaluated",
+      "value": {},
+      "reason": "legacy_inferred",
+      "explanation": "Recorded evidence does not certify safety or execution.",
+      "evidence": {
+        "source": "version.apds_validation",
+        "observer": "Registry",
+        "check": null,
+        "trust_context": null,
+        "observed_at": "2026-12-10T01:23:29.882037Z",
+        "evaluated_at": null,
+        "verified_at": null,
+        "valid_until": null,
+        "digest": null,
+        "report_url": null
+      }
+    }
+  ],
+  "release_format": null,
+  "release_digest": null,
+  "artifacts": [],
+  "registry_attestation": {
+    "registry_key_id": "apm-prod-1",
+    "algo": "ed25519",
+    "signature_b64": "rgroTCEuizEyYz0xXF+Q47PJuN5sUKN9Dq3Nez/rLKMqJmudEP1QiCGKvHXrM7jYF74f3WWu9ZpK9F08XqreAA==",
+    "statement_json": {
+      "name": "web-page-extract",
+      "type": "agentpm.registry.attestation.v1",
+      "version": "0.1.2",
+      "storedAt": "2026-04-25T00:34:44.047003+00:00",
+      "namespace": "zack",
+      "registryKeyId": "apm-prod-1",
+      "artifactDigest": "sha256:f3a90b433029008ae48ca91304941d9284477b97e5fd665d3f05ff4c12895568",
+      "publishedByAccountId": "user_34DFHbf8pFAKvvnCcmxPzplgEHw"
+    }
+  },
+  "scan_status": "complete",
+  "scan_malware_status": "clean",
+  "scan_notes": "GuardDutyMalwareScanStatus=NO_THREATS_FOUND",
+  "license_spdx": "MIT",
+  "license_text": null,
+  "license_sha256": null
+}

@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run "src/components/docs/FirstRunAgentGuide.test.tsx" "src/components/docs/FirstRunTemplateGuide.test.tsx"
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/docs/FirstRunAgentGuide.test.tsx (3 tests) 135ms
+ ✓ src/components/docs/FirstRunTemplateGuide.test.tsx (4 tests) 151ms
+
+ Test Files  2 passed (2)
+      Tests  7 passed (7)
+   Start at  15:13:39
+   Duration  1.11s (transform 115ms, setup 104ms, collect 468ms, tests 286ms, environment 669ms, prepare 75ms)
+

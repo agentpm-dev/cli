@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "command": [
+    "/opt/homebrew/bin/agentpm",
+    "harness",
+    "@zack/devwork-copilot@0.1.11"
+  ],
+  "platform": "macOS arm64 real PTY",
+  "terminal_rows": 35,
+  "terminal_columns": 120,
+  "exit_status": 0,
+  "opened_selected_agent": true,
+  "run_started": false,
+  "model_requests": 0,
+  "scope": "Interactive surface startup and exit only; successful task execution is verified headlessly."
+}

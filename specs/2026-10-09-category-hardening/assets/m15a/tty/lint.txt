@@ -1,0 +1,47 @@
+Validate agent.json against its declared Agent Package Definition Standard (APDS). Standalone validation is the default; resolved and packaged scopes require their corresponding local inputs.
+
+Definition conformance does not establish Runner compatibility or local execution readiness.
+
+Usage: agentpm lint [OPTIONS] [PATHS]...
+
+Arguments:
+  [PATHS]...
+          Files/dirs/globs to lint. Defaults to ./agent.json
+
+Options:
+      --base-url <BASE_URL>
+          API base URL (env: AGENTPM_BASE_URL)
+          
+          [env: AGENTPM_BASE_URL=https://registry.example.invalid]
+          [default: http://api.agentpackagemanager.local]
+
+      --schema <PATH>
+          Local schema for non-authoritative development lint (not APDS conformance)
+
+      --strict
+          Treat warnings as errors
+
+      --format <FORMAT>
+          Output format: pretty | JSON | ndjson
+          
+          [default: pretty]
+
+      --fix
+          Attempt automatic fixes (non-invasive)
+
+      --legacy
+          Read-only compatibility check for undeclared historical manifests
+
+      --apds <APDS>
+          APDS validation scope (defaults to standalone)
+          
+          [possible values: standalone, resolved, packaged]
+
+      --graph <FILE>
+          Local selected-dependency graph JSON for --apds resolved
+
+      --package-root <DIR>
+          Complete supplied package directory for --apds packaged
+
+  -h, --help
+          Print help (see a summary with '-h')

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "lint-standalone",
+    "args": [
+      "lint",
+      "--strict",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "lint-packaged",
+    "args": [
+      "lint",
+      "--strict",
+      "--apds",
+      "packaged",
+      "--package-root",
+      ".",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "package",
+    "args": [
+      "package",
+      "--strict",
+      "--machine",
+      "--output",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-brief-playbook/build"
+    ],
+    "exit_code": 0
+  }
+]

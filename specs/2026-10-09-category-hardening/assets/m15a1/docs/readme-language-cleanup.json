@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "file": "agent-app-devwork-python/README.md",
+      "before_sha256": "339b87dfbe5707f3ffa67f6aefc52cefc617be767ed4f7e7235f63150c3bdb0f",
+      "after_sha256": "a8f525c98d69a4736c966a135eaa46e26326403ecedd3eca5a07e1ecef7aa4ff",
+      "published_package_content": false
+    },
+    {
+      "file": "agent-app-node/README.md",
+      "before_sha256": "020b4e264785aeecaa0840cad01e9333ef602904e25e13497f4872ddb808bc56",
+      "after_sha256": "c3fcd8d69a2ff20394f87cee6a4ca782e80c9982d952692923543e90420873fe",
+      "published_package_content": false
+    },
+    {
+      "file": "agent-app-ops-python/README.md",
+      "before_sha256": "02cf44025ae1c5a9f36c7ed71456bc3ec4342057c7d09163abc95d005382ca0c",
+      "after_sha256": "898fc22f9dadacb13cd04cc3b5edf92ff6c42ff2a784f7c88b025c453f561e4b",
+      "published_package_content": false
+    },
+    {
+      "file": "agent-app-python/README.md",
+      "before_sha256": "8958665c60805e48825adf6303e1046227786c09a4cd20d9d1d91434f570201c",
+      "after_sha256": "5aa935a6ec5d09d5d8ff6c1fff1b183a2ca5aa15b663caef8e23af4828b34c33",
+      "published_package_content": false
+    },
+    {
+      "file": "agent-app-research-node/README.md",
+      "before_sha256": "54ad2c853ee21dbfee21184bbdbc5b97d5f97e86654690c551f054272a00c0c1",
+      "after_sha256": "55f1a7447ec20a6b971141210f89ece66b28de862a8e229e2d341690786d79f3",
+      "published_package_content": false
+    },
+    {
+      "file": "agent-app-support-assistant-workspace/README.md",
+      "before_sha256": "39b8a7361c69b3c3d93f270c7c612a710acc4f684f2d4d8fe0a722975f44b231",
+      "after_sha256": "22de5335bb176dd88f1b0f44d0a7dbfa7a50245776373e4f4dc1657123ff4b9d",
+      "published_package_content": false
+    },
+    {
+      "file": "app-cli-automation-worker/README.md",
+      "before_sha256": "ca2d262a75fdabb12aaf610ea32a9429b0016b9322e094b4a6ee1d458038678f",
+      "after_sha256": "adda79fd94ab9550d720e61d2bc3a48078a0968a7c85a1138e6d1233b9445346",
+      "published_package_content": false
+    },
+    {
+      "file": "app-harness-minimal-agent/README.md",
+      "before_sha256": "5073431682babc227ec6a9d259ab27b17ec6957099f5562b496fac94be8d4c6d",
+      "after_sha256": "dcda84b2505e9672b8996b5081caafec2bac85833c07c3f67d298dd86d409c1f",
+      "published_package_content": false
+    },
+    {
+      "file": "app-harness-provider-lab/README.md",
+      "before_sha256": "5d76febd7543978e9aa29c3646060c5d8a25d11f3a53bc35146cfc4eca01ec05",
+      "after_sha256": "ca98adf419b92a0e3325081ce4244879efd5489e9ffa963fdba7ba3f8762f536",
+      "published_package_content": false
+    },
+    {
+      "file": "app-mcp-tool-server/README.md",
+      "before_sha256": "2c739b07f64a2bcf9428300fb74aaea3db9133864081248dc59077c764fcf405",
+      "after_sha256": "ee132186a59108d74e1b0a39d3a37945f2d47402cc3d24c7a402929b0fc5b560",
+      "published_package_content": false
+    },
+    {
+      "file": "publishing/README.md",
+      "before_sha256": "a9cdf2a65596f90d113fd64fa76e8eff2c0f7bc27fbb33bff115020551501735",
+      "after_sha256": "0b0f3f9f081a64763e78b779294d496178c0fbbc1f4f75ecf2f38c6b857275a3",
+      "published_package_content": false
+    }
+  ],
+  "published_files_changed": false,
+  "status": "pass",
+  "readmes_rescanned": 82,
+  "remaining_planning_language": [],
+  "internal_report_pointers_removed": 3
+}

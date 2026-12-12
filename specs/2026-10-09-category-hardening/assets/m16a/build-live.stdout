@@ -1,0 +1,5 @@
+{
+  "next_action": "We need to implement a regression test before proceeding with merging a fix.",
+  "problem": "Changing search filters sometimes hides all results on both mobile and desktop.",
+  "workaround": "Refreshing the page restores the hidden results."
+}

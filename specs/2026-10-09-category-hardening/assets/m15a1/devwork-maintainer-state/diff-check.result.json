@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "git",
+    "diff",
+    "--check",
+    "--",
+    "memory-packages/devwork-maintainer-state"
+  ],
+  "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples",
+  "started_at": "2026-12-09T23:48:59.574687+00:00",
+  "finished_at": "2026-12-09T23:48:59.590031+00:00",
+  "exit_code": 0
+}

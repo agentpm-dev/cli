@@ -1,0 +1,72 @@
+{
+  "milestone": "M16A",
+  "status": "milestone_complete",
+  "observed_at": "2026-12-11T22:29:52.323825+00:00",
+  "milestone_complete": true,
+  "decision": "D15: existing homepage paths and Guides sidebar; no new hub",
+  "journey_inventory": "../../m16a-journey-map.md",
+  "production_template": {
+    "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+    "identity": "@zack/cli-automation-worker",
+    "version": "0.1.1",
+    "owner_selected": true
+  },
+  "selections_independent": true,
+  "local_override_ignored": true,
+  "web": {
+    "passed": 1157,
+    "files": 143,
+    "typecheck": "passed",
+    "lint": "passed; five pre-existing warnings"
+  },
+  "api": {
+    "passed": 1078,
+    "subtests_passed": 530,
+    "skipped": 218
+  },
+  "cli_authoring_publication_tests_passed": 24,
+  "staged_registry_contract_cases_passed": 10,
+  "actual_guide_archive_staged_finalization": "passed; disposable database and staged dependency copies, not production publication",
+  "final_guide_tests_passed": 7,
+  "production_build": "passed in isolated snapshot",
+  "browser": "browser-verification.json",
+  "keyboard": "keyboard-verification.json",
+  "mdx": "mdx-compilation.json",
+  "real_build_run": "handed_off; one model call; no Tool/Knowledge/Memory calls",
+  "real_template_runs": "supplied sample and edited input both write expected brief",
+  "real_model_execution_platform": "macOS only",
+  "production_publications": 0,
+  "deployments": 0,
+  "schema_or_sdk_changes": false,
+  "new_analytics_events": 0,
+  "remaining_acceptance": [],
+  "release_checks": "Production and native-device rechecks remain Release Band 5.",
+  "risks": [
+    "Template commands require a Bash-compatible shell or WSL; native Windows/Linux paid execution is unverified.",
+    "Model wording, actions, usage and latency vary; cost notes are estimates.",
+    "Existing Harness report identity uses synthetic-agent/0.0.0; actual manifest, command, preflight and lock identify the package."
+  ],
+  "review_guard_followup": {
+    "focused_tests_passed": 9,
+    "subtests_passed": 29,
+    "reported_mutations_caught": 3,
+    "production_behavior_changed": false,
+    "evidence": "review-guard-mutations.json",
+    "hooks": "review-guard-hooks.log"
+  },
+  "independent_review": "passed",
+  "review_evidence": "claude-review.json",
+  "owner_visual_acceptance": "passed",
+  "owner_acceptance_evidence": "owner-acceptance.json",
+  "nonblocking_followups": [
+    {
+      "item": "Separate technical-developer comprehension walkthrough",
+      "owner": "Zack",
+      "status": "owner_to_schedule",
+      "blocking_milestone": false,
+      "blocking_release": false,
+      "performed": false
+    }
+  ],
+  "hosted_ci": "passed"
+}

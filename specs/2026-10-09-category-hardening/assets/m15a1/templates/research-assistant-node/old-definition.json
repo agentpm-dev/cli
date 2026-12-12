@@ -1,0 +1,155 @@
+{
+  "tool_id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+  "tool_version_id": 133,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "research-assistant-node",
+  "tool_slug": "@zack/research-assistant-node",
+  "version": "0.1.1",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "research-assistant-node",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.1",
+    "template": {
+      "stack": [
+        "node"
+      ],
+      "use_case": "research",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "research-assistant",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Install Node dependencies",
+          "command": "pnpm install"
+        },
+        {
+          "label": "Create local env file",
+          "command": "cp .env.example .env.local"
+        },
+        {
+          "label": "Run the research assistant",
+          "command": "pnpm dev"
+        },
+        {
+          "label": "Build and run the compiled app",
+          "command": "pnpm build && pnpm start"
+        }
+      ],
+      "dependencies": {
+        "tools": [
+          {
+            "name": "@zack/web-page-extract",
+            "version": "0.1.2"
+          },
+          {
+            "name": "@zack/robots-aware-crawl",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/document-convert",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/table-extract",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/markdown-chunk",
+            "version": "0.1.0"
+          },
+          {
+            "name": "@zack/summarize-text",
+            "version": "0.1.8"
+          },
+          {
+            "name": "@zack/translate-text",
+            "version": "0.1.4"
+          }
+        ],
+        "agents": []
+      },
+      "display_name": "Node Research Assistant",
+      "execution_surfaces": [
+        "node-sdk"
+      ]
+    },
+    "description": "Node SDK starter for an interactive local research assistant built on AgentPM-installed tools."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Node SDK starter for an interactive local research assistant built on AgentPM-installed tools.",
+  "latest_published_ts": "2026-11-10T02:44:43.685284Z",
+  "latest_version": "0.1.1",
+  "installs_last_7d": 0,
+  "installs_all_time": 1,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "tool_version_id": 48,
+      "tool_slug": "@zack/web-page-extract",
+      "version": "0.1.2"
+    },
+    {
+      "tool_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "tool_version_id": 44,
+      "tool_slug": "@zack/robots-aware-crawl",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "tool_version_id": 56,
+      "tool_slug": "@zack/document-convert",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "tool_version_id": 58,
+      "tool_slug": "@zack/table-extract",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "tool_version_id": 59,
+      "tool_slug": "@zack/markdown-chunk",
+      "version": "0.1.0"
+    },
+    {
+      "tool_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "tool_version_id": 35,
+      "tool_slug": "@zack/summarize-text",
+      "version": "0.1.8"
+    },
+    {
+      "tool_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "tool_version_id": 32,
+      "tool_slug": "@zack/translate-text",
+      "version": "0.1.4"
+    }
+  ],
+  "resolved_agent_dependencies": [],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

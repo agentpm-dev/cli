@@ -1,0 +1,273 @@
+{
+  "tool_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+  "tool_version_id": 169,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "sentiment-analysis",
+  "tool_slug": "@zack/sentiment-analysis",
+  "version": "0.1.6",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "sentiment-analysis",
+    "files": [
+      "sentiment_analysis/__init__.py",
+      "sentiment_analysis/__main__.py",
+      "README.md",
+      "LICENSE"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The text to be analyzed for sentiment"
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "file": "LICENSE"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "label",
+            "scores"
+          ],
+          "properties": {
+            "ok": {
+              "const": true
+            },
+            "label": {
+              "enum": [
+                "positive",
+                "negative",
+                "neutral"
+              ],
+              "type": "string",
+              "description": "The sentiment label - positive, negative, or neutral"
+            },
+            "scores": {
+              "type": "object",
+              "required": [
+                "neg",
+                "neu",
+                "pos",
+                "compound"
+              ],
+              "properties": {
+                "neg": {
+                  "type": "number"
+                },
+                "neu": {
+                  "type": "number"
+                },
+                "pos": {
+                  "type": "number"
+                },
+                "compound": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)"
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable error message"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "python",
+      "version": "3.11",
+      "dependencies": [
+        "vaderSentiment>=3.3.2"
+      ]
+    },
+    "version": "0.1.6",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "-u",
+        "-m",
+        "sentiment_analysis"
+      ],
+      "command": "python",
+      "timeout_ms": 120000
+    },
+    "description": "Sentiment analysis using VADER."
+  },
+  "runtime": {
+    "type": "python",
+    "version": "3.11",
+    "dependencies": [
+      "vaderSentiment>=3.3.2"
+    ]
+  },
+  "python_resolution": {
+    "type": "agentpm.python-resolution.v1",
+    "python": {
+      "requires": ">=3.11"
+    },
+    "packages": [
+      {
+        "name": "certifi",
+        "hashes": [
+          "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+          "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "charset-normalizer",
+        "hashes": [
+          "sha256:01b35bec964b92b89bdf94adf931d2e80a15f1c7b93bf850b4430cca23f7a2a2",
+          "sha256:06d07272f70d9880fba32d4876e966ae4dc9961134bc989066a0901509dfd8cf",
+          "sha256:183aee7e84789391e547ec1609f8269332b9b123d21e97f7ef79eaa474c47e08",
+          "sha256:1a34385837db59d5de814c9f1e0f4157b571f9ce0eabdaeace410aa93bf5df62",
+          "sha256:26c6ad87bb79628954b52f8f7b9e18ab5cd9667546712ded9689fb7677e630d6",
+          "sha256:2978c799237eb66619d8951d2ab7efd317414cb6682160e05614ce1c8b5c905f",
+          "sha256:2a6f937e0b70133d1f826d0a253331b6fe1a4c874808cc12e16f2fb8177042f4",
+          "sha256:2e7fbd98443f28a5ed8004f0b058edcc4720a3d344adf007c0b7f1adbff2f59f",
+          "sha256:366f5efe95a6149ecbcebf779c2594a6a4ff6fc116402826c72ed0eccd6aabe9",
+          "sha256:3e8da696ef1935a019c10ec16555a062183ddf6d5901e296edeca4b2a8f84e1d",
+          "sha256:40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13",
+          "sha256:499e4bbeb1e79b14756311a1d12cb88112f244423e152d80981d9bcaff3279fa",
+          "sha256:581d6e7df9b58d34147e21efde42a480b5087fe54f31e42550c26321566ba1e4",
+          "sha256:5f86753952f7de3abc7ce871f8239ce4e0d32a91c84d22f3a667e669907c3897",
+          "sha256:656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037",
+          "sha256:67bb767a8de7a2b1164c74fdbe5cdc32b9c15d7142efd9a6dc77ff63da94e846",
+          "sha256:6c80b4e83e2fbddd25fe27804cdfc45ef71bb387522caa575af42118d72dc970",
+          "sha256:6c8abe7d59bbc891e5080b8b142c36db93154f840c4baf7c83ad6273a1a15397",
+          "sha256:6dde7edd9ba5005389bc7c0ab461411f281dbacb2b06e52bd23592eba42bb503",
+          "sha256:7a7e5bb8974842ad747d4a2b9fb928f84c3cdbe2c2fd7e405197fc1a1badaeaa",
+          "sha256:8231365b03b702b516aad35c9515694177ac31c9dc6240326f07308a4c45c708",
+          "sha256:84356c7b7ddf090e3e4692cb99fc820e6189b5f6662ca7e8589f41095cc8efca",
+          "sha256:8baddc6349faf49edae4d1322f12b681b9e86acacd01874457c997437ef4ccaa",
+          "sha256:92bf85ecec3ad6374ae50d870bd1deb34de12bc1158b5fd09036d4c435c6f58c",
+          "sha256:96387278c3b17bc1170f80693398d0babac7b41df128ced8e27588a7155d95b2",
+          "sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
+          "sha256:9eba4613d45b49196af04a5cbadfc5e9379ba94aac85184b72cb1107ad31af0d",
+          "sha256:a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff",
+          "sha256:a5a7e0326566759f9a7bc44f4b9a179cc40a297e09e759b0bc7c848c06347527",
+          "sha256:b66a0e045cf859d7418f26a554509b65f21ebb6d90a95152460781939e8264f4",
+          "sha256:cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a",
+          "sha256:cbd09b22b340f846671e79e8d832167fac60c1884be4c71fd667211486a3b58e",
+          "sha256:cd5422fd4f8a7859846c9289e310dd95c0d1890c31819667942753e510f88f69",
+          "sha256:d12571adb9ceeb9ba0640db46433430062f5f1dec89e39713a2a5a8ce3016c37",
+          "sha256:da606e3015dbd4b9a31c0468898a0c4c998846197ddfda78308821dc8c9e9be3",
+          "sha256:dfbde696fb427301ec40cd82b8eec0b528e44c6af8239f33ede2b2552d9a085a",
+          "sha256:e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6",
+          "sha256:ee9de080e8d6221bbe4ba2667367b1cee0f47a53f60ffc5e431b698cd2f2b214",
+          "sha256:ef8b925f2b331a1f17d6fb32625e09fd571cf41844f578379f934dab0067cf0d",
+          "sha256:f7fb9a3275f1a1528e542a0f5a3d2c89fcaf68e797fc5c6530434cbd92a852c4"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "3.5.3"
+      },
+      {
+        "name": "idna",
+        "hashes": [
+          "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed",
+          "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "3.22"
+      },
+      {
+        "name": "requests",
+        "hashes": [
+          "sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+          "sha256:f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "2.34.2"
+      },
+      {
+        "name": "urllib3",
+        "hashes": [
+          "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+          "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "2.8.0"
+      },
+      {
+        "name": "vadersentiment",
+        "hashes": [
+          "sha256:3bf1d243b98b1afad575b9f22bc2cb1e212b94ff89ca74f8a23a588d024ea311",
+          "sha256:5d7c06e027fc8b99238edb0d53d970cf97066ef97654009890b83703849632f9"
+        ],
+        "marker": "(platform_machine == 'AMD64' and sys_platform == 'win32') or (platform_machine == 'arm64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and sys_platform == 'linux')",
+        "version": "3.3.2"
+      }
+    ],
+    "requirements": [
+      "vadersentiment>=3.3.2"
+    ]
+  },
+  "description": "Sentiment analysis using VADER.",
+  "latest_published_ts": "2026-12-11T03:00:42.273552Z",
+  "latest_version": "0.1.6",
+  "installs_last_7d": 0,
+  "installs_all_time": 49,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": null,
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

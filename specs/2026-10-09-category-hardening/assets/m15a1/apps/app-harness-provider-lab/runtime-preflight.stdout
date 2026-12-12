@@ -1,0 +1,138 @@
+{
+  "status": "ready",
+  "diagnostics": [
+    {
+      "severity": "info",
+      "code": "legacy_standard_inferred",
+      "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged."
+    }
+  ],
+  "mcp_exports": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "restart": {
+      "max_attempts": 1,
+      "backoff_ms": 250
+    },
+    "surfaces": []
+  },
+  "mcp_imports": {
+    "enabled": false,
+    "servers": []
+  },
+  "supported_standards": [
+    {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  ],
+  "apds": {
+    "status": "legacy_inferred",
+    "checked_levels": [
+      "standalone",
+      "resolved"
+    ],
+    "artifacts": [
+      {
+        "artifact_id": "knowledge:@zack/agentpm-docs@0.1.1",
+        "file": ".agentpm/knowledge/zack/agentpm-docs/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "knowledge:@zack/devwork-maintainer-guide@0.1.1",
+        "file": ".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-KNOW-001",
+          "APDS-KNOW-003"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "loop:@zack/react-loop@0.1.0",
+        "file": ".agentpm/loops/zack/react-loop/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "memory:@zack/support-customer-state@0.1.0",
+        "file": ".agentpm/memory/zack/support-customer-state/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "local:agent",
+        "file": "agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-002",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-KNOW-001",
+          "APDS-KNOW-003",
+          "APDS-LOOP-001",
+          "APDS-LOOP-002",
+          "APDS-LOOP-005",
+          "APDS-LOOP-006",
+          "APDS-MEM-001",
+          "APDS-MEM-003",
+          "APDS-MEM-004",
+          "APDS-MEM-005",
+          "APDS-MEM-007",
+          "APDS-MEM-008",
+          "APDS-MEM-010"
+        ],
+        "unevaluated": []
+      }
+    ],
+    "runner_evaluated": false
+  },
+  "harness_support": "supported",
+  "local_readiness": "ready"
+}

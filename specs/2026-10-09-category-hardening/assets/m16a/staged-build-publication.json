@@ -1,0 +1,112 @@
+{
+  "status": "pass",
+  "scope": "Actual guide CLI archive finalized by real Registry service into disposable PostgreSQL schema; staged copies of installed dependencies; no production publication.",
+  "receipt": {
+    "id": "5",
+    "kind": "agent",
+    "package_id": "cfd97de0-5b96-45d6-a6b4-d3e5ec7838c2",
+    "tool_id": "cfd97de0-5b96-45d6-a6b4-d3e5ec7838c2",
+    "namespace": "zack",
+    "name": "my-note-assistant",
+    "version": "0.1.0",
+    "url": "https://www.agentpackagemanager.com/agents/cfd97de0-5b96-45d6-a6b4-d3e5ec7838c2/v0.1.0/overview",
+    "message": "",
+    "author_signatures_accepted": 0
+  },
+  "manifest_matches_guide": true,
+  "apds": {
+    "levels": {
+      "packaged": {
+        "level": "packaged",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "resolved": {
+        "level": "resolved",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-002",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-LOOP-001",
+          "APDS-LOOP-002",
+          "APDS-LOOP-005",
+          "APDS-LOOP-006",
+          "APDS-PROFILE-001",
+          "APDS-TOOL-002"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "standalone": {
+        "level": "standalone",
+        "notes": [],
+        "issues": [],
+        "status": "conformant",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "unevaluated": [],
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003"
+        ],
+        "runner_evaluated": false,
+        "supported_standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      }
+    },
+    "status": "conformant",
+    "evaluated_at": "2026-12-11T22:03:38.593957+00:00",
+    "runner_evaluated": false,
+    "publication_policy": "explicit-standard-at-finalize-no-grace-v1"
+  },
+  "archive_sha256": "a4abe962b96e9468fe19439a2e41aef716556343db2b40b5086ca126c121e1c2",
+  "persisted_selected_version_inspected": true
+}

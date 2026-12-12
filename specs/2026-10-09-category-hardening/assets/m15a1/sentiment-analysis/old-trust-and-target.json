@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-old-trusted-0h8dm1vr",
+  "commands": [
+    {
+      "label": "init",
+      "exit_code": 0
+    },
+    {
+      "label": "install",
+      "exit_code": 0
+    },
+    {
+      "label": "frozen",
+      "exit_code": 0
+    }
+  ],
+  "old_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-sentiment-old-trusted-0h8dm1vr/.agentpm/cache/3d705f437d6350aa2c62a5a4e5a19518e655f96583037dcbafb71c6314e166dd.tgz",
+  "old_digest_matches_baseline": true,
+  "frozen_lock_byte_identical": true,
+  "target_unused": true,
+  "publications": 0
+}

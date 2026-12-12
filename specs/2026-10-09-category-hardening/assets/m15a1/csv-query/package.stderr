@@ -1,0 +1,4 @@
+Info: csv_query/__pycache__: skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.
+To include intentionally, list this exact file or directory in manifest.files.
+✓ Tool payload: any (format: tar.gz)
+✓ README: "README.md" (sha256 3296c5747d888812ca01b521ed0877ce4c8a8d6877dad5627a67e4c5bd7363be)

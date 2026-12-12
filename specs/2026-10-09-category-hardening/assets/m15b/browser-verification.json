@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "engine": "Chrome",
+  "scope": "Actual isolated production Next routes with local API fixtures; no live auth/provider actions.",
+  "checks": [
+    {
+      "route": "guide",
+      "width": 1440,
+      "copy_prompt": "pass",
+      "copy_config": "pass",
+      "copy_run": "pass",
+      "overflow": false
+    },
+    {
+      "route": "homepage-to-guide",
+      "width": 1440,
+      "status": "pass"
+    },
+    {
+      "route": "guide",
+      "width": 390,
+      "copy_prompt": "pass",
+      "copy_config": "pass",
+      "copy_run": "pass",
+      "overflow": false
+    },
+    {
+      "route": "homepage-to-guide",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "route": "guide-selection-swap",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "route": "guide-unavailable",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "route": "guide",
+      "width": 320,
+      "copy_prompt": "pass",
+      "copy_config": "pass",
+      "copy_run": "pass",
+      "overflow": false
+    },
+    {
+      "route": "homepage-to-guide",
+      "width": 320,
+      "status": "pass"
+    }
+  ]
+}

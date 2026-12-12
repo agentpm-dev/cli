@@ -1,0 +1,11 @@
+   Compiling agentpm-cli v0.1.47 (/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.06s
+     Running tests/help.rs (target/debug/deps/help-57c70a3f937fbad4)
+
+running 3 tests
+test top_level_and_lifecycle_help_match_noninteractive_snapshots ... ok
+test help_entrypoints_exit_successfully_without_running_commands ... ok
+test displayed_local_examples_create_and_validate_real_scaffolds ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.73s
+

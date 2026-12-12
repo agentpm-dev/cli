@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "purpose": "Active implementation cross-check, not participant or production evidence",
+  "repositories": {
+    "agentpm": {
+      "head": "2c71186a3675f10737c54b275bc87f877c852fa8",
+      "files": {
+        "crates/agentpm-cli/src/commands/mod.rs": "6981649d0e63ab1ed331c71f91fcf4b876cdf3c52d149ef20aa43bfe66ab51ef",
+        "crates/agentpm-cli/src/commands/init.rs": "4fcf766e7981ae3fedda818643e430b0fe5b2d5150378220926d0a4f52fb8acc",
+        "crates/agentpm-cli/src/commands/lint.rs": "a111360e759228ecb89662d492c3be4da93fb44da2e464a9110a4beeb849d6c4",
+        "crates/agentpm-cli/src/commands/install.rs": "d0c5c80f39ca56eeedd57b733f84679c82dc13d895981a3a3973083a1b31bc58",
+        "crates/agentpm-cli/src/commands/publish.rs": "bb5e353d76ed8ee2fb201a4cdcfe338dd0927be197a5eb42342502e6e60c14cf",
+        "crates/agentpm-cli/src/commands/harness.rs": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5",
+        "crates/agentpm-cli/src/commands/harness/tui.rs": "0c45ab431ac754f39b23cb0fd6e5844718d2842c493a891e4ed183c8f3577228",
+        "crates/agentpm-cli/src/harness_engine.rs": "01ec4910cc67173f89f40a15bb24b4ba27923541da51b1fd89e0102021ca0a8a",
+        "crates/agentpm-cli/src/harness_runtime/provider.rs": "ee2b000a5da1a486744c1acb487f318826a68e4eea5b708f48fa014077fbc855",
+        "crates/agentpm-cli/src/harness_runtime/memory.rs": "d340d1bd122d88fc83374ea7192f8fcc0a327ff21fcf46f00cb1c153f7535865"
+      }
+    },
+    "agentpm-api": {
+      "head": "38b5d4bc72fbb8620431ca9c3ed9e6ef504d3311",
+      "files": {
+        "config/first-run-agent.json": "d6feec4b8adcf6db7ee4978e3f5c81d3f1615332cbcf93320adf985883ca7ca1",
+        "config/first-run-template.json": "f040c8c95e38830d90c2c5f1e67b6e88e57b132ee736953b25b74cd8f339f082",
+        "app/stats/application/first_run.py": "0f376f64a6768f6c108b5d37cf04c67db37d7f5fcaf6efcf14cfec79243d7fd7",
+        "app/stats/application/first_run_template.py": "73c62cc335cee30c4727370c7ee504a07f64413a9e45849804637c97eec19096",
+        "app/tools/application/public_card.py": "e53ea51b2dea5c43ca54da178b663ea59041d3780f74a150445ebee0f06f1e06",
+        "docs/v0.1/getting-started/try-an-agent.mdx": "3200767c150b62321a1e17ae16a71f845272e22535d734d1f8419c5ec8aa7bb7",
+        "docs/v0.1/getting-started/build-an-agent.mdx": "629fe66856541bd5ef2849aad29d39b8dbbe3baac71c26a09fead7fa469076d3",
+        "docs/v0.1/getting-started/start-from-a-template.mdx": "52bff383b58df046406674b2a01dbfb31237190d76ffadfe8545803e504d0b54",
+        "docs/v0.1/getting-started/sharing-agent-packages.mdx": "6964b7199a1b26e214586aabb1a93454a0c3bf7635726ac8e473522f940ec85e"
+      }
+    },
+    "agentpm-web": {
+      "head": "1c4d415d2a6bf48260b25e096a5d99b88cb3c51b",
+      "files": {
+        "src/components/landing/StarterPaths.tsx": "1ffc6c7c6463b13cd22efbf02a084df032d6b17ec3c0fe7c1b47b605673db27e",
+        "src/components/docs/FirstRunAgentGuide.tsx": "142ef05969ec5923c722e37df2b2d01dc4e13d5bfea1c065ac7247f6cf899661",
+        "src/components/docs/FirstRunTemplateGuide.tsx": "c79e1d2f47efd19b63b34010849033d4b6bf8311082082351f014dac7ca434be",
+        "src/lib/get-first-run-agent.ts": "b2ff740db7797a912f5c7031d37819a1373fab288d590e28a733074efcdced05",
+        "src/lib/get-first-run-template.ts": "8eab4f8d1a735f912d935b45d74c09660fa441e40cb877e5ff5f1611d4315594",
+        "src/components/packages/PackageSource.tsx": "b91ccd2f8d579418ba250e7214846361f4227eeeab9b4e7a2cc591165750abc7",
+        "src/lib/package-card-links.ts": "18bd8b457178f2ad64a65b1d1c44da5ad7e376a7d5e5976a01b560d9dfa50f3e",
+        "src/lib/package-card.ts": "334d8cff8c738b140a957882d519b3134fcf53831ff80d3d7c9516c00acca0d1",
+        "src/components/packages/ShareAgentCard.tsx": "624249b6ac422a6a4af61b11bbdedadf2331b7fe966735b8e4aa388956334d8a",
+        "src/components/packages/PackageCardFace.tsx": "2bc28329d54cb767f4a0e686c19b6d636b8db22f7f0a0bd2c76b7fb8ba270b57",
+        "src/lib/package-card-renderer.tsx": "ba3c34c51d16e4b528a876d853c07ef99456257177b059af31b7169f35598889",
+        "src/app/packages/[packageId]/[version]/card.png/route.ts": "f85217dbca82bc27df1c4fc001bdddd85fc162dbcb0f7323fb631d9f16f2944d"
+      }
+    }
+  }
+}

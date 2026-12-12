@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-11T02:29:34.707329+00:00",
+  "kind": "template",
+  "name": "mcp-tool-server",
+  "path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-mcp-tool-server-c9stvflk",
+  "schema_version": 1,
+  "source": "local",
+  "variables": {
+    "project_name": "generated-project",
+    "sample_doc_path": "sample-inputs/hello.md",
+    "server_label": "Local MCP Tools"
+  },
+  "version": "0.1.1"
+}

@@ -1,0 +1,5 @@
+agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/baseline.json 21ms (unchanged)
+agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/commands.json 5ms (unchanged)
+agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/inspection.json 2ms
+agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/summary.json 1ms (unchanged)
+agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/HANDOFF.md 21ms (unchanged)

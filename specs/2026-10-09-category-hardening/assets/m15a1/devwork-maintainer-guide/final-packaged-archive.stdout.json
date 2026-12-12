@@ -1,0 +1,32 @@
+[
+  {
+    "file": "agent.json",
+    "ok": true,
+    "issues": [],
+    "apds": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-KNOW-001",
+        "APDS-KNOW-002",
+        "APDS-KNOW-003"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "notes": []
+    }
+  }
+]

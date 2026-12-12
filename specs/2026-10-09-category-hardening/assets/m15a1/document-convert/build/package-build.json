@@ -1,0 +1,184 @@
+{
+  "type": "agentpm.package.build.v1",
+  "artifact_path": "document-convert-0.1.1-python311.release.tar.gz",
+  "build_target": "aarch64-apple-darwin",
+  "target": "any",
+  "format": "tar.gz",
+  "artifact_sha256": "sha256:d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+  "artifact_size": 3627,
+  "manifest_digest": "sha256:6f879254962bbf7569411338dcdfef54a8a96517f5e8400e354a005155af2e2f",
+  "python_resolution_digest": null,
+  "diagnostics": [
+    {
+      "code": "collection_omitted",
+      "severity": "info",
+      "path": "document_convert/__pycache__",
+      "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+      "help": "To include intentionally, list this exact file or directory in manifest.files.",
+      "rule": "environment_directory"
+    }
+  ],
+  "metadata": {
+    "artifact": {
+      "diagnostics": [
+        {
+          "code": "collection_omitted",
+          "help": "To include intentionally, list this exact file or directory in manifest.files.",
+          "message": "skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.",
+          "path": "document_convert/__pycache__",
+          "rule": "environment_directory",
+          "severity": "info"
+        }
+      ],
+      "format": "tar.gz",
+      "target": "any"
+    },
+    "client": {
+      "arch": "aarch64",
+      "os": "macos",
+      "product": "agentpm-cli",
+      "version": "0.1.47"
+    },
+    "license": {
+      "spdx": "MIT"
+    },
+    "manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
+      "entrypoint": {
+        "args": [
+          "-u",
+          "-m",
+          "document_convert"
+        ],
+        "command": "python",
+        "timeout_ms": 30000
+      },
+      "files": [
+        "document_convert/",
+        "README.md"
+      ],
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "extract_metadata": {
+            "default": true,
+            "description": "Whether to include file and conversion metadata in the output.",
+            "type": "boolean"
+          },
+          "path": {
+            "description": "Path to the local document to convert.",
+            "type": "string"
+          },
+          "to_format": {
+            "default": "markdown",
+            "description": "Desired output format for the converted document.",
+            "enum": [
+              "markdown",
+              "text"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "type": "object"
+      },
+      "kind": "tool",
+      "license": {
+        "spdx": "MIT"
+      },
+      "name": "document-convert",
+      "outputs": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "content": {
+                "description": "Converted document content.",
+                "type": "string"
+              },
+              "media_type": {
+                "description": "Detected media type for the input file.",
+                "type": "string"
+              },
+              "metadata": {
+                "additionalProperties": true,
+                "description": "File and conversion metadata.",
+                "type": "object"
+              },
+              "ok": {
+                "const": true,
+                "description": "True when document conversion succeeded."
+              },
+              "path": {
+                "description": "Original file path supplied to the tool.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "ok",
+              "path",
+              "media_type",
+              "content",
+              "metadata"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "error": {
+                "additionalProperties": true,
+                "description": "Structured error returned by the tool.",
+                "properties": {
+                  "code": {
+                    "description": "Stable machine-readable error code.",
+                    "type": "string"
+                  },
+                  "message": {
+                    "description": "Human-readable explanation of the failure.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "code",
+                  "message"
+                ],
+                "type": "object"
+              },
+              "ok": {
+                "const": false,
+                "description": "False when validation or conversion failed."
+              }
+            },
+            "required": [
+              "ok",
+              "error"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "readme": "README.md",
+      "runtime": {
+        "type": "python",
+        "version": "3.11"
+      },
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    "readme": {
+      "content": "# document-convert\n\nConvert local documents into normalized markdown or plain text with lightweight metadata.\n\n## Why install it\n\nKnowledge workflows need a common representation for mixed source files. This tool gives an agent a simple document normalization primitive for text, markdown, HTML, JSON, and CSV inputs.\n\n## Inputs\n\n- `path`: path to the local document to convert\n- `to_format`: `markdown` or `text`\n- `extract_metadata`: whether to include file metadata such as size and line count\n\n## Outputs\n\n- `path`: original file path\n- `media_type`: detected media type for the input\n- `content`: converted document body\n- `metadata`: file and conversion metadata\n\n## Local development\n\nRequires Python **3.11 or newer**, `uv`, and an APDS-aware AgentPM CLI. From this directory, `uv run` prepares the local development environment. The installed Tool uses Python's module entrypoint from its package root and has no third-party Python dependencies.\n\nThe source code for this tool can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/tools-python/document-convert)\n\nTest:\n\n```bash\nuv run python -m unittest discover -s tests -p 'test_*.py'\n```\n\n## Example invocation\n\n```bash\nuv run python -u -m document_convert < input.json\n```\n\nCreate a local `sample.html` file, then use an `input.json` containing:\n\n```json\n{\n  \"path\": \"sample.html\",\n  \"to_format\": \"markdown\"\n}\n```\n\n## Validate and package\n\nFrom this directory:\n\n```bash\nagentpm lint --strict\nagentpm lint --strict --apds packaged --package-root .\nagentpm package --strict --machine\n```\n\nThe archive includes this README and the declared runtime files. Packaging does\nnot publish or execute the Tool.\n\n## Install and run\n\nFrom a consumer workspace after publication:\n\n```bash\nagentpm install @zack/document-convert@0.1.1\nagentpm run @zack/document-convert@0.1.1 --input-file input.json\n```\n\nUse input matching the example above, changing `path` to the document's absolute path for `agentpm run`. The installed Tool executes from its package directory.\n",
+      "path": "README.md",
+      "sha256": "26c1158051ec391e82a5f100b2b00a062b46944d851180d215d727870848f607"
+    },
+    "sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+    "size": 3627,
+    "skill_manual": null
+  }
+}

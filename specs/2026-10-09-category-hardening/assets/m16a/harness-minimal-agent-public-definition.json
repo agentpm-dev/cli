@@ -1,0 +1,129 @@
+{
+  "tool_id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+  "tool_version_id": 164,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "harness-minimal-agent",
+  "tool_slug": "@zack/harness-minimal-agent",
+  "version": "0.1.2",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "template",
+    "name": "harness-minimal-agent",
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.2",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "template": {
+      "stack": ["workspace", "shell"],
+      "use_case": "harness-start",
+      "variables": [
+        {
+          "name": "project_name",
+          "default": "harness-minimal-agent",
+          "required": true,
+          "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets."
+        },
+        {
+          "name": "workspace_label",
+          "default": "Minimal Harness Agent",
+          "required": true,
+          "description": "Human-readable label shown in the generated README and Harness TUI header."
+        },
+        {
+          "name": "default_user_scope",
+          "default": "local-maintainer",
+          "required": true,
+          "description": "Default local user scope value used by the sample Harness config."
+        },
+        {
+          "name": "default_repository_scope",
+          "default": "agentpm-dev/agentpm-examples",
+          "required": true,
+          "description": "Default local repository scope value used by the sample Harness config."
+        },
+        {
+          "name": "openai_model",
+          "default": "gpt-4o-mini",
+          "required": true,
+          "description": "Default OpenAI model identifier used by agentpm.harness.json. Set credentials at runtime, not as a template variable."
+        },
+        {
+          "name": "ollama_model",
+          "default": "llama3.1",
+          "required": true,
+          "description": "Default local Ollama model identifier used by agentpm.ollama.harness.json."
+        }
+      ],
+      "files_root": "template",
+      "entrypoints": [
+        {
+          "label": "Create local env file",
+          "command": "cp .env.local.example .env.local"
+        },
+        {
+          "label": "Export local env for this shell",
+          "command": "set -a; source .env.local; set +a"
+        },
+        {
+          "label": "Check Harness readiness",
+          "command": "agentpm harness --json"
+        },
+        {
+          "label": "Open the Harness TUI",
+          "command": "agentpm harness"
+        },
+        {
+          "label": "Run one headless prompt",
+          "command": "agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json"
+        }
+      ],
+      "dependencies": {
+        "tools": [],
+        "agents": [
+          {
+            "name": "@zack/devwork-copilot",
+            "version": "0.1.11"
+          }
+        ]
+      },
+      "display_name": "Minimal Harness Agent",
+      "execution_surfaces": ["agentpm-harness"]
+    },
+    "description": "Minimal AgentPM Harness starter that installs one published Agent package and runs it through the reference Harness TUI or headless CLI."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Minimal AgentPM Harness starter that installs one published Agent package and runs it through the reference Harness TUI or headless CLI.",
+  "latest_published_ts": "2026-12-11T02:36:54.867625Z",
+  "latest_version": "0.1.2",
+  "installs_last_7d": 0,
+  "installs_all_time": 7,
+  "star_count": 1,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [],
+  "resolved_agent_dependencies": [
+    {
+      "tool_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "tool_version_id": 155,
+      "tool_slug": "@zack/devwork-copilot",
+      "version": "0.1.11"
+    }
+  ],
+  "resolved_skill_dependencies": [],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

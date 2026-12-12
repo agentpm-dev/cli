@@ -1,0 +1,82 @@
+{
+  "tool_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+  "tool_version_id": 162,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "research-console",
+  "tool_slug": "@zack/research-console",
+  "version": "0.1.3",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "agent",
+    "name": "research-console",
+    "tools": [
+      {
+        "name": "@zack/translate-text",
+        "version": "0.1.5"
+      }
+    ],
+    "readme": "README.md",
+    "skills": [
+      {
+        "name": "@zack/research-brief-playbook",
+        "version": "0.1.1"
+      }
+    ],
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "version": "0.1.3",
+    "examples": [
+      {
+        "title": "Summarize a webpage",
+        "prompt": "Fetch a public article, extract the main content, and return a concise summary with key takeaways."
+      },
+      {
+        "title": "Research a source set",
+        "prompt": "Crawl a small set of public pages, convert useful documents, extract tables where relevant, and produce a structured research brief."
+      }
+    ],
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "description": "Research assistant for crawling public sources, extracting structured content, and producing concise summaries."
+  },
+  "runtime": null,
+  "python_resolution": null,
+  "description": "Research assistant for crawling public sources, extracting structured content, and producing concise summaries.",
+  "latest_published_ts": "2026-12-10T03:02:17.788212Z",
+  "latest_version": "0.1.3",
+  "installs_last_7d": 0,
+  "installs_all_time": 5,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": [
+    {
+      "tool_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "tool_version_id": 159,
+      "tool_slug": "@zack/translate-text",
+      "version": "0.1.5"
+    }
+  ],
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": [
+    {
+      "tool_id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+      "tool_version_id": 154,
+      "tool_slug": "@zack/research-brief-playbook",
+      "version": "0.1.1"
+    }
+  ],
+  "resolved_knowledge_dependencies": [],
+  "resolved_memory_dependencies": [],
+  "resolved_profile_dependencies": [],
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

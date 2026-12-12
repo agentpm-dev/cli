@@ -1,0 +1,87 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "workspace": "agent-app-python",
+      "label": "sdk-five-tools",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "agent-app-node",
+      "label": "sdk-five-tools",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "agent-app-ops-python",
+      "label": "sdk-composition",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "app-harness-minimal-agent",
+      "label": "preflight",
+      "exit_code": 1,
+      "required_zero_exit": false
+    },
+    {
+      "workspace": "app-harness-provider-lab",
+      "label": "preflight",
+      "exit_code": 0,
+      "required_zero_exit": false
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "label": "preflight",
+      "exit_code": 1,
+      "required_zero_exit": false
+    },
+    {
+      "workspace": "app-mcp-tool-server",
+      "label": "preflight",
+      "exit_code": 1,
+      "required_zero_exit": false
+    },
+    {
+      "workspace": "agent-app-research-node",
+      "label": "preflight",
+      "exit_code": 1,
+      "required_zero_exit": false
+    },
+    {
+      "workspace": "app-harness-provider-lab",
+      "label": "knowledge-process-selected-version",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "app-mcp-tool-server",
+      "label": "http-mcp-tools-list",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "label": "fixture-workspace-real-frozen-install",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "label": "shell-syntax",
+      "exit_code": 0,
+      "required_zero_exit": true
+    },
+    {
+      "workspace": "app-cli-automation-worker",
+      "label": "actual-cli-shell-pipeline",
+      "exit_code": 0,
+      "required_zero_exit": true
+    }
+  ],
+  "registry_installs": "real agentpm commands only",
+  "provider_requests": "one loopback fixture, no live calls",
+  "publications": 0,
+  "live_provider_calls": 0
+}

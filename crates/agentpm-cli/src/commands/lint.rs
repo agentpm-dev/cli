@@ -45,8 +45,8 @@ pub struct LintArgs {
     #[arg(long, conflicts_with_all = ["apds", "fix", "schema"])]
     legacy: bool,
 
-    /// APDS validation scope (defaults to standalone)
-    #[arg(long, value_enum, conflicts_with_all = ["schema", "fix"])]
+    /// Validation scope for the manifest's declared standard (defaults to standalone)
+    #[arg(long, value_name = "SCOPE", value_enum, conflicts_with_all = ["schema", "fix"])]
     apds: Option<Level>,
 
     /// Local selected-dependency graph JSON for --apds resolved

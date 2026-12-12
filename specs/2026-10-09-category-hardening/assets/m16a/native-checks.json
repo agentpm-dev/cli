@@ -1,0 +1,73 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "check": "web-tests",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "test"],
+      "exit_code": 0
+    },
+    {
+      "check": "web-typecheck",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "typecheck"],
+      "exit_code": 0
+    },
+    {
+      "check": "web-lint",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "lint"],
+      "exit_code": 0
+    },
+    {
+      "check": "api-tests",
+      "repository": "agentpm-api",
+      "command": [".venv/bin/python", "-m", "pytest", "-q"],
+      "exit_code": 0
+    },
+    {
+      "check": "cli-authoring-publishing",
+      "repository": "agentpm",
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "agentpm-cli",
+        "--test",
+        "authoring",
+        "--test",
+        "ci_publishing"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "web_tests": {
+    "passed": 1157,
+    "files": 143
+  },
+  "api_tests": {
+    "passed": 1078,
+    "skipped": 218,
+    "subtests_passed": 530
+  },
+  "final_guide_tests": {
+    "passed": 7,
+    "command": [
+      "pnpm",
+      "test",
+      "--",
+      "src/components/docs/FirstRunAgentGuide.test.tsx",
+      "src/components/docs/FirstRunTemplateGuide.test.tsx"
+    ],
+    "exit_code": 0
+  },
+  "python_hooks": "api-hooks.log",
+  "review_guard_followup": {
+    "focused_tests_passed": 9,
+    "subtests_passed": 29,
+    "reported_mutations_caught": 3,
+    "production_behavior_changed": false,
+    "evidence": "review-guard-mutations.json",
+    "hooks": "review-guard-hooks.log"
+  }
+}

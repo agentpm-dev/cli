@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-11T15:52:38.577988+00:00",
+  "source": "owner-reported",
+  "visual_acceptance": "passed",
+  "statement": "Also passes my visual acceptance, you can mark my acceptance as well.",
+  "hosted_ci": "passed",
+  "ci_statement": "All CI has passed.",
+  "ci_observed_at": "2026-12-11T21:16:44.211952+00:00",
+  "ci_evidence": "Owner-reported; no CI run/SHA independently fetched."
+}

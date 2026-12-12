@@ -1,0 +1,5 @@
+
+> agentpm-examples-agent-app-research-node@0.1.0 sdk:smoke /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node
+> tsx src/sdk-smoke.ts
+
+ ELIFECYCLE  Command failed with exit code 1.

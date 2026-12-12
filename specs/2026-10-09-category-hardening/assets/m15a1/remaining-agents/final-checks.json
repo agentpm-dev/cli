@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/ops-console",
+      "version": "0.1.6",
+      "target_unused": true,
+      "old_digest_unchanged": true,
+      "original_graph_frozen_after_dependency_publication": true,
+      "binding_and_workflow_contracts_unchanged": true,
+      "card_snippet_unchanged_latest_stable": true,
+      "readme_relative_links_and_shell_syntax": "pass",
+      "readiness_diagnostic_codes": [
+        "legacy_standard_inferred",
+        "missing_consumer_context",
+        "profile_min_context_unverified",
+        "profile_required_capability_unavailable",
+        "profile_recommended_capability_unverified",
+        "model_not_configured",
+        "unresolved_runtime_scope",
+        "unresolved_runtime_scope"
+      ],
+      "readiness_diagnostics_only_no_execution": true,
+      "final_archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "final_archive_bytes": 2676,
+      "readiness_status": "failed",
+      "expected_setup_or_no_loop_gate_verified": true
+    },
+    {
+      "identity": "@zack/research-console",
+      "version": "0.1.3",
+      "target_unused": true,
+      "old_digest_unchanged": true,
+      "original_graph_frozen_after_dependency_publication": true,
+      "binding_and_workflow_contracts_unchanged": true,
+      "card_snippet_unchanged_latest_stable": true,
+      "readme_relative_links_and_shell_syntax": "pass",
+      "readiness_diagnostic_codes": ["agent_missing_loop"],
+      "readiness_diagnostics_only_no_execution": true,
+      "final_archive_sha256": "026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+      "final_archive_bytes": 1937,
+      "readiness_status": "failed",
+      "expected_setup_or_no_loop_gate_verified": true
+    }
+  ],
+  "observed_at": "2026-12-10T02:59:04.644720+00:00",
+  "provider_calls": 0,
+  "publications": 0
+}

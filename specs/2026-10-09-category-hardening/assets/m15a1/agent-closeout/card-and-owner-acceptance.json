@@ -1,0 +1,108 @@
+{
+  "status": "pass",
+  "observed_at": "2026-12-10T03:08:13.421160+00:00",
+  "owner_readme_visual_acceptance": true,
+  "owner_readme_visual_surface": "local Markdown preview",
+  "owner_web_acceptance": true,
+  "github_camo_acceptance": "Completed after source push: owner confirms all three Cards look good on GitHub.",
+  "github_write_operations": 0,
+  "packages": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "version": "0.1.11",
+      "generated_latest_markdown_preserved": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)",
+      "api_latest_selects_published_version": "0.1.11",
+      "image": {
+        "url": "https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png",
+        "http_status": 200,
+        "png_bytes": 78655,
+        "width": 1200,
+        "height": 630,
+        "sha256": "e9f7f085682784cc50679edd925b64ec7e4cc45da1e6359487cae0931d156089",
+        "response_headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"48a2a5786bc2949868220552152dd8967ef25b85fd91fb6c222129a1b8a5bc17\"",
+          "Age": null
+        }
+      },
+      "detail": {
+        "url": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview",
+        "final_url": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview",
+        "http_status": 200
+      },
+      "github_camo_checked": false,
+      "proxy_cache_note": "Direct image headers observed; GitHub Camo cache not measured yet."
+    },
+    {
+      "identity": "@zack/ops-console",
+      "version": "0.1.6",
+      "generated_latest_markdown_preserved": "[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)",
+      "api_latest_selects_published_version": "0.1.6",
+      "image": {
+        "url": "https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png",
+        "http_status": 200,
+        "png_bytes": 76199,
+        "width": 1200,
+        "height": 630,
+        "sha256": "0e9d2c53b872df04f7970f0c7aa548a9c1bb025c17675be62daefe9a4eda4d18",
+        "response_headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"f10a81849efcb78af519cc8f4ed76f566e688a2baf46566a37ce519b51560b09\"",
+          "Age": null
+        }
+      },
+      "detail": {
+        "url": "https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview",
+        "final_url": "https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview",
+        "http_status": 200
+      },
+      "github_camo_checked": false,
+      "proxy_cache_note": "Direct image headers observed; GitHub Camo cache not measured yet."
+    },
+    {
+      "identity": "@zack/research-console",
+      "version": "0.1.3",
+      "generated_latest_markdown_preserved": "[![@zack/research-console - Agent Package Card](https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png)](https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview)",
+      "api_latest_selects_published_version": "0.1.3",
+      "image": {
+        "url": "https://agentpackagemanager.com/packages/f5ce78b4-384e-4611-b6ed-ea599dafc85e/latest/card.png",
+        "http_status": 200,
+        "png_bytes": 63948,
+        "width": 1200,
+        "height": 630,
+        "sha256": "b93407ceaa140ce1144574ea275b3174895b7539b1b6f467c261d5b7e9f15193",
+        "response_headers": {
+          "Content-Type": "image/png",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "ETag": "\"7ec1ad2dc20fe23d3125240a55f2657ea22470d9cd8a2a26fb9ff299a822448b\"",
+          "Age": null
+        }
+      },
+      "detail": {
+        "url": "https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview",
+        "final_url": "https://agentpackagemanager.com/agents/f5ce78b4-384e-4611-b6ed-ea599dafc85e/vlatest/overview",
+        "http_status": 200
+      },
+      "github_camo_checked": false,
+      "proxy_cache_note": "Direct image headers observed; GitHub Camo cache not measured yet."
+    }
+  ],
+  "owner_github_readme_acceptance": {
+    "status": "accepted",
+    "source": "owner-reported",
+    "owner_statement": "Verified, and all 3 cards look good on Github",
+    "recorded_at": "2026-12-10T03:14:30.640059+00:00",
+    "surface": "actual GitHub README rendering",
+    "agent_identities": [
+      "@zack/devwork-copilot",
+      "@zack/ops-console",
+      "@zack/research-console"
+    ],
+    "builder_browser_verification": false,
+    "exact_camo_cache_timings_supplied": false,
+    "additional_private_or_viewport_checks_reported": false
+  },
+  "builder_github_camo_verification": false
+}

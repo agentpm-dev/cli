@@ -1,0 +1,309 @@
+[
+  {
+    "workspace": "agent-app-devwork-python",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-devwork-python",
+    "label": "native-tests",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-devwork-python",
+    "label": "sdk-smoke",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "app.sdk_smoke"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-python",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-python",
+    "label": "orchestration-imports",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-c",
+      "from langchain.agents import AgentExecutor, create_react_agent; from langchain import hub; import app.callbacks"
+    ],
+    "exit_code": 1
+  },
+  {
+    "workspace": "agent-app-ops-python",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-ops-python",
+    "label": "native-tests",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-ops-python",
+    "label": "orchestration-imports",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-c",
+      "from langchain.agents import create_agent; import app.tooling"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-support-assistant-workspace",
+    "label": "uv-sync",
+    "argv": [
+      "uv",
+      "sync",
+      "--python",
+      "3.11"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-support-assistant-workspace",
+    "label": "native-tests",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-support-assistant-workspace",
+    "label": "sdk-no-key",
+    "argv": [
+      "uv",
+      "run",
+      "--python",
+      "3.11",
+      "python",
+      "-B",
+      "app/main.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-node",
+    "label": "pnpm-install",
+    "argv": [
+      "pnpm",
+      "install",
+      "--ignore-workspace"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-node",
+    "label": "build",
+    "argv": [
+      "pnpm",
+      "build"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-node",
+    "label": "typecheck",
+    "argv": [
+      "pnpm",
+      "exec",
+      "tsc",
+      "--noEmit"
+    ],
+    "exit_code": 2
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "pnpm-install",
+    "argv": [
+      "pnpm",
+      "install",
+      "--ignore-workspace"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "build",
+    "argv": [
+      "pnpm",
+      "build"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "typecheck",
+    "argv": [
+      "pnpm",
+      "exec",
+      "tsc",
+      "--noEmit"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "native-tests",
+    "argv": [
+      "pnpm",
+      "test"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "agent-app-research-node",
+    "label": "sdk-smoke",
+    "argv": [
+      "pnpm",
+      "sdk:smoke"
+    ],
+    "exit_code": 1
+  },
+  {
+    "workspace": "app-harness-provider-lab",
+    "label": "native-tests",
+    "argv": [
+      "pnpm",
+      "test"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "app-harness-provider-lab",
+    "label": "bindings-idempotence",
+    "argv": [
+      "pnpm",
+      "setup:bindings"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "app-cli-automation-worker",
+    "label": "native-tests",
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "app-harness-minimal-agent",
+    "label": "native-tests",
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "workspace": "app-mcp-tool-server",
+    "label": "native-tests",
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0
+  }
+]

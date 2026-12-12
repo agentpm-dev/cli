@@ -1,0 +1,10 @@
+{
+  "audit_exit_code": 1,
+  "finding": "Archive contains seven files; source checkout contains ten. Three authored source Markdown files are not selected by the existing Knowledge packager.",
+  "omitted_source_paths": [
+    "knowledge/source-docs/comment-style.md",
+    "knowledge/source-docs/labeling-guide.md",
+    "knowledge/source-docs/triage-rules.md"
+  ],
+  "resolution": "Clarified README source-checkout versus packaged content and installed-source availability. Preserved source documents, corpus/provenance paths and existing packaging behavior. Rerun audit against the final archive with this explicit expected content set."
+}

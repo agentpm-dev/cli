@@ -1,0 +1,219 @@
+{
+  "observed_at": "2026-12-10T02:15:04.094279+00:00",
+  "status": "pass",
+  "commands": [
+    {
+      "label": "components-0.1.1-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "component-publication-check"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.1-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.1-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.1-knowledge-inspect",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "knowledge",
+        "inspect",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa/.agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.1-memory-inspect",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "memory",
+        "inspect",
+        "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa/.agentpm/memory/zack/devwork-maintainer-state/0.1.1",
+        "--json"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.0-init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "component-publication-check"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.0-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "exit_code": 0
+    },
+    {
+      "label": "components-0.1.0-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "exit_code": 0
+    },
+    {
+      "label": "historical-research-after-new-skill-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-historical-research-y_uw4xgy",
+      "exit_code": 0
+    }
+  ],
+  "packages": [
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "digest": "sha256:2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "declared",
+      "source_matching_files": [
+        "agent.json",
+        "knowledge/chunks.jsonl",
+        "knowledge/sources.jsonl",
+        "knowledge/embeddings/default.f32",
+        "knowledge/indexes/default/metadata.json",
+        "knowledge/provenance/sources-manifest.json",
+        "README.md"
+      ],
+      "source_differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "version": "0.1.1",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "digest": "sha256:271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "declared",
+      "source_matching_files": [
+        "agent.json",
+        "schemas/follow-up-note.schema.json",
+        "schemas/maintainer-preference.schema.json",
+        "schemas/work-thread.schema.json",
+        "memory/build.json",
+        "memory/contracts/index.json",
+        "memory/contracts/active_work_threads.work_thread.schema.json",
+        "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+        "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+        "README.md"
+      ],
+      "source_differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "version": "0.1.1",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "digest": "sha256:7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "declared",
+      "source_matching_files": ["agent.json", "README.md"],
+      "source_differences": []
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "version": "0.1.1",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.1-deciuxsa",
+      "digest": "sha256:95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "declared",
+      "source_matching_files": ["agent.json", "README.md"],
+      "source_differences": []
+    },
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "version": "0.1.0",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "digest": "sha256:47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "version": "0.1.0",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "digest": "sha256:ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "version": "0.1.0",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "digest": "sha256:66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "legacy_inferred"
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "version": "0.1.0",
+      "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-components-0.1.0-27dbyrxz",
+      "digest": "sha256:8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+      "frozen_lock_byte_identical": true,
+      "trusted_signature_and_attestation": true,
+      "standard_origin": "legacy_inferred"
+    }
+  ],
+  "builder_publications": 0,
+  "tool_or_provider_executions": 0,
+  "historical_research_graph_frozen_after_new_skill": true
+}

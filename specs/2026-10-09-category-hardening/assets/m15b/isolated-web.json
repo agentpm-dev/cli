@@ -1,0 +1,8 @@
+{
+  "snapshot": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15b-web-52wx_a1y",
+  "fixture_api_port": 53368,
+  "browser_port": 4327,
+  "mode_file": "/private/tmp/m15b-browser-mode.json",
+  "scope": "Real Next routes with isolated local API fixtures; no live account/provider actions.",
+  "build_exit_code": 0
+}

@@ -1,0 +1,19 @@
+
+> generated-project@0.1.0 test /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project
+> node --test
+
+TAP version 13
+# Subtest: research assistant loads tools from the generated local manifest
+ok 1 - research assistant loads tools from the generated local manifest
+  ---
+  duration_ms: 1.954375
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 55.035291

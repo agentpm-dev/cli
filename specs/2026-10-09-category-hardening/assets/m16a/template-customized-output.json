@@ -1,0 +1,4 @@
+{
+  "markdown": "# Daily Brief\n\nSource: sample-inputs/daily-notes.md\n\nThe billing queue has stabilized following an increase in worker capacity, leading to a return to normalcy in checkout errors. It is essential for the next shift to monitor retry rates closely and ensure that the overnight import process is completed successfully.\n",
+  "sha256": "307934639f5275cbbdafb193662521d038daf5394e9245b3176578770dc2f9c3"
+}

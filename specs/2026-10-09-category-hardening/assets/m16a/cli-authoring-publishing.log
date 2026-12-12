@@ -1,0 +1,37 @@
+
+running 16 tests
+test scaffold_does_not_follow_existing_generated_file_or_directory_symlinks ... ok
+test fresh_agent_is_valid_but_harness_reports_missing_loop ... ok
+test lint_and_publish_share_human_context_ordering_and_preserve_machine_report_fields ... ok
+test tool_init_keeps_existing_source_content ... ok
+test export_preserves_source_and_declares_standard_in_fresh_skills ... ok
+test tool_init_creates_a_runnable_minimal_json_echo_and_packages_its_source ... ok
+test knowledge_write_preserves_standard_and_schema_fields_outside_the_typed_manifest ... ok
+test secondary_file_and_staging_collisions_fail_before_creating_manifest ... ok
+test new_declares_root_and_guides_migration_without_rewriting_template_agents ... ok
+test missing_literal_tool_files_block_publish_without_a_partial_artifact ... ok
+test new_preserves_standard_in_template_agents_and_still_blocks_unknown_keys ... ok
+test descriptions_round_trip_without_replacing_user_placeholders ... ok
+test standard_survives_content_builds_and_dry_run_archives_for_all_eight_kinds ... ok
+test default_and_explicit_scaffolds_match_snapshots_and_lint_offline ... ok
+test invalid_input_leaves_output_uncreated_and_existing_files_untouched ... ok
+test all_eight_init_commands_lint_clean_and_validate_the_standard_selector ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.15s
+
+
+running 8 tests
+test machine_failure_preserves_typed_payload_diagnostics ... ok
+test python_package_binds_discovered_readme_and_declared_license_even_outside_files ... ok
+test machine_bundle_is_relocatable_and_changed_bytes_fail_before_network ... ok
+test native_packaging_records_platform_permission_behavior_without_relabeling ... ok
+test saved_build_rechecks_the_pinned_schema_even_when_all_byte_digests_agree ... ok
+test python_declared_display_errors_fail_package_and_publish_dry_run ... ok
+test headless_signing_errors_are_actionable_and_do_not_leak_secrets_or_key_paths ... ok
+test real_cli_headless_signing_publishes_complete_v2_inventory_and_legacy_v1 ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.03s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.81s
+     Running tests/authoring.rs (target/debug/deps/authoring-0a7c532bae8f9ec4)
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-85041da5e44cfaca)

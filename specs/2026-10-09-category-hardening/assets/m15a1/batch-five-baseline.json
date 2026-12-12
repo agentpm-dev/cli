@@ -1,0 +1,91 @@
+{
+  "observed_at": "2026-12-09T23:46:26.807049+00:00",
+  "anonymous_get_only": true,
+  "packages": [
+    {
+      "package": "devwork-maintainer-guide",
+      "id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "previous_releases": [
+        {
+          "version": "0.1.0",
+          "artifact_digest": "sha256:47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+          "display_sha": "47e2\u2026bf52",
+          "release_digest": null,
+          "artifacts": [],
+          "registry_attested": true,
+          "author_signature_count": 1
+        }
+      ]
+    },
+    {
+      "package": "devwork-maintainer-state",
+      "id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "previous_releases": [
+        {
+          "version": "0.1.0",
+          "artifact_digest": "sha256:ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+          "display_sha": "ccde\u2026bc37",
+          "release_digest": null,
+          "artifacts": [],
+          "registry_attested": true,
+          "author_signature_count": 1
+        }
+      ]
+    },
+    {
+      "package": "devwork-maintainer-style",
+      "id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "previous_releases": [
+        {
+          "version": "0.1.0",
+          "artifact_digest": "sha256:66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+          "display_sha": "66a5\u20269164",
+          "release_digest": null,
+          "artifacts": [],
+          "registry_attested": true,
+          "author_signature_count": 1
+        }
+      ]
+    },
+    {
+      "package": "devwork-triage-loop",
+      "id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "previous_releases": [
+        {
+          "version": "0.1.0",
+          "artifact_digest": "sha256:8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+          "display_sha": "8c7b\u2026cafb",
+          "release_digest": null,
+          "artifacts": [],
+          "registry_attested": true,
+          "author_signature_count": 1
+        }
+      ]
+    },
+    {
+      "package": "research-brief-playbook",
+      "id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+      "target_version": "0.1.1",
+      "target_available": true,
+      "previous_releases": [
+        {
+          "version": "0.1.0",
+          "artifact_digest": "sha256:489df46676a08fb7cdbed860345c8107623b3cd0456e721329e0a9820b8086a2",
+          "display_sha": "489d\u202686a2",
+          "release_digest": null,
+          "artifacts": [],
+          "registry_attested": true,
+          "author_signature_count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "width": 1440,
+      "keyboard_copy_toggle_disclosure": "pass",
+      "copy_live_announcement": "pass",
+      "focus_retained": "pass"
+    },
+    {
+      "width": 320,
+      "keyboard_copy_toggle_disclosure": "pass",
+      "copy_live_announcement": "pass",
+      "focus_retained": "pass"
+    }
+  ]
+}

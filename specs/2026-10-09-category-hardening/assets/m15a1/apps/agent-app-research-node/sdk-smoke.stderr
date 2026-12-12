@@ -1,0 +1,14 @@
+/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules/.pnpm/@agentpm+sdk@0.1.18/node_modules/@agentpm/sdk/src/index.ts:942
+    throw new Error(`Skill "${spec}" not found in .agentpm/skills (or overrides).`);
+          ^
+
+
+Error: Skill "@zack/research-brief-playbook@0.1.1" not found in .agentpm/skills (or overrides).
+    at resolveSkillRoot (/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules/.pnpm/@agentpm+sdk@0.1.18/node_modules/@agentpm/sdk/src/index.ts:942:11)
+    at loadSkill (/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/node_modules/.pnpm/@agentpm+sdk@0.1.18/node_modules/@agentpm/sdk/src/index.ts:2068:47)
+    at <anonymous> (/Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-research-node/src/sdk-smoke.ts:6:21)
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.2

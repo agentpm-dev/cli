@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+    "lint",
+    "--strict",
+    "--apds",
+    "packaged",
+    "--package-root",
+    ".",
+    "--format",
+    "json"
+  ],
+  "cwd": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-state/unpacked",
+  "environment": {
+    "AGENTPM_TELEMETRY": "0",
+    "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+  },
+  "started_at": "2026-12-09T23:48:08.228438+00:00",
+  "finished_at": "2026-12-09T23:48:08.253123+00:00",
+  "exit_code": 0
+}

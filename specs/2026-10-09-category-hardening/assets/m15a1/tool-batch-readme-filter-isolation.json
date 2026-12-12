@@ -1,0 +1,55 @@
+{
+  "observed_at": "2026-12-10T01:48:10.307744+00:00",
+  "endpoint": "https://api.agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/0.1.11/health",
+  "no_credentials_or_mutation_handler": true,
+  "results": [
+    {
+      "case": "unit-test-command",
+      "content": "uv run python -m unittest discover -s tests -p 'test_*.py'",
+      "status": 405,
+      "ray_id": "a67895ed9c1d5345-DEN"
+    },
+    {
+      "case": "redirect-command",
+      "content": "uv run python -u -m table_extract < input.json",
+      "status": 405,
+      "ray_id": "a67895ee9aa5ea6c-DEN"
+    },
+    {
+      "case": "module-command",
+      "content": "python -u -m table_extract",
+      "status": 405,
+      "ray_id": "a67895ef68bea5f9-DEN"
+    },
+    {
+      "case": "uv-module-command",
+      "content": "uv run python -u -m table_extract",
+      "status": 405,
+      "ray_id": "a67895f04afee66e-DEN"
+    },
+    {
+      "case": "agentpm-command",
+      "content": "agentpm run @zack/table-extract@0.1.1 --input-file input.json",
+      "status": 405,
+      "ray_id": "a67895f15face743-DEN"
+    },
+    {
+      "case": "html-example",
+      "content": "<table><tr><th>Name</th></tr><tr><td>Ada</td></tr></table>",
+      "status": 405,
+      "ray_id": "a67895f289ff1f30-DEN"
+    },
+    {
+      "case": "unit-test-without-glob",
+      "content": "uv run python -m unittest discover -s tests",
+      "status": 405,
+      "ray_id": "a67895f359dde736-DEN"
+    },
+    {
+      "case": "baseline-end",
+      "content": "Ordinary package documentation.",
+      "status": 405,
+      "ray_id": "a67895f45a435521-DEN"
+    }
+  ]
+}

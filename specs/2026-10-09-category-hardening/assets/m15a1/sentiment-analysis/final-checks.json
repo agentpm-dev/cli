@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "final_artifact_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+  "final_source_matches_archive": true,
+  "portable_resolution_matches_prepared_lock": true,
+  "project_manifest_versions_and_dependencies_agree": true,
+  "task_order": "sentiment immediately before support",
+  "explicit_package_count": 28,
+  "support_payload_unchanged": true,
+  "consumer_sources_unchanged": true,
+  "native_formatters": "Black/Prettier checked separately",
+  "publications": 0
+}

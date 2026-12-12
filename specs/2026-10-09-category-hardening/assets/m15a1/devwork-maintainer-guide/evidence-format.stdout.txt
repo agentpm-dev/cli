@@ -1,0 +1,7 @@
+source-before.json 20ms (unchanged)
+commands.json 7ms (unchanged)
+invariants.json 3ms
+archive-initial-finding.json 0ms (unchanged)
+summary.json 1ms (unchanged)
+handoff.md 25ms
+final-checks.json 1ms (unchanged)

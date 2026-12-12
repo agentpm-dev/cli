@@ -1,0 +1,70 @@
+{
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m16a-template-2hvfcusc/my-project",
+  "commands": [
+    {
+      "label": "template-new",
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "new",
+        "@zack/cli-automation-worker@0.1.1",
+        "my-project",
+        "--var",
+        "project_name=my-project",
+        "--var",
+        "workflow_label=Daily Brief"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.301,
+      "expected_exit_code": 0
+    },
+    {
+      "label": "template-frozen",
+      "argv": ["/opt/homebrew/bin/agentpm", "install", "--frozen"],
+      "exit_code": 0,
+      "elapsed_seconds": 1.998,
+      "expected_exit_code": 0
+    },
+    {
+      "label": "template-tests",
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.094,
+      "expected_exit_code": 0
+    },
+    {
+      "label": "template-no-key",
+      "argv": ["bash", "scripts/run-daily-brief.sh"],
+      "exit_code": 1,
+      "elapsed_seconds": 0.927,
+      "expected_exit_code": 1
+    },
+    {
+      "label": "template-plain-lint",
+      "argv": ["/opt/homebrew/bin/agentpm", "lint"],
+      "exit_code": 0,
+      "elapsed_seconds": 0.034,
+      "expected_exit_code": 0
+    },
+    {
+      "label": "template-live",
+      "argv": ["bash", "scripts/run-daily-brief.sh"],
+      "exit_code": 0,
+      "elapsed_seconds": 4.519,
+      "expected_exit_code": 0
+    }
+  ],
+  "status": "pass",
+  "live_model_requests": 1,
+  "model_usage": null,
+  "historical_probe_evidence": "implementation-probes.json",
+  "non_model_external_service_requests": 0
+}

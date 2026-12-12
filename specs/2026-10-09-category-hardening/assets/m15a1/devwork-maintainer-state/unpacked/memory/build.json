@@ -1,0 +1,27 @@
+{
+  "agentpm_version": "0.1.47",
+  "built_at": "2026-12-09T23:46:53Z",
+  "contract_count": 3,
+  "contracts_hash": "sha256:d88165e7f6d8c0e00fff10f5626a4dd2fb3acadb193307db0d3b1390b73ca519",
+  "contracts_index_hash": "sha256:61d5c46ce904e6229b06bbd19068d8034dd6083eb4801cf57882ace9fd0b2cd9",
+  "format_version": 1,
+  "manifest_path": "agent.json",
+  "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02",
+  "source_manifest_hash": "sha256:276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+  "source_schemas": [
+    {
+      "path": "schemas/follow-up-note.schema.json",
+      "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+    },
+    {
+      "path": "schemas/maintainer-preference.schema.json",
+      "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+    },
+    {
+      "path": "schemas/work-thread.schema.json",
+      "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+    }
+  ],
+  "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+  "type": "agentpm-memory-contracts"
+}

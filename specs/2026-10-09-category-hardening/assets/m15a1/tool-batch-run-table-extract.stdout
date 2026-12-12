@@ -1,0 +1,1 @@
+{"output":{"detected_count":1,"metadata":{"source_type":"csv"},"ok":true,"tables":[{"columns":["name","score"],"rows":[{"name":"Ada","score":"5"}]}],"warnings":[]},"schema_version":1,"status":"success","tool":{"package":"@zack/table-extract","version":"0.1.1"}}

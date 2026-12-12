@@ -1,0 +1,54 @@
+
+zack-workspace
+Generated multi-agent workspace example
+Sample thread: /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/sample-inputs/support-thread.md
+
+Workspace manifests:
+- agent.json
+- agents/answer-drafter.agent.json
+- agents/escalation-reviewer.agent.json
+
+Published agent roots:
+- @zack/ops-console@0.1.6@0.1.6
+
+Root loop dependency:
+- @zack/support-escalation-loop@0.1.0
+
+Root knowledge dependencies:
+- @zack/support-response-handbook@0.1.0
+
+Root memory dependencies:
+- @zack/support-customer-state@0.1.0
+
+Root profile dependencies:
+- @zack/support-response-style@0.1.0
+
+Installed loop details:
+- Package: @zack/support-escalation-loop@0.1.0
+- Entry phase: triage
+- Phases: 3
+- Transitions: 6
+
+Installed knowledge details:
+- Package: @zack/support-response-handbook@0.1.0
+- Mode: context
+- Documents: 3
+  - /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.0/knowledge/docs/response-principles.md
+  - /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.0/knowledge/docs/escalation-guidelines.md
+  - /Users/zackhine/projects/agentpm-project/agentpm-examples/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.0/knowledge/docs/message-templates.md
+
+Installed memory details:
+- Package: @zack/support-customer-state@0.1.0
+- Spaces: customer_state
+- Operations: 2
+- Contracts: 1
+- Customer state contract required fields: id, record_type, space, scope, schema_version, created_at, content
+
+Installed profile details:
+- Package: @zack/support-response-style@0.1.0
+- Role: Customer support responder
+- Objectives: 3
+- Constraints: 3
+- Tone: calm, direct, empathetic
+
+No OPENAI_API_KEY found. Skipping the illustrative summary step.

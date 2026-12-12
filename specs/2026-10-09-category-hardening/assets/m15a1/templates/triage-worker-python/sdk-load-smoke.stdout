@@ -1,0 +1,1 @@
+{"agent": "0.1.6", "loaded_tools": 5, "tool_versions": [["csv-query", "0.1.5"], ["json-transform", "0.1.2"], ["slack-post-message", "0.1.3"], ["github-issues", "0.1.2"], ["summarize-text", "0.1.11"]]}

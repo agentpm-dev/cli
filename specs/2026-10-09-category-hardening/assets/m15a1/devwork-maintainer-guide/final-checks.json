@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "diff_check_argv": [
+    "git",
+    "diff",
+    "--check",
+    "--",
+    "knowledge-packages/devwork-maintainer-guide"
+  ],
+  "diff_check_exit_code": 0,
+  "original_source_file_set_preserved": true,
+  "all_eight_knowledge_files_byte_identical": true,
+  "readme_has_no_base_url_or_telemetry_overrides": true,
+  "final_archive_matches_final_readme_and_recorded_digest": true,
+  "main_reported_all_five_old_release_trusted_installs_passed": true,
+  "main_reported_all_five_target_versions_unused": true,
+  "publication_executed": false
+}

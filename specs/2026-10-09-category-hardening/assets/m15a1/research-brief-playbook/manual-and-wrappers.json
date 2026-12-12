@@ -1,0 +1,98 @@
+{
+  "manual_payloads": [
+    {
+      "script": "./scripts/fetch-page.sh",
+      "tool": "web-page-extract",
+      "version": "0.1.4",
+      "schema_valid": true
+    },
+    {
+      "script": "./scripts/crawl-site.sh",
+      "tool": "robots-aware-crawl",
+      "version": "0.1.3",
+      "schema_valid": true
+    },
+    {
+      "script": "./scripts/summarize-brief.sh",
+      "tool": "summarize-text",
+      "version": "0.1.11",
+      "schema_valid": true
+    }
+  ],
+  "wrapper_checks": [
+    {
+      "script": "fetch-page",
+      "args": [],
+      "delegation_correct": true
+    },
+    {
+      "script": "fetch-page",
+      "args": [
+        "{\"text\":\"notes\"}"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "fetch-page",
+      "args": [
+        "--input-file",
+        "payload.json"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "fetch-page",
+      "invalid_arity_rejected": true
+    },
+    {
+      "script": "crawl-site",
+      "args": [],
+      "delegation_correct": true
+    },
+    {
+      "script": "crawl-site",
+      "args": [
+        "{\"text\":\"notes\"}"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "crawl-site",
+      "args": [
+        "--input-file",
+        "payload.json"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "crawl-site",
+      "invalid_arity_rejected": true
+    },
+    {
+      "script": "summarize-brief",
+      "args": [],
+      "delegation_correct": true
+    },
+    {
+      "script": "summarize-brief",
+      "args": [
+        "{\"text\":\"notes\"}"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "summarize-brief",
+      "args": [
+        "--input-file",
+        "payload.json"
+      ],
+      "delegation_correct": true
+    },
+    {
+      "script": "summarize-brief",
+      "invalid_arity_rejected": true
+    }
+  ],
+  "live_tool_calls": 0,
+  "provider_calls": 0
+}

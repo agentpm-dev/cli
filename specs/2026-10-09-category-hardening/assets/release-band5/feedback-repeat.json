@@ -1,0 +1,246 @@
+{
+  "status": "pass",
+  "scope": "30 repeated real local candidate keyboard modal opens after explicit component hydration; does not prove the initial timeout cause",
+  "trials": [
+    {
+      "width": 1440,
+      "trial": 1,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 2,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 3,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 4,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 5,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 6,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 7,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 8,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 9,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 1440,
+      "trial": 10,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 1,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 2,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 3,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 4,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 5,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 6,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 7,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 8,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 9,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 390,
+      "trial": 10,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 1,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 2,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 3,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 4,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 5,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 6,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 7,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 8,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 9,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    },
+    {
+      "width": 320,
+      "trial": 10,
+      "reactPropsPresentAtArrival": true,
+      "opened": true,
+      "titleFocused": true,
+      "escapeAndReturn": true
+    }
+  ]
+}

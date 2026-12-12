@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "packages": [
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.1",
+      "exit_code": 0,
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/document-convert@0.1.1",
+        "--machine",
+        "--input",
+        "{\"path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-published-research-tools-duepv1_7/published-module-smoke.html\", \"to_format\": \"markdown\"}"
+      ],
+      "real_verified_release_state": true
+    },
+    {
+      "identity": "@zack/table-extract",
+      "version": "0.1.1",
+      "exit_code": 0,
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/table-extract@0.1.1",
+        "--machine",
+        "--input",
+        "{\"source_type\": \"csv\", \"csv_text\": \"name,score\\nAda,5\\n\"}"
+      ],
+      "real_verified_release_state": true
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.2",
+      "exit_code": 0,
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/markdown-chunk@0.1.2",
+        "--machine",
+        "--input",
+        "{\"text\": \"# Published fixture\\n\\nLocal input only.\", \"strategy\": \"hybrid\"}"
+      ],
+      "real_verified_release_state": true
+    }
+  ],
+  "local_selection_fixture_sidecars_used": false,
+  "live_network_or_provider_calls": 0
+}

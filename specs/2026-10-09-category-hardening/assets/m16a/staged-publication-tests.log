@@ -1,0 +1,8 @@
+..........                                                               [100%]
+=============================== warnings summary ===============================
+tests/test_apds_publish_integration.py: 18 warnings
+  /Users/zackhine/projects/agentpm-project/agentpm-api/app/tools/application/cli.py:2014: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    ns = Namespace.query.get(package_record.namespace_id)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 38 deselected, 18 warnings in 1.59s

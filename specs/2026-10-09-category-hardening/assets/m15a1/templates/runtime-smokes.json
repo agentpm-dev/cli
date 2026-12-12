@@ -1,0 +1,205 @@
+[
+  {
+    "check": "triage SDK load and LangChain wrappers",
+    "passed": true,
+    "details": "{\"agent\": \"0.1.6\", \"loaded_tools\": 5, \"tool_versions\": [[\"csv-query\", \"0.1.5\"], [\"json-transform\", \"0.1.2\"], [\"slack-post-message\", \"0.1.3\"], [\"github-issues\", \"0.1.2\"], [\"summarize-text\", \"0.1.11\"]]}\n"
+  },
+  {
+    "check": "provider Knowledge selected-version protocol",
+    "passed": true,
+    "details": [
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "service": "knowledge",
+        "kind": "initialized",
+        "id": "init",
+        "result": {
+          "registry_id": "reference-knowledge",
+          "ready": true,
+          "capabilities": {
+            "modes": [
+              "vector_query"
+            ],
+            "features": [
+              "citations"
+            ],
+            "packages": [
+              {
+                "package": "@zack/devwork-maintainer-guide",
+                "version": "0.1.1",
+                "corpus": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440",
+                "ready": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "service": "knowledge",
+        "kind": "response",
+        "id": "selected",
+        "result": {
+          "ok": true,
+          "package": "@zack/devwork-maintainer-guide",
+          "version": "0.1.1",
+          "mode": "vector_query",
+          "query": "maintainer context",
+          "results": [
+            {
+              "rank": 1,
+              "score": 0.91,
+              "chunk_id": "provider-lab-reference-1",
+              "source_id": "provider-lab-maintainer-guide",
+              "source_title": "Devwork Maintainer Guide Provider Pattern",
+              "source_uri": "agentpm://examples/devwork-maintainer-guide",
+              "text": "External KnowledgeRuntime providers answer Harness retrieve requests using the package, version, corpus, mode, query, and citation contract.",
+              "chunk_metadata": {
+                "package": "@zack/devwork-maintainer-guide",
+                "version": "0.1.1",
+                "corpus": "sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440"
+              }
+            }
+          ],
+          "citations": [
+            {
+              "chunk_id": "provider-lab-reference-1",
+              "source_id": "provider-lab-maintainer-guide",
+              "title": "Devwork Maintainer Guide Provider Pattern",
+              "uri": "agentpm://examples/devwork-maintainer-guide"
+            }
+          ]
+        }
+      },
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "service": "knowledge",
+        "kind": "error",
+        "id": "old",
+        "error": {
+          "code": "knowledge_provider_error",
+          "message": "request version 0.1.0 does not match 0.1.1",
+          "retryable": false
+        }
+      }
+    ]
+  },
+  {
+    "check": "MCP HTTP installed Tool inventory",
+    "passed": true,
+    "details": {
+      "expected": [
+        "zack__document_convert",
+        "zack__summarize_text",
+        "zack__translate_text"
+      ],
+      "actual": [
+        "zack__document_convert",
+        "zack__summarize_text",
+        "zack__translate_text"
+      ],
+      "response": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "result": {
+          "tools": [
+            {
+              "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "extract_metadata": {
+                    "default": true,
+                    "description": "Whether to include file and conversion metadata in the output.",
+                    "type": "boolean"
+                  },
+                  "path": {
+                    "description": "Path to the local document to convert.",
+                    "type": "string"
+                  },
+                  "to_format": {
+                    "default": "markdown",
+                    "description": "Desired output format for the converted document.",
+                    "enum": [
+                      "markdown",
+                      "text"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "path"
+                ],
+                "type": "object"
+              },
+              "name": "zack__document_convert"
+            },
+            {
+              "description": "Summarize long text to a concise abstract.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "max_words": {
+                    "default": 200,
+                    "maximum": 1000,
+                    "minimum": 50,
+                    "type": "integer"
+                  },
+                  "text": {
+                    "description": "The text to be summarized",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "type": "object"
+              },
+              "name": "zack__summarize_text"
+            },
+            {
+              "description": "Translate text into a target language using LLM.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "target_language": {
+                    "description": "The language to translate the text into",
+                    "type": "string"
+                  },
+                  "text": {
+                    "description": "The text to be translated",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text",
+                  "target_language"
+                ],
+                "type": "object"
+              },
+              "name": "zack__translate_text"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "check": "CLI worker shell syntax",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "CLI worker conversion to fixture summary",
+    "passed": true,
+    "details": {
+      "stdout": "[1/3] Converting source document...\n[2/3] Preparing summarize-text input...\n[3/3] Running summarization and writing markdown brief...\nWrote brief to /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project/outputs/daily-brief.md\n",
+      "stderr": "",
+      "summarizer_fixture_only": true,
+      "document_conversion": "real installed Tool"
+    }
+  }
+]

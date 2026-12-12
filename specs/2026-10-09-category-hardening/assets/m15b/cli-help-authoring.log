@@ -1,0 +1,33 @@
+
+running 16 tests
+test scaffold_does_not_follow_existing_generated_file_or_directory_symlinks ... ok
+test fresh_agent_is_valid_but_harness_reports_missing_loop ... ok
+test tool_init_keeps_existing_source_content ... ok
+test lint_and_publish_share_human_context_ordering_and_preserve_machine_report_fields ... ok
+test export_preserves_source_and_declares_standard_in_fresh_skills ... ok
+test tool_init_creates_a_runnable_minimal_json_echo_and_packages_its_source ... ok
+test secondary_file_and_staging_collisions_fail_before_creating_manifest ... ok
+test knowledge_write_preserves_standard_and_schema_fields_outside_the_typed_manifest ... ok
+test missing_literal_tool_files_block_publish_without_a_partial_artifact ... ok
+test new_declares_root_and_guides_migration_without_rewriting_template_agents ... ok
+test new_preserves_standard_in_template_agents_and_still_blocks_unknown_keys ... ok
+test descriptions_round_trip_without_replacing_user_placeholders ... ok
+test standard_survives_content_builds_and_dry_run_archives_for_all_eight_kinds ... ok
+test default_and_explicit_scaffolds_match_snapshots_and_lint_offline ... ok
+test invalid_input_leaves_output_uncreated_and_existing_files_untouched ... ok
+test all_eight_init_commands_lint_clean_and_validate_the_standard_selector ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.99s
+
+
+running 4 tests
+test hidden_schema_options_keep_actionable_preflight_errors_without_writes ... ok
+test top_level_and_lifecycle_help_match_noninteractive_snapshots ... ok
+test help_entrypoints_exit_successfully_without_running_commands ... ok
+test displayed_local_examples_create_and_validate_real_scaffolds ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.62s
+     Running tests/authoring.rs (target/debug/deps/authoring-0a7c532bae8f9ec4)
+     Running tests/help.rs (target/debug/deps/help-57c70a3f937fbad4)

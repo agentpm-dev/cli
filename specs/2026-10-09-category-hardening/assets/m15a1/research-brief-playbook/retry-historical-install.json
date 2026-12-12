@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "consumer_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m15a1-historical-research-y_uw4xgy",
+  "commands": [
+    {
+      "label": "old-install",
+      "exit_code": 0,
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ]
+    },
+    {
+      "label": "old-frozen",
+      "exit_code": 0,
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ]
+    }
+  ],
+  "old_skill_and_original_six_tool_graph_installable": true,
+  "old_skill_digest": "489df46676a08fb7cdbed860345c8107623b3cd0456e721329e0a9820b8086a2",
+  "frozen_lock_unchanged": true,
+  "tool_or_model_execution": false
+}

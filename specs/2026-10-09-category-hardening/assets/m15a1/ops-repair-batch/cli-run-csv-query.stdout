@@ -1,0 +1,1 @@
+{"output":{"columns":["name","score"],"ok":true,"row_count":1,"rows":[{"name":"Ada","score":"5"}],"summary":{"filtered":true}},"schema_version":1,"status":"success","tool":{"package":"@zack/csv-query","version":"0.1.5"}}

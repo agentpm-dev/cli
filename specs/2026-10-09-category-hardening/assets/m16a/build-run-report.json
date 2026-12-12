@@ -1,0 +1,76 @@
+{
+  "action_summaries": [],
+  "agent": {
+    "name": "synthetic-agent",
+    "version": "0.0.0"
+  },
+  "approval_summary": {
+    "checkpoints": 0
+  },
+  "cancellation_summary": {},
+  "checkpoint_summaries": [],
+  "consumer_context": {
+    "approximate_tokens": 41,
+    "byte_size": 163,
+    "content_included": false,
+    "path": "maintainer-context.md",
+    "sha256": "sha256:564aa7074c3a4060d385800619f5bdd8d8a36bb761748998cade4077ae68bcc8",
+    "status": "loaded"
+  },
+  "diagnostics": [],
+  "duration_ms": 1882,
+  "ended_at": "2026-12-11T21:47:58.230391Z",
+  "error_count": 0,
+  "knowledge_summaries": [],
+  "loop_package": {
+    "name": "devwork-triage-loop",
+    "version": "0.1.1"
+  },
+  "mcp_summaries": [],
+  "memory_summaries": [],
+  "phase_summaries": [
+    {
+      "outcome": "handoff",
+      "phase_execution_id": "phase-exec-1",
+      "phase_id": "inspect-issue",
+      "status": "completed"
+    }
+  ],
+  "preflight_status": "ready",
+  "repair_count": 0,
+  "report_version": 1,
+  "retry_count": 0,
+  "run_id": "run-18f05154e2dad5b8-2",
+  "runtime": {},
+  "runtime_sources": {},
+  "scope_summaries": [],
+  "session_id": "sess-18f05154e2d75b18-1",
+  "started_at": "2026-12-11T21:47:56.347446Z",
+  "terminal_output": {
+    "next_action": "We need to implement a regression test before proceeding with merging a fix.",
+    "problem": "Changing search filters sometimes hides all results on both mobile and desktop.",
+    "workaround": "Refreshing the page restores the hidden results."
+  },
+  "terminal_status": "handed_off",
+  "tool_summaries": [],
+  "trace_path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m16a-build-smc0k36x/.agentpm-state/runs/run-18f05154e2dad5b8-2/events.jsonl",
+  "usage": {
+    "accepted_semantic_actions": 1,
+    "cost": {
+      "amount": null,
+      "currency": null
+    },
+    "duration_ms": 1882,
+    "embedding_requests": 0,
+    "knowledge_requests": 0,
+    "memory_requests": 0,
+    "model_calls": 1,
+    "tokens": {
+      "input_tokens": 1224,
+      "output_tokens": 62,
+      "total_tokens": 1286
+    },
+    "tool_calls": 0,
+    "tool_retries": 0
+  }
+}

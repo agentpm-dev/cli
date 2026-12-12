@@ -1,0 +1,35 @@
+{
+  "status": "milestone_complete",
+  "observed_at": "2026-12-11T03:58:35.083957+00:00",
+  "docs_pages_updated": 6,
+  "docs_metadata_link_content_tests_passed": 5,
+  "mdx_pages_compiled": 6,
+  "fresh_cli_consumers": 3,
+  "real_signature_attestation_required_installs_and_frozen_replays": "pass",
+  "sdk_no_model_checks": "pass",
+  "model_or_saas_requests": 0,
+  "registry_publications": 0,
+  "additional_example_scope_decision": "../additional-example-scope-decision.json",
+  "featured_and_card_owner_acceptance": "../shared-owner-acceptance.json",
+  "remaining": [],
+  "release_band5": "Production featured configuration/hero/explainer recheck after activation",
+  "milestone_complete": true,
+  "readme_language_audit": {
+    "local_readmes_scanned": 82,
+    "planning_prose_occurrences_removed": 13,
+    "internal_report_pointers_removed": 3,
+    "unpublished_readmes_changed": 11,
+    "latest_public_readmes_checked": 49,
+    "published_matches": 0,
+    "historical_versions_scanned": false,
+    "evidence": "published-readme-language-audit.json"
+  },
+  "final_acceptance": {
+    "source": "owner-reported",
+    "observed_at": "2026-12-11T04:10:43.938294+00:00",
+    "statement": "Review is passed and so is all CI.",
+    "independent_review": "passed",
+    "hosted_ci": "passed",
+    "run_sha_independently_fetched": false
+  }
+}

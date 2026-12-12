@@ -1,0 +1,181 @@
+{
+  "status": "pass",
+  "observed_at": "2026-12-10T02:56:14.384883+00:00",
+  "packages": [
+    {
+      "identity": "@zack/csv-query",
+      "kind": "tool",
+      "version": "0.1.5",
+      "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "registry_version_id": 156,
+      "registry_all_apds_scopes": "conformant",
+      "published_readme_matches_source": true,
+      "old_digest_preserved": true,
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "author_signature_recorded": true,
+      "registry_attestation_recorded": true,
+      "trusted_download_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo/.agentpm/cache/f4d224cf4f3c8afd987da9023b2d7403b6492f8740bf8e857dcfe77e071df911.tgz",
+      "real_production_verified_module_execution": "pass; no fixture selection state"
+    },
+    {
+      "identity": "@zack/json-transform",
+      "kind": "tool",
+      "version": "0.1.2",
+      "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "registry_version_id": 157,
+      "registry_all_apds_scopes": "conformant",
+      "published_readme_matches_source": true,
+      "old_digest_preserved": true,
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "author_signature_recorded": true,
+      "registry_attestation_recorded": true,
+      "trusted_download_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo/.agentpm/cache/45b2ef84fa7d0f170d576734bfdd0afec91c11e31b516f92865a0ab2b813ac92.tgz",
+      "real_production_verified_module_execution": "pass; no fixture selection state"
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "kind": "tool",
+      "version": "0.1.3",
+      "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "registry_version_id": 158,
+      "registry_all_apds_scopes": "conformant",
+      "published_readme_matches_source": true,
+      "old_digest_preserved": true,
+      "scan_status": "queued",
+      "scan_result": "unknown",
+      "author_signature_recorded": true,
+      "registry_attestation_recorded": true,
+      "trusted_download_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo/.agentpm/cache/f153757f353b105c3dafe4a49337e01113e3d2b9cf3eb1ca1ca8859d7294c677.tgz"
+    },
+    {
+      "identity": "@zack/translate-text",
+      "kind": "tool",
+      "version": "0.1.5",
+      "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "registry_version_id": 159,
+      "registry_all_apds_scopes": "conformant",
+      "published_readme_matches_source": true,
+      "old_digest_preserved": true,
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "author_signature_recorded": true,
+      "registry_attestation_recorded": true,
+      "trusted_download_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo/.agentpm/cache/953bf8cd92f6fbf1ccf0ec1fb3e12535f888c1d6c1b2213f8cce4e8d9c340f32.tgz"
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "kind": "skill",
+      "version": "0.1.1",
+      "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "registry_version_id": 160,
+      "registry_all_apds_scopes": "conformant",
+      "published_readme_matches_source": true,
+      "old_digest_preserved": true,
+      "scan_status": "running",
+      "scan_result": "unknown",
+      "author_signature_recorded": true,
+      "registry_attestation_recorded": true,
+      "trusted_download_archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo/.agentpm/cache/8d697f237c9797b98683ec9f56adb53ca1836e475aa73c494559b031e5eef0e8.tgz"
+    }
+  ],
+  "commands": [
+    {
+      "label": "init",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "init",
+        "--name",
+        "published-repair-check"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+      "exit_code": 0
+    },
+    {
+      "label": "trusted-install",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+      "exit_code": 0
+    },
+    {
+      "label": "trusted-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+      "exit_code": 0
+    },
+    {
+      "label": "real-run-csv-query",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/csv-query@0.1.5",
+        "--machine",
+        "--input",
+        "{\"csv_text\": \"name,score\\nAda,5\\n\"}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+      "exit_code": 0
+    },
+    {
+      "label": "real-run-json-transform",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "run",
+        "@zack/json-transform@0.1.2",
+        "--machine",
+        "--input",
+        "{\"input\": {\"name\": \"Ada\", \"role\": \"admin\"}, \"operations\": [{\"op\": \"pick\", \"keys\": [\"name\"]}]}"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+      "exit_code": 0
+    },
+    {
+      "label": "historical-tools-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-tools-rjxsnnw2",
+      "exit_code": 0
+    },
+    {
+      "label": "historical-skill-frozen",
+      "argv": [
+        "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation",
+        "--machine"
+      ],
+      "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-ops-repair-historical-skill-ld5scvzq",
+      "exit_code": 0
+    }
+  ],
+  "provider_calls": 0,
+  "live_slack_messages": 0,
+  "builder_publications": 0,
+  "consumer": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-real-published-repaired-tools-fsz3azuo",
+  "trusted_clean_install_and_frozen": true,
+  "real_python_module_executions": 2,
+  "frozen_lock_byte_identical": true,
+  "old_graph_frozen_replay_after_publication": true
+}

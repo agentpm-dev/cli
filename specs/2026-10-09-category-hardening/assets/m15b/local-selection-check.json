@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "package_id": "e5ac9c75-3ba3-42fa-b283-03f40136f1ab",
+  "version": "1.0.0",
+  "source": "ignored first-run-agent.local.json",
+  "live_local_database_eligibility": "pass",
+  "docs_section": "Guides",
+  "stable_slug": "getting-started/try-an-agent",
+  "production_config_modified": false
+}

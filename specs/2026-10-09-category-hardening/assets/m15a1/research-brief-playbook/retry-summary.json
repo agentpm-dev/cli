@@ -1,0 +1,35 @@
+{
+  "status": "published_verified",
+  "identity": "@zack/research-brief-playbook",
+  "version": "0.1.1",
+  "dependencies": {
+    "@zack/web-page-extract": "0.1.4",
+    "@zack/robots-aware-crawl": "0.1.3",
+    "@zack/document-convert": "0.1.1",
+    "@zack/table-extract": "0.1.1",
+    "@zack/markdown-chunk": "0.1.2",
+    "@zack/summarize-text": "0.1.11"
+  },
+  "archive_sha256": "sha256:9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+  "archive_bytes": 3979,
+  "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/research-brief-playbook/retry-build/package-build.json",
+  "files_changed_this_step": ["agent.json", "README.md"],
+  "manual_reference_helper_procedure_unchanged": true,
+  "standalone_packaged_resolved": "conformant in strict Rust CLI and full API publication validator",
+  "dependency_loader_verified_archives": 6,
+  "published_dependencies_trusted_install_and_frozen": "pass, real production artifacts, no synthetic state",
+  "published_python_cli_module_execution": "3 passed with real verified release state",
+  "historical_skill_and_six_tool_graph_installable": "pass",
+  "manual_payload_schema_checks": 3,
+  "wrapper_delegation_checks": 9,
+  "wrapper_argument_rejections": 3,
+  "actual_skill_publications_by_builder": 0,
+  "provider_calls": 0,
+  "remaining": [
+    "Later Agent/Template/consumer work remains in its own tasks; this Skill package item is complete."
+  ],
+  "owner_published": true,
+  "owner_web_acceptance": true,
+  "postpublication_evidence": "retry-final-published-skill-check.json",
+  "historical_replay_after_publication": "../completed-components-install-checks.json"
+}

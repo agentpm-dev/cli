@@ -1,0 +1,1887 @@
+{
+  "status": "all_seven_published_verified",
+  "packages": [
+    {
+      "identity": "@zack/cli-automation-worker",
+      "directory": "template-packages/cli-automation-worker",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "old_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+      "tracked_files": 9,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/cli-automation-worker",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/cli-automation-worker",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/cli-automation-worker/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/cli-automation-worker",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-cli-automation-worker-26nlvhes",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-cli-automation-worker-26nlvhes",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+            "--var",
+            "workflow_label=Local Daily Brief"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/cli-automation-worker/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/document-convert",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project/.agentpm/cache/6a92c039b33a82406fd4b749484df5e31dcc8cd126f842a03ae17bb873ccc96f.tgz",
+          "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+          "lock_integrity": "a32e5b904213081f2432ba30ced78e84f4e5c2e1cf818d77a2fa4b343168aecf",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "archive_bytes": 4179,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/cli-automation-worker/build/cli-automation-worker-0.1.1.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-cli-automation-worker-zwfoi9i9/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/tests/test_scaffold.py",
+        "template/sample-inputs/daily-notes.md",
+        "template/README.md",
+        "template/scripts/run-daily-brief.sh",
+        "template/.env.example",
+        "template/outputs/.gitkeep",
+        "template/inputs/convert.json",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "directory": "template-packages/harness-minimal-agent",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+      "old_digest": "sha256:59f7291ba647fe309bef060f21c5dbc0c2aa97e8d11a58a00948c92c423b2b24",
+      "tracked_files": 10,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-minimal-agent",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-minimal-agent",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-minimal-agent/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-minimal-agent",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-minimal-agent-8_6fwjd2",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-minimal-agent-8_6fwjd2",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-minimal-agent/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "knowledge",
+          "identity": "@zack/devwork-maintainer-guide",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/51adc81512d50f774e52623f9130d68b4bbb5c9fab14a6dc3cd073eb5ec0a380.tgz",
+          "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "lock_integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/issue-triage-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+          "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/devwork-maintainer-state",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/7d6ef8272ef35d6b4d890c188364a09373ecb7d50512592306e212010ec75726.tgz",
+          "archive_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+          "lock_integrity": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/devwork-triage-loop",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/da0439dd826133342685ee107555a23dca06c3a87cd035dc266c24f901406f8a.tgz",
+          "archive_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+          "lock_integrity": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "agent",
+          "identity": "@zack/devwork-copilot",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/849b14dacbabf8d9179df2736b4762991c3f39575ee2e7396e1be7ddcacfd359.tgz",
+          "archive_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+          "lock_integrity": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/github-issues",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+          "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/devwork-maintainer-style",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project/.agentpm/cache/ad5142068e0273ac3aebf39816f5feeba4b6c87a3513b5850f3ad69b2fd65495.tgz",
+          "archive_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+          "lock_integrity": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+      "archive_bytes": 4710,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-minimal-agent/build/harness-minimal-agent-0.1.2.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-minimal-agent-rpfzle0f/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/maintainer-context.md",
+        "template/.env.local.example",
+        "template/tests/test_scaffold.py",
+        "template/agentpm.ollama.harness.json",
+        "template/README.md",
+        "template/agentpm.harness.json",
+        "template/.gitignore",
+        "template/reports/.gitkeep",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "directory": "template-packages/harness-provider-lab",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+      "old_digest": "sha256:25135915bf454450f57723210c70d6aeb8d23c4185c9905b9ff75cef589c79f8",
+      "tracked_files": 17,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-provider-lab",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-provider-lab",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-provider-lab/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-provider-lab",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-provider-lab-zh_iv7hl",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-harness-provider-lab-zh_iv7hl",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "pnpm",
+            "test"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/harness-provider-lab/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "pnpm",
+            "test"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "setup-bindings",
+          "argv": [
+            "pnpm",
+            "setup:bindings"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "configured-lint",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "setup-bindings-again",
+          "argv": [
+            "pnpm",
+            "setup:bindings"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+          "exit_code": 0
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "knowledge",
+          "identity": "@zack/devwork-maintainer-guide",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project/.agentpm/cache/51adc81512d50f774e52623f9130d68b4bbb5c9fab14a6dc3cd073eb5ec0a380.tgz",
+          "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "lock_integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/support-customer-state",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project/.agentpm/cache/104e273800cc56410817f6b184bd957547fb98c0a02e6a0d47afc9c003d2d47b.tgz",
+          "archive_sha256": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+          "lock_integrity": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/react-loop",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project/.agentpm/cache/3d1007190c361a149394fae23d08edeada3b6cfae3932e2d024e280b5f571d5a.tgz",
+          "archive_sha256": "6f5b639b35a617c3a9cea3195da89c616df94766c897b28b1ecf62679b44d828",
+          "lock_integrity": "6f5b639b35a617c3a9cea3195da89c616df94766c897b28b1ecf62679b44d828",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "knowledge",
+          "identity": "@zack/agentpm-docs",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project/.agentpm/cache/ce8bb3429bd095d66b1986df5bfec5df018c556fae1972d5e7b4faaa06e43baf.tgz",
+          "archive_sha256": "aefe7fb3cb019e4e42dd791ecddfad84e8bd9b356cf6a95140c5d858a51616ef",
+          "lock_integrity": "aefe7fb3cb019e4e42dd791ecddfad84e8bd9b356cf6a95140c5d858a51616ef",
+          "standard_origin": "legacy_inferred"
+        }
+      ],
+      "archive_sha256": "3d937c77a155ac20873ba4dc77a5152d95dae0a028abd799677a6738b02d384e",
+      "archive_bytes": 11538,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-provider-lab/build/harness-provider-lab-0.1.2.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-harness-provider-lab-tl6qcvxp/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/.env.local.example",
+        "template/runtime/model-provider.mjs",
+        "template/runtime/openai-embedding-provider.mjs",
+        "template/runtime/reference-memory-runtime.mjs",
+        "template/runtime/approval-controller.mjs",
+        "template/runtime/reference-knowledge-runtime.mjs",
+        "template/runtime/service-io.mjs",
+        "template/tests/test_scaffold.mjs",
+        "template/README.md",
+        "template/agentpm.harness.json",
+        "template/.gitignore",
+        "template/package.json",
+        "template/scripts/configure-agent-bindings.mjs",
+        "template/scripts/run-headless.mjs",
+        "template/reports/.gitkeep",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "directory": "template-packages/mcp-tool-server",
+      "old_version": "0.1.0",
+      "target_version": "0.1.1",
+      "id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+      "old_digest": "sha256:6efc373d8eded134880105f4b664746e99c348e594d2ffcad7ddd6ba522bfac0",
+      "tracked_files": 6,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/mcp-tool-server",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/mcp-tool-server",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/mcp-tool-server/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/mcp-tool-server",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-mcp-tool-server-c9stvflk",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-mcp-tool-server-c9stvflk",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+            "--var",
+            "server_label=Local MCP Tools"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/mcp-tool-server/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/translate-text",
+          "version": "0.1.5",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project/.agentpm/cache/953bf8cd92f6fbf1ccf0ec1fb3e12535f888c1d6c1b2213f8cce4e8d9c340f32.tgz",
+          "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "lock_integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/document-convert",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project/.agentpm/cache/6a92c039b33a82406fd4b749484df5e31dcc8cd126f842a03ae17bb873ccc96f.tgz",
+          "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+          "lock_integrity": "a32e5b904213081f2432ba30ced78e84f4e5c2e1cf818d77a2fa4b343168aecf",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "b433e5615222e6bddce0d83d40ab56350b857ce20108471271ee88c46bf1dc0f",
+      "archive_bytes": 3153,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/mcp-tool-server/build/mcp-tool-server-0.1.1.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-mcp-tool-server-f8eqb1cp/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/tests/test_scaffold.py",
+        "template/sample-inputs/hello.md",
+        "template/README.md",
+        "template/.env.example",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "directory": "template-packages/research-assistant-node",
+      "old_version": "0.1.1",
+      "target_version": "0.1.2",
+      "id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+      "old_digest": "sha256:7fe52e0fbf8380d5b8e599a8262ebdbd6600cd802c8ead567e6171e747815454",
+      "tracked_files": 8,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/research-assistant-node",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/research-assistant-node",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/research-assistant-node/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/research-assistant-node",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-research-assistant-node-_9xer8ug",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-research-assistant-node-_9xer8ug",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "node",
+            "--test",
+            "test/main.test.js"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/research-assistant-node/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "node",
+            "--test",
+            "test/main.test.js"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "tool",
+          "identity": "@zack/robots-aware-crawl",
+          "version": "0.1.3",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/1866653908c8dc3155833cdb7fd2eab261870a65b70be54014befda12a8e4d58.tgz",
+          "archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+          "lock_integrity": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/table-extract",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/cb0546db8b10ae8d3ea7d4717dc96ab6c326d5ba2013cfb7e92b330597265f31.tgz",
+          "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+          "lock_integrity": "32552f496765c07f96566603718e55b46c13f51175330ef136d3b6a54cf65d41",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/translate-text",
+          "version": "0.1.5",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/953bf8cd92f6fbf1ccf0ec1fb3e12535f888c1d6c1b2213f8cce4e8d9c340f32.tgz",
+          "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "lock_integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/markdown-chunk",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/66181043941f5cfd73f444679ea311d603198ee4ba7c3376dda2e05a2698a8da.tgz",
+          "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+          "lock_integrity": "30d15e68717ce130dd55a846be60e4027413fa11692836c10f03c3e00d932ddb",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/document-convert",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/6a92c039b33a82406fd4b749484df5e31dcc8cd126f842a03ae17bb873ccc96f.tgz",
+          "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+          "lock_integrity": "a32e5b904213081f2432ba30ced78e84f4e5c2e1cf818d77a2fa4b343168aecf",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/web-page-extract",
+          "version": "0.1.4",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project/.agentpm/cache/25a1f0037dc86981ead241475be3a2d207a1b1f6d210d7da2d1e42164cc133ed.tgz",
+          "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+          "lock_integrity": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+          "standard_origin": "declared"
+        }
+      ],
+      "archive_sha256": "df8879f584ea6d68b1d0e0591ed004001c1bf448045f0e0b8b579db312b77bc9",
+      "archive_bytes": 5864,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/research-assistant-node/build/research-assistant-node-0.1.2.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/test/main.test.js",
+        "template/README.md",
+        "template/package.json",
+        "template/tsconfig.json",
+        "template/.env.example",
+        "template/src/main.ts",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "directory": "template-packages/support-assistant-workspace",
+      "old_version": "0.1.8",
+      "target_version": "0.1.9",
+      "id": "5973a426-7300-481c-8f00-349587e410e1",
+      "old_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+      "tracked_files": 10,
+      "target_unused": true,
+      "status": "published_verified",
+      "observed_at": "2026-12-11T03:05:07.679753+00:00",
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/support-assistant-workspace/retry-build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+            "--var",
+            "workspace_label=Support Workspace"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se",
+          "exit_code": 0
+        },
+        {
+          "label": "lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "lint-answer-drafter.agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agents/answer-drafter.agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "lint-escalation-reviewer.agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/agents/escalation-reviewer.agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-tests",
+          "argv": [
+            "python3",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/support-assistant-workspace/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-tests",
+          "argv": [
+            "python3",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "uv-sync",
+          "argv": [
+            "uv",
+            "sync",
+            "--python",
+            "3.11"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "uv-tests",
+          "argv": [
+            "uv",
+            "run",
+            "--python",
+            "3.11",
+            "python",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "sdk-no-key-smoke",
+          "argv": [
+            "uv",
+            "run",
+            "--python",
+            "3.11",
+            "python",
+            "-B",
+            "app/main.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "sentiment-installed-run",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/sentiment-analysis@0.1.6",
+            "--machine",
+            "--input",
+            "{\"text\":\"This support experience is wonderful!\"}"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "skill",
+          "identity": "@zack/issue-triage-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+          "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/csv-query",
+          "version": "0.1.5",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/f4d224cf4f3c8afd987da9023b2d7403b6492f8740bf8e857dcfe77e071df911.tgz",
+          "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+          "lock_integrity": "0c489fcefcdd5d515ecca4dfa5893aecccbf9868511864f7a4edaec5f8be061b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/support-response-style",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/b727078688f0b9a539a90ce892242074708863f13111d287d370cc166d9b4d2d.tgz",
+          "archive_sha256": "b825663e34941c7233547327df6bc63c9986682ee11bf7e392f37ae601b46642",
+          "lock_integrity": "b825663e34941c7233547327df6bc63c9986682ee11bf7e392f37ae601b46642",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/conversation-continuity",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/4751f288f0d4216eb74e24b39f7e36a08cb3e1a53bf565c2484852a2e436ee0e.tgz",
+          "archive_sha256": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "lock_integrity": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/slack-post-message",
+          "version": "0.1.3",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/f153757f353b105c3dafe4a49337e01113e3d2b9cf3eb1ca1ca8859d7294c677.tgz",
+          "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+          "lock_integrity": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/support-customer-state",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/104e273800cc56410817f6b184bd957547fb98c0a02e6a0d47afc9c003d2d47b.tgz",
+          "archive_sha256": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+          "lock_integrity": "73ce4f93c943af2017fb449348dc77b31858d31a37f95c8904e0ec8d51f343dc",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/json-transform",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/45b2ef84fa7d0f170d576734bfdd0afec91c11e31b516f92865a0ab2b813ac92.tgz",
+          "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+          "lock_integrity": "d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/incident-response-loop",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/5647f002d6ba5a92386b243c59ad17c44758d727e1445d0f07153456abb08bc4.tgz",
+          "archive_sha256": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "lock_integrity": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/translate-text",
+          "version": "0.1.5",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/953bf8cd92f6fbf1ccf0ec1fb3e12535f888c1d6c1b2213f8cce4e8d9c340f32.tgz",
+          "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "lock_integrity": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/sentiment-analysis",
+          "version": "0.1.6",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/81600d8b0095ee1a5e170b094121a867fa87e0cc3d9787632e623bdd6f33ad3d.tgz",
+          "archive_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+          "lock_integrity": "8b307b1761bc064df8137c8c3421a4206a703abda02b00b9a5565b47517739c9",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/incident-operator-style",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/119e641a19df389c81b17005beb3d75892321ebb1a2c3acb0927f874f955ac11.tgz",
+          "archive_sha256": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "lock_integrity": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "knowledge",
+          "identity": "@zack/support-response-handbook",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/60f6e56dcf2bacaeca9c645a223751673d03a09eda54560c100646bd02879c36.tgz",
+          "archive_sha256": "ab126646b8a9860cc4fd03bc1402d24769ecc6f377e91004168bcd4c46c91568",
+          "lock_integrity": "ab126646b8a9860cc4fd03bc1402d24769ecc6f377e91004168bcd4c46c91568",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/github-issues",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+          "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/slack-status-update",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/8d697f237c9797b98683ec9f56adb53ca1836e475aa73c494559b031e5eef0e8.tgz",
+          "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+          "lock_integrity": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "agent",
+          "identity": "@zack/ops-console",
+          "version": "0.1.6",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/8b28e789f786a500d76deb5e0ce102f1d03f679a120a06e9cc4eb78259be3073.tgz",
+          "archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+          "lock_integrity": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/incident-handoff-checklist",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/6c988b7378a548f5c1444e4fda13cd30ef4c5922feb3b4ba7ed863c6a45fed07.tgz",
+          "archive_sha256": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "lock_integrity": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/support-escalation-loop",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/.agentpm/cache/d032dab278adbcdfeaab4a05b128810aa765b182193077fa02223d322ef32bdf.tgz",
+          "archive_sha256": "4f5c0fe7f65e60b214e34b4b9999e54cf119a1755b865391464d65e5613ff2cf",
+          "lock_integrity": "4f5c0fe7f65e60b214e34b4b9999e54cf119a1755b865391464d65e5613ff2cf",
+          "standard_origin": "legacy_inferred"
+        }
+      ],
+      "builder_publications": 0,
+      "live_provider_calls": 0,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/support-assistant-workspace/retry-build/support-assistant-workspace-0.1.9.tar.gz",
+      "archive_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+      "archive_bytes": 5748,
+      "archive_members": [
+        "agent.json",
+        "template/app/main.py",
+        "template/pyproject.toml",
+        "template/tests/test_scaffold.py",
+        "template/agents/escalation-reviewer.agent.json",
+        "template/agents/answer-drafter.agent.json",
+        "template/sample-inputs/support-thread.md",
+        "template/README.md",
+        "template/.env.example",
+        "README.md"
+      ],
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project",
+      "extracted_directory": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-archive-rzjns6pd",
+      "frozen_lock_byte_identical": true,
+      "ready_for_owner_publication": false,
+      "current_build_directory": "retry-build",
+      "postpublication_evidence": "support-assistant-workspace/postpublication-verification.json",
+      "owner_web_acceptance": true
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "directory": "template-packages/triage-worker-python",
+      "old_version": "0.1.3",
+      "target_version": "0.1.4",
+      "id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+      "old_digest": "sha256:b94c53bc2cfc4fd76a5f8f0d530c848a82637dc94a1d6b738534bdaf9bdb35ec",
+      "tracked_files": 12,
+      "target_unused": true,
+      "commands": [
+        {
+          "label": "standalone",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/triage-worker-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-source",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/triage-worker-python",
+          "exit_code": 0
+        },
+        {
+          "label": "package",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "package",
+            "--strict",
+            "--machine",
+            "--output",
+            "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/triage-worker-python/build"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/triage-worker-python",
+          "exit_code": 0
+        },
+        {
+          "label": "packaged-archive",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "--strict",
+            "--apds",
+            "packaged",
+            "--package-root",
+            ".",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-triage-worker-python-fppdooks",
+          "exit_code": 0
+        },
+        {
+          "label": "generate",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "new",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-template-archive-triage-worker-python-fppdooks",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+            "--var",
+            "worker_label=Local Triage Worker"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-lint-agent",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "lint",
+            "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/agent.json",
+            "--strict",
+            "--format",
+            "json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "trusted-install",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "frozen",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "install",
+            "--frozen",
+            "--require-signature",
+            "--require-attestation",
+            "--machine"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "source-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/template-packages/triage-worker-python/template",
+          "exit_code": 0
+        },
+        {
+          "label": "generated-scaffold-tests",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+          "exit_code": 0
+        },
+        {
+          "label": "readiness",
+          "argv": [
+            "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+            "harness",
+            "--json"
+          ],
+          "cwd": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+          "exit_code": 1
+        }
+      ],
+      "dependency_archives": [
+        {
+          "kind": "skill",
+          "identity": "@zack/issue-triage-playbook",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/92f4f34f537c81c5190edef5557c3c7b002bf5ae1738b3028e3f4bc49320b70d.tgz",
+          "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "lock_integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/csv-query",
+          "version": "0.1.5",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/f4d224cf4f3c8afd987da9023b2d7403b6492f8740bf8e857dcfe77e071df911.tgz",
+          "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+          "lock_integrity": "0c489fcefcdd5d515ecca4dfa5893aecccbf9868511864f7a4edaec5f8be061b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "memory",
+          "identity": "@zack/conversation-continuity",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/4751f288f0d4216eb74e24b39f7e36a08cb3e1a53bf565c2484852a2e436ee0e.tgz",
+          "archive_sha256": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "lock_integrity": "2c99b4616e436c76a04c98ba9ba069a11e80bd705649936c6920320e0a6e3be3",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/slack-post-message",
+          "version": "0.1.3",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/f153757f353b105c3dafe4a49337e01113e3d2b9cf3eb1ca1ca8859d7294c677.tgz",
+          "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+          "lock_integrity": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/json-transform",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/45b2ef84fa7d0f170d576734bfdd0afec91c11e31b516f92865a0ab2b813ac92.tgz",
+          "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+          "lock_integrity": "d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "loop",
+          "identity": "@zack/incident-response-loop",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/5647f002d6ba5a92386b243c59ad17c44758d727e1445d0f07153456abb08bc4.tgz",
+          "archive_sha256": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "lock_integrity": "6cd577ed037448479e8bfeb95fa592b3462f358a74c9dd8d88ad170287b5c9ec",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/summarize-text",
+          "version": "0.1.11",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/1abaddea02ff8b227d727c24325c3c3ebd4735d0fcb73b4013c1c00df6bf3fb6.tgz",
+          "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+          "lock_integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "profile",
+          "identity": "@zack/incident-operator-style",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/119e641a19df389c81b17005beb3d75892321ebb1a2c3acb0927f874f955ac11.tgz",
+          "archive_sha256": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "lock_integrity": "a13f0ff2d07b930ba2de351ca68a3aab63bceeb240acbcdc0a564769e4e8acb4",
+          "standard_origin": "legacy_inferred"
+        },
+        {
+          "kind": "tool",
+          "identity": "@zack/github-issues",
+          "version": "0.1.2",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/2fc541505d8882b6f443cbe23152944eb5acba5aff085c599f4e743017cb4f6e.tgz",
+          "archive_sha256": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "lock_integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/slack-status-update",
+          "version": "0.1.1",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/8d697f237c9797b98683ec9f56adb53ca1836e475aa73c494559b031e5eef0e8.tgz",
+          "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+          "lock_integrity": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "agent",
+          "identity": "@zack/ops-console",
+          "version": "0.1.6",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/8b28e789f786a500d76deb5e0ce102f1d03f679a120a06e9cc4eb78259be3073.tgz",
+          "archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+          "lock_integrity": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+          "standard_origin": "declared"
+        },
+        {
+          "kind": "skill",
+          "identity": "@zack/incident-handoff-checklist",
+          "version": "0.1.0",
+          "archive": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project/.agentpm/cache/6c988b7378a548f5c1444e4fda13cd30ef4c5922feb3b4ba7ed863c6a45fed07.tgz",
+          "archive_sha256": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "lock_integrity": "71de39e72cb8ffa536da12b68ca544616645f6c7560da18abe3114e731c28f68",
+          "standard_origin": "legacy_inferred"
+        }
+      ],
+      "archive_sha256": "a96ec637b7af4ffe01b9e6e06ff522c4e82bc1181fec8672d5acd8cd15c7bbc2",
+      "archive_bytes": 9135,
+      "archive": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/triage-worker-python/build/triage-worker-python-0.1.4.tar.gz",
+      "generated_workspace": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-triage-worker-python-upc3awew/generated-project",
+      "archive_source_bytes_equal": true,
+      "frozen_lock_byte_identical": true,
+      "status": "published_verified",
+      "ready_for_owner_publication": false,
+      "api_publication_accepted": true,
+      "dependency_content_failures": [],
+      "archive_inventory": [
+        "agent.json",
+        "template/app/__init__.py",
+        "template/app/callbacks.py",
+        "template/app/tooling.py",
+        "template/app/settings.py",
+        "template/app/main.py",
+        "template/pyproject.toml",
+        "template/tests/test_scaffold.py",
+        "template/README.md",
+        "template/fixtures/incidents.csv",
+        "template/.env.example",
+        "README.md"
+      ],
+      "preparation_was_ready": true,
+      "postpublication_evidence": "postpublication-verification.json"
+    }
+  ],
+  "publications": 0,
+  "live_model_or_saas_calls": 0
+}

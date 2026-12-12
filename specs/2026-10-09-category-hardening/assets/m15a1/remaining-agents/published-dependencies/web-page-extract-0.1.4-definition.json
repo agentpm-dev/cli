@@ -1,0 +1,228 @@
+{
+  "tool_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+  "tool_version_id": 149,
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "name": "web-page-extract",
+  "tool_slug": "@zack/web-page-extract",
+  "version": "0.1.4",
+  "owner_display_name": "Zack",
+  "manifest": {
+    "kind": "tool",
+    "name": "web-page-extract",
+    "files": [
+      "dist/",
+      "README.md"
+    ],
+    "inputs": {
+      "type": "object",
+      "required": [
+        "url"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "HTTP(S) URL to fetch and extract."
+        },
+        "format": {
+          "enum": [
+            "markdown",
+            "text"
+          ],
+          "type": "string",
+          "default": "markdown",
+          "description": "Preferred output format for the extracted page body."
+        },
+        "max_chars": {
+          "type": "integer",
+          "default": 40000,
+          "maximum": 200000,
+          "minimum": 1,
+          "description": "Maximum number of characters to return in the cleaned content."
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "default": 15000,
+          "maximum": 120000,
+          "minimum": 1,
+          "description": "Fetch timeout in milliseconds."
+        },
+        "include_links": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether to include normalized links discovered in the page body."
+        }
+      },
+      "additionalProperties": false
+    },
+    "readme": "README.md",
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "license": {
+      "spdx": "MIT"
+    },
+    "outputs": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "url",
+            "final_url",
+            "format",
+            "content",
+            "metadata"
+          ],
+          "properties": {
+            "ok": {
+              "const": true,
+              "description": "True when the page was fetched and parsed successfully."
+            },
+            "url": {
+              "type": "string",
+              "description": "Original URL requested by the caller."
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "href"
+                ],
+                "properties": {
+                  "href": {
+                    "type": "string",
+                    "description": "Absolute URL for the discovered link."
+                  },
+                  "text": {
+                    "type": "string",
+                    "description": "Visible link text associated with the discovered URL, when available."
+                  }
+                },
+                "additionalProperties": false
+              },
+              "description": "Normalized links discovered in the page body when include_links is true."
+            },
+            "title": {
+              "type": "string",
+              "description": "Best-effort page title derived from title tags or social metadata."
+            },
+            "byline": {
+              "type": "string",
+              "description": "Best-effort author or byline extracted from page metadata."
+            },
+            "format": {
+              "type": "string",
+              "description": "Output format used for the cleaned page body."
+            },
+            "content": {
+              "type": "string",
+              "description": "Cleaned main page content in the requested format."
+            },
+            "excerpt": {
+              "type": "string",
+              "description": "Short summary or description extracted from page metadata."
+            },
+            "metadata": {
+              "type": "object",
+              "description": "Additional extraction metadata such as truncation state and source size.",
+              "additionalProperties": true
+            },
+            "final_url": {
+              "type": "string",
+              "description": "Final URL after any redirects applied by the fetch layer."
+            },
+            "published_at": {
+              "type": "string",
+              "description": "Best-effort publish timestamp extracted from page metadata."
+            },
+            "canonical_url": {
+              "type": "string",
+              "description": "Canonical URL declared by the page, resolved against the fetched URL when present."
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false,
+              "description": "False when the request or extraction failed."
+            },
+            "error": {
+              "type": "object",
+              "required": [
+                "code",
+                "message"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "description": "Stable machine-readable error code."
+                },
+                "details": {
+                  "type": "object",
+                  "description": "Optional structured context about the failure.",
+                  "additionalProperties": true
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Human-readable explanation of the failure."
+                }
+              },
+              "description": "Structured error returned by the tool.",
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "runtime": {
+      "type": "node",
+      "version": "20"
+    },
+    "version": "0.1.4",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "entrypoint": {
+      "args": [
+        "dist/index.js"
+      ],
+      "command": "node",
+      "timeout_ms": 30000
+    },
+    "description": "Fetch a web page and return cleaned content, metadata, and discovered links."
+  },
+  "runtime": {
+    "type": "node",
+    "version": "20"
+  },
+  "python_resolution": null,
+  "description": "Fetch a web page and return cleaned content, metadata, and discovered links.",
+  "latest_published_ts": "2026-12-10T01:40:37.169962Z",
+  "latest_version": "0.1.4",
+  "installs_last_7d": 0,
+  "installs_all_time": 23,
+  "star_count": 0,
+  "starred": false,
+  "latest_description": "",
+  "signed": true,
+  "yanked_ts": null,
+  "license_spdx": "MIT",
+  "resolved_tool_dependencies": null,
+  "resolved_agent_dependencies": null,
+  "resolved_skill_dependencies": null,
+  "resolved_knowledge_dependencies": null,
+  "resolved_memory_dependencies": null,
+  "resolved_profile_dependencies": null,
+  "resolved_loop_dependency": null,
+  "memory_build_metadata": null,
+  "memory_contract_index": null
+}

@@ -1,0 +1,1 @@
+{"output":{"applied_operations":[],"ok":true,"result":[],"validation_errors":["pick requires object input"]},"schema_version":1,"status":"success","tool":{"package":"@zack/json-transform","version":"0.1.2"}}

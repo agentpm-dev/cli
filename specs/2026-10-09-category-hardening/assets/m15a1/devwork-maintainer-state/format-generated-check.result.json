@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm-web/node_modules/.bin/prettier",
+    "--check",
+    "--parser",
+    "json-stringify",
+    "memory/build.json",
+    "memory/contracts/active_work_threads.work_thread.schema.json",
+    "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+    "memory/contracts/index.json",
+    "memory/contracts/maintainer_profile.maintainer_preference.schema.json"
+  ],
+  "cwd": "/Users/zackhine/projects/agentpm-project/agentpm-examples/memory-packages/devwork-maintainer-state",
+  "environment": {
+    "AGENTPM_TELEMETRY": "0",
+    "AGENTPM_BASE_URL": "https://api.agentpackagemanager.com"
+  },
+  "started_at": "2026-12-09T23:47:33.985465+00:00",
+  "finished_at": "2026-12-09T23:47:34.084578+00:00",
+  "exit_code": 0
+}

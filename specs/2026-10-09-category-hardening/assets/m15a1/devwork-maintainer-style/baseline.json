@@ -1,0 +1,8 @@
+{
+  "package": "@zack/devwork-maintainer-style",
+  "source_version": "0.1.0",
+  "source_manifest_sha256": "48b2d30d22d6abe12c926653a998d35f5e757e14f778ceb804dc963223163012",
+  "profile_canonical_sha256": "1328ea9daa3258b08f2b8a361fe2f536911bb5ab0e14007b6fee623719dbbecc",
+  "registry_version_availability": "delegated to main; not checked by bounded worker",
+  "published_history_baseline": "delegated to main; not checked by bounded worker"
+}

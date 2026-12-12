@@ -1,0 +1,12 @@
+
+> generated-project@0.1.0 build /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-generated-research-assistant-node-5iwuo8zm/generated-project
+> tsup src/main.ts --out-dir dist --format esm --clean
+
+CLI Building entry: src/main.ts
+CLI Using tsconfig: tsconfig.json
+CLI tsup v8.5.1
+CLI Target: es2022
+CLI Cleaning output folder
+ESM Build start
+ESM dist/main.js 7.21 KB
+ESM ⚡️ Build success in 294ms

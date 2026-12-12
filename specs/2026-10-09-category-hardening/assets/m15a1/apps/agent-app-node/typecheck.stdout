@@ -1,0 +1,43 @@
+src/main.ts(27,9): error TS2416: Property 'handleToolStart' in type 'TerseHandler' is not assignable to the same property in base type 'BaseCallbackHandler'.
+  Type '(serialized: any, input: any, runId: any, parentRunId: any, tags: any[], metadata: { toolName: any; }, runType: any, config: { runName: any; }) => Promise<void>' is not assignable to type '(tool: Serialized, input: string, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined, metadata?: Record<string, unknown> | undefined, runName?: string | undefined) => any'.
+    Target signature provides too few arguments. Expected 8 or more, but got 7.
+src/main.ts(50,9): error TS2416: Property 'handleToolEnd' in type 'TerseHandler' is not assignable to the same property in base type 'BaseCallbackHandler'.
+  Type '(output: any, _tool: any, _runId: any, _parentRunId: any, tags: any[], metadata: { toolName: any; }, _runType: any, config: { runName: any; }) => Promise<void>' is not assignable to type '(output: any, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined) => any'.
+    Target signature provides too few arguments. Expected 8 or more, but got 4.
+src/main.ts(74,9): error TS2416: Property 'handleChainStart' in type 'TerseHandler' is not assignable to the same property in base type 'BaseCallbackHandler'.
+  Type '(chain: { name: string | string[]; }, _inputs: any, runId: any, parentRunId: any, tags: string | string[]) => Promise<void>' is not assignable to type '(chain: Serialized, inputs: ChainValues, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined, metadata?: Record<string, unknown> | undefined, runType?: string | undefined, runName?: string | undefined) => any'.
+    Types of parameters 'chain' and 'chain' are incompatible.
+      Type 'Serialized' is not assignable to type '{ name: string | string[]; }'.
+        Type 'SerializedConstructor' is not assignable to type '{ name: string | string[]; }'.
+          Types of property 'name' are incompatible.
+            Type 'string | undefined' is not assignable to type 'string | string[]'.
+              Type 'undefined' is not assignable to type 'string | string[]'.
+src/main.ts(90,9): error TS2416: Property 'handleChainEnd' in type 'TerseHandler' is not assignable to the same property in base type 'BaseCallbackHandler'.
+  Type '(_outputs: any, runId: any, parentRunId: any, tags: string | string[]) => Promise<void>' is not assignable to type '(outputs: ChainValues, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined, kwargs?: { inputs?: Record<string, unknown> | undefined; } | undefined) => any'.
+    Types of parameters 'tags' and 'tags' are incompatible.
+      Type 'string[] | undefined' is not assignable to type 'string | string[]'.
+        Type 'undefined' is not assignable to type 'string | string[]'.
+src/main.ts(102,25): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/main.ts(102,28): error TS7006: Parameter 'tool' implicitly has an 'any' type.
+src/main.ts(105,24): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/main.ts(182,60): error TS2740: Type 'Runnable<any, any, RunnableConfig<Record<string, any>>>' is missing the following properties from type 'ChatPromptTemplate<any, any>': promptMessages, validateTemplate, templateFormat, _getPromptType, and 10 more.
+src/main.ts(183,66): error TS2322: Type 'TerseHandler' is not assignable to type 'BaseCallbackHandler | BaseCallbackHandlerMethodsClass'.
+  Type 'TerseHandler' is not assignable to type 'BaseCallbackHandler'.
+    Types of property 'handleChainStart' are incompatible.
+      Type '(chain: { name: string | string[]; }, _inputs: any, runId: any, parentRunId: any, tags: string | string[]) => Promise<void>' is not assignable to type '(chain: Serialized, inputs: ChainValues, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined, metadata?: Record<string, unknown> | undefined, runType?: string | undefined, runName?: string | undefined) => any'.
+        Types of parameters 'chain' and 'chain' are incompatible.
+          Type 'Serialized' is not assignable to type '{ name: string | string[]; }'.
+            Type 'SerializedConstructor' is not assignable to type '{ name: string | string[]; }'.
+              Types of property 'name' are incompatible.
+                Type 'string | undefined' is not assignable to type 'string | string[]'.
+                  Type 'undefined' is not assignable to type 'string | string[]'.
+src/main.ts(196,19): error TS2322: Type 'TerseHandler' is not assignable to type 'BaseCallbackHandler | BaseCallbackHandlerMethodsClass'.
+  Type 'TerseHandler' is not assignable to type 'BaseCallbackHandler'.
+    Types of property 'handleChainStart' are incompatible.
+      Type '(chain: { name: string | string[]; }, _inputs: any, runId: any, parentRunId: any, tags: string | string[]) => Promise<void>' is not assignable to type '(chain: Serialized, inputs: ChainValues, runId: string, parentRunId?: string | undefined, tags?: string[] | undefined, metadata?: Record<string, unknown> | undefined, runType?: string | undefined, runName?: string | undefined) => any'.
+        Types of parameters 'chain' and 'chain' are incompatible.
+          Type 'Serialized' is not assignable to type '{ name: string | string[]; }'.
+            Type 'SerializedConstructor' is not assignable to type '{ name: string | string[]; }'.
+              Types of property 'name' are incompatible.
+                Type 'string | undefined' is not assignable to type 'string | string[]'.
+                  Type 'undefined' is not assignable to type 'string | string[]'.

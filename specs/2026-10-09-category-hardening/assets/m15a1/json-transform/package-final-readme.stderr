@@ -1,0 +1,5 @@
+Info: json_transform/__pycache__: skipped incidental directory traversal; separate explicit selections are still collected: Python environment/cache directory.
+To include intentionally, list this exact file or directory in manifest.files.
+✓ Tool payload: any (format: tar.gz)
+✓ README: "README.md" (sha256 ce6d7bb74a4268f9d9c506682766f1cda916e3d87346835d085c45b36aa7f42b)
+✓ License: MIT

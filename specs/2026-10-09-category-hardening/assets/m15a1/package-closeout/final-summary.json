@@ -1,0 +1,62 @@
+{
+  "status": "package_phase_complete_apps_not_started",
+  "observed_at": "2026-12-11T03:20:38.738057+00:00",
+  "package_work_items": 28,
+  "complete_package_items": 28,
+  "remaining_package_items": 0,
+  "new_release_identities": 26,
+  "new_versions_including_node_intermediates": 28,
+  "unchanged_reused_releases": 2,
+  "unselected_source_roots_intentionally_unchanged": 24,
+  "declared_kinds_verified": 8,
+  "all_current_archive_and_readme_receipts_match": true,
+  "recorded_original_release_digests_preserved": 26,
+  "intermediate_node_digests_preserved": 2,
+  "seven_published_templates_builder_and_released_generation_lint_tests_trusted_install_frozen": "pass",
+  "support_three_manifests_and_two_nested_resolved_graphs": "pass",
+  "owner_publication_and_web_acceptance": {
+    "source": "owner-reported",
+    "acceptance": "All are published and look good in the web.",
+    "scope": "All28 selected package work items, including seven Templates and the sentiment repair; this does not claim app acceptance, new private/Card cache probes, CI or independent milestone review.",
+    "observed_at": "2026-12-11T03:20:38.737823+00:00"
+  },
+  "old_installability_and_trust_evidence": [
+    "completed-through-research-skill.json",
+    "agent-closeout/publication-install-verification.json",
+    "ops-repair-batch/postpublication-verification.json",
+    "templates/old-templates.json",
+    "templates/released-cli-old-compatibility.json",
+    "templates/old-frozen-after-publication.json",
+    "templates/support-assistant-workspace/postpublication-final-checks.json",
+    "sentiment-analysis/postpublication-verification.json"
+  ],
+  "release_selector_fixture_tests": {
+    "command": "python3 -B -m unittest discover -s scripts -p test_release_examples.py",
+    "passed": 2,
+    "source_fixtures_unchanged": true
+  },
+  "known_legacy_resolved_incomplete": [
+    "@zack/ops-console",
+    "@zack/harness-provider-lab",
+    "@zack/support-assistant-workspace",
+    "@zack/triage-worker-python"
+  ],
+  "builder_publications": 0,
+  "app_source_changes": 0,
+  "milestone_complete": false,
+  "remaining_work": [
+    "Ten approved checked-in consumer app/workspace updates with README/lock/native checks.",
+    "Explicit scope decision before adding MCP-bridge/Slack consumers beyond the existing ten; no extra package automatically selected.",
+    "Feature-local API docs exact-version sync and recorded featured-Agent config/release-band activation.",
+    "Consumer README/manifest reference audit after app changes.",
+    "Remaining broader Card privacy/cache checks; actual three-Card GitHub owner acceptance already recorded.",
+    "Whole-milestone Claude review, CI and release acceptance; no new completion claim."
+  ],
+  "evidence": [
+    "registry-audit.json",
+    "no-release-decisions.json",
+    "owner-web-acceptance.json",
+    "../templates/support-assistant-workspace/postpublication-verification.json",
+    "../templates/support-assistant-workspace/postpublication-final-checks.json"
+  ]
+}

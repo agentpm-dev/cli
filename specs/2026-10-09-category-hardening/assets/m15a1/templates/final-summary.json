@@ -1,0 +1,176 @@
+{
+  "observed_at": "2026-12-11T02:42:03.113884+00:00",
+  "packages": [
+    {
+      "identity": "@zack/cli-automation-worker",
+      "target_version": "0.1.1",
+      "ready": false,
+      "bytes": 4179,
+      "sha256": "713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "dependency_archives_checked": 2,
+      "resolved_status": "conformant",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/cli-automation-worker/build/package-build.json",
+      "readme_sha256": "f8b5fec62b3ec0d3d0eb3e1d8239f2139186731f990aed9874ccb7c6cdc7e9e8",
+      "old_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      }
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "target_version": "0.1.2",
+      "ready": false,
+      "bytes": 4710,
+      "sha256": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+      "dependency_archives_checked": 8,
+      "resolved_status": "conformant",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-minimal-agent/build/package-build.json",
+      "readme_sha256": "7b6020a08af019d0f9542c750aa554611e17c5194c400142af26efcfc716dc40",
+      "old_digest": "sha256:59f7291ba647fe309bef060f21c5dbc0c2aa97e8d11a58a00948c92c423b2b24",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      }
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "target_version": "0.1.2",
+      "ready": false,
+      "bytes": 11538,
+      "sha256": "3d937c77a155ac20873ba4dc77a5152d95dae0a028abd799677a6738b02d384e",
+      "dependency_archives_checked": 4,
+      "resolved_status": "incomplete",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/harness-provider-lab/build/package-build.json",
+      "readme_sha256": "e57e39060a0d360637a7f44f99418bd749b4ad37c33f1ce69f9277323a68b8ac",
+      "old_digest": "sha256:25135915bf454450f57723210c70d6aeb8d23c4185c9905b9ff75cef589c79f8",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      }
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "target_version": "0.1.1",
+      "ready": false,
+      "bytes": 3153,
+      "sha256": "b433e5615222e6bddce0d83d40ab56350b857ce20108471271ee88c46bf1dc0f",
+      "dependency_archives_checked": 3,
+      "resolved_status": "conformant",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/mcp-tool-server/build/package-build.json",
+      "readme_sha256": "d80eae09e269594c5568790d4e0b71559587e5b9edf927ba97e900df38281365",
+      "old_digest": "sha256:6efc373d8eded134880105f4b664746e99c348e594d2ffcad7ddd6ba522bfac0",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      }
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "target_version": "0.1.2",
+      "ready": false,
+      "bytes": 5864,
+      "sha256": "df8879f584ea6d68b1d0e0591ed004001c1bf448045f0e0b8b579db312b77bc9",
+      "dependency_archives_checked": 7,
+      "resolved_status": "conformant",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/research-assistant-node/build/package-build.json",
+      "readme_sha256": "e18c8b1ad3219d505d0dfd4d1cd8a94d93d214279cb03c12db238060d4e3ae6f",
+      "old_digest": "sha256:7fe52e0fbf8380d5b8e599a8262ebdbd6600cd802c8ead567e6171e747815454",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      }
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "target_version": "0.1.9",
+      "ready": false,
+      "bytes": 5748,
+      "sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+      "dependency_archives_checked": 18,
+      "resolved_status": "incomplete",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/support-assistant-workspace/retry-build/package-build.json",
+      "readme_sha256": "ebb05c1cd8167c2bb27c4aca3ba53cde7042d88dcbcdc3402cd3f575ef8907c0",
+      "old_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+      "published_verified": true
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "target_version": "0.1.4",
+      "ready": false,
+      "bytes": 9135,
+      "sha256": "a96ec637b7af4ffe01b9e6e06ff522c4e82bc1181fec8672d5acd8cd15c7bbc2",
+      "dependency_archives_checked": 12,
+      "resolved_status": "incomplete",
+      "descriptor": "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m15a1/templates/triage-worker-python/build/package-build.json",
+      "readme_sha256": "a21b7ea6c712d8facfee0d07469773fec8fdb1698d35f64609b41d8d7f0e8e3f",
+      "old_digest": "sha256:b94c53bc2cfc4fd76a5f8f0d530c848a82637dc94a1d6b738534bdaf9bdb35ec",
+      "published_verified": true,
+      "registry_levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      }
+    }
+  ],
+  "ready_for_owner_publication": [],
+  "held": [],
+  "publications": 0,
+  "live_provider_calls": 0,
+  "existing_scaffold_tests_per_pass": 20,
+  "source_and_generated_scaffold_passes": 2,
+  "native_checks": 9,
+  "bounded_smokes": 5,
+  "old_released_cli_compatibility": 7,
+  "new_published_template_checks": "pass for all seven on builder and released clients",
+  "hosted_ci_and_independent_review": "not claimed",
+  "additional_web_fix": "Overview APDS scope statuses now reuse Health & Security statusTone; incomplete/unsupported amber for every scope",
+  "cli_binaries": {
+    "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm": "7731ba9b506654b66b133f476d205fc66d8e4c86f08af29bd2bc7dd7c93cf024",
+    "/opt/homebrew/bin/agentpm": "bddfed7c87e26da67cc0d24f9ec39a43f6106023cd93147b430f503bb8fdd469"
+  },
+  "web_verification": {
+    "formatter": "pass",
+    "eslint_targeted": "pass",
+    "typecheck": "pass",
+    "relevant_vitest_tests_passed": 21,
+    "files": [
+      "src/components/packages/PackageEvidence.tsx"
+    ]
+  },
+  "initial_ready_candidates": [
+    "@zack/cli-automation-worker",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
+    "@zack/mcp-tool-server",
+    "@zack/research-assistant-node",
+    "@zack/triage-worker-python"
+  ],
+  "published_verified": [
+    "@zack/cli-automation-worker",
+    "@zack/harness-minimal-agent",
+    "@zack/harness-provider-lab",
+    "@zack/mcp-tool-server",
+    "@zack/research-assistant-node",
+    "@zack/support-assistant-workspace",
+    "@zack/triage-worker-python"
+  ],
+  "builder_publications": 0,
+  "owner_publications_observed": 7,
+  "postpublication_evidence": "all-published-verification.json",
+  "old_frozen_after_publication": "pass, including support after0.1.9 publication",
+  "support_retry_evidence": "support-assistant-workspace/retry-final-summary.json",
+  "support_old_failure": "Superseded after verified sentiment-analysis0.1.6 publication; held-preparation/build remain historical.",
+  "owner_package_web_acceptance": true,
+  "current_closeout": "../package-closeout/final-summary.json"
+}

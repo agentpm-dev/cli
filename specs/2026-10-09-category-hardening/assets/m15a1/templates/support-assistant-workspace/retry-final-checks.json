@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "final_archive_matches_source": true,
+  "scope_changed_within_support": [
+    "README.md",
+    "template/README.md",
+    "template/agents/escalation-reviewer.agent.json"
+  ],
+  "sentiment_published_source_unchanged": true,
+  "ops_release_unchanged": true,
+  "nested_identity_versions_preserved": true,
+  "dependency_content_failures": 0,
+  "package_counts": "27 of28 complete; support ready",
+  "builder_publications": 0
+}

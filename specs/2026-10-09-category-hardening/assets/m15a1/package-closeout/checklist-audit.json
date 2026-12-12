@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "package_parent_checkboxes_complete": 28,
+  "unchecked_before_apps": 0,
+  "approved_app_groups_still_open": 10,
+  "all_current_package_readme_bytes_unchanged_after_audit": true,
+  "actual_public_templates_verified_on_both_cli_builds": 7,
+  "all28_plan_rows_verified_and_owner_web_accepted": true,
+  "recorded_original_digests_preserved": 26,
+  "recorded_intermediate_node_digests_preserved": 2,
+  "apps_not_modified": true,
+  "whole_milestone_not_marked_complete": true,
+  "diff_checks": "pass"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "scope": "Current production anonymous package reads and candidate ProdConfig/schema/recipe checks; not deployment acceptance",
+  "selections": [
+    {
+      "kind": "agent",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "version": "0.1.11",
+      "package_slug": "@zack/devwork-copilot",
+      "standalone_conformance": "conformant",
+      "anonymous_public_detail_and_card": "pass",
+      "manifest_sha256": "18a499e5310ce86712ce1737b7f003d9deab2ad57b2c26e5a2467efa8a834ad6"
+    },
+    {
+      "kind": "template",
+      "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "version": "0.1.1",
+      "package_slug": "@zack/cli-automation-worker",
+      "standalone_conformance": "conformant",
+      "anonymous_public_detail_and_card": "pass",
+      "manifest_sha256": "358f09cc1feeaadf38176db8a035f58ad438487dd7e90bc2bec9821ea999df4d"
+    }
+  ],
+  "hero": {
+    "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+    "version": "0.1.11"
+  },
+  "independence": "Separate files and services; swap/isolation held by passing API suite; equal initial Agent choices are intentional",
+  "production_ignores_local_files": true,
+  "consumer_context_path": "maintainer-context.md",
+  "template_command": "bash scripts/run-daily-brief.sh",
+  "configs": {
+    "config/featured-agent.json": "f6d60345a01d4dfb66e3f75a93dee88e4cdebda3942ef7c8eea8fef0f709caa2",
+    "config/first-run-template.json": "f040c8c95e38830d90c2c5f1e67b6e88e57b132ee736953b25b74cd8f339f082",
+    "config/first-run-agent.json": "d6feec4b8adcf6db7ee4978e3f5c81d3f1615332cbcf93320adf985883ca7ca1"
+  },
+  "diagnostic": "Initial audit incorrectly attempted full APDS evaluation of bounded Card projection; corrected to full selected-version detail manifest, no product change."
+}

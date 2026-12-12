@@ -1,0 +1,294 @@
+{
+  "status": "failed",
+  "diagnostics": [
+    {
+      "severity": "info",
+      "code": "legacy_standard_inferred",
+      "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged."
+    },
+    {
+      "severity": "warning",
+      "code": "missing_consumer_context",
+      "message": "Consumer context `ops-context.md` is not present; Harness will continue without injecting it.",
+      "path": "/bindings/consumer_context/file"
+    },
+    {
+      "severity": "info",
+      "code": "profile_min_context_unverified",
+      "message": "Profile `@zack/incident-operator-style` requests at least 2000 context tokens, but the selected model context window is unverified."
+    },
+    {
+      "severity": "warning",
+      "code": "profile_required_capability_unavailable",
+      "message": "Profile `@zack/incident-operator-style` declares tool_use as unverified for the selected model."
+    },
+    {
+      "severity": "info",
+      "code": "profile_recommended_capability_unverified",
+      "message": "Profile `@zack/incident-operator-style` declares structured_output as unverified for the selected model."
+    },
+    {
+      "severity": "fatal",
+      "code": "model_not_configured",
+      "message": "Local runtime not ready: configure model.provider and model.model in agentpm.harness.json; noninteractive preflight cannot prompt. Use an interactive terminal for TUI model selection.",
+      "path": "agentpm.harness.json#/model"
+    },
+    {
+      "severity": "warning",
+      "code": "unresolved_runtime_scope",
+      "message": "Memory runtime scope `conversation` is required by active Memory bindings but has no configured value."
+    },
+    {
+      "severity": "warning",
+      "code": "unresolved_runtime_scope",
+      "message": "Memory runtime scope `user` is required by active Memory bindings but has no configured value."
+    }
+  ],
+  "mcp_exports": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "restart": {
+      "max_attempts": 1,
+      "backoff_ms": 250
+    },
+    "surfaces": [
+      {
+        "id": "incident-data",
+        "tools": [
+          "@zack/csv-query"
+        ]
+      },
+      {
+        "id": "incident-updates",
+        "tools": [
+          "@zack/json-transform"
+        ]
+      }
+    ]
+  },
+  "mcp_imports": {
+    "enabled": false,
+    "servers": []
+  },
+  "supported_standards": [
+    {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  ],
+  "apds": {
+    "status": "legacy_inferred",
+    "checked_levels": [
+      "standalone",
+      "resolved"
+    ],
+    "artifacts": [
+      {
+        "artifact_id": "loop:@zack/incident-response-loop@0.1.0",
+        "file": ".agentpm/loops/zack/incident-response-loop/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "memory:@zack/conversation-continuity@0.1.0",
+        "file": ".agentpm/memory/zack/conversation-continuity/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "profile:@zack/incident-operator-style@0.1.0",
+        "file": ".agentpm/profiles/zack/incident-operator-style/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "local:agent",
+        "file": "agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-002",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-LOOP-001",
+          "APDS-LOOP-002",
+          "APDS-LOOP-005",
+          "APDS-LOOP-006",
+          "APDS-MEM-001",
+          "APDS-MEM-003",
+          "APDS-MEM-004",
+          "APDS-MEM-005",
+          "APDS-MEM-007",
+          "APDS-MEM-008",
+          "APDS-MEM-010",
+          "APDS-PROFILE-001",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "skill:@zack/incident-handoff-checklist@0.1.0",
+        "file": ".agentpm/skills/zack/incident-handoff-checklist/0.1.0/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred",
+        "status": "legacy_inferred",
+        "evaluated_rules": [],
+        "unevaluated": [
+          "APDS-ID-001"
+        ]
+      },
+      {
+        "artifact_id": "skill:@zack/issue-triage-playbook@0.1.1",
+        "file": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "skill:@zack/slack-status-update@0.1.1",
+        "file": ".agentpm/skills/zack/slack-status-update/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "tool:@zack/csv-query@0.1.5",
+        "file": ".agentpm/tools/zack/csv-query/0.1.5/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "tool:@zack/github-issues@0.1.2",
+        "file": ".agentpm/tools/zack/github-issues/0.1.2/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "tool:@zack/json-transform@0.1.2",
+        "file": ".agentpm/tools/zack/json-transform/0.1.2/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "tool:@zack/slack-post-message@0.1.3",
+        "file": ".agentpm/tools/zack/slack-post-message/0.1.3/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      }
+    ],
+    "runner_evaluated": false
+  },
+  "harness_support": "supported",
+  "local_readiness": "not_ready"
+}

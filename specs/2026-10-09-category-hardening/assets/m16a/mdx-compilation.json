@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "pages": [
+    {
+      "slug": "getting-started/try-an-agent",
+      "compile": "pass",
+      "relative_links": "pass",
+      "section": "Guides"
+    },
+    {
+      "slug": "getting-started/build-an-agent",
+      "compile": "pass",
+      "relative_links": "pass",
+      "section": "Guides"
+    },
+    {
+      "slug": "getting-started/start-from-a-template",
+      "compile": "pass",
+      "relative_links": "pass",
+      "section": "Guides"
+    }
+  ]
+}

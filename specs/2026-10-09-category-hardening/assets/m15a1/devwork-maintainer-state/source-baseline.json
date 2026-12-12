@@ -1,0 +1,884 @@
+{
+  "README.md": {
+    "sha256": "5e8178670b9324928da24efe2159f46183141b1c22cab8d137603e08db3ac377",
+    "json": null
+  },
+  "agent.json": {
+    "sha256": "9d52bc1a1262454a955fb6628088f6fc4251480d5d5acef604635b9fae71da57",
+    "json": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/schemas/agentpm.manifest.schema.json",
+      "description": "Workflow-oriented Memory Blueprint for maintainer preferences, active work threads, and follow-up notes across repository review sessions.",
+      "kind": "memory",
+      "license": {
+        "spdx": "MIT"
+      },
+      "memory": {
+        "scopes": {
+          "user": {
+            "description": "The maintainer whose working state is being retained."
+          },
+          "repository": {
+            "description": "The repository where the maintainer workflow is happening."
+          }
+        },
+        "record_types": {
+          "maintainer_preference": {
+            "description": "Durable maintainer preferences for triage and follow-through style.",
+            "schema": "schemas/maintainer-preference.schema.json",
+            "version": "1.0.0"
+          },
+          "work_thread": {
+            "description": "A durable summary of one active maintainer work thread.",
+            "schema": "schemas/work-thread.schema.json",
+            "version": "1.0.0"
+          },
+          "follow_up_note": {
+            "description": "A small follow-up note or decision cue attached to maintainer workflow.",
+            "schema": "schemas/follow-up-note.schema.json",
+            "version": "1.0.0"
+          }
+        },
+        "spaces": {
+          "maintainer_profile": {
+            "description": "The current durable maintainer profile for triage and review preferences.",
+            "model": "document",
+            "record_types": ["maintainer_preference"],
+            "retrieval": {
+              "modes": ["key", "semantic"]
+            },
+            "retention": {
+              "on_expire": "archive",
+              "ttl": "P365D"
+            },
+            "scope": ["user"]
+          },
+          "active_work_threads": {
+            "description": "Current active maintainer threads for one repository.",
+            "model": "collection",
+            "record_types": ["work_thread"],
+            "retrieval": {
+              "modes": ["filter", "semantic"]
+            },
+            "retention": {
+              "on_expire": "archive",
+              "ttl": "P90D"
+            },
+            "scope": ["user", "repository"]
+          },
+          "follow_up_notes": {
+            "description": "Small maintainer notes that should survive across review sessions until acted on.",
+            "model": "collection",
+            "record_types": ["follow_up_note"],
+            "retrieval": {
+              "modes": ["filter", "semantic"]
+            },
+            "retention": {
+              "on_expire": "delete",
+              "ttl": "P30D"
+            },
+            "capacity": {
+              "max_records": 50
+            },
+            "constraints": {
+              "append_only": true
+            },
+            "scope": ["user", "repository"]
+          }
+        },
+        "operations": {
+          "consolidate_follow_up_notes": {
+            "description": "Consolidate accumulated maintainer notes into one current work-thread summary.",
+            "inputs": [
+              {
+                "record_type": "follow_up_note",
+                "space": "follow_up_notes"
+              }
+            ],
+            "output": {
+              "record_type": "work_thread",
+              "space": "active_work_threads"
+            },
+            "preserve_provenance": true,
+            "source_handling": "retain",
+            "trigger": {
+              "space": "follow_up_notes",
+              "threshold": 4,
+              "type": "record_count"
+            },
+            "type": "consolidate"
+          },
+          "delete_maintainer_state": {
+            "cascade_derived_records": true,
+            "description": "Delete maintainer workflow state for a repository when an external workflow requests removal.",
+            "targets": [
+              {
+                "space": "maintainer_profile"
+              },
+              {
+                "space": "active_work_threads"
+              },
+              {
+                "space": "follow_up_notes"
+              }
+            ],
+            "trigger": {
+              "type": "external"
+            },
+            "type": "delete"
+          },
+          "refresh_work_thread": {
+            "description": "Refresh one active work thread so the maintainer summary stays current.",
+            "inputs": [
+              {
+                "record_type": "work_thread",
+                "space": "active_work_threads"
+              }
+            ],
+            "output": {
+              "record_type": "work_thread",
+              "space": "active_work_threads"
+            },
+            "preserve_provenance": true,
+            "source_handling": "retain",
+            "trigger": {
+              "every": "P14D",
+              "type": "interval"
+            },
+            "type": "transform"
+          }
+        }
+      },
+      "name": "devwork-maintainer-state",
+      "readme": "README.md",
+      "version": "0.1.0"
+    }
+  },
+  "memory/build.json": {
+    "sha256": "50b001cb382785f237382283189860be56427c3dda5f77bb12942cd319bc6d96",
+    "json": {
+      "agentpm_version": "0.1.19",
+      "built_at": "2026-07-30T00:15:37Z",
+      "contract_count": 3,
+      "contracts_hash": "sha256:bab20df891e8b65a28dc471e96b1a7862e799e37ac7214f75b2dd6e8048236f1",
+      "contracts_index_hash": "sha256:7633a127ae9951ba704d122bbb2337a8f415c834e544a1cc52d8f7d5c6f09bd1",
+      "format_version": 1,
+      "manifest_path": "agent.json",
+      "source_contract_inputs_hash": "sha256:bab945ac9ff080407cfcec6d6a8b5fb1d297349cd13bdc6742c3bc0cc5c9da02",
+      "source_manifest_hash": "sha256:9d52bc1a1262454a955fb6628088f6fc4251480d5d5acef604635b9fae71da57",
+      "source_schemas": [
+        {
+          "path": "schemas/follow-up-note.schema.json",
+          "sha256": "sha256:bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523"
+        },
+        {
+          "path": "schemas/maintainer-preference.schema.json",
+          "sha256": "sha256:bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec"
+        },
+        {
+          "path": "schemas/work-thread.schema.json",
+          "sha256": "sha256:5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc"
+        }
+      ],
+      "source_schemas_hash": "sha256:96d28bddd2c6912c552f4a587ac070081d076836ce5d6384b9c1b405bfe8cfc2",
+      "type": "agentpm-memory-contracts"
+    }
+  },
+  "memory/contracts/active_work_threads.work_thread.schema.json": {
+    "sha256": "4612ef475084d80ef92443eb2ab139c17bfa7972171572b91057b44e8f6e6e1e",
+    "json": {
+      "$id": "agentpm://memory/devwork-maintainer-state/0.1.0/active_work_threads/work_thread/1.0.0",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "description": "Resolved Memory record contract for package `devwork-maintainer-state` space `active_work_threads` and record type `work_thread`.",
+      "properties": {
+        "content": {
+          "$id": "content",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": false,
+          "description": "A durable summary of one active maintainer work thread.",
+          "properties": {
+            "current_status": {
+              "enum": ["triage", "needs-author", "blocked", "ready", "done"],
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "issue_number": {
+              "minimum": 1,
+              "type": "integer",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "labels": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "maintainer_summary": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "needs_follow_up": {
+              "type": "boolean",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "next_action": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "repository": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "title": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            }
+          },
+          "required": [
+            "repository",
+            "issue_number",
+            "title",
+            "current_status",
+            "next_action",
+            "maintainer_summary",
+            "needs_follow_up"
+          ],
+          "title": "Work Thread",
+          "type": "object"
+        },
+        "created_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "provenance": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "consolidate_follow_up_notes",
+                "delete_maintainer_state",
+                "refresh_work_thread"
+              ],
+              "type": "string"
+            },
+            "source_record_ids": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "type": "object"
+        },
+        "record_type": {
+          "const": "work_thread"
+        },
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "additionalProperties": false,
+          "properties": {
+            "repository": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "user": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": ["user", "repository"],
+          "type": "object"
+        },
+        "space": {
+          "const": "active_work_threads"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "record_type",
+        "space",
+        "scope",
+        "schema_version",
+        "created_at",
+        "content"
+      ],
+      "title": "devwork-maintainer-state active_work_threads work_thread record contract",
+      "type": "object"
+    }
+  },
+  "memory/contracts/follow_up_notes.follow_up_note.schema.json": {
+    "sha256": "a6d779772389a5f08542e1480632b77d0d8f28c0a8dde44e187910d447acaa66",
+    "json": {
+      "$id": "agentpm://memory/devwork-maintainer-state/0.1.0/follow_up_notes/follow_up_note/1.0.0",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "description": "Resolved Memory record contract for package `devwork-maintainer-state` space `follow_up_notes` and record type `follow_up_note`.",
+      "properties": {
+        "content": {
+          "$id": "content",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": false,
+          "description": "A small follow-up note or decision cue attached to maintainer workflow.",
+          "properties": {
+            "body": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "due_hint": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "issue_number": {
+              "minimum": 1,
+              "type": "integer",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "note_type": {
+              "enum": ["question", "risk", "decision", "handoff"],
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "owner_hint": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "repository": {
+              "minLength": 1,
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            }
+          },
+          "required": ["repository", "issue_number", "note_type", "body"],
+          "title": "Follow-up Note",
+          "type": "object"
+        },
+        "created_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "provenance": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "consolidate_follow_up_notes",
+                "delete_maintainer_state",
+                "refresh_work_thread"
+              ],
+              "type": "string"
+            },
+            "source_record_ids": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "type": "object"
+        },
+        "record_type": {
+          "const": "follow_up_note"
+        },
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "additionalProperties": false,
+          "properties": {
+            "repository": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "user": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": ["user", "repository"],
+          "type": "object"
+        },
+        "space": {
+          "const": "follow_up_notes"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "record_type",
+        "space",
+        "scope",
+        "schema_version",
+        "created_at",
+        "content"
+      ],
+      "title": "devwork-maintainer-state follow_up_notes follow_up_note record contract",
+      "type": "object"
+    }
+  },
+  "memory/contracts/index.json": {
+    "sha256": "7633a127ae9951ba704d122bbb2337a8f415c834e544a1cc52d8f7d5c6f09bd1",
+    "json": {
+      "contracts": [
+        {
+          "model": "collection",
+          "path": "memory/contracts/active_work_threads.work_thread.schema.json",
+          "record_type": "work_thread",
+          "schema_version": "1.0.0",
+          "sha256": "sha256:4612ef475084d80ef92443eb2ab139c17bfa7972171572b91057b44e8f6e6e1e",
+          "source_schema": "schemas/work-thread.schema.json",
+          "space": "active_work_threads"
+        },
+        {
+          "model": "collection",
+          "path": "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+          "record_type": "follow_up_note",
+          "schema_version": "1.0.0",
+          "sha256": "sha256:a6d779772389a5f08542e1480632b77d0d8f28c0a8dde44e187910d447acaa66",
+          "source_schema": "schemas/follow-up-note.schema.json",
+          "space": "follow_up_notes"
+        },
+        {
+          "model": "document",
+          "path": "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+          "record_type": "maintainer_preference",
+          "schema_version": "1.0.0",
+          "sha256": "sha256:a9f03662eb0d0086779a2834ba698e0113d38e53004871664f2ccd342131b634",
+          "source_schema": "schemas/maintainer-preference.schema.json",
+          "space": "maintainer_profile"
+        }
+      ],
+      "format_version": 1,
+      "type": "agentpm-memory-contract-index"
+    }
+  },
+  "memory/contracts/maintainer_profile.maintainer_preference.schema.json": {
+    "sha256": "a9f03662eb0d0086779a2834ba698e0113d38e53004871664f2ccd342131b634",
+    "json": {
+      "$id": "agentpm://memory/devwork-maintainer-state/0.1.0/maintainer_profile/maintainer_preference/1.0.0",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "description": "Resolved Memory record contract for package `devwork-maintainer-state` space `maintainer_profile` and record type `maintainer_preference`.",
+      "properties": {
+        "content": {
+          "$id": "content",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": false,
+          "description": "Durable maintainer preferences for triage and follow-through style.",
+          "properties": {
+            "default_focus_labels": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "escalation_keywords": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": true
+            },
+            "pause_write_actions": {
+              "type": "boolean",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": false
+            },
+            "preferred_triage_depth": {
+              "enum": ["fast", "balanced", "deep"],
+              "type": "string",
+              "x-agentpm-data-class": "operational",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "low",
+              "x-agentpm-shareable": true
+            },
+            "preferred_update_tone": {
+              "enum": ["direct", "collaborative", "detailed"],
+              "type": "string",
+              "x-agentpm-data-class": "personal",
+              "x-agentpm-persist": true,
+              "x-agentpm-sensitivity": "moderate",
+              "x-agentpm-shareable": false
+            }
+          },
+          "required": [
+            "preferred_triage_depth",
+            "preferred_update_tone",
+            "pause_write_actions"
+          ],
+          "title": "Maintainer Preference",
+          "type": "object"
+        },
+        "created_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "provenance": {
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "consolidate_follow_up_notes",
+                "delete_maintainer_state",
+                "refresh_work_thread"
+              ],
+              "type": "string"
+            },
+            "source_record_ids": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "type": "object"
+        },
+        "record_type": {
+          "const": "maintainer_preference"
+        },
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "additionalProperties": false,
+          "properties": {
+            "user": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": ["user"],
+          "type": "object"
+        },
+        "space": {
+          "const": "maintainer_profile"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "record_type",
+        "space",
+        "scope",
+        "schema_version",
+        "created_at",
+        "content"
+      ],
+      "title": "devwork-maintainer-state maintainer_profile maintainer_preference record contract",
+      "type": "object"
+    }
+  },
+  "schemas/follow-up-note.schema.json": {
+    "sha256": "bf50c8f3b172102effe08290b7dc49439083c1ba424d3a4f7c3d1b25dfbbc523",
+    "json": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Follow-up Note",
+      "description": "A small follow-up note or decision cue attached to maintainer workflow.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "issue_number": {
+          "type": "integer",
+          "minimum": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "note_type": {
+          "type": "string",
+          "enum": ["question", "risk", "decision", "handoff"],
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        },
+        "owner_hint": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        },
+        "due_hint": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        }
+      },
+      "required": ["repository", "issue_number", "note_type", "body"]
+    }
+  },
+  "schemas/maintainer-preference.schema.json": {
+    "sha256": "bf2e4cf514cff8275a90297682cdee58abc1c3b9c63169c741c0188f78f577ec",
+    "json": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Maintainer Preference",
+      "description": "Durable maintainer preferences for triage and follow-through style.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "preferred_triage_depth": {
+          "type": "string",
+          "enum": ["fast", "balanced", "deep"],
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "preferred_update_tone": {
+          "type": "string",
+          "enum": ["direct", "collaborative", "detailed"],
+          "x-agentpm-data-class": "personal",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": false
+        },
+        "default_focus_labels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "pause_write_actions": {
+          "type": "boolean",
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": false
+        },
+        "escalation_keywords": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        }
+      },
+      "required": [
+        "preferred_triage_depth",
+        "preferred_update_tone",
+        "pause_write_actions"
+      ]
+    }
+  },
+  "schemas/work-thread.schema.json": {
+    "sha256": "5f6fb1953497212be7d7db547e4e4801d5d17aa314b75cb17a9770035a9e70fc",
+    "json": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Work Thread",
+      "description": "A durable summary of one active maintainer work thread.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "issue_number": {
+          "type": "integer",
+          "minimum": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "current_status": {
+          "type": "string",
+          "enum": ["triage", "needs-author", "blocked", "ready", "done"],
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "next_action": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        },
+        "maintainer_summary": {
+          "type": "string",
+          "minLength": 1,
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "moderate",
+          "x-agentpm-shareable": true
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        },
+        "needs_follow_up": {
+          "type": "boolean",
+          "x-agentpm-data-class": "operational",
+          "x-agentpm-persist": true,
+          "x-agentpm-sensitivity": "low",
+          "x-agentpm-shareable": true
+        }
+      },
+      "required": [
+        "repository",
+        "issue_number",
+        "title",
+        "current_status",
+        "next_action",
+        "maintainer_summary",
+        "needs_follow_up"
+      ]
+    }
+  }
+}

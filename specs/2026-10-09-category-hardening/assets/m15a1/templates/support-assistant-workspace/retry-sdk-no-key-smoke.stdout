@@ -1,0 +1,20 @@
+
+Support Workspace
+Generated multi-agent workspace example
+Sample thread: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/m15a1-support-retry-consumer-cgbqw5se/generated-project/sample-inputs/support-thread.md
+
+Workspace manifests:
+- agent.json
+- agents/answer-drafter.agent.json
+- agents/escalation-reviewer.agent.json
+
+Published agent roots:
+- @zack/ops-console@0.1.6
+
+Installed loop details:
+- Package: support-escalation-loop@0.1.0
+- Entry phase: triage
+- Phases: 3
+- Transitions: 6
+
+No OPENAI_API_KEY found. Skipping the illustrative summary step.

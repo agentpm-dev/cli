@@ -1,0 +1,3 @@
+{
+  "summary": "The maintainer identified a bug causing search results to vanish upon filter changes. A regression test is required to ensure this issue is resolved before proceeding with the merge."
+}
