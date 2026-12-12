@@ -1,0 +1,18 @@
+{
+  "version": "v0.1",
+  "slug": "getting-started/start-from-a-template",
+  "headings": [
+    {
+      "text": "What next?",
+      "level": 2
+    }
+  ],
+  "mdx": "# Start from a Template\n\nA Template scaffolds a project you own. It can include application code, configuration\nand dependencies; it is separate from an Agent Package. Public scaffolding needs\nno AgentPM account. Review the Template and its requirements before running the\ncommands it suggests.\n\n<FirstRunTemplate />\n\n## What next?\n\nChange the generated project for your own workflow and repeat its tests. Your\nchanges belong to that project; they do not change the published Template.\n\nTo author a reusable Agent Package, follow [Build an Agent Package](build-an-agent).\nIf you create packages you want to distribute, see [publishing](../cli/publish)\nand [sharing Agent Packages](sharing-agent-packages). Publishing is optional; a\ngenerated application does not need to become a Registry package.",
+  "meta": {
+    "title": "Start from a Template",
+    "description": "Generate a project from the selected published Template, customize it and run its supported workflow.",
+    "section": "Guides",
+    "order": 3,
+    "sha256": "ebc2dd93af6d2783742b86c4c9141f6ecb65bfe93b41d09a4b1c222b9a2be38c"
+  }
+}

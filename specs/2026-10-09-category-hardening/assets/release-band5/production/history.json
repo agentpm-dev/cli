@@ -1,0 +1,741 @@
+{
+  "status": "pass",
+  "current": [
+    {
+      "identity": "@zack/summarize-text",
+      "version": "0.1.11",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.4",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.3",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/table-extract",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.2",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/research-brief-playbook",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/devwork-copilot",
+      "version": "0.1.11",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/csv-query",
+      "version": "0.1.5",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/json-transform",
+      "version": "0.1.2",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "version": "0.1.3",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/translate-text",
+      "version": "0.1.5",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/ops-console",
+      "version": "0.1.6",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/research-console",
+      "version": "0.1.3",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/cli-automation-worker",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "version": "0.1.2",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "version": "0.1.2",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:3d937c77a155ac20873ba4dc77a5152d95dae0a028abd799677a6738b02d384e",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "version": "0.1.1",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:b433e5615222e6bddce0d83d40ab56350b857ce20108471271ee88c46bf1dc0f",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "version": "0.1.2",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:df8879f584ea6d68b1d0e0591ed004001c1bf448045f0e0b8b579db312b77bc9",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/sentiment-analysis",
+      "version": "0.1.6",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "conformant",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "version": "0.1.9",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "version": "0.1.4",
+      "expected_digest_unchanged": true,
+      "archive_sha256": "sha256:a96ec637b7af4ffe01b9e6e06ff522c4e82bc1181fec8672d5acd8cd15c7bbc2",
+      "levels": {
+        "packaged": "conformant",
+        "resolved": "incomplete",
+        "standalone": "conformant"
+      },
+      "origin": "declared"
+    }
+  ],
+  "historical": [
+    {
+      "identity": "@zack/devwork-maintainer-guide",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:47e267e55f8e4b866a5c882091d13121feb64006e3217d3da3f2be0d8d02bf52",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/devwork-maintainer-state",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:ccde00c37fabd03ab6f8c143d947b7941503748b3bbd3b3a754df849f467bc37",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/devwork-maintainer-style",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:66a516af6f018b8a50d6ebe9bfac16d1c00c10a8ebfc56810d0e437982829164",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/devwork-triage-loop",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:8c7b9edce0019fdc23c35e880902a2634a2fd576e2d127e65680e8ba3496cafb",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/research-brief-playbook",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:489df46676a08fb7cdbed860345c8107623b3cd0456e721329e0a9820b8086a2",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.2",
+      "recorded_digest": "sha256:f3a90b433029008ae48ca91304941d9284477b97e5fd665d3f05ff4c12895568",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:e3aecf574722e11ab38332db8c53a06fff2bb6aa25314515df6296ffefba5404",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:fccd8ba3dc971262fcf5f3fe06822c28d8db26810f374526bc5fe6be9f27ab0c",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/table-extract",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:4bbe74ea78e38c7e73269e9404d5b671620d3bb63eb8ae91900a8fa9e863771a",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/markdown-chunk",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:95a8663baaa6252bab161e80d50e57507d84a7a918e3617675748cd033fdba53",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/devwork-copilot",
+      "version": "0.1.10",
+      "recorded_digest": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared"
+      }
+    },
+    {
+      "identity": "@zack/ops-console",
+      "version": "0.1.5",
+      "recorded_digest": "sha256:91a22b565757c3084e27120cfcb6ea8e7ec9dfbda6cea39cb9c0fb85d49154d4",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/research-console",
+      "version": "0.1.2",
+      "recorded_digest": "sha256:82259fc68bd91c92e28f06e7eb6836544cd3a2f66046b553ec63bfd6d4384209",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/csv-query",
+      "version": "0.1.4",
+      "recorded_digest": "sha256:908e9f963a91d7ce24d61f6c7c5e339d36a658f2c7e806589cfbc01b45f760c2",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/json-transform",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:9307c32f2b7effa1109aec15c728932d835c4fdb86a98f5efbe4e325a8acf50a",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/slack-post-message",
+      "version": "0.1.2",
+      "recorded_digest": "sha256:4ed30a6357b43e41948d4467c4c6051b0b65d94c813871b1b462d44dea0a9faf",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/translate-text",
+      "version": "0.1.4",
+      "recorded_digest": "sha256:bf8fc61a0224f9a4b5af87c080fbebae936c23a54a4cde3b93f546c499bb0d0c",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/slack-status-update",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:810f2387e3cf816d6eb2913c86c35002fd0273bf98d4e5205009e4a802e94f84",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/cli-automation-worker",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/harness-minimal-agent",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:59f7291ba647fe309bef060f21c5dbc0c2aa97e8d11a58a00948c92c423b2b24",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/harness-provider-lab",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:25135915bf454450f57723210c70d6aeb8d23c4185c9905b9ff75cef589c79f8",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/mcp-tool-server",
+      "version": "0.1.0",
+      "recorded_digest": "sha256:6efc373d8eded134880105f4b664746e99c348e594d2ffcad7ddd6ba522bfac0",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/research-assistant-node",
+      "version": "0.1.1",
+      "recorded_digest": "sha256:7fe52e0fbf8380d5b8e599a8262ebdbd6600cd802c8ead567e6171e747815454",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/support-assistant-workspace",
+      "version": "0.1.8",
+      "recorded_digest": "sha256:29571b6526a1bff69144753f31b6bf39459cb95e68844860ad91f3deb2c21831",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/triage-worker-python",
+      "version": "0.1.3",
+      "recorded_digest": "sha256:b94c53bc2cfc4fd76a5f8f0d530c848a82637dc94a1d6b738534bdaf9bdb35ec",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/sentiment-analysis",
+      "version": "0.1.5",
+      "recorded_digest": "sha256:547740c9669705e243d1c46c634f8373d64fcad8e57619d697108291de020c76",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "legacy_inferred"
+      }
+    },
+    {
+      "identity": "@zack/web-page-extract",
+      "version": "0.1.3",
+      "recorded_digest": "sha256:3404475b2326c9ecd0f4b35e3d7ac0b814f36170a9bae39c435062092084b5c4",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared"
+      }
+    },
+    {
+      "identity": "@zack/robots-aware-crawl",
+      "version": "0.1.2",
+      "recorded_digest": "sha256:31ff28323f1add8b61407a8f62d469540538858b72ef8ff7fdd9760dcd887ad7",
+      "expected_digest_unchanged": true,
+      "declaration": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared"
+      }
+    }
+  ],
+  "installs": [
+    {
+      "identity": "@zack/devwork-copilot",
+      "version": "0.1.10",
+      "install": "pass",
+      "action": "install",
+      "signature_and_attestation_required": true,
+      "frozen_lock_unchanged": true,
+      "archive_digest": "sha256:43cf63e67cf41b0294866c2561aa5e087b16d02dcd6b640dc35c04ef07510eba",
+      "lock_sha256": "7c82cf824c8751ecc2a39f2251d1300de93e65e8a3c3d2cae40b13bfe1bd48f0"
+    },
+    {
+      "identity": "@zack/cli-automation-worker",
+      "version": "0.1.0",
+      "install": "pass",
+      "action": "new",
+      "signature_and_attestation_required": false,
+      "frozen_lock_unchanged": true,
+      "archive_digest": "sha256:301cad26b97d853243fa4bb62e247a77c128b69d7974a13e4271530f03a26cc3",
+      "lock_sha256": "98eb9d39d9f64153eb31183be1a9d47ad082aa585237847936089ab7627443d8"
+    },
+    {
+      "identity": "@zack/document-convert",
+      "version": "0.1.0",
+      "install": "pass",
+      "action": "install",
+      "signature_and_attestation_required": true,
+      "frozen_lock_unchanged": true,
+      "archive_digest": "sha256:fccd8ba3dc971262fcf5f3fe06822c28d8db26810f374526bc5fe6be9f27ab0c",
+      "lock_sha256": "165035487e52781a7d2620fee674bb1aaa28725088f4ed713544bc7fec02e961"
+    }
+  ],
+  "metadata_reads_reused_from_completed_attempt": true,
+  "scope": "28 current and 28 historical stored digest/evidence reads; two historical signature/attestation-required installs plus historical Template generation with recorded origin integrity, all with byte-identical frozen replays. API digest declarations alone are not a fresh hash of all 56 archives."
+}

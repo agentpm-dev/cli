@@ -1,0 +1,18 @@
+{
+  "version": "v0.1",
+  "slug": "getting-started/try-an-agent",
+  "headings": [
+    {
+      "text": "What next?",
+      "level": 2
+    }
+  ],
+  "mdx": "# Try an Agent Package\n\nRun a short task with a published Agent Package. Public installation needs no\nAgentPM account; model-backed execution needs the provider credentials listed\nbelow. Review the prompt before running it and use supplied sample text.\n\n<FirstRunAgent />\n\nFor more details, see [Harness](../cli/harness),\n[environment variables](../advanced/environment-variables) and the\n[manual Quickstart](quickstart).\n\n## What next?\n\n[Build your own Agent Package](build-an-agent) to choose its Components and behavior,\nor [start from a Template](start-from-a-template) for a generated project.",
+  "meta": {
+    "title": "Try an Agent Package",
+    "description": "Install the selected starter Agent Package, configure a model and run a short task through Harness.",
+    "section": "Guides",
+    "order": 1,
+    "sha256": "e697f92e83ddde6c960ec7b9c6d10f4f41918ec280196825c4a09e30fef5b6b0"
+  }
+}

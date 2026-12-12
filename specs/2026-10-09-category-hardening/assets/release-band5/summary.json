@@ -1,6 +1,6 @@
 {
   "release_band": 5,
-  "status": "predeployment_verified_pending_fresh_hosted_ci_and_deployment",
+  "status": "complete",
   "cli_version": "0.1.48",
   "product_changes": [
     "CLI crate and Cargo-generated lock version bump",
@@ -310,11 +310,8 @@
   "config_publication_preflight": "selection-preflight.json",
   "guides_source_preflight": "guides-preflight.json",
   "source_pins": "source-pins.json",
-  "deployment_performed": false,
-  "tag_pushed": false,
   "package_publications": 0,
-  "paid_model_runs": 0,
-  "hosted_ci_for_release_metadata": "pending",
+  "hosted_ci_for_release_metadata": "passed_owner_reported",
   "native_device_or_voiceover_retested": false,
   "participant_sessions": 0,
   "walkthrough": {
@@ -323,16 +320,65 @@
     "blocking_release": false,
     "performed": false
   },
-  "remaining": [
-    "Fresh hosted CI for CLI/web release metadata",
-    "Owner CLI v0.1.48 release",
-    "Registry/config and Guides ingestion, then web deployment",
-    "Deployed selection/guide/first-use and historical-artifact sampling"
-  ],
+  "remaining": [],
   "feedback_repeat": {
     "status": "pass",
     "trials": 30,
     "report": "feedback-repeat.json",
     "scope": "Repeated actual local-candidate keyboard modal behavior after component hydration; does not prove original timeout cause"
+  },
+  "release_band_complete": true,
+  "deployment_performed_by_builder": false,
+  "deployment_confirmed_by_owner": true,
+  "tag_pushed_by_builder": false,
+  "published_tag_and_mac_archive_verified": true,
+  "predeployment_paid_model_runs": 0,
+  "owner_release_confirmation": "production/owner-release-confirmation.json",
+  "postdeployment": {
+    "api_and_web": "production/report.json",
+    "actual_entry_navigation": "production/entry-flows.json",
+    "released_cli_metadata": "published-cli-release.json",
+    "released_cli_archive_sha256": "8d62efa1660ec725245fb96380ea3494d2861175addac1dfc770b126175c0b59",
+    "cli_journeys": "production/cli-journeys.json",
+    "staged_publication": "production/staged-build-publication.json",
+    "current_and_historical_packages": "production/history.json",
+    "public_page_views": 18,
+    "anonymous_api_content_reads": 7,
+    "entry_flows": 3,
+    "current_versions_checked": 28,
+    "historical_digests_checked": 28,
+    "historical_cli_samples": 3,
+    "successful_recorded_harness_model_calls": 3,
+    "template_model_backed_executions": 2,
+    "model_billing_cost_measured": false,
+    "actual_native_device_or_voiceover_acceptance": false,
+    "production_publications": 0,
+    "staged_publications": 1,
+    "staged_publication_command": {
+      "working_directory": "agentpm-api",
+      "environment": {
+        "PYTHONPATH": ".:tests",
+        "REGISTRY_PRIVATE_KEY_B64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "AGENTPM_M13A_TEST_DATABASE_URL": "postgresql://postgres:postgres@localhost:5433/agentpm_m13a"
+      },
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/production/test_staged_build.py"
+      ],
+      "exit_code": 0
+    },
+    "history_commands": [
+      ".venv/bin/python ../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/production/check-history.py",
+      ".venv/bin/python ../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/production/check-history.py --install-only"
+    ],
+    "verification_helper_corrections": [
+      "Try explicit-package frozen replay rather than workspace-style replay without a root manifest",
+      "Normalize bare lock SHA-256 to prefixed API digest representation",
+      "Use new for historical Templates and provide their required variables"
+    ],
+    "current_run_reports_claimed_as_participant_sessions": false
   }
 }

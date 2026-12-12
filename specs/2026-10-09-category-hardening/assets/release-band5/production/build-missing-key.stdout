@@ -1,0 +1,135 @@
+{
+  "status": "failed",
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "tool_required_environment_missing",
+      "message": "Tool `@zack/summarize-text` requires environment variables that are not set for this Harness process: OPENAI_API_KEY. Actual `agentpm run` invocation remains authoritative."
+    },
+    {
+      "severity": "fatal",
+      "code": "model_provider_not_ready",
+      "message": "Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.",
+      "path": "agentpm.harness.json#/model/provider"
+    }
+  ],
+  "mcp_exports": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "restart": {
+      "max_attempts": 1,
+      "backoff_ms": 250
+    },
+    "surfaces": []
+  },
+  "mcp_imports": {
+    "enabled": false,
+    "servers": []
+  },
+  "supported_standards": [
+    {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  ],
+  "apds": {
+    "status": "conformant",
+    "checked_levels": [
+      "standalone",
+      "resolved"
+    ],
+    "artifacts": [
+      {
+        "artifact_id": "loop:@zack/devwork-triage-loop@0.1.1",
+        "file": ".agentpm/loops/zack/devwork-triage-loop/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-LOOP-001",
+          "APDS-LOOP-002",
+          "APDS-LOOP-005",
+          "APDS-LOOP-006"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "profile:@zack/devwork-maintainer-style@0.1.1",
+        "file": ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-PROFILE-001"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "local:agent",
+        "file": "agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-BIND-001",
+          "APDS-BIND-002",
+          "APDS-BIND-005",
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-002",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-LOOP-001",
+          "APDS-LOOP-002",
+          "APDS-LOOP-005",
+          "APDS-LOOP-006",
+          "APDS-PROFILE-001",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      },
+      {
+        "artifact_id": "tool:@zack/summarize-text@0.1.11",
+        "file": ".agentpm/tools/zack/summarize-text/0.1.11/agent.json",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "status": "conformant",
+        "evaluated_rules": [
+          "APDS-GRAPH-001",
+          "APDS-GRAPH-003",
+          "APDS-ID-001",
+          "APDS-ID-002",
+          "APDS-ID-003",
+          "APDS-TOOL-002"
+        ],
+        "unevaluated": []
+      }
+    ],
+    "runner_evaluated": false
+  },
+  "harness_support": "supported",
+  "local_readiness": "not_ready"
+}

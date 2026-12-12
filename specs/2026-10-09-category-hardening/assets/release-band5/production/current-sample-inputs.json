@@ -1,0 +1,338 @@
+[
+  {
+    "identity": "@zack/summarize-text",
+    "kind": "tool",
+    "version": "0.1.11",
+    "package_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+    "archive_sha256": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/issue-triage-playbook",
+    "kind": "skill",
+    "version": "0.1.1",
+    "package_id": "6fc3b173-8bea-4486-b2cb-0dbddc6945c9",
+    "archive_sha256": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/devwork-maintainer-guide",
+    "kind": "knowledge",
+    "version": "0.1.1",
+    "package_id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+    "archive_sha256": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/devwork-maintainer-state",
+    "kind": "memory",
+    "version": "0.1.1",
+    "package_id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+    "archive_sha256": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/devwork-maintainer-style",
+    "kind": "profile",
+    "version": "0.1.1",
+    "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+    "archive_sha256": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/devwork-triage-loop",
+    "kind": "loop",
+    "version": "0.1.1",
+    "package_id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+    "archive_sha256": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/web-page-extract",
+    "kind": "tool",
+    "version": "0.1.4",
+    "package_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+    "archive_sha256": "fe8073b350dacb79ad2b5a2b0eacbd466bc954e08c0c577b57cc0dde77f20021",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/robots-aware-crawl",
+    "kind": "tool",
+    "version": "0.1.3",
+    "package_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+    "archive_sha256": "b00da32a8a85f2fb19d544797d9e3ada17154ed0eea0bf061a1177ad78d0f48e",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/document-convert",
+    "kind": "tool",
+    "version": "0.1.1",
+    "package_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+    "archive_sha256": "d9121e57bed8694df819c17abbc857dc69cf3fa7ba4452da464370b6d3c507f9",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/table-extract",
+    "kind": "tool",
+    "version": "0.1.1",
+    "package_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+    "archive_sha256": "b294f02ccd8b25df3fbe3829f29ddd768e9284f0d5e4395562aede7abd8a253e",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/markdown-chunk",
+    "kind": "tool",
+    "version": "0.1.2",
+    "package_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+    "archive_sha256": "117e99306e7ad4421d05565634091951b4c1dca75bbc93853de665a2c7759176",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/research-brief-playbook",
+    "kind": "skill",
+    "version": "0.1.1",
+    "package_id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+    "archive_sha256": "9565c6bcf9920bb249d404040d5271a415528dc36f266e821879c8dc718c005a",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/devwork-copilot",
+    "kind": "agent",
+    "version": "0.1.11",
+    "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+    "archive_sha256": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/csv-query",
+    "kind": "tool",
+    "version": "0.1.5",
+    "package_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+    "archive_sha256": "3477658d5ccd3d567c119ba6da8c6c973c5c4089612de9320f89f850d3a5667f",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/json-transform",
+    "kind": "tool",
+    "version": "0.1.2",
+    "package_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+    "archive_sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/slack-post-message",
+    "kind": "tool",
+    "version": "0.1.3",
+    "package_id": "3774e2c9-4d78-48e5-a05a-82f1e6584278",
+    "archive_sha256": "e207da1ff550e5893f00f979d5828b748ebe33c09e9f06ce640c8f4d353a7e57",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/translate-text",
+    "kind": "tool",
+    "version": "0.1.5",
+    "package_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+    "archive_sha256": "3fa8fe2fb6290a30117195f95e0cb2631514e0f2e396c8e369a222f1721a5233",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/slack-status-update",
+    "kind": "skill",
+    "version": "0.1.1",
+    "package_id": "39803431-7deb-46d2-9dd9-abcbb30147ff",
+    "archive_sha256": "e04df21239f53a4a96e013779642b245c1ccde5659f0b306a3f2191c3a9bcc26",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/ops-console",
+    "kind": "agent",
+    "version": "0.1.6",
+    "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+    "archive_sha256": "0d98c80c0baf6e05aaa59ca07b40531068817141937ac7eedd24ccadea9cbc6f",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "incomplete",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/research-console",
+    "kind": "agent",
+    "version": "0.1.3",
+    "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+    "archive_sha256": "026fb662ee42fb672f5ab8853d55574b3588fdb964f10220a3193d6f3e13c8a0",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/cli-automation-worker",
+    "kind": "template",
+    "version": "0.1.1",
+    "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+    "archive_sha256": "713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/harness-minimal-agent",
+    "kind": "template",
+    "version": "0.1.2",
+    "package_id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+    "archive_sha256": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/harness-provider-lab",
+    "kind": "template",
+    "version": "0.1.2",
+    "package_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+    "archive_sha256": "3d937c77a155ac20873ba4dc77a5152d95dae0a028abd799677a6738b02d384e",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "incomplete",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/mcp-tool-server",
+    "kind": "template",
+    "version": "0.1.1",
+    "package_id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+    "archive_sha256": "b433e5615222e6bddce0d83d40ab56350b857ce20108471271ee88c46bf1dc0f",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/research-assistant-node",
+    "kind": "template",
+    "version": "0.1.2",
+    "package_id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+    "archive_sha256": "df8879f584ea6d68b1d0e0591ed004001c1bf448045f0e0b8b579db312b77bc9",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/sentiment-analysis",
+    "kind": "tool",
+    "version": "0.1.6",
+    "package_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+    "archive_sha256": "5043fc93ce97ad6ca32c7cfca1a0dfa6535b6c23477a909674392da039216c1d",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "conformant",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/support-assistant-workspace",
+    "kind": "template",
+    "version": "0.1.9",
+    "package_id": "5973a426-7300-481c-8f00-349587e410e1",
+    "archive_sha256": "02ded36570976934d97281fd09f458d376d1888a92ad3250041fa452776bc819",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "incomplete",
+      "standalone": "conformant"
+    }
+  },
+  {
+    "identity": "@zack/triage-worker-python",
+    "kind": "template",
+    "version": "0.1.4",
+    "package_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "archive_sha256": "a96ec637b7af4ffe01b9e6e06ff522c4e82bc1181fec8672d5acd8cd15c7bbc2",
+    "baseline_levels": {
+      "packaged": "conformant",
+      "resolved": "incomplete",
+      "standalone": "conformant"
+    }
+  }
+]

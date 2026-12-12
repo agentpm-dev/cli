@@ -21,12 +21,13 @@
 
 ### Verification crosswalk — numbered release bands and A/B/C milestones
 
-**Release Band 5 pre-deployment:** [Readiness and rollout](release-band5-verification.md)
-records CLI 0.1.48/status metadata, current full native regressions, an isolated
-web build, published-selection/guide checks and the repeated accessibility matrix.
-Fresh hosted CI for the metadata changes and deployed acceptance remain open.
-Existing milestone acceptance is carried forward; the separate owner-scheduled
-newcomer walkthrough remains unperformed and nonblocking.
+**Release Band 5 completion:** [Verification](release-band5-verification.md)
+records CLI 0.1.48/status metadata, full native/build/browser preflight, owner-confirmed
+fresh CI and CLI/Registry/web releases, plus independent deployed selections/Guides,
+actual published-CLI Try/Build/Template runs, staged publication and historical
+checks. All 28 current and all 28 recorded historical digests match; three actual
+old-version install/generation and frozen samples pass. **Release Band 5 is complete.**
+The separate owner-scheduled newcomer walkthrough remains unperformed and nonblocking.
 
 **Release Band 3 completion (2026-11-29 UTC):** [Consolidated acceptance](release-band3-verification.md) maps the six integration checklist items to existing accepted milestone evidence. The user confirmed final CI passed for all repositories intended for delivery, satisfying step 2 as an operator-reported gate. No new full-suite run or repeated visual review is claimed by this documentation closeout. The user confirmed API and web deployment and verification; the deferred M8B.1 production after-captures were independently completed (12 anonymous views at 1440/768/390). **Release Band 3 is complete.**
 

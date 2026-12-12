@@ -2428,15 +2428,19 @@ Covered milestones: 15A–16B (including 15A.1).
 This gives the CLI explicit Agent Package Manager/Management identity, one real economical starter Agent Package, and three actionable Try/Build/Template journeys across web and CLI. The guided user-owned idea→AgentPM Developer→optional publish→share journey is handed to its future stage, not implemented prematurely.
 
 Pre-deployment audit and ordered rollout: [Release Band 5 verification](release-band5-verification.md).
+The owner confirms fresh CI passed and CLI, Registry and web were released.
+Independent deployed selections/Guides, published-CLI journeys, staged Build
+publication and historical checks pass. **Release Band 5 is complete.** The
+separate participant walkthrough remains owner-scheduled, unverified and nonblocking.
 
-- [x] Prepare CLI patch release **0.1.48**, update its Cargo lock entry and the web status version/planned release date, and verify the optimized binary's production default. Fresh hosted CI is required for these metadata changes before release/deployment.
+- [x] Prepare CLI patch release **0.1.48**, update its Cargo lock entry and the web status version/planned release date, and verify the optimized binary's production default. Fresh CI and releases are owner-confirmed; the published archive checksum/version/default and production status page are independently verified.
 - [x] Audit the three tracked curation files against actual anonymous published Agent/Template manifests, production/local isolation and the exact guide recipe; compile the three Guides and record current regression/build/browser evidence. This does not claim production activation.
-- [ ] After deployment, recheck the owner-selected Devwork `0.1.11` featured config on both the landing hero and category explainer; confirm the first-run Agent and Template selections remain independent. The tracked config update is complete in M15A.1.
-- [ ] Follow Try from anonymous Explore/detail to real install, configuration and Harness run.
-- [ ] Follow Build from default Agent init to APDS lint and publish, preserving existing Registry link.
-- [ ] Follow Template from scaffold to advertised supported execution surface, and confirm the scaffolded workspace passes strict `agentpm lint` from a republished Template version.
-- [ ] Deploy `first-run-template.json` and ingest the three Guides before web. Verify anonymous `/stats/first-run-template`, the configured CLI Automation Worker0.1.1 homepage command/guide, Try/Build/Template links and independence from both Agent selections. Run the advertised Template workflow on the deployed selection; workstation overrides must remain ignored in production.
-- [ ] Confirm republished example/Template versions are conformant while their prior published versions remain byte-identical and installable.
+- [x] After deployment, recheck the owner-selected Devwork `0.1.11` featured config on both the landing hero and category explainer; confirm the first-run Agent and Template selections remain independent. Anonymous production slots and rendered command/detail links match tracked configuration; existing swap/isolation tests remain the independence proof without changing production selections.
+- [x] Follow Try from anonymous Explore/detail to real install, configuration and Harness run. Actual deployed entry navigation and released-CLI trusted install, missing-key/preflight, useful handoff and explicit-package frozen replay pass.
+- [x] Follow Build from default Agent init to APDS lint and publish, preserving existing Registry link. Deployed guide → released CLI init/compose/lint/install/run/package passes; actual archive finalized and exact receipt/version inspected in disposable staging, without production publication.
+- [x] Follow Template from scaffold to advertised supported execution surface, and confirm the scaffolded workspace passes strict `agentpm lint` from a republished Template version. Exact deployed selection generates/lints/tests/freezes and runs; customized notes produce a changed brief.
+- [x] Deploy `first-run-template.json` and ingest the three Guides before web. Anonymous production selector, Guides sidebar and exact MDX bodies match; homepage/guide entries and actual workflow pass. Production values do not expose local fixtures; candidate ProdConfig/isolation regressions remain recorded separately from runtime reads.
+- [x] Confirm republished example/Template versions are conformant while their prior published versions remain byte-identical and installable. All 28 current scopes/digests and all 28 recorded historical digests match; actual old Agent/Tool installs and old Template generation/frozen replay verify original byte digests for three samples, alongside full M15A.1 evidence. Known incomplete resolved scope remains honest.
 - [x] Review available beginner-comprehension evidence and deliver a self-contained future AgentPM Developer handoff including README card follow-up. M16B review/CI passed; zero actual participant sessions remain honestly recorded. The separate walkthrough is owner-scheduled and explicitly nonblocking for the milestone/release.
 
 ---

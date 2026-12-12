@@ -1,0 +1,104 @@
+{
+  "status": "failed",
+  "cli": "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+  "commands": [
+    {
+      "label": "released-version",
+      "argv": ["/private/tmp/agentpm-band5-live-ddzy87ue/agentpm", "--version"],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.007
+    },
+    {
+      "label": "try-install",
+      "argv": [
+        "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--require-signature",
+        "--require-attestation"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 2.533
+    },
+    {
+      "label": "try-missing-key",
+      "argv": [
+        "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "seconds": 0.134
+    },
+    {
+      "label": "try-ready",
+      "argv": [
+        "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.103
+    },
+    {
+      "label": "try-run",
+      "argv": [
+        "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+        "harness",
+        "@zack/devwork-copilot@0.1.11",
+        "--headless",
+        "--input-file",
+        "starter-prompt.txt",
+        "--report",
+        "first-run.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 2.732
+    },
+    {
+      "label": "try-frozen",
+      "argv": [
+        "/private/tmp/agentpm-band5-live-ddzy87ue/agentpm",
+        "install",
+        "--frozen"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 0,
+      "seconds": 0.012
+    }
+  ],
+  "production_publications": 0,
+  "workspaces": {
+    "try": "/private/tmp/agentpm-band5-live-ddzy87ue/try"
+  },
+  "try": {
+    "terminal_status": "handed_off",
+    "usage": {
+      "accepted_semantic_actions": 1,
+      "cost": {
+        "amount": null,
+        "currency": null
+      },
+      "duration_ms": 2605,
+      "embedding_requests": 0,
+      "knowledge_requests": 0,
+      "memory_requests": 0,
+      "model_calls": 1,
+      "tokens": {
+        "input_tokens": 3268,
+        "output_tokens": 58,
+        "total_tokens": 3326
+      },
+      "tool_calls": 0,
+      "tool_retries": 0
+    }
+  },
+  "error": "try-frozen: see redacted logs"
+}

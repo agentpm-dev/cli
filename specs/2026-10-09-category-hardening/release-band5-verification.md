@@ -1,9 +1,12 @@
 # Release Band 5: deployment readiness
 
-Pre-deployment audit for M15A–M16B, including M15A.1. The owner confirmed review
-and CI passed for the milestones. The new CLI release metadata and web status
-update below need fresh hosted CI before deployment. No deployment, tag push,
-package publication or live model execution is performed by this audit.
+Release audit for M15A–M16B, including M15A.1. The owner confirms fresh CI passed
+and CLI, Registry and web were released. Independent production reads, actual
+released-CLI journeys and historical checks below passed. **Release Band 5 is
+complete.** [Owner release confirmation](assets/release-band5/production/owner-release-confirmation.json).
+No production package publication, tag push or deployment was performed by the
+builder. The pre-deployment evidence below is retained separately from the new
+post-deployment checks. Deployment SHAs were not independently fetched.
 
 ## Prepared candidate
 
@@ -103,10 +106,47 @@ ingestor upserts content. Use the existing content deployment/restore process an
 check the sidebar/pages again. No schema rollback or historical package rewrite
 is introduced by this release.
 
+## Post-deployment acceptance
+
+The [published GitHub release](assets/release-band5/published-cli-release.json)
+contains v0.1.48 and assets for all four supported targets. The downloaded macOS
+ARM64 archive matches both its checksum file and GitHub's recorded SHA-256:
+`8d62efa1660ec725245fb96380ea3494d2861175addac1dfc770b126175c0b59`.
+That actual published binary reports 0.1.48 and uses the production API by default.
+It was used for the new CLI checks, rather than the earlier locally built binary.
+
+| Deployed check                            | Result / evidence                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Exact selections and docs ingestion       | Seven anonymous API reads verify all three selected slots, nonempty Agent/Template recipes, context path/run command, the Guides sidebar and all three Guides. Each deployed MDX body matches current checked-in content. [API/browser report](assets/release-band5/production/report.json).                                                                                                                                                                                                                                |
+| Production landing/category/status/Guides | Eighteen actual Chrome page views at 1440/390/320px pass, including expanded guide content, complete hero command clipboard content, correct package/detail links, all three entry links and status 0.1.48, with no page overflow. These are browser viewports, not new native-device acceptance.                                                                                                                                                                                                                           |
+| Entry navigation                          | Actual anonymous Explore search → selected Agent detail → Try Guide and homepage → Build/Template Guide clicks pass. [Entry flows](assets/release-band5/production/entry-flows.json).                                                                                                                                                                                                                                                                                                                                       |
+| Try                                       | Fresh signature/attestation-required install, missing-key preflight failure, configured preflight, a real headless Run and exact-package frozen replay pass. One Harness model call ends `handed_off`; the output identifies the disappearing search results, refresh workaround and next regression test. No Tool invocation is required for this supplied-note task.                                                                                                                                                      |
+| Build                                     | Actual deployed guide fences produce a fresh definition and composed package. Init/lint and the expected no-Loop failure pass; strict composed lint, real install, missing-key/configured preflight, real headless Run, frozen replay and local packaging pass. Its handoff has the problem, workaround and next action. [CLI journeys](assets/release-band5/production/cli-journeys.json).                                                                                                                                 |
+| Build publication                         | The actual published-CLI-produced archive passes real Registry reserve/finalize, stored-version inspection, APDS evidence and Agent receipt-URL checks in a disposable PostgreSQL schema. [Staged receipt](assets/release-band5/production/staged-build-publication.json), [test log](assets/release-band5/production/staged-build.log). This is staged publication, not a production package or publicly reachable new receipt.                                                                                            |
+| Template                                  | The deployed exact recipe scaffolds a fresh workspace using the released CLI. Strict lint, scaffold tests, missing-key failure, frozen replay and the actual shell workflow pass. Editing the generated notes then running again produces a changed useful brief. [Initial output](assets/release-band5/production/template-initial-output.md), [customized output](assets/release-band5/production/template-customized-output.md).                                                                                         |
+| Current and historical packages           | All 28 current releases retain their recorded digests, explicit declarations and per-scope conformance states. All 26 original plus two intermediate Node digests match their recorded baselines. Old Devwork0.1.10 and document-convert0.1.0 pass fresh signature/attestation-required install/frozen checks; old CLI Automation Worker0.1.0 passes `new` with its required variables and frozen replay. Recorded lock/origin digests match the originals. [History report](assets/release-band5/production/history.json). |
+
+The history API reads check stored expectations; they do not independently hash
+all 56 archives again. Actual historical byte/digest checks are bounded to the
+three CLI samples, in addition to the earlier full M15A.1 archive evidence. No
+historical declaration is promoted to verified conformance and known incomplete
+resolved evidence stays incomplete. A Blueprint/definition and an actual Run
+remain separate claims.
+
+Audit-command diagnostics are retained honestly. The initial Try smoke used a
+workspace-style `install --frozen` without a root agent.json; the correct explicit
+package replay passes. [Initial probe](assets/release-band5/production/cli-initial-probe.json).
+The history helper needed to normalize bare lockfile SHA-256 strings, use `new`
+for Templates and supply the older Template's required workflow_label variable.
+The corrected artifact-kind-specific checks pass; none required a product fix.
+The first Try run had already succeeded before the helper correction, so the
+record includes that additional model-backed Run rather than hiding it. Provider
+cost was not independently measured. No GitHub/Slack action was performed.
+
 ## Current boundary
 
-Pre-deployment results do not close Release Band 5's deployed acceptance. Fresh
-hosted CI for the metadata changes, CLI release, Registry/web deployment and
-production journey/history checks remain. The separate unfamiliar-user walkthrough
-is explicitly nonblocking. M17 work and AgentPM Developer implementation have not
+Owner-reported fresh CI/releases and independent deployed checks close the release
+band. No product code changed during post-deployment acceptance. Actual unfamiliar
+participant sessions remain zero, with the separate walkthrough owner-scheduled
+and explicitly nonblocking. M17 work and AgentPM Developer implementation have not
 started.

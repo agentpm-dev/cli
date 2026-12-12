@@ -1,0 +1,3 @@
+Created /private/tmp/agentpm-band5-live-ddzy87ue/journeys/build/agent.json
+Agent Package created. Add Components as needed, then run agentpm lint.
+To run it with agentpm harness, first add a Loop dependency and configure a model.
