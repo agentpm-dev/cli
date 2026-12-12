@@ -1,0 +1,338 @@
+{
+  "release_band": 5,
+  "status": "predeployment_verified_pending_fresh_hosted_ci_and_deployment",
+  "cli_version": "0.1.48",
+  "product_changes": [
+    "CLI crate and Cargo-generated lock version bump",
+    "Web status latest CLI and planned release date"
+  ],
+  "checks": [
+    {
+      "name": "cli-tests",
+      "repository": "agentpm",
+      "command": ["cargo", "test", "--workspace"],
+      "exit_code": 0,
+      "passed": 1366,
+      "ignored": 6,
+      "log": "cli-tests.log"
+    },
+    {
+      "name": "cli-release-build",
+      "repository": "agentpm",
+      "command": ["cargo", "build", "--release", "-p", "agentpm-cli"],
+      "exit_code": 0,
+      "log": "cli-release-build.log"
+    },
+    {
+      "name": "cli-clippy",
+      "repository": "agentpm",
+      "command": [
+        "cargo",
+        "clippy",
+        "--workspace",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "log": "cli-clippy.log"
+    },
+    {
+      "name": "cli-format",
+      "repository": "agentpm",
+      "command": ["cargo", "fmt", "--all", "--check"],
+      "exit_code": 0,
+      "log": "cli-format.log"
+    },
+    {
+      "name": "registry-bootstrap",
+      "repository": "agentpm",
+      "command": [
+        "python3",
+        "scripts/check_registry_bootstrap.py",
+        "--release"
+      ],
+      "exit_code": 0,
+      "log": "registry-bootstrap.log"
+    },
+    {
+      "name": "resolver-targets",
+      "repository": "agentpm",
+      "command": ["python3", "scripts/check_resolver_targets.py"],
+      "exit_code": 0,
+      "log": "resolver-targets.log"
+    },
+    {
+      "name": "resolver-mirror",
+      "repository": "agentpm",
+      "command": [
+        "python3",
+        "scripts/check_resolver_mirror.py",
+        "--base-url",
+        "https://api.agentpackagemanager.com"
+      ],
+      "exit_code": 0,
+      "targets": 4,
+      "log": "resolver-mirror.log"
+    },
+    {
+      "name": "web-tests",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "test"],
+      "exit_code": 0,
+      "passed": 1157,
+      "files": 143,
+      "log": "web-tests.log"
+    },
+    {
+      "name": "web-typecheck",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "typecheck"],
+      "exit_code": 0,
+      "log": "web-typecheck.log"
+    },
+    {
+      "name": "web-lint",
+      "repository": "agentpm-web",
+      "command": ["pnpm", "lint"],
+      "exit_code": 0,
+      "existing_warnings": 5,
+      "log": "web-lint.log"
+    },
+    {
+      "name": "web-build",
+      "repository": "isolated exact web snapshot",
+      "command": ["pnpm", "build"],
+      "exit_code": 0,
+      "log": "web-build.log"
+    },
+    {
+      "name": "api-tests",
+      "repository": "agentpm-api",
+      "command": [".venv/bin/python", "-m", "pytest", "-q"],
+      "environment": {
+        "PYTHONPATH": ".:tests",
+        "REGISTRY_PRIVATE_KEY_B64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+      },
+      "exit_code": 0,
+      "passed": 1078,
+      "subtests_passed": 530,
+      "skipped": 218,
+      "log": "api-tests.log"
+    }
+  ],
+  "browser_matrix": {
+    "rendered": {
+      "status": "pass",
+      "cases": 98,
+      "report": "rendered/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/rendered",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {},
+      "exit_code": 0
+    },
+    "fixtures": {
+      "status": "pass",
+      "cases": 20,
+      "report": "fixtures/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/fixtures",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_FIXTURES": "1"
+      },
+      "exit_code": 0
+    },
+    "states": {
+      "status": "pass",
+      "cases": 15,
+      "report": "states/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility-states.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/states",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {},
+      "exit_code": 0
+    },
+    "expanded": {
+      "status": "pass",
+      "cases": 24,
+      "report": "expanded/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/expanded",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_EXPAND": "1",
+        "M14C_WIDTHS": "1440,390,320",
+        "M14C_MATCH": "^(agent|memory|knowledge)-(overview|contracts|security|lifecycle)$"
+      },
+      "exit_code": 0
+    },
+    "text-resize": {
+      "status": "pass",
+      "cases": 6,
+      "report": "text-resize/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/text-resize",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_RESIZE_TEXT": "1",
+        "M14C_WIDTHS": "390",
+        "M14C_MATCH": "^(landing|explore|agent-overview|docs|category|status)$"
+      },
+      "exit_code": 0
+    },
+    "text-spacing": {
+      "status": "pass",
+      "cases": 3,
+      "report": "text-spacing/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/text-spacing",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_TEXT_SPACING": "1",
+        "M14C_WIDTHS": "390",
+        "M14C_MATCH": "^(landing|docs|agent-overview)$"
+      },
+      "exit_code": 0
+    },
+    "keyboard-chromium": {
+      "status": "pass",
+      "cases": 111,
+      "report": "keyboard-chromium/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility-keyboard.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/keyboard-chromium",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_ENGINE": "chromium"
+      },
+      "exit_code": 0
+    },
+    "keyboard-firefox": {
+      "status": "pass",
+      "cases": 111,
+      "report": "keyboard-firefox/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility-keyboard.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/keyboard-firefox",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_ENGINE": "firefox"
+      },
+      "exit_code": 0
+    },
+    "keyboard-webkit": {
+      "status": "pass",
+      "cases": 111,
+      "report": "keyboard-webkit/report.json",
+      "working_directory": "agentpm-web",
+      "command": [
+        "node",
+        "scripts/check-accessibility-keyboard.mjs",
+        "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/keyboard-webkit",
+        "http://127.0.0.1:3317"
+      ],
+      "environment": {
+        "M14C_ENGINE": "webkit"
+      },
+      "exit_code": 0
+    }
+  },
+  "guide_supplement": {
+    "status": "pass",
+    "cases": 9,
+    "report": "guides-browser.json",
+    "command": [
+      "node",
+      "../agentpm/specs/2026-10-09-category-hardening/assets/release-band5/check-guides.mjs",
+      "http://127.0.0.1:3317"
+    ],
+    "working_directory": "agentpm-web",
+    "exit_code": 0
+  },
+  "total_scan_state_guide_cases": 175,
+  "total_keyboard_navigation_cases": 333,
+  "first_attempts": [
+    {
+      "scope": "Rust tests",
+      "result": "sandbox socket PermissionDenied; unrestricted full rerun passed",
+      "log": "cli-tests-sandbox.log"
+    },
+    {
+      "scope": "web build",
+      "result": "sandbox Google Fonts DNS failure; network-enabled isolated rebuild passed",
+      "log": "web-build-sandbox.log"
+    },
+    {
+      "scope": "Chrome keyboard",
+      "result": "Feedback dialog-opening timeout on initial run; unchanged complete rerun passed; no product fix inferred",
+      "log": "keyboard-chromium-initial.log",
+      "report": "keyboard-chromium-initial/report.json"
+    },
+    {
+      "scope": "guide browser",
+      "result": "Initial audit mistook existing credential toggle buttons for tabs; corrected audit selector; no product change",
+      "log": "guides-browser-initial.log"
+    }
+  ],
+  "config_publication_preflight": "selection-preflight.json",
+  "guides_source_preflight": "guides-preflight.json",
+  "source_pins": "source-pins.json",
+  "deployment_performed": false,
+  "tag_pushed": false,
+  "package_publications": 0,
+  "paid_model_runs": 0,
+  "hosted_ci_for_release_metadata": "pending",
+  "native_device_or_voiceover_retested": false,
+  "participant_sessions": 0,
+  "walkthrough": {
+    "owner": "Zack",
+    "blocking_milestone": false,
+    "blocking_release": false,
+    "performed": false
+  },
+  "remaining": [
+    "Fresh hosted CI for CLI/web release metadata",
+    "Owner CLI v0.1.48 release",
+    "Registry/config and Guides ingestion, then web deployment",
+    "Deployed selection/guide/first-use and historical-artifact sampling"
+  ],
+  "feedback_repeat": {
+    "status": "pass",
+    "trials": 30,
+    "report": "feedback-repeat.json",
+    "scope": "Repeated actual local-candidate keyboard modal behavior after component hydration; does not prove original timeout cause"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "milestone": "M16B",
   "date": "2026-12-11",
-  "status": "review_passed_awaiting_ci",
+  "status": "complete",
   "product_code_changed": false,
   "scope": "Internal comprehension materials and standalone future Developer planning handoff only",
   "checks": [
@@ -85,7 +85,7 @@
     "performed": false
   },
   "independent_review": "passed_owner_reported",
-  "hosted_ci": "not_reported_for_M16B",
+  "hosted_ci": "passed_owner_reported",
   "future_only": [
     "Explore creation entry placement",
     "Harness/TUI-first continuity design and potentially substantial separately scoped Runner prerequisite",
@@ -129,8 +129,10 @@
     ],
     "formatter_working_directory": "agentpm-web",
     "exit_code": 0,
-    "coverage": "Four new Markdown documents, the evidence script and three JSON records; existing large spec documents retain their surrounding formatting",
+    "coverage": "Four new Markdown documents, the evidence script and evidence JSON records; existing large spec documents retain their surrounding formatting",
     "diff_whitespace_command": ["git", "diff", "--check"]
   },
-  "review_record": "claude-review.json"
+  "review_record": "claude-review.json",
+  "milestone_complete": true,
+  "owner_acceptance_record": "owner-acceptance.json"
 }

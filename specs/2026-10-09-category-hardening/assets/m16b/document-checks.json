@@ -8,7 +8,7 @@
     "m16b-observations.md",
     "m16b-verification.md"
   ],
-  "relative_links_checked": 21,
+  "relative_links_checked": 22,
   "public_doc_routes_with_local_sources": [
     "cli/harness",
     "cli/init",

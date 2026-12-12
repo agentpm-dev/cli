@@ -3,7 +3,8 @@
 M16B delivers a [standalone future AgentPM Developer brief](agentpm-developer-handoff.md),
 a [newcomer walkthrough script](m16b-comprehension-walkthrough.md) and an explicit
 [participation/observations record](m16b-observations.md). **The owner confirms Claude review passed for M16B.**
-Hosted CI confirmation remains pending. [Review record](assets/m16b/claude-review.json). No new
+The owner also confirms all CI passed. **M16B is complete.**
+[Review record](assets/m16b/claude-review.json), [CI acceptance](assets/m16b/owner-acceptance.json). No new
 product UI, assistant or Harness behavior is implemented.
 
 The owner will schedule the actual walkthrough and has explicitly made it
@@ -21,7 +22,7 @@ and prior owner/reviewer acceptance are not substituted for newcomer observation
 | D16                             | Card infrastructure is delivered. Future Developer work offers the existing link/snippet after optional publication, with latest/pinned choice and separately chosen README edits. No second renderer or premature assistant CTA. See reconciliation below.                                                  |
 | Owner's Harness-first direction | The brief prioritizes Harness/TUI and explicitly separates Run/session context, workspace progress and optional durable Memory. Potentially substantial continuity work requires assessment and its own approved prerequisite scope. No Runner refactor is authorized here.                                  |
 | Supporting package plan         | ChatGPT's future planning session must inventory existing capabilities to reuse/update, new Tools and other package kinds, contracts, tests/docs/publication and dependency order, distinguishing host prerequisites. No package inventory is falsely presented as already decided or implemented.           |
-| Independent review              | The owner confirms independent Claude review passed for M16B. Hosted CI for this changeset is not claimed.                                                                                                                                                                                                   |
+| Independent review              | The owner confirms independent Claude review and all CI passed for M16B. Acceptance is owner-reported; no hosted CI run/SHA was independently fetched.                                                                                                                                                       |
 
 No participant finding was invented to justify a product edit. Source review
 found no additional material copy/UX blocker. Any actual misunderstandings found
@@ -97,7 +98,7 @@ review/CI acceptance. Those checks are carried forward, not labeled newly run.
 No new visual/browser, full-build, typecheck or full-suite run is needed for these
 documentation-only edits; production activation/rechecks stay in Release Band 5.
 
-Remaining acceptance: hosted CI confirmation for this changeset. Actual participant comprehension remains explicitly unverified
+Implementation, independent review and CI acceptance are complete. Actual participant comprehension remains explicitly unverified
 and nonblocking under the owner's scheduling decision. Any future Harness
 continuity implementation is a planning prerequisite, not an unmet M16B product
 implementation requirement.

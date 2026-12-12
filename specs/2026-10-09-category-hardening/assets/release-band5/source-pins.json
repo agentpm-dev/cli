@@ -1,0 +1,23 @@
+{
+  "repositories": {
+    "agentpm": {
+      "head": "fb623b34f3406b17b0728390f04c8185113391e2",
+      "release_metadata": {
+        "Cargo.lock": "bb2bcbea97c31dbdfef0e91f2bc875b23740cb8975e9d697604af0292d7f6596",
+        "crates/agentpm-cli/Cargo.toml": "2c493efe8b1ff2b57c02325b5469d5984e30446b53c09ff62498a85279b97085"
+      }
+    },
+    "agentpm-api": {
+      "head": "38b5d4bc72fbb8620431ca9c3ed9e6ef504d3311"
+    },
+    "agentpm-web": {
+      "head": "5112c04255110fc2991844c94434cc8617ba3181",
+      "status_source_sha256": "45d49026fb60f253b6083c914afacdd51ad174c9aee763669b836007bf4f8362"
+    }
+  },
+  "cli_release": "0.1.48",
+  "status_release_date": "2026-12-11",
+  "web_build_source_hashes_match": true,
+  "web_build_input_count": 602,
+  "api_migration_delta_since_band4": []
+}

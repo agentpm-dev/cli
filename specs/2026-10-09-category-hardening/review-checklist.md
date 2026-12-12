@@ -62,6 +62,13 @@ The implementation is split into **M1A–M17C**, including **M1A.1**, **M8B.1**,
 | **5** | M15A category CLI help; M15A.1 example/Template republication; M15B starter Agent; M16A journeys; M16B comprehension/Developer handoff | Can a new developer really run a low-cost package? Are all three journeys complete? Is future Developer work documented but not incorrectly shipped? |
 | **6** | M17A docs gate; M17B rewrite; M17C final verification | Was Stage 1 entirely finished before docs? Do working examples and all contracts agree across repos? |
 
+**Release Band 5 candidate:** [Readiness and rollout](release-band5-verification.md)
+records the CLI 0.1.48/status update and current regression/source evidence. Keep
+the earlier accepted milestone work separate from fresh hosted CI on this
+metadata change and from still-open deployed first-use/selection/history checks.
+The actual newcomer walkthrough remains owner-scheduled/nonblocking; Developer
+implementation and M17 docs work are outside this release audit.
+
 ## Contract surfaces
 
 ### 1. Category/terminology and product meaning
@@ -214,7 +221,7 @@ scoped future prerequisite, not an implemented capability or implied refactor.
 Explore no-result/after-results entry ideas remain future placement decisions.
 Zero participant sessions means comprehension is unverified; the owner explicitly
 makes scheduling nonblocking for milestone/release. Do not convert technical or
-owner acceptance into invented participant findings. The owner confirms M16B independent Claude review passed; hosted CI confirmation is pending.
+owner acceptance into invented participant findings. The owner confirms M16B independent Claude review and all CI passed. M16B is complete; the newcomer walkthrough remains an unverified, nonblocking owner follow-up.
 
 - [ ] CLI top-level help explicitly identifies AgentPM as **Agent Package Manager**, names **Agent Package Management** and shows working first-use commands.
 - [ ] `agentpm init` default Agent Package and explicit Tool/other kinds; `agentpm new` Template scaffolding; `agentpm run` Tool; `agentpm harness` built-in Agent Package Runner; `install`, `lint`, `publish` aligned without renaming public flags or destabilizing script consumers.

@@ -1,0 +1,33 @@
+{
+  "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+  "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+  "package_version_id": 155,
+  "kind": "agent",
+  "name": "devwork-copilot",
+  "package_slug": "@zack/devwork-copilot",
+  "version": "0.1.11",
+  "description": "Interactive GitHub maintainer copilot with explicit approval gates for write actions, packaged maintainer-review orchestration, workflow continuity, and a durable maintainer behavior profile.",
+  "published_ts": "2026-12-10T02:32:44.467616Z",
+  "manifest": {
+    "kind": "agent",
+    "name": "devwork-copilot",
+    "version": "0.1.11",
+    "standard": { "id": "agentpm", "version": "1.0.0" },
+    "tools": [{ "name": "@zack/summarize-text", "version": "0.1.11" }],
+    "skills": [{ "name": "@zack/issue-triage-playbook", "version": "0.1.1" }],
+    "knowledge": [
+      { "name": "@zack/devwork-maintainer-guide", "version": "0.1.1" }
+    ],
+    "memory": [
+      { "name": "@zack/devwork-maintainer-state", "version": "0.1.1" }
+    ],
+    "profiles": [
+      { "name": "@zack/devwork-maintainer-style", "version": "0.1.1" }
+    ],
+    "loop": "@zack/devwork-triage-loop@0.1.1"
+  },
+  "signed": true,
+  "installs_all_time": 58,
+  "star_count": 1,
+  "visibility": "public"
+}

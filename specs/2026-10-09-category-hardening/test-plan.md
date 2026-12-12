@@ -21,6 +21,13 @@
 
 ### Verification crosswalk — numbered release bands and A/B/C milestones
 
+**Release Band 5 pre-deployment:** [Readiness and rollout](release-band5-verification.md)
+records CLI 0.1.48/status metadata, current full native regressions, an isolated
+web build, published-selection/guide checks and the repeated accessibility matrix.
+Fresh hosted CI for the metadata changes and deployed acceptance remain open.
+Existing milestone acceptance is carried forward; the separate owner-scheduled
+newcomer walkthrough remains unperformed and nonblocking.
+
 **Release Band 3 completion (2026-11-29 UTC):** [Consolidated acceptance](release-band3-verification.md) maps the six integration checklist items to existing accepted milestone evidence. The user confirmed final CI passed for all repositories intended for delivery, satisfying step 2 as an operator-reported gate. No new full-suite run or repeated visual review is claimed by this documentation closeout. The user confirmed API and web deployment and verification; the deferred M8B.1 production after-captures were independently completed (12 anonymous views at 1440/768/390). **Release Band 3 is complete.**
 
 **M1A local evidence (2026-11-13):** See the [contract inventory](m1a-contract-inventory.md), [complete schema index](m1a-schema-index.md), and [executed commands/edge probes](m1a-verification.md). The audit exercises the current contract, including local versus scoped names, all eight kinds, dependency/binding forms and Phase 6/7 interpretations. It introduces no normative APDS fixture expectations. The user confirmed independent Claude review passed on **2026-11-13**, after both execution-semantics additions; **M1A is complete**.
@@ -67,7 +74,7 @@ The table below lets Codex and Claude find the relevant **named tests** without 
 | M15A.1 — examples republish | T-ONB-09 | [Verification](m15a1-shared-closeout.md): scoped packages, Templates, consumers and docs verified; prior versions preserved. Owner confirms independent review and all hosted CI passed. **M15A.1 is complete.** |
 | M15B — starter | T-ONB-02,05 | [Builder verification](m15b-verification.md): independent exact config, natural supplied-note live run, genuine trusted install/frozen/missing-key checks, TUI startup and selector/copy/reflow negatives. Claude review/newcomer walkthrough, owner visual acceptance and hosted CI passed (owner-reported). M15B is complete. |
 | M16A — journeys | T-ONB-02–04,06 | [Verification](m16a-verification.md), [D15 and exact journey/UI map](m16a-journey-map.md): independent Template curation, real Template/Build runs, staged Registry validation, privacy/recipe negatives, copy/reflow/navigation and desktop alignment. Claude review passed with no more findings (owner-reported). Owner visual acceptance passed. The separate walkthrough is owner-scheduled and nonblocking for milestone/release, with no unperformed result claimed. All hosted CI passed (owner-reported). **M16A is complete.** Production rechecks remain Release Band 5. |
-| M16B — comprehension/handoff | T-ONB-07–08; [verification](m16b-verification.md), [standalone brief](agentpm-developer-handoff.md), [walkthrough](m16b-comprehension-walkthrough.md) | T-ONB-07 builder cross-check complete; Claude review passed (owner-reported). Hosted CI confirmation pending. T-ONB-08 script ready, zero sessions and actual comprehension unverified; owner-scheduled/nonblocking. Explore entry proposals and Harness/TUI continuity prerequisite are future planning only. |
+| M16B — comprehension/handoff | T-ONB-07–08; [verification](m16b-verification.md), [standalone brief](agentpm-developer-handoff.md), [walkthrough](m16b-comprehension-walkthrough.md) | T-ONB-07 builder cross-check complete; Claude review passed (owner-reported). All CI passed (owner-reported); **M16B is complete.** T-ONB-08 script ready, zero sessions and actual comprehension unverified; owner-scheduled/nonblocking. Explore entry proposals and Harness/TUI continuity prerequisite are future planning only. |
 | M17A — docs gate | T-DOCS-01 | Entire Stage 1 complete before comprehensive rewrite |
 | M17B — docs rewrite | T-DOCS-02–03 + T-APDS-21 | Canonical readable standard linked, no authored README rewrite |
 | M17C — final verification | T-DOCS-01–04 + all T suites | All D01–D23 and S2-AC-01–24 evidence reviewed |

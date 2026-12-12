@@ -1,0 +1,21 @@
+fixture-account 1440 axe 0 contrast 0
+fixture-manage 1440 axe 0 contrast 0
+fixture-create-namespace 1440 axe 0 contrast 0
+fixture-create-token 1440 axe 0 contrast 0
+fixture-account-error 1440 axe 0 contrast 0
+fixture-signin-error 1440 axe 0 contrast 0
+fixture-signup-verify 1440 axe 0 contrast 0
+fixture-loading 1440 axe 0 contrast 0
+fixture-error 1440 axe 0 contrast 0
+fixture-empty 1440 axe 0 contrast 0
+fixture-account 390 axe 0 contrast 0
+fixture-manage 390 axe 0 contrast 0
+fixture-create-namespace 390 axe 0 contrast 0
+fixture-create-token 390 axe 0 contrast 0
+fixture-account-error 390 axe 0 contrast 0
+fixture-signin-error 390 axe 0 contrast 0
+fixture-signup-verify 390 axe 0 contrast 0
+fixture-loading 390 axe 0 contrast 0
+fixture-error 390 axe 0 contrast 0
+fixture-empty 390 axe 0 contrast 0
+AUDIT FINISHED 20
