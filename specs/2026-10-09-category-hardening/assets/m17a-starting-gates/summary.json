@@ -1,0 +1,140 @@
+{
+  "scope": "M17A starting gates only; documentation inventory/IA/rewrite untouched",
+  "status": "starting_gates_satisfied_m17a_planning_open",
+  "observed_utc": "2026-12-12T02:21:13.448832+00:00",
+  "stage1": {
+    "task_record": "../../../2026-10-06-immediate-hardening/tasks.md",
+    "unchecked_task_boxes": 0,
+    "all_milestones_and_release_bands": "accepted_in_source_closeout",
+    "m17_sdk": "complete",
+    "m18_docs_migration": "complete",
+    "acceptance_attribution": "Operator reports retained in accepted Stage 1 records; not newly rerun hosted/native matrix"
+  },
+  "prior_stage2_release_bands": [
+    {
+      "band": 1,
+      "status": "complete",
+      "evidence": "../../tasks.md#release-band-1-apds-definition-authoring-and-new-release-enforcement"
+    },
+    {
+      "band": 2,
+      "status": "complete",
+      "evidence": "../../release-band2-verification.md"
+    },
+    {
+      "band": 3,
+      "status": "complete",
+      "evidence": "../../release-band3-verification.md"
+    },
+    {
+      "band": 4,
+      "status": "complete",
+      "evidence": "../../release-band4-verification.md"
+    },
+    {
+      "band": 5,
+      "status": "complete",
+      "evidence": "../../release-band5-verification.md"
+    }
+  ],
+  "versions": {
+    "cli": {
+      "version": "0.1.48",
+      "published_evidence": "../release-band5/published-cli-release.json",
+      "execution_evidence": "../release-band5/production/cli-journeys.json"
+    },
+    "node_sdk": {
+      "name": "@agentpm/sdk",
+      "version": "0.1.18",
+      "metadata_source": "https://registry.npmjs.org/@agentpm%2fsdk/latest",
+      "integrity": "sha512-NrM0gX8orVAE6Sn7dVbXGul5xUp/sCMt6XqQErUXleCZE08Gt6DbIgt4mko+1+BG+/iAVXypiHvPbaEpQfGlCQ=="
+    },
+    "python_sdk": {
+      "name": "agentpm",
+      "version": "0.1.18",
+      "metadata_source": "https://pypi.org/pypi/agentpm/json"
+    },
+    "registry_and_web": "Owner-reported releases with independent Band 5 deployed behavior; local source heads are not fetched Render deployment SHAs"
+  },
+  "checks": [
+    {
+      "command": ["python3", "scripts/check_apds_schema.py"],
+      "working_directory": "agentpm",
+      "exit_code": 0,
+      "log": "apds-schema.log"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/check_sdk_contract.py",
+        "--sdk-root",
+        "../agentpm-sdk-node",
+        "--sdk-root",
+        "../agentpm-sdk-python"
+      ],
+      "working_directory": "agentpm",
+      "exit_code": 0,
+      "log": "sdk-contract.log"
+    }
+  ],
+  "repositories": {
+    "agentpm": {
+      "source_head": "cdd8340987c5c88fe8cdfb6baf263194a042f00f",
+      "sha256": {
+        "crates/agentpm-cli/Cargo.toml": "2c493efe8b1ff2b57c02325b5469d5984e30446b53c09ff62498a85279b97085",
+        "crates/agentpm-cli/src/commands/mod.rs": "6981649d0e63ab1ed331c71f91fcf4b876cdf3c52d149ef20aa43bfe66ab51ef",
+        "crates/agentpm-cli/src/semver/types.rs": "3e09c2caad10466346d981a8789fe2752c180775fd99a106aaf9096fd11f2459",
+        "crates/agentpm-sdk/contracts/package-release-v1.schema.json": "a49cb365b8ec88962c380772edd0c8748e2376360cf69e105123448769db0841",
+        "crates/agentpm-sdk/contracts/python-resolution-v1.json": "9af5f52d3b5535773edee5cff49a93b22c4eac77a2f7630b6d567d150949784c",
+        "crates/agentpm-sdk/src/signing/release.rs": "aed909c97b8816761a6cc31419d0a59e4593ca981527a9259d6d5f786ea6fc27",
+        "platforms/uv-pins.json": "b9aa21d71b123a1b4c695a79bc4488a4662c90a03a2542d52d94908ed0454f39",
+        "standards/agentpm/1.0.0/manifest.schema.json": "f123150ff42cea4b29edb5076d7d70697269d20ad85118b4a07fe5af5cf2ab04"
+      }
+    },
+    "agentpm-api": {
+      "source_head": "38b5d4bc72fbb8620431ca9c3ed9e6ef504d3311",
+      "sha256": {
+        "app/tools/application/publish_apds.py": "6f6767b50039df4e874da6a41219107e8ec15a2b74cdf2dffef0338a75bfb00e",
+        "app/tools/application/search.py": "4dcc90616d3733785a984c270d808a2ed306abe84785bb822e2e574307787bd6",
+        "app/tools/domain/tools/release_signing.py": "fca349fae7de3fac6e49438d9b90d5542ed203ddae0fe46cc6832e47cd195720",
+        "app/tools/domain/tools/python_resolution.py": "25613e253f2c7769514d9b19fcd23fd1074419a40be1dcb87d36fdff9edb6e74",
+        "app/apds/contracts/source.json": "5fe57974a1017c905d6bf7b107d74577d06bc84178d0670dda72926c3c52c3f8"
+      }
+    },
+    "agentpm-web": {
+      "source_head": "5112c04255110fc2991844c94434cc8617ba3181",
+      "sha256": {
+        "src/lib/seo.ts": "ef40e05d339e72d09211f550aea2c4a24aa5ef13d3311022eda85b1620d43226",
+        "src/lib/apds-catalog.ts": "d9f6c86035531e548af2cf8a243a80a2398ec5fbf8563f349930e4451672c429"
+      }
+    },
+    "agentpm-sdk-node": {
+      "source_head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+      "sha256": {
+        "package.json": "91098dc04ad670737c3cda8aea48174a8bb19bf3ad330cfcf1df4f069fa8d280",
+        "src/cli.ts": "20f8d961ce0e13ed1390bc349ab75429c5796a8bc7067fd31bab8d18d6f9e04b",
+        "src/index.ts": "f06e0f8e680a3e36962fcc741a0dd7b7ab06eda0aa2e41f32f83a6a3145253f0"
+      }
+    },
+    "agentpm-sdk-python": {
+      "source_head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "sha256": {
+        "pyproject.toml": "7a335b529b9cc189c67a45b87f8044508a09ff8dd4c0bed3dc164002cf926985",
+        "src/agentpm/_cli.py": "2b2191b50803b7cf9d5948aa136d031ffdd6874cf775973c691f688ffcfa1566",
+        "src/agentpm/core.py": "a782a6434828871d612bd4f2be58502b52d9def723c889112b1b4098382a47b7"
+      }
+    },
+    "agentpm-examples": {
+      "source_head": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c",
+      "sha256": {}
+    }
+  },
+  "remaining_m17a_work": "Inventory, authorship exclusion map, IA, redirects, executable snippet plan, canonical-reference plan and Claude draft review",
+  "no_product_or_public_doc_changes": true,
+  "nonblocking_followups": [
+    "Accepted operational capacity envelope limits",
+    "Owner image-path monitoring",
+    "Owner-scheduled newcomer walkthrough; zero sessions",
+    "Unprovided exact native device/trace details remain unclaimed"
+  ]
+}
