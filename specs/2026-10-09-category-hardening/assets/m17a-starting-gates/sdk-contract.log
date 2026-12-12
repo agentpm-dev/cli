@@ -1,0 +1,2 @@
+PASS: shared SDK contract matches agentpm-sdk-node
+PASS: shared SDK contract matches agentpm-sdk-python

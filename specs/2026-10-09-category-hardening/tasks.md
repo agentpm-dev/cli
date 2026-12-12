@@ -2449,13 +2449,15 @@ separate participant walkthrough remains owner-scheduled, unverified and nonbloc
 > **Scope note:** After the hard Stage 1 completion gate, define a single category-consistent documentation architecture across AgentPM-owned repos. Outside this milestone: Do not begin while any Stage 1 milestone remains incomplete; no author README rewriting.
 > **Implementation notes:**
 > - This is the final Stage 2 milestone family. Earlier normative APDS files and feature-local notes are allowed, but broad docs/README cleanup waits for the final Stage 1 contract.
+> - Owner-directed preparation: [starting gates and shipped contract baseline](m17a-starting-gates.md) are verified. ChatGPT owns the remaining inventory/IA planning work; this audit does not complete M17A or start M17B. Existing nonblocking operational/participant follow-ups remain separately recorded.
 > - **Dependencies:** ALL Stage 1 work complete; all prior Stage 2 feature contracts stabilized.
 > - **Decisions:** D18. **Acceptance:** S2-AC-22.
 
 **Implementation checklist**
 
-- [ ] Verify Stage 1 complete including M17 SDK compatibility and M18 documentation and migration.
-- [ ] Record exact released CLI, lockfile, publish, Python portability, signing and search contracts.
+- [x] Verify Stage 1 complete including M17 SDK compatibility and M18 documentation and migration. The accepted Stage 1 closeout covers all milestones and Release Bands 1–14, with zero unchecked task boxes; specific M17/M18 release, review, CI and deployed acceptance records are linked in the starting-gate record.
+- [x] Confirm all prior Stage 2 feature contracts and Release Bands 1–5 are accepted/stable before comprehensive docs planning. Band 5's deployed/released-CLI checks pass; owner-scheduled comprehension and operational monitoring remain explicitly nonblocking, not invented completed observations.
+- [x] Record exact released CLI, lockfile, publish, Python portability, signing and search contracts. [Baseline](m17a-starting-gates.md) records CLI 0.1.48, SDKs 0.1.18, source fingerprints, actual distribution metadata and passing APDS/shared-SDK checks; API/web source heads are not mislabeled as fetched deployment SHAs.
 - [ ] Inventory CLI, website/Registry, Node/Python SDK, examples and owned READMEs.
 - [ ] Map docs Introduction/Quickstart/navigation and current Tool-first dead ends.
 - [ ] Identify user-authored Registry READMEs and explicitly exclude modification.
