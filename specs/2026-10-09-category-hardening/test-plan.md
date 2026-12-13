@@ -553,3 +553,36 @@ psycopg and psycopg2, including the actual Pyway upgrade. Configured Python hook
 equivalents passed. T-DOCS-05–07 web/SSR/TOC/browser/no-JS/SEO consumption and full
 S2-AC-22a acceptance remain Part 2. The owner confirmed Claude Part 1 re-review
 passed with no additional findings on 2026-12-12; hosted CI remains pending.
+
+
+### M17B Part 2 builder verification — 2026-12-13
+
+[T-DOCS-05–07 implementation and test crosswalk](m17b-part2-verification.md)
+records 86 staged destinations, nine root groups and 80 clearly unfinished
+scaffolds. All 1,196 web tests, 1,106 Registry tests and docs PostgreSQL checks
+(50 tests / 401 subtests, each supported driver) pass. Typecheck, lint, production
+build, changed-file formatting and applicable narrow Python checks pass; broad
+import-following mypy still reports errors in unmodified imported modules/stubs,
+so it is explicitly not a passing whole-repo check.
+
+The source-backed browser audit covers 24 engine/viewport/JS combinations and
+144 page visits with real shared interaction components; it is not an authenticated
+Clerk/Next end-to-end navigation claim. Local running-service checks prove public
+v0.1/latest remains intact and staged routes/search/metadata stay excluded. The
+owner confirmed authorized preview access. Full details and screenshots are in
+[Part 2 evidence](assets/m17b-part2/summary.json). The owner subsequently confirmed
+visual acceptance and Claude Part 2 review passed with no remaining findings.
+Separate assistive-technology acceptance and hosted CI remain pending; M17C
+content authoring and the later explicit publication gate remain unchanged.
+
+
+**M17B Part 2 owner visual acceptance (2026-12-13):** The owner explicitly confirms
+visual inspection passes. The Examples page remains a representative catalog with
+illustrative content until M17C supplies complete maintained example coverage.
+This does not imply completed catalog content, separate assistive-technology
+signoff, Claude review or hosted CI acceptance.
+
+
+**M17B Part 2 independent review (2026-12-13):** The owner confirms Claude review
+passed with no remaining findings. The missing trailing-heading-index fixture is
+added and mutation-confirmed. No new hosted CI or public promotion is claimed.

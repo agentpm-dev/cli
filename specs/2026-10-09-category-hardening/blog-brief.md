@@ -345,3 +345,14 @@ Try/Template recipes and explicitly stages documentation editions; its evidence
 is source/compiler/API and transaction testing. The new web experience, full
 content, corpus ingestion and public cutover are not delivered by this part.
 No blog authored and no new adoption, usability or real-model success claim.
+
+
+## M17B Part 2 engineering lead
+
+The staged web renderer now consumes the same compiled instructions and heading
+records as text export and search, including manifest-owned Docs-home/catalog
+copy. Potential future content can explain keeping one versioned source across
+human guides and machine retrieval without hidden React-only instructions. The
+86-page preview contains 80 unfinished scaffolds; no public v0.2 launch, completed
+content rewrite, real-reader usability result or new model-execution claim is
+supported by this checkpoint. Independent review and final acceptance remain open.
