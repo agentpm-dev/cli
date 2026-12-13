@@ -1,0 +1,69 @@
+{
+  "tests/test_docs_platform.py": [
+    "test_full_approved_86_page_map_and_nine_groups_have_sources_and_canonical_routes",
+    "test_missing_source_duplicate_slug_and_unknown_related_page_each_fail",
+    "test_cycles_missing_nav_pages_unknown_journey_and_duplicate_ids_fail",
+    "test_paths_symlink_escapes_unknown_links_and_invalid_anchors_fail_before_ingest",
+    "test_module_examples_in_fences_remain_text_while_inline_jsx_is_rejected",
+    "test_heading_ast_handles_ampersands_unicode_punctuation_duplicates_and_fences",
+    "test_recipe_schema_rejects_duplicate_step_missing_action_unknown_action_and_fields",
+    "test_template_undeclared_variable_and_required_value_missing_reach_binding_checks",
+    "test_template_surface_entrypoint_and_shell_quoting_use_exact_manifest",
+    "test_no_loop_manifest_digest_identity_and_unsafe_context_are_distinct_guards",
+    "test_unknown_file_and_secret_material_fail_without_executing_any_command",
+    "test_compiler_is_deterministic_and_ir_markdown_headings_export_are_complete",
+    "test_legacy_fragment_inventory_is_exhaustive_and_targets_real_staged_headings",
+    "test_semantic_blocks_export_diagram_text_and_snippet_roles_and_require_transcripts",
+    "test_required_configuration_file_and_optional_only_preflight_cannot_satisfy_guide",
+    "test_agent_provider_credential_matches_model_and_precedes_preflight",
+    "test_live_v2_pointers_pin_recipe_digest_and_kind_without_fallback",
+    "test_wrong_absent_and_non_bearer_credentials_are_rejected_before_docs_reads",
+    "test_short_missing_and_non_string_configuration_disables_preview",
+    "test_32_character_token_is_accepted_using_constant_time_comparison",
+    "test_constant_time_comparison_result_controls_access"
+  ],
+  "tests/test_docs_editions_db.py": [
+    "test_migration_keeps_existing_visible_editions_and_alias_without_version_sorting",
+    "test_anonymous_staged_leaks_and_preview_auth_are_rejected_before_cache_lookup",
+    "test_full_navigation_breadcrumbs_page_routes_and_scaffold_labels_share_one_revision",
+    "test_dry_run_is_read_only_idempotent_and_prunes_only_the_managed_staged_edition",
+    "test_apply_failure_rolls_back_upserts_prunes_search_and_revision",
+    "test_missing_directory_cannot_prune_and_published_archive_cannot_be_changed",
+    "test_promotion_requires_exact_reviewed_digest_and_rejects_scaffolds",
+    "test_explicit_promotion_idempotence_and_rollback_keep_both_editions",
+    "test_current_revision_requires_review_and_advances_cached_page_identity",
+    "test_failed_promotion_transaction_cannot_leave_split_latest_or_revision",
+    "test_search_is_version_type_heading_aware_safe_and_contains_full_structured_guide_text",
+    "test_v01_baseline_and_staged_guides_do_not_follow_live_selectors_or_withdrawal",
+    "test_legacy_route_redirect_is_explicit_and_unknown_slugs_do_not_guess",
+    "test_operator_dry_run_and_revision_conflict_have_no_side_effects",
+    "test_actual_pyway_upgrade_preserves_legacy_rows_and_runs_idempotently",
+    "test_startup_is_idempotent_does_not_change_latest_or_legacy_bytes",
+    "test_read_snapshot_lock_blocks_publication_until_response_transaction_finishes"
+  ],
+  "tests/test_docs_live_recipes.py": [
+    "test_agent_v2_selection_returns_compiled_artifact_and_current_eligibility_fails_closed",
+    "test_template_v2_selection_uses_compiled_entrypoint_and_detects_manifest_drift",
+    "test_malformed_or_unavailable_pointer_never_uses_featured_or_other_recipe",
+    "test_local_v2_recipes_are_ignored_for_false_or_environment_string_flags",
+    "test_checked_in_live_artifacts_match_fresh_compilation_and_reject_stale_bytes"
+  ],
+  "tests/test_first_run_agent.py": [
+    "test_package_and_version_swap_do_not_change_hero_or_follow_ranking",
+    "test_live_sql_eligibility_never_exposes_or_substitutes",
+    "test_unsupported_undeclared_invalid_no_loop_and_unsafe_context_fail_closed",
+    "test_missing_invalid_empty_oversized_and_local_only_configuration",
+    "test_http_is_anonymous_no_store_ignores_request_selection_and_handles_outage"
+  ],
+  "tests/test_first_run_template.py": [
+    "test_exact_selection_swap_updates_recipe_without_changing_agent_hero",
+    "test_every_live_eligibility_guard_and_identity_binding",
+    "test_recipe_must_fit_selected_manifest_and_all_required_variables",
+    "test_configuration_disabled_invalid_exact_only_and_local_isolation",
+    "test_anonymous_http_no_store_owner_cannot_bypass_and_outage_is_generic",
+    "test_multiple_or_no_environment_variables_and_unsafe_names",
+    "test_truthy_string_cannot_enable_local_override",
+    "test_unused_undeclared_recipe_variable_is_rejected",
+    "test_unused_required_variable_without_value_or_default_is_rejected"
+  ]
+}

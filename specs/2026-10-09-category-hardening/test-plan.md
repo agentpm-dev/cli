@@ -540,3 +540,16 @@ Claude review passed with no remaining findings (user-confirmed 2026-11-29). All
 **M15B builder evidence:** [Verification](m15b-verification.md) and [D14](m15b-d14-starter-decision.md) record independent exact starter curation, live public candidate reads, three successful natural supplied-note Runs, separately labeled real Tool capability checks, fresh trusted install/frozen/missing-key checks, real PTY startup, selector/negative tests and Chrome copy/reflow/selection/unavailable checks. The guide is grouped under Guides at its existing URL, with a labeled illustrative result and optional TUI/GitHub paths. All1135 web tests,1069 API tests/489 subtests,20 CLI help/authoring tests, type/lint/static checks and isolated production build pass;218 environment-specific API tests are skipped. Claude review/newcomer walkthrough, owner visual acceptance and hosted CI passed (owner-reported). M15B is complete.
 
 **M15B review and visual acceptance:** The owner forwarded Claude’s no-findings review, including a newcomer trace of the Try flow and a mutation-confirmed context-path guard, and approved visual acceptance. Review reports1135 web tests,1069 API tests and clean typecheck. The0.1.36 publication-tolerance floor and0.1.47+ starter requirement are distinct claims, recorded without changing either. The owner subsequently confirmed all hosted CI passed. M15B is complete; no CI run/SHA was independently fetched. Production rechecks remain Release Band 5. [Review](assets/m15b/claude-review.json), [owner acceptance](assets/m15b/owner-acceptance.json).
+
+
+### M17B Part 1 builder verification — 2026-12-12
+
+T-DOCS-05–07 backend coverage is recorded in
+[m17b-part1-verification.md](m17b-part1-verification.md) and
+[assets/m17b-part1/summary.json](assets/m17b-part1/summary.json), with actual test
+names and API/source snapshots. The Registry suite passed 1,104 tests (235
+explicit skips); the required docs PostgreSQL suite passed 17 tests on each of
+psycopg and psycopg2, including the actual Pyway upgrade. Configured Python hook
+equivalents passed. T-DOCS-05–07 web/SSR/TOC/browser/no-JS/SEO consumption and full
+S2-AC-22a acceptance remain Part 2. The owner confirmed Claude Part 1 re-review
+passed with no additional findings on 2026-12-12; hosted CI remains pending.

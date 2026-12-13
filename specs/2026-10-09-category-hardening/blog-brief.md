@@ -334,3 +334,14 @@ Explore creation entries are proposals only. The newcomer script is ready, but
 zero participant sessions leaves comprehension unverified; owner scheduling is
 nonblocking. Hand this context to the strategy pipeline if later real usage or
 research supports content; do not present the brief as a shipped assistant.
+
+
+## M17B Part 1 engineering lead
+
+Potential later angle: one version-pinned instructional source can feed a human
+guide, accessible text export, Docs search and a future Knowledge corpus without
+reconstructing instructions from React. The backend now compiles exact-release
+Try/Template recipes and explicitly stages documentation editions; its evidence
+is source/compiler/API and transaction testing. The new web experience, full
+content, corpus ingestion and public cutover are not delivered by this part.
+No blog authored and no new adoption, usability or real-model success claim.

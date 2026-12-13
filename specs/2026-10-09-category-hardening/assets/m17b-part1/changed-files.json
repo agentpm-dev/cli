@@ -1,0 +1,517 @@
+{
+  "registry_base": "38b5d4bc72fbb8620431ca9c3ed9e6ef504d3311",
+  "files": [
+    {
+      "path": ".flake8",
+      "sha256": "4a883f36b8a0589307343d9d771e1a1189ef36d553b74c85ba8ed5c656536f3f"
+    },
+    {
+      "path": ".github/workflows/release-contract.yml",
+      "sha256": "3617c9ea8fadf13b90d2cad991502ff89af5baf08c2088ea3655a6803ac5abd4"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a2aa3cc60033baeef6f63814ff54330076d07f72fcaa3eb79e0a041c44f95584"
+    },
+    {
+      "path": "app/__init__.py",
+      "sha256": "c54b16f8c8985e5eebd286bf7951278596ebbd79158bdf7be803090ce243d92a"
+    },
+    {
+      "path": "app/config.py",
+      "sha256": "63a8593a8e7a682d49d9ed01cd9b8afc008fa6717d78c476801d64fd31bc2a0d"
+    },
+    {
+      "path": "app/docs/application/docs.py",
+      "sha256": "b6eedac2d6ed65fd0c255b73cca1636a0519ed34bd65432490278f4af575a736"
+    },
+    {
+      "path": "app/docs/commands.py",
+      "sha256": "b85950ab06a873bc61ed6d34f51fb226cb0057c48a4ede944232fe4ac46fb1c3"
+    },
+    {
+      "path": "app/docs/contracts.py",
+      "sha256": "bc60fcaea7e6ad54703d3f22a70c510a4083a8d2a81bbb9dadbbbff3237fba5b"
+    },
+    {
+      "path": "app/docs/docs_ingestor.py",
+      "sha256": "187c6b71bc89f65e120d003b7b68fe76a4297968fc21ccc8b14bc9e4cb1823fe"
+    },
+    {
+      "path": "app/docs/docs_routes.py",
+      "sha256": "ac9552edf8b71dc5849218b746bef1ededf164d667a50d7700959895966d53ce"
+    },
+    {
+      "path": "app/docs/domain/docs/entities.py",
+      "sha256": "86049d5c227fdd226af55ac4181a19894b33f3b6a9ca10f816ff99ccdce3e88a"
+    },
+    {
+      "path": "app/docs/edition_compiler.py",
+      "sha256": "7ae59804e9f4d0a46e8234c2751703d3cc1a865787abb7bde3ab995968d0de2a"
+    },
+    {
+      "path": "app/docs/edition_store.py",
+      "sha256": "7d773d59c20d752bca5a409988988a502c9f3f9cf9d940d2d8451fd81d6b64b5"
+    },
+    {
+      "path": "app/docs/guide_compiler.py",
+      "sha256": "0c3fe057a8dc84f62f3f18cac150779dafdc84866681f0bad5c326c00e839e76"
+    },
+    {
+      "path": "app/docs/learning_blocks.py",
+      "sha256": "39325aa99169e4da2a5d8288095867d4b90dc79e55c226b343a731fc0901d0e1"
+    },
+    {
+      "path": "app/guide_contracts.py",
+      "sha256": "d0d7b2d59278bac41c8bef0b0a3bed4ac549d6005281be8e341e5b8e48f18711"
+    },
+    {
+      "path": "app/migrations/V1.109__Version_Docs_Editions.sql",
+      "sha256": "192192459d1a273dda341c9472bc799a21b151626363b1ff2a53776229368632"
+    },
+    {
+      "path": "app/models/cache.py",
+      "sha256": "bcf5813900e5390d4324e2254c93dc34b258fbc1765f77da7b643aad0f05383d"
+    },
+    {
+      "path": "app/stats/application/first_run.py",
+      "sha256": "9beddd8007e4362dd032037e9ada87183d356999478528becfc28c2a5d0089c2"
+    },
+    {
+      "path": "app/stats/application/first_run_template.py",
+      "sha256": "d80c277784dc5e764002ccdc72f0f472e10fc1feced9d0be8891504a57fac5f3"
+    },
+    {
+      "path": "config/README.md",
+      "sha256": "0e94fde40c4ad1c6743d03376afbe9ff135e36995d5e8eb5e284c2aa9b8492ea"
+    },
+    {
+      "path": "config/first-run-agent.json",
+      "sha256": "5d1b9707257b820fefb65a4bd8087b51888af32cad67fe5c202ebc768024dea8"
+    },
+    {
+      "path": "config/first-run-template.json",
+      "sha256": "4dabdc9d6367b8f4ccff48d0a8dc05a57849d480f76630100ea6d9ac05e11c60"
+    },
+    {
+      "path": "docs/v0.1/_baseline.json",
+      "sha256": "cddce9a526720313e070b07d5dee150b423e1ccecea5ccfbc5038c64699cd43c"
+    },
+    {
+      "path": "docs/v0.2/components/knowledge.mdx",
+      "sha256": "fc15bc2ef96a92cff107841276c416fe77bcc6a13ac0a2ef5bc616596dbbe2be"
+    },
+    {
+      "path": "docs/v0.2/components/knowledge/context.mdx",
+      "sha256": "55f1d5057c802990d08a54cca503dfc5ab3a05f4fd6f2d0c343853602d1fe08c"
+    },
+    {
+      "path": "docs/v0.2/components/knowledge/vector.mdx",
+      "sha256": "e437aa0c2ae1da170ac48e65841d59a803131f7aba9270efed4c8c2b9b86109b"
+    },
+    {
+      "path": "docs/v0.2/components/loops.mdx",
+      "sha256": "68b2e3722dc7b146bb6ec73a3d154ea98d552a596a3944eb0daba8e18c0a1514"
+    },
+    {
+      "path": "docs/v0.2/components/loops/author.mdx",
+      "sha256": "cde5ce8a20fb40a5dc3e4758eb49298e0e90d86403dad5fc133c9181ab69968d"
+    },
+    {
+      "path": "docs/v0.2/components/memory.mdx",
+      "sha256": "c8c32b93f25cc0f674b8a780adc3f94f33fc3960ec2bd0f543fed09560a176c9"
+    },
+    {
+      "path": "docs/v0.2/components/memory/lifecycle.mdx",
+      "sha256": "6b185f121b1054e498f4ac9f8338e652ef15f755a30ff3c41a11a1592418ceca"
+    },
+    {
+      "path": "docs/v0.2/components/profiles.mdx",
+      "sha256": "a4bfdd9b8924c169464aa74c8c889b1010cd1d58df85dd1b7ee4632f3581fc5e"
+    },
+    {
+      "path": "docs/v0.2/components/skills.mdx",
+      "sha256": "de6b977f865d981c0985f021547dbf5e2c38b904d75b94772ae04b6457dc2c2e"
+    },
+    {
+      "path": "docs/v0.2/components/tools.mdx",
+      "sha256": "10cb4f02160e75a5c180de32d9505afbedd49417e98933b87439894164e4a052"
+    },
+    {
+      "path": "docs/v0.2/components/tools/author.mdx",
+      "sha256": "202b513996ecb0880f1bad120279bf8458a1fe8aeeb61001d8f4c4055da1da39"
+    },
+    {
+      "path": "docs/v0.2/concepts/agent-packages.mdx",
+      "sha256": "e7afa135edd0b6dece9cdf514d6f1497c26b763cff63d900969ca36b1c50f9a8"
+    },
+    {
+      "path": "docs/v0.2/concepts/artifact-types.mdx",
+      "sha256": "2fbdf1f95f880a24f0a440aa56b606c14f7bb21b9eec70b1a8733c08d1d1209d"
+    },
+    {
+      "path": "docs/v0.2/concepts/choose-a-component.blocks.json",
+      "sha256": "98ef3a9625a4c66f732a34bf23c907e40ea7647afc3631a8e26f1cf952452c6a"
+    },
+    {
+      "path": "docs/v0.2/concepts/choose-a-component.mdx",
+      "sha256": "e0b4679ada27ae815c8810044d64b32749c9cee8186f15a25d70d8cead27f858"
+    },
+    {
+      "path": "docs/v0.2/concepts/composition.mdx",
+      "sha256": "e8d13d3dc6e3a02d035aaca4f5249e8e1fd6cca2cdfa332731651d3395ac7a08"
+    },
+    {
+      "path": "docs/v0.2/concepts/lifecycle.mdx",
+      "sha256": "5ab291e92678c693cf4be39ee62a7b6fc3839fc89f84234830889ba7606c813a"
+    },
+    {
+      "path": "docs/v0.2/concepts/validity-and-readiness.mdx",
+      "sha256": "acde9fbf1c1a2c7148b6a348cf380b22f2c8275c2db26f78b009686d52f317e8"
+    },
+    {
+      "path": "docs/v0.2/docs.manifest.json",
+      "sha256": "feade326caa76d40805d31798f82e0aa17e08a08ffe3ef4d0f9ef517706daeee"
+    },
+    {
+      "path": "docs/v0.2/examples.catalog.json",
+      "sha256": "12c9551493b243bb9b682a205569a29bc4afff896ff00d989b128117f4d79078"
+    },
+    {
+      "path": "docs/v0.2/examples.mdx",
+      "sha256": "d247b155a3465b19367f60a512ea4e0e2577402a9445dcfd1d629e4bfc9f6a76"
+    },
+    {
+      "path": "docs/v0.2/index.mdx",
+      "sha256": "43b4b6df7e94506b1176a04f66e464e9ea346cf0fef455cdee6f6510a681d4fa"
+    },
+    {
+      "path": "docs/v0.2/migrations/from-v0.1.json",
+      "sha256": "919ac7d9a207b4cbeec734ef3b6128b680d687845cdc9edd9f89332a994272d7"
+    },
+    {
+      "path": "docs/v0.2/migrations/legacy-heading-inventory.json",
+      "sha256": "9cf41460460bef0cfc23e85d7851724530a30215dec07a64952e8e7233c2c6c4"
+    },
+    {
+      "path": "docs/v0.2/reference/apds.mdx",
+      "sha256": "a5422b6209482a5d34f07af6278edfa1eec0c056c66d918717cd72b47235f4e6"
+    },
+    {
+      "path": "docs/v0.2/reference/cli.mdx",
+      "sha256": "13edd4cb1e1c57775411d59b569d917a183ce486fe39a12b09904eac67d94d1b"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/export.mdx",
+      "sha256": "ea4120aa07a8580281f23c5d79a34eca358b4a8abc91e254fe6a0d6657984e63"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/harness.mdx",
+      "sha256": "f8def5696d9603b4275423b0b24daffbc172027ac920fa24cb3c8204be7d7a48"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/init.mdx",
+      "sha256": "b154431a80ad60d16d0740e89cd8cfe8a440a2a1417e30b6a67faabe1670b3d1"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/install-cli.mdx",
+      "sha256": "bb7839390d221f7a745b535e5d0021498063ca3db5d60b0c0f2e4ec6d4b1275d"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/install.mdx",
+      "sha256": "4097f52311c0f0772bf318f829cba49c34106b4817259085aaaaad8eb90f7c0b"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/keys.mdx",
+      "sha256": "c100d2928a1ec605e73f0f758b72954ccd1a9ea108c5f67aaff8a892b441b4e6"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/knowledge.mdx",
+      "sha256": "81b1fb2d42eba26c3a407c6a92bbd793e7bf6ac01dc9645644c28ef8a55c56d5"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/lint.mdx",
+      "sha256": "1ea42d17896891905b7340e4478f392c8daa4034ffe0d0d7e8be6bd1c43969e4"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/login.mdx",
+      "sha256": "cab0f2d04edfc21a6572b1dacb56770f64540fd835429eb535f397b14602016c"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/memory.mdx",
+      "sha256": "8a052747fd5e7d3f3280c32168fd074e89f73ac35a53669a97e8a1ec04ff522f"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/namespace.mdx",
+      "sha256": "c707704ff0bda6c07b8e92baf587b32a368bdcbfdc4f96fe27668ced356c46fa"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/new.mdx",
+      "sha256": "0db0f8acfb5b259fe290a3437a99d23e903ae156dec03afc67266777f1d75360"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/package.blocks.json",
+      "sha256": "523baf3c65e2b894ee77b05d033b806280fc486d850675d915d1870079b1ef63"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/package.mdx",
+      "sha256": "60e772bc11e83b10ee832eca030108dc6e931fd2fc71f17e6131174460079eea"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/publish.mdx",
+      "sha256": "d141d537fec1dbe6e4e4652ddf510c4059bda01ef972049169bfc9f44b228255"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/run.mdx",
+      "sha256": "4df7429ff458e30149f41a85d07d1eabeb2152e0677380a83c16d21e183a0efc"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/serve.mdx",
+      "sha256": "8a9a3b67d053a5136db30a501af3aad24ff3a417f76cd60c7423e3b880974f1b"
+    },
+    {
+      "path": "docs/v0.2/reference/cli/whoami.mdx",
+      "sha256": "1c6b39b039ef62cf3d8de14062f8bf5b36e857a73a7b0152fc759a167b08e1b4"
+    },
+    {
+      "path": "docs/v0.2/reference/environment.mdx",
+      "sha256": "e8eae209ce6e1565ae67ef6189e1afe99ed2dd84a3c59bfffa535649c28dfbed"
+    },
+    {
+      "path": "docs/v0.2/reference/harness-config.mdx",
+      "sha256": "a7226156ee90282097ab496029f7c182579756a6d8f152c4ed05e2e812509a29"
+    },
+    {
+      "path": "docs/v0.2/reference/harness-protocols.mdx",
+      "sha256": "ef2be49b92a7b52e647304ebb5cea684a087d16a4375bc6134a5454750f47dc6"
+    },
+    {
+      "path": "docs/v0.2/reference/knowledge-formats.mdx",
+      "sha256": "9080f5bb7c2941989146b7cc6f6a3042837997d447c50d5256ea23a9bbdf5ba2"
+    },
+    {
+      "path": "docs/v0.2/reference/loop-contract.mdx",
+      "sha256": "e6655410d6a3901594d7c5d3611f3694bd177dbd337eb2b285f71ebbcb27a200"
+    },
+    {
+      "path": "docs/v0.2/reference/manifest.mdx",
+      "sha256": "b9dda47809fb70d87288f9f5c37d5ba24105277e369826ca39b2105d963dc61e"
+    },
+    {
+      "path": "docs/v0.2/reference/memory-contracts.mdx",
+      "sha256": "b85d414cb548ad68f2936e3bc837c081385adbebcc920a04067faba37115dd5f"
+    },
+    {
+      "path": "docs/v0.2/reference/package-health-api.mdx",
+      "sha256": "7362ea76b2ff9714183e7b7e8e503e5c56c302e5c99a04658ded4b73754041ad"
+    },
+    {
+      "path": "docs/v0.2/reference/python-dependencies.mdx",
+      "sha256": "893cf6fa118a44cc360bf0083aff9e14a24775562c533ba2e9a60380e659c5d0"
+    },
+    {
+      "path": "docs/v0.2/reference/registry-discovery.mdx",
+      "sha256": "54ce46d06403bb457575817d4485fc966d8466f4eabd3a1d16afae8549150c09"
+    },
+    {
+      "path": "docs/v0.2/reference/release-integrity.mdx",
+      "sha256": "3778814418d493193e6e94475cdf56a9dcddbfb7f0369e1fab8f50050cb26edc"
+    },
+    {
+      "path": "docs/v0.2/reference/sdk/discovery.mdx",
+      "sha256": "dc1d967a83c3b4b15a058af588b226d1954d1ab5fa33c05a4c6925b160f5950b"
+    },
+    {
+      "path": "docs/v0.2/reference/sdk/harness.mdx",
+      "sha256": "035dd920ab5bab462f7762d4090e7ec89352692c0a96bc25c06b0b52a840660c"
+    },
+    {
+      "path": "docs/v0.2/reference/sdk/node.mdx",
+      "sha256": "25215ec7d7522840a2efdfc9d29af69335fcf50e7fd45d7a6528ba24890fb467"
+    },
+    {
+      "path": "docs/v0.2/reference/sdk/python.mdx",
+      "sha256": "2484c8d581f8eb9a1d7c7a359cd203251cd9858d24fe03fc73b8923d3a232602"
+    },
+    {
+      "path": "docs/v0.2/reference/tool-execution.mdx",
+      "sha256": "58e2b38261f09ff76ec2db3d9ed1911e7e6e437e54d8a4655febb73b30efd790"
+    },
+    {
+      "path": "docs/v0.2/run/choose-integration.mdx",
+      "sha256": "00a031c3ed715041fe1123ae163b03431a0fae1a5c8cb7801410cf3efa3370ad"
+    },
+    {
+      "path": "docs/v0.2/run/configure-harness.mdx",
+      "sha256": "4ca8395163f3c870ad69dc3a3ea2336ae2a66ee0bc91eaf5591512c36dab0a02"
+    },
+    {
+      "path": "docs/v0.2/run/deploy.mdx",
+      "sha256": "57c6f716ff53ee0278a59f400d3d63bc573b4d58d6631903169850f33fa81b6c"
+    },
+    {
+      "path": "docs/v0.2/run/harness.mdx",
+      "sha256": "7df6c0419d7b50ff75ac0b5f5fcfaa05433409e3e08c4ec3ad28b7d27937a338"
+    },
+    {
+      "path": "docs/v0.2/run/mcp.mdx",
+      "sha256": "13e47f437f3475ce4e93142313672976678ffb8d3ecbe889083a39f26a2b7aad"
+    },
+    {
+      "path": "docs/v0.2/run/node.mdx",
+      "sha256": "047180672f5150afcfe04eabfd9be6d92b8029c6009058a7416362e6a6334f57"
+    },
+    {
+      "path": "docs/v0.2/run/providers.mdx",
+      "sha256": "8ceddaa14f8a41de2b54ba3f54772c4720004a00fd7c4429351bb3dc8eefb252"
+    },
+    {
+      "path": "docs/v0.2/run/python.mdx",
+      "sha256": "bb8467314a4e5cce631ab99cc0ca3bb90e692c54593925dcb230af581ece5bb0"
+    },
+    {
+      "path": "docs/v0.2/run/troubleshooting.mdx",
+      "sha256": "c838121108fb415430dc5f9931d5edc266e2405d1bd1c75f75c7cdfb2d013333"
+    },
+    {
+      "path": "docs/v0.2/run/understand-runs.mdx",
+      "sha256": "61ea52bf974397ac9b3d5aeef3981347f5f7fbae4bb2bf1365d16dec5aca7fbd"
+    },
+    {
+      "path": "docs/v0.2/security.mdx",
+      "sha256": "1f29fd799c151b3da5b23bfe817da5d1fc6c4f5a5ea00bfaca9fd2cfe9953dd7"
+    },
+    {
+      "path": "docs/v0.2/security/malware-scanning.mdx",
+      "sha256": "48108482a3c2a7c5f035a6358c66c01048acfca49323dc4769b9afcb78eaaed9"
+    },
+    {
+      "path": "docs/v0.2/security/namespaces.mdx",
+      "sha256": "fe99a20151f6789a506be1a9cf2a00c3a1b8f5b1d1e94b12c992214d46039eda"
+    },
+    {
+      "path": "docs/v0.2/security/package-health.mdx",
+      "sha256": "1a0a7b2b9451348d5b43cea427bb95f2d5603aced6cae2f8177085f88c2070af"
+    },
+    {
+      "path": "docs/v0.2/security/pats.mdx",
+      "sha256": "5e09723457dba74f082e39cda97344150e66e15e19c47fa769af8cc52787854c"
+    },
+    {
+      "path": "docs/v0.2/security/signing.mdx",
+      "sha256": "b6f0706b0b91a3d454f0150652eb1ec64e0a202d5829105fa97666efdb947262"
+    },
+    {
+      "path": "docs/v0.2/security/telemetry.mdx",
+      "sha256": "45eefb423da8670ae16d784c549920fa3f285732518a1028d0c222481ceafb64"
+    },
+    {
+      "path": "docs/v0.2/start/build-an-agent-package.mdx",
+      "sha256": "e166b94b4dbae8fa6535a578321e915fc490d33c8108c1f00157aa0346429891"
+    },
+    {
+      "path": "docs/v0.2/start/understand-your-first-run.mdx",
+      "sha256": "20fa98ab01ef8688c980b33959f7f2bf69dd5e0b3ab3882b444eac0b45340eac"
+    },
+    {
+      "path": "docs/v0.2/templates/author.mdx",
+      "sha256": "fe9b4cc085546d1131d4a30b869ff27313f4764bc8d1b834ab5adb90383e46cc"
+    },
+    {
+      "path": "docs/v0.2/templates/use.mdx",
+      "sha256": "45a519954133160db66af04c26b4f75e2e7d045be34e6c2b4bb1bdf54eb71b20"
+    },
+    {
+      "path": "docs/v0.2/templates/workspace.mdx",
+      "sha256": "75203249844794c65a674ddb4d86533148cbd9998403fe1d60f383adb3c9ee69"
+    },
+    {
+      "path": "docs/v0.2/workflows/discover-packages.mdx",
+      "sha256": "b9740a08fbebc19895bcbb1d293337d7ccc439cd960f92d2caaceca2aaa0134b"
+    },
+    {
+      "path": "docs/v0.2/workflows/install-and-update.mdx",
+      "sha256": "a17dcf2e57e535b33dcaa0daf753b9ccb50a76e22837d6516e840c165ab98595"
+    },
+    {
+      "path": "docs/v0.2/workflows/private-packages.mdx",
+      "sha256": "3bc18ec97623287781354c8da10befcd02009e6e4b62cd9e64e822c9be0ae6c3"
+    },
+    {
+      "path": "docs/v0.2/workflows/publish-from-ci.mdx",
+      "sha256": "124a9a1556d03acc234c4ca8e615746ff911e16f8156efc3bc95074ab042abc5"
+    },
+    {
+      "path": "docs/v0.2/workflows/publish-new-version.mdx",
+      "sha256": "205ac2f334f7f171937c9fb37bcf622cd12344fd4ff6af962d79a3189310c5e1"
+    },
+    {
+      "path": "docs/v0.2/workflows/publish.mdx",
+      "sha256": "37653403b2772971724c9faddfd951af103eecbede40744fbb10d2116301d42f"
+    },
+    {
+      "path": "docs/v0.2/workflows/share-an-agent-package.mdx",
+      "sha256": "f563da20289b614fba9791b4576b6bd6fe1a6518d9af8779101f5eadbbda701f"
+    },
+    {
+      "path": "guide-recipes/_generated/template-daily-brief/revision-001.guide.json",
+      "sha256": "27e4705dddfa25d2ed3f29a81cd1f324ead925e43ddbc16c3a8b29cbf8a68aab"
+    },
+    {
+      "path": "guide-recipes/_generated/try-maintainer-handoff/revision-001.guide.json",
+      "sha256": "c7bca4e274689210b0ad83290a22654632110aaa9d2a6d497d549b9764129aa6"
+    },
+    {
+      "path": "guide-recipes/template-daily-brief/release.json",
+      "sha256": "3e38c597b27b9b0427825c09200322077417f38661f41f5836a129861289bd07"
+    },
+    {
+      "path": "guide-recipes/template-daily-brief/revision-001.json",
+      "sha256": "e9deeb4e1974350ee2ec3253c575b0228759f833e779cc59dfc45d2a13bb4dba"
+    },
+    {
+      "path": "guide-recipes/try-maintainer-handoff/release.json",
+      "sha256": "03cbb6caef96d1399b34c3c0de659e4033f4029dcc1e9a99cf6b62bbd3c73181"
+    },
+    {
+      "path": "guide-recipes/try-maintainer-handoff/revision-001.json",
+      "sha256": "85a29d017c83ab856fc15dbd63fc400e6cef8b7b412f8342fd2f731454e1f304"
+    },
+    {
+      "path": "operations/docs-platform.md",
+      "sha256": "7ad4d3ac0ee8cd76992dd0069a22a631b2826761673ae8cac8afe6db033ad288"
+    },
+    {
+      "path": "scripts/compile_docs.py",
+      "sha256": "ac64df997f4c595bdc31e38c1636a2890d6dc210abe81a34f6fb268ed7fe7e02"
+    },
+    {
+      "path": "scripts/compile_guide_recipes.py",
+      "sha256": "de1b74ac47f52f99bcf5c8293f2c24acdbe1ef1ab14efb543955e9ed61abaf1f"
+    },
+    {
+      "path": "tests/fixtures/docs-v02-page-register.json",
+      "sha256": "a4a3700052980920163b1698a50c5590a342e59d731142ff1894790651dc6d80"
+    },
+    {
+      "path": "tests/test_docs_editions_db.py",
+      "sha256": "0936c9fd176514dc7b2536b7a09e3288895cbf2ff3f53da1c2649585807b38af"
+    },
+    {
+      "path": "tests/test_docs_live_recipes.py",
+      "sha256": "b680e6770c1e3000ae512ba1582df031a67a50ee6b0e00f957a8c97e2e871bf1"
+    },
+    {
+      "path": "tests/test_docs_platform.py",
+      "sha256": "c8991acc5e43b551582b93f0b846ac69496daabc1990cf831f5a16a18b70355b"
+    },
+    {
+      "path": "tests/test_first_run_agent.py",
+      "sha256": "65eb60a62890659c3404dcd97ded8462216c9774b9b1b323dbc1a686108ef588"
+    },
+    {
+      "path": "tests/test_first_run_template.py",
+      "sha256": "92ec0a0afc969074b3b504f6570ef6783d798b4bfaa77b253698bc5ecdcf50d1"
+    }
+  ]
+}

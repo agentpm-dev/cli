@@ -1,0 +1,151 @@
+{
+  "milestone": "M17B Part 1",
+  "date": "2026-12-12 America/Denver",
+  "status": "Part 1 implemented and locally verified; Claude re-review passed; hosted CI pending",
+  "decisions": [
+    "D24",
+    "D22/D23 preserved; web verification in Part 2"
+  ],
+  "acceptance": {
+    "S2-AC-22a": "backend portion verified; full milestone remains open"
+  },
+  "changed_repositories": [
+    "agentpm-api",
+    "agentpm (spec tasks and evidence only)"
+  ],
+  "scope": {
+    "canonical_destinations": 86,
+    "top_level_areas": 9,
+    "unfinished_scaffolds_for_M17C": 80,
+    "legacy_routes_mapped": 58,
+    "public_latest": "v0.1",
+    "v0_2_promoted": false,
+    "web_code_changed": false
+  },
+  "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+  "verification": [
+    {
+      "command": "REGISTRY_PRIVATE_KEY_B64=<existing fixture> .venv/bin/python -m pytest -q tests",
+      "exit_code": 0,
+      "passed": 1104,
+      "skipped": 235,
+      "subtests_passed": 623,
+      "notes": "Environment-gated external/service/PostgreSQL cases skipped; required docs DB tests explicitly enabled separately."
+    },
+    {
+      "command": "AGENTPM_DOCS_TEST_DATABASE_URI=<isolated local psycopg URI> .venv/bin/python -m pytest -q tests/test_docs_editions_db.py",
+      "exit_code": 0,
+      "passed": 17,
+      "subtests_passed": 92
+    },
+    {
+      "command": "AGENTPM_DOCS_TEST_DATABASE_URI=<isolated local psycopg2 URI> .venv/bin/python -m pytest -q tests/test_docs_editions_db.py",
+      "exit_code": 0,
+      "passed": 17,
+      "subtests_passed": 92
+    },
+    {
+      "command": "python -m scripts.compile_docs docs/v0.2 --output /tmp/m17b-compiled",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m scripts.compile_guide_recipes",
+      "exit_code": 0
+    },
+    {
+      "command": "Configured Python hook equivalents on all 23 touched Python files",
+      "exit_code": 0,
+      "tools": {
+        "black": "23.9.1",
+        "isort": "5.12.0",
+        "flake8": "6.1.0 + configured bugbear/comprehensions",
+        "mypy": "1.5.1",
+        "pylint": "3.1.0",
+        "bandit": "1.7.5",
+        "pyupgrade": "3.11.1"
+      }
+    },
+    {
+      "command": "Whitespace/EOF/conflict and JSON syntax checks; git diff --check in both changed repositories",
+      "exit_code": 0,
+      "details": "file-checks.json; unchanged Markdown hard line breaks preserved"
+    }
+  ],
+  "evidence": {
+    "api": "api-examples.json",
+    "reconcile": "reconcile-dry-run.json",
+    "sources": "source-index.json",
+    "source_diff_inventory": "changed-files.json",
+    "tests": "test-inventory.json",
+    "file_checks": "file-checks.json"
+  },
+  "ci": "Compiler, live-recipe and PostgreSQL docs cases added to release-contract workflow; hosted run pending",
+  "pending": [
+    "Hosted CI for this changeset",
+    "All Part 2 web/preview/SSR/TOC/browser/accessibility/SEO integration",
+    "M17C full content and snippet execution",
+    "M17F deployment/owner signoff and explicit public cutover"
+  ],
+  "limitations": [
+    "Published source no longer silently updates on startup; reviewed revision operation required.",
+    "Historical baseline is stored in backend; existing web must consume it in Part 2.",
+    "Compiler/schema checks do not establish real CLI/model execution or user local readiness."
+  ],
+  "followups": [
+    {
+      "change": "Startup parser DEBUG noise suppressed; application DEBUG and parser warnings retained.",
+      "evidence": "startup-logging.json",
+      "verification": {
+        "command": "python -m pytest -q tests/test_docs_platform.py tests/test_docs_live_recipes.py tests/test_migration_order.py",
+        "exit_code": 0,
+        "passed": 25,
+        "subtests_passed": 28,
+        "configured_python_hook_equivalents_on_app_init": "passed"
+      }
+    },
+    {
+      "change": "Preview token guards covered across every preview endpoint; both reported mutations killed.",
+      "evidence": "preview-auth-mutations.json",
+      "verification": {
+        "focused_command": "python -m pytest -q tests/test_docs_platform.py",
+        "focused_passed": 21,
+        "focused_subtests_passed": 87,
+        "full_command": "python -m pytest -q tests",
+        "full_passed": 1104,
+        "full_skipped": 235,
+        "full_subtests_passed": 623,
+        "exit_code": 0,
+        "configured_python_hook_equivalents_on_test_file": "passed"
+      },
+      "cases": [
+        "Wrong, absent, empty and non-Bearer credentials rejected before docs service construction.",
+        "Matching 31-character credential and missing/non-string configuration disable preview.",
+        "Exactly 32-character matching credential succeeds using hmac.compare_digest.",
+        "A false constant-time comparison result denies access even for identical tokens."
+      ],
+      "production_code_changed": false
+    },
+    {
+      "change": "Clarified preview-auth test selection and made PostgreSQL CI/operator command include the guard test file.",
+      "verification": {
+        "command": "AGENTPM_DOCS_TEST_DATABASE_URI=<isolated local PostgreSQL URI> python -m pytest -q tests/test_docs_editions_db.py tests/test_docs_platform.py",
+        "passed": 38,
+        "subtests_passed": 179,
+        "exit_code": 0,
+        "workflow_yaml": "validated",
+        "minimum_length_mutation": "killed",
+        "constant_time_mutation": "killed"
+      },
+      "guard_test_class": "tests/test_docs_platform.py::DocsPreviewAuthTests",
+      "production_code_changed": false
+    }
+  ],
+  "review": {
+    "scope": "M17B Part 1",
+    "reviewer": "Claude",
+    "status": "passed",
+    "date": "2026-12-12 America/Denver",
+    "reported_by": "owner",
+    "additional_findings": 0
+  }
+}
