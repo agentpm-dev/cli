@@ -572,8 +572,9 @@ v0.1/latest remains intact and staged routes/search/metadata stay excluded. The
 owner confirmed authorized preview access. Full details and screenshots are in
 [Part 2 evidence](assets/m17b-part2/summary.json). The owner subsequently confirmed
 visual acceptance and Claude Part 2 review passed with no remaining findings.
-Separate assistive-technology acceptance and hosted CI remain pending; M17C
-content authoring and the later explicit publication gate remain unchanged.
+The owner also confirmed assistive-technology checks and all hosted CI passed.
+M17B is complete; M17C content authoring and the later explicit publication gate
+remain unchanged.
 
 
 **M17B Part 2 owner visual acceptance (2026-12-13):** The owner explicitly confirms
@@ -586,3 +587,16 @@ signoff, Claude review or hosted CI acceptance.
 **M17B Part 2 independent review (2026-12-13):** The owner confirms Claude review
 passed with no remaining findings. The missing trailing-heading-index fixture is
 added and mutation-confirmed. No new hosted CI or public promotion is claimed.
+
+
+**M17B Part 2 assistive-technology acceptance (2026-12-13):** The owner confirms
+checks passed. Visual acceptance and Claude review are also approved. Hosted CI
+is the only remaining M17B acceptance item; later content/publication gates
+remain separate.
+
+
+**M17B final acceptance (2026-12-13):** The owner confirms all hosted CI passed.
+Both parts of M17B are complete, with Claude review, visual and assistive-technology
+acceptance recorded. This supersedes pending states at earlier checkpoints;
+no CI run/SHA was independently fetched and local test counts are not inferred
+from the CI report. M17C authoring and later explicit publication remain open.

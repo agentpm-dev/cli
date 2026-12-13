@@ -143,13 +143,14 @@ Reproduce from `agentpm-web` with `pnpm docs:fixtures:export` and
 `pnpm test:docs:browser`; Playwright/browser installation is an external audit
 prerequisite, documented in the operator note. There is no new runtime dependency.
 
-## Acceptance still open
+## Acceptance and later work
 
 Part 2 implementation and builder checks are complete. **The owner confirmed
 visual acceptance on 2026-12-13, and subsequently confirmed Claude Part 2 review
-passed with no remaining findings.** Separately confirmed assistive-technology
-acceptance and hosted CI remain open. M17B is not declared fully accepted by this
-record.
+passed with no remaining findings.** The owner also confirmed assistive-technology
+checks passed on 2026-12-13 and subsequently confirmed all hosted CI passed.
+**M17B is complete.** These acceptance statements are owner-reported; no CI
+run/SHA was independently fetched.
 
 All 80 scaffold articles still need M17C authoring and later runnable-content
 verification. This milestone demonstrates renderer capabilities and representative
@@ -191,3 +192,21 @@ The owner reports no more findings from Claude and confirms review passed. The
 heading-index completeness finding is closed by the fixture and isolated mutation
 check above. This records owner-reported independent review, without claiming a
 new CI run, separate assistive-technology signoff or public docs promotion.
+
+## Owner assistive-technology acceptance — 2026-12-13
+
+The owner confirms assistive-technology checks passed. Visual inspection and
+independent Claude review are already approved. Hosted CI was subsequently
+confirmed passed; no additional device/browser details or local automated test
+run are inferred from this owner-reported acceptance. Public latest remains v0.1; M17C content and the
+later publication gate are unchanged.
+
+## Final M17B acceptance — 2026-12-13
+
+The owner confirms all hosted CI passed. Both implementation parts, independent
+review, visual acceptance and assistive-technology acceptance are complete.
+No CI run/SHA or changed test totals were independently fetched. The local broad
+mypy limitation remains transparently recorded above and is not reclassified as
+a passing local check. M17C content authoring, later release verification and
+explicit public v0.2 promotion are separately scoped and remain open. No public
+docs state was changed by this closeout.

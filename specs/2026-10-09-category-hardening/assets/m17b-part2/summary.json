@@ -54,8 +54,6 @@
     }
   },
   "pending": [
-    "Owner assistive-technology acceptance (not separately confirmed)",
-    "Hosted CI",
     "Real deployment checks and explicit publication in later gate",
     "80 unfinished scaffold pages authored in M17C"
   ],
@@ -71,5 +69,17 @@
     "date": "2026-12-13",
     "source": "Owner statement in conversation",
     "remaining_findings": 0
+  },
+  "owner_assistive_technology_acceptance": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation"
+  },
+  "status": "complete",
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "run_or_sha_independently_fetched": false
   }
 }

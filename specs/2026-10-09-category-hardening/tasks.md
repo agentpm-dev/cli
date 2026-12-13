@@ -2528,13 +2528,15 @@ separate participant walkthrough remains owner-scheduled, unverified and nonbloc
 - [x] Connect the Docs search UI to the edition/type/heading-aware Registry projection, preserving canonical page/anchor destinations, safe excerpts and separation from Registry package search. Verify staged preview access and public draft exclusion end to end.
 - [x] Complete the web and integration portion of **D24 §§14.8 and 15.6 contract tests**: SSR/TOC/Markdown/Quickstart parity, homepage/archived edition isolation, protected-preview access and anonymous draft exclusion, promotion/rollback cache coherence, legacy routes/anchors, Docs search, no-JS, snippet labels, keyboard/mobile/scroll and Stage 1 SEO regressions. Record real test names, repo-native checks and browser evidence.
 - [x] Verify the complete staged navigation and route scaffold against the approved IA: no omitted sections/pages or dead-end navigation links; unfinished pages are clearly identified; representative completed page types demonstrate working layouts and interactions. Cover the Registry projection, SSR/no-JS reading, desktop/mobile navigation and keyboard access without weakening draft isolation or source/recipe validation.
-- [ ] Produce M17B verification showing the **complete staged v0.2 navigation/page scaffold**, representative completed pages and all infra behaviors working **without** changing the public default; obtain Claude review. Record remaining content work for M17C rather than treating scaffold pages as completed documentation.
+- [x] Produce M17B verification showing the **complete staged v0.2 navigation/page scaffold**, representative completed pages and all infra behaviors working **without** changing the public default; obtain Claude review. Record remaining content work for M17C rather than treating scaffold pages as completed documentation.
   - [x] Builder implementation and verification recorded in [Part 2 verification](m17b-part2-verification.md) and [evidence](assets/m17b-part2/summary.json): 86 pages/nine groups, 80 explicit unfinished scaffolds, 1,196 web tests, 1,106 Registry tests, docs PostgreSQL with both supported drivers, 144 browser visits and local running-service draft isolation. No public promotion; latest remains v0.1.
   - [x] Claude Part 2 review passed with no remaining findings (owner-confirmed 2026-12-13).
   - [x] Final owner visual acceptance (owner-confirmed 2026-12-13). Representative catalog content remains provisional for M17C.
-  - [ ] Owner assistive-technology acceptance (not separately confirmed).
-  - [ ] Hosted CI for the complete changeset.
+  - [x] Owner assistive-technology acceptance passed (owner-confirmed 2026-12-13).
+  - [x] Hosted CI for the complete changeset passed (owner-confirmed 2026-12-13).
 
+
+**M17B closeout (2026-12-13):** Complete. The owner confirmed visual and assistive-technology acceptance, Claude review with no remaining findings, and all hosted CI passed. [Final verification](m17b-part2-verification.md) and [acceptance evidence](assets/m17b-part2/summary.json) record the completed platform scope. No CI run/SHA was independently fetched. The 80 unfinished scaffold pages and full catalog authoring remain M17C; public v0.2 promotion remains the later explicit publication gate. Public latest is unchanged at v0.1.
 
 **Binding requirements** — from `spec.md`.
 
