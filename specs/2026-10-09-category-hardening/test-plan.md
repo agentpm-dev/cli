@@ -627,3 +627,11 @@ gates remain separately tracked.
 review completed with no findings and approves the editorial pass. Visual
 acceptance was already recorded. CI for this changeset remains unconfirmed; final
 M17C review and all later content/publication work remain separately tracked.
+
+
+**M17C Batch 1 final acceptance (2026-12-13):** The owner confirms all CI passed
+and Registry #150 / CLI #141 were merged into `feature/category-hardening`. Merge
+commits were independently observed by fetching and both local feature checkouts
+were fast-forwarded. Review, visual/editorial acceptance and builder evidence are
+complete for Batch 1. No CI run details or new test counts are inferred. Batch 2
+awaits the owner's PR instructions; full M17C and publication remain open.

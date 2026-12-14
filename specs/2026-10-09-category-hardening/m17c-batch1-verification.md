@@ -1,6 +1,6 @@
 # M17C Batch 1 integration and review handoff
 
-Builder checkpoint: 2026-12-13. **Batch review passed with no findings; owner visual and editorial acceptance passed.**
+Builder checkpoint: 2026-12-13. **Batch 1 complete: review, visual/editorial acceptance and CI passed; both PRs merged.**
 This integrates [Registry PR #150](https://github.com/agentpm-dev/registry/pull/150)
 and [CLI PR #141](https://github.com/agentpm-dev/cli/pull/141), without completing
 M17C or promoting public documentation.
@@ -18,11 +18,11 @@ Use your existing authorized preview session:
 - [Lifecycle](http://localhost:3000/docs-preview/v0.2/concepts/lifecycle)
 - [Validity and readiness](http://localhost:3000/docs-preview/v0.2/concepts/validity-and-readiness)
 
-Registry and CLI are on local `integration/m17c-batch1` branches based on the
-exact PR heads. Website integration changes remain in its local
-`feature/category-hardening` working tree. No commits/pushes, remote PR merges or
-messages were performed. Both PRs remain draft and unmerged. Their heads were
-rechecked unchanged during verification; see [summary](assets/m17c-batch1/summary.json).
+The initial integration used local branches based on the exact PR heads. The
+owner subsequently committed/pushed the changes, confirmed all CI passed and
+merged both PRs into `feature/category-hardening`. Local Registry and CLI feature
+branches are fast-forwarded to those observed merge commits. The builder did not
+push or merge either remote PR. See [summary](assets/m17c-batch1/summary.json).
 
 ## Integration delivered
 
@@ -136,8 +136,8 @@ can include sticky-header overlays; use the live preview for full reading order.
 ## Acceptance still open
 
 Owner **visual and editorial acceptance of this batch passed on 2026-12-13**.
-The owner also confirms Batch 1 review completed with no findings. Hosted CI for
-this changeset is not yet confirmed. The original
+The owner also confirms Batch 1 review completed with no findings, all hosted CI
+passed and both PRs were merged. The original
 M17C checklist remains open for later concept/component/reference/guide groups,
 maintained examples, all runnable snippets and the complete historical migration.
 Final M17C independent technical review, hosted CI and subsequent publication
@@ -209,3 +209,13 @@ pass. Visual acceptance was already recorded. These are owner-reported approvals
 the reviewer was not explicitly named in this message. Hosted CI for the changeset
 is not inferred. Remaining M17C batches, final milestone technical acceptance and
 publication remain open. Neither remote PR was merged by this acceptance update.
+
+## Batch 1 CI and merge closeout — 2026-12-13
+
+The owner confirms all CI passed and both PRs were merged into
+`feature/category-hardening`. Fetching the feature branches independently observed
+CLI merge `b2f705c8365b3b5cfcd9796a6729f7c9d3444f07` and Registry merge
+`40182bbc9dd0aaecaa2fc0456b909502088a9739`; both local checkouts were
+fast-forwarded safely from clean working trees. No CI run/SHA details were fetched
+and no new test totals are inferred. Batch 1 is complete. Batch 2 is not started;
+remaining M17C work, final milestone review and public publication remain open.

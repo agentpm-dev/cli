@@ -2584,10 +2584,12 @@ These are implementation/review tasks for Codex after receiving the paired Regis
 - [x] Owner visual acceptance of Batch 1 (owner-confirmed 2026-12-13).
 - [x] Owner editorial acceptance of Batch 1 (owner-confirmed 2026-12-13).
 - [x] Batch 1 review passed with no findings (owner-confirmed 2026-12-13).
-- [ ] Hosted CI for the Batch 1 changeset.
+- [x] Hosted CI for the Batch 1 changeset passed (owner-confirmed 2026-12-13).
 - [ ] Final M17C independent technical review and CI acceptance at the milestone gate.
 
 **Batch 1 review acceptance (2026-12-13):** The owner confirms review is complete with no findings and separately approves the editorial pass. Visual acceptance was already recorded. CI has not yet been confirmed for this changeset. The remaining M17C batches, final milestone review and publication gate remain open; no remote PR merge is implied.
+
+**Batch 1 closeout (2026-12-13):** Complete. The owner confirms all CI passed and Registry #150 / CLI #141 were merged into `feature/category-hardening`. Visual/editorial acceptance and no-findings review are recorded. Local Registry/CLI feature branches were fast-forwarded to the observed merge commits. No CI run details were independently fetched. Remaining M17C batches and the final milestone/publication gates remain open; Batch 2 is awaiting owner-supplied PRs.
 
 **Binding requirements** — from `spec.md`.
 

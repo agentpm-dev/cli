@@ -1,27 +1,31 @@
 {
   "milestone": "M17C Batch 1",
-  "status": "builder verified; Batch 1 review and owner visual/editorial acceptance passed; hosted CI unconfirmed",
+  "status": "Batch 1 complete: builder verification, review, visual/editorial acceptance and CI passed; PRs merged",
   "date": "2026-12-13",
   "pull_requests": {
     "registry": {
       "number": 150,
       "url": "https://github.com/agentpm-dev/registry/pull/150",
       "reviewed_head": "86783baf5cc339f277375fb570a9593625fe8c01",
-      "base": "a7e575f4509fc5ee1359e9f3a806a9a0d6e61879"
+      "base": "a7e575f4509fc5ee1359e9f3a806a9a0d6e61879",
+      "state": "merged",
+      "merge_commit_sha": "40182bbc9dd0aaecaa2fc0456b909502088a9739"
     },
     "cli": {
       "number": 141,
       "url": "https://github.com/agentpm-dev/cli/pull/141",
       "reviewed_head": "eb3c2e1ff56fb1bb9e1cb16a850273f9db411763",
-      "base": "784c7ce880175b9f5166df6f0a39b7a5352ad695"
+      "base": "784c7ce880175b9f5166df6f0a39b7a5352ad695",
+      "state": "merged",
+      "merge_commit_sha": "b2f705c8365b3b5cfcd9796a6729f7c9d3444f07"
     }
   },
   "integration": {
-    "registry_branch": "integration/m17c-batch1",
-    "cli_branch": "integration/m17c-batch1",
+    "registry_branch": "feature/category-hardening",
+    "cli_branch": "feature/category-hardening",
     "web_branch": "feature/category-hardening",
-    "remote_prs": "unchanged, draft and unmerged",
-    "integration_changes": "local working trees; no commits or pushes performed"
+    "remote_prs": "Merged by owner into feature/category-hardening; merge commits independently observed by fetch",
+    "integration_changes": "Committed/pushed/merged by owner; local checkouts synchronized; closeout records updated locally"
   },
   "source": {
     "edition": "v0.2",
@@ -110,12 +114,11 @@
     "Start the Lifecycle roles-explanation sentence with its link, dropping The public website's."
   ],
   "pending": [
-    "Hosted CI for the Batch 1 changeset",
     "Remaining M17C batches and full snippet register/runtime verification",
     "Final M17C independent technical review and CI acceptance",
     "Later explicit docs publication gate"
   ],
-  "activity": "Read-only public package metadata checks; no installation, model calls, package publication, public docs promotion or remote PR merge.",
+  "activity": "Builder performed read-only package metadata checks and local source/preview integration; owner committed/pushed and merged the PRs. No package publication, model calls or public docs promotion performed by builder.",
   "owner_visual_acceptance": {
     "status": "passed",
     "date": "2026-12-13",
@@ -133,5 +136,11 @@
     "source": "Owner statement in conversation",
     "remaining_findings": 0,
     "reviewer": "not explicitly named"
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "ci_run_details_independently_fetched": false
   }
 }
