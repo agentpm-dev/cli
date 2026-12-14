@@ -1,0 +1,77 @@
+{
+  "boundary": "Local running services; no Clerk session supplied. Authorized preview owner-confirmed separately.",
+  "latest": "v0.1",
+  "staged": "v0.2",
+  "results": [
+    {
+      "origin": "local Registry",
+      "path": "/docs/versions",
+      "status": 200,
+      "cache_control": "no-cache",
+      "robots": null
+    },
+    {
+      "origin": "local Registry",
+      "path": "/docs/versions/v0.2/navigation",
+      "status": 404,
+      "cache_control": null,
+      "robots": null
+    },
+    {
+      "origin": "local Registry",
+      "path": "/docs/versions/v0.2/pages/",
+      "status": 404,
+      "cache_control": null,
+      "robots": null
+    },
+    {
+      "origin": "local Registry",
+      "path": "/docs/versions/v0.2/search?q=template",
+      "status": 404,
+      "cache_control": null,
+      "robots": null
+    },
+    {
+      "origin": "local Registry",
+      "path": "/docs/preview/versions/v0.2/navigation",
+      "status": 200,
+      "cache_control": "no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "origin": "local Registry",
+      "path": "/docs/preview/versions/v0.2/navigation",
+      "status": 404,
+      "cache_control": null,
+      "robots": null
+    },
+    {
+      "origin": "local web",
+      "path": "/docs-preview/v0.2",
+      "status": 404,
+      "cache_control": "private, no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "origin": "local web",
+      "path": "/docs/v0.2",
+      "status": 404,
+      "cache_control": "no-store, must-revalidate",
+      "robots": null
+    },
+    {
+      "origin": "local web",
+      "path": "/docs/v0.2?preview=1",
+      "status": 404,
+      "cache_control": "no-store, must-revalidate",
+      "robots": null
+    },
+    {
+      "origin": "local web",
+      "path": "/docs/latest",
+      "status": 200,
+      "cache_control": "no-store, must-revalidate",
+      "robots": null
+    }
+  ]
+}
