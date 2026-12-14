@@ -356,3 +356,12 @@ human guides and machine retrieval without hidden React-only instructions. The
 86-page preview contains 80 unfinished scaffolds; no public v0.2 launch, completed
 content rewrite, real-reader usability result or new model-execution claim is
 supported by this checkpoint. Independent review and final acceptance remain open.
+
+
+## M17C Batch 1 integration note
+
+The first six substantive concept articles now render through the staged shared
+platform. Integration caught a concrete text-export gap: diagram element labels
+were visual-only; they now survive accessible SSR, Markdown and search text.
+This could support later source-parity content, after owner editorial acceptance.
+It is not a public docs launch, completed M17C or new runtime verification claim.

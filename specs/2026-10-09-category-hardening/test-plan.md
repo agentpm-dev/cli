@@ -600,3 +600,30 @@ Both parts of M17B are complete, with Claude review, visual and assistive-techno
 acceptance recorded. This supersedes pending states at earlier checkpoints;
 no CI run/SHA was independently fetched and local test counts are not inferred
 from the CI report. M17C authoring and later explicit publication remain open.
+
+
+### M17C Batch 1 builder integration — 2026-12-13
+
+Registry #150 and CLI #141 are integrated locally for the owner-reviewed six-page
+concept batch and minimal Docs Home change. [Verification](m17c-batch1-verification.md)
+records exact PR heads, compiled/export diffs, source identity/pins, all 58 ledger
+sources, all 38 legacy aliases and preserved concrete v0.1 history. Actual checks:
+1,201 web tests; 1,106 Registry tests; 51 PostgreSQL docs tests/401 subtests;
+typecheck/lint/build; 168 source-backed browser visits. Focused SSR checks were
+repeated for final copy/badge/column refinements; the final small header-padding
+change received targeted lint/typecheck. The browser's Next/Clerk boundary and
+WebKit native-key limitation are explicitly documented. No full runnable-snippet
+register, new provider run, CI acceptance, public promotion or full M17C completion
+is claimed. The owner subsequently confirmed visual acceptance passed; separate
+editorial acceptance remains pending.
+
+
+**M17C Batch 1 owner visual acceptance (2026-12-13):** Visual approval is
+owner-confirmed. Editorial acceptance and later milestone technical/CI/publication
+gates remain separately tracked.
+
+
+**M17C Batch 1 review/editorial acceptance (2026-12-13):** The owner confirms
+review completed with no findings and approves the editorial pass. Visual
+acceptance was already recorded. CI for this changeset remains unconfirmed; final
+M17C review and all later content/publication work remain separately tracked.
