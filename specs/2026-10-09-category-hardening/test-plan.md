@@ -635,3 +635,16 @@ commits were independently observed by fetching and both local feature checkouts
 were fast-forwarded. Review, visual/editorial acceptance and builder evidence are
 complete for Batch 1. No CI run details or new test counts are inferred. Batch 2
 awaits the owner's PR instructions; full M17C and publication remain open.
+
+
+### M17C Batch 2 owner acceptance and Template runtime correction — 2026-12-14
+
+The owner approves visual/editorial content except the Template setup issue and authorizes its CLI correction. New now reuses install consumer/runtime validation and Python provisioning. Always-run regressions cover missing metadata, unavailable explicit Python and no-dependency scaffolds without Python/uv. The existing Unix native Python CI jobs also execute real locked-wheel tests for local/published Templates, direct/Agent-transitive Tools, bad-hash failure, no premature dependency finalization and cleanup. Successful new projects immediately run the installed Tool without an intervening install. The complete selected published Template was rerun from a clean workspace through lint/tests/Bash workflow/output with no second install. [Evidence](assets/m17c-batch2/template-after-new-fix.json). Independent review/hosted CI and Release Band 6 CLI shipping/minimum-version reconciliation remain open.
+
+
+### Linked trace reader follow-up — 2026-12-14
+
+Owner-requested enhancement after the earlier visual/editorial approval: native sequence links, exact inline event excerpts and full-trace highlights preserve focus and announce selection. Sequence gaps map to physical file lines correctly; stale annotations fail before rendering. Ordinary MDX retains the table and compiled Markdown retains every event byte. Both code panes remain single-line per JSONL event and scroll horizontally. Website: 1,229 tests, typecheck/lint, formatter and isolated production build pass; source-backed browser matrix: 24 visits across three engines/four widths/JS on-off. Scoped axe has zero violations, with incomplete mobile contrast checks retained for clipped overflow text. The earlier approval is not interpreted as a manual screen-reader pass for this addition.
+
+
+**Batch 2 final owner/review acceptance (2026-12-14):** The owner approves the final experience, including the linked trace reader, and reports Claude review passed with no findings. Earlier acceptance exceptions are superseded. Specific manual AT procedures are not inferred from that general approval. Hosted CI remains pending; no public promotion, remote merge or full M17C closure is implied.

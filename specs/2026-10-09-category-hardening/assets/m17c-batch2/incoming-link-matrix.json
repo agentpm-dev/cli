@@ -1,0 +1,234 @@
+{
+  "links": [
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 555,
+      "href": "/docs/latest/cli/harness",
+      "destination": "reference/cli/harness",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 573,
+      "href": "/docs/latest/cli/init",
+      "destination": "reference/cli/init",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 626,
+      "href": "/docs/latest/getting-started/quickstart",
+      "destination": "start/quickstart",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/explore/CatalogResults.tsx",
+      "line": 153,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "destination": "start/build-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/explore/CatalogResults.tsx",
+      "line": 160,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "destination": "start/from-a-template",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/explore/page.tsx",
+      "line": 60,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "destination": "start/build-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/explore/page.tsx",
+      "line": 66,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "destination": "start/from-a-template",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/app/status/page.tsx",
+      "line": 147,
+      "href": "/docs/latest/cli/install#doc-article",
+      "destination": "reference/cli/install-cli",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/Footer.tsx",
+      "line": 84,
+      "href": "/docs/latest/getting-started/introduction#dt",
+      "destination": "concepts/agent-packages",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/Footer.tsx",
+      "line": 94,
+      "href": "/docs/latest/sdks/harness#dt",
+      "destination": "reference/sdk/harness",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/HeaderFrame.tsx",
+      "line": 78,
+      "href": "/docs/latest/getting-started/introduction#dt",
+      "destination": "concepts/agent-packages",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/docs/FirstRunAgentGuide.tsx",
+      "line": 15,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "destination": "start/build-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/docs/FirstRunTemplateGuide.tsx",
+      "line": 19,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "destination": "start/build-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/Hero.tsx",
+      "line": 47,
+      "href": "/docs/latest/getting-started/introduction",
+      "destination": "concepts/agent-packages",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/ManagementRoles.tsx",
+      "line": 28,
+      "href": "/docs/latest/getting-started/quickstart",
+      "destination": "start/quickstart",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/ManagementRoles.tsx",
+      "line": 38,
+      "href": "/docs/latest/cli/harness",
+      "destination": "reference/cli/harness",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 57,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "destination": "start/try-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 97,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "destination": "start/build-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 135,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "destination": "start/from-a-template",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 108,
+      "href": "/docs/v0.1/sdks/node",
+      "destination": "sdks/node",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 112,
+      "href": "/docs/v0.1/sdks/python",
+      "destination": "sdks/python",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 116,
+      "href": "/docs/v0.1/sdks/harness",
+      "destination": "sdks/harness",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 134,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "destination": "start/try-an-agent-package",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/packages/AgentRunSetup.tsx",
+      "line": 55,
+      "href": "/docs/v0.1/advanced/harness-config",
+      "destination": "advanced/harness-config",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/AgentRunSetup.tsx",
+      "line": 61,
+      "href": "/docs/v0.1/cli/harness#apds-support-and-readiness",
+      "destination": "cli/harness",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 186,
+      "href": "/docs/v0.1/agent.json/skills",
+      "destination": "agent.json/skills",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 300,
+      "href": "/docs/v0.1/agent.json/loops#use-in-an-agent-package",
+      "destination": "agent.json/loops",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 301,
+      "href": "/docs/v0.1/agent.json/profiles#use-in-an-agent-package",
+      "destination": "agent.json/profiles",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 312,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "destination": "start/from-a-template",
+      "decision": "Retained: public latest stays v0.1; approved migration resolves this legacy path after promotion."
+    },
+    {
+      "file": "src/components/packages/HealthKindDetails.tsx",
+      "line": 133,
+      "href": "/docs/v0.1/security/package-health",
+      "destination": "security/package-health",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/PackageCliGuidance.tsx",
+      "line": 16,
+      "href": "/docs/v0.1/cli/install",
+      "destination": "cli/install",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    },
+    {
+      "file": "src/components/packages/PackageCliGuidance.tsx",
+      "line": 22,
+      "href": "/docs/v0.1/cli/publish#upgrade-an-older-publisher",
+      "destination": "cli/publish",
+      "decision": "Retained explicit historical v0.1 reference; never rewritten to staged v0.2."
+    }
+  ],
+  "changed_incoming_hrefs": [],
+  "changed_behavior": [
+    "Legacy Docs handoffs preserve query strings, including no-JS destination links.",
+    "Shared dt/doc-article/top fragments on moved routes continue to the selected canonical page.",
+    "Homepage uses semantic step/role/shell selection instead of assuming old snippet IDs; both recipe revisions work."
+  ]
+}

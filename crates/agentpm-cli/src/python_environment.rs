@@ -615,6 +615,48 @@ fn provision_with(
     Ok(python)
 }
 
+// Shared by install and Template scaffolding. Replay verified resolutions before
+// either command finalizes its dependency session or writes a successful lock.
+pub(crate) async fn prepare_install(
+    project: &Path,
+    init: &agentpm_sdk::models::install::InstallInitResponse,
+    base_url: &str,
+    refresh: bool,
+    quiet: bool,
+) -> Result<()> {
+    let artifacts = init
+        .artifacts
+        .iter()
+        .filter(|a| a.kind == PackageKind::Tool && a.python_resolution.is_some())
+        .cloned()
+        .collect::<Vec<_>>();
+    if artifacts.is_empty() {
+        return Ok(());
+    }
+    let mut step = crate::ui::Step::new("Preparing Python environments", quiet);
+    let root = project.to_path_buf();
+    let registry = base_url.to_owned();
+    tokio::task::spawn_blocking(move || -> Result<()> {
+        for artifact in &artifacts {
+            let (namespace, name) = artifact
+                .name
+                .strip_prefix('@')
+                .and_then(|s| s.split_once('/'))
+                .context("invalid Tool identity")?;
+            let tool_dir = root
+                .join(".agentpm/tools")
+                .join(namespace)
+                .join(name)
+                .join(&artifact.version);
+            provision_installed(&root, &tool_dir, artifact, &registry, refresh)?;
+        }
+        Ok(())
+    })
+    .await??;
+    step.ok("");
+    Ok(())
+}
+
 pub(crate) fn provision_installed(
     project: &Path,
     tool_dir: &Path,
@@ -636,7 +678,13 @@ pub(crate) fn provision_installed(
                 || artifact.name.rsplit('/').next() == Some(manifest.name.as_str())),
         "installed Tool identity differs from the install plan"
     );
-    let metadata = read_metadata(tool_dir, &manifest)?;
+    let metadata = read_metadata(tool_dir, &manifest).with_context(|| {
+        format!(
+            "reading {} for {}",
+            agentpm_sdk::python::RESOLUTION_METADATA_FILE,
+            artifact.name
+        )
+    })?;
     ensure!(
         metadata.python_resolution == *expected,
         "artifact Python resolution differs from the Registry plan"
