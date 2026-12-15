@@ -26,7 +26,7 @@
     "compiler": "agentpm-docs-edition-4"
   },
   "verification": {
-    "web_full_tests": 1229,
+    "web_full_tests": 1232,
     "web_after_final_copy": "26 source-backed Docs/Template tests pass after the Template setup correction",
     "web_typecheck": true,
     "web_lint": "pass; five pre-existing warnings",
@@ -52,7 +52,8 @@
     "native_python_environment_suite": "14 passed, including all ignored native provisioning cases on macOS; the Unix new/install integration cases are part of the existing native CI test command",
     "final_template_browser": "48 final Build/Template visits across Chromium/Firefox/WebKit, four widths, JavaScript on/off; corrected copy and code, shell controls and containment pass",
     "trace_viewer": "24 visits: 3 engines, 4 widths, JS on/off; keyboard/focus/unchanged link position, exact event excerpts and full-byte downloads, sequence gaps, nowrap in both views, native hash targets and responsive containment pass",
-    "trace_accessibility": "Scoped axe WCAG 2.2 AA/best-practice scans at four Chromium widths found zero violations. Mobile scans retain incomplete contrast checks for overflow-clipped text; results are retained, not claimed as full manual AT acceptance."
+    "trace_accessibility": "Scoped axe WCAG 2.2 AA/best-practice scans at four Chromium widths found zero violations. Mobile scans retain incomplete contrast checks for overflow-clipped text; results are retained, not claimed as full manual AT acceptance.",
+    "docs_only_highlighting": "Owner-requested reversible preference after the recorded review; 48 browser visits verify docs colors, non-docs monochrome, copy/keyboard/no-JS behavior. Full web tests, typecheck/lint/format pass; earlier production build predates this cosmetic follow-up."
   },
   "fixture": {
     "terminal_status": "handed_off",
