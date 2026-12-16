@@ -1,5 +1,7 @@
 # M17C Batch 2 integration and review handoff
 
+> Historical pre-consolidation evidence. The current single-Try guide, retired Quickstart routes and amended verification are recorded in [2026-12-15 consolidation verification](m17c-batch2-consolidation-verification.md). Do not restore the former separate Quickstart page from this report.
+
 Builder checkpoint: 2026-12-14. **Final owner visual/editorial approval and Claude review with no findings are confirmed; hosted CI remains pending.** This pairs [CLI PR #142](https://github.com/agentpm-dev/cli/pull/142) with [Registry PR #151](https://github.com/agentpm-dev/registry/pull/151). It does not close M17C or publish v0.2.
 
 ## Review locally
