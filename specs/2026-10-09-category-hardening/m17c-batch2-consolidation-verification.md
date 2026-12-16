@@ -2,7 +2,7 @@
 
 Builder checkpoint: **2026-12-15**. Paired CLI PR #142 and Registry PR #151 have been pulled into the existing local branches. This report supersedes the earlier two-view Quickstart/Try verification for the current first-run design. Earlier Run recordings, runtime fixes, reviews and screenshots remain historical evidence.
 
-**Acceptance confirmed 2026-12-15:** The owner approves the consolidated experience visually and editorially, including the shared guide headers, and reports Claude review completed with no findings. Hosted CI remains open.
+**Acceptance confirmed 2026-12-15:** The owner approves the consolidated experience visually and editorially, including the shared guide headers, and reports Claude review completed with no findings. The owner also confirms all CI passed for the final integrated changeset (2026-12-15).
 
 ## Review in the protected local preview
 
@@ -41,8 +41,8 @@ The fresh Markdown comparison contains only the removed Quickstart export and th
 
 ## Revisions, hosted CI and remaining gates
 
-Fetched CLI head: `b6bdcc18f6d6c4b1ef7fd4f14f892fbc9921417b`. Its CI and Resolver Contract runs passed. Fetched Registry head: `efc0c6ef5737b9fa96283d1cd9bd718dbf0035f1`. APDS parity passed; Release Contract Parity failed on stale Quickstart/page-count tests. These are corrected locally and the corresponding suites pass. Website baseline: `b411a4fa347e41fe75cf0ba4c01f0bc517e2093f`.
+Historical fetched-head CI observation before the local fixes: CLI head: `b6bdcc18f6d6c4b1ef7fd4f14f892fbc9921417b`. Its CI and Resolver Contract runs passed. Fetched Registry head: `efc0c6ef5737b9fa96283d1cd9bd718dbf0035f1`. APDS parity passed; Release Contract Parity failed on stale Quickstart/page-count tests. These are corrected locally and the corresponding suites pass. Website baseline: `b411a4fa347e41fe75cf0ba4c01f0bc517e2093f`.
 
-Local integration changes are uncommitted and unpushed at this builder checkpoint. **Hosted CI for the integrated changeset remains open.** The owner now confirms visual/editorial approval and Claude review with no findings for these post-consolidation changes. Remaining content batches and the Release Band 6 CLI publication/minimum-version reconciliation still apply. No production selector, recipe revision, concrete v0.1 content, runtime behavior, package publication, merge or public docs promotion changed.
+**Final integration acceptance (owner-confirmed 2026-12-15): all CI passed**, alongside visual/editorial approval and Claude review with no findings. This supersedes the earlier pending-CI state and stale-test failures recorded above; the linked fetched-head CI evidence remains historical. The final hosted run/SHA has not been independently inspected. The owner will merge the paired PRs into `feature/category-hardening`; no merge is recorded yet. Remaining content batches and the Release Band 6 CLI publication/minimum-version reconciliation still apply. No production selector, recipe revision, concrete v0.1 content, runtime behavior, package publication, merge or public docs promotion changed.
 
 Evidence: [compiler/migration checks](assets/m17c-batch2-consolidation/compiler-migration-check.json), [incoming-link inventory](assets/m17c-batch2-consolidation/incoming-link-matrix.json), [Markdown diff](assets/m17c-batch2-consolidation/compiled-markdown.diff), [source preservation and revisions](assets/m17c-batch2-consolidation/source-preservation.json), [source index](assets/m17c-batch2-consolidation/source-index.json), [published manifest checks](assets/m17c-batch2-consolidation/published-source-check.json), [browser results](assets/m17c-batch2-consolidation/browser-results.json), [native hooks](assets/m17c-batch2-consolidation/quality.json), [hosted CI](assets/m17c-batch2-consolidation/hosted-ci.json).
