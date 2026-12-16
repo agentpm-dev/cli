@@ -648,3 +648,15 @@ Owner-requested enhancement after the earlier visual/editorial approval: native 
 
 
 **Batch 2 final owner/review acceptance (2026-12-14):** The owner approves the final experience, including the linked trace reader, and reports Claude review passed with no findings. Earlier acceptance exceptions are superseded. Specific manual AT procedures are not inferred from that general approval. Hosted CI remains pending; no public promotion, remote merge or full M17C closure is implied.
+
+### M17C Batch 3 builder verification — 2026-12-16
+
+[Checkpoint C / complete Component-section evidence](m17c-batch3-c-verification.md)
+records all eleven Component pages, source-linked Loop inspection, raw MDX and
+Markdown parity, actual CLI/APDS and scripted engine checks, 115 historical section
+dispositions, 18 exact APDS links, 55 internal docs links and all 715 legacy
+fragments. Full local API/web suites, dedicated PostgreSQL docs integration,
+format/static checks, isolated build and desktop/mobile/no-JS browser matrices
+pass. A/B/C owner visual/editorial acceptance is recorded (2026-12-16). Full Claude review
+passed with no findings (owner-reported 2026-12-16); hosted CI remains open. This does not close later reference work, M17E/F or
+public v0.2 promotion.

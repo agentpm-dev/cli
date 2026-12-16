@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "crates/agentpm-cli/src/harness_engine.rs": "01ec4910cc67173f89f40a15bb24b4ba27923541da51b1fd89e0102021ca0a8a",
+    "crates/agentpm-cli/src/harness_engine/memory_lifecycle.rs": "1b62543af9220ae8dd23f4adbf2238b7623120f30bfc89d4d7134ab87bbb9c95",
+    "crates/agentpm-cli/src/commands/harness.rs": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5"
+  },
+  "checks": {
+    "interval": "Phase start; after successful related Memory write action.",
+    "record_count": "After successful Memory write action affecting referenced/monitored space.",
+    "capacity": "After related writes; also pre-write relief for create/upsert with no record_id at capacity.",
+    "external": "Explicit invocation; automatic evaluation returns false."
+  },
+  "scope": "Only participating, authorized, ready operations; Memory reads alone do not invoke automatic checks; no polling timer.",
+  "executed_tests": [
+    "memory_lifecycle_interval_fires_at_phase_start_without_related_write",
+    "memory_lifecycle_interval_phase_start_without_relevant_state_remains_dormant",
+    "memory_lifecycle_memory_read_does_not_evaluate_interval_trigger",
+    "memory_lifecycle_record_count_transform_writes_internal_output_space",
+    "memory_lifecycle_capacity_relief_runs_before_overflowing_direct_write",
+    "memory_lifecycle_external_invocation_runs_only_external_participating_operation"
+  ]
+}

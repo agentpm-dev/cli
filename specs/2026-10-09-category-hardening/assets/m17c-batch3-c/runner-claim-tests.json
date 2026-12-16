@@ -1,0 +1,11 @@
+{
+  "boundary": "Actual scripted engine tests; no claim that the new teaching Loop was executed with an external provider.",
+  "executed_tests": [
+    "approval_checkpoints_are_ordered_and_first_rejection_routes",
+    "implicit_and_invalid_explicit_outcomes_are_handled_with_repair",
+    "max_step_exhaustion_returns_limit_reached",
+    "tool_retry_counts_additional_attempts_after_initial_failure",
+    "retry_exhaustion_tool_policies_route_terminal_status",
+    "authored_abort_and_cancellation_have_distinct_terminal_statuses"
+  ]
+}

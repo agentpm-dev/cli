@@ -1,0 +1,29 @@
+{
+  "build": {
+    "chunk_count": 2,
+    "corpus_hash": "sha256:663808ea3ba672ce1656235cf9f5667ae99ca7bb6718c070879cfbfd1ba49087",
+    "dimensions": 2,
+    "source_count": 1,
+    "vector_count": 2,
+    "vectors_hash": "sha256:a666c95f0822c64e01580063e9bb27c629d4d0534e3163a9611738599f97df2a"
+  },
+  "index": {
+    "agentpm_version": "0.1.48",
+    "algorithm": "exact",
+    "built_at": "2026-12-16T18:29:54Z",
+    "format_version": 1,
+    "fresh": true,
+    "metadata_path": "/private$WORKSPACE/team-search/knowledge/indexes/default/metadata.json",
+    "mismatches": [],
+    "path": "knowledge/indexes/default",
+    "type": "agentpm-local"
+  },
+  "manifest_metadata_fresh": true,
+  "manifest_metadata_mismatches": [],
+  "manifest_path": "/private$WORKSPACE/team-search/./agent.json",
+  "mode": "vector",
+  "name": "team-search",
+  "package_root": "/private$WORKSPACE/team-search",
+  "target": ".",
+  "version": "0.1.0"
+}

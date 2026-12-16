@@ -1,0 +1,32 @@
+{
+  "mode": "vector",
+  "name": "team-search",
+  "query": {
+    "algorithm": "exact",
+    "include_metadata": true,
+    "include_text": true,
+    "metric": "cosine",
+    "normalized": true
+  },
+  "results": [
+    {
+      "chunk_id": "handoff",
+      "chunk_metadata": {
+        "section": "Handoffs"
+      },
+      "row": 0,
+      "score": 1.0,
+      "source_id": "team-guide",
+      "source_metadata": {
+        "id": "team-guide",
+        "title": "Illustrative team guide",
+        "uri": "https://example.org/team-guide"
+      },
+      "source_title": "Illustrative team guide",
+      "source_uri": "https://example.org/team-guide",
+      "text": "A handoff names the issue and next action."
+    }
+  ],
+  "target": ".",
+  "version": "0.1.0"
+}

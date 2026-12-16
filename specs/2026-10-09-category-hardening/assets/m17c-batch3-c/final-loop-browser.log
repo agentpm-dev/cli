@@ -1,0 +1,28 @@
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Checked chromium 1440px JS=false
+Checked chromium 1440px JS=true
+Checked chromium 768px JS=false
+Checked chromium 768px JS=true
+Checked chromium 390px JS=false
+Checked chromium 390px JS=true
+Checked chromium 320px JS=false
+Checked chromium 320px JS=true
+Checked webkit 1440px JS=false
+Checked webkit 1440px JS=true
+Checked webkit 768px JS=false
+Checked webkit 768px JS=true
+Checked webkit 390px JS=false
+Checked webkit 390px JS=true
+Checked webkit 320px JS=false
+Checked webkit 320px JS=true
+Checked firefox 1440px JS=false
+Checked firefox 1440px JS=true
+Checked firefox 768px JS=false
+Checked firefox 768px JS=true
+Checked firefox 390px JS=false
+Checked firefox 390px JS=true
+Checked firefox 320px JS=false
+Checked firefox 320px JS=true
+Passed 24 viewport/engine/no-JS combinations (48 page visits). Evidence: /tmp/agentpm-m17c-batch3-c-final-browser

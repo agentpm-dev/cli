@@ -1,0 +1,73 @@
+{
+  "page_id": "components.loops",
+  "fragments": {
+    "loops": {
+      "page_id": "components.loops",
+      "heading_id": "loops"
+    },
+    "what-is-a-loop": {
+      "page_id": "components.loops",
+      "heading_id": "loops"
+    },
+    "when-to-use-a-loop": {
+      "page_id": "concepts.choose-a-component",
+      "heading_id": "skill-instruction-profile-or-loop"
+    },
+    "scaffold-a-loop": {
+      "page_id": "components.loops.author",
+      "heading_id": "1-scaffold"
+    },
+    "field-reference": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "stable-identifiers": {
+      "page_id": "components.loops.author",
+      "heading_id": "2-declare-phases-outcomes-and-transitions"
+    },
+    "phases-and-outcomes": {
+      "page_id": "components.loops.author",
+      "heading_id": "2-declare-phases-outcomes-and-transitions"
+    },
+    "scope-tools-deliberately": {
+      "page_id": "components.loops.author",
+      "heading_id": "4-extend-the-graph-deliberately"
+    },
+    "implicit-complete": {
+      "page_id": "components.loops.author",
+      "heading_id": "2-declare-phases-outcomes-and-transitions"
+    },
+    "transitions-and-terminal-targets": {
+      "page_id": "components.loops.author",
+      "heading_id": "4-extend-the-graph-deliberately"
+    },
+    "checkpoints": {
+      "page_id": "components.loops.author",
+      "heading_id": "4-extend-the-graph-deliberately"
+    },
+    "limits-and-error-policy": {
+      "page_id": "components.loops.author",
+      "heading_id": "4-extend-the-graph-deliberately"
+    },
+    "full-example": {
+      "page_id": "components.loops.author",
+      "heading_id": "2-declare-phases-outcomes-and-transitions"
+    },
+    "package-boundaries": {
+      "page_id": "components.loops",
+      "heading_id": "scope-and-access-are-different"
+    },
+    "runtime-concerns-deliberately-absent-here": {
+      "page_id": "components.loops",
+      "heading_id": "checkpoints-errors-and-runner-boundaries"
+    },
+    "use-in-an-agent-package": {
+      "page_id": "components.loops",
+      "heading_id": "scope-and-access-are-different"
+    },
+    "inspect-a-published-loop-on-the-website": {
+      "page_id": "components.loops",
+      "heading_id": "inspect-and-author"
+    }
+  }
+}

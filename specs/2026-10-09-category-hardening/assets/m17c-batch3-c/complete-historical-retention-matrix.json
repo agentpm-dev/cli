@@ -1,0 +1,1152 @@
+[
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "What is a \u201ctool\u201d?",
+    "level": 2,
+    "section_content_sha256": "0e7549abc0dd43ad7bb9a9328694b27552c50a2b4b43577ad86277958cd68c6b",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Historical self-contained skill wording conflicts with the current six-kind vocabulary; new Tool definition uses executable capability, matching the public explainer."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Inspect and run a selected release",
+    "level": 2,
+    "section_content_sha256": "337adc96c8b2b39840555e0ff1464b606f667e47d94488c1415f72e4323a64f8",
+    "destination": "components/tools + reference/python-dependencies + security/package-health",
+    "disposition": "Condensed/deferred",
+    "note": "Interface/runtime/source/readiness retained; detailed Python-resolution and Health UI explanations remain in concrete v0.1 pending their reference/security batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Scaffold a tool",
+    "level": 2,
+    "section_content_sha256": "8646de68acf57998dfd0ab45c4fcb0f8e9a387c16a5608daece2e6905829b2b7",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Field reference (overview)",
+    "level": 2,
+    "section_content_sha256": "e347615b0fe3ad8a1331f05d345c37ad65d4bea9af0dadf94a05482ddda8174a",
+    "destination": "components/tools + reference/manifest",
+    "disposition": "Retained/deferred",
+    "note": "Kind-specific fields and full local example retained; common-field exhaustive reference remains later work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Defining the entrypoint",
+    "level": 2,
+    "section_content_sha256": "7bc98bca10ae784a98d5779299625cfaf1b9dce7a96a84e377d603e8fa584ce1",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Defining the environment",
+    "level": 2,
+    "section_content_sha256": "ca0ac98c63bac27e43fd067aea2f3666f7ab266d9054fb3a65a542e594e19a1e",
+    "destination": "reference/environment",
+    "disposition": "Relocated/deferred",
+    "note": "Current CLI precedence retained and source/runner-tested; complete author variable/host controls belong to the later reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Defining inputs and outputs (JSON Schema)",
+    "level": 2,
+    "section_content_sha256": "e301771ce5fdd101d3e4eaf3b9eb525a811469b31b2f6b68cdfae26054fdd586",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "1) Minimal object with a required field",
+    "level": 3,
+    "section_content_sha256": "190637ef4bf91c7dfdb35ea05a610da3c9ba12a0ee5beccc0aa5350cd43494fb",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "2) Optional params with defaults (document in description)",
+    "level": 3,
+    "section_content_sha256": "7c41783437fb1a18acb84f9c6b52b7698c1dc9aa6469dcf2f8e738e94fb6eab4",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "3) Enums, unions, and nullable",
+    "level": 3,
+    "section_content_sha256": "59e2937e3c70bd190473991fa7fb2233886b6cf3bbb066990ccf9be821fd913c",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "4) Arrays and item schemas",
+    "level": 3,
+    "section_content_sha256": "1b2eb3bc89cc4d37a9bc965dbb167958818ddb4d3911f69a2eae0a00299687c2",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "5) Numbers with constraints (good for budgets/limits)",
+    "level": 3,
+    "section_content_sha256": "179e6409b461d4c07bc011b9397fba13bd2242435d72feed20783d0e53456a8c",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "6) Nested objects and patternProperties",
+    "level": 3,
+    "section_content_sha256": "8cac901fd62dfd992e8529f25ec62ff4a76a432ffc08f0ded85890b6a668647a",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "7) Discriminated unions (advanced)",
+    "level": 3,
+    "section_content_sha256": "ba89d51ddcd3bfffbb12d62f33cf3c4ca1ac52c305520d7216ab94bdc2d26f6e",
+    "destination": "reference/tool-execution",
+    "disposition": "Relocated",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Packaging files",
+    "level": 2,
+    "section_content_sha256": "16379e0d9d376b02a4b203835832a640380bd8b01cc6c3a4444821d07b555af4",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Best practices",
+    "level": 2,
+    "section_content_sha256": "3f719bf63ad6e2e405764f091fe5d68fbac3646ab3601fe50daa8ad8074d0eba",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "source_sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "section": "Next steps",
+    "level": 2,
+    "section_content_sha256": "3dc89c7cf8f2153ebd91898e668cfb1c0c0fb62858dbccf730d1fef51185ffb1",
+    "destination": "components/tools",
+    "disposition": "Retained or condensed",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "What is a skill?",
+    "level": 2,
+    "section_content_sha256": "84f53b7274ab8a5fa5d08e38f55b3a4285e4d76b21064bf757dd652101272bd8",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "When to use a Skill",
+    "level": 2,
+    "section_content_sha256": "9deb8bbb943127de44583e324f9fa0c588ce227c126d305e082c2993f8b7f8f5",
+    "destination": "concepts/choose-a-component#tool-or-skill",
+    "disposition": "Relocated",
+    "note": "Approved chooser owns detailed cross-kind selection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Inspect a selected Skill release",
+    "level": 2,
+    "section_content_sha256": "636dd72e2d61f1f9cc00314ae43a91c3f211047892212b83667c7b4d88567fba",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Scaffold a skill",
+    "level": 2,
+    "section_content_sha256": "f7d9be17cd6cd5e9d6054150b9ce97b59f199eb9378937e0173d323030010bfc",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Tool-backed example",
+    "level": 2,
+    "section_content_sha256": "ad285b5e36d9941ebe56f92e9dcd8aea806c67918d7859252cc51f681cf717d0",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Procedure/Tool relationship retained without copying unverifiable historical package identities; real inherited-capability tests provide evidence."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Field reference",
+    "level": 2,
+    "section_content_sha256": "acdbdb84575b950089b9c6a0da5069a5dcaf40ae6a0e33af102136f9c247b563",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Top-level `tools`",
+    "level": 2,
+    "section_content_sha256": "07fd0e60e459bde15ff28e0e9dc003fc377f51d6550397dfe9fe30e1bef81a85",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "`skill.entrypoint`, references, scripts, and compatibility",
+    "level": 2,
+    "section_content_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "`skill.entrypoint`",
+    "level": 3,
+    "section_content_sha256": "fea04ed099edc9d09385417beab0502988cd0eb340ee0e7855b40647b2f70516",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "`skill.references`",
+    "level": 3,
+    "section_content_sha256": "7fcc1856e4e860a0a64342498c750c8c6a18236c437750a0bbb5ec107aa575cd",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "`skill.scripts`",
+    "level": 3,
+    "section_content_sha256": "028ee7e7baf4965617b0337306081daecfc559aa765d5ea7f01c0a9f93df856c",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "`skill.compatibility`",
+    "level": 3,
+    "section_content_sha256": "8c919500fdb15c477a790de4309d00110d040f605738c4af3407af22b8739525",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Safe path rules",
+    "level": 2,
+    "section_content_sha256": "dd592badf28c1c694198662f57f076a10a8782bdf78dd2b2cbf99a8b8a9f09c7",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Packaging rules",
+    "level": 2,
+    "section_content_sha256": "10911fe005202d99a27b5dc4769b1d1aed24bb5d9b981b2ee8c81231908b0762",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Dependency rules",
+    "level": 2,
+    "section_content_sha256": "7033fc005105e3e506e7990f02d23ff8f6f62999842f1050c5616d44788be282",
+    "destination": "components/skills",
+    "disposition": "Retained/condensed",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "source_sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "section": "Typical workflow",
+    "level": 2,
+    "section_content_sha256": "cf825bb5b6dddbf9aee560caa3e3834c0a6ffce2abdb0e6fe368fb46abe3c2b0",
+    "destination": "components/skills + reference/cli/export",
+    "disposition": "Retained/deferred",
+    "note": "Init/lint/packaging/dependency development retained; Tool-derived export walkthrough stays with the later CLI reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "What is a Knowledge package?",
+    "level": 2,
+    "section_content_sha256": "c55b970e367ac083f99c3340c536d94b7637759fa26388b8e92f090673e0005d",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Inspect a selected Knowledge release",
+    "level": 2,
+    "section_content_sha256": "f4e01d835a4ea9a821a5c109d60f9eb649df051b482aacbfa66d8bba9e36c191",
+    "destination": "components/knowledge + security/package-health",
+    "disposition": "Condensed/deferred",
+    "note": "Selected-release inventory versus arbitrary file preview retained. Exact Registry document disclosures/hash controls remain concrete v0.1 and later Health reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "When to use Knowledge",
+    "level": 2,
+    "section_content_sha256": "1cc11bf4672ed967d12354497e00dff8f6c630bf6b2b46bbb71e5d448a2ab9d1",
+    "destination": "concepts/choose-a-component",
+    "disposition": "Relocated",
+    "note": "Approved chooser owns detailed cross-kind selection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "The two modes",
+    "level": 2,
+    "section_content_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "`mode: \"context\"`",
+    "level": 3,
+    "section_content_sha256": "6fe58ec24f109625b6127617174a595f447ba46285ac720580bbd476c7c296de",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "`mode: \"vector\"`",
+    "level": 3,
+    "section_content_sha256": "4888d0eec54ddfe97593c88ba293f79578eb4a8559c98c9f5c5a5e3078b2f5ac",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Scaffold a Knowledge package",
+    "level": 2,
+    "section_content_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Context starter",
+    "level": 3,
+    "section_content_sha256": "2c07a35976b57cda4b2dcd2e477fedfc3d2d62d4347263af8c4edc513abf9ac5",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Vector starter",
+    "level": 3,
+    "section_content_sha256": "7a5d8066266ba4b12752356c882c1415ba2de729ec8fca31f8f4207118444feb",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Field reference",
+    "level": 2,
+    "section_content_sha256": "f489e2a575dc8bcb22ebdcedc3ef768d4ade543b76b1aaf3e6405f123d41745a",
+    "destination": "components/knowledge + reference/manifest",
+    "disposition": "Condensed/deferred",
+    "note": "Kind-specific structure and executable metadata retained; exhaustive optional/common-field table stays concrete v0.1/APDS pending reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Context mode details",
+    "level": 2,
+    "section_content_sha256": "61e4e3cf4be920349db8dbf245782fb45dbfdf811211f0dfe17b95a5dcdd0642",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Vector mode details",
+    "level": 2,
+    "section_content_sha256": "891a74752dd5b7c3afd3cf4f74f4b68ef79112af8363e404ff3be115ac807907",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Chunks JSONL",
+    "level": 3,
+    "section_content_sha256": "548ff38b37df25acfc00034c5393e6e25eac9aaac0a7ad93d1728b9a08dcb1f2",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Sources JSONL",
+    "level": 3,
+    "section_content_sha256": "85d44baa476cb9c8a6a5a3c51e31ecb5b38c50a2ee270e64097f8d2336470b33",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Raw vector file",
+    "level": 3,
+    "section_content_sha256": "75087070c32dbd6d9f6db767064492a36cdae13de384450b41d8d3be9f553b60",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Embedding metadata",
+    "level": 3,
+    "section_content_sha256": "3160639d72695ece4423716d17a65c891265fa975e18b6708bdef61aaa87846b",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Index metadata",
+    "level": 3,
+    "section_content_sha256": "4134940c00db53fb2a1d70014f3cb01b936dbacda69a68a0ae0514489bdf51af",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Typical workflows",
+    "level": 2,
+    "section_content_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Context mode",
+    "level": 3,
+    "section_content_sha256": "af7eb73e169640b4d0ca41e79bab719734a7c7d39ffe595fc59e60c625122dcf",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Vector mode",
+    "level": 3,
+    "section_content_sha256": "3b8f8a8908004ae010eccce856dae46db9ce565e09dba4b2d8cf0162ad190f69",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Build and publish rules",
+    "level": 2,
+    "section_content_sha256": "c319438fc04fc97d9a0b653c5c68a115459dea91bfad73b88488f40381bf77b6",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Query vector and embedding adapter inputs",
+    "level": 2,
+    "section_content_sha256": "dee7e4a69263f82d76fe23339b6037126c94c681bf04c1ba6aa166cd00928038",
+    "destination": "components/knowledge/vector",
+    "disposition": "Retained/condensed",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Harness readiness",
+    "level": 2,
+    "section_content_sha256": "16d090315e551f7cfeb9bc6b0797a989f93e3a4fa86f91da8faeffb819c50e32",
+    "destination": "components/knowledge",
+    "disposition": "Retained/condensed",
+    "note": "Binding and build success do not provide a compatible query-time embedder or Runner; CLI explicit vector and adapter paths distinguished."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "source_sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "section": "Security and authorship guidance",
+    "level": 2,
+    "section_content_sha256": "21d3f4f905b6d6cbda16bf29876ccd3ce1c038b24ee1162be03bd1bad284434b",
+    "destination": "components/knowledge/vector + security/package-health",
+    "disposition": "Retained/condensed",
+    "note": "Source permission, immutable new releases, secret exclusion and declared versus verified provenance retained; full security reference remains later work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Inspect a selected Memory Blueprint release",
+    "level": 2,
+    "section_content_sha256": "ba5bcad841eb86056ff3d0617c15a9eb0b5d65abdaefbaed92b8bacc8408f7f2",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Registry shows Blueprint declarations and generated contracts, not consumer live records; detailed UI interactions remain concrete v0.1/later Health reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "What is a Memory Blueprint?",
+    "level": 2,
+    "section_content_sha256": "6d6c86a25a25ca1eca0516d56edf2bb9e17d0fd729805d36a8a177fd81c613f1",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "When to use Memory",
+    "level": 2,
+    "section_content_sha256": "1d8972f91cf2bc8028777ec71aa8f7c952f45d622131a49cd24b3f1b9eb8a400",
+    "destination": "concepts/choose-a-component",
+    "disposition": "Relocated",
+    "note": "Chooser remains selection authority."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Scaffold a Memory Blueprint",
+    "level": 2,
+    "section_content_sha256": "3fbc6907df25db137796f59d9f805285d39e901f710f8eb35059a40c16669ccc",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Field reference",
+    "level": 2,
+    "section_content_sha256": "5a29546b1be93f3e3d097ca11dc5b52eb1951a5c9864f32639e22cedfe7763b0",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Scopes",
+    "level": 2,
+    "section_content_sha256": "6933e5c790040ec394d5289f56223a540d92f906b7d779d22689920d654e4924",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Record types",
+    "level": 2,
+    "section_content_sha256": "343fe43ee3472ce2cc74598b6d61867cbb870cb9d4dc8d3318a1db3e92105a1f",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Spaces",
+    "level": 2,
+    "section_content_sha256": "0c7f555100d6b2dba1d82ee11f08e3ed1e865c0fe6920f328264ea631ba9b421",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Supported models",
+    "level": 3,
+    "section_content_sha256": "8c7c9bfd772d6f24765ca12fea3d5a6267ff9870af6e1ba221edb3e8fb42d19b",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Example",
+    "level": 3,
+    "section_content_sha256": "dacd0ad709628127693d865bb4fea4f5f13d53077ef7fa55692de574c4c28d03",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Retrieval modes",
+    "level": 3,
+    "section_content_sha256": "295d027568483651737c1e9ef0501ff47bb01a36f37a35ad3a31f9b7672122f4",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Retention, capacity, and constraints",
+    "level": 3,
+    "section_content_sha256": "b63becae82fbfc4bacb72f7f66b87c965f7edc0d0faaeced7c1329faf4360aef",
+    "destination": "components/memory",
+    "disposition": "Corrected obsolete runtime claim",
+    "note": "v0.1 says no live enforcement; current SQLite code/tests enforce capacity, TTL/archive/delete and append-only. Schema semantics and cleanup limits preserved."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Lifecycle operations",
+    "level": 2,
+    "section_content_sha256": "f87f771e2cac072b7878f5b3de8acd6aa642d699ef14c65c789399b06b3d3764",
+    "destination": "components/memory/lifecycle",
+    "disposition": "Retained/condensed",
+    "note": "Complete transform property excerpt on verified base; consolidate/delete, external/count/capacity/interval, edge rearming, durable baseline and source handling validated against APDS and real runtime tests."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Triggers",
+    "level": 3,
+    "section_content_sha256": "f60ada6ff9ebe496813ddccb7e1ad87829efc7071530a608dc80c6eaf0191912",
+    "destination": "components/memory/lifecycle",
+    "disposition": "Retained/condensed",
+    "note": "Complete transform property excerpt on verified base; consolidate/delete, external/count/capacity/interval, edge rearming, durable baseline and source handling validated against APDS and real runtime tests."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Governance annotations",
+    "level": 2,
+    "section_content_sha256": "b74f0d9168fbd33f6dcf74a8249fa28eb7308297a11da0ed9796a92c2beb574e",
+    "destination": "components/memory + reference/memory-contracts",
+    "disposition": "Retained/deferred",
+    "note": "Persistable/nonshareable content example and restriction semantics retained. Exhaustive annotation enums remain frozen APDS/concrete v0.1 pending complete reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Canonical logical record envelope",
+    "level": 2,
+    "section_content_sha256": "df63d3ce4873e1821dc4bfe249edd9258a7fc27eade7a3446ef9c494d84fd37b",
+    "destination": "components/memory + reference/memory-contracts",
+    "disposition": "Condensed/deferred",
+    "note": "Required envelope fields, sequence ordinal and actual generated contracts retained; exhaustive envelope/schema walkthrough belongs to later Memory reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Generated outputs",
+    "level": 2,
+    "section_content_sha256": "e01d59c6302425a89d9748f61ca6d0be664ae515c63c44782657082aa5c49821",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Publish readiness",
+    "level": 2,
+    "section_content_sha256": "1cd8c384dafba7a5f4a7bbcdd492be60d3606b3ba6f6ca31fd322e11db4f38ca",
+    "destination": "components/memory",
+    "disposition": "Retained/condensed",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "source_sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "section": "Agent and template dependencies",
+    "level": 2,
+    "section_content_sha256": "2c73788935a3e5ff043f905cac88d63717e7b74e0b7f0cb2d357a1a8c6220d2f",
+    "destination": "concepts/composition + reference/manifest",
+    "disposition": "Retained/deferred",
+    "note": "Scope/binding/operation relationship retained; exact Agent/Template dependency field forms are owned by composition/common manifest reference, not duplicated."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "What is a profile?",
+    "level": 2,
+    "section_content_sha256": "b2411263af89ca8ed999b70899fff519905990406d194c434ed7321c7bad3f1f",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Scaffold a profile",
+    "level": 2,
+    "section_content_sha256": "3a608894d06faec551fb930ed62257a76b194bb79342a8ad7bab0fe089b2c5d5",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Field reference",
+    "level": 2,
+    "section_content_sha256": "041bbcc88a621543ec395ff516752e7a52cc7907ed8fcf99109a3f3f4c8f1a91",
+    "destination": "components/profiles + reference/manifest",
+    "disposition": "Condensed/deferred",
+    "note": "Complete minimal manifest and required/optional areas retained; exhaustive advanced authored-field examples remain available in concrete v0.1 and normative APDS pending reference work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Required core",
+    "level": 2,
+    "section_content_sha256": "bc34f93e91af35e9d263d7728417b638a7863393059a9f8906bcdf3278d8d51e",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Full example",
+    "level": 2,
+    "section_content_sha256": "8c1e0af4810aaa12355e93781d53226e78ba992bbb963a01f9bc9548f32f2500",
+    "destination": "components/profiles + reference/manifest",
+    "disposition": "Condensed/deferred",
+    "note": "Complete minimal manifest and required/optional areas retained; exhaustive advanced authored-field examples remain available in concrete v0.1 and normative APDS pending reference work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Constraints",
+    "level": 2,
+    "section_content_sha256": "35fb5c6c9e5616a84bf3165604e7106e1109d5099839c45f2ecad4a39c3a8f34",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Profile vs skill",
+    "level": 2,
+    "section_content_sha256": "468bff43d5f7e632bfc36e4efc1b93838684f0b56cd687c09b14cf0229ebf95c",
+    "destination": "concepts/choose-a-component#skill-instruction-profile-or-loop",
+    "disposition": "Relocated",
+    "note": "Brief contract/resource distinction retained in Profile page; chooser owns selection examples."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Dependencies and package boundaries",
+    "level": 2,
+    "section_content_sha256": "96a57b50751a15c91e8555e9fba67b5f85a2c5f4f74c87fc1756720d3ff48802",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Install and load flows",
+    "level": 2,
+    "section_content_sha256": "6a3f6499ed54ec6651e751c63b77d24fa6ca6f7b5bd2c373761adc7601f33c50",
+    "destination": "reference/sdk-node + reference/sdk-python",
+    "disposition": "Deferred",
+    "note": "No unverified support-style published pin copied; exact SDK tutorial verification belongs to Run & Integrate."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Use in an Agent Package",
+    "level": 2,
+    "section_content_sha256": "1fd3be07ae382d86d059581fe7c6ea98476179baeded703e0b5651a33681a424",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "Inspect a published Profile on the website",
+    "level": 2,
+    "section_content_sha256": "fd27ba1fde5146529554ff1ea8d2ebff532922a3f35734e4b2396a31d58157d1",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "source_sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "section": "README and license behavior",
+    "level": 2,
+    "section_content_sha256": "7fff41d9ebf861adad291b96def125c3860b2a1ac39e2d219955612292f1ce1f",
+    "destination": "components/profiles",
+    "disposition": "Retained/condensed",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "What is a Loop?",
+    "level": 2,
+    "section_content_sha256": "157e023dadfb00ad84a1509013b1f44f2a71ef09367b38c12e425c6b80103aca",
+    "destination": "components/loops",
+    "disposition": "Retained",
+    "note": "Authored control flow versus compatible Runner execution."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "When to use a Loop",
+    "level": 2,
+    "section_content_sha256": "5033258e6be3b6dc88eafc8a1a2d2666a2d0061f9a097a3a46dca9d226b5f250",
+    "destination": "concepts/choose-a-component#skill-instruction-profile-or-loop",
+    "disposition": "Relocated",
+    "note": "The approved chooser remains selection authority."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Scaffold a Loop",
+    "level": 2,
+    "section_content_sha256": "5917d25e2ac1fd7ecf7d31da0a3bd3a4523f077d639747ef3a0c5f39e965a461",
+    "destination": "components/loops/author#1-scaffold",
+    "disposition": "Retained/replaced",
+    "note": "Actual released CLI creates manifest and README; a smaller tested branching example replaces the larger old starter."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Field reference",
+    "level": 2,
+    "section_content_sha256": "e046a0f4c60f5ae13351f20dc8ea9bd2b1d45cf35b9211c84156a077bd525468",
+    "destination": "components/loops + reference/manifest",
+    "disposition": "Condensed/deferred",
+    "note": "Kind-specific fields, optional descriptive archetype and tested examples retained; exhaustive common-field reference remains later work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Stable identifiers",
+    "level": 2,
+    "section_content_sha256": "77bf3e70c68237659b528b792865c6be96ff6ef4f41990ddd9bdc0ffb0233780",
+    "destination": "components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "disposition": "Retained",
+    "note": "Lowercase kebab-case, leading letter and 64-character maximum."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Phases and outcomes",
+    "level": 2,
+    "section_content_sha256": "bfa0cb5fd8860115a973675c287d47c99e85d8d651ace6f75f9d752e63968f16",
+    "destination": "components/loops + components/loops/author",
+    "disposition": "Retained",
+    "note": "Complete manifest, objectives, explicit/implicit outcomes and independent access rules."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Scope tools deliberately",
+    "level": 3,
+    "section_content_sha256": "1b6f2ad86037a7b80ebeee4c46061ff864824adeb9e7a8d1bac4ac104d288294",
+    "destination": "components/loops/author#4-extend-the-graph-deliberately",
+    "disposition": "Retained; historical measurements archived",
+    "note": "Keep summary phases focused by restricting unnecessary Tools. Old model-specific benchmark numbers are not repeated as new or universal evidence; immutable v0.1 retains the original experiment."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Implicit `complete`",
+    "level": 3,
+    "section_content_sha256": "8e46cc7dc26c829dc4193ab131f1351c9bc4ed1eb22706d4e04739721fa00315",
+    "destination": "components/loops + components/loops/author",
+    "disposition": "Retained",
+    "note": "Omission supplies complete; explicit lists replace it. Actual CLI rejects an undeclared complete edge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Transitions and terminal targets",
+    "level": 2,
+    "section_content_sha256": "61dd17075aa13434153336a64d047badcc45aade694cb372b7b9d2c90461213c",
+    "destination": "components/loops + components/loops/author",
+    "disposition": "Retained",
+    "note": "Source/outcome/destination, exactly one edge, reachability, branching/cycles and distinct end/abort/handoff."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Checkpoints",
+    "level": 2,
+    "section_content_sha256": "87b5a2bc2274eaa70e92a2cb0432f38888e9c369de52fd95d45385453672cfb5",
+    "destination": "components/loops/author#4-extend-the-graph-deliberately",
+    "disposition": "Retained",
+    "note": "Approval/rejection property excerpt, valid ordering and pending-versus-approved. Real schema and engine tests."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Limits and error policy",
+    "level": 2,
+    "section_content_sha256": "025cb295c0b0899c4db768eeba90f4e2e49e687167f091ee884fad8de641a2e4",
+    "destination": "components/loops + components/loops/author",
+    "disposition": "Retained",
+    "note": "Phase execution count, stricter runtime bounds, additional retry attempts, exhaustion/phase-failure routes. Per-model/action configuration remains Harness reference ownership."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Full example",
+    "level": 2,
+    "section_content_sha256": "bf9b48500fa4c0a73747a5ef49592e65fea412ba99cb95d25a81d34ffc00a84b",
+    "destination": "components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "disposition": "Replaced with verified smaller example",
+    "note": "One authored two-phase branching manifest with optional checkpoint/error-policy excerpts. No claim to preserve the four-phase JSON verbatim or to have recorded a live Run."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Package boundaries",
+    "level": 2,
+    "section_content_sha256": "4f185a767c0d369a1b12114cd9b9f90af04a0d27f1090a3895e79b54e50494b2",
+    "destination": "components/loops#scope-and-access-are-different",
+    "disposition": "Retained/corrected",
+    "note": "No Loop package dependencies; distinguish mandatory Loop metadata object from an Agent/Template Loop dependency reference. No false prohibition on the Loop artifact\u2019s own loop object."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Runtime concerns deliberately absent here",
+    "level": 2,
+    "section_content_sha256": "fecf0e2410b6b671ce43a3d3e055a13a8cbba98222e8e1ae7dff83f1ce845152",
+    "destination": "components/loops + run/configure-harness",
+    "disposition": "Retained/relocated",
+    "note": "Loop declaration does not provision model, MCP, prompts, approval UI, consumer context or live Memory. Runtime configuration remains its canonical later reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Use in an Agent Package",
+    "level": 2,
+    "section_content_sha256": "c78aa4847e04fb9def97a35b231c8bd8c912d3e269fb409e5aa265903d4373c1",
+    "destination": "components/loops + start/build-an-agent-package + reference/manifest",
+    "disposition": "Retained/deferred",
+    "note": "Singular Agent/Template Loop fields retained; complete consuming Agent walkthrough stays Build; full SDK metadata-only loading belongs to Run & Integrate, not a copied unverified pin."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "source_sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "section": "Inspect a published Loop on the website",
+    "level": 2,
+    "section_content_sha256": "7ee0e7df4db053d31313da5dc4298327061a5fe551c7a9daf50469f932c64d93",
+    "destination": "components/loops#inspect-and-author + security/package-health",
+    "disposition": "Condensed/deferred",
+    "note": "Selected-release authored phases/policies versus observed Run retained. Detailed Registry disclosure/hash interactions stay concrete v0.1 pending the later reference batch."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "source_sha256": "5d83bb683802581981e4ba16369e800947eed42de195684248f0b3b823e90aee",
+    "section": "Goal",
+    "level": 2,
+    "section_content_sha256": "04d36d4048eb4bfab218930bbf419ffbeec9420b1ef58746844f5904115f01a4",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "source_sha256": "5d83bb683802581981e4ba16369e800947eed42de195684248f0b3b823e90aee",
+    "section": "1) Scaffold a tool",
+    "level": 2,
+    "section_content_sha256": "df58c91a19397caa27ceab51199284f6af3eafadde918b2ca9e79b63e1af9b51",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "source_sha256": "5d83bb683802581981e4ba16369e800947eed42de195684248f0b3b823e90aee",
+    "section": "2) Quick sanity checks (optional now)",
+    "level": 2,
+    "section_content_sha256": "51b2a9e4fbf380fccf3ae0efa133bb246b073a9ce7bb1ada21fe837b63e329cb",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "source_sha256": "5d83bb683802581981e4ba16369e800947eed42de195684248f0b3b823e90aee",
+    "section": "What you\u2019ll complete on the next page (agent.json)",
+    "level": 2,
+    "section_content_sha256": "d8ed6265da130ff5d80d7221424b1606d279d7c3855d78e1779b0831964decc0",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "Goal",
+    "level": 2,
+    "section_content_sha256": "16463cb42dac214d67bca3b3751fb81a0230fd62c0eed5d7685ab498c3406147",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "Starting point (from init)",
+    "level": 2,
+    "section_content_sha256": "9a4116b6dde6d5cdd8efd2849e4d5e6a826264cba778f77c5e2b4bd6c80aba3e",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "1) Entrypoint (interpreter + script)",
+    "level": 2,
+    "section_content_sha256": "d7681fe2358f8dfff4d12c94ff2b186655158306c688f9ddc49c876153abdc20",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "2) Files (everything the tool needs at runtime)",
+    "level": 2,
+    "section_content_sha256": "54b687a36d107715349c3f5419d5481ffe72e3c1b9c3cdc85ef7d82f5f983149",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "3) Inputs & outputs (JSON Schema, Draft 2020-12)",
+    "level": 2,
+    "section_content_sha256": "9bfc40eafa378d530a1864db0dea02675742b11120fbc4e9e68dc1bfcd014a67",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "4) Minimal publishable manifest (complete example)",
+    "level": 2,
+    "section_content_sha256": "0434434d25412b7d0730b4cb33945872fe89b2be0013a6f478957445d42c0f04",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "source_sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "section": "Quick validation before publishing",
+    "level": 2,
+    "section_content_sha256": "b93a699eae1b3c4c6440a62e8e567451d763acd99e2eff9ceca8612e10a0b919",
+    "destination": "components/tools/author",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  }
+]

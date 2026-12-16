@@ -1,0 +1,24 @@
+
+ RUN  v2.1.9 $WORKSPACE/agentpm-web
+
+ ✓ src/lib/docs-guide-integrity.test.ts (3 tests) 8ms
+ ✓ src/components/docs/CodeCopyButtons.test.tsx (3 tests) 66ms
+ ✓ src/lib/get-docs.test.ts (8 tests) 31ms
+ ✓ src/components/docs/LegacyDocsFragment.test.tsx (7 tests) 52ms
+ ✓ src/components/docs/DocsDetailFrame.test.tsx (3 tests) 142ms
+ ✓ src/components/docs/FirstRunTemplateGuide.test.tsx (3 tests) 122ms
+ ✓ src/components/docs/DocsNavigation.test.tsx (3 tests) 201ms
+ ✓ src/components/docs/FirstRunAgentGuide.test.tsx (3 tests) 169ms
+ ✓ src/components/docs/LoopExample.test.tsx (3 tests) 195ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (21 tests) 1347ms
+   ✓ keyboard trace selection maps sequence gaps to actual file lines, preserves focus, announces and copies exact events 337ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 455ms
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 3701ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 2417ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 922ms
+
+ Test Files  11 passed (11)
+      Tests  66 passed (66)
+   Start at  13:20:42
+   Duration  5.65s (transform 1.31s, setup 1.16s, collect 5.57s, tests 6.04s, environment 6.12s, prepare 892ms)
+

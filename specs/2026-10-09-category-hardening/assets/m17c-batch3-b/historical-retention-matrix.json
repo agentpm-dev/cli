@@ -1,0 +1,303 @@
+[
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "What is a Knowledge package?",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Inspect a selected Knowledge release",
+    "disposition": "Condensed/deferred",
+    "destination": "components/knowledge + security/package-health",
+    "note": "Selected-release inventory versus arbitrary file preview retained. Exact Registry document disclosures/hash controls remain concrete v0.1 and later Health reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "When to use Knowledge",
+    "disposition": "Relocated",
+    "destination": "concepts/choose-a-component",
+    "note": "Approved chooser owns detailed cross-kind selection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "The two modes",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "`mode: \"context\"`",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "`mode: \"vector\"`",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Scaffold a Knowledge package",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Context starter",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Vector starter",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Field reference",
+    "disposition": "Condensed/deferred",
+    "destination": "components/knowledge + reference/manifest",
+    "note": "Kind-specific structure and executable metadata retained; exhaustive optional/common-field table stays concrete v0.1/APDS pending reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Context mode details",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/context + components/knowledge/vector",
+    "note": "Complete Context manifest/documents and real Vector scaffold/preparation replace placeholder examples; released CLI build/dry-run/query verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Vector mode details",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Chunks JSONL",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Sources JSONL",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Raw vector file",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Embedding metadata",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Index metadata",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Typical workflows",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Context mode",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Vector mode",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Build and publish rules",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Query vector and embedding adapter inputs",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector",
+    "note": "Two-chunk/source-linked binary fixture, row order, model/dimensions/normalization, derived local index, matching query, stale/error boundaries. Full adapter/config reference remains reference/cli/knowledge."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Harness readiness",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge",
+    "note": "Binding and build success do not provide a compatible query-time embedder or Runner; CLI explicit vector and adapter paths distinguished."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Security and authorship guidance",
+    "disposition": "Retained/condensed",
+    "destination": "components/knowledge/vector + security/package-health",
+    "note": "Source permission, immutable new releases, secret exclusion and declared versus verified provenance retained; full security reference remains later work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Inspect a selected Memory Blueprint release",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Registry shows Blueprint declarations and generated contracts, not consumer live records; detailed UI interactions remain concrete v0.1/later Health reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "What is a Memory Blueprint?",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "When to use Memory",
+    "disposition": "Relocated",
+    "destination": "concepts/choose-a-component",
+    "note": "Chooser remains selection authority."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Scaffold a Memory Blueprint",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Field reference",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Scopes",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Record types",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Spaces",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Supported models",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Example",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Retrieval modes",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Current mode/model, authored contract, preparation, inspection and execution boundary retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Retention, capacity, and constraints",
+    "disposition": "Corrected obsolete runtime claim",
+    "destination": "components/memory",
+    "note": "v0.1 says no live enforcement; current SQLite code/tests enforce capacity, TTL/archive/delete and append-only. Schema semantics and cleanup limits preserved."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Lifecycle operations",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory/lifecycle",
+    "note": "Complete transform property excerpt on verified base; consolidate/delete, external/count/capacity/interval, edge rearming, durable baseline and source handling validated against APDS and real runtime tests."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Triggers",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory/lifecycle",
+    "note": "Complete transform property excerpt on verified base; consolidate/delete, external/count/capacity/interval, edge rearming, durable baseline and source handling validated against APDS and real runtime tests."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Governance annotations",
+    "disposition": "Retained/deferred",
+    "destination": "components/memory + reference/memory-contracts",
+    "note": "Persistable/nonshareable content example and restriction semantics retained. Exhaustive annotation enums remain frozen APDS/concrete v0.1 pending complete reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Canonical logical record envelope",
+    "disposition": "Condensed/deferred",
+    "destination": "components/memory + reference/memory-contracts",
+    "note": "Required envelope fields, sequence ordinal and actual generated contracts retained; exhaustive envelope/schema walkthrough belongs to later Memory reference."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Generated outputs",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Publish readiness",
+    "disposition": "Retained/condensed",
+    "destination": "components/memory",
+    "note": "Complete three-model manifest and source content schema, build/inspect/dry-run, three model-specific resolved contracts and freshness/missing-source checks verified."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Agent and template dependencies",
+    "disposition": "Retained/deferred",
+    "destination": "concepts/composition + reference/manifest",
+    "note": "Scope/binding/operation relationship retained; exact Agent/Template dependency field forms are owned by composition/common manifest reference, not duplicated."
+  }
+]

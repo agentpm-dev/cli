@@ -1,0 +1,73 @@
+{
+  "source": "docs/v0.2/components/knowledge/context.mdx",
+  "source_sha256": "071f781bb6d9a083876ccbc1c7115277cd3ba1abe9c23240bda104c12b499fa1",
+  "frozen_schema_sha256": "f123150ff42cea4b29edb5076d7d70697269d20ad85118b4a07fe5af5cf2ab04",
+  "schema_valid": true,
+  "cli": "0.1.48",
+  "receipts": [
+    {
+      "command": [
+        "agentpm",
+        "init",
+        "--kind",
+        "knowledge",
+        "--mode",
+        "context",
+        "--name",
+        "team-guide",
+        "--description",
+        "Team reference documents"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/agent.json\nCreated /private$WORKSPACE/README.md\nCreated /private$WORKSPACE/knowledge/docs/context.md\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-guide@0.1.0\nMode: context\nDocuments: 2\nTotal bytes: 240\nContent hash: sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build\": {\n    \"content_hash\": \"sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f\",\n    \"document_count\": 2,\n    \"total_bytes\": 240\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private$WORKSPACE/./agent.json\",\n  \"mode\": \"context\",\n  \"name\": \"team-guide\",\n  \"package_root\": \"/private$WORKSPACE\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/team-guide-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 b0334c1a0c78269a57833acf9b65a05186aa4d1dff2307d7019a7b92b69b5ed1)\n"
+    }
+  ],
+  "field_audit": {
+    "knowledge.content_type": "Optional classification for the entire Knowledge artifact; allowed in context and vector.",
+    "knowledge.documents[].content_type": "Optional classification/MIME type per document.",
+    "knowledge.retrieval": "Optional preferences for either mode. full_context is an authored strategy label, not an automatic injection or vector index request."
+  }
+}

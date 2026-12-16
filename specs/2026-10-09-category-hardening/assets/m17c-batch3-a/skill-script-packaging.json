@@ -1,0 +1,13 @@
+{
+  "cli_version": "0.1.48",
+  "command": "agentpm publish --dry-run",
+  "output": "Dry-run: artifact created at target/agentpm/incident-review-0.1.0.tar.gz\n\u2713 README: \"README.md\" (sha256 700704321a35cf97290edbf0e1cd6e35b6c9c165dc647c8b39eb27090d5cd838)\n\u2713 Skill manual: \"SKILL.md\" (sha256 a96e1a71c999f1c54952cc529d59023af021aa396eee7af22f26beb36477eb1e)\n",
+  "archive_members": [
+    "agent.json",
+    "SKILL.md",
+    "references/checklist.md",
+    "scripts/check-input.sh",
+    "README.md"
+  ],
+  "script_executed": false
+}
