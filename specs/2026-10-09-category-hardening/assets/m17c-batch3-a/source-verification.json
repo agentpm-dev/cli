@@ -1,0 +1,231 @@
+{
+  "heads": {
+    "agentpm": "4b8ec270d96a66553378785c8cfb76737c47bdc5",
+    "agentpm-api": "2a92bb2d7e9120a01b9e64822b74b9c032265eb2",
+    "agentpm-web": "faf75227917e12514699c16a3f4bc31472500363",
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437"
+  },
+  "edition_digest": "66f8d7fb8eed8dbe07b812bd843fd76b6b151442eb847ec863f4b0076900604e",
+  "pages": 85,
+  "scaffolds": 62,
+  "checkpoint_a": {
+    "components.tools": {
+      "slug": "components/tools",
+      "type": "component",
+      "sha256": "e70e0ed200334189474f4d6b827b5fae489cbb01b944821d14733c942f012b4d",
+      "headings": [
+        {
+          "id": "tools",
+          "text": "Tools",
+          "level": 1,
+          "source": "components/tools.mdx",
+          "line": 1
+        },
+        {
+          "id": "a-tool-has-a-contract-and-an-implementation",
+          "text": "A Tool has a contract and an implementation",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 7
+        },
+        {
+          "id": "three-ways-to-consume-the-same-tool",
+          "text": "Three ways to consume the same Tool",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 34
+        },
+        {
+          "id": "cross-language-tool-invocation",
+          "text": "Cross-language Tool invocation",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 42
+        },
+        {
+          "id": "inspect-a-selected-release",
+          "text": "Inspect a selected release",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 50
+        },
+        {
+          "id": "authoring-and-safe-interfaces",
+          "text": "Authoring and safe interfaces",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 56
+        },
+        {
+          "id": "continue",
+          "text": "Continue",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 87
+        }
+      ]
+    },
+    "components.tools.author": {
+      "slug": "components/tools/author",
+      "type": "guide",
+      "sha256": "81a5dc3c4e76a63a9db68bfa67a337bd15683aba382c00394f723a145803a3d6",
+      "headings": [
+        {
+          "id": "author-a-tool",
+          "text": "Author a Tool",
+          "level": 1,
+          "source": "components/tools/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "prerequisites",
+          "text": "Prerequisites",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 7
+        },
+        {
+          "id": "1-scaffold-the-tool",
+          "text": "1. Scaffold the Tool",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 18
+        },
+        {
+          "id": "2-implement-the-json-operation",
+          "text": "2. Implement the JSON operation",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 28
+        },
+        {
+          "id": "3-declare-the-interface-and-entrypoint",
+          "text": "3. Declare the interface and entrypoint",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 61
+        },
+        {
+          "id": "4-validate-before-execution",
+          "text": "4. Validate before execution",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 93
+        },
+        {
+          "id": "5-invoke-as-an-installed-tool",
+          "text": "5. Invoke as an installed Tool",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 110
+        },
+        {
+          "id": "6-share-intentionally",
+          "text": "6. Share intentionally",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 122
+        }
+      ]
+    },
+    "components.skills": {
+      "slug": "components/skills",
+      "type": "component",
+      "sha256": "c42f8c45cf850d3c56973aadc5d74629b12db01ac4fe0c2bbc5e4a8d1c0d0914",
+      "headings": [
+        {
+          "id": "skills",
+          "text": "Skills",
+          "level": 1,
+          "source": "components/skills.mdx",
+          "line": 1
+        },
+        {
+          "id": "inside-a-skill-package",
+          "text": "Inside a Skill package",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 7
+        },
+        {
+          "id": "minimal-authored-declaration",
+          "text": "Minimal authored declaration",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 30
+        },
+        {
+          "id": "tools-declared-by-skills",
+          "text": "Tools declared by Skills",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 52
+        },
+        {
+          "id": "references-scripts-and-compatibility",
+          "text": "References, scripts and compatibility",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 69
+        },
+        {
+          "id": "inspect-and-create-a-skill",
+          "text": "Inspect and create a Skill",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 76
+        }
+      ]
+    },
+    "components.profiles": {
+      "slug": "components/profiles",
+      "type": "component",
+      "sha256": "bba33a00b017f5f715bdb058cb21da5086b7135ba37760e370d7be5b60fd3a79",
+      "headings": [
+        {
+          "id": "instruction-profiles",
+          "text": "Instruction Profiles",
+          "level": 1,
+          "source": "components/profiles.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-a-profile-declares",
+          "text": "What a Profile declares",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 7
+        },
+        {
+          "id": "an-authored-example",
+          "text": "An authored example",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 22
+        },
+        {
+          "id": "participation-in-an-agent-package",
+          "text": "Participation in an Agent Package",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 50
+        },
+        {
+          "id": "profile-versus-skill-resources",
+          "text": "Profile versus Skill resources",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 56
+        }
+      ]
+    }
+  },
+  "migration_routes": 59,
+  "fragment_destinations": 715,
+  "repaired_destinations": 117,
+  "node_sdk": "0.1.18",
+  "node_sdk_dist_sha256": "e38f3880434baab02c016353a687eedc31d2247713c1cac3ba1f309a934a75d6",
+  "python_sdk": "0.1.18",
+  "historical_v01_batch1_batch2_recipes_and_recordings_unchanged": true
+}

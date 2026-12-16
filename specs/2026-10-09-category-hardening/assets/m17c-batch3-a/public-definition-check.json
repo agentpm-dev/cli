@@ -1,0 +1,11 @@
+{
+  "url": "https://agentpackagemanager.com/agent-package-management",
+  "http_status": 200,
+  "sha256": "04de5eba042ae6ba73b5c4789b134fd1ed0ec30bbfa9846abb4e7934bdad152e",
+  "verified_definitions": [
+    "An executable capability with defined inputs and outputs.",
+    "Reusable instructions and procedures.",
+    "Identity, objectives and behavioral guidance."
+  ],
+  "website_source": "agentpm-web/src/app/agent-package-management/page.tsx:35-39"
+}

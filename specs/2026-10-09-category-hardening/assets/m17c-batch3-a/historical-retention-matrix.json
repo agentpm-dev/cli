@@ -1,0 +1,604 @@
+[
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "What is a \u201ctool\u201d?",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Historical self-contained skill wording conflicts with the current six-kind vocabulary; new Tool definition uses executable capability, matching the public explainer."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Inspect and run a selected release",
+    "disposition": "Condensed/deferred",
+    "destination": "components/tools + reference/python-dependencies + security/package-health",
+    "note": "Interface/runtime/source/readiness retained; detailed Python-resolution and Health UI explanations remain in concrete v0.1 pending their reference/security batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Scaffold a tool",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Field reference (overview)",
+    "disposition": "Retained/deferred",
+    "destination": "components/tools + reference/manifest",
+    "note": "Kind-specific fields and full local example retained; common-field exhaustive reference remains later work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Defining the entrypoint",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Defining the environment",
+    "disposition": "Relocated/deferred",
+    "destination": "reference/environment",
+    "note": "Current CLI precedence retained and source/runner-tested; complete author variable/host controls belong to the later reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Defining inputs and outputs (JSON Schema)",
+    "disposition": "Relocated",
+    "destination": "reference/tool-execution",
+    "note": "All seven advanced schema fragments preserved byte-for-byte; reference remains unfinished for the later complete contract review."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Packaging files",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Best practices",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "section": "Next steps",
+    "disposition": "Retained or condensed",
+    "destination": "components/tools",
+    "note": "Tool contract, independent CLI/SDK use, packaging and selected-release inspection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "What is a skill?",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "When to use a Skill",
+    "disposition": "Relocated",
+    "destination": "concepts/choose-a-component#tool-or-skill",
+    "note": "Approved chooser owns detailed cross-kind selection."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Inspect a selected Skill release",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Scaffold a skill",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Tool-backed example",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Procedure/Tool relationship retained without copying unverifiable historical package identities; real inherited-capability tests provide evidence."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Field reference",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Top-level `tools`",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "`skill.entrypoint`, references, scripts, and compatibility",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Safe path rules",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Packaging rules",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Dependency rules",
+    "disposition": "Retained/condensed",
+    "destination": "components/skills",
+    "note": "Instructions/resources, optional tools array, scoped inheritance, safe paths, packaging and compatibility retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "section": "Typical workflow",
+    "disposition": "Retained/deferred",
+    "destination": "components/skills + reference/cli/export",
+    "note": "Init/lint/packaging/dependency development retained; Tool-derived export walkthrough stays with the later CLI reference batch."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "What is a profile?",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Scaffold a profile",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Field reference",
+    "disposition": "Condensed/deferred",
+    "destination": "components/profiles + reference/manifest",
+    "note": "Complete minimal manifest and required/optional areas retained; exhaustive advanced authored-field examples remain available in concrete v0.1 and normative APDS pending reference work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Required core",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Full example",
+    "disposition": "Condensed/deferred",
+    "destination": "components/profiles + reference/manifest",
+    "note": "Complete minimal manifest and required/optional areas retained; exhaustive advanced authored-field examples remain available in concrete v0.1 and normative APDS pending reference work."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Constraints",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Profile vs skill",
+    "disposition": "Relocated",
+    "destination": "concepts/choose-a-component#skill-instruction-profile-or-loop",
+    "note": "Brief contract/resource distinction retained in Profile page; chooser owns selection examples."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Dependencies and package boundaries",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Install and load flows",
+    "disposition": "Deferred",
+    "destination": "reference/sdk-node + reference/sdk-python",
+    "note": "No unverified support-style published pin copied; exact SDK tutorial verification belongs to Run & Integrate."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Use in an Agent Package",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "Inspect a published Profile on the website",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "section": "README and license behavior",
+    "disposition": "Retained/condensed",
+    "destination": "components/profiles",
+    "note": "Required core, authored constraints, additive binding, no dependencies, compatibility and README distinction retained."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "section": "Goal",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "section": "1) Scaffold a tool",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "section": "2) Quick sanity checks (optional now)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "section": "What you\u2019ll complete on the next page (agent.json)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "Goal",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "Starting point (from init)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "1) Entrypoint (interpreter + script)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "2) Files (everything the tool needs at runtime)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "3) Inputs & outputs (JSON Schema, Draft 2020-12)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "4) Minimal publishable manifest (complete example)",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "section": "Quick validation before publishing",
+    "disposition": "Retained/replaced with a verified deterministic local Tool",
+    "destination": "components/tools/author",
+    "note": "Init default versus explicit Tool, complete manifest, interpreter, files, schemas and dry-run retained. Old multi-page publication walkthrough is replaced by a no-model local authoring guide; actual publishing remains workflows/publish."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "What is a Knowledge package?",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Inspect a selected Knowledge release",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "When to use Knowledge",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "The two modes",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Scaffold a Knowledge package",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Field reference",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Context mode details",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Vector mode details",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Typical workflows",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Build and publish rules",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Query vector and embedding adapter inputs",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Harness readiness",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "section": "Security and authorship guidance",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/knowledge",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Inspect a selected Memory Blueprint release",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "What is a Memory Blueprint?",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "When to use Memory",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Scaffold a Memory Blueprint",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Field reference",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Scopes",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Record types",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Spaces",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Lifecycle operations",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Governance annotations",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Canonical logical record envelope",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Generated outputs",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Publish readiness",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "section": "Agent and template dependencies",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/memory",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "What is a Loop?",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "When to use a Loop",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Scaffold a Loop",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Field reference",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Stable identifiers",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Phases and outcomes",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Transitions and terminal targets",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Checkpoints",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Limits and error policy",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Full example",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Package boundaries",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Runtime concerns deliberately absent here",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Use in an Agent Package",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "section": "Inspect a published Loop on the website",
+    "disposition": "Not assessed: Checkpoint B/C",
+    "destination": "components/loops",
+    "note": "Deferred by the explicit checkpoint order; source remains intact."
+  }
+]

@@ -1,0 +1,14 @@
+
+ RUN  v2.1.9 $WORKSPACE/agentpm-web
+
+ ✓ src/components/docs/DocsPlatform.test.tsx (21 tests) 1046ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 419ms
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 3072ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 1800ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 929ms
+
+ Test Files  2 passed (2)
+      Tests  30 passed (30)
+   Start at  11:43:42
+   Duration  4.32s (transform 294ms, setup 88ms, collect 956ms, tests 4.12s, environment 546ms, prepare 87ms)
+

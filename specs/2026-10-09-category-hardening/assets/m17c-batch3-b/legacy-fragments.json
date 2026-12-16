@@ -1,0 +1,192 @@
+{
+  "agent.json/knowledge": {
+    "page_id": "components.knowledge",
+    "fragments": {
+      "knowledge": {
+        "page_id": "components.knowledge",
+        "heading_id": "knowledge"
+      },
+      "what-is-a-knowledge-package": {
+        "page_id": "components.knowledge",
+        "heading_id": "knowledge"
+      },
+      "inspect-a-selected-knowledge-release": {
+        "page_id": "components.knowledge",
+        "heading_id": "anatomy-and-usage"
+      },
+      "when-to-use-knowledge": {
+        "page_id": "concepts.choose-a-component",
+        "heading_id": "knowledge-or-memory-blueprint"
+      },
+      "the-two-modes": {
+        "page_id": "components.knowledge",
+        "heading_id": "two-modes-two-consumption-paths"
+      },
+      "mode-context": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "create-context-knowledge"
+      },
+      "mode-vector": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "create-vector-knowledge"
+      },
+      "scaffold-a-knowledge-package": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "1-scaffold-a-context-package"
+      },
+      "context-starter": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "1-scaffold-a-context-package"
+      },
+      "vector-starter": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "2-scaffold-the-package"
+      },
+      "field-reference": {
+        "page_id": "components.knowledge",
+        "heading_id": "anatomy-and-usage"
+      },
+      "context-mode-details": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "create-context-knowledge"
+      },
+      "vector-mode-details": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "create-vector-knowledge"
+      },
+      "chunks-jsonl": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "2-scaffold-the-package"
+      },
+      "sources-jsonl": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "2-scaffold-the-package"
+      },
+      "raw-vector-file": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "2-scaffold-the-package"
+      },
+      "embedding-metadata": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "2-scaffold-the-package"
+      },
+      "index-metadata": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "3-build-and-inspect"
+      },
+      "typical-workflows": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "4-build-and-inspect"
+      },
+      "context-mode": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "create-context-knowledge"
+      },
+      "vector-mode": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "create-vector-knowledge"
+      },
+      "build-and-publish-rules": {
+        "page_id": "components.knowledge.context",
+        "heading_id": "4-build-and-inspect"
+      },
+      "query-vector-and-embedding-adapter-inputs": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "4-query-with-a-compatible-vector"
+      },
+      "harness-readiness": {
+        "page_id": "components.knowledge",
+        "heading_id": "build-success-is-not-retrieval-readiness"
+      },
+      "security-and-authorship-guidance": {
+        "page_id": "components.knowledge.vector",
+        "heading_id": "5-diagnose-mismatches-and-integrate"
+      }
+    }
+  },
+  "agent.json/memory": {
+    "page_id": "components.memory",
+    "fragments": {
+      "inspect-a-selected-memory-blueprint-release": {
+        "page_id": "components.memory",
+        "heading_id": "author-and-build-a-blueprint"
+      },
+      "what-is-a-memory-blueprint": {
+        "page_id": "components.memory",
+        "heading_id": "memory-blueprints"
+      },
+      "when-to-use-memory": {
+        "page_id": "concepts.choose-a-component",
+        "heading_id": "knowledge-or-memory-blueprint"
+      },
+      "scaffold-a-memory-blueprint": {
+        "page_id": "components.memory",
+        "heading_id": "author-and-build-a-blueprint"
+      },
+      "field-reference": {
+        "page_id": "components.memory",
+        "heading_id": "the-blueprints-layers"
+      },
+      "scopes": {
+        "page_id": "components.memory",
+        "heading_id": "the-blueprints-layers"
+      },
+      "record-types": {
+        "page_id": "components.memory",
+        "heading_id": "the-blueprints-layers"
+      },
+      "spaces": {
+        "page_id": "components.memory",
+        "heading_id": "three-ways-to-organize-records"
+      },
+      "supported-models": {
+        "page_id": "components.memory",
+        "heading_id": "three-ways-to-organize-records"
+      },
+      "example": {
+        "page_id": "components.memory",
+        "heading_id": "three-ways-to-organize-records"
+      },
+      "retrieval-modes": {
+        "page_id": "components.memory",
+        "heading_id": "retrieval-retention-and-direct-access"
+      },
+      "retention-capacity-and-constraints": {
+        "page_id": "components.memory",
+        "heading_id": "retrieval-retention-and-direct-access"
+      },
+      "lifecycle-operations": {
+        "page_id": "components.memory.lifecycle",
+        "heading_id": "what-operations-do"
+      },
+      "triggers": {
+        "page_id": "components.memory.lifecycle",
+        "heading_id": "triggers-mean-eligible-not-scheduled"
+      },
+      "governance-annotations": {
+        "page_id": "components.memory",
+        "heading_id": "the-blueprints-layers"
+      },
+      "canonical-logical-record-envelope": {
+        "page_id": "components.memory",
+        "heading_id": "the-blueprints-layers"
+      },
+      "generated-outputs": {
+        "page_id": "components.memory",
+        "heading_id": "author-and-build-a-blueprint"
+      },
+      "publish-readiness": {
+        "page_id": "components.memory",
+        "heading_id": "author-and-build-a-blueprint"
+      },
+      "agent-and-template-dependencies": {
+        "page_id": "concepts.composition",
+        "heading_id": "composition"
+      },
+      "memory": {
+        "page_id": "components.memory",
+        "heading_id": "memory-blueprints"
+      }
+    }
+  }
+}

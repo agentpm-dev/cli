@@ -1,0 +1,37 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 30 tests
+test commands::harness::tests::custom_memory_lifecycle_only_capability_gaps_do_not_suppress_direct_access ... ok
+test harness_engine::tests::memory::memory_lifecycle_external_invocation_failure_returns_error_and_records_state ... ok
+test harness_engine::tests::memory::memory_lifecycle_before_operation_hook_receives_safe_summary_and_guides_model ... ok
+test harness_engine::tests::memory::memory_lifecycle_consolidate_writes_one_output_and_deletes_sources ... ok
+test harness_engine::tests::memory::memory_lifecycle_capacity_relief_runs_before_overflowing_direct_write ... ok
+test harness_engine::tests::memory::memory_lifecycle_capacity_relief_hook_rejection_returns_typed_capacity_failure_to_phase ... ok
+test harness_engine::tests::memory::memory_lifecycle_capacity_edge_rearms_after_automatic_delete_drops_below_capacity ... ok
+test harness_engine::tests::memory::memory_lifecycle_capacity_relief_same_space_output_fails_boundedly_without_recursive_relief ... ok
+test harness_engine::tests::memory::memory_lifecycle_consolidate_preserves_all_source_provenance_in_deterministic_order ... ok
+test harness_engine::tests::memory::memory_lifecycle_capacity_relief_insufficient_after_success_returns_typed_capacity_failure_to_phase ... ok
+test harness_engine::tests::memory::memory_lifecycle_external_invocation_rejects_non_external_operation ... ok
+test harness_engine::tests::memory::memory_lifecycle_failed_staged_transform_rolls_back_output_source_and_records_failure_state ... ok
+test harness_engine::tests::memory::memory_lifecycle_interval_phase_start_without_relevant_state_remains_dormant ... ok
+test harness_engine::tests::memory::memory_lifecycle_invalid_transform_output_repairs_to_valid_content ... ok
+test harness_engine::tests::memory::memory_lifecycle_failure_backoff_prevents_immediate_retry_storm ... ok
+test harness_engine::tests::memory::memory_lifecycle_external_invocation_runs_only_external_participating_operation ... ok
+test harness_engine::tests::memory::memory_lifecycle_failure_backoff_allows_retry_after_cooldown_expires ... ok
+test harness_engine::tests::memory::memory_lifecycle_memory_read_does_not_evaluate_interval_trigger ... ok
+test harness_engine::tests::memory::memory_lifecycle_external_invocation_rejects_invalid_control_paths ... ok
+test harness_engine::tests::memory::memory_lifecycle_interval_fires_at_phase_start_without_related_write ... ok
+test harness_engine::tests::memory::memory_lifecycle_count_triggers_start_armed_on_initial_boundary_observation ... ok
+test harness_engine::tests::memory::memory_lifecycle_consolidate_handles_twelve_mid_phase_writes_deterministically ... ok
+test harness_engine::tests::memory::memory_lifecycle_interval_baseline_persists_across_session_restart ... ok
+test harness_engine::tests::memory::memory_lifecycle_count_triggers_do_not_refire_while_count_is_unchanged ... ok
+test harness_engine::tests::memory::memory_lifecycle_record_count_rearms_after_delete_success_drops_below_threshold ... ok
+test harness_engine::tests::memory::memory_lifecycle_record_count_transform_writes_internal_output_space ... ok
+test harness_engine::tests::memory::memory_lifecycle_delete_cascade_true_and_false_follow_lifecycle_provenance ... ok
+test harness_engine::tests::memory::memory_lifecycle_model_staging_does_not_hold_write_lock_for_concurrent_writer ... ok
+test harness_engine::tests::memory::memory_lifecycle_transform_replace_input_updates_source_identity ... ok
+test harness_engine::tests::memory::memory_lifecycle_transform_retain_until_expiration_preserves_sources_and_provenance ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 1160 filtered out; finished in 1.08s
+

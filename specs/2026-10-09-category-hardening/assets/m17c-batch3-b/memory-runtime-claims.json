@@ -1,0 +1,65 @@
+{
+  "boundary": "Real scripted model/service, actual SQLite records/events and failure assertions; no production provider or scheduler Run claimed.",
+  "coverage": [
+    {
+      "claim": "SQLite persistence and models",
+      "source": "crates/agentpm-cli/src/harness_engine/tests/memory.rs",
+      "sha256": "8ded5ab476930398d22e12ab5708a6c5c7f1336507b015fec8dc528259ff4ca5",
+      "executed_test_names": [
+        "engine_memory_persists_across_session_restart_and_readback",
+        "engine_memory_document_and_sequence_spaces_preserve_semantics",
+        "engine_memory_archive_and_delete_remove_records_from_active_reads"
+      ]
+    },
+    {
+      "claim": "Actual operation events, output and source handling",
+      "source": "crates/agentpm-cli/src/harness_engine/tests/memory.rs",
+      "sha256": "8ded5ab476930398d22e12ab5708a6c5c7f1336507b015fec8dc528259ff4ca5",
+      "executed_test_names": [
+        "memory_lifecycle_record_count_transform_writes_internal_output_space",
+        "memory_lifecycle_consolidate_writes_one_output_and_deletes_sources",
+        "memory_lifecycle_transform_replace_input_updates_source_identity",
+        "memory_lifecycle_transform_retain_until_expiration_preserves_sources_and_provenance"
+      ]
+    },
+    {
+      "claim": "Triggers and state",
+      "source": "crates/agentpm-cli/src/harness_engine/tests/memory.rs",
+      "sha256": "8ded5ab476930398d22e12ab5708a6c5c7f1336507b015fec8dc528259ff4ca5",
+      "executed_test_names": [
+        "memory_lifecycle_count_triggers_start_armed_on_initial_boundary_observation",
+        "memory_lifecycle_count_triggers_do_not_refire_while_count_is_unchanged",
+        "memory_lifecycle_record_count_rearms_after_delete_success_drops_below_threshold",
+        "memory_lifecycle_interval_phase_start_without_relevant_state_remains_dormant",
+        "memory_lifecycle_interval_baseline_persists_across_session_restart",
+        "m6b_external_binding_does_not_schedule_operation_without_invocation",
+        "m6b_eligible_operation_does_not_participate_outside_its_bound_phase"
+      ]
+    },
+    {
+      "claim": "Failure, operation authority and service dispatch",
+      "source": "crates/agentpm-cli/src/harness_engine/tests/memory.rs",
+      "sha256": "8ded5ab476930398d22e12ab5708a6c5c7f1336507b015fec8dc528259ff4ca5",
+      "executed_test_names": [
+        "memory_lifecycle_external_invocation_rejects_invalid_control_paths",
+        "memory_lifecycle_failed_staged_transform_rolls_back_output_source_and_records_failure_state",
+        "memory_lifecycle_capacity_relief_hook_rejection_returns_typed_capacity_failure_to_phase",
+        "memory_write_review_routes_custom_host_memory_without_fake_dispatch",
+        "memory_write_review_routes_custom_process_memory_without_fake_dispatch"
+      ]
+    },
+    {
+      "claim": "Capability activation and semantic limits",
+      "source": "crates/agentpm-cli/src/commands/harness/tests.rs",
+      "sha256": "f642242f880dd07eee6051be287895c5c413b39dc516a7528e2f0bf667b6361a",
+      "executed_test_names": [
+        "custom_memory_process_activation_accepts_ready_descriptor",
+        "custom_memory_host_registration_failure_emits_service_events",
+        "custom_memory_lifecycle_only_capability_gaps_do_not_suppress_direct_access",
+        "custom_memory_activation_failure_suppresses_mapped_space_without_local_fallback",
+        "memory_semantic_retrieval_advertises_only_when_embedding_provider_ready",
+        "memory_semantic_retrieval_degrades_to_supported_modes_without_embedding_provider"
+      ]
+    }
+  ]
+}

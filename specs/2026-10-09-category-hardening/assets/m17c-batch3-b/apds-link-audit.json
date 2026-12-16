@@ -1,0 +1,62 @@
+[
+  {
+    "page": "knowledge",
+    "label": "APDS Knowledge rules",
+    "fragment": "#8-knowledge",
+    "rendered": true
+  },
+  {
+    "page": "knowledge/context",
+    "label": "APDS Knowledge rules",
+    "fragment": "#8-knowledge",
+    "rendered": true
+  },
+  {
+    "page": "knowledge/vector",
+    "label": "APDS embedding/index rules",
+    "fragment": "#apds-know-003",
+    "rendered": true
+  },
+  {
+    "page": "memory",
+    "label": "APDS logical envelope",
+    "fragment": "#apds-mem-013",
+    "rendered": true
+  },
+  {
+    "page": "memory",
+    "label": "APDS retrieval rules",
+    "fragment": "#apds-mem-003",
+    "rendered": true
+  },
+  {
+    "page": "memory",
+    "label": "APDS Memory chapter",
+    "fragment": "#9-memory-blueprints-spaces-and-lifecycle-operations",
+    "rendered": true
+  },
+  {
+    "page": "memory/lifecycle",
+    "label": "APDS trigger semantics",
+    "fragment": "#apds-mem-008",
+    "rendered": true
+  },
+  {
+    "page": "memory/lifecycle",
+    "label": "APDS operation participation",
+    "fragment": "#apds-mem-009",
+    "rendered": true
+  },
+  {
+    "page": "memory/lifecycle",
+    "label": "direct-access boundaries",
+    "fragment": "#apds-mem-011",
+    "rendered": true
+  },
+  {
+    "page": "memory/lifecycle",
+    "label": "APDS source-handling rules",
+    "fragment": "#apds-mem-010",
+    "rendered": true
+  }
+]

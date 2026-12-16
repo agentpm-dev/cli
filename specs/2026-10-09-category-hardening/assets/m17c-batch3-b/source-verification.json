@@ -1,0 +1,269 @@
+{
+  "heads": {
+    "agentpm": "4b8ec270d96a66553378785c8cfb76737c47bdc5",
+    "agentpm-api": "2a92bb2d7e9120a01b9e64822b74b9c032265eb2",
+    "agentpm-web": "faf75227917e12514699c16a3f4bc31472500363",
+    "agentpm-examples": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c"
+  },
+  "working_tree": "Uncommitted integration on paired PR branches; head alone is not content identity.",
+  "edition_digest": "00cca1044025a5ceef73bb0c2cd692accbcf763087325cacd865f06585e62a6a",
+  "pages": 85,
+  "scaffolds": 62,
+  "checkpoint_b": {
+    "components.knowledge": {
+      "slug": "components/knowledge",
+      "type": "component",
+      "sha256": "a7f8f085b15e458ad5e8ab459754a9419d1658d3278bb275434191853f49126b",
+      "headings": [
+        {
+          "id": "knowledge",
+          "text": "Knowledge",
+          "level": 1,
+          "source": "components/knowledge.mdx",
+          "line": 1
+        },
+        {
+          "id": "two-modes-two-consumption-paths",
+          "text": "Two modes, two consumption paths",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 7
+        },
+        {
+          "id": "preparing-data-is-different-from-building-a-knowledge-package",
+          "text": "Preparing data is different from building a Knowledge package",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 20
+        },
+        {
+          "id": "anatomy-and-usage",
+          "text": "Anatomy and usage",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 36
+        },
+        {
+          "id": "build-success-is-not-retrieval-readiness",
+          "text": "Build success is not retrieval readiness",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 44
+        },
+        {
+          "id": "continue",
+          "text": "Continue",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 50
+        }
+      ]
+    },
+    "components.knowledge.context": {
+      "slug": "components/knowledge/context",
+      "type": "guide",
+      "sha256": "d5717efa7a83db3da5ab44cfe5a218e06edf74be20218a6be71c1fd65a84d306",
+      "headings": [
+        {
+          "id": "create-context-knowledge",
+          "text": "Create Context Knowledge",
+          "level": 1,
+          "source": "components/knowledge/context.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-scaffold-a-context-package",
+          "text": "1. Scaffold a context package",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 5
+        },
+        {
+          "id": "2-add-the-authored-documents",
+          "text": "2. Add the authored documents",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 15
+        },
+        {
+          "id": "3-declare-the-document-paths",
+          "text": "3. Declare the document paths",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 37
+        },
+        {
+          "id": "4-build-and-inspect",
+          "text": "4. Build and inspect",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 81
+        },
+        {
+          "id": "5-make-the-knowledge-available",
+          "text": "5. Make the Knowledge available",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 94
+        }
+      ]
+    },
+    "components.knowledge.vector": {
+      "slug": "components/knowledge/vector",
+      "type": "guide",
+      "sha256": "28d73654d4318c79e2c81777d8fefdfc19e47f3cacc4795214a3d10b94181f15",
+      "headings": [
+        {
+          "id": "create-vector-knowledge",
+          "text": "Create Vector Knowledge",
+          "level": 1,
+          "source": "components/knowledge/vector.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-prepare-a-corpus-outside-agentpm",
+          "text": "1. Prepare a corpus outside AgentPM",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 7
+        },
+        {
+          "id": "2-scaffold-the-package",
+          "text": "2. Scaffold the package",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 25
+        },
+        {
+          "id": "3-build-and-inspect",
+          "text": "3. Build and inspect",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 99
+        },
+        {
+          "id": "4-query-with-a-compatible-vector",
+          "text": "4. Query with a compatible vector",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 112
+        },
+        {
+          "id": "5-diagnose-mismatches-and-integrate",
+          "text": "5. Diagnose mismatches and integrate",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 122
+        }
+      ]
+    },
+    "components.memory": {
+      "slug": "components/memory",
+      "type": "component",
+      "sha256": "420b6b8bc01d65f0e8c659c8874e02a3a2546e02d2181ec1b1aa650579878a2f",
+      "headings": [
+        {
+          "id": "memory-blueprints",
+          "text": "Memory Blueprints",
+          "level": 1,
+          "source": "components/memory.mdx",
+          "line": 1
+        },
+        {
+          "id": "three-ways-to-organize-records",
+          "text": "Three ways to organize records",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 7
+        },
+        {
+          "id": "the-blueprints-layers",
+          "text": "The Blueprint's layers",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 37
+        },
+        {
+          "id": "author-and-build-a-blueprint",
+          "text": "Author and build a Blueprint",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 47
+        },
+        {
+          "id": "retrieval-retention-and-direct-access",
+          "text": "Retrieval, retention and direct access",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 182
+        },
+        {
+          "id": "what-the-reference-harness-supports",
+          "text": "What the reference Harness supports",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 192
+        }
+      ]
+    },
+    "components.memory.lifecycle": {
+      "slug": "components/memory/lifecycle",
+      "type": "guide",
+      "sha256": "561f6b15e0691d1e9430597f791cae478f849e22fc41234aebfab0163c57bdcd",
+      "headings": [
+        {
+          "id": "memory-lifecycle-operations",
+          "text": "Memory lifecycle operations",
+          "level": 1,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-operations-do",
+          "text": "What operations do",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 7
+        },
+        {
+          "id": "add-an-operation-to-the-blueprint",
+          "text": "Add an operation to the Blueprint",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 17
+        },
+        {
+          "id": "triggers-mean-eligible-not-scheduled",
+          "text": "Triggers mean eligible, not scheduled",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 49
+        },
+        {
+          "id": "bindings-and-authority",
+          "text": "Bindings and authority",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 73
+        },
+        {
+          "id": "successful-output-and-source-handling",
+          "text": "Successful output and source handling",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 93
+        },
+        {
+          "id": "observe-the-reference-harness",
+          "text": "Observe the reference Harness",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 105
+        }
+      ]
+    }
+  },
+  "migration_routes": 59,
+  "fragment_destinations": 715,
+  "historical_v01_batch1_batch2_recipes_and_recordings_unchanged": true
+}

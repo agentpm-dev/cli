@@ -1,0 +1,15 @@
+
+> agentpm-web@0.1.0 test $WORKSPACE/agentpm-web
+> vitest run
+
+
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 19ms
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 9ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2344ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 357ms
+
+ Test Files  152 passed (152)
+      Tests  1235 passed (1235)
+   Start at  10:39:27
+   Duration  17.51s (transform 7.43s, setup 16.56s, collect 44.81s, tests 45.68s, environment 57.32s, prepare 9.72s)
+

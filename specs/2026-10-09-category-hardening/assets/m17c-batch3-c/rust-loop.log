@@ -1,0 +1,15 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 8 tests
+test manifest::tests::loop_semantics_reject_whitespace_only_text_fields ... ok
+test manifest::tests::loop_manifest_rejects_package_dependencies ... ok
+test manifest::tests::loop_semantics_allow_multiple_approval_checkpoints_for_same_phase_in_order ... ok
+test manifest::tests::loop_semantics_require_exactly_one_transition_and_reachable_terminal ... ok
+test manifest::tests::loop_semantics_reject_invalid_entry_phase_and_transitions ... ok
+test manifest::tests::loop_semantics_reject_invalid_checkpoints ... ok
+test manifest::tests::loop_semantics_reject_invalid_tool_failure_policy_shapes ... ok
+test manifest::tests::loop_manifest_rejects_invalid_loop_shapes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 1182 filtered out; finished in 0.12s
+

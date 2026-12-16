@@ -1,0 +1,21 @@
+{
+  "knowledge-packages/agentpm-docs/README.md": {
+    "sha256": "b84c943add5410cc1a4bcfa8453e40a9e2c99c8fd2944bde4da92bdfc5d12457"
+  },
+  "knowledge-packages/agentpm-docs/agent.json": {
+    "sha256": "e8f7d7b46e987048e58c52f1091248615f0fe339f8581707544cbc71f3880e5c"
+  },
+  "knowledge-packages/agentpm-docs/scripts/build_corpus.py": {
+    "sha256": "0d48d1d3b50f0d692fc8213ea749801479281ecfad23140122736b7f5b50c007"
+  },
+  "knowledge-packages/agentpm-docs/scripts/openai_embeddings.py": {
+    "sha256": "ae30df9e05f7c43cbbbe99a354065797ef0b3835d0c5d777e62360738143bc84"
+  },
+  "assessment": {
+    "source_docs": "v0.1",
+    "chunking": "Separate build_corpus.py: LangChain Markdown headers + recursive splitter.",
+    "embeddings": "Separate openai_embeddings.py: OpenAI text-embedding-3-small, query file and adapter modes.",
+    "executed": false,
+    "reason": "Optional larger authoring pipeline inspected only; synthetic local guide needs no paid call. M17E owns a new v0.2 source freeze and publication."
+  }
+}

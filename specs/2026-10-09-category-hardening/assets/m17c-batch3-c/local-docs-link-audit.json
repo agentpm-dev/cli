@@ -1,0 +1,277 @@
+[
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/reference/cli/run",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/run/node",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/run/python",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/reference/tool-execution#defining-inputs-and-outputs-json-schema",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/components/tools/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools.author",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools.author",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools.author",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.tools.author",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.tools.author",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.skills",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.skills",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.skills",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.skills",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/components/knowledge/context",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/components/knowledge/context",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.knowledge.context",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.knowledge.context",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge.context",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge.vector",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.knowledge.vector",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory",
+    "href": "/docs/v0.2/concepts/choose-a-component#knowledge-or-memory-blueprint",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.memory",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.memory",
+    "href": "/docs/v0.2/components/memory/lifecycle",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory.lifecycle",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory.lifecycle",
+    "href": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.memory.lifecycle",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.memory.lifecycle",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.profiles",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.profiles",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.profiles",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.profiles",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/components/loops/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/components/loops/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops.author",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops.author",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops.author",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components.loops.author",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "components.loops.author",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  }
+]

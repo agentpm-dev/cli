@@ -1,0 +1,577 @@
+{
+  "heads": {
+    "agentpm": "4b8ec270d96a66553378785c8cfb76737c47bdc5",
+    "agentpm-api": "2a92bb2d7e9120a01b9e64822b74b9c032265eb2",
+    "agentpm-web": "faf75227917e12514699c16a3f4bc31472500363"
+  },
+  "working_tree": "Uncommitted paired-PR integration. Head alone is not source identity.",
+  "edition_digest": "0f8c16dd05f73b24489c3d9fb8323f35db0e9550cb9202aea8fcda82455bbb74",
+  "pages": 85,
+  "remaining_scaffolds": 62,
+  "component_pages": {
+    "components.tools": {
+      "slug": "components/tools",
+      "type": "component",
+      "sha256": "e70e0ed200334189474f4d6b827b5fae489cbb01b944821d14733c942f012b4d",
+      "headings": [
+        {
+          "id": "tools",
+          "text": "Tools",
+          "level": 1,
+          "source": "components/tools.mdx",
+          "line": 1
+        },
+        {
+          "id": "a-tool-has-a-contract-and-an-implementation",
+          "text": "A Tool has a contract and an implementation",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 7
+        },
+        {
+          "id": "three-ways-to-consume-the-same-tool",
+          "text": "Three ways to consume the same Tool",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 34
+        },
+        {
+          "id": "cross-language-tool-invocation",
+          "text": "Cross-language Tool invocation",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 42
+        },
+        {
+          "id": "inspect-a-selected-release",
+          "text": "Inspect a selected release",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 50
+        },
+        {
+          "id": "authoring-and-safe-interfaces",
+          "text": "Authoring and safe interfaces",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 56
+        },
+        {
+          "id": "continue",
+          "text": "Continue",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 87
+        }
+      ]
+    },
+    "components.tools.author": {
+      "slug": "components/tools/author",
+      "type": "guide",
+      "sha256": "81a5dc3c4e76a63a9db68bfa67a337bd15683aba382c00394f723a145803a3d6",
+      "headings": [
+        {
+          "id": "author-a-tool",
+          "text": "Author a Tool",
+          "level": 1,
+          "source": "components/tools/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "prerequisites",
+          "text": "Prerequisites",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 7
+        },
+        {
+          "id": "1-scaffold-the-tool",
+          "text": "1. Scaffold the Tool",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 18
+        },
+        {
+          "id": "2-implement-the-json-operation",
+          "text": "2. Implement the JSON operation",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 28
+        },
+        {
+          "id": "3-declare-the-interface-and-entrypoint",
+          "text": "3. Declare the interface and entrypoint",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 61
+        },
+        {
+          "id": "4-validate-before-execution",
+          "text": "4. Validate before execution",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 93
+        },
+        {
+          "id": "5-invoke-as-an-installed-tool",
+          "text": "5. Invoke as an installed Tool",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 110
+        },
+        {
+          "id": "6-share-intentionally",
+          "text": "6. Share intentionally",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 122
+        }
+      ]
+    },
+    "components.skills": {
+      "slug": "components/skills",
+      "type": "component",
+      "sha256": "c42f8c45cf850d3c56973aadc5d74629b12db01ac4fe0c2bbc5e4a8d1c0d0914",
+      "headings": [
+        {
+          "id": "skills",
+          "text": "Skills",
+          "level": 1,
+          "source": "components/skills.mdx",
+          "line": 1
+        },
+        {
+          "id": "inside-a-skill-package",
+          "text": "Inside a Skill package",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 7
+        },
+        {
+          "id": "minimal-authored-declaration",
+          "text": "Minimal authored declaration",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 30
+        },
+        {
+          "id": "tools-declared-by-skills",
+          "text": "Tools declared by Skills",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 52
+        },
+        {
+          "id": "references-scripts-and-compatibility",
+          "text": "References, scripts and compatibility",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 69
+        },
+        {
+          "id": "inspect-and-create-a-skill",
+          "text": "Inspect and create a Skill",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 76
+        }
+      ]
+    },
+    "components.knowledge": {
+      "slug": "components/knowledge",
+      "type": "component",
+      "sha256": "a7f8f085b15e458ad5e8ab459754a9419d1658d3278bb275434191853f49126b",
+      "headings": [
+        {
+          "id": "knowledge",
+          "text": "Knowledge",
+          "level": 1,
+          "source": "components/knowledge.mdx",
+          "line": 1
+        },
+        {
+          "id": "two-modes-two-consumption-paths",
+          "text": "Two modes, two consumption paths",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 7
+        },
+        {
+          "id": "preparing-data-is-different-from-building-a-knowledge-package",
+          "text": "Preparing data is different from building a Knowledge package",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 20
+        },
+        {
+          "id": "anatomy-and-usage",
+          "text": "Anatomy and usage",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 36
+        },
+        {
+          "id": "build-success-is-not-retrieval-readiness",
+          "text": "Build success is not retrieval readiness",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 44
+        },
+        {
+          "id": "continue",
+          "text": "Continue",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 50
+        }
+      ]
+    },
+    "components.knowledge.context": {
+      "slug": "components/knowledge/context",
+      "type": "guide",
+      "sha256": "d5717efa7a83db3da5ab44cfe5a218e06edf74be20218a6be71c1fd65a84d306",
+      "headings": [
+        {
+          "id": "create-context-knowledge",
+          "text": "Create Context Knowledge",
+          "level": 1,
+          "source": "components/knowledge/context.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-scaffold-a-context-package",
+          "text": "1. Scaffold a context package",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 5
+        },
+        {
+          "id": "2-add-the-authored-documents",
+          "text": "2. Add the authored documents",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 15
+        },
+        {
+          "id": "3-declare-the-document-paths",
+          "text": "3. Declare the document paths",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 37
+        },
+        {
+          "id": "4-build-and-inspect",
+          "text": "4. Build and inspect",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 81
+        },
+        {
+          "id": "5-make-the-knowledge-available",
+          "text": "5. Make the Knowledge available",
+          "level": 2,
+          "source": "components/knowledge/context.mdx",
+          "line": 94
+        }
+      ]
+    },
+    "components.knowledge.vector": {
+      "slug": "components/knowledge/vector",
+      "type": "guide",
+      "sha256": "28d73654d4318c79e2c81777d8fefdfc19e47f3cacc4795214a3d10b94181f15",
+      "headings": [
+        {
+          "id": "create-vector-knowledge",
+          "text": "Create Vector Knowledge",
+          "level": 1,
+          "source": "components/knowledge/vector.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-prepare-a-corpus-outside-agentpm",
+          "text": "1. Prepare a corpus outside AgentPM",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 7
+        },
+        {
+          "id": "2-scaffold-the-package",
+          "text": "2. Scaffold the package",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 25
+        },
+        {
+          "id": "3-build-and-inspect",
+          "text": "3. Build and inspect",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 99
+        },
+        {
+          "id": "4-query-with-a-compatible-vector",
+          "text": "4. Query with a compatible vector",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 112
+        },
+        {
+          "id": "5-diagnose-mismatches-and-integrate",
+          "text": "5. Diagnose mismatches and integrate",
+          "level": 2,
+          "source": "components/knowledge/vector.mdx",
+          "line": 122
+        }
+      ]
+    },
+    "components.memory": {
+      "slug": "components/memory",
+      "type": "component",
+      "sha256": "420b6b8bc01d65f0e8c659c8874e02a3a2546e02d2181ec1b1aa650579878a2f",
+      "headings": [
+        {
+          "id": "memory-blueprints",
+          "text": "Memory Blueprints",
+          "level": 1,
+          "source": "components/memory.mdx",
+          "line": 1
+        },
+        {
+          "id": "three-ways-to-organize-records",
+          "text": "Three ways to organize records",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 7
+        },
+        {
+          "id": "the-blueprints-layers",
+          "text": "The Blueprint's layers",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 37
+        },
+        {
+          "id": "author-and-build-a-blueprint",
+          "text": "Author and build a Blueprint",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 47
+        },
+        {
+          "id": "retrieval-retention-and-direct-access",
+          "text": "Retrieval, retention and direct access",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 182
+        },
+        {
+          "id": "what-the-reference-harness-supports",
+          "text": "What the reference Harness supports",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 192
+        }
+      ]
+    },
+    "components.memory.lifecycle": {
+      "slug": "components/memory/lifecycle",
+      "type": "guide",
+      "sha256": "561f6b15e0691d1e9430597f791cae478f849e22fc41234aebfab0163c57bdcd",
+      "headings": [
+        {
+          "id": "memory-lifecycle-operations",
+          "text": "Memory lifecycle operations",
+          "level": 1,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-operations-do",
+          "text": "What operations do",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 7
+        },
+        {
+          "id": "add-an-operation-to-the-blueprint",
+          "text": "Add an operation to the Blueprint",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 17
+        },
+        {
+          "id": "triggers-mean-eligible-not-scheduled",
+          "text": "Triggers mean eligible, not scheduled",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 49
+        },
+        {
+          "id": "bindings-and-authority",
+          "text": "Bindings and authority",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 73
+        },
+        {
+          "id": "successful-output-and-source-handling",
+          "text": "Successful output and source handling",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 93
+        },
+        {
+          "id": "observe-the-reference-harness",
+          "text": "Observe the reference Harness",
+          "level": 2,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 105
+        }
+      ]
+    },
+    "components.profiles": {
+      "slug": "components/profiles",
+      "type": "component",
+      "sha256": "bba33a00b017f5f715bdb058cb21da5086b7135ba37760e370d7be5b60fd3a79",
+      "headings": [
+        {
+          "id": "instruction-profiles",
+          "text": "Instruction Profiles",
+          "level": 1,
+          "source": "components/profiles.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-a-profile-declares",
+          "text": "What a Profile declares",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 7
+        },
+        {
+          "id": "an-authored-example",
+          "text": "An authored example",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 22
+        },
+        {
+          "id": "participation-in-an-agent-package",
+          "text": "Participation in an Agent Package",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 50
+        },
+        {
+          "id": "profile-versus-skill-resources",
+          "text": "Profile versus Skill resources",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 56
+        }
+      ]
+    },
+    "components.loops": {
+      "slug": "components/loops",
+      "type": "component",
+      "sha256": "5f47a7a04e947484547117064cb5c2e03ebf162300c679fb670a7901cab1d4a1",
+      "headings": [
+        {
+          "id": "loops",
+          "text": "Loops",
+          "level": 1,
+          "source": "components/loops.mdx",
+          "line": 1
+        },
+        {
+          "id": "a-small-authored-loop",
+          "text": "A small authored Loop",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 7
+        },
+        {
+          "id": "graph-validity-and-transitions",
+          "text": "Graph validity and transitions",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 92
+        },
+        {
+          "id": "scope-and-access-are-different",
+          "text": "Scope and access are different",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 100
+        },
+        {
+          "id": "checkpoints-errors-and-runner-boundaries",
+          "text": "Checkpoints, errors and Runner boundaries",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 110
+        },
+        {
+          "id": "inspect-and-author",
+          "text": "Inspect and author",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 118
+        }
+      ]
+    },
+    "components.loops.author": {
+      "slug": "components/loops/author",
+      "type": "guide",
+      "sha256": "8899e143528e34495136a910d460d2c7dcd9203330d140ee920e2206cb1d3039",
+      "headings": [
+        {
+          "id": "author-a-loop",
+          "text": "Author a Loop",
+          "level": 1,
+          "source": "components/loops/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-scaffold",
+          "text": "1. Scaffold",
+          "level": 2,
+          "source": "components/loops/author.mdx",
+          "line": 5
+        },
+        {
+          "id": "2-declare-phases-outcomes-and-transitions",
+          "text": "2. Declare phases, outcomes and transitions",
+          "level": 2,
+          "source": "components/loops/author.mdx",
+          "line": 15
+        },
+        {
+          "id": "3-validate-the-definition",
+          "text": "3. Validate the definition",
+          "level": 2,
+          "source": "components/loops/author.mdx",
+          "line": 100
+        },
+        {
+          "id": "4-extend-the-graph-deliberately",
+          "text": "4. Extend the graph deliberately",
+          "level": 2,
+          "source": "components/loops/author.mdx",
+          "line": 113
+        },
+        {
+          "id": "5-interpret-dont-execute-the-declaration",
+          "text": "5. Interpret, don't execute the declaration",
+          "level": 2,
+          "source": "components/loops/author.mdx",
+          "line": 165
+        }
+      ]
+    }
+  },
+  "legacy_routes": 59,
+  "legacy_fragments": 715,
+  "historical_v01_batch1_batch2_recipes_recordings_unchanged": true,
+  "all_nine_owner_approved_a_b_page_hashes_unchanged": true
+}
