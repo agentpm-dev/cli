@@ -1,6 +1,6 @@
 # M17C Batch 3: Checkpoint C and Component-section verification
 
-**Builder verification: 2026-12-16.** All eleven Batch 3 Component pages are implemented and locally verified. **A, B and C have owner visual/editorial approval (2026-12-16); full Claude review passed with no findings (owner-reported 2026-12-16). Hosted CI remains open.** CLI PR #143 and Registry PR #152 remain on `docs/m17c-batch3-components`; web integration remains on `feature/category-hardening`. Nothing was merged, published or promoted.
+**Builder verification: 2026-12-16.** All eleven Batch 3 Component pages are implemented and locally verified. **A, B and C have owner visual/editorial approval (2026-12-16); full Claude review passed with no findings (owner-reported 2026-12-16). All hosted CI passed (owner-reported 2026-12-16); Batch 3 acceptance is complete.** The owner confirmed CLI PR #143 and Registry PR #152 merged into `feature/category-hardening` on 2026-12-16. Local CLI/Registry checkouts were fast-forwarded to the merged heads, preserving uncommitted acceptance records; web was already current on that branch. No artifacts were published and v0.2 was not promoted.
 
 ## Review the Loop pages
 
@@ -45,8 +45,8 @@ Sitemap compatibility was also checked read-only against the local database: all
 
 ## Remaining acceptance and limits
 
-Owner visual/editorial approval of all three checkpoints and independent Claude review are complete. The owner confirmed full review passed with no findings on 2026-12-16. Hosted CI remains unchecked. Manual screen-reader, native Windows and real-device evidence are not inferred from that approval or browser automation. The final owner prose edits and Template navigation order were recompiled and SSR-checked; the final 48 Loop-page browser visits use the refreshed fixture.
+Owner visual/editorial approval of all three checkpoints and independent Claude review are complete. The owner confirmed full review passed with no findings on 2026-12-16. All hosted CI passed, as confirmed by the owner on 2026-12-16; run IDs/SHAs were not independently fetched. The owner confirmed both PRs merged; local checkouts have been returned to the updated feature branches. Manual screen-reader, native Windows and real-device evidence are not inferred from that approval or browser automation. The final owner prose edits and Template navigation order were recompiled and SSR-checked; the final 48 Loop-page browser visits use the refreshed fixture.
 
-Later reference batches, M17E Knowledge publication, M17F integration and explicit v0.2 promotion remain separate work. No external provider, Registry publication, remote push/merge or hosted CI result is claimed.
+Later reference batches, M17E Knowledge publication, M17F integration and explicit v0.2 promotion remain separate work. No external provider Run or Registry publication is claimed. Hosted CI and remote merge acceptance are owner-reported; local remote-tracking heads were fetched and verified.
 
 Evidence: [source identities](assets/m17c-batch3-c/source-verification.json), [CLI receipts](assets/m17c-batch3-c/cli-loop-examples.json), [APDS links](assets/m17c-batch3-c/apds-link-audit.json), [internal links](assets/m17c-batch3-c/local-docs-link-audit.json), [full retention matrix](assets/m17c-batch3-c/complete-historical-retention-matrix.json), [Loop aliases](assets/m17c-batch3-c/legacy-loop-fragments.json), [runtime tests](assets/m17c-batch3-c/runner-claim-tests.json), [full browser matrix](assets/m17c-batch3-c/browser-results.json), [final Loop matrix](assets/m17c-batch3-c/final-loop-browser-results.json), [Python hooks](assets/m17c-batch3-c/quality.json).

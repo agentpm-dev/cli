@@ -658,5 +658,8 @@ dispositions, 18 exact APDS links, 55 internal docs links and all 715 legacy
 fragments. Full local API/web suites, dedicated PostgreSQL docs integration,
 format/static checks, isolated build and desktop/mobile/no-JS browser matrices
 pass. A/B/C owner visual/editorial acceptance is recorded (2026-12-16). Full Claude review
-passed with no findings (owner-reported 2026-12-16); hosted CI remains open. This does not close later reference work, M17E/F or
-public v0.2 promotion.
+passed with no findings, and all hosted CI passed (owner-reported 2026-12-16).
+Batch 3 acceptance is complete. The owner confirmed both PRs merged on 2026-12-16;
+local CLI/Registry checkouts were returned to the updated `feature/category-hardening`
+branches, preserving uncommitted acceptance records. Web was already current. CI run IDs/SHAs were not independently fetched. This does not close
+later reference work, M17E/F or public v0.2 promotion.
