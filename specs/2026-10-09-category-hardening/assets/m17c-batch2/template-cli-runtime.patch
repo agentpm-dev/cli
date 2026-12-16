@@ -1,0 +1,197 @@
+diff --git a/crates/agentpm-cli/src/commands/install.rs b/crates/agentpm-cli/src/commands/install.rs
+index f173de2..29e4c7e 100644
+--- a/crates/agentpm-cli/src/commands/install.rs
++++ b/crates/agentpm-cli/src/commands/install.rs
+@@ -479,40 +479,14 @@ impl InstallArgs {
+         }
+         s.ok("");
+ 
+-        // Provision before finalize/lock writes: a partial or unverified Python
+-        // environment must never turn a failed install into a successful session.
+-        let artifacts = init
+-            .artifacts
+-            .iter()
+-            .filter(|a| a.kind == PackageKind::Tool && a.python_resolution.is_some())
+-            .cloned()
+-            .collect::<Vec<_>>();
+-        if !artifacts.is_empty() {
+-            let mut step = Step::new("Preparing Python environments", quiet);
+-            let root = project_root.clone();
+-            let registry = base_url.clone();
+-            let refresh = self.refresh;
+-            tokio::task::spawn_blocking(move || -> Result<()> {
+-                for artifact in &artifacts {
+-                    let (namespace, name) = artifact
+-                        .name
+-                        .strip_prefix('@')
+-                        .and_then(|s| s.split_once('/'))
+-                        .ok_or_else(|| anyhow!("invalid Tool identity"))?;
+-                    let tool_dir = root
+-                        .join(".agentpm/tools")
+-                        .join(namespace)
+-                        .join(name)
+-                        .join(&artifact.version);
+-                    crate::python_environment::provision_installed(
+-                        &root, &tool_dir, artifact, &registry, refresh,
+-                    )?;
+-                }
+-                Ok(())
+-            })
+-            .await??;
+-            step.ok("");
+-        }
++        crate::python_environment::prepare_install(
++            &project_root,
++            &init,
++            &base_url,
++            self.refresh,
++            quiet,
++        )
++        .await?;
+ 
+         // 6) Finalize (report success for metrics / server-side bookkeeping)
+         let mut s = Step::new("Finalizing install", quiet);
+diff --git a/crates/agentpm-cli/src/commands/new.rs b/crates/agentpm-cli/src/commands/new.rs
+index b42f840..37c37e0 100644
+--- a/crates/agentpm-cli/src/commands/new.rs
++++ b/crates/agentpm-cli/src/commands/new.rs
+@@ -77,7 +77,7 @@ impl NewArgs {
+             step.ok("none (public templates only)");
+         }
+ 
+-        let mut client = AgentPmClient::new(base_url)?;
++        let mut client = AgentPmClient::new(base_url.clone())?;
+         if let Some(tok) = token {
+             client = client.with_token(tok);
+         }
+@@ -136,11 +136,19 @@ impl NewArgs {
+ 
+             let mut step = crate::ui::Step::new("Installing workspace dependencies", quiet);
+             if !dependency_response.items.is_empty() {
++                let consumer = crate::python_environment::install_context(&dependency_response)?;
++                let key_cache = cfg.config_dir.join("registry-keysets");
+                 let init = client
+-                    .install_init(&agentpm_sdk::models::install::ResolveResponse {
+-                        items: dependency_response.items.clone(),
+-                    })
++                    .install_init_for_consumer(
++                        &dependency_response,
++                        consumer,
++                        agentpm_sdk::provenance::VerificationPolicy::default(),
++                        Some(&key_cache),
++                    )
+                     .await?;
++                for artifact in &init.artifacts {
++                    crate::python_environment::validate_install_runtime(artifact)?;
++                }
+                 let cache_dir = target_dir.join(".agentpm/cache");
+                 let tools_dir = target_dir.join(".agentpm/tools");
+                 let agents_dir = target_dir.join(".agentpm/agents");
+@@ -175,6 +183,14 @@ impl NewArgs {
+                     quiet,
+                 )
+                 .await?;
++                crate::python_environment::prepare_install(
++                    &target_dir,
++                    &init,
++                    &base_url,
++                    false,
++                    quiet,
++                )
++                .await?;
+                 client.install_finalize(&init.session_id).await?;
+             }
+             step.ok("");
+diff --git a/crates/agentpm-cli/src/harness_engine/lifecycle.rs b/crates/agentpm-cli/src/harness_engine/lifecycle.rs
+index 0eddca6..d2e6583 100644
+--- a/crates/agentpm-cli/src/harness_engine/lifecycle.rs
++++ b/crates/agentpm-cli/src/harness_engine/lifecycle.rs
+@@ -252,10 +252,16 @@ impl HarnessEngine {
+             report_version: HARNESS_REPORT_SCHEMA_VERSION,
+             session_id: session.session_id.clone(),
+             run_id: run.run_id().to_string(),
+-            agent: ReportPackageIdentity {
+-                name: "synthetic-agent".into(),
+-                version: "0.0.0".into(),
+-            },
++            agent: session.runtime_snapshot.agent.as_ref().map_or_else(
++                || ReportPackageIdentity {
++                    name: "unknown-agent".into(),
++                    version: "0.0.0".into(),
++                },
++                |agent| ReportPackageIdentity {
++                    name: agent.name.clone(),
++                    version: agent.version.clone(),
++                },
++            ),
+             loop_package: ReportPackageIdentity {
+                 name: self.loop_manifest.name.clone(),
+                 version: self.loop_manifest.version.clone(),
+diff --git a/crates/agentpm-cli/src/python_environment.rs b/crates/agentpm-cli/src/python_environment.rs
+index 2612f2d..45556ea 100644
+--- a/crates/agentpm-cli/src/python_environment.rs
++++ b/crates/agentpm-cli/src/python_environment.rs
+@@ -615,6 +615,48 @@ fn provision_with(
+     Ok(python)
+ }
+ 
++// Shared by install and Template scaffolding. Replay verified resolutions before
++// either command finalizes its dependency session or writes a successful lock.
++pub(crate) async fn prepare_install(
++    project: &Path,
++    init: &agentpm_sdk::models::install::InstallInitResponse,
++    base_url: &str,
++    refresh: bool,
++    quiet: bool,
++) -> Result<()> {
++    let artifacts = init
++        .artifacts
++        .iter()
++        .filter(|a| a.kind == PackageKind::Tool && a.python_resolution.is_some())
++        .cloned()
++        .collect::<Vec<_>>();
++    if artifacts.is_empty() {
++        return Ok(());
++    }
++    let mut step = crate::ui::Step::new("Preparing Python environments", quiet);
++    let root = project.to_path_buf();
++    let registry = base_url.to_owned();
++    tokio::task::spawn_blocking(move || -> Result<()> {
++        for artifact in &artifacts {
++            let (namespace, name) = artifact
++                .name
++                .strip_prefix('@')
++                .and_then(|s| s.split_once('/'))
++                .context("invalid Tool identity")?;
++            let tool_dir = root
++                .join(".agentpm/tools")
++                .join(namespace)
++                .join(name)
++                .join(&artifact.version);
++            provision_installed(&root, &tool_dir, artifact, &registry, refresh)?;
++        }
++        Ok(())
++    })
++    .await??;
++    step.ok("");
++    Ok(())
++}
++
+ pub(crate) fn provision_installed(
+     project: &Path,
+     tool_dir: &Path,
+@@ -636,7 +678,13 @@ pub(crate) fn provision_installed(
+                 || artifact.name.rsplit('/').next() == Some(manifest.name.as_str())),
+         "installed Tool identity differs from the install plan"
+     );
+-    let metadata = read_metadata(tool_dir, &manifest)?;
++    let metadata = read_metadata(tool_dir, &manifest).with_context(|| {
++        format!(
++            "reading {} for {}",
++            agentpm_sdk::python::RESOLUTION_METADATA_FILE,
++            artifact.name
++        )
++    })?;
+     ensure!(
+         metadata.python_resolution == *expected,
+         "artifact Python resolution differs from the Registry plan"

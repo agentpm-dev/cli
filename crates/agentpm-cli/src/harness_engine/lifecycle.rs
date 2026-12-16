@@ -252,10 +252,16 @@ impl HarnessEngine {
             report_version: HARNESS_REPORT_SCHEMA_VERSION,
             session_id: session.session_id.clone(),
             run_id: run.run_id().to_string(),
-            agent: ReportPackageIdentity {
-                name: "synthetic-agent".into(),
-                version: "0.0.0".into(),
-            },
+            agent: session.runtime_snapshot.agent.as_ref().map_or_else(
+                || ReportPackageIdentity {
+                    name: "unknown-agent".into(),
+                    version: "0.0.0".into(),
+                },
+                |agent| ReportPackageIdentity {
+                    name: agent.name.clone(),
+                    version: agent.version.clone(),
+                },
+            ),
             loop_package: ReportPackageIdentity {
                 name: self.loop_manifest.name.clone(),
                 version: self.loop_manifest.version.clone(),

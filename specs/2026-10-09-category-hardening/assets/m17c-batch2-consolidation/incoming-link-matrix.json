@@ -1,0 +1,409 @@
+{
+  "links": [
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 555,
+      "href": "/docs/latest/cli/harness",
+      "after_promotion": "reference/cli/harness",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 573,
+      "href": "/docs/latest/cli/init",
+      "after_promotion": "reference/cli/init",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/agent-package-management/page.tsx",
+      "line": 626,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "after_promotion": "start/try-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/explore/CatalogResults.tsx",
+      "line": 153,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "after_promotion": "start/build-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/explore/CatalogResults.tsx",
+      "line": 160,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "after_promotion": "start/from-a-template",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/explore/page.tsx",
+      "line": 60,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "after_promotion": "start/build-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/explore/page.tsx",
+      "line": 66,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "after_promotion": "start/from-a-template",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/app/status/page.tsx",
+      "line": 147,
+      "href": "/docs/latest/cli/install#doc-article",
+      "after_promotion": "reference/cli/install-cli",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/Footer.tsx",
+      "line": 84,
+      "href": "/docs/latest/getting-started/introduction#dt",
+      "after_promotion": "concepts/agent-packages",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/Footer.tsx",
+      "line": 94,
+      "href": "/docs/latest/sdks/harness#dt",
+      "after_promotion": "reference/sdk/harness",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/HeaderFrame.tsx",
+      "line": 78,
+      "href": "/docs/latest/getting-started/introduction#dt",
+      "after_promotion": "concepts/agent-packages",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/docs/FirstRunAgentGuide.tsx",
+      "line": 15,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "after_promotion": "start/build-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/docs/FirstRunTemplateGuide.tsx",
+      "line": 19,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "after_promotion": "start/build-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/Hero.tsx",
+      "line": 47,
+      "href": "/docs/latest/getting-started/introduction",
+      "after_promotion": "concepts/agent-packages",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/ManagementRoles.tsx",
+      "line": 28,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "after_promotion": "start/try-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/ManagementRoles.tsx",
+      "line": 38,
+      "href": "/docs/latest/cli/harness",
+      "after_promotion": "reference/cli/harness",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 57,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "after_promotion": "start/try-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 97,
+      "href": "/docs/latest/getting-started/build-an-agent",
+      "after_promotion": "start/build-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/landing/StarterPaths.tsx",
+      "line": 135,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "after_promotion": "start/from-a-template",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 108,
+      "href": "/docs/v0.1/sdks/node",
+      "after_promotion": "sdks/node",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 112,
+      "href": "/docs/v0.1/sdks/python",
+      "after_promotion": "sdks/python",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 116,
+      "href": "/docs/v0.1/sdks/harness",
+      "after_promotion": "sdks/harness",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/AgentGetStarted.tsx",
+      "line": 134,
+      "href": "/docs/latest/getting-started/try-an-agent",
+      "after_promotion": "start/try-an-agent-package",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/packages/AgentRunSetup.tsx",
+      "line": 55,
+      "href": "/docs/v0.1/advanced/harness-config",
+      "after_promotion": "advanced/harness-config",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/AgentRunSetup.tsx",
+      "line": 61,
+      "href": "/docs/v0.1/cli/harness#apds-support-and-readiness",
+      "after_promotion": "cli/harness",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 186,
+      "href": "/docs/v0.1/agent.json/skills",
+      "after_promotion": "agent.json/skills",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 300,
+      "href": "/docs/v0.1/agent.json/loops#use-in-an-agent-package",
+      "after_promotion": "agent.json/loops",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 301,
+      "href": "/docs/v0.1/agent.json/profiles#use-in-an-agent-package",
+      "after_promotion": "agent.json/profiles",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/ComponentGetStarted.tsx",
+      "line": 312,
+      "href": "/docs/latest/getting-started/start-from-a-template",
+      "after_promotion": "start/from-a-template",
+      "decision": "Public latest currently v0.1; this historical route resolves through the migration after promotion."
+    },
+    {
+      "file": "src/components/packages/HealthKindDetails.tsx",
+      "line": 133,
+      "href": "/docs/v0.1/security/package-health",
+      "after_promotion": "security/package-health",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/PackageCliGuidance.tsx",
+      "line": 16,
+      "href": "/docs/v0.1/cli/install",
+      "after_promotion": "cli/install",
+      "decision": "Explicit historical version preserved."
+    },
+    {
+      "file": "src/components/packages/PackageCliGuidance.tsx",
+      "line": 22,
+      "href": "/docs/v0.1/cli/publish#upgrade-an-older-publisher",
+      "after_promotion": "cli/publish",
+      "decision": "Explicit historical version preserved."
+    }
+  ],
+  "changed_sources": [
+    "src/components/landing/ManagementRoles.tsx",
+    "src/app/agent-package-management/page.tsx"
+  ],
+  "quickstart_references": [
+    {
+      "repo": "agentpm",
+      "file": "scripts/test_apds_corpus.py",
+      "line": 211,
+      "text": "    def test_quickstart_runs_from_a_bundle_without_repository_services(self):",
+      "disposition": "Unrelated APDS conformance quickstart test, not a docs route."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "app/docs/edition_compiler.py",
+      "line": 235,
+      "text": "        raise ValueError(\"Quickstart needs a full guide using the same recipe\")",
+      "disposition": "Inactive compatible recipe-summary compiler; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "app/docs/edition_compiler.py",
+      "line": 238,
+      "text": "        title=\"Quickstart\",",
+      "disposition": "Inactive compatible recipe-summary compiler; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "app/docs/edition_compiler.py",
+      "line": 243,
+      "text": "        presentation=\"quickstart\",",
+      "disposition": "Inactive compatible recipe-summary compiler; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/_operations/docs-web-preview.md",
+      "line": 79,
+      "text": "Quickstart routes redirect to Try; topic-specific fragments still lead to their",
+      "disposition": "Current operator redirect policy; sole canonical Try guide."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.1/getting-started/introduction.mdx",
+      "line": 6,
+      "text": "next: getting-started/quickstart",
+      "disposition": "Concrete v0.1 historical content preserved."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.1/getting-started/quickstart.mdx",
+      "line": 2,
+      "text": "title: Quickstart",
+      "disposition": "Concrete v0.1 historical content preserved."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.1/getting-started/quickstart.mdx",
+      "line": 9,
+      "text": "# Quickstart",
+      "disposition": "Concrete v0.1 historical content preserved."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.1/getting-started/try-an-agent.mdx",
+      "line": 19,
+      "text": "[manual Quickstart](quickstart).",
+      "disposition": "Concrete v0.1 historical content preserved."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 41,
+      "text": "| `docs/v0.1/getting-started/quickstart.mdx` | `start/try-an-agent-package` | In progress (split) | Historical Quickstart consolidates into the canonical Try revision-002 guide; old Quickstart routes and fragments redirect to Try or their relevant Build/SDK destination. Independent Tool/SDK examples remain in run/node and run/python, illustrative p",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 171,
+      "text": "| `start/try-an-agent-package` | Immutable `try-maintainer-handoff@revision-002` JSON | Single canonical self-contained first-run guide, including CLI install, required and optional steps, model credentials/costs, preflight, expected outcome and Try \u2192 Understand links. The separate Quickstart page is retired; compile complete IR/Markdown and preser",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 182,
+      "text": "**Historical migration:** preserve all 58 tracked source rows. Batch 2 relocates earlier Quickstart Tool/SDK details to Run & Integrate rather than dropping them. The old Build/Quickstart anchors remap to the authored incremental guide; Try/Template recipe heading anchors stay stable. Verify with the actual M17B compiler and redirect tests.",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 196,
+      "text": "commands/files/cost/checks; historical Quickstart destinations now redirect to Try.",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 214,
+      "text": "Consumer context is optional in Harness: an absent file warns and execution continues without injection. This guide deliberately includes it, clearly labeled \u201cSave as maintainer-context.md\u201d; the file grants no capability authorization. Shared prerequisites and the Knowledge preflight explanation are consistent on Quickstart and Try. Metadata begins",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 217,
+      "text": "Independent Node/Python Tool examples from old Quickstart are retained in their",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "line": 265,
+      "text": "Owner direction: retire the separate v0.2 `start/quickstart` canonical page. Keep `start/try-an-agent-package` as the single short-enough, self-contained entry point and preserve the full immutable revision-002 recipe and observed Run fixtures. Docs Home's three primary journeys remain Try, Build and Template; the Try learning sequence proceeds dir",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/run/node.mdx",
+      "line": 15,
+      "text": "The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/run/python.mdx",
+      "line": 15,
+      "text": "The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-api",
+      "file": "docs/v0.2/workflows/install-and-update.mdx",
+      "line": 15,
+      "text": "This is an unfinished scaffold for the corresponding historical Quickstart section.",
+      "disposition": "Editorial migration note or inherited SDK topic; no live Quickstart destination."
+    },
+    {
+      "repo": "agentpm-web",
+      "file": "src/components/docs/GuideContent.tsx",
+      "line": 49,
+      "text": "        {compact ? 'Quickstart' : 'Guided walkthrough'}",
+      "disposition": "Inactive compatible summary renderer/schema; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-web",
+      "file": "src/components/docs/GuideContent.tsx",
+      "line": 68,
+      "text": "  const compact = ir.presentation === 'quickstart';",
+      "disposition": "Inactive compatible summary renderer/schema; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-web",
+      "file": "src/lib/docs-contracts.ts",
+      "line": 39,
+      "text": "      presentation: z.literal('quickstart').optional(),",
+      "disposition": "Inactive compatible summary renderer/schema; no canonical page consumes it."
+    },
+    {
+      "repo": "agentpm-examples",
+      "file": "knowledge-packages/agentpm-docs/knowledge/source-docs/v0.1/getting-started/introduction.mdx",
+      "line": 6,
+      "text": "next: getting-started/quickstart",
+      "disposition": "Frozen published Knowledge corpus using concrete v0.1 sources; M17E owns regeneration."
+    },
+    {
+      "repo": "agentpm-examples",
+      "file": "knowledge-packages/agentpm-docs/knowledge/source-docs/v0.1/getting-started/quickstart.mdx",
+      "line": 2,
+      "text": "title: Quickstart",
+      "disposition": "Frozen published Knowledge corpus using concrete v0.1 sources; M17E owns regeneration."
+    },
+    {
+      "repo": "agentpm-examples",
+      "file": "knowledge-packages/agentpm-docs/knowledge/source-docs/v0.1/getting-started/quickstart.mdx",
+      "line": 9,
+      "text": "# Quickstart",
+      "disposition": "Frozen published Knowledge corpus using concrete v0.1 sources; M17E owns regeneration."
+    }
+  ]
+}

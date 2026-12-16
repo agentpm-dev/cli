@@ -1,0 +1,37 @@
+{
+  "heads": {
+    "agentpm": "b6bdcc18f6d6c4b1ef7fd4f14f892fbc9921417b",
+    "agentpm-api": "efc0c6ef5737b9fa96283d1cd9bd718dbf0035f1",
+    "agentpm-web": "b411a4fa347e41fe75cf0ba4c01f0bc517e2093f"
+  },
+  "unchanged_inputs": [
+    {
+      "repo": "agentpm",
+      "baseline": "30eac04",
+      "paths": [
+        "crates",
+        "standards",
+        "schemas"
+      ],
+      "unchanged": true
+    },
+    {
+      "repo": "agentpm-api",
+      "baseline": "c065a75",
+      "paths": [
+        "guide-recipes",
+        "docs/v0.1",
+        "docs/v0.2/_fixtures",
+        "config"
+      ],
+      "unchanged": true
+    }
+  ],
+  "previous_edition_digest": "5b5a3e5b762f23fa1b609367a8b491f1c653448f4acfbca4ec4bc2cf962d6060",
+  "current_edition_digest": "098f3cb20c869134764670f5929426ddc95d58cd6d65601147cb17dfc3e092c1",
+  "changed_markdown_pages": [
+    "index",
+    "concepts/validity-and-readiness",
+    "start/quickstart"
+  ]
+}

@@ -1,0 +1,1080 @@
+--- PR-editorial/_fixtures/maintainer-handoff/maintainer-context.md
++++ integrated/_fixtures/maintainer-handoff/maintainer-context.md
+@@ -0,0 +1 @@
++This workspace is for reviewing supplied maintainer notes. It has no authorization to fetch GitHub data or perform repository writes. Use only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.--- PR-editorial/run/node.md
++++ integrated/run/node.md
+@@ -6,4 +6,31 @@
+ 
+ ## Use the tool from Node
+ 
+-This is an unfinished scaffold for the corresponding historical Quickstart section.
++The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.
++
++Use CLI 0.1.48+, SDK 0.1.18+, Node 20+ and a compatible Python 3.11+ interpreter, and `OPENAI_API_KEY` for the paid summarization request. Install the Tool in the workspace first; SDK loading does not install or repair dependencies.
++
++```bash
++agentpm install @zack/summarize-text@0.1.11
++pnpm add @agentpm/sdk@^0.1.18
++```
++
++Set the model credential in that terminal without committing it. For Node, use an ES module file (for example `example.mjs`). Then inspect this example:
++
++```ts
++import { load, loadAgent } from "@agentpm/sdk";
++
++const summarize = await load("@zack/summarize-text@0.1.11");
++const out = await summarize({ text: "AgentPM makes tools portable across stacks." });
++console.log(out);
++
++// Metadata inspection is separate from execution.
++const agent = await loadAgent("@zack/devwork-copilot@0.1.11");
++console.log(agent.resolvedTools);
++```
++
++The Tool executes through the CLI-managed subprocess runtime. Host language and Tool runtime can differ; required interpreters and installed environments still matter. A subprocess boundary does not establish a security sandbox.
++
++The final metadata inspection requires a separate `agentpm install @zack/devwork-copilot@0.1.11` beforehand. `loadAgent` / `load_agent` inspects the installed definition and resolved Tool identities; it does not start a Harness Run. This replaces the unresolved historical `support-agent@0.1.0` example without treating a missing package as runnable.
++
++For a complete tested Agent Package path, use [Try an Agent Package](/docs/v0.2/start/try-an-agent-package). For an owned local manifest and lockfile, use [Build an Agent Package](/docs/v0.2/start/build-an-agent-package).
+--- PR-editorial/run/python.md
++++ integrated/run/python.md
+@@ -6,4 +6,31 @@
+ 
+ ## Use the tool from Python
+ 
+-This is an unfinished scaffold for the corresponding historical Quickstart section.
++The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.
++
++Use CLI 0.1.48+, SDK 0.1.18+, a compatible Python 3.11+ interpreter, and `OPENAI_API_KEY` for the paid summarization request. Install the Tool in the workspace first; SDK loading does not install or repair dependencies.
++
++```bash
++agentpm install @zack/summarize-text@0.1.11
++python3 -m pip install "agentpm>=0.1.18"
++```
++
++Set the model credential in that terminal without committing it. Use a Python virtual environment for the host SDK. Then inspect this example:
++
++```python
++from agentpm import load, load_agent
++
++summarize = load("@zack/summarize-text@0.1.11")
++out = summarize({"text": "AgentPM makes tools portable across stacks."})
++print(out)
++
++# Metadata inspection is separate from execution.
++agent = load_agent("@zack/devwork-copilot@0.1.11")
++print(agent["resolvedTools"])
++```
++
++The Tool executes through the CLI-managed subprocess runtime. Host language and Tool runtime can differ; required interpreters and installed environments still matter. A subprocess boundary does not establish a security sandbox.
++
++The final metadata inspection requires a separate `agentpm install @zack/devwork-copilot@0.1.11` beforehand. `loadAgent` / `load_agent` inspects the installed definition and resolved Tool identities; it does not start a Harness Run. This replaces the unresolved historical `support-agent@0.1.0` example without treating a missing package as runnable.
++
++For a complete tested Agent Package path, use [Try an Agent Package](/docs/v0.2/start/try-an-agent-package). For an owned local manifest and lockfile, use [Build an Agent Package](/docs/v0.2/start/build-an-agent-package).
+--- PR-editorial/start/build-an-agent-package.md
++++ integrated/start/build-an-agent-package.md
+@@ -2,7 +2,7 @@
+ 
+ In this guide you'll create an Agent Package that prepares a maintainer handoff from a supplied issue note. Unlike [Try an Agent Package](/docs/v0.2/start/try-an-agent-package), where you install someone else's published system, **you'll own the definition and choose its reusable parts**.
+ 
+-An **Agent Package** is a versioned definition of an authored agent system. Its reusable parts are called **Components**. We'll add only three: a Tool that can summarize text, an Instruction Profile that provides behavioral guidance, and a Loop that describes a workflow.
++An **Agent Package** is a versioned definition of an authored agent system. Its reusable parts are called **Components**. We'll add only three: a **Tool** that can summarize text, an **Instruction Profile** that provides behavioral guidance, and a **Loop** that defines phases and transitions.
+ 
+ You'll end with a valid local definition, installed dependencies and an optional first Run through **Harness**, AgentPM's built-in Runner. Publishing to the Registry is **not** required.
+ 
+@@ -65,7 +65,7 @@
+ 
+ For our first task, we want a concise handoff that names the issue, workaround and next action. The Profile is part of the authored definition, but it is not a program you execute independently.
+ 
+-## 4. Add a workflow
++## 4. Add a Loop
+ 
+ A **Loop** describes phases, possible outcomes and transitions. Harness needs a compatible Loop to execute an Agent Package.
+ 
+@@ -95,7 +95,7 @@
+ 
+ Bindings don't create new dependencies, override Loop restrictions or run Tools automatically. They describe intended participation using package identities that the definition already declares.
+ 
+-The `consumer_context` file is supplied by the workspace at execution time. Create `maintainer-context.md` alongside `agent.json`:
++Consumer context is **optional**. This example uses `maintainer-context.md` for workspace guidance, but Harness can run without it. To follow this example, create the file alongside `agent.json`:
+ 
+ ```text
+ Work only from the supplied note. Prepare a concise handoff with the problem,
+@@ -189,21 +189,23 @@
+ }
+ ```
+ 
++This trace policy redacts recognized content fields; it does not hide every string in the report or terminal answer. Review saved files before sharing them.
++
+ Set the OpenAI credential **in your terminal**, not in `agent.json` or the config file. Choose the syntax for your shell.
+ 
+ **Bash (macOS/Linux/WSL):**
+ 
+-```bash
++```bash title="Set model credential"
+ export OPENAI_API_KEY='your-key'
+ ```
+ 
+ **PowerShell (native Windows):**
+ 
+-```powershell
++```powershell title="Set model credential"
+ $env:OPENAI_API_KEY='your-key'
+ ```
+ 
+-These command blocks are part of the source documentation so they remain available in the generated Markdown for text-only readers and AgentPM Developer.
++The PowerShell example shows credential syntax only. The complete Build workflow above uses Bash or WSL. Keep the credential in the terminal used to run Harness.
+ 
+ Check local readiness before executing:
+ 
+@@ -218,7 +220,7 @@
+ Create `prompt.txt` in the workspace:
+ 
+ ```text
+-Prepare a concise maintainer handoff: Changing search filters sometimes hides
++Summarize this handoff for the next maintainer: Changing search filters sometimes hides
+ all results on mobile and desktop. Refreshing restores them. We need a regression
+ test before merging a fix. Explain the problem, workaround and next action using
+ only this note.
+@@ -238,10 +240,12 @@
+ cat first-run.json
+ ```
+ 
+-A terminal status such as `handed_off` may be an appropriate successful outcome if the next task belongs to a maintainer; a provider error or limit failure is not success. The report and associated event trace show what actually happened—don't infer Tool execution from the fact that one was installed.
++A terminal status such as `handed_off` may be an appropriate successful outcome if the next task belongs to a maintainer; a provider error or limit failure is not success. The report and associated event trace show what actually happened; don't infer Tool execution from the fact that one was installed.
+ 
+ For help interpreting the outcome, read [Understand your first Run](/docs/v0.2/start/understand-your-first-run).
+ 
++To use the interactive terminal UI instead, run `agentpm harness --input-file prompt.txt` in the same configured workspace. This opens a new interactive session; it is optional after the headless Run.
++
+ ## 10. What can you change?
+ 
+ You now own `agent.json`, its local files and the authored behavior of your package. Try updating the description, input note or consumer context, then revalidate and rerun.
+--- PR-editorial/start/from-a-template.md
++++ integrated/start/from-a-template.md
+@@ -40,7 +40,7 @@
+ 
+ Required step.
+ 
+-Choose the pinned public Template and create an owned workspace with agentpm new. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.
++Choose the pinned public Template and create an owned workspace with `agentpm new`. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.
+ 
+ **Command** · bash · scaffold.1 · compiled
+ 
+@@ -56,7 +56,7 @@
+ 
+ Required step.
+ 
+-Inspect agent.json, the generated README and the declared shell script. The generated workspace uses two standalone Tools rather than an Agent Package with Harness. Lint and the generated tests check the scaffold without making a model request.
++Review `agent.json`, the generated README and the declared shell script. `agentpm new` installs the declared dependencies and prepares the Python Tool environments. Lint the generated project and run its tests before continuing; these checks do not make a model request.
+ 
+ **Command** · bash · template.prepare-1 · compiled
+ 
+@@ -93,12 +93,6 @@
+ 
+ ```bash
+ export OPENAI_API_KEY=your-key
+-```
+-
+-**Command** · powershell · credential-1.1.powershell · compiled
+-
+-```powershell
+-$env:OPENAI_API_KEY='your-key'
+ ```
+ 
+ Check: The variable is available to the generated workflow.
+--- PR-editorial/start/quickstart.md
++++ integrated/start/quickstart.md
+@@ -1,7 +1,7 @@
+ <a id="guide-title"></a>
+-# Prepare your first maintainer handoff
+-
+-Install a real, versioned Agent Package and use Harness—AgentPM's built-in Runner—to prepare a short maintainer handoff from supplied text. No repository access is needed.
++# Quickstart
++
++Install and run the supplied-text maintainer example. Keep the same workspace throughout.
+ 
+ A concise handoff that identifies disappearing search results, the refresh workaround and the missing regression test. The agent may finish without invoking a Tool. Check the terminal status and recorded report: a handed_off status can be an appropriate successful outcome when the next action belongs to a maintainer; provider or limit failures are not success.
+ 
+@@ -14,8 +14,6 @@
+ - A terminal on macOS or Linux (Homebrew) or Windows (Scoop and PowerShell). If you work in WSL, install and run AgentPM inside WSL; do not mix WSL and native Windows installations. Choose only the commands for your shell.
+ - A compatible local Python 3.11+ and Node 20+ runtime for this selected Agent Package and its dependencies. The CLI installation and version check are shown below.
+ - An OpenAI API key with access to gpt-4o-mini. The example calls a paid model. If a model-backed Tool is invoked, its own usage can add cost.
+-- The first task uses supplied text, not a GitHub repository. No GITHUB_TOKEN or permission to read/write a repository is needed. Avoid using private notes for your first run.
+-- A preflight may report limited Knowledge support for this release's illustrative embeddings; this task doesn't request Knowledge retrieval or Memory changes. Read any diagnostics rather than treating the warning as a guaranteed failure.
+ 
+ This is a paid model-backed example. For the short supplied task with gpt-4o-mini, the existing example's budget estimate is under US$0.01, not a guarantee: provider pricing, model usage and optional model-backed Tool calls can change the actual charge.
+ 
+@@ -55,12 +53,20 @@
+ 
+ Work in a fresh directory on the same machine and in the same shell used for later steps. Install the selected immutable published Agent Package and its dependencies; the resulting agent.lock records resolved versions. This is package installation, not a Run. Public installation does not require an AgentPM login.
+ 
+-**Command** · bash · install.1 · compiled
++**Command** · bash · install.1.bash · compiled
+ 
+ ```bash
+ mkdir agentpm-starter
+ cd agentpm-starter
+ agentpm install @zack/devwork-copilot@0.1.11 --require-signature --require-attestation
++```
++
++**Command** · powershell · install.1.powershell · compiled
++
++```powershell
++mkdir 'agentpm-starter'
++cd 'agentpm-starter'
++agentpm install '@zack/devwork-copilot@0.1.11' --require-signature --require-attestation
+ ```
+ 
+ Check: Installation succeeds and records agent.lock.
+@@ -143,10 +149,18 @@
+ 
+ Preflight reports whether this selected Agent Package, Runner and local environment appear ready; it does not execute the agent. Inspect warnings, fix missing provider credentials or interpreter prerequisites, and rerun preflight before continuing.
+ 
+-**Command** · bash · preflight.1 · compiled
++This example can run with a limited Knowledge-support warning.
++
++**Command** · bash · preflight.1.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --json
++```
++
++**Command** · powershell · preflight.1.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --json
+ ```
+ 
+ Check: Read preflight diagnostics before continuing.
+@@ -163,16 +177,22 @@
+ Save as `starter-prompt.txt`.
+ 
+ ```text
+-Prepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.
+-```
+-
+-**Command** · bash · run.2 · compiled
++Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.
++```
++
++**Command** · bash · run.2.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --headless --input-file starter-prompt.txt --report first-run.json
+ ```
+ 
+-Check: Inspect the report for the actual terminal status; provider and limit failures are not success.
++**Command** · powershell · run.2.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --headless --input-file starter-prompt.txt --report first-run.json
++```
++
++Check: Inspect first-run.json for the actual terminal status; provider and limit failures are not success.
+ 
+ <a id="expected"></a>
+ ## What to expect
+@@ -198,10 +218,16 @@
+ 
+ Inspect first-run.json and its trace_path. Look for the actual terminal status, terminal output and any phases or actions recorded. Harness Run artifacts are separate from the installed package files. The next page shows how to read the report and selected JSONL events.
+ 
+-**Command** · bash · agent.report · compiled
++**Command** · bash · agent.report.bash · compiled
+ 
+ ```bash
+ cat first-run.json
++```
++
++**Command** · powershell · agent.report.powershell · compiled
++
++```powershell
++Get-Content first-run.json
+ ```
+ 
+ Check: Confirm what actually ran rather than assuming a Tool call.
+@@ -213,10 +239,16 @@
+ 
+ Optional: open the interactive Harness interface from the same configured workspace for follow-up prompts. This starts a new interactive session; it is not needed for the successful headless first run.
+ 
+-**Command** · bash · tui.1 · compiled
++**Command** · bash · tui.1.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --input-file starter-prompt.txt
++```
++
++**Command** · powershell · tui.1.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --input-file starter-prompt.txt
+ ```
+ 
+ Check: The terminal UI opens; execution still depends on the selected model and local readiness.
+@@ -228,6 +260,8 @@
+ <a id="next-steps"></a>
+ ## Next steps
+ 
++[start.try-an-agent-package](/docs/v0.2/start/try-an-agent-package)
++
+ [start.understand-your-first-run](/docs/v0.2/start/understand-your-first-run)
+ 
+ [start.build-an-agent-package](/docs/v0.2/start/build-an-agent-package)
+--- PR-editorial/start/try-an-agent-package.md
++++ integrated/start/try-an-agent-package.md
+@@ -14,8 +14,6 @@
+ - A terminal on macOS or Linux (Homebrew) or Windows (Scoop and PowerShell). If you work in WSL, install and run AgentPM inside WSL; do not mix WSL and native Windows installations. Choose only the commands for your shell.
+ - A compatible local Python 3.11+ and Node 20+ runtime for this selected Agent Package and its dependencies. The CLI installation and version check are shown below.
+ - An OpenAI API key with access to gpt-4o-mini. The example calls a paid model. If a model-backed Tool is invoked, its own usage can add cost.
+-- The first task uses supplied text, not a GitHub repository. No GITHUB_TOKEN or permission to read/write a repository is needed. Avoid using private notes for your first run.
+-- A preflight may report limited Knowledge support for this release's illustrative embeddings; this task doesn't request Knowledge retrieval or Memory changes. Read any diagnostics rather than treating the warning as a guaranteed failure.
+ 
+ This is a paid model-backed example. For the short supplied task with gpt-4o-mini, the existing example's budget estimate is under US$0.01, not a guarantee: provider pricing, model usage and optional model-backed Tool calls can change the actual charge.
+ 
+@@ -55,12 +53,20 @@
+ 
+ Work in a fresh directory on the same machine and in the same shell used for later steps. Install the selected immutable published Agent Package and its dependencies; the resulting agent.lock records resolved versions. This is package installation, not a Run. Public installation does not require an AgentPM login.
+ 
+-**Command** · bash · install.1 · compiled
++**Command** · bash · install.1.bash · compiled
+ 
+ ```bash
+ mkdir agentpm-starter
+ cd agentpm-starter
+ agentpm install @zack/devwork-copilot@0.1.11 --require-signature --require-attestation
++```
++
++**Command** · powershell · install.1.powershell · compiled
++
++```powershell
++mkdir 'agentpm-starter'
++cd 'agentpm-starter'
++agentpm install '@zack/devwork-copilot@0.1.11' --require-signature --require-attestation
+ ```
+ 
+ Check: Installation succeeds and records agent.lock.
+@@ -143,10 +149,18 @@
+ 
+ Preflight reports whether this selected Agent Package, Runner and local environment appear ready; it does not execute the agent. Inspect warnings, fix missing provider credentials or interpreter prerequisites, and rerun preflight before continuing.
+ 
+-**Command** · bash · preflight.1 · compiled
++This example can run with a limited Knowledge-support warning.
++
++**Command** · bash · preflight.1.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --json
++```
++
++**Command** · powershell · preflight.1.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --json
+ ```
+ 
+ Check: Read preflight diagnostics before continuing.
+@@ -163,16 +177,22 @@
+ Save as `starter-prompt.txt`.
+ 
+ ```text
+-Prepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.
+-```
+-
+-**Command** · bash · run.2 · compiled
++Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.
++```
++
++**Command** · bash · run.2.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --headless --input-file starter-prompt.txt --report first-run.json
+ ```
+ 
+-Check: Inspect the report for the actual terminal status; provider and limit failures are not success.
++**Command** · powershell · run.2.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --headless --input-file starter-prompt.txt --report first-run.json
++```
++
++Check: Inspect first-run.json for the actual terminal status; provider and limit failures are not success.
+ 
+ <a id="expected"></a>
+ ## What to expect
+@@ -198,10 +218,16 @@
+ 
+ Inspect first-run.json and its trace_path. Look for the actual terminal status, terminal output and any phases or actions recorded. Harness Run artifacts are separate from the installed package files. The next page shows how to read the report and selected JSONL events.
+ 
+-**Command** · bash · agent.report · compiled
++**Command** · bash · agent.report.bash · compiled
+ 
+ ```bash
+ cat first-run.json
++```
++
++**Command** · powershell · agent.report.powershell · compiled
++
++```powershell
++Get-Content first-run.json
+ ```
+ 
+ Check: Confirm what actually ran rather than assuming a Tool call.
+@@ -213,10 +239,16 @@
+ 
+ Optional: open the interactive Harness interface from the same configured workspace for follow-up prompts. This starts a new interactive session; it is not needed for the successful headless first run.
+ 
+-**Command** · bash · tui.1 · compiled
++**Command** · bash · tui.1.bash · compiled
+ 
+ ```bash
+ agentpm harness @zack/devwork-copilot@0.1.11 --input-file starter-prompt.txt
++```
++
++**Command** · powershell · tui.1.powershell · compiled
++
++```powershell
++agentpm harness '@zack/devwork-copilot@0.1.11' --input-file starter-prompt.txt
+ ```
+ 
+ Check: The terminal UI opens; execution still depends on the selected model and local readiness.
+--- PR-editorial/start/understand-your-first-run.md
++++ integrated/start/understand-your-first-run.md
+@@ -22,7 +22,9 @@
+ 
+ The `agent.lock` file records installed package selections. That file is not the Run report, and installation does not mean any Tool was invoked.
+ 
+-The separate `agentpm.harness.json` file configures Harness for your environment, including the selected model, limits and trace settings. The `maintainer-context.md` file limits this example to the supplied note. A configured Runner uses the selected authored definition; it does not rewrite the published Agent Package.
++The separate `agentpm.harness.json` file configures Harness for your environment, including the selected model, limits and trace settings. A configured Runner uses the selected authored definition; it does not rewrite the published Agent Package.
++
++The optional `maintainer-context.md` file provides task-specific guidance: use the note supplied in the prompt to produce a concise maintainer handoff. These are instructions to the Agent, not enforced access restrictions.
+ 
+ A **Loop** describes the possible workflow phases and transitions. **Bindings** describe where declared Components participate. Neither forces every Component to be used on every Run. For deeper definitions, see [Composition](/docs/v0.2/concepts/composition).
+ 
+@@ -51,7 +53,7 @@
+ | Field | What to look for |
+ |---|---|
+ | `agent`, `loop_package` | The selected Agent Package and Loop identities |
+-| `preflight_status`, `diagnostics` | What local readiness checks reported |
++| `preflight_status`, `diagnostics` | Recorded report readiness fields; keep the separate preflight output for complete setup diagnostics |
+ | `terminal_status`, `terminal_output` | How the Run ended and what it returned |
+ | `phase_summaries` | Which phases were entered and their recorded outcomes |
+ | `action_summaries`, `tool_summaries` | Whether semantic actions or Tools actually ran |
+@@ -76,7 +78,7 @@
+ 
+ Harness writes a JSONL trace when tracing is enabled. **JSONL** means *one JSON object per line*. Each line is an event, and the file preserves the recorded order.
+ 
+-The Try configuration uses `trace.level: "normal"` with `trace.content: "redacted"`. This makes the trace suitable for understanding the Run's structure while avoiding the assumption that every prompt or content field is exposed. Redaction does not remove the need to review traces before sharing them.
++The Try configuration uses `trace.level: "normal"` with `trace.content: "redacted"`. This redacts recognized content fields such as Tool arguments, Tool results and terminal-event output while retaining structural metadata. It is field-based redaction, not blanket removal of every string: the report can retain structured answer fields. Review reports and traces before sharing them.
+ 
+ Start by finding the path in the report's `trace_path`; don't guess a path from your Run ID. Open the file in a text editor, or inspect it with the command-line tools available in your environment.
+ 
+@@ -89,7 +91,7 @@
+ | `run_started` | This Run began |
+ | `phase_started` | A particular workflow phase began |
+ | `model_request_completed` | A model request finished; this alone doesn't prove the task succeeded |
+-| `semantic_action_completed` | A requested semantic action completed, if one occurred |
++| `outcome_selected`, `transition_selected` | The chosen phase outcome and its destination |
+ | `phase_result_ready` | A phase reached an explicit result |
+ | `run_completed` | A successful terminal Run event; inspect the corresponding terminal status and output |
+ 
+@@ -103,11 +105,595 @@
+ 
+ ## 6. Explore a complete verified trace (optional)
+ 
+-For this documentation edition, the complete maintainer-handoff fixture must come from **a real, bounded, headless Run of the pinned Try recipe**. It will be published with its sanitized `events.jsonl`, `report.json`, exact input, package/CLI/recipe revisions, trace policy, recorded outcome and an event-by-event written explanation.
+-
+-The fixture is **not yet included in this editorial draft**. Until the verified files are produced and inspected, this page deliberately makes no claim about which specific phases, model calls or Tools occurred in a recorded example. The integration checklist for this batch requires capturing the fixture and adding its durable, accessible source links and annotated events before approval.
+-
+-You can still understand your own Run using the report and trace steps above.
++This example was recorded on **15 December 2026 UTC** using the CLI build identified in the fixture provenance (Rust SDK **0.1.17**), OpenAI `gpt-4o-mini`, `@zack/devwork-copilot@0.1.11` and the exact supplied-text prompt from `try-maintainer-handoff@revision-002`. It completed in **8,200 ms** with **two Harness model calls**, **6,915 reported tokens** (6,779 input and 136 output), **one completed Tool call** and terminal status **`handed_off`**. The report does not record monetary cost.
++
++The full normal/redacted trace has **25 recorded events**. Its original sequence numbers have gaps; the fixture preserves those numbers and all recorded events. Local absolute paths were sanitized, and recognized trace content fields were redacted by Harness. The report retains its structured final answer. The full provenance records file digests and the sanitization policy. Review your own traces before sharing them.
++
++### The observed path
++
++Recorded sequences refer to `session_sequence` in the events, not physical file line numbers. The trace preserves its sequence gaps.
++
++| Recorded sequence | Event | What happened |
++|---|---|---|
++| 1 | `run_started` | Harness began the supplied task. |
++| 5 | `tool_candidates_computed` | Two Tool candidates were available. Availability does not mean invocation. |
++| 13 | `phase_started` | The `inspect-issue` phase began. |
++| 18 | `model_request_completed` | The first model response proposed an `agentpm_tool` action for `@zack/summarize-text`. A proposal alone does not establish execution. |
++| 20–21 | `tool_invoked`, `tool_completed` | Harness invoked the summarization Tool and recorded successful completion. |
++| 25 | `model_request_completed` | After receiving the Tool result, the model proposed `phase_completion` with outcome `handoff`. |
++| 26–27 | `outcome_selected`, `phase_result_ready` | The phase completed with `handoff`. |
++| 28 | `transition_selected` | The Loop selected `$handoff`. |
++| 29 | `run_completed` | Harness returned `handed_off` with the problem, workaround and next action. |
++| 30 | `session_usage_updated` | Usage confirmed two Harness model calls, one Tool call and zero Knowledge, Memory or embedding requests. |
++
++### Full event trace
++
++**events.jsonl**
++
++File: `events.jsonl` · SHA-256: `5ffe4551a49b40d09c0d38f3843f0956fb5c0543254d1d1e0eedec6cd16658c3`
++
++```jsonl
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-1","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":1,"run_sequence":1,"timestamp":"2026-12-15T02:38:39.169598Z","event_type":"run_started","payload":{"payload_type":"lifecycle","message":"Harness run started.","fields":{"input":"[redacted]"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-2","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":2,"run_sequence":2,"timestamp":"2026-12-15T02:38:39.169917Z","event_type":"consumer_context_loaded","payload":{"payload_type":"lifecycle","message":"Consumer context loaded for this Run.","fields":{"approximate_tokens":63,"byte_size":249,"path":"<workspace>/maintainer-context.md","sha256":"sha256:ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-3","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":3,"run_sequence":3,"timestamp":"2026-12-15T02:38:39.170083Z","event_type":"phase_enter_requested","phase_execution_id":"phase-exec-1","payload":{"payload_type":"phase","phase_id":"inspect-issue"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-4","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":4,"run_sequence":4,"timestamp":"2026-12-15T02:38:39.170186Z","event_type":"effective_phase_computed","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Effective phase computed.","fields":{"active_profiles":"[redacted]","capability_descriptors":[{"action_kind":"phase_completion","description":"Complete the phase with one authored outcome: draft-comment, handoff.","identity":"inspect-issue/completion","source":"loop"},{"action_kind":"agentpm_tool","description":"Summarize long text to a concise abstract.","identity":"@zack/summarize-text","source":"agent_binding"},{"action_kind":"skill_resource_read","description":"Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through. Available resources: entrypoint, references/tool-contract.md, references/triage-decision-cues.md, references/examples.md.","identity":"@zack/issue-triage-playbook","source":"agent_binding"},{"action_kind":"agentpm_tool","description":"Read and update GitHub issues using a compact, agent-friendly action surface.","identity":"@zack/github-issues","source":"skill:@zack/issue-triage-playbook"},{"action_kind":"memory_read","description":"The current durable maintainer profile for triage and review preferences. Memory read for `@zack/devwork-maintainer-state`/`maintainer_profile`. Modes: key. For document spaces, key reads the current scoped document and does not require record_id. Record types: maintainer_preference@1.0.0. Scope is resolved by Harness.","identity":"@zack/devwork-maintainer-state/maintainer_profile","source":"agent_binding"},{"action_kind":"memory_write","description":"The current durable maintainer profile for triage and review preferences. Memory write for `@zack/devwork-maintainer-state`/`maintainer_profile`. Operations: create when no current document exists, upsert to replace the current document, update, delete, archive. Record types: maintainer_preference@1.0.0. Provide record content only; Harness owns id, scope, envelope, timestamps, ordinal, and provenance.","identity":"@zack/devwork-maintainer-state/maintainer_profile","source":"agent_binding"},{"action_kind":"memory_read","description":"Current active maintainer threads for one repository. Memory read for `@zack/devwork-maintainer-state`/`active_work_threads`. Modes: filter. Record types: work_thread@1.0.0. Scope is resolved by Harness.","identity":"@zack/devwork-maintainer-state/active_work_threads","source":"agent_binding"},{"action_kind":"memory_write","description":"Current active maintainer threads for one repository. Memory write for `@zack/devwork-maintainer-state`/`active_work_threads`. Operations: create, upsert, update, delete, archive where permitted by constraints. Record types: work_thread@1.0.0. Provide record content only; Harness owns id, scope, envelope, timestamps, ordinal, and provenance.","identity":"@zack/devwork-maintainer-state/active_work_threads","source":"agent_binding"}],"phase_id":"inspect-issue","profile_candidates":["@zack/devwork-maintainer-style"],"suppressed_capabilities":[{"identity":"@zack/devwork-maintainer-guide","kind":"knowledge","reason":"installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true","source":"agent_binding"}],"suppressed_profiles":[]}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-5","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":5,"run_sequence":5,"timestamp":"2026-12-15T02:38:39.170419Z","event_type":"tool_candidates_computed","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Tool candidates computed.","fields":{"phase_id":"inspect-issue","ready":[{"action_kind":"agentpm_tool","description":"Summarize long text to a concise abstract.","identity":"@zack/summarize-text","source":"agent_binding"},{"action_kind":"agentpm_tool","description":"Read and update GitHub issues using a compact, agent-friendly action surface.","identity":"@zack/github-issues","source":"skill:@zack/issue-triage-playbook"}],"suppressed":[]}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-6","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":6,"run_sequence":6,"timestamp":"2026-12-15T02:38:39.170506Z","event_type":"knowledge_surface_unavailable","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"knowledge_request","identity":"@zack/devwork-maintainer-guide","status":"unavailable","fields":{"reason":"installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true","source":"agent_binding"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-7","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":7,"run_sequence":7,"timestamp":"2026-12-15T02:38:39.170577Z","event_type":"memory_surface_ready","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"memory","identity":"@zack/devwork-maintainer-state/maintainer_profile","status":"available","fields":{"model":"document","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","record_types":["maintainer_preference"],"retrieval_modes":["key"],"runtime":"local","scope_keys":["user"],"source":"agent_binding","space":"maintainer_profile"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-8","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":8,"run_sequence":8,"timestamp":"2026-12-15T02:38:39.170650Z","event_type":"memory_surface_ready","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"memory","identity":"@zack/devwork-maintainer-state/active_work_threads","status":"available","fields":{"model":"collection","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","record_types":["work_thread"],"retrieval_modes":["filter"],"runtime":"local","scope_keys":["user","repository"],"source":"agent_binding","space":"active_work_threads"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-9","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":9,"run_sequence":9,"timestamp":"2026-12-15T02:38:39.170722Z","event_type":"memory_operation_eligible","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Memory lifecycle operation is participating in this phase.","fields":{"operation":"delete_maintainer_state","operation_type":"delete","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","referenced_spaces":["active_work_threads","follow_up_notes","maintainer_profile"],"runtime":"local","scope_keys":["repository","user"],"source":"agent_binding","trigger":{"type":"external"}}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-10","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":10,"run_sequence":10,"timestamp":"2026-12-15T02:38:39.170795Z","event_type":"memory_operation_eligible","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Memory lifecycle operation is participating in this phase.","fields":{"operation":"refresh_work_thread","operation_type":"transform","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","referenced_spaces":["active_work_threads"],"runtime":"local","scope_keys":["repository","user"],"source":"agent_binding","trigger":{"every":"P14D","type":"interval"}}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-11","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":11,"run_sequence":11,"timestamp":"2026-12-15T02:38:39.170865Z","event_type":"memory_operation_eligible","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Memory lifecycle operation is participating in this phase.","fields":{"operation":"consolidate_follow_up_notes","operation_type":"consolidate","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","referenced_spaces":["active_work_threads","follow_up_notes"],"runtime":"local","scope_keys":["repository","user"],"source":"agent_binding","trigger":{"space":"follow_up_notes","threshold":4,"type":"record_count"}}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-12","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":12,"run_sequence":12,"timestamp":"2026-12-15T02:38:39.170938Z","event_type":"skill_activated","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"skill_resource_read","identity":"@zack/issue-triage-playbook","status":"available","fields":{"resources":["entrypoint","references/tool-contract.md","references/triage-decision-cues.md","references/examples.md"],"source":"agent_binding"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-13","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":13,"run_sequence":13,"timestamp":"2026-12-15T02:38:39.170987Z","event_type":"phase_started","phase_execution_id":"phase-exec-1","payload":{"payload_type":"phase","phase_id":"inspect-issue"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-14","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":14,"run_sequence":14,"timestamp":"2026-12-15T02:38:39.173471Z","event_type":"memory_trigger_evaluated","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Memory lifecycle trigger evaluated.","fields":{"eligible":false,"operation":"refresh_work_thread","package":"@zack/devwork-maintainer-state","package_version":"0.1.1","trigger":{"every":"P14D","type":"interval"}}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-17","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":17,"run_sequence":17,"timestamp":"2026-12-15T02:38:39.174122Z","event_type":"model_request_started","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Model request started.","fields":{"phase_id":"inspect-issue"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-18","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":18,"run_sequence":18,"timestamp":"2026-12-15T02:38:41.501184Z","event_type":"model_request_completed","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Model request completed.","fields":{"finish_reason":"tool_calls","proposed_actions":[{"action_kind":"agentpm_tool","fields":{"arguments":"[redacted]"},"id":"provider-action-1","identity":"@zack/summarize-text"}],"semantic_actions":1}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-20","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":20,"run_sequence":20,"timestamp":"2026-12-15T02:38:41.502705Z","event_type":"tool_invoked","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"agentpm_tool","identity":"@zack/summarize-text","status":"requested","fields":{"arguments":"[redacted]","attempt":1,"source":"agent_binding"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-21","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":21,"run_sequence":21,"timestamp":"2026-12-15T02:38:45.278360Z","event_type":"tool_completed","phase_execution_id":"phase-exec-1","payload":{"payload_type":"action","action_kind":"agentpm_tool","identity":"@zack/summarize-text","status":"completed","fields":{"arguments":"[redacted]","attempt":1,"result":"[redacted]","source":"agent_binding"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-24","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":24,"run_sequence":24,"timestamp":"2026-12-15T02:38:45.279259Z","event_type":"model_request_started","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Model request started.","fields":{"phase_id":"inspect-issue"}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-25","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":25,"run_sequence":25,"timestamp":"2026-12-15T02:38:47.368003Z","event_type":"model_request_completed","phase_execution_id":"phase-exec-1","payload":{"payload_type":"lifecycle","message":"Model request completed.","fields":{"finish_reason":"tool_calls","proposed_actions":[{"action_kind":"phase_completion","fields":{"outcome":"handoff","output":"[redacted]"},"id":"provider-action-1","identity":"handoff"}],"semantic_actions":1}}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-26","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":26,"run_sequence":26,"timestamp":"2026-12-15T02:38:47.368754Z","event_type":"outcome_selected","phase_execution_id":"phase-exec-1","payload":{"payload_type":"phase","phase_id":"inspect-issue","outcome":"handoff"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-27","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":27,"run_sequence":27,"timestamp":"2026-12-15T02:38:47.369127Z","event_type":"phase_result_ready","phase_execution_id":"phase-exec-1","payload":{"payload_type":"phase","phase_id":"inspect-issue","outcome":"handoff","output":"[redacted]"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-28","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":28,"run_sequence":28,"timestamp":"2026-12-15T02:38:47.369669Z","event_type":"transition_selected","payload":{"payload_type":"phase","phase_id":"inspect-issue","outcome":"handoff","transition_to":"$handoff"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-29","session_id":"sess-18f14cefd0138b18-1","run_id":"run-18f14cefd013a288-2","session_sequence":29,"run_sequence":29,"timestamp":"2026-12-15T02:38:47.370165Z","event_type":"run_completed","payload":{"payload_type":"terminal","status":"handed_off","output":"[redacted]"}}
++{"schema_version":1,"event_id":"evt-sess-18f14cefd0138b18-1-30","session_id":"sess-18f14cefd0138b18-1","session_sequence":30,"timestamp":"2026-12-15T02:38:47.370472Z","event_type":"session_usage_updated","payload":{"payload_type":"usage","run_usage":{"model_calls":2,"tokens":{"input_tokens":6779,"output_tokens":136,"total_tokens":6915},"accepted_semantic_actions":2,"tool_calls":1,"tool_retries":0,"knowledge_requests":0,"memory_requests":0,"embedding_requests":0,"duration_ms":8200,"cost":{"amount":null,"currency":null}},"session_usage":{"started_runs":1,"completed_runs":1,"model_calls":2,"tokens":{"input_tokens":6779,"output_tokens":136,"total_tokens":6915},"accepted_semantic_actions":2,"tool_calls":1,"tool_retries":0,"knowledge_requests":0,"memory_requests":0,"embedding_requests":0,"duration_ms":8200,"cost":{"amount":null,"currency":null}}}}
++```
++
++The answer covered the disappearing search results, refresh workaround and regression test. Only **one phase** ran; this example did not traverse the entire Loop, read a repository or modify Memory. `action_summaries` and `tool_summaries` both record the completed `@zack/summarize-text` invocation.
++
++The model chose the Tool naturally from the summarization request. Future Runs can take a different path; a good handoff does not require a Tool call every time. The provider's `finish_reason: "tool_calls"` is not sufficient evidence by itself. Here, the separate `tool_invoked` and `tool_completed` events establish that a Tool actually ran.
++
++The reported token totals cover Harness model requests. A model-backed Tool can make its own paid requests; do not treat the Harness totals as a complete bill for the workflow.
++
++### Recorded report
++
++**report.json**
++
++File: `report.json` · SHA-256: `75ddc40e6e8ffaa1cb44f95872eb1c488bb2dddec5c26ec79ad4d6c0b172e040`
++
++```json
++{
++  "action_summaries": [
++    {
++      "action_kind": "agentpm_tool",
++      "identity": "@zack/summarize-text",
++      "status": "completed"
++    }
++  ],
++  "agent": {
++    "name": "@zack/devwork-copilot",
++    "version": "0.1.11"
++  },
++  "approval_summary": {
++    "checkpoints": 0
++  },
++  "cancellation_summary": {},
++  "checkpoint_summaries": [],
++  "consumer_context": {
++    "approximate_tokens": 63,
++    "byte_size": 249,
++    "content_included": false,
++    "path": "maintainer-context.md",
++    "sha256": "sha256:ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20",
++    "status": "loaded"
++  },
++  "diagnostics": [],
++  "duration_ms": 8200,
++  "ended_at": "2026-12-15T02:38:47.369985Z",
++  "error_count": 0,
++  "knowledge_summaries": [],
++  "loop_package": {
++    "name": "devwork-triage-loop",
++    "version": "0.1.1"
++  },
++  "mcp_summaries": [],
++  "memory_summaries": [],
++  "phase_summaries": [
++    {
++      "outcome": "handoff",
++      "phase_execution_id": "phase-exec-1",
++      "phase_id": "inspect-issue",
++      "status": "completed"
++    }
++  ],
++  "preflight_status": "ready",
++  "repair_count": 0,
++  "report_version": 1,
++  "retry_count": 0,
++  "run_id": "run-18f14cefd013a288-2",
++  "runtime": {},
++  "runtime_sources": {},
++  "scope_summaries": [],
++  "session_id": "sess-18f14cefd0138b18-1",
++  "started_at": "2026-12-15T02:38:39.169975Z",
++  "terminal_output": {
++    "next_action": "Implement a regression test before merging a proposed fix to ensure the integrity of the search feature.",
++    "problem": "Search filters sometimes cause all results to disappear on both mobile and desktop platforms. This has been reproduced reliably.",
++    "workaround": "Refreshing the page restores the previously visible results."
++  },
++  "terminal_status": "handed_off",
++  "tool_summaries": [
++    {
++      "count": 1,
++      "identity": "@zack/summarize-text",
++      "operation_kind": "agentpm_tool",
++      "status": "completed"
++    }
++  ],
++  "trace_path": "<runtime-state>/events.jsonl",
++  "usage": {
++    "accepted_semantic_actions": 2,
++    "cost": {
++      "amount": null,
++      "currency": null
++    },
++    "duration_ms": 8200,
++    "embedding_requests": 0,
++    "knowledge_requests": 0,
++    "memory_requests": 0,
++    "model_calls": 2,
++    "tokens": {
++      "input_tokens": 6779,
++      "output_tokens": 136,
++      "total_tokens": 6915
++    },
++    "tool_calls": 1,
++    "tool_retries": 0
++  }
++}
++```
++
++### Exact prompt
++
++**starter-prompt.txt**
++
++File: `starter-prompt.txt` · SHA-256: `c7b9e1e5d88d32825707a189eef58c8f27378cadf30d7e64884de36b414b54f0`
++
++```text
++Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.
++```
++
++### Harness configuration
++
++**agentpm.harness.json**
++
++File: `agentpm.harness.json` · SHA-256: `98f2ee885793af0c74b8c12226aed880bd87f5465bc3fcd4cc06cd8feddc48fa`
++
++```json
++{
++  "version": 1,
++  "model": {
++    "provider": "openai",
++    "model": "gpt-4o-mini"
++  },
++  "scopes": {
++    "user": "local-maintainer",
++    "repository": "example/repository"
++  },
++  "runtime": {
++    "limits": {
++      "max_steps": 3,
++      "max_model_calls_per_phase": 3,
++      "max_actions_per_phase": 4,
++      "max_tool_call_repairs": 0,
++      "max_structured_output_repairs": 0,
++      "max_memory_operation_repairs": 0
++    }
++  },
++  "trace": {
++    "enabled": true,
++    "level": "normal",
++    "content": "redacted"
++  }
++}
++```
++
++### Supplied consumer context
++
++**maintainer-context.md**
++
++File: `maintainer-context.md` · SHA-256: `ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20`
++
++```text
++This workspace is for reviewing supplied maintainer notes. It has no authorization to fetch GitHub data or perform repository writes. Use only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.
++```
++
++### Executed recipe snapshot
++
++**executed-recipe.json**
++
++File: `executed-recipe.json` · SHA-256: `1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f`
++
++```json
++{
++  "schema_version": 2,
++  "id": "try-maintainer-handoff",
++  "revision": 2,
++  "kind": "agent-try",
++  "title": "Prepare your first maintainer handoff",
++  "description": "Install a real, versioned Agent Package and use Harness—AgentPM's built-in Runner—to prepare a short maintainer handoff from supplied text. No repository access is needed.",
++  "objective": "A concise handoff that identifies disappearing search results, the refresh workaround and the missing regression test. The agent may finish without invoking a Tool. Check the terminal status and recorded report: a handed_off status can be an appropriate successful outcome when the next action belongs to a maintainer; provider or limit failures are not success.",
++  "release_source": "try-maintainer-handoff/release.json",
++  "prerequisites": [
++    "A terminal on macOS or Linux (Homebrew) or Windows (Scoop and PowerShell). If you work in WSL, install and run AgentPM inside WSL; do not mix WSL and native Windows installations. Choose only the commands for your shell.",
++    "A compatible local Python 3.11+ and Node 20+ runtime for this selected Agent Package and its dependencies. The CLI installation and version check are shown below.",
++    "An OpenAI API key with access to gpt-4o-mini. The example calls a paid model. If a model-backed Tool is invoked, its own usage can add cost."
++  ],
++  "cost_note": "This is a paid model-backed example. For the short supplied task with gpt-4o-mini, the existing example's budget estimate is under US$0.01, not a guarantee: provider pricing, model usage and optional model-backed Tool calls can change the actual charge.",
++  "expected_outcome": "A concise handoff that identifies disappearing search results, the refresh workaround and the missing regression test. The agent may finish without invoking a Tool. Check the terminal status and recorded report: a handed_off status can be an appropriate successful outcome when the next action belongs to a maintainer; provider or limit failures are not success.",
++  "inputs": {
++    "model": {
++      "provider": "openai",
++      "model": "gpt-4o-mini"
++    },
++    "scopes": {
++      "user": "local-maintainer",
++      "repository": "example/repository"
++    },
++    "limits": {
++      "max_steps": 3,
++      "max_model_calls_per_phase": 3,
++      "max_actions_per_phase": 4
++    },
++    "prompt": "Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
++    "consumer_context": "This workspace is for reviewing supplied maintainer notes. It has no authorization to fetch GitHub data or perform repository writes. Use only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.",
++    "workspace": "agentpm-starter"
++  },
++  "steps": [
++    {
++      "id": "cli-install",
++      "title": "Install and verify the AgentPM CLI",
++      "explanation": "Choose one CLI installation command for your platform. On macOS/Linux use Homebrew in a Bash-compatible shell; on native Windows use Scoop in PowerShell. If you use Windows Subsystem for Linux, install the CLI and run all later steps inside WSL instead of switching between shells. Verify the CLI version afterward. These are setup commands, not Agent Package execution.",
++      "optional": false,
++      "check": "`agentpm --version` shows a CLI version compatible with this recipe (0.1.47 or later). Stop and fix CLI installation before proceeding.",
++      "actions": [
++        {
++          "type": "authored-command",
++          "snippet": {
++            "id": "cli-install.bash",
++            "role": "command",
++            "language": "bash",
++            "shell": "bash",
++            "text": "brew tap agentpm-dev/tap\nbrew install agentpm",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        },
++        {
++          "type": "authored-command",
++          "snippet": {
++            "id": "cli-install.powershell",
++            "role": "command",
++            "language": "powershell",
++            "shell": "powershell",
++            "text": "scoop bucket add agentpm https://github.com/agentpm-dev/scoop-bucket\nscoop install agentpm",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        },
++        {
++          "type": "authored-command",
++          "snippet": {
++            "id": "cli-version",
++            "role": "command",
++            "language": "bash",
++            "shell": "bash",
++            "text": "agentpm --version",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        }
++      ]
++    },
++    {
++      "id": "install",
++      "title": "Install in a new workspace",
++      "explanation": "Work in a fresh directory on the same machine and in the same shell used for later steps. Install the selected immutable published Agent Package and its dependencies; the resulting agent.lock records resolved versions. This is package installation, not a Run. Public installation does not require an AgentPM login.",
++      "check": "Installation succeeds and records agent.lock.",
++      "actions": [
++        {
++          "type": "install-agent"
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "configure",
++      "title": "Configure the Runner",
++      "explanation": "Save both shown files inside the installed workspace using your text editor. The Harness configuration selects the model, limits and redacted trace policy. The consumer context explicitly limits the first task to supplied notes; it does not authorize GitHub access or repository writes. Keep credentials outside these files.",
++      "check": "The model, limits, scopes and consumer context match the files shown.",
++      "actions": [
++        {
++          "type": "write-file",
++          "path": "agentpm.harness.json",
++          "content": "{\n  \"version\": 1,\n  \"model\": {\n    \"provider\": \"openai\",\n    \"model\": \"gpt-4o-mini\"\n  },\n  \"scopes\": {\n    \"user\": \"local-maintainer\",\n    \"repository\": \"example/repository\"\n  },\n  \"runtime\": {\n    \"limits\": {\n      \"max_steps\": 3,\n      \"max_model_calls_per_phase\": 3,\n      \"max_actions_per_phase\": 4,\n      \"max_tool_call_repairs\": 0,\n      \"max_structured_output_repairs\": 0,\n      \"max_memory_operation_repairs\": 0\n    }\n  },\n  \"trace\": {\n    \"enabled\": true,\n    \"level\": \"normal\",\n    \"content\": \"redacted\"\n  }\n}",
++          "role": "configuration",
++          "language": "json"
++        },
++        {
++          "type": "write-file",
++          "path": "maintainer-context.md",
++          "content": "This workspace is for reviewing supplied maintainer notes. It has no authorization to fetch GitHub data or perform repository writes. Use only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.",
++          "role": "source-file",
++          "language": "text"
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "credential",
++      "title": "Set the model credential",
++      "explanation": "Set the credential in the same terminal. Choose the syntax for your shell. Do not commit credentials.",
++      "check": "The selected provider can read the credential in this terminal.",
++      "actions": [
++        {
++          "type": "credential",
++          "name": "OPENAI_API_KEY"
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "preflight",
++      "title": "Check Runner readiness",
++      "explanation": "Preflight reports whether this selected Agent Package, Runner and local environment appear ready; it does not execute the agent. Inspect warnings, fix missing provider credentials or interpreter prerequisites, and rerun preflight before continuing.",
++      "check": "Read preflight diagnostics before continuing.",
++      "actions": [
++        {
++          "type": "harness-preflight"
++        }
++      ],
++      "optional": false,
++      "note": "This example can run with a limited Knowledge-support warning."
++    },
++    {
++      "id": "run",
++      "title": "Run the supplied task",
++      "explanation": "Save the supplied prompt to starter-prompt.txt, then execute one headless Harness Run from the same workspace. The result is based only on the note in the prompt. Harness writes a structured report at first-run.json and a JSONL event trace in the local runtime state directory.",
++      "check": "Inspect first-run.json for the actual terminal status; provider and limit failures are not success.",
++      "actions": [
++        {
++          "type": "write-file",
++          "path": "starter-prompt.txt",
++          "content": "Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
++          "role": "source-file",
++          "language": "text"
++        },
++        {
++          "type": "harness-headless"
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "expected",
++      "title": "What to expect",
++      "explanation": "The wording is model-dependent, but it should cover the problem, workaround and action from the supplied note. Do not infer that any particular Tool ran merely because it was installed or declared. Compare the output and report with this illustrative example.",
++      "check": "The wording may vary; handed_off means the next step belongs to a maintainer.",
++      "actions": [
++        {
++          "type": "expected-output",
++          "snippet": {
++            "id": "agent.example",
++            "text": "Problem: Changing search filters can hide all results on mobile and desktop.\nWorkaround: Refresh the page to restore the results.\nNext action: Add a regression test before merging the fix.",
++            "role": "expected-output",
++            "language": "text",
++            "shell": "none",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "report",
++      "title": "Inspect the Run report",
++      "explanation": "Inspect first-run.json and its trace_path. Look for the actual terminal status, terminal output and any phases or actions recorded. Harness Run artifacts are separate from the installed package files. The next page shows how to read the report and selected JSONL events.",
++      "check": "Confirm what actually ran rather than assuming a Tool call.",
++      "actions": [
++        {
++          "type": "inspect-output",
++          "snippet": {
++            "id": "agent.report.bash",
++            "text": "cat first-run.json",
++            "role": "command",
++            "language": "bash",
++            "shell": "bash",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        },
++        {
++          "type": "inspect-output",
++          "snippet": {
++            "id": "agent.report.powershell",
++            "text": "Get-Content first-run.json",
++            "role": "command",
++            "language": "powershell",
++            "shell": "powershell",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
++        }
++      ],
++      "optional": false
++    },
++    {
++      "id": "tui",
++      "title": "Use the interactive TUI",
++      "explanation": "Optional: open the interactive Harness interface from the same configured workspace for follow-up prompts. This starts a new interactive session; it is not needed for the successful headless first run.",
++      "check": "The terminal UI opens; execution still depends on the selected model and local readiness.",
++      "actions": [
++        {
++          "type": "harness-tui"
++        }
++      ],
++      "optional": true
++    }
++  ],
++  "next_pages": [
++    "start.understand-your-first-run",
++    "start.build-an-agent-package"
++  ],
++  "execution_shells": [
++    "bash",
++    "powershell"
++  ]
++}
++```
++
++### How this example was recorded
++
++The optional `provenance.json` file records the package and CLI build, model, input files, sanitization and file hashes used to capture this example. You do not need it to follow the Run.
++
++**provenance.json**
++
++File: `provenance.json` · SHA-256: `5662ed6b710ed5f69455d3a838f8ae5381bb28af53488847a5725edb62f5ca9d`
++
++```json
++{
++  "schema_version": 1,
++  "recorded_at": "2026-12-15T02:38:39.169975Z",
++  "package": {
++    "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
++    "kind": "agent",
++    "name": "@zack/devwork-copilot",
++    "version": "0.1.11"
++  },
++  "manifest_sha256": "909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
++  "recipe_ref": "try-maintainer-handoff@revision-002",
++  "recipe_sha256": "1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f",
++  "recipe_sha256_at_execution": "1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f",
++  "recipe_source_at_execution": "Reviewed working-tree revision-002; exact recipe snapshot is included",
++  "recipe_changes_after_execution": "None; exact required files are checked against the final compiler output.",
++  "cli_version": "0.1.48",
++  "rust_sdk_version": "0.1.17",
++  "provider": "openai",
++  "model": "gpt-4o-mini",
++  "cli_binary_sha256": "eff727c80da1cd20ee91d769306baef411d1a70761f553963a18ecb5cfad0b00",
++  "cli_build": "Local build of CLI 0.1.48 with the owner-authorized report-identity fix; not claimed as an already released binary.",
++  "cli_source_revision": "038e6c5e88c56fe69b90b4f59e113db1a27997e9",
++  "cli_runtime_patch_sha256": "86d8c5dfecc6faf7443b3d5b185005e6d6394960d163b9a8aeef8fd6108dad54",
++  "host_sdks": "No Node or Python host SDK was used; execution was through the locally built CLI identified above.",
++  "manifest_origin": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11",
++  "source_revision": "public-release-0.1.11",
++  "license": "MIT",
++  "command": "agentpm harness @zack/devwork-copilot@0.1.11 --headless --input-file starter-prompt.txt --report first-run.json",
++  "trace_policy": {
++    "enabled": true,
++    "level": "normal",
++    "content": "redacted"
++  },
++  "terminal_status": "handed_off",
++  "phase_summaries": [
++    {
++      "outcome": "handoff",
++      "phase_execution_id": "phase-exec-1",
++      "phase_id": "inspect-issue",
++      "status": "completed"
++    }
++  ],
++  "event_count": 25,
++  "event_types": [
++    "run_started",
++    "consumer_context_loaded",
++    "phase_enter_requested",
++    "effective_phase_computed",
++    "tool_candidates_computed",
++    "knowledge_surface_unavailable",
++    "memory_surface_ready",
++    "memory_surface_ready",
++    "memory_operation_eligible",
++    "memory_operation_eligible",
++    "memory_operation_eligible",
++    "skill_activated",
++    "phase_started",
++    "memory_trigger_evaluated",
++    "model_request_started",
++    "model_request_completed",
++    "tool_invoked",
++    "tool_completed",
++    "model_request_started",
++    "model_request_completed",
++    "outcome_selected",
++    "phase_result_ready",
++    "transition_selected",
++    "run_completed",
++    "session_usage_updated"
++  ],
++  "usage": {
++    "accepted_semantic_actions": 2,
++    "cost": {
++      "amount": null,
++      "currency": null
++    },
++    "duration_ms": 8200,
++    "embedding_requests": 0,
++    "knowledge_requests": 0,
++    "memory_requests": 0,
++    "model_calls": 2,
++    "tokens": {
++      "input_tokens": 6779,
++      "output_tokens": 136,
++      "total_tokens": 6915
++    },
++    "tool_calls": 1,
++    "tool_retries": 0
++  },
++  "observations": [
++    "One completed inspect-issue phase selected handoff and transitioned to $handoff.",
++    "One @zack/summarize-text Tool invocation completed. No Knowledge, Memory or embedding request occurred.",
++    "The first model response proposed agentpm_tool; tool_invoked/tool_completed confirm execution. The second model response proposed phase_completion. Provider finish_reason tool_calls alone is not proof of Tool execution.",
++    "The corrected report preserves the selected @zack/devwork-copilot@0.1.11 identity from the resolved runtime snapshot.",
++    "The normal trace contains 25 lines with original sequence gaps; sequences and event semantics were not rewritten.",
++    "The report does not record monetary cost; no observed dollar cost is claimed.",
++    "The released CLI may use locally cached Registry credentials for installation; this is not an anonymous installation test."
++  ],
++  "sanitization": {
++    "policy": "Full files retained; only local absolute paths replaced with <runtime-state>, <workspace> or <home>. Recognized trace content fields were redacted by Harness; structured report answers remain visible. No event was removed or fabricated.",
++    "raw_report_sha256": "79b4075c24bce30465d15058d64957e30b7f09c0f3f833d51a77a9b9cb214d14",
++    "raw_trace_sha256": "e5ed52a03e62ff9a908b9a7005298ba46ce0dd75ca1f7db753995923a98e837c"
++  },
++  "files": {
++    "report.json": "75ddc40e6e8ffaa1cb44f95872eb1c488bb2dddec5c26ec79ad4d6c0b172e040",
++    "events.jsonl": "5ffe4551a49b40d09c0d38f3843f0956fb5c0543254d1d1e0eedec6cd16658c3",
++    "starter-prompt.txt": "c7b9e1e5d88d32825707a189eef58c8f27378cadf30d7e64884de36b414b54f0",
++    "agentpm.harness.json": "98f2ee885793af0c74b8c12226aed880bd87f5465bc3fcd4cc06cd8feddc48fa",
++    "maintainer-context.md": "ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20",
++    "executed-recipe.json": "1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f"
++  }
++}
++```
++
++You can [read the recorded report](#recorded-report) or [inspect the full event trace](#full-event-trace) independently. Each file can be downloaded or read as complete structured text; no screenshot or browser script is needed to interpret it.
+ 
+ ## 7. What to explore next
+ 
