@@ -677,6 +677,78 @@ isolated production build pass. Thirty-seven historical sections, twenty interna
 links and all 715 fragment destinations are accounted for. Owner visual/editorial
 acceptance passed on 2026-12-16. Full Claude review passed with no findings
 (owner-reported 2026-12-16); all hosted CI passed, also owner-confirmed on
-2026-12-16. Batch 4 acceptance is complete. Owner merges and subsequent local
-branch switching remain pending; no CI run IDs/SHAs were independently fetched. Public latest
+2026-12-16. Batch 4 acceptance is complete. The owner confirmed both PRs merged; CLI, Registry and web local checkouts
+are on `feature/category-hardening` and synchronized with origin. No CI run
+IDs/SHAs were independently fetched. Public latest
 remains v0.1; v0.2 stays staged, and remaining reference/release work is not closed.
+
+
+### M17C Batch 5 Checkpoint A builder verification — 2026-12-17
+
+Discover packages and Install and update are integrated into protected staged v0.2.
+Released CLI 0.1.48 installs the actual Devwork 0.1.11 eight-package graph and a
+separate authored consumer, with exact/range selection, unchanged frozen locks,
+explicit range replacement, and refresh repairing altered extracted content.
+The direct frozen command repeats its package spec; a bare command without a
+local manifest is correctly rejected. Registry selection and PostgreSQL docs/Explore
+tests, compiler/export/SSR parity, native formatting/static checks and responsive
+no-JavaScript/browser accessibility receipts are recorded in
+[m17c-batch5-a-verification.md](m17c-batch5-a-verification.md). Owner checkpoint
+review is pending; B/C, independent review and hosted CI are not inferred.
+Public latest remains v0.1, and v0.2 is not promoted.
+
+**Checkpoint A owner acceptance (2026-12-17):** Visual and editorial approval passed
+for both pages, including all copy/terminology follow-ups. The owner authorized
+Checkpoint B; whole-batch independent review, hosted CI and Checkpoint C remain open.
+
+
+### M17C Batch 5 Checkpoint B builder verification — 2026-12-17
+
+Kind-neutral publishing, immutable successors and sharing are builder-verified.
+Released CLI 0.1.48 strict-lints, dry-runs and saves bundles for all eight kinds,
+including both Tool runtimes, on isolated source copies. Actual upload/finalize
+paths and immutable/idempotent outcomes are exercised only in local fixtures
+and disposable PostgreSQL with in-memory storage. The real production Devwork
+0.1.11 exact/latest share controls supplied the documented snippet and PNG.
+Complete Markdown/SSR/image fallback, 72 responsive/no-JS browser page visits,
+eight scoped axe checks, source/retention/link audits and relevant format/static
+checks pass. See [Checkpoint B verification](m17c-batch5-b-verification.md).
+Owner B acceptance, Checkpoint C, full-batch independent review, hosted CI and
+public promotion remain open; no public package was published.
+
+**Checkpoint B owner acceptance (2026-12-17):** Visual/editorial approval passed,
+including the final publication, namespace and enforced-immutability copy. The
+owner authorized C; independent review, hosted CI and public promotion stay open.
+
+### M17C Batch 5 complete builder integration — 2026-12-17
+
+Owner visual/editorial acceptance for A/B/C is complete; C was approved on
+2026-12-17. Checkpoint C builder verification is complete. Full independent
+Claude review passed with no findings, owner-confirmed on 2026-12-17. All hosted
+CI passed, also owner-confirmed on 2026-12-17; Batch 5 acceptance is complete.
+CLI PR #145 and Registry PR #154 await owner merge. See `m17c-batch5-verification.md` and
+`assets/m17c-batch5-c/` for the exact source hashes and receipts.
+
+Full local runs: Registry 1,392 passed / 755 subtests / 4 skipped (PostgreSQL
+opt-ins enabled); Rust workspace 1,371 passed / 7 ignored; web 1,244 passed.
+Typecheck, production build and native lint pass with existing warnings.
+Final billing-copy/fixture refresh passes 35 focused docs tests and 48 C-page
+browser visits, following 168 visits across all seven guides. Eight C article
+axe audits have no violations but retain color-contrast incomplete results;
+this is not a manual AT or complete contrast certification. Python quality,
+Prettier and formatting checks pass.
+
+Twelve maintained Examples contracts pass. Owner-authorized native example
+0.1.1 source correction declares APDS 1.0.0/pinned schema and updates READMEs;
+actual local native compile, strict lint, saved package and wrapper execution
+pass. No public publication or new four-platform hosted matrix was run.
+Private login/whoami/env-token/install/frozen/expired-entitlement/dry-run uses
+eight synthetic released-CLI cases; actual policy is separately covered by
+backend tests. No real trial, private namespace or billing action occurred.
+
+All seven existing guide IDs, two semantic sidecars, 58 historical source rows,
+59 routes and 715 fragments are checked; all 309 compiled links are inventoried
+and internal targets validated. Combined retention covers nine sources / 132
+sections with explicit pending Reference/Security owners. Approved A/B hashes,
+Batches 1–4, v0.1 and recipes/recordings are preserved. Public latest stays v0.1;
+no complete M17C or docs promotion claim is made.

@@ -1,0 +1,15 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.42s
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 8 tests
+test machine_failure_preserves_typed_payload_diagnostics ... ok
+test python_package_binds_discovered_readme_and_declared_license_even_outside_files ... ok
+test machine_bundle_is_relocatable_and_changed_bytes_fail_before_network ... ok
+test native_packaging_records_platform_permission_behavior_without_relabeling ... ok
+test saved_build_rechecks_the_pinned_schema_even_when_all_byte_digests_agree ... ok
+test python_declared_display_errors_fail_package_and_publish_dry_run ... ok
+test real_cli_headless_signing_publishes_complete_v2_inventory_and_legacy_v1 ... ok
+test headless_signing_errors_are_actionable_and_do_not_leak_secrets_or_key_paths ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.26s
+

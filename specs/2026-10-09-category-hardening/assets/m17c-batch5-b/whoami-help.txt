@@ -1,0 +1,8 @@
+Show current identity
+
+Usage: agentpm whoami [OPTIONS]
+
+Options:
+      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=http://127.0.0.1:1] [default: https://api.agentpackagemanager.com]
+      --token <PAT>          Personal Access Token for headless auth (overrides env/file) [env: AGENTPM_TOKEN=]
+  -h, --help                 Print help

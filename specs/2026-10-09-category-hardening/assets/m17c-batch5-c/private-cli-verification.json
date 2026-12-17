@@ -1,0 +1,116 @@
+{
+  "cli_version": "0.1.48",
+  "scope": "Isolated synthetic HTTP contract, not a real private namespace or billing trial. Existing backend tests separately verify actual entitlement/role/PAT policy. Login uses --no-write; no production request, upload or provider call.",
+  "receipts": [
+    {
+      "case": "Headless login validates a fixture token without storing credentials",
+      "command": [
+        "agentpm",
+        "login",
+        "--stdin",
+        "--no-write"
+      ],
+      "exit": 0,
+      "stdout": "\u2705  Token valid for fixture@example.invalid ([\"packages:read\", \"packages:publish\"]). (--no-write set; nothing saved.)\n",
+      "stderr": ""
+    },
+    {
+      "case": "whoami reads a headless environment token",
+      "command": [
+        "agentpm",
+        "whoami"
+      ],
+      "exit": 0,
+      "stdout": "\u2705  Logged in as fixture@example.invalid ([\"packages:read\", \"packages:publish\"])\n",
+      "stderr": ""
+    },
+    {
+      "case": "Revoked token is rejected at login",
+      "command": [
+        "agentpm",
+        "login",
+        "--stdin",
+        "--no-write"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Credentials rejected while trying to sign in. Check that your PAT is valid and unrevoked; update AGENTPM_TOKEN, pass --token, or run `agentpm login --paste`.\n"
+    },
+    {
+      "case": "Authenticated outsider cannot install the private package",
+      "command": [
+        "agentpm",
+        "install",
+        "@docs-private-fixture/fixture-agent@0.1.0",
+        "--machine"
+      ],
+      "exit": 1,
+      "stdout": "{\"error\":{\"category\":\"install_failed\",\"details\":null,\"message\":\"not found\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "Error: not found\n"
+    },
+    {
+      "case": "Authorized member installs the exact private fixture",
+      "command": [
+        "agentpm",
+        "install",
+        "@docs-private-fixture/fixture-agent@0.1.0",
+        "--machine"
+      ],
+      "exit": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "case": "Authorized frozen replay retains the lock",
+      "command": [
+        "agentpm",
+        "install",
+        "@docs-private-fixture/fixture-agent@0.1.0",
+        "--frozen",
+        "--machine"
+      ],
+      "exit": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "case": "Expired owner entitlement rejects frozen replay despite lock/cache",
+      "command": [
+        "agentpm",
+        "install",
+        "@docs-private-fixture/fixture-agent@0.1.0",
+        "--frozen",
+        "--machine"
+      ],
+      "exit": 1,
+      "stdout": "{\"error\":{\"category\":\"private_trial_expired\",\"details\":null,\"message\":\"HTTP 403: private_trial_expired: Private namespace trial expired\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "Error: HTTP 403: private_trial_expired: Private namespace trial expired\n"
+    },
+    {
+      "case": "Private namespace dry-run syntax, no upload",
+      "command": [
+        "agentpm",
+        "publish",
+        "--dry-run",
+        "--namespace",
+        "docs-private-fixture"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/fixture-agent-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 8b18b138903d33c477eaba8b7f2c2a2ac82d76707b52e562983a6367b6ec3b0a)\n"
+    }
+  ],
+  "http_paths": [
+    "/v1/whoami",
+    "/v1/whoami",
+    "/v1/whoami",
+    "/v1/tools/install/resolve",
+    "/v1/tools/install/resolve",
+    "/v1/tools/install/init",
+    "/artifact/authorized-fixture",
+    "/v1/tools/install/finalize",
+    "/v1/tools/install/init",
+    "/v1/tools/install/finalize",
+    "/v1/tools/install/init"
+  ]
+}

@@ -1,0 +1,18 @@
+test_agent_verification_requires_exact_tool_versions_without_launching_sdk (test_release_examples.ReleaseExamplesTests.test_agent_verification_requires_exact_tool_versions_without_launching_sdk) ... ok
+test_each_tag_selects_only_its_package_and_exact_version (test_release_examples.ReleaseExamplesTests.test_each_tag_selects_only_its_package_and_exact_version) ... ok
+test_publishing_sources_declare_the_supported_standard_and_pinned_schema (test_release_examples.ReleaseExamplesTests.test_publishing_sources_declare_the_supported_standard_and_pinned_schema) ... ok
+test_compiled_helper_and_python_entrypoint_use_the_manifest_payload_layout (test_release_native.NativeReleaseTests.test_compiled_helper_and_python_entrypoint_use_the_manifest_payload_layout) ... ok
+test_windows_build_bootstraps_x64_msvc_and_keeps_objects_out_of_payload (test_release_native.NativeReleaseTests.test_windows_build_bootstraps_x64_msvc_and_keeps_objects_out_of_payload) ... ok
+test_windows_entrypoint_selects_the_exe_in_the_same_bin_directory (test_release_native.NativeReleaseTests.test_windows_entrypoint_selects_the_exe_in_the_same_bin_directory) ... ok
+test_checksum_mismatch_never_installs (test_release_setup.SetupActionTests.test_checksum_mismatch_never_installs) ... ok
+test_dist_prefixed_release_checksum_and_install_succeed (test_release_setup.SetupActionTests.test_dist_prefixed_release_checksum_and_install_succeed) ... ok
+test_missing_or_injected_version_fails_before_download (test_release_setup.SetupActionTests.test_missing_or_injected_version_fails_before_download) ... ok
+test_windows_checksum_mismatch_never_installs (test_release_setup.SetupActionTests.test_windows_checksum_mismatch_never_installs) ... ok
+test_windows_zip_backslash_checksum_and_exe_path (test_release_setup.SetupActionTests.test_windows_zip_backslash_checksum_and_exe_path) ... ok
+test_wrong_checksum_filename_never_installs (test_release_setup.SetupActionTests.test_wrong_checksum_filename_never_installs) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.730s
+
+OK
+Verified exact Agent and declared Tool dependencies; no SDK/model run required.

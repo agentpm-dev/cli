@@ -1,0 +1,28 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.50s
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 21 tests
+test empty_workspace_records_all_local_roots_without_network ... ok
+test frozen_without_lock_fails_and_templates_still_use_new ... ok
+test legacy_v1_tool_pin_replays_and_incompatible_range_fails_without_rewrite ... ok
+test empty_local_agent_is_stable_noop_and_empty_published_agent_is_still_installed ... ok
+test changed_authored_range_fails_before_init_and_keeps_installed_state ... ok
+test changed_local_root_identity_and_removed_dependencies_require_regeneration ... ok
+test immutable_transitive_range_is_checked_without_resolving_new_versions ... ok
+test frozen_refresh_repairs_modified_payload_without_downloading_it_twice ... ok
+test hidden_transitive_dependency_fails_before_install_replacement_or_finalize ... ok
+test direct_skill_replay_preserves_kind_and_inherited_tool ... ok
+test local_agent_replay_restores_transitive_skill_tool_and_preserves_sources ... ok
+test cache_reuse_requires_registry_session_but_not_artifact_get_and_repairs_tampering ... ok
+test dangling_edge_wrong_kind_and_key_identity_fail_before_network ... ok
+test direct_frozen_spec_enforces_range_and_exact_version_with_same_named_packages ... ok
+test multi_agent_workspace_keeps_distinct_edges_and_restores_both_tool_versions ... ok
+test direct_agent_clean_replay_restores_all_kinds_and_two_exact_tool_versions ... ok
+test ordinary_incomplete_registry_graph_fails_before_replacing_existing_packages ... ok
+test init_digest_drift_and_corrupt_payload_cannot_change_existing_install ... ok
+test registry_root_provenance_cannot_contradict_verified_manifest ... ok
+test stored_registry_edge_must_satisfy_immutable_manifest_selector ... ok
+test local_skill_and_metadata_free_v2_v3_locks_replay_without_rewrite ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.40s
+

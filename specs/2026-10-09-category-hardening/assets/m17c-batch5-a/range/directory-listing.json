@@ -1,0 +1,16 @@
+[
+  ".agentpm/agents/",
+  ".agentpm/cache/",
+  ".agentpm/cache/ad5142068e0273ac3aebf39816f5feeba4b6c87a3513b5850f3ad69b2fd65495.tgz",
+  ".agentpm/knowledge/",
+  ".agentpm/loops/",
+  ".agentpm/memory/",
+  ".agentpm/profiles/",
+  ".agentpm/profiles/zack/",
+  ".agentpm/profiles/zack/devwork-maintainer-style/",
+  ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/",
+  ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/README.md",
+  ".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json",
+  ".agentpm/skills/",
+  ".agentpm/tools/"
+]

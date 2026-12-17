@@ -1,0 +1,157 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 60 tests
+test commands::install::tests::direct_install_allows_loop_packages ... ok
+test commands::install::tests::direct_install_allows_skill_packages ... ok
+test commands::install::tests::direct_install_allows_profile_packages ... ok
+test commands::install::tests::direct_install_allows_knowledge_packages ... ok
+test commands::install::tests::direct_install_rejects_template_packages_until_new_exists ... ok
+test commands::install::tests::direct_knowledge_install_does_not_build_registry_root ... ok
+test commands::install::tests::direct_agent_install_does_not_require_installed_manifest_for_registry_root_shape ... ok
+test commands::install::tests::direct_knowledge_install_prunes_standalone_knowledge_roots_from_existing_lock ... ok
+test commands::install::tests::direct_knowledge_install_without_local_manifest_keeps_package_only_v2_lock ... ok
+test commands::install::tests::direct_agent_install_builds_registry_root_from_installed_agent_manifest ... ok
+test commands::install::tests::direct_agent_upgrade_fails_if_surviving_registry_manifest_is_missing ... ok
+test commands::install::tests::direct_agent_upgrade_preserves_older_profile_required_by_local_root ... ok
+test commands::install::tests::direct_agent_upgrade_preserves_older_dependencies_required_by_local_root ... ok
+test commands::install::tests::direct_agent_upgrade_prunes_old_loop_when_unreachable ... ok
+test commands::install::tests::direct_agent_upgrade_prunes_old_profile_when_unreachable ... ok
+test commands::install::tests::direct_agent_upgrade_preserves_older_loop_required_by_local_root ... ok
+test commands::install::tests::direct_agent_install_replaces_existing_registry_root_for_same_package ... ok
+test commands::install::tests::direct_local_agent_loop_replacement_prunes_old_loop_when_unreachable ... ok
+test commands::install::tests::direct_agent_install_preserves_existing_local_root ... ok
+test commands::install::tests::direct_local_agent_tool_replacement_prunes_old_tool_when_unreachable ... ok
+test commands::install::tests::direct_profile_install_with_local_agent_manifest_updates_local_root_profiles ... ok
+test commands::install::tests::direct_memory_install_does_not_build_registry_root ... ok
+test commands::install::tests::direct_install_surfaces_unauthorized_when_private_resolve_rejects ... ok
+test commands::install::tests::direct_spec_install_without_local_manifest_does_not_require_manifest ... ok
+test commands::install::tests::direct_loop_install_without_local_manifest_keeps_package_only_v2_lock ... ok
+test commands::install::tests::direct_memory_install_without_local_manifest_keeps_package_only_v2_lock ... ok
+test commands::install::tests::direct_skill_install_builds_registry_skill_root ... ok
+test commands::install::tests::direct_tool_install_rebuilds_local_root_from_declared_manifest_tools ... ok
+test commands::install::tests::direct_profile_install_without_local_manifest_keeps_package_only_v2_lock ... ok
+test commands::install::tests::direct_tool_install_updates_local_root_and_preserves_registry_roots ... ok
+test commands::install::tests::frozen_v1_lockfile_allows_tool_only_graphs ... ok
+test commands::install::tests::frozen_v1_lockfile_rejects_local_agent_graphs ... ok
+test commands::install::tests::direct_skill_install_with_local_agent_manifest_updates_local_root_skills ... ok
+test commands::install::tests::frozen_v2_lockfile_rejects_loop_graphs_that_require_v3 ... ok
+test commands::install::tests::frozen_v2_lockfile_rejects_profile_graphs_that_require_v3 ... ok
+test commands::install::tests::frozen_v2_lockfile_rejects_skill_graphs_that_require_v3 ... ok
+test commands::install::tests::manifest_driven_agent_install_builds_local_root_metadata ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_missing_loop_dependency ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_missing_memory_dependency ... ok
+test commands::install::tests::direct_skill_install_replaces_existing_registry_root_for_same_package ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_missing_profile_dependency ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_wrong_kind_for_loop_dependency ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_wrong_kind_for_memory_dependency ... ok
+test commands::install::tests::manifest_driven_agent_install_rejects_wrong_kind_for_profile_dependency ... ok
+test commands::install::tests::manifest_driven_agent_install_resolves_loop_version_ranges_to_pinned_version ... ok
+test commands::install::tests::manifest_driven_agent_install_resolves_memory_version_ranges_to_pinned_version ... ok
+test commands::install::tests::manifest_driven_agent_install_resolves_profile_version_ranges_to_pinned_version ... ok
+test commands::install::tests::manifest_driven_install_requires_manifest ... ok
+test commands::install::tests::manifest_driven_install_replaces_registry_roots_with_local_root ... ok
+test commands::install::tests::manifest_driven_skill_install_builds_local_skill_root_metadata ... ok
+test commands::install::tests::manifest_driven_memory_dependency_failure_happens_before_init_and_download ... ok
+test commands::install::tests::manifest_driven_profile_dependency_failure_happens_before_init_and_download ... ok
+test commands::install::tests::manifest_driven_tool_dependency_failure_happens_before_init_and_download ... ok
+test commands::install::tests::direct_install_sends_bearer_token_to_resolve_endpoint ... ok
+test commands::install::tests::direct_loop_install_updates_local_agent_manifest_without_standalone_root ... ok
+test commands::install::tests::direct_profile_install_updates_local_agent_manifest_without_standalone_root ... ok
+test commands::install::tests::direct_knowledge_install_updates_local_agent_manifest_without_standalone_root ... ok
+test commands::install::tests::direct_memory_install_updates_local_agent_manifest_without_standalone_root ... ok
+test commands::install::tests::workspace_install_rebuilds_lock_without_rewriting_workspace_file ... ok
+test commands::install::tests::direct_skill_install_updates_local_agent_manifest_skills_field ... ok
+
+test result: ok. 60 passed; 0 failed; 0 ignored; 0 measured; 1130 filtered out; finished in 0.29s
+
+     Running tests/apds_install.rs (target/debug/deps/apds_install-b36808c1e51b6d86)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/apds_schema.rs (target/debug/deps/apds_schema-db604a9de255d7c2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/apds_validation.rs (target/debug/deps/apds_validation-ae7d518c3f65b65d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/authoring.rs (target/debug/deps/authoring-d9edabee0495197d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running tests/authoring_validation.rs (target/debug/deps/authoring_validation-1794de1e3e9bdf54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s
+
+     Running tests/harness_standard.rs (target/debug/deps/harness_standard-7af3e0a6a93ea2f0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running tests/help.rs (target/debug/deps/help-788c1c17ffbf5f4f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/payload_compatibility.rs (target/debug/deps/payload_compatibility-e4a0c75b4de545ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/python_resolution.rs (target/debug/deps/python_resolution-8998fdc1f989aa48)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/target_install.rs (target/debug/deps/target_install-a2c11ae5021c68b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+

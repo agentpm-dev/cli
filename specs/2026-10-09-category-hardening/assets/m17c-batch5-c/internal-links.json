@@ -1,0 +1,1547 @@
+[
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/agent-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/agent-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/examples",
+    "target_scaffold": true
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/run/choose-integration",
+    "target_scaffold": true
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/sdk/node",
+    "target_scaffold": true
+  },
+  {
+    "source": "start/try-an-agent-package",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/try-an-agent-package",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/run/understand-runs",
+    "target_scaffold": true
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "target_scaffold": true
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "#recorded-report",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "#full-event-trace",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/from-a-template",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "start/from-a-template",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/agent-package-management",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/artifact-types",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/artifact-types",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/agent-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/reference/cli/run",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/run/node",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/run/python",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/artifact-types#components-independently-reusable-parts",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/loops/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/artifact-types",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/agent-package-management",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/discover-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/run/choose-integration",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/agent-package-management",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/security/signing",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/reference/cli/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/standards/agentpm/1.0.0",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/cli/run",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/node",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/python",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/tool-execution#defining-inputs-and-outputs-json-schema",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/components/tools/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools",
+    "href": "/standards/agentpm/1.0.0#tool-execution-contracts",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/standards/agentpm/1.0.0#tool-execution-contracts",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/skills",
+    "href": "/standards/agentpm/1.0.0#5-skills-and-inherited-tools",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/context",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/agentpm-docs",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/context",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/standards/agentpm/1.0.0#8-knowledge",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/standards/agentpm/1.0.0#8-knowledge",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/agentpm-docs",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/agentpm-docs/scripts/build_corpus.py",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/agentpm-docs/scripts/openai_embeddings.py",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/standards/agentpm/1.0.0#apds-know-003",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/concepts/choose-a-component#knowledge-or-memory-blueprint",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#apds-mem-013",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#apds-mem-003",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/components/memory/lifecycle",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#9-memory-blueprints-spaces-and-lifecycle-operations",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-008",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-009",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-011",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-010",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/profiles",
+    "href": "/standards/agentpm/1.0.0#7-instruction-profiles",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/loops/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/loops/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops",
+    "href": "/standards/agentpm/1.0.0#6-loops-and-authored-orchestration",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#apds-loop-005",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#apds-loop-006",
+    "target_scaffold": null
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/run/configure-harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/understand-your-first-run",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#6-loops-and-authored-orchestration",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/templates/8b738be0-596e-404f-b053-086ff4d7cfea/v0.1.1/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/templates/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/v0.1.2/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/tools/9462ad49-3ce6-4626-888f-f2ce446f940f/v0.1.1/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/cli-automation-worker",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-minimal-agent",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/reference/cli/new",
+    "target_scaffold": true
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/author",
+    "href": "https://agentpackagemanager.com/tools/9462ad49-3ce6-4626-888f-f2ce446f940f/v0.1.1/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "templates/author",
+    "href": "/standards/agentpm/1.0.0#10-templates-and-project-scaffolding",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/workspace",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/support-assistant-workspace",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/workspace",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/agent-app-support-assistant-workspace/agentpm.workspace.json",
+    "target_scaffold": null
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/cli/lint#older-local-manifests",
+    "target_scaffold": true
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/cli/new",
+    "target_scaffold": true
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/explore",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/reference/registry-discovery",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/agent-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/discover-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/components/tools/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/signIn",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/profile#namespaces",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/login",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/security/signing",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-new-version",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/discover-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/security/signing",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/security/pats",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/publishing",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/.github/workflows/publish-native-example.yml",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/publishing/README.md",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/publish-new-version",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "https://agentpackagemanager.com/pricing",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/signIn",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/profile#billing",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/profile#namespaces",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/reference/cli/login",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/pats",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/pats",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/start/try-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/c7bad6c4525cd46c94fd2e11c0047a37b296dd2c/template-packages/cli-automation-worker",
+    "target_scaffold": null
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  }
+]

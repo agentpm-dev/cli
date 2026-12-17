@@ -1,0 +1,18 @@
+Log in and cache credentials
+
+Usage: agentpm login [OPTIONS] [TOKEN_OPT]
+
+Arguments:
+  [TOKEN_OPT]  Optional positional token; "-" means stdin
+
+Options:
+      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=http://127.0.0.1:1] [default: https://api.agentpackagemanager.com]
+      --paste                Prompt once to paste a PAT (input hidden). Default if TTY and no --stdin
+      --stdin                Read a PAT from stdin (single line, trimmed). Default if not a TTY
+      --no-write             Validate the token but do not write credentials to disk
+      --device               Force browser-assisted device flow
+      --no-open              Do not auto-open the browser in device flow
+      --timeout <SECS>       Override device-flow timeout (seconds) [default: 600]
+      --interval <SECS>      Optional starting poll interval (seconds). If 0, use server-provided [default: 0]
+      --scope <SCOPE>        Optional scopes to request (repeat flag)
+  -h, --help                 Print help
