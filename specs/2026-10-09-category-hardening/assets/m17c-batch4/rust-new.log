@@ -1,0 +1,146 @@
+   Compiling agentpm-cli v0.1.48 (/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 51.19s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 30 tests
+test commands::new::tests::interactive_empty_input_has_interactive_specific_error ... ok
+test commands::new::tests::build_dependency_request_includes_template_skill_dependencies ... ok
+test commands::new::tests::build_dependency_request_includes_template_knowledge_dependencies ... ok
+test commands::new::tests::build_dependency_request_includes_template_memory_dependencies ... ok
+test commands::new::tests::build_dependency_request_includes_template_profile_dependencies ... ok
+test commands::new::tests::parse_template_ref_allows_unversioned_package_name ... ok
+test commands::new::tests::interactive_prompt_is_bypassed_when_var_override_is_present ... ok
+test commands::new::tests::interactive_prompt_uses_resolved_project_name_override_as_context ... ok
+test commands::new::tests::non_interactive_required_variable_failure_is_unchanged ... ok
+test commands::new::tests::determine_target_dir_uses_project_name_default ... ok
+test commands::new::tests::parses_var_overrides ... ok
+test commands::new::tests::build_dependency_request_includes_template_loop_dependency ... ok
+test commands::new::tests::cleanup_failed_target_dir_removes_generated_contents ... ok
+test commands::new::tests::prompts_interactively_for_required_variable_without_default ... ok
+test commands::new::tests::render_template_text_preserves_unknown_placeholders ... ok
+test commands::new::tests::resolve_matching_plan_item_uses_semver_ordering_for_wildcards_and_ranges ... ok
+test commands::new::tests::rejects_non_empty_target_directory ... ok
+test commands::new::tests::rejects_local_template_path_missing_agent_json ... ok
+test commands::new::tests::validate_scaffold_agent_manifest_locations_rejects_non_agents_paths ... ok
+test commands::new::tests::rejects_non_template_package_resolution ... ok
+test commands::new::tests::rejects_local_template_path_with_schema_invalid_manifest ... ok
+test commands::new::tests::rejects_local_template_path_with_non_template_manifest ... ok
+test commands::new::tests::generation_rejects_local_agent_manifests_outside_agents_directory ... ok
+test commands::new::tests::failed_generation_cleans_up_target_directory ... ok
+test commands::new::tests::rejects_wrong_kind_template_loop_dependency ... ok
+test commands::new::tests::rejects_wrong_kind_template_profile_dependency ... ok
+Created project: /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-shared-loop-workspace-66094-1797468160430511000-3/generated
+Next: run `agentpm lint` from /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-shared-loop-workspace-66094-1797468160430511000-3/generated, then review /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-shared-loop-workspace-66094-1797468160430511000-3/generated/README.md before running the generated entrypoints.
+Local manifests missing `standard`:
+  Review these local files and add `"standard":{"id":"agentpm","version":"1.0.0"}`, then lint each from the generated project:
+  agents/reviewer.agent.json: agentpm lint agents/reviewer.agent.json
+Run: python main.py
+Created project: /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-66094-1797468160430267000-1/generated
+Next: run `agentpm lint` from /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-66094-1797468160430267000-1/generated, then review /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-66094-1797468160430267000-1/generated/README.md before running the generated entrypoints.
+Run: python main.py
+Created project: /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-manifest-path-66094-1797468160430566000-5/generated
+Next: run `agentpm lint` from /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-manifest-path-66094-1797468160430566000-5/generated, then review /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-local-template-manifest-path-66094-1797468160430566000-5/generated/README.md before running the generated entrypoints.
+Run: python main.py
+test commands::new::tests::generates_workspace_from_local_template_path ... ok
+test commands::new::tests::generates_workspace_from_template_deduplicates_shared_loop_across_local_agents ... ok
+test commands::new::tests::generates_workspace_from_local_template_manifest_path ... ok
+Created project: /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-integration-66094-1797468160430531000-4/generated
+Next: run `agentpm lint` from /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-integration-66094-1797468160430531000-4/generated, then review /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-new-integration-66094-1797468160430531000-4/generated/README.md before running the generated entrypoints.
+Local manifests missing `standard`:
+  Review these local files and add `"standard":{"id":"agentpm","version":"1.0.0"}`, then lint each from the generated project:
+  agents/reviewer.agent.json: agentpm lint agents/reviewer.agent.json
+Run: python main.py
+test commands::new::tests::generates_workspace_from_published_template ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 1160 filtered out; finished in 0.25s
+
+     Running tests/apds_install.rs (target/debug/deps/apds_install-b36808c1e51b6d86)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/apds_schema.rs (target/debug/deps/apds_schema-db604a9de255d7c2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/apds_validation.rs (target/debug/deps/apds_validation-ae7d518c3f65b65d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/authoring.rs (target/debug/deps/authoring-d9edabee0495197d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running tests/authoring_validation.rs (target/debug/deps/authoring_validation-1794de1e3e9bdf54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s
+
+     Running tests/harness_standard.rs (target/debug/deps/harness_standard-7af3e0a6a93ea2f0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running tests/help.rs (target/debug/deps/help-788c1c17ffbf5f4f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/payload_compatibility.rs (target/debug/deps/payload_compatibility-e4a0c75b4de545ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/python_resolution.rs (target/debug/deps/python_resolution-8998fdc1f989aa48)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/target_install.rs (target/debug/deps/target_install-a2c11ae5021c68b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+

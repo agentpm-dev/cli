@@ -1,0 +1,92 @@
+[
+  {
+    "repository": "agentpm-api",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.trailing_whitespace_fixer",
+      "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "docs/v0.2/migrations/from-v0.1.json",
+      "docs/v0.2/templates/author.mdx",
+      "docs/v0.2/templates/use.blocks.json",
+      "docs/v0.2/templates/use.mdx",
+      "docs/v0.2/templates/workspace.mdx",
+      "tests/test_docs_templates.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "repository": "agentpm-api",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.end_of_file_fixer",
+      "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "docs/v0.2/migrations/from-v0.1.json",
+      "docs/v0.2/templates/author.mdx",
+      "docs/v0.2/templates/use.blocks.json",
+      "docs/v0.2/templates/use.mdx",
+      "docs/v0.2/templates/workspace.mdx",
+      "tests/test_docs_templates.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "repository": "agentpm-api",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.check_merge_conflict",
+      "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "docs/v0.2/migrations/from-v0.1.json",
+      "docs/v0.2/templates/author.mdx",
+      "docs/v0.2/templates/use.blocks.json",
+      "docs/v0.2/templates/use.mdx",
+      "docs/v0.2/templates/workspace.mdx",
+      "tests/test_docs_templates.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "repository": "agentpm",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.trailing_whitespace_fixer",
+      "specs/2026-10-09-category-hardening/tasks.md",
+      "specs/2026-10-09-category-hardening/test-plan.md",
+      "specs/2026-10-09-category-hardening/m17c-batch4-verification.md"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "repository": "agentpm",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.end_of_file_fixer",
+      "specs/2026-10-09-category-hardening/tasks.md",
+      "specs/2026-10-09-category-hardening/test-plan.md",
+      "specs/2026-10-09-category-hardening/m17c-batch4-verification.md"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "repository": "agentpm",
+    "command": [
+      "/Users/zackhine/.cache/pre-commit/repodwz7nwwv/py_env-python3.13/bin/python",
+      "-m",
+      "pre_commit_hooks.check_merge_conflict",
+      "specs/2026-10-09-category-hardening/tasks.md",
+      "specs/2026-10-09-category-hardening/test-plan.md",
+      "specs/2026-10-09-category-hardening/m17c-batch4-verification.md"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

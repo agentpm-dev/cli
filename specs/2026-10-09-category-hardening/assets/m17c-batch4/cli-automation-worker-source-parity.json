@@ -1,0 +1,37 @@
+[
+  {
+    "file": ".env.example",
+    "source_sha256": "a6fa3fba3845bda1b64b03eb365c97d2b87b402303e01aa912f93a71e2475126",
+    "generated_sha256": "a6fa3fba3845bda1b64b03eb365c97d2b87b402303e01aa912f93a71e2475126"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "0f5ad8e9974211bba650c097d9e4c429c24550a63601146e1c832df26026529d",
+    "generated_sha256": "6280915a9bfc4e423fd7783704e51ccbb6a7035e0f54877cd0aa39364cbbe790"
+  },
+  {
+    "file": "inputs/convert.json",
+    "source_sha256": "6bd9d8214a075f8acd636ed735a92a30c6695bb4fd74e17e4bb36ca0b952e249",
+    "generated_sha256": "ac2490fc31a7cf9abaad8fd07186eed7d372959dbd41080de3ed57acf1032a13"
+  },
+  {
+    "file": "outputs/.gitkeep",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "generated_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "file": "sample-inputs/daily-notes.md",
+    "source_sha256": "4cb8fcd7523de6487bbb51b82d2922ccf102d005eba5fe9e1bbce49937fd5a5d",
+    "generated_sha256": "4cb8fcd7523de6487bbb51b82d2922ccf102d005eba5fe9e1bbce49937fd5a5d"
+  },
+  {
+    "file": "scripts/run-daily-brief.sh",
+    "source_sha256": "c05a5ff819b4b6d652e8fb4ad38b94b7b82cafac715c18a641237cc8b8fae51f",
+    "generated_sha256": "8cc31a826abbf4c5a4f6effccc3ce5219013c1526984af005f87a82b5948fd5b"
+  },
+  {
+    "file": "tests/test_scaffold.py",
+    "source_sha256": "5b8b8e7922cda72f309ff600b88a45aa7af28593a4f67843083afd2add87a20f",
+    "generated_sha256": "85a2d7fcd282f3a2f85dc162bd950e55154cb63d005301d75b9671f34bd8c1fb"
+  }
+]

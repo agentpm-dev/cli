@@ -1,7 +1,7 @@
 # Test Plan
 
-**Stage 2: Category-Enabling Hardening — Make the Agent Package Real**  
-**Scope:** APDS contract and independent conformance, cross-repository lifecycle, objective Health, category UI, CLI/onboarding, release migrations, documentation.  
+**Stage 2: Category-Enabling Hardening — Make the Agent Package Real**
+**Scope:** APDS contract and independent conformance, cross-repository lifecycle, objective Health, category UI, CLI/onboarding, release migrations, documentation.
 **Sources:** [`spec.md`](spec.md) acceptance criteria **S2-AC-01–24**; [`tasks.md`](tasks.md) milestones **M1A–M17F**, including **M1A.1**, **M8B.1**, **M12C**, **M14C** and **M15A.1** (the former M17A–C documentation block now has six reviewable milestones) and numbered release bands **1–6**.
 
 > **Verification is not complete by running a happy-path demo or viewing mockups.** Each milestone needs automated checks and focused manual validation. Run commands in the named **repository root** after dependencies are installed. The exact new conformance fixture runner/CLI switches are left to Codex's implementation and **must be recorded here once created**. Do not claim a test ran or passed if only source was inspected. Production mutation and external model calls require explicit staging/test credentials, never production secrets.
@@ -663,3 +663,18 @@ Batch 3 acceptance is complete. The owner confirmed both PRs merged on 2026-12-1
 local CLI/Registry checkouts were returned to the updated `feature/category-hardening`
 branches, preserving uncommitted acceptance records. Web was already current. CI run IDs/SHAs were not independently fetched. This does not close
 later reference work, M17E/F or public v0.2 promotion.
+
+
+### M17C Batch 4 builder verification — 2026-12-16
+
+[Template verification](m17c-batch4-verification.md) records three authored pages,
+source-owned semantic flow with wrapped-title alignment, real local Template
+creation/generation/Tool execution, selected published starter comparisons,
+13 negative/ownership/install cases and preserved historical artifacts. Full API
+and web suites, dedicated PostgreSQL docs integration, native Python provisioning,
+compiler/SSR/Markdown/source-link checks, browser matrix, format/static checks and
+isolated production build pass. Thirty-seven historical sections, twenty internal
+links and all 715 fragment destinations are accounted for. Owner visual/editorial
+acceptance passed on 2026-12-16. Full Claude review passed with no findings
+(owner-reported 2026-12-16); hosted CI remains open. Public latest
+remains v0.1; v0.2 stays staged, and remaining reference/release work is not closed.

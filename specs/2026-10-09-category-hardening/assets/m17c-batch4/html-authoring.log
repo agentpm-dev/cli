@@ -1,0 +1,12 @@
+released CLI Template init passed
+review-notes-test source lint passed
+review-notes-test archive dry-run (no upload) passed
+review-notes-test generation passed
+review-notes-test generated lint passed
+review-notes-test actual HTML to Markdown matches documented output
+review-notes-builder source lint passed
+review-notes-builder archive dry-run (no upload) passed
+review-notes-builder generation passed
+review-notes-builder generated lint passed
+review-notes-builder actual HTML to Markdown matches documented output
+COMPLETE: both CLIs generated fresh workspaces and ran the real HTML conversion without a second install or model key.
