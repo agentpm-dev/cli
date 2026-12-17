@@ -676,5 +676,7 @@ compiler/SSR/Markdown/source-link checks, browser matrix, format/static checks a
 isolated production build pass. Thirty-seven historical sections, twenty internal
 links and all 715 fragment destinations are accounted for. Owner visual/editorial
 acceptance passed on 2026-12-16. Full Claude review passed with no findings
-(owner-reported 2026-12-16); hosted CI remains open. Public latest
+(owner-reported 2026-12-16); all hosted CI passed, also owner-confirmed on
+2026-12-16. Batch 4 acceptance is complete. Owner merges and subsequent local
+branch switching remain pending; no CI run IDs/SHAs were independently fetched. Public latest
 remains v0.1; v0.2 stays staged, and remaining reference/release work is not closed.
