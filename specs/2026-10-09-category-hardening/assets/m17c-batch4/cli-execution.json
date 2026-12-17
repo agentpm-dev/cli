@@ -1,0 +1,112 @@
+{
+  "root": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9",
+  "receipts": [
+    {
+      "case": "builder version",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "command": [
+        "agentpm",
+        "--version"
+      ],
+      "exit": 0,
+      "seconds": 0.04,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    },
+    {
+      "case": "released version",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "command": [
+        "agentpm",
+        "--version"
+      ],
+      "exit": 0,
+      "seconds": 0.02,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    },
+    {
+      "case": "released template scaffold",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "command": [
+        "agentpm",
+        "init",
+        "--kind",
+        "template",
+        "--name",
+        "review-notes-starter",
+        "--description",
+        "Starter workspace for reviewing local notes"
+      ],
+      "exit": 0,
+      "seconds": 0.03,
+      "stdout": "Created /private$WORKSPACE/review-notes-starter/agent.json\nCreated /private$WORKSPACE/review-notes-starter/template/README.md\n",
+      "stderr": ""
+    },
+    {
+      "case": "released authored strict lint",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "seconds": 0.01,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "builder authored strict lint",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "seconds": 0.04,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "local Template generation",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "command": [
+        "agentpm",
+        "new",
+        ".",
+        "../review-notes-test",
+        "--var",
+        "project_name=review-notes-test"
+      ],
+      "exit": 0,
+      "seconds": 1.57,
+      "stdout": "Created project: ../review-notes-test\nNext: run `agentpm lint` from ../review-notes-test, then review ../review-notes-test/README.md before running the generated entrypoints.\nReview a local note: python3 scripts/show-notes.py\n",
+      "stderr": ""
+    },
+    {
+      "case": "generated strict lint",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "seconds": 0.02,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "authored Python script invokes real installed Tool",
+      "command": [
+        "python3",
+        "scripts/show-notes.py"
+      ],
+      "exit": 0,
+      "stdout": "# Daily handoff\n\nThe nightly import failed. Check the source format and rerun the import\nafter confirming the corrected input.\n\n",
+      "stderr": ""
+    }
+  ]
+}

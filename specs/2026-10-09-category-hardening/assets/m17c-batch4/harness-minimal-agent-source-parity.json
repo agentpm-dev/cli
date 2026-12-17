@@ -1,0 +1,42 @@
+[
+  {
+    "file": ".env.local.example",
+    "source_sha256": "ecb339832cdbb2d1c6af6db6ff458f2972eaa28643afb1f5cf8e7e56fc9b39af",
+    "generated_sha256": "ecb339832cdbb2d1c6af6db6ff458f2972eaa28643afb1f5cf8e7e56fc9b39af"
+  },
+  {
+    "file": ".gitignore",
+    "source_sha256": "23811f2789fdf2d1f5318f70788fdbd1640e4b43f9d4afabc7bb8a9fe535bde8",
+    "generated_sha256": "23811f2789fdf2d1f5318f70788fdbd1640e4b43f9d4afabc7bb8a9fe535bde8"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "4b1a22a884b27ba54ada945239a00b24bb4d92721a66dcbbe286c5ecf7fbd621",
+    "generated_sha256": "d8640209f87d5645792cd2682d6fda7bacc98352a1a0706a776c0c7fff3d662b"
+  },
+  {
+    "file": "agentpm.harness.json",
+    "source_sha256": "1852b19c4da776ed32ab41d2de2ca8dfde739e44af066e967e4f92971aee5df9",
+    "generated_sha256": "8c79ca688773985fa444803b8c3e02e0fe25314961a0e27dd6f284aeb2f9e163"
+  },
+  {
+    "file": "agentpm.ollama.harness.json",
+    "source_sha256": "a1d338732039f4e96cf58a97b924a86fb110a54642937e825b4e0079655cf715",
+    "generated_sha256": "5f186139542af742b503061d65e52889413cc0c4250530e0367f2456bb77fea0"
+  },
+  {
+    "file": "maintainer-context.md",
+    "source_sha256": "35584b6f4529c4cc08ab85e6c25ba834980effeb7508c05fb25bdee5f07a13b1",
+    "generated_sha256": "80f9fc74e136d62b6f696bfbb69e7bc2bb31117354ab479b58bac5cb044d751a"
+  },
+  {
+    "file": "reports/.gitkeep",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "generated_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "file": "tests/test_scaffold.py",
+    "source_sha256": "acd50d477d0dc3851a1256f534dd32c267a54299fae08c14fb67c4830767c723",
+    "generated_sha256": "acd50d477d0dc3851a1256f534dd32c267a54299fae08c14fb67c4830767c723"
+  }
+]

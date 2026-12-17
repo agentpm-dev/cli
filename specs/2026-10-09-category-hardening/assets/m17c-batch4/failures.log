@@ -1,0 +1,14 @@
+required 1
+files-root-escape 1
+files-root-missing 1
+path-escape 1
+existing-destination 1
+missing-dependency 1
+missing-interpreter 1
+copied-root 1
+invalid-variable 1
+destination derives project_name ahead of its default 0
+explicit project_name overrides destination 0
+workspace rejects install positional package 1
+workspace install from declarations 0
+COMPLETE 13

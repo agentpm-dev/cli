@@ -1,0 +1,93 @@
+{
+  "page_id": "templates.author",
+  "fragments": {
+    "what-is-a-template": {
+      "page_id": "templates.use",
+      "heading_id": "use-a-template"
+    },
+    "scaffold-a-template": {
+      "page_id": "templates.author",
+      "heading_id": "1-scaffold-the-template-package"
+    },
+    "minimal-example": {
+      "page_id": "templates.author",
+      "heading_id": "3-declare-the-template"
+    },
+    "key-fields": {
+      "page_id": "templates.author",
+      "heading_id": "3-declare-the-template"
+    },
+    "templatefiles_root": {
+      "page_id": "templates.workspace",
+      "heading_id": "the-template-package-is-not-your-generated-project"
+    },
+    "templatevariables": {
+      "page_id": "templates.author",
+      "heading_id": "generation-variables"
+    },
+    "templatedependenciestools": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesskills": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesknowledge": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesmemory": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesprofiles": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesloop": {
+      "page_id": "templates.author",
+      "heading_id": "dependency-groups"
+    },
+    "templatedependenciesagents": {
+      "page_id": "templates.workspace",
+      "heading_id": "optional-what-if-a-template-creates-several-agents"
+    },
+    "templateentrypoints": {
+      "page_id": "templates.author",
+      "heading_id": "suggested-commands"
+    },
+    "generated-project-layout": {
+      "page_id": "templates.workspace",
+      "heading_id": "a-typical-generated-project"
+    },
+    "the-agents-convention": {
+      "page_id": "templates.workspace",
+      "heading_id": "optional-what-if-a-template-creates-several-agents"
+    },
+    "editable-generated-manifests": {
+      "page_id": "templates.workspace",
+      "heading_id": "changing-dependencies-after-generation"
+    },
+    "readme-split": {
+      "page_id": "templates.workspace",
+      "heading_id": "the-template-package-is-not-your-generated-project"
+    },
+    "typical-workflow": {
+      "page_id": "templates.author",
+      "heading_id": "4-validate-the-template-and-generate-a-local-consumer"
+    },
+    "harness-execution-surface": {
+      "page_id": "templates.use",
+      "heading_id": "two-very-different-kinds-of-starter"
+    },
+    "inspect-a-published-template-on-the-website": {
+      "page_id": "templates.use",
+      "heading_id": "how-do-i-choose-a-template"
+    },
+    "templates": {
+      "page_id": "templates.author",
+      "heading_id": "author-a-template"
+    }
+  }
+}

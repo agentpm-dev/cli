@@ -1,0 +1,42 @@
+[
+  {
+    "source": "agentpm-api/docs/v0.2/concepts/artifact-types.mdx",
+    "sha256": "24cc936278db5b679a4ada40ec4e73073d8193f9e6a1a3cc1e9bb0d5fd6683e7",
+    "quote": "A Template scaffolds files for a new project.",
+    "assessment": "Consistent: Template source is distinct from the generated project and from an Agent Package. No replacement definition is introduced."
+  },
+  {
+    "source": "agentpm-api/guide-recipes/template-daily-brief/revision-002.json",
+    "sha256": "cc4bc413ca488db5f41ed9c0169b0eddcc9f0b7ece72c8b06592c5f8f014e988",
+    "quote": "Scaffold a project you own from a published Template",
+    "assessment": "Consistent: Template source is distinct from the generated project and from an Agent Package. No replacement definition is introduced."
+  },
+  {
+    "source": "agentpm-web/src/components/landing/StarterPaths.tsx",
+    "sha256": "08a6bd733748b63466908da08206dad115d7f7fb1d72bc8b6c091cf0e3d8d341",
+    "quote": "Scaffold a project workspace from a published Template.",
+    "assessment": "Consistent: Template source is distinct from the generated project and from an Agent Package. No replacement definition is introduced."
+  },
+  {
+    "source": "agentpm-web/src/components/packages/ComponentGetStarted.tsx",
+    "sha256": "3d951da18e59c5a74514a14badc2994e6d6eee7a4dc83a1e7fcf0a874b882aab",
+    "quote": "Create a project from this Template.",
+    "assessment": "Consistent: Template source is distinct from the generated project and from an Agent Package. No replacement definition is introduced."
+  },
+  {
+    "source": "agentpm-web/src/app/agent-package-management/page.tsx",
+    "sha256": "f20ae5e6efe71bd34b65dda1d860a9ebf13c5839adf784a69e923ffd7c611a58",
+    "quote": "scaffolds a project or workspace.",
+    "assessment": "Consistent: Template source is distinct from the generated project and from an Agent Package. No replacement definition is introduced."
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/cli/new.mdx#variables-and-prompting",
+    "assessment": "Historical generic precedence wording is imprecise for project_name. The current CLI infers project_name from the destination before the authored default; explicit --var wins. Corrected in Author a Template and held by two actual generation receipts. Immutable v0.1 bytes remain unchanged."
+  },
+  {
+    "source": "agentpm-api/docs/v0.2/concepts/agent-packages.mdx",
+    "sha256": "cb7bdca695bb7faa290dd6b2ef7911dd096e0127e27254d0d38fbf7273bf2d3d",
+    "quote": "An Agent Package makes the **authored system** the unit of reuse.",
+    "assessment": "The Template/project distinction preserves the approved Agent Package authored-system definition."
+  }
+]

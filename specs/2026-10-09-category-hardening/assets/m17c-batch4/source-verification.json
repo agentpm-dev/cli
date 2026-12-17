@@ -1,0 +1,278 @@
+{
+  "heads": {
+    "agentpm": "35fa4b05c4d9b33023528aa471aca18632d745c8",
+    "agentpm-api": "cea978dd351eebc779af9eeff5079ddaf2b7bdc4",
+    "agentpm-web": "ed966256c6f42f1183fea60a28afe080a91b3ad8",
+    "agentpm-examples": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c"
+  },
+  "source_identity": "Uncommitted integration changes accompany these PR heads. Page/source digests identify tested bytes.",
+  "edition_digest": "6c7a2f4778b77ec27c6683e2b924697f8ac22a5b92e6c589bcd30b38e6c9fdc1",
+  "revision": "m17c-batch4-templates-001",
+  "pages": 85,
+  "remaining_scaffolds": 59,
+  "template_pages": {
+    "templates.use": {
+      "slug": "templates/use",
+      "type": "guide",
+      "sha256": "87dbe532e8aa4bd0ae29986951ba4ce9dd14540a1f8e7e5ff5334640c88677c5",
+      "headings": [
+        {
+          "id": "use-a-template",
+          "text": "Use a Template",
+          "level": 1,
+          "source": "templates/use.mdx",
+          "line": 1
+        },
+        {
+          "id": "why-use-a-template",
+          "text": "Why use a Template?",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 7
+        },
+        {
+          "id": "from-published-template-to-your-own-workspace",
+          "text": "From published Template to your own workspace",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 20
+        },
+        {
+          "id": "two-very-different-kinds-of-starter",
+          "text": "Two very different kinds of starter",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 42
+        },
+        {
+          "id": "how-do-i-choose-a-template",
+          "text": "How do I choose a Template?",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 61
+        },
+        {
+          "id": "generate-then-decide-what-to-run",
+          "text": "Generate, then decide what to run",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 73
+        },
+        {
+          "id": "where-to-go-next",
+          "text": "Where to go next",
+          "level": 2,
+          "source": "templates/use.mdx",
+          "line": 87
+        }
+      ]
+    },
+    "templates.workspace": {
+      "slug": "templates/workspace",
+      "type": "reference",
+      "sha256": "d5adfb0ee61e08d7e1940acc630013896fc969aba700bb6a582f7db2d2a81cba",
+      "headings": [
+        {
+          "id": "generated-workspace-anatomy",
+          "text": "Generated workspace anatomy",
+          "level": 1,
+          "source": "templates/workspace.mdx",
+          "line": 1
+        },
+        {
+          "id": "a-typical-generated-project",
+          "text": "A typical generated project",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-each-agentpm-file-does",
+          "text": "What each AgentPM file does",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 34
+        },
+        {
+          "id": "the-template-package-is-not-your-generated-project",
+          "text": "The Template package is not your generated project",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 46
+        },
+        {
+          "id": "changing-dependencies-after-generation",
+          "text": "Changing dependencies after generation",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 57
+        },
+        {
+          "id": "optional-what-if-a-template-creates-several-agents",
+          "text": "Optional: what if a Template creates several Agents?",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 65
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "templates/workspace.mdx",
+          "line": 106
+        }
+      ]
+    },
+    "templates.author": {
+      "slug": "templates/author",
+      "type": "guide",
+      "sha256": "ca85a80f5e1d3df67531f0225af1dd66020a4158639a3543af029be4a7340eeb",
+      "headings": [
+        {
+          "id": "author-a-template",
+          "text": "Author a Template",
+          "level": 1,
+          "source": "templates/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-youll-build",
+          "text": "What you'll build",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 9
+        },
+        {
+          "id": "1-scaffold-the-template-package",
+          "text": "1. Scaffold the Template package",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 22
+        },
+        {
+          "id": "2-define-the-source-files",
+          "text": "2. Define the source files",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 34
+        },
+        {
+          "id": "3-declare-the-template",
+          "text": "3. Declare the Template",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 117
+        },
+        {
+          "id": "generation-variables",
+          "text": "Generation variables",
+          "level": 3,
+          "source": "templates/author.mdx",
+          "line": 162
+        },
+        {
+          "id": "dependency-groups",
+          "text": "Dependency groups",
+          "level": 3,
+          "source": "templates/author.mdx",
+          "line": 168
+        },
+        {
+          "id": "suggested-commands",
+          "text": "Suggested commands",
+          "level": 3,
+          "source": "templates/author.mdx",
+          "line": 186
+        },
+        {
+          "id": "4-validate-the-template-and-generate-a-local-consumer",
+          "text": "4. Validate the Template and generate a local consumer",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 192
+        },
+        {
+          "id": "5-before-sharing-the-template",
+          "text": "5. Before sharing the Template",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 228
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 238
+        }
+      ]
+    }
+  },
+  "all_prior_batches_recipes_recordings_v01_unchanged": true,
+  "all_eleven_approved_component_hashes_unchanged": true,
+  "legacy_routes": 59,
+  "legacy_fragments": 715,
+  "published_artifacts_unchanged": [
+    {
+      "name": "cli-automation-worker",
+      "integrity": "713c64bd0ba6a0ffab96d2183e50e90e783885c6a9d93bb5245dc5018bbc20b0",
+      "matches_original_published_artifact": true
+    },
+    {
+      "name": "harness-minimal-agent",
+      "integrity": "8484b7b72ce9a22fb2ba1876060c60df96ad7134c2801c90315a72ae7d41f3f7",
+      "matches_original_published_artifact": true
+    }
+  ],
+  "optional_workspace": {
+    "path": "agent-app-support-assistant-workspace/agentpm.workspace.json",
+    "sha256": "cda873384cbcbd8e217d57660e1c65bc6ad18f0bf1260d12b383f6e2c7f2b21c",
+    "local_manifests": [
+      {
+        "path": "agent-app-support-assistant-workspace/agent.json",
+        "sha256": "188a496641d8a26c154b0deec4baedcf8e78398cc9a7cd57f8e4c15c36b7043c",
+        "kind": "agent",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "path": "agent-app-support-assistant-workspace/agents/answer-drafter.agent.json",
+        "sha256": "5d7a122bdfedcde15661de053b45a4cceffba8286e3e98811a2e21e0e85a1dc8",
+        "kind": "agent",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "path": "agent-app-support-assistant-workspace/agents/escalation-reviewer.agent.json",
+        "sha256": "b249e08cf16681b71c28663afb7ced7a2ab4b1a1743c940a50bdbf67eb0e6c6c",
+        "kind": "agent",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      }
+    ],
+    "package_roots": {
+      "agents": [
+        {
+          "name": "@zack/ops-console",
+          "version": "0.1.6"
+        }
+      ],
+      "tools": []
+    }
+  },
+  "web_working_tree_sources": {
+    "src/components/docs/DocsArticle.tsx": "c1a7b8eae9c69145ec0dc9ba99aa30db72f448990d0b6fa26a0b2dd03d00ae2f",
+    "src/components/docs/DocsDiagram.tsx": "8321169c6e53552d62aa66103430fef25f9dfb9587cf0dfc44555d53b33d0504",
+    "src/components/docs/DocsPlatform.test.tsx": "59721cd8a676b0c432275acb05223d66a80bace09dc284fb51b4ff20158fc3e0",
+    "scripts/check-docs-browser.mjs": "7818eb67cb7c7a31599b74965b827956a6f8a6e34c703b79af04a1de8715bf2f",
+    "src/test-fixtures/m17b/edition.json": "bac94adcef30c1dd4438ecd511ae681755f1abce9c824481456c56e3a7daea26"
+  },
+  "api_test_sha256": "d61a17bcf6368a81f1586f19375f5f75e512dd3945be6c4da2a9fc099cd9a3ec",
+  "latest_editorial_followup": "Added exact published-version links for document-convert, summarize-text and devwork-copilot in the Key dependency row; compiler, preview and fixture refreshed."
+}

@@ -1,0 +1,155 @@
+{
+  "source_doc_sha256": "06115c6cf783131a77d760c1cee5f1693b3435469b333689ca090d118c3d8306",
+  "root": "$WORKSPACE",
+  "expected_markdown": "# Daily handoff\nThe nightly import failed. Check the source format and rerun the import\nafter confirming the corrected input.",
+  "receipts": [
+    {
+      "case": "released CLI Template init",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+      "command": [
+        "agentpm",
+        "init",
+        "--kind",
+        "template",
+        "--name",
+        "review-notes-starter",
+        "--description",
+        "Starter workspace for reviewing local notes"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/review-notes-starter/agent.json\nCreated /private$WORKSPACE/review-notes-starter/template/README.md\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-test source lint",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-test archive dry-run (no upload)",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+      "command": [
+        "agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/review-notes-starter-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 01168e0d3238b387e98ff72e51de14d6663925556a033f2ada0587c0a982bbd6)\n"
+    },
+    {
+      "case": "review-notes-test generation",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+      "command": [
+        "agentpm",
+        "new",
+        ".",
+        "../review-notes-test",
+        "--var",
+        "project_name=review-notes-test"
+      ],
+      "exit": 0,
+      "stdout": "Created project: ../review-notes-test\nNext: run `agentpm lint` from ../review-notes-test, then review ../review-notes-test/README.md before running the generated entrypoints.\nReview a local note: python3 scripts/show-notes.py\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-test generated lint",
+      "cli": "/opt/homebrew/bin/agentpm",
+      "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-test actual authored script",
+      "command": [
+        "python3",
+        "scripts/show-notes.py"
+      ],
+      "exit": 0,
+      "stdout": "# Daily handoff\nThe nightly import failed. Check the source format and rerun the import\nafter confirming the corrected input.\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-builder source lint",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "binary_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-builder archive dry-run (no upload)",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "binary_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+      "command": [
+        "agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/review-notes-starter-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 01168e0d3238b387e98ff72e51de14d6663925556a033f2ada0587c0a982bbd6)\n"
+    },
+    {
+      "case": "review-notes-builder generation",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "binary_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+      "command": [
+        "agentpm",
+        "new",
+        ".",
+        "../review-notes-builder",
+        "--var",
+        "project_name=review-notes-builder"
+      ],
+      "exit": 0,
+      "stdout": "Created project: ../review-notes-builder\nNext: run `agentpm lint` from ../review-notes-builder, then review ../review-notes-builder/README.md before running the generated entrypoints.\nReview a local note: python3 scripts/show-notes.py\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-builder generated lint",
+      "cli": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "binary_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "review-notes-builder actual authored script",
+      "command": [
+        "python3",
+        "scripts/show-notes.py"
+      ],
+      "exit": 0,
+      "stdout": "# Daily handoff\nThe nightly import failed. Check the source format and rerun the import\nafter confirming the corrected input.\n",
+      "stderr": ""
+    }
+  ]
+}
