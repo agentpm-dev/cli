@@ -1,0 +1,466 @@
+{
+  "heads": {
+    "agentpm": "1a079426c08c5dd64dd0bf007dafe498efd54f69",
+    "agentpm-api": "06849d6f457e21bf0dd3bb9bb43d0cc345c60c1e",
+    "agentpm-web": "505f36f0ca8849e568c1de80f5edff4a5843152d",
+    "agentpm-examples": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c"
+  },
+  "source_identity": "Head commits plus uncommitted integration; SHA-256 identifies exact tested source bytes.",
+  "edition_digest": "c95fac4157f3821a0144b104ea832f99d0d20decd747fcbba61b4cb2e03d308a",
+  "revision": "m17c-batch5-workflows-001",
+  "page_count": 85,
+  "remaining_scaffolds": 52,
+  "workflow_pages": {
+    "workflows.discover-packages": {
+      "slug": "workflows/discover-packages",
+      "type": "guide",
+      "sha256": "1a3a7eefa702362ae66de0dd74137f83c0e0084894f53d23db543ea802394aae",
+      "headings": [
+        {
+          "id": "discover-packages",
+          "text": "Discover packages",
+          "level": 1,
+          "source": "workflows/discover-packages.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-start-with-explore",
+          "text": "1. Start with Explore",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 9
+        },
+        {
+          "id": "2-open-a-package-and-select-a-release",
+          "text": "2. Open a package and select a release",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 21
+        },
+        {
+          "id": "3-inspect-what-matters-for-the-kind",
+          "text": "3. Inspect what matters for the kind",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 29
+        },
+        {
+          "id": "4-read-evidence-without-overinterpreting-it",
+          "text": "4. Read evidence without overinterpreting it",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 44
+        },
+        {
+          "id": "5-inspect-a-publishers-catalog",
+          "text": "5. Inspect a publisher's catalog",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 56
+        },
+        {
+          "id": "next-install-intentionally",
+          "text": "Next: install intentionally",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 62
+        }
+      ]
+    },
+    "workflows.install-and-update": {
+      "slug": "workflows/install-and-update",
+      "type": "guide",
+      "sha256": "316e2c70c078c99cb0573b8c6f03ad57bd767258b1a9735b09cab4cd3018cb3b",
+      "headings": [
+        {
+          "id": "install-and-update",
+          "text": "Install and update",
+          "level": 1,
+          "source": "workflows/install-and-update.mdx",
+          "line": 1
+        },
+        {
+          "id": "two-ways-to-install",
+          "text": "Two ways to install",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 9
+        },
+        {
+          "id": "exact-versions-ranges-and-the-lockfile",
+          "text": "Exact versions, ranges and the lockfile",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 36
+        },
+        {
+          "id": "reuse-the-locked-graph",
+          "text": "Reuse the locked graph",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 65
+        },
+        {
+          "id": "update-deliberately",
+          "text": "Update deliberately",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 83
+        },
+        {
+          "id": "where-did-agentpm-put-the-packages",
+          "text": "Where did AgentPM put the packages?",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 98
+        },
+        {
+          "id": "what-installation-establishes",
+          "text": "What installation establishes",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 127
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 135
+        }
+      ]
+    },
+    "workflows.publish": {
+      "slug": "workflows/publish",
+      "type": "guide",
+      "sha256": "7b624360753fb515faf61a63c97d1b61847fa2d81ff085da35d4e3ba6b53944a",
+      "headings": [
+        {
+          "id": "publish-your-first-package",
+          "text": "Publish your first package",
+          "level": 1,
+          "source": "workflows/publish.mdx",
+          "line": 1
+        },
+        {
+          "id": "before-publishing-understand-namespaces-and-versions",
+          "text": "Before publishing: understand namespaces and versions",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 9
+        },
+        {
+          "id": "1-validate-your-package-before-uploading",
+          "text": "1. Validate your package before uploading",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 25
+        },
+        {
+          "id": "different-ways-to-prepare-or-publish",
+          "text": "Different ways to prepare or publish",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 48
+        },
+        {
+          "id": "2-publish-the-selected-version",
+          "text": "2. Publish the selected version",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 73
+        },
+        {
+          "id": "3-inspect-the-published-result",
+          "text": "3. Inspect the published result",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 89
+        },
+        {
+          "id": "4-publish-changes-as-a-new-version",
+          "text": "4. Publish changes as a new version",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 98
+        },
+        {
+          "id": "what-comes-next",
+          "text": "What comes next?",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 104
+        }
+      ]
+    },
+    "workflows.publish-new-version": {
+      "slug": "workflows/publish-new-version",
+      "type": "guide",
+      "sha256": "4e84f1497c95d9fa49aa57da0c274edc55214cf3ca98dc314cf9fc303945b1e2",
+      "headings": [
+        {
+          "id": "publish-a-new-version",
+          "text": "Publish a new version",
+          "level": 1,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-decide-what-changed",
+          "text": "1. Decide what changed",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 9
+        },
+        {
+          "id": "2-update-the-authored-source-and-references",
+          "text": "2. Update the authored source and references",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 21
+        },
+        {
+          "id": "3-validate-the-successor-before-publication",
+          "text": "3. Validate the successor before publication",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 29
+        },
+        {
+          "id": "4-publish-the-new-version",
+          "text": "4. Publish the new version",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 40
+        },
+        {
+          "id": "5-what-happens-to-older-releases",
+          "text": "5. What happens to older releases?",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 52
+        },
+        {
+          "id": "6-tell-consumers-what-to-change",
+          "text": "6. Tell consumers what to change",
+          "level": 2,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 67
+        }
+      ]
+    },
+    "workflows.share-an-agent-package": {
+      "slug": "workflows/share-an-agent-package",
+      "type": "guide",
+      "sha256": "cfd185eeddd013c9ac67a2b817115f67c9c60fcd690ccaab893206ce7a249a98",
+      "headings": [
+        {
+          "id": "share-an-agent-package",
+          "text": "Share an Agent Package",
+          "level": 1,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-open-the-package-you-want-to-share",
+          "text": "1. Open the package you want to share",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 5
+        },
+        {
+          "id": "2-choose-latest-stable-or-an-exact-release",
+          "text": "2. Choose latest-stable or an exact release",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 11
+        },
+        {
+          "id": "3-embed-the-markdown-card",
+          "text": "3. Embed the Markdown Card",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 20
+        },
+        {
+          "id": "4-what-the-card-does-and-doesnt-prove",
+          "text": "4. What the Card does and doesn't prove",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 34
+        },
+        {
+          "id": "5-embedded-images-may-lag-behind",
+          "text": "5. Embedded images may lag behind",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 42
+        },
+        {
+          "id": "package-link-previews",
+          "text": "Package link previews",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 48
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 52
+        }
+      ]
+    },
+    "workflows.publish-from-ci": {
+      "slug": "workflows/publish-from-ci",
+      "type": "guide",
+      "sha256": "2537b6108a1c280db48af3bee25a933870ae7b889b61a4abc0db9785c69ade52",
+      "headings": [
+        {
+          "id": "publish-from-ci",
+          "text": "Publish from CI",
+          "level": 1,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 1
+        },
+        {
+          "id": "the-release-pipeline",
+          "text": "The release pipeline",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 7
+        },
+        {
+          "id": "when-do-you-need-multiple-builders",
+          "text": "When do you need multiple builders?",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 19
+        },
+        {
+          "id": "credentials-and-signing",
+          "text": "Credentials and signing",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 27
+        },
+        {
+          "id": "use-the-maintained-github-actions-workflows",
+          "text": "Use the maintained GitHub Actions workflows",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 38
+        },
+        {
+          "id": "release-safety-checks",
+          "text": "Release safety checks",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 48
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 59
+        }
+      ]
+    },
+    "workflows.private-packages": {
+      "slug": "workflows/private-packages",
+      "type": "guide",
+      "sha256": "a65e733b316605bd13efff434ba577d89da9273712ad96cd64bc0a99ca374bb2",
+      "headings": [
+        {
+          "id": "private-packages",
+          "text": "Private packages",
+          "level": 1,
+          "source": "workflows/private-packages.mdx",
+          "line": 1
+        },
+        {
+          "id": "pricing-and-the-private-trial",
+          "text": "Pricing and the private trial",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 9
+        },
+        {
+          "id": "1-create-or-select-the-correct-namespace",
+          "text": "1. Create or select the correct namespace",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 21
+        },
+        {
+          "id": "2-authenticate-and-verify-your-identity",
+          "text": "2. Authenticate and verify your identity",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 34
+        },
+        {
+          "id": "3-publish-to-a-private-namespace",
+          "text": "3. Publish to a private namespace",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 47
+        },
+        {
+          "id": "4-install-as-an-authorized-consumer",
+          "text": "4. Install as an authorized consumer",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 66
+        },
+        {
+          "id": "5-keep-private-boundaries-private",
+          "text": "5. Keep private boundaries private",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 82
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "workflows/private-packages.mdx",
+          "line": 88
+        }
+      ]
+    }
+  },
+  "approved_a_b_hashes_unchanged": true,
+  "approved_batches_1_to_4_v01_recipes_recordings_unchanged": true,
+  "legacy_routes": 59,
+  "legacy_fragments": 715,
+  "ledger_sources": 58,
+  "retention_sources": 9,
+  "retention_sections": 132,
+  "all_edition_links": 309,
+  "source_sha256": {
+    "agentpm-examples/.github/workflows/publish-native-example.yml": "4ce3041e445b3d83a978d0d7b70f1add11605ad9969eb5ef29b0fad1d2cf01c5",
+    "agentpm-examples/.github/workflows/publish-examples.yml": "420c34f96d343371f72aa72d3ae3bd386c157fd0b26a3e5fb23871196d6243a3",
+    "agentpm-examples/.github/actions/setup-agentpm/action.yml": "97deddcb0e869e50433a07aaea56564e4f5997949e3393d2f29f7246582b0ff4",
+    "agentpm-examples/scripts/release_examples.py": "ce8bf79977a3930121f50bdae6c8f8dd22e2e8de41ec7d6737fa1b3dc7e92a71",
+    "agentpm-examples/scripts/test_release_examples.py": "a8331f560af64b3f4ffa54a0844b0667a5bb5e86ae4ed2ff2361ff3287ff09c1",
+    "agentpm-examples/publishing/README.md": "eb6b009106b2a7abf9c694baa90f7e7fb2b1df46102e175da9f06bbded8ddd5a",
+    "agentpm-examples/publishing/native-release-check/agent.json": "33abc7e023e83956e4ad1af57eaa6d81627ed402ca9e32d6b431b61bdab33fca",
+    "agentpm-examples/publishing/native-release-check/README.md": "07855ab671f54f9a102f37d7781894c0367ab29ba7bb236f7fdae36c29cefb8e",
+    "agentpm-api/app/tools/application/namespace_auth.py": "cdb7d2c88211aa15c736f495dd018d8c4beadc40a3e4bbf8db74e977a99b7e7c",
+    "agentpm-api/app/config.py": "63a8593a8e7a682d49d9ed01cd9b8afc008fa6717d78c476801d64fd31bc2a0d",
+    "agentpm-api/tests/test_namespace_helpers.py": "fac3a5dfef9fef98b4a0a7c903ac0231643b2367f50c5d3970d78cb07b6bc5e6",
+    "agentpm-api/tests/test_namespace_routes.py": "8c6ada3b4b39005133840aa0f3c31c681de0ed9f3d9286c06eaa3c89c50005d3",
+    "agentpm-api/tests/test_install_auth.py": "4c09dea3f298ad07e0f0df63a6fa0f99b50913fb0f460dfafad9c0bb3a1850c3",
+    "agentpm-api/tests/test_billing_helpers.py": "392909e66143a63d4cf5f1964bf3435afa91b74b46368862210ca06e2ffcd33c",
+    "agentpm-web/src/components/profile/BillingPanel.tsx": "e9f16c2ee0b7112dc8db50ffebe28ab83d4221bbcc44c96a9e0979cd47eb66a3",
+    "agentpm-web/src/components/profile/NamespacePanel.tsx": "b839c4d774cf9366c0093d145a7a661e28f485288a0f84ea40f2d6a39af2d2b8",
+    "agentpm-web/src/app/profile/page.tsx": "6fd8b84427feaa1b04f65332e446150e8b79b39ff9673cee3a1364d93c66dfb1"
+  },
+  "github_native_workflow_blob_sha": "32580881bd2298e52fb532c1aba0be79a6e8996a",
+  "native_patch": "0.1.1 prepared with owner authorization, not published; read-only resolver returned no_satisfying_version. Published 0.1.0 unchanged. Merge the source correction before public documentation cutover.",
+  "boundaries": "No public package publication, billing/trial activation, model calls, remote push or docs promotion; local staged latest remains v0.1.",
+  "post_review_readme_clarification": "Owner follow-up: current publishing setup and AGENTPM_CLI_VERSION example now recommend tested CLI 0.1.48; historical 0.1.46 release receipt retained. Removed stale claims that native source was unmigrated/unpublished at 0.1.0; source 0.1.1 is prepared and unpublished. Formatting/whitespace checked; no executable behavior changed."
+}

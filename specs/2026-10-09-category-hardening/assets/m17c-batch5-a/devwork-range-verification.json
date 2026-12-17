@@ -1,0 +1,23 @@
+{
+  "cli_version": "agentpm 0.1.48",
+  "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "command": [
+    "agentpm",
+    "install",
+    "@zack/devwork-copilot@^0.1.11"
+  ],
+  "exit": 0,
+  "selected": {
+    "integrity": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+    "kind": "agent",
+    "name": "@zack/devwork-copilot",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "standard_origin": "declared",
+    "version": "0.1.11"
+  },
+  "package_count": 8,
+  "scope": "Fresh temporary workspace, real published Registry packages, install only; no Tool or Agent execution."
+}

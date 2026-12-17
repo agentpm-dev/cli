@@ -1,0 +1,148 @@
+[
+  {
+    "source": "agent-packages/devwork-python",
+    "source_manifest_sha256": "69416a199f7a2fca265c07075ab4f61cef01a8b32c3199d7bb7e73002d492cad",
+    "kind": "agent",
+    "name": "devwork-copilot",
+    "version": "0.1.11",
+    "dry_run_artifact": "target/agentpm/devwork-copilot-0.1.11.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "tools-node/github-issues",
+    "source_manifest_sha256": "f973319aac4de8166218f07f310c4c4e185075df759cefce2a549668302dd8d5",
+    "kind": "tool",
+    "name": "github-issues",
+    "version": "0.1.2",
+    "dry_run_artifact": "target/agentpm/github-issues-0.1.2-node20.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "dist/index.js",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "tools-python/summarize-text",
+    "source_manifest_sha256": "e8a0bc7428b6cbb2037fd2fb4e3f0e52671e8464736ee3e00e6081acc2998394",
+    "kind": "tool",
+    "name": "summarize-text",
+    "version": "0.1.11",
+    "dry_run_artifact": "target/agentpm/summarize-text-0.1.11-python311.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "agentpm-python.json",
+      "summarize_text/__main__.py",
+      "README.md",
+      "summarize_text/__init__.py"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "skill-packages/issue-triage-playbook",
+    "source_manifest_sha256": "3ce8936ec7242ce4fa812befc7dcc4750fdc0bab80ee7a6e841c4f120ff410fa",
+    "kind": "skill",
+    "name": "issue-triage-playbook",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/issue-triage-playbook-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "SKILL.md",
+      "references/tool-contract.md",
+      "references/triage-decision-cues.md",
+      "references/examples.md",
+      "scripts/run.sh",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "knowledge-packages/devwork-maintainer-guide",
+    "source_manifest_sha256": "cc31808a55352b5d612aa63f1cdc6f659d9dfa806ae39d316779fbc0e90c02dd",
+    "kind": "knowledge",
+    "name": "devwork-maintainer-guide",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/devwork-maintainer-guide-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "knowledge/chunks.jsonl",
+      "knowledge/sources.jsonl",
+      "knowledge/embeddings/default.f32",
+      "knowledge/indexes/default/metadata.json",
+      "knowledge/provenance/sources-manifest.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "memory-packages/devwork-maintainer-state",
+    "source_manifest_sha256": "276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+    "kind": "memory",
+    "name": "devwork-maintainer-state",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/devwork-maintainer-state-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "schemas/follow-up-note.schema.json",
+      "schemas/maintainer-preference.schema.json",
+      "schemas/work-thread.schema.json",
+      "memory/build.json",
+      "memory/contracts/index.json",
+      "memory/contracts/active_work_threads.work_thread.schema.json",
+      "memory/contracts/follow_up_notes.follow_up_note.schema.json",
+      "memory/contracts/maintainer_profile.maintainer_preference.schema.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "profile-packages/devwork-maintainer-style",
+    "source_manifest_sha256": "e8d3f17fda852cc1f1e621386a196007061f54e43f444f07b0375a6db6e7dd7c",
+    "kind": "profile",
+    "name": "devwork-maintainer-style",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/devwork-maintainer-style-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "loop-packages/devwork-triage-loop",
+    "source_manifest_sha256": "6a5e517f174f4ebeec0be9e6449b5cc9a7936f8b722316318c403c9b6615bf14",
+    "kind": "loop",
+    "name": "devwork-triage-loop",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/devwork-triage-loop-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  },
+  {
+    "source": "template-packages/cli-automation-worker",
+    "source_manifest_sha256": "3786e7cb748fa9eeea5b5799dfa30c83c27842ed5dae417f7c10d088aa920f11",
+    "kind": "template",
+    "name": "cli-automation-worker",
+    "version": "0.1.1",
+    "dry_run_artifact": "target/agentpm/cli-automation-worker-0.1.1.tar.gz",
+    "archive_members": [
+      "agent.json",
+      "template/tests/test_scaffold.py",
+      "template/sample-inputs/daily-notes.md",
+      "template/README.md",
+      "template/scripts/run-daily-brief.sh",
+      "template/.env.example",
+      "template/outputs/.gitkeep",
+      "template/inputs/convert.json",
+      "README.md"
+    ],
+    "saved_descriptor": "target/agentpm/build/package-build.json"
+  }
+]

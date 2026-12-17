@@ -1,0 +1,162 @@
+[
+  {
+    "source": "workflows/discover-packages",
+    "href": "/explore",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/reference/registry-discovery",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "target_scaffold": null
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/agent-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/composition",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/skills",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/knowledge",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/memory",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/profiles",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/loops",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/discover-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/security/package-health",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/components/tools",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/run/harness",
+    "target_scaffold": true
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": false
+  }
+]
