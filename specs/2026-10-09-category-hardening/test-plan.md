@@ -724,8 +724,9 @@ owner authorized C; independent review, hosted CI and public promotion stay open
 
 Owner visual/editorial acceptance for A/B/C is complete; C was approved on
 2026-12-17. Checkpoint C builder verification is complete. Full independent
-Claude review passed with no findings, owner-confirmed on 2026-12-17; hosted CI
-remains open. See `m17c-batch5-verification.md` and
+Claude review passed with no findings, owner-confirmed on 2026-12-17. All hosted
+CI passed, also owner-confirmed on 2026-12-17; Batch 5 acceptance is complete.
+CLI PR #145 and Registry PR #154 await owner merge. See `m17c-batch5-verification.md` and
 `assets/m17c-batch5-c/` for the exact source hashes and receipts.
 
 Full local runs: Registry 1,392 passed / 755 subtests / 4 skipped (PostgreSQL

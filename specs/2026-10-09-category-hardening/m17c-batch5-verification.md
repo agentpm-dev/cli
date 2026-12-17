@@ -1,6 +1,6 @@
 # M17C Batch 5: Workflow integration and Checkpoint C
 
-Builder verification: **2026-12-17**. CLI PR #145 and Registry PR #154 are on `docs/m17c-batch5-workflows`; web and Examples remain on `feature/category-hardening`. All three checkpoints have the owner's visual/editorial approval; C was approved on 2026-12-17. **Full independent Claude review passed with no findings, owner-confirmed on 2026-12-17. Hosted CI remains pending.**
+Builder verification: **2026-12-17**. CLI PR #145 and Registry PR #154 are on `docs/m17c-batch5-workflows`; web and Examples remain on `feature/category-hardening`. All three checkpoints have the owner's visual/editorial approval; C was approved on 2026-12-17. **Full independent Claude review passed with no findings, owner-confirmed on 2026-12-17. All hosted CI passed, owner-confirmed on 2026-12-17. Batch 5 acceptance is complete; the paired PRs await owner merge.**
 
 ## Review
 
@@ -61,4 +61,4 @@ Full logs, source/retention/link inventories, native/version availability, priva
 
 ## Remaining gates
 
-Owner visual/editorial acceptance for A/B/C is complete. Independent Claude review passed with no findings, owner-confirmed on 2026-12-17. Hosted CI remains open. The Examples source patch must reach its upstream branch before public docs links depend on the correction; publishing that new version is separate. Detailed Reference/Security migrations, final editorial relevance/completeness audits, manual assistive-technology/release checks, Knowledge source freeze and explicit v0.2 promotion remain assigned to later batches/milestones and Release Band 6.
+Owner visual/editorial acceptance for A/B/C is complete. Independent Claude review passed with no findings, owner-confirmed on 2026-12-17. All hosted CI passed, owner-confirmed on 2026-12-17. Batch 5 acceptance is complete; paired PR merge and returning local CLI/Registry checkouts to `feature/category-hardening` await owner confirmation. The Examples source patch must reach its upstream branch before public docs links depend on the correction; publishing that new version is separate. Detailed Reference/Security migrations, final editorial relevance/completeness audits, manual assistive-technology/release checks, Knowledge source freeze and explicit v0.2 promotion remain assigned to later batches/milestones and Release Band 6.
