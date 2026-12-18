@@ -1,0 +1,205 @@
+[
+  {
+    "case": "ambiguous-bound-tool-versions",
+    "evidence": "native CLI test execution",
+    "test": "test commands::harness::tests::exact_versions::ambiguous_active_versions_are_a_runner_limitation_not_arbitrary_selection ... ok",
+    "qualification": "Actual Harness planner fixture rejects selected graphs with multiple active versions; separate workspace graphs are allowed."
+  },
+  {
+    "case": "approval-required",
+    "evidence": "native CLI test execution",
+    "test": "test commands::harness::tests::headless_execution_reports_approval_required_terminal_status ... ok",
+    "qualification": "Actual deterministic engine reaches a checkpoint without an approval controller."
+  },
+  {
+    "case": "missing-provider-key",
+    "evidence": "native CLI test execution",
+    "test": "test missing_provider_credentials_are_local_configuration_not_apds_errors ... ok",
+    "qualification": "CLI integration preflight with credentials removed; no model request."
+  },
+  {
+    "case": "knowledge-provider-failure",
+    "evidence": "native CLI test execution",
+    "test": "test commands::harness::tests::custom_knowledge_activation_failure_suppresses_mapped_package ... ok",
+    "qualification": "Failed configured provider must not silently fall back."
+  },
+  {
+    "case": "memory-provider-failure",
+    "evidence": "native CLI test execution",
+    "test": "test commands::harness::tests::custom_memory_activation_failure_suppresses_mapped_space_without_local_fallback ... ok",
+    "qualification": "Failed Memory mapping is unavailable without local substitution."
+  },
+  {
+    "case": "managed-environment-missing-stale",
+    "evidence": "native CLI test execution",
+    "test": "test python_environment::tests::real_uv_replay_run_harness_and_interrupted_repair ... ok",
+    "qualification": "Actual pinned uv and generated wheel; missing/stale environment and repair checked by the native fixture."
+  },
+  {
+    "case": "wheel-hash-missing-wheel-unrecorded-dependency",
+    "evidence": "native CLI test execution",
+    "test": "test python_environment::tests::real_uv_hash_missing_wheel_and_unrecorded_dependency_fail_closed ... ok",
+    "qualification": "Actual pinned uv failure checks against isolated wheels; no source build fallback."
+  },
+  {
+    "case": "wrong-auth",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": "failed",
+    "mcp_invocations": 0
+  },
+  {
+    "case": "missing-header-env",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": "failed",
+    "mcp_invocations": 0
+  },
+  {
+    "case": "allowlist",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": "failed",
+    "mcp_invocations": 0
+  },
+  {
+    "case": "wrong-phase",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": "failed",
+    "mcp_invocations": 0
+  },
+  {
+    "case": "unavailable",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": "failed",
+    "mcp_invocations": 0
+  },
+  {
+    "case": "wrong-process-protocol",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": null,
+    "mcp_invocations": null
+  },
+  {
+    "case": "missing-provider-executable",
+    "evidence": "accepted Checkpoint C actual negative capture",
+    "receipt": "../m17c-batch6-c/negative-cases.json",
+    "exit": 1,
+    "status": null,
+    "mcp_invocations": null
+  },
+  {
+    "case": "SDK-CLI-incompatibility",
+    "evidence": "Node and Python SDK full suites pass with old/prerelease/invalid mocked CLI version fixtures rejected before invocation",
+    "tests": [
+      "test/cli-bridge.spec.ts rejects incompatible CLI",
+      "tests/test_cli_bridge.py::test_old_cli_rejected"
+    ],
+    "qualification": "Process boundary fixtures advertise the old version; this does not claim installing an obsolete CLI."
+  },
+  {
+    "case": "positive-lint",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 0,
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ]
+  },
+  {
+    "case": "positive-tool",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 0,
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--input",
+      "{\"input\":{\"user\":{\"name\":\"Ada\"}},\"operations\":[{\"op\":\"pluck\",\"path\":\"user.name\",\"as\":\"name\"}]}"
+    ]
+  },
+  {
+    "case": "manifest-lock-mismatch",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "install",
+      "--frozen"
+    ]
+  },
+  {
+    "case": "unsupported-apds",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ]
+  },
+  {
+    "case": "missing-tool-version",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/json-transform@99.0.0",
+      "--input",
+      "{}"
+    ]
+  },
+  {
+    "case": "no-loop",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "harness",
+      "--json"
+    ]
+  },
+  {
+    "case": "missing-python-interpreter",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--input",
+      "{\"input\":{},\"operations\":[]}"
+    ]
+  },
+  {
+    "case": "missing-model",
+    "evidence": "actual isolated released CLI invocation",
+    "receipt": "agentpm-api/docs/v0.2/_fixtures/container-app/diagnostics.json",
+    "exit": 1,
+    "command": [
+      "agentpm",
+      "harness",
+      "--json",
+      "--config",
+      "empty-config.json"
+    ]
+  }
+]

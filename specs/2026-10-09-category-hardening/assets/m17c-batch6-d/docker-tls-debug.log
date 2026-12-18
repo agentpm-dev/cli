@@ -1,0 +1,59 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from debug.dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from debug.dockerfile
+#1 transferring dockerfile: 1.35kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22.22.2-trixie-slim@sha256:961a65354946a04bbf2bfb3a1b25b53638a0e1fdb07ff56689955b9788400903
+#2 DONE 0.6s
+
+#3 [1/9] FROM docker.io/library/node:22.22.2-trixie-slim@sha256:961a65354946a04bbf2bfb3a1b25b53638a0e1fdb07ff56689955b9788400903
+#3 resolve docker.io/library/node:22.22.2-trixie-slim@sha256:961a65354946a04bbf2bfb3a1b25b53638a0e1fdb07ff56689955b9788400903 done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 615B done
+#4 DONE 0.0s
+
+#5 [3/9] RUN curl --fail --location --retry 3       https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-unknown-linux-gnu.tar.gz       -o /tmp/agentpm.tar.gz     && echo '68c442684515c6f50393da2c3af736c5874a11eac17e00a70eeeebb449f54277  /tmp/agentpm.tar.gz' | sha256sum --check     && tar -xzf /tmp/agentpm.tar.gz -C /usr/local/bin agentpm     && chmod 755 /usr/local/bin/agentpm     && rm /tmp/agentpm.tar.gz
+#5 CACHED
+
+#6 [2/9] RUN apt-get update     && apt-get install -y --no-install-recommends ca-certificates curl python3     && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [4/9] WORKDIR /app
+#7 CACHED
+
+#8 [6/9] COPY --chown=node:node package.json package-lock.json ./
+#8 CACHED
+
+#9 [5/9] RUN chown node:node /app
+#9 CACHED
+
+#10 [7/9] RUN npm ci --ignore-scripts
+#10 CACHED
+
+#11 [8/9] COPY --chown=node:node agent.json agent.lock readme.md app.mjs ./
+#11 DONE 0.0s
+
+#12 [9/9] RUN RUST_LOG=agentpm=debug agentpm install --frozen
+#12 0.385 2026-12-18T18:37:09.462606Z DEBUG agentpm::ui: Registry transport failure cause=Some(hyper_util::client::legacy::Error(Connect, Custom { kind: Other, error: Custom { kind: InvalidData, error: DecryptError } }))
+#12 0.399 Error: Cannot connect at https://api.agentpackagemanager.com while trying to install dependencies. Check your network, registry address, and server availability, then retry.
+#12 ERROR: process "/bin/sh -c RUST_LOG=agentpm=debug agentpm install --frozen" did not complete successfully: exit code: 1
+------
+ > [9/9] RUN RUST_LOG=agentpm=debug agentpm install --frozen:
+0.385 2026-12-18T18:37:09.462606Z DEBUG agentpm::ui: Registry transport failure cause=Some(hyper_util::client::legacy::Error(Connect, Custom { kind: Other, error: Custom { kind: InvalidData, error: DecryptError } }))
+0.399 Error: Cannot connect at https://api.agentpackagemanager.com while trying to install dependencies. Check your network, registry address, and server availability, then retry.
+------
+debug.dockerfile:23
+--------------------
+  21 |     COPY --chown=node:node agent.json agent.lock readme.md app.mjs ./
+  22 |     # Provision using the deployment interpreter and the same user as the app.
+  23 | >>> RUN RUST_LOG=agentpm=debug agentpm install --frozen
+  24 |     CMD ["node", "app.mjs"]
+  25 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c RUST_LOG=agentpm=debug agentpm install --frozen" did not complete successfully: exit code: 1

@@ -1,0 +1,179 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.50s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 82 tests
+test commands::harness::tests::blocking_surface_worker_routing_covers_non_tui_surfaces ... ok
+test commands::harness::tests::configured_host_approval_rejects_missing_request_capability ... ok
+test commands::harness::tests::capability_counts_describe_pending_runtime_activation ... ok
+test commands::harness::tests::default_surface_is_tui_with_explicit_headless_and_machine_modes ... ok
+test commands::harness::tests::configured_host_hook_registration_validates_advertised_hooks ... ok
+test commands::harness::tests::blocking_surface_worker_constructs_provider_outside_tokio_runtime ... ok
+test commands::harness::tests::failed_headless_terminal_status_includes_terminal_error_detail ... ok
+test commands::harness::tests::headless_and_machine_preflight_avoid_stdout_reserved_for_payloads ... ok
+test commands::harness::tests::custom_knowledge_activation_isolates_unhealthy_runtime ... ok
+test commands::harness::tests::custom_knowledge_activation_failure_suppresses_mapped_package ... ok
+test commands::harness::tests::headless_execution_reports_approval_required_terminal_status ... ok
+test commands::harness::tests::headless_execution_reports_phase_completion_output_fallback ... ok
+test commands::harness::tests::headless_execution_runs_one_engine_run_and_writes_report ... ok
+test commands::harness::tests::headless_terminal_stdout_redacts_secret_keyed_output ... ok
+test commands::harness::tests::host_approval_controller_decodes_machine_host_decision ... ok
+test commands::harness::tests::host_model_capabilities_reject_mismatched_model_identity ... ok
+test commands::harness::tests::host_model_runtime_defaults_missing_or_partial_usage ... ok
+test commands::harness::tests::host_model_runtime_uses_machine_host_service_contract ... ok
+test commands::harness::tests::host_registration_response_marks_runtime_roles_active ... ok
+test commands::harness::tests::host_model_runtime_uses_registered_capability_advertisement ... ok
+test commands::harness::tests::host_service_registration_rejects_not_ready ... ok
+test commands::harness::tests::host_service_request_frames_bypass_trace_content_redaction ... ok
+test commands::harness::tests::host_service_requirements_include_selected_model_hooks_and_approval ... ok
+test commands::harness::tests::human_preflight_reports_mcp_export_surfaces ... ok
+test commands::harness::tests::custom_memory_activation_suppresses_blueprint_space_mismatch ... ok
+test commands::harness::tests::custom_memory_activation_rejects_package_version_mismatch ... ok
+test commands::harness::tests::custom_memory_lifecycle_only_capability_gaps_do_not_suppress_direct_access ... ok
+test commands::harness::tests::human_preflight_reports_mcp_imports_without_secret_values ... ok
+test commands::harness::tests::machine_bridge_accepts_shutdown_control_request ... ok
+test commands::harness::tests::machine_bridge_cancel_run_flushes_pending_memory_operation_control ... ok
+test commands::harness::tests::machine_bridge_cancel_run_interrupts_active_host_service_wait ... ok
+test commands::harness::tests::machine_bridge_emits_host_service_failure_events ... ok
+test commands::harness::tests::custom_memory_host_capability_failure_emits_service_events ... ok
+test commands::harness::tests::machine_json_flag_is_rejected_because_stdout_is_protocol_only ... ok
+test commands::harness::tests::machine_bridge_rejects_start_run_while_active_without_blocking_host_service_response ... ok
+test commands::harness::tests::machine_bridge_queues_memory_operation_while_active_without_blocking_host_service_response ... ok
+test commands::harness::tests::custom_memory_activation_failure_suppresses_mapped_space_without_local_fallback ... ok
+test commands::harness::tests::custom_memory_host_registration_failure_emits_service_events ... ok
+test commands::harness::tests::machine_protocol_rejects_wrong_version_and_non_request_input ... ok
+test commands::harness::tests::machine_registration_accepts_unconfigured_sdk_hooks_and_approval ... ok
+test commands::harness::tests::custom_memory_activation_filters_retrieval_modes_from_runtime_capabilities ... ok
+test commands::harness::tests::machine_registration_rejects_unconfigured_host_provider ... ok
+test commands::harness::tests::mcp_export_activity_summaries_count_external_calls_without_run_actions ... ok
+test commands::harness::tests::custom_memory_process_activation_accepts_ready_descriptor ... ok
+test commands::harness::tests::headless_execution_runs_three_phase_loop_and_writes_report ... ok
+test commands::harness::tests::mcp_export_ready_reader_forwards_child_call_events ... ok
+test commands::harness::tests::mcp_export_bindings_load_authored_agent_surfaces ... ok
+test commands::harness::tests::mcp_export_bindings_preserve_multiple_authored_surfaces ... ok
+test commands::harness::tests::mcp_export_refresh_helper_updates_session_snapshot_after_child_exit ... ok
+test commands::harness::tests::mcp_export_report_refresh_marks_failed_without_restart_attempt ... ok
+test commands::harness::tests::mapped_knowledge_runtime_readiness_requires_realizable_runtime ... ok
+test commands::harness::tests::mcp_export_refresh_marks_surface_failed_after_restart_exhaustion ... ok
+test commands::harness::tests::mcp_export_restart_policy_can_disable_restart_attempts ... ok
+test commands::harness::tests::mcp_export_stop_terminates_children_and_clears_surfaces ... ok
+test commands::harness::tests::mcp_report_summary_merge_replaces_surface_state_and_appends_call_activity ... ok
+test commands::harness::tests::mcp_export_start_is_noop_when_exports_disabled ... ok
+test commands::harness::tests::knowledge_snapshot_uses_resolved_package_identity_for_scoped_installs ... ok
+test commands::harness::tests::mcp_export_surface_start_rejects_empty_tool_list ... ok
+test commands::harness::tests::host_service_requirements_include_mapped_memory_runtime ... ok
+test commands::harness::tests::memory_write_review_failed_warning_lines_are_available_for_aborted_terminals ... ok
+test commands::harness::tests::memory_write_review_failures_render_human_warning_lines ... ok
+test commands::harness::tests::memory_write_review_mixed_summaries_warn_only_for_failures ... ok
+test commands::harness::tests::memory_write_review_skipped_summaries_do_not_render_human_warning_lines ... ok
+test commands::harness::tests::model_capability_validation_rejects_missing_semantic_or_structured_support ... ok
+test commands::harness::tests::model_selection_requires_configured_model_for_headless_execution ... ok
+test commands::harness::tests::parse_scope_requires_key_value_pair ... ok
+test commands::harness::tests::machine_run_report_preserves_mcp_export_surface_and_activity_summaries ... ok
+test commands::harness::tests::trace_verbose_enables_human_preflight_verbose_details ... ok
+test commands::harness::tests::verbose_static_capability_details_list_available_and_pending_identities ... ok
+test commands::harness::tests::verbose_static_capability_details_combine_scopes_for_counted_identity ... ok
+test commands::harness::tests::mcp_export_start_marks_empty_ready_surface_unavailable ... ok
+test commands::harness::tests::custom_memory_one_bad_runtime_does_not_disable_healthy_sibling ... ok
+test commands::harness::tests::mcp_export_surface_selection_suppresses_non_ready_tools ... ok
+test commands::harness::tests::machine_repeated_runs_reuse_session_and_reset_run_state ... ok
+test commands::harness::tests::memory_semantic_retrieval_advertises_only_when_embedding_provider_ready ... ok
+test commands::harness::tests::memory_semantic_retrieval_degrades_to_supported_modes_without_embedding_provider ... ok
+test commands::harness::tests::memory_host_registration_accepts_root_level_capability_descriptor ... ok
+test commands::harness::tests::machine_memory_operation_control_returns_engine_scope_mismatch_error ... ok
+test commands::harness::tests::memory_operation_snapshot_includes_trigger_monitor_space_in_scope_tuple ... ok
+test commands::harness::tests::machine_memory_operation_control_runs_through_engine_yield_point ... ok
+test commands::harness::tests::exact_versions::selected_agent_runtime_uses_exact_versions_for_every_component_kind ... ok
+test commands::harness::tests::exact_versions::ambiguous_active_versions_are_a_runner_limitation_not_arbitrary_selection ... ok
+
+test result: ok. 82 passed; 0 failed; 0 ignored; 0 measured; 1108 filtered out; finished in 1.02s
+
+     Running tests/apds_install.rs (target/debug/deps/apds_install-b36808c1e51b6d86)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/apds_schema.rs (target/debug/deps/apds_schema-db604a9de255d7c2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/apds_validation.rs (target/debug/deps/apds_validation-ae7d518c3f65b65d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/authoring.rs (target/debug/deps/authoring-d9edabee0495197d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running tests/authoring_validation.rs (target/debug/deps/authoring_validation-1794de1e3e9bdf54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s
+
+     Running tests/harness_standard.rs (target/debug/deps/harness_standard-7af3e0a6a93ea2f0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running tests/help.rs (target/debug/deps/help-788c1c17ffbf5f4f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/payload_compatibility.rs (target/debug/deps/payload_compatibility-e4a0c75b4de545ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/python_resolution.rs (target/debug/deps/python_resolution-8998fdc1f989aa48)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/target_install.rs (target/debug/deps/target_install-a2c11ae5021c68b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+

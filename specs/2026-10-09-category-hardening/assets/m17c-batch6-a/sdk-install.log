@@ -1,0 +1,18 @@
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +1
++
+Progress: resolved 1, reused 1, downloaded 0, added 1, done
+
+dependencies:
++ @agentpm/sdk 0.1.18
+
+Done in 192ms using pnpm v10.15.0
+
+   ╭───────────────────────────────────────────────╮
+   │                                               │
+   │     Update available! 10.15.0 → 12.29.0.      │
+   │     Changelog: https://pnpm.io/v/12.29.0      │
+   │   To update, run: corepack use pnpm@12.29.0   │
+   │                                               │
+   ╰───────────────────────────────────────────────╯
+

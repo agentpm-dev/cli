@@ -1,0 +1,506 @@
+[
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "title: serve\nsection: CLI\norder: 11\ndescription: Start a local HTTP MCP server that exposes the tools pinned in agent.lock.\nnext: cli/harness",
+    "line": 2,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "serve",
+    "line": 9,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Overview",
+    "line": 13,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Command synopsis",
+    "line": 25,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Arguments",
+    "line": 30,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Examples",
+    "line": 38,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Expose all locked tools",
+    "line": 40,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Bind to a different port",
+    "line": 45,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Expose only one locked tool",
+    "line": 50,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Expose a selected set of locked tools",
+    "line": 55,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Emit readiness and call events for a host process",
+    "line": 60,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Behavior",
+    "line": 65,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "HTTP endpoints",
+    "line": 75,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Example: initialize",
+    "line": 93,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Example: list tools",
+    "line": 105,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Example: call a tool",
+    "line": 117,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "heading": "Troubleshooting",
+    "line": 138,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/cli/serve",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "title: Harness Providers And State\nsection: Advanced\norder: 29\ndescription: External Knowledge and Memory provider boundaries, local SQLite Memory state, and capability-scoping guidance.\nnext: examples/example-project",
+    "line": 2,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "Harness Providers And State",
+    "line": 9,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "External Knowledge Providers",
+    "line": 15,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "External Memory Providers",
+    "line": 47,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "Local SQLite Memory",
+    "line": 77,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "Shareable Export Semantics",
+    "line": 129,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "heading": "Capability Scope",
+    "line": 133,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "title: Harness Config\nsection: Advanced\norder: 27\ndescription: Reference for agentpm.harness.json version 1.\nnext: advanced/harness-protocols",
+    "line": 2,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Harness Config",
+    "line": 9,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Minimal Config",
+    "line": 17,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Complete Version-1 Reference",
+    "line": 27,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Runtime Limits",
+    "line": 236,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Implementation Descriptors",
+    "line": 242,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Model And Provider Config",
+    "line": 277,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Hooks",
+    "line": 287,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "MCP",
+    "line": 302,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "heading": "Trace And Branding",
+    "line": 306,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-config",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "title: Harness Protocols\nsection: Advanced\norder: 28\ndescription: Public machine, process-service, Tool machine, Knowledge query, and MCP machine integration surfaces used by Harness.\nnext: advanced/harness-providers",
+    "line": 2,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "Harness Protocols",
+    "line": 9,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "Harness Machine Protocol",
+    "line": 13,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "Common Process-Service Protocol",
+    "line": 42,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "`agentpm run --machine`",
+    "line": 88,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "Knowledge Query Machine Behavior",
+    "line": 127,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "`agentpm serve --mcp --machine`",
+    "line": 141,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "heading": "Protocol Stability Rules",
+    "line": 155,
+    "practical_guides": [
+      "run/mcp",
+      "run/providers"
+    ],
+    "remaining_reference_owner": "reference/harness-protocols",
+    "disposition": "Practical MCP/import/export/process-provider counterparts verified in C. Exhaustive field/signature/protocol/security contracts remain owned by the reserved Reference page; a route redirect does not count as substantive migration."
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-18",
+  "cli_workspace": {
+    "passed": 1371,
+    "ignored": 7
+  },
+  "additional_real_native_cli_environment_tests": 6,
+  "node_sdk": {
+    "passed": 119,
+    "skipped": 2,
+    "additional_native_passed": 1
+  },
+  "python_sdk": {
+    "passed": 105,
+    "skipped": 3,
+    "additional_native_passed": 1
+  },
+  "registry_docs": {
+    "passed": 116,
+    "subtests": 405
+  },
+  "web": {
+    "passed": 1251,
+    "files": 153,
+    "final_focused_docs_tests": 42,
+    "typecheck": "passed",
+    "lint": "passed; five pre-existing warnings",
+    "production_build": "passed in isolated source copy"
+  },
+  "browser": {
+    "full_section_visits": 240,
+    "final_copy_d_visits": 48,
+    "engines": [
+      "Chromium",
+      "WebKit",
+      "Firefox"
+    ],
+    "widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "javascript": [
+      true,
+      false
+    ],
+    "violations": 0,
+    "limits": "Scoped axe reports retain incomplete color-contrast checks; no manual AT signoff inferred"
+  },
+  "container": {
+    "native_host_app": "passed",
+    "native_host_frozen_replay": "passed",
+    "amd64_emulation_build": "failed at Registry TLS DecryptError after checksum/CLI startup pass",
+    "native_linux_ci": "passed; owner explicitly confirmed native Linux container example and all CI on 2026-12-18",
+    "clean_git_build_context": "passed: all COPY inputs and artifact hashes, exact readme case, 85-page compile, two deployment tests"
+  },
+  "acceptance": {
+    "owner_C": "passed",
+    "owner_D": "passed",
+    "whole_batch_independent_review": "passed with no findings; Claude, owner-confirmed 2026-12-18",
+    "hosted_CI": "passed; owner-confirmed 2026-12-18",
+    "owner_D_date": "2026-12-18",
+    "all_owner_checkpoints": "A/B/C/D passed",
+    "batch_6": "complete",
+    "merge": "pending owner merge of CLI #146 and Registry #155; local branches unchanged"
+  },
+  "publication": "Public v0.1 unchanged; v0.2 staged"
+}

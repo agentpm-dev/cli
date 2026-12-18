@@ -1,0 +1,24 @@
+[
+  [
+    "--version"
+  ],
+  [
+    "run",
+    "@zack/json-transform@0.1.2",
+    "--machine",
+    "--sdk-request",
+    "--timeout-ms",
+    "30000"
+  ],
+  [
+    "--version"
+  ],
+  [
+    "run",
+    "@zack/json-transform@0.1.2",
+    "--machine",
+    "--sdk-request",
+    "--timeout-ms",
+    "30000"
+  ]
+]

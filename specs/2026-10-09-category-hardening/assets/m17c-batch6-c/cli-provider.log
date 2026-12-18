@@ -1,0 +1,139 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 42 tests
+test harness_runtime::provider::tests::built_in_runtime_rejects_custom_provider_until_service_transport_exists ... ok
+test harness_runtime::provider::tests::built_in_runtime_capabilities_follow_selected_provider_model ... ok
+test harness_runtime::provider::tests::external_mcp_provider_schema_strips_unsupported_composition_without_changing_runtime_schema ... ok
+test harness_runtime::provider::tests::knowledge_request_provider_schema_omits_top_level_any_of_for_openai_tools ... ok
+test harness_runtime::provider::tests::implicit_complete_phase_preserves_auto_tool_choice ... ok
+test harness_runtime::provider::tests::configured_provider_tool_choice_overrides_required_default ... ok
+test harness_runtime::provider::tests::built_in_provider_bodies_preserve_native_action_result_correlation ... ok
+test harness_runtime::provider::tests::built_in_runtime_generate_preserves_ordered_actions_and_usage ... ok
+test harness_runtime::provider::tests::built_in_runtime_generate_surfaces_malformed_action_and_transport_failure ... ok
+test harness_runtime::provider::tests::action_parameter_schemas_use_resolved_tool_and_skill_metadata ... ok
+test harness_runtime::provider::tests::built_in_runtime_generate_passes_aliases_to_transport ... ok
+test harness_runtime::provider::tests::ollama_does_not_serialize_tools_without_structured_action_capability ... ok
+test harness_runtime::provider::tests::memory_read_provider_shape_aliases_round_trip_to_canonical_actions ... ok
+test harness_runtime::provider::tests::append_only_create_schema_does_not_treat_record_type_prefix_as_upsert_shape ... ok
+test harness_runtime::provider::tests::native_provider_prompt_omits_catalog_for_supported_built_in_providers ... ok
+test harness_runtime::provider::tests::provider_call_decoding_covers_all_non_phase_action_kinds ... ok
+test harness_runtime::provider::tests::explicit_outcome_phase_requires_native_tool_choice_when_supported ... ok
+test harness_runtime::provider::tests::provider_request_retains_prompt_history_when_native_turns_are_unavailable ... ok
+test harness_runtime::provider::tests::provider_action_tools_use_semantic_aliases_and_fixed_target_descriptions ... ok
+test harness_runtime::provider::tests::process_model_initialization_rejects_mismatched_model_identity ... ok
+test harness_runtime::provider::tests::built_in_provider_body_degrades_orphaned_action_result_to_text ... ok
+test harness_runtime::provider::tests::memory_provider_alias_round_trip_selects_the_exact_surface ... ok
+test harness_runtime::provider::tests::memory_write_provider_shape_aliases_round_trip_to_canonical_actions ... ok
+test harness_runtime::provider::tests::provider_response_normalizes_persistence_review_complete_action ... ok
+test harness_runtime::provider::tests::provider_response_normalizes_phase_completion_action ... ok
+test harness_runtime::provider::tests::memory_write_provider_actions_advertise_flat_shape_schemas ... ok
+test harness_runtime::provider::tests::provider_response_preserves_plain_text_as_assistant_content ... ok
+test harness_runtime::provider::tests::provider_response_adapters_parse_provider_shapes_and_usage ... ok
+test harness_runtime::provider::tests::provider_adapters_translate_native_tool_definitions_and_calls ... ok
+test harness_runtime::provider::tests::unresolved_knowledge_request_fallback_schema_rejects_empty_arguments ... ok
+test harness_runtime::provider::tests::split_memory_read_aliases_preserve_native_action_result_correlation ... ok
+test harness_runtime::provider::tests::provider_response_normalizes_native_persistence_review_complete_alias ... ok
+test harness_runtime::provider::tests::provider_response_normalizes_native_action_calls_through_aliases ... ok
+test harness_runtime::provider::tests::native_provider_request_omits_turn_backed_prompt_components ... ok
+test harness_runtime::provider::tests::zero_declared_filter_paths_omit_filter_action_with_diagnostic ... ok
+test harness_runtime::provider::tests::native_provider_request_preserves_before_model_request_hook_context ... ok
+test harness_runtime::provider::tests::provider_request_snapshot_reports_open_schema_fallback_diagnostics ... ok
+test harness_runtime::provider::tests::provider_response_maps_duplicate_mcp_tool_names_through_structured_alias_metadata ... ok
+test harness_runtime::provider::tests::memory_read_provider_actions_advertise_flat_shape_schemas ... ok
+test harness_runtime::provider::tests::memory_filter_provider_schema_enumerates_only_declared_paths ... ok
+test harness_runtime::provider::tests::recursive_memory_filter_paths_use_open_provider_schema_with_diagnostic ... ok
+test harness_runtime::provider::tests::process_model_runtime_uses_agentpm_service_semantic_contract ... ok
+
+test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 1148 filtered out; finished in 0.07s
+
+     Running tests/apds_install.rs (target/debug/deps/apds_install-b36808c1e51b6d86)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/apds_schema.rs (target/debug/deps/apds_schema-db604a9de255d7c2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/apds_validation.rs (target/debug/deps/apds_validation-ae7d518c3f65b65d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/authoring.rs (target/debug/deps/authoring-d9edabee0495197d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running tests/authoring_validation.rs (target/debug/deps/authoring_validation-1794de1e3e9bdf54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s
+
+     Running tests/harness_standard.rs (target/debug/deps/harness_standard-7af3e0a6a93ea2f0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running tests/help.rs (target/debug/deps/help-788c1c17ffbf5f4f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/payload_compatibility.rs (target/debug/deps/payload_compatibility-e4a0c75b4de545ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/python_resolution.rs (target/debug/deps/python_resolution-8998fdc1f989aa48)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/target_install.rs (target/debug/deps/target_install-a2c11ae5021c68b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+

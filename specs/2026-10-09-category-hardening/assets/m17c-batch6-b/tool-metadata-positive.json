@@ -1,0 +1,25 @@
+{
+  "setup": "Actual installed Devwork selected Tool; required variable presence supplied with an explicitly fake test value only to load metadata. No Tool invocation, model request or assertion of credential validity/readiness.",
+  "observed": {
+    "node": {
+      "ref": "@zack/summarize-text@0.1.11",
+      "name": "summarize-text",
+      "version": "0.1.11",
+      "inputs": [
+        "text",
+        "max_words"
+      ],
+      "callable": true
+    },
+    "python": {
+      "ref": "@zack/summarize-text@0.1.11",
+      "name": "summarize-text",
+      "version": "0.1.11",
+      "inputs": [
+        "text",
+        "max_words"
+      ],
+      "callable": true
+    }
+  }
+}

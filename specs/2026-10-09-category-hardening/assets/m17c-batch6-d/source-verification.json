@@ -1,0 +1,159 @@
+{
+  "recorded_on": "2026-12-18",
+  "scope": "Batch 6 acceptance complete: all owner checkpoints, independent Claude review with no findings, all hosted CI and native Linux container verification passed. PR merges and local branch restoration await owner confirmation.",
+  "heads": {
+    "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
+    "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
+    "agentpm-web": "a16ee4acb059af26fe89ed1d98db7da45591e9c7",
+    "agentpm-examples": "d536a73426f3083c097ad3ae42daf608e49ba258",
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437"
+  },
+  "revision": "m17c-batch6-run-integrate-001",
+  "edition_digest": "ffbf4a0904c136121617bd039cb1d87c43795840a1c46c460345365f09088147",
+  "checkpoint_d": {
+    "run.deploy": {
+      "slug": "run/deploy",
+      "type": "guide",
+      "sha256": "e359f79a038514bfb345c7f36ce92a056dc5310752616c51bb293b31b91ee2b5",
+      "headings": [
+        {
+          "id": "deploy-an-agentpm-application",
+          "text": "Deploy an AgentPM application",
+          "level": 1,
+          "source": "run/deploy.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-choose-a-supported-runtime-target",
+          "text": "1. Choose a supported runtime target",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 7
+        },
+        {
+          "id": "2-prepare-the-application-and-locks",
+          "text": "2. Prepare the application and locks",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 15
+        },
+        {
+          "id": "3-build-the-runtime-image",
+          "text": "3. Build the runtime image",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 166
+        },
+        {
+          "id": "4-verify-before-starting-the-service",
+          "text": "4. Verify before starting the service",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 224
+        },
+        {
+          "id": "5-keep-secrets-out-of-images-and-reports",
+          "text": "5. Keep secrets out of images and reports",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 261
+        },
+        {
+          "id": "6-diagnose-platform-and-initialization-errors",
+          "text": "6. Diagnose platform and initialization errors",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 267
+        }
+      ]
+    },
+    "run.troubleshooting": {
+      "slug": "run/troubleshooting",
+      "type": "guide",
+      "sha256": "4a5866d8ff41cfe935cd1b197f2d59ded868820f8a4a03194071ea09de98c45a",
+      "headings": [
+        {
+          "id": "troubleshooting-run-integrate",
+          "text": "Troubleshooting Run & Integrate",
+          "level": 1,
+          "source": "run/troubleshooting.mdx",
+          "line": 1
+        },
+        {
+          "id": "start-with-the-symptom",
+          "text": "Start with the symptom",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 5
+        },
+        {
+          "id": "verify-installation",
+          "text": "Verify installation",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 23
+        },
+        {
+          "id": "verify-harness-preflight",
+          "text": "Verify Harness preflight",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 43
+        },
+        {
+          "id": "capture-an-actual-run-outcome",
+          "text": "Capture an actual Run outcome",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 55
+        },
+        {
+          "id": "capture-evidence-safely",
+          "text": "Capture evidence safely",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 70
+        },
+        {
+          "id": "still-need-help",
+          "text": "Still need help?",
+          "level": 2,
+          "source": "run/troubleshooting.mdx",
+          "line": 74
+        }
+      ]
+    }
+  },
+  "approved_A_B_C_content_preserved": true,
+  "prior_batches_v01_recipes_recording_unchanged": true,
+  "pages": 85,
+  "scaffolds": 42,
+  "run_pages": 10,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "ledger_source_rows": 58,
+  "run_historical_sources": 12,
+  "substantive_sections": 152,
+  "limits": "Historical link validation is distinct from content migration. Full Reference/Security/Examples and final all-58 factual-retention acceptance remain later batches/M17F. Native Linux container validation passed, owner-confirmed 2026-12-18; no Linux third-party-wheel measurement beyond the documented dependency-free Tool is inferred.",
+  "owner_acceptance": {
+    "status": "passed",
+    "date": "2026-12-18",
+    "scope": "Checkpoint D visual/editorial; all owner checkpoints A/B/C/D approved"
+  },
+  "independent_review": {
+    "reviewer": "Claude",
+    "status": "passed",
+    "findings": 0,
+    "confirmed_by": "owner",
+    "date": "2026-12-18",
+    "scope": "Full Batch 6"
+  },
+  "ci_acceptance": {
+    "status": "passed",
+    "native_linux_container": "passed",
+    "confirmed_by": "owner",
+    "date": "2026-12-18",
+    "evidence": "Explicit owner confirmation of all CI including the native Linux container example; no fabricated run URL, ID or logs"
+  }
+}

@@ -1,0 +1,7 @@
+wrong-auth exit 1 status failed invoked 0
+missing-header-env exit 1 status failed invoked 0
+allowlist exit 1 status failed invoked 0
+wrong-phase exit 1 status failed invoked 0
+unavailable exit 1 status failed invoked 0
+wrong-process-protocol 1
+missing-provider-executable 1

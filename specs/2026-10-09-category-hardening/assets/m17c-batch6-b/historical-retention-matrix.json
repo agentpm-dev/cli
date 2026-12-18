@@ -1,0 +1,860 @@
+[
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "title: Node SDK\nsection: SDKs\norder: 19\ndescription: Install packages with the CLI, load tools, and inspect installed agents, skills, knowledge packages, memory blueprints, instruction profiles, and loops from Node.\nnext: sdks/python",
+    "line": 2,
+    "section_sha256": "afdf73f307f498ccbf733bcbe037385cee7a4a40c501a8e64225cd3587521379",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Node SDK",
+    "line": 9,
+    "section_sha256": "cb8baa16959d743046d7effa59b0fde59e63806b4c350b0900a920df2a58d717",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "CLI and lock compatibility",
+    "line": 13,
+    "section_sha256": "ab45c05326168ce57992e6e0388b8a9defad71663a2248b62ccf9e48d8a14b83",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Goal",
+    "line": 56,
+    "section_sha256": "57f4818fe2fad5a1950f9ba8e2fdd1e89c9536968caeeaa57f02b522827551ed",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "1) Install a tool",
+    "line": 68,
+    "section_sha256": "67467b0cea119896a8e85ad219cb91518a96cb20e23bf2892bbaf6e648c06b59",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "2) Install the Node SDK",
+    "line": 147,
+    "section_sha256": "ed31c23399020f3ed039b8ac27e3513432ac85f23ec1692678c659c1a6cb7f5f",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "3) The load() function (core API)",
+    "line": 154,
+    "section_sha256": "e10b04aec04839bafb391425a2c39be5f18b29d63092bffb851f5707ce3054f9",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Basic usage",
+    "line": 158,
+    "section_sha256": "4a483d897dfaa3ac468e95ada78fecec42c29164ec9f7736aec3e793e7a3f6ec",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Type signature (simplified)",
+    "line": 172,
+    "section_sha256": "1044892eb5bd48af474e3d83344c4bb418728d3b3f257d553716e02699810b8a",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Options",
+    "line": 191,
+    "section_sha256": "81d36255911e0170dfc651c7a7c757f7e4540552b9a64293fde94e14e7929b68",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Example with environment and timeout",
+    "line": 202,
+    "section_sha256": "30784593b7ce0e8dd567fc2fed5e40dc315b4722a80886d4285bcac8a8d5bccd",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "4) Loading with metadata",
+    "line": 221,
+    "section_sha256": "1cba9c66a2078bd57ea16de8bb05fc737465ef499b9c70461d339daa78a3ce46",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Using meta to configure an agent tool (example)",
+    "line": 244,
+    "section_sha256": "22c0c03807ec07706eebb8fb901a9986d9c70949dbf1d6bf34cf3103743b9608",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "5) Loading an installed agent package",
+    "line": 267,
+    "section_sha256": "b599320b3104981199446446fe130779e26a8a99486044bb812e48cabde97530",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "6) Loading an installed skill package",
+    "line": 309,
+    "section_sha256": "73dc9c5cc846b587273c64294bc3743953bf679e4f4f333e31a27560c7e20bca",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "7) Loading an installed knowledge package",
+    "line": 327,
+    "section_sha256": "1c58e6ed81c0e9cbc1fc082c77658d7f0c2f3f1937a3b4b9c2e3e92889e17543",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "8) Loading an installed memory package",
+    "line": 346,
+    "section_sha256": "00714e91d0db147392a1c55e3ff047a125726e9482cc93dbf7f75c931ba19618",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "9) Loading an installed profile package",
+    "line": 368,
+    "section_sha256": "0a22b8f6844aca3b2e24222c34a75ba82777db31f3659973da7fffac5e0aa219",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "10) Loading an installed loop package",
+    "line": 390,
+    "section_sha256": "f339eea7081baf81c9b6d6f200c966b21bab608c602b951f6031716dbb487be4",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "`load()` stays tool-only",
+    "line": 413,
+    "section_sha256": "e0c455a2f2dc19b6e5789685ec361832ea0d51b5e294b92fa6593d222a3db269",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "11) Execution contract (how tools must behave)",
+    "line": 434,
+    "section_sha256": "5060ca65d7477e2bf47a8d7ff572aa99627eb85a31a1d8f55677adb9697a7669",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "12) Loading and invocation checks",
+    "line": 471,
+    "section_sha256": "3b5b823a1f00acd35a1de2e53774c3288210744467e1fc716be4fa1437bd409e",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "13) CLI-owned execution",
+    "line": 484,
+    "section_sha256": "a818caab2591b9698cf55b38433709a867030b62ac3e2f3336acfe8ccd78f50d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "14) Troubleshooting",
+    "line": 499,
+    "section_sha256": "971176497d1a77e3a41cbbf43c828628734582ab5d0dbebbe8ee621f83fd246d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "15) Best practices",
+    "line": 518,
+    "section_sha256": "6534614d884c0e2c6a0cd171906142e6d5205361e0d98c5836cbd49b4cce03ac",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "source_sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "heading": "Release and migration reference",
+    "line": 524,
+    "section_sha256": "5e606902110bf148a883d2b3075c7b7ae5a6d7adb918a3ad344ba054b60fa85d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/node"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "title: Python SDK\nsection: SDKs\norder: 20\ndescription: Install packages with the CLI, load tools, and inspect installed agents, skills, knowledge packages, memory blueprints, instruction profiles, and loops from Python.\nnext: sdks/harness",
+    "line": 2,
+    "section_sha256": "514fdd2917b115ab2e51405570bef0828466411181b02640616f2a3f60e2165b",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Python SDK",
+    "line": 9,
+    "section_sha256": "98e29c15195e7a0f3a703619f95a6377be953bb27b2cbbc1f3f0b47815dfda9b",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "CLI and lock compatibility",
+    "line": 13,
+    "section_sha256": "8c70e3c0c548c4b891906486a7d66b987a73b0586ee946114bedf05c5f281fff",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Goal",
+    "line": 56,
+    "section_sha256": "1f137cbdb3ecdc636008665c5694727781db014a1adf7294c87df8f341e14ffa",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "1) Install a tool",
+    "line": 68,
+    "section_sha256": "55fd204165ee26452f5cb7c5a68f6fbc114c9ba9b38b050c84c119dbdb0ef3ce",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "2) Install the Python SDK",
+    "line": 147,
+    "section_sha256": "ff2926943a4d22272159f39ad75fa37e1493978116323a353286c37d64323509",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "3) The load() function (core API)",
+    "line": 154,
+    "section_sha256": "e10b04aec04839bafb391425a2c39be5f18b29d63092bffb851f5707ce3054f9",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Basic usage",
+    "line": 158,
+    "section_sha256": "c91d3da3bb29c88abdb960e33ad7cb6006d1cb03d2894abf098cea57f03d83f2",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Type signature (overloads)",
+    "line": 168,
+    "section_sha256": "b9c93b201db4e3062d562fa8b5e7aafc5bd155dbc35d3c888f5399825358ab2f",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Arguments",
+    "line": 188,
+    "section_sha256": "ab87d0fe8cff596e570485d3d01fb07022123c44eb045e6d16b8af4140d6e986",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Example with environment and timeout",
+    "line": 196,
+    "section_sha256": "1c768484c608040f0db02fc0f1cc72d816fc1140466889951afacf531730c04b",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "4) Loading with metadata",
+    "line": 218,
+    "section_sha256": "47482f7342f94482dd8d8184efa80cd62cfb423c344212411faa2fbc03f3b099",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Using meta to configure an agent tool (example)",
+    "line": 246,
+    "section_sha256": "7b34aa76d319659802c6dbf8a3e5c465f31722531dc552eacbfde9a9e2127812",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "5) Loading an installed agent package",
+    "line": 273,
+    "section_sha256": "f87262a62eee6fbcd23d2105da0b8bb995eb2557a97310448fcb1bb397a5f955",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "6) Loading an installed skill package",
+    "line": 321,
+    "section_sha256": "7342f420d0fdad9029e7082c92c342423c7d923444e9f24d52f6b0be98107cca",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "7) Loading an installed knowledge package",
+    "line": 339,
+    "section_sha256": "224f2ce07e05a68465adf14ebee3858b24e8f041bfb72df6f1fe30f085098ebc",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "8) Loading an installed memory blueprint package",
+    "line": 358,
+    "section_sha256": "e3ae6454384cb63e8237ee71e1dcee64e674ff2dce55f617030d6ba77a639700",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "9) Loading an installed instruction profile package",
+    "line": 381,
+    "section_sha256": "37d2b6cffb59278c3f231ca26f00e2c25fe499b41ea089379aa9c4f92395aeef",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "10) Loading an installed loop package",
+    "line": 403,
+    "section_sha256": "befac546ea2c67361ea5f2b3e682ae7945375a634cf5f78167f3527a1c65245e",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "`load()` stays tool-only",
+    "line": 426,
+    "section_sha256": "6903a6b940d7e74cfd1f0aeb9b94ec38fcd8c3d29a64f9eab1105754d7e74926",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "11) Execution contract (how tools must behave)",
+    "line": 447,
+    "section_sha256": "09dafb4c5e0f5a9a707d698e9cc5972a5393016ac35749859211b3121d166cbf",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "12) Loading and invocation checks",
+    "line": 458,
+    "section_sha256": "3b5b823a1f00acd35a1de2e53774c3288210744467e1fc716be4fa1437bd409e",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "13) CLI-owned execution",
+    "line": 471,
+    "section_sha256": "a818caab2591b9698cf55b38433709a867030b62ac3e2f3336acfe8ccd78f50d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "14) Troubleshooting",
+    "line": 486,
+    "section_sha256": "c3f6bb5c3a0f5bcf3f28b5fdcbffeef0c71255d38e5971e47c27669b3bcd4c16",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "15) Best practices",
+    "line": 505,
+    "section_sha256": "6534614d884c0e2c6a0cd171906142e6d5205361e0d98c5836cbd49b4cce03ac",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "source_sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "heading": "Release and migration reference",
+    "line": 511,
+    "section_sha256": "5e606902110bf148a883d2b3075c7b7ae5a6d7adb918a3ad344ba054b60fa85d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/python"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "title: Package Discovery\nsection: SDKs\norder: 22\ndescription: Where the SDK looks for installed tools, skills, knowledge, memory, profiles, loops, and installed agents on disk.\nnext: security/mfa",
+    "line": 2,
+    "section_sha256": "a9925baa64a897ec6caf5eaa259a7b0cec82c886ba28bd6f03aea70338a1df88",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "Package Discovery",
+    "line": 9,
+    "section_sha256": "fdadf307d95b9fa4e013128af56479be2eb38d0d19cf8de3ea740a89ed386f26",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "Goal",
+    "line": 13,
+    "section_sha256": "d0988b61e83419338cf261b8f39349e38f60f2fcc9de4e962b8474a7abbe4c1d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "Resolution order",
+    "line": 24,
+    "section_sha256": "2aecc3eca5955d4f5ce3efa2e93fb0a4f52cd7b3314fa6da90a220e236c9e834",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "Directory layout",
+    "line": 89,
+    "section_sha256": "108c8a78d82c0ec9caf0394aaad6e23e48c999f076aeeb8b9f4aa4e2fd0312b8",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "source_sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "heading": "Not included here",
+    "line": 192,
+    "section_sha256": "c1073dd1e21149736d2abb284a9eb8e5afd7a21afe4eb5e43b188c85c19c46ea",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/discovery"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "title: Harness SDK APIs\nsection: SDKs\norder: 21\ndescription: Run Harness from Node or Python over the machine protocol with host providers, Hooks, approvals, and cancellation.\nnext: sdks/tool-discovery",
+    "line": 2,
+    "section_sha256": "f57abb376c4f771f881c888ea15d0594c4d462618e14bd161f9ca6eef0714e58",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Harness SDK APIs",
+    "line": 9,
+    "section_sha256": "0f16df436d00eebe15108663543adca0d1d750ebc38f961a64da7bf4b8511580",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Node",
+    "line": 13,
+    "section_sha256": "a00489971c4aadf62bd728ffc58839dbdc04ff7e8cccf6b7d99ddac34e991644",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Python",
+    "line": 61,
+    "section_sha256": "a27e79b61c1276cc5376ebc802458d64e7f48b27871274ec2e34238c48390f5d",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Host Providers",
+    "line": 107,
+    "section_sha256": "24685f69ec9a1af566f3d3554b4eb5ce639086de48156654e595c20ae0f1b3cc",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Hook Decisions",
+    "line": 119,
+    "section_sha256": "0b867660bf19cb346054f686c22c1253aabaf9c9708c0306a28cf15fa55d6699",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Provider Processes",
+    "line": 135,
+    "section_sha256": "9b14d2f4980cb92646ea81bf4a28d76d1b75759fde57891812784dfa5c2730de",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "source_sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "heading": "Runnable Templates",
+    "line": 144,
+    "section_sha256": "ec2f2da991a31a4e9a35c4b3123331730f68f0ceaacde9a27ad43ff8e1e5f230",
+    "guide_destinations": [
+      "run/node",
+      "run/python"
+    ],
+    "disposition": "Practical counterpart verified for Tool invocation, exact installed metadata and complete SDK host. Full signatures, options, discovery precedence, adapters, transport and security details remain owned by the named reserved Reference page; no page-root redirect is treated as complete substantive migration. Historical examples referring to unavailable placeholder packages are replaced in the practical guides with actual selected releases.",
+    "remaining_reference_owner": "reference/sdk/harness"
+  }
+]

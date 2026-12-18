@@ -1,0 +1,20 @@
+released-sdk-versions 0
+Node-to-Python 0
+Python-to-Python 0
+Python-to-Node 0
+node-all-six-loaders 0
+node-custom-application 0
+python-all-six-loaders 0
+python-custom-application 0
+node-host-run 0
+python-host-run 0
+node-machine-boundary 0
+python-machine-boundary 0
+node-input-schema-rejected 0
+python-input-schema-rejected 0
+python-Tool-domain-error 0
+missing-Node-interpreter 1
+node-missing-exact-version 1
+python-missing-exact-version 1
+missing-Tool-payload-not-repaired 1
+All 19 SDK checks passed

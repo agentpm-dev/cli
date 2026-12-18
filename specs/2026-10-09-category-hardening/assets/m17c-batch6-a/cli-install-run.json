@@ -1,0 +1,57 @@
+[
+  {
+    "folder": "tool",
+    "command": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "@zack/json-transform@0.1.2"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "folder": "tool",
+    "command": [
+      "/opt/homebrew/bin/agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"applied_operations\":[\"pluck\"],\"ok\":true,\"result\":{\"name\":\"Ada\"},\"validation_errors\":[]}\n",
+    "stderr": ""
+  },
+  {
+    "folder": "session",
+    "command": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "folder": "session",
+    "command": [
+      "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "install"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: Cannot connect at http://api.agentpackagemanager.local while trying to install dependencies. Check your network, registry address, and server availability, then retry.\n"
+  },
+  {
+    "folder": "session",
+    "command": [
+      "/opt/homebrew/bin/agentpm",
+      "install"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

@@ -726,7 +726,9 @@ Owner visual/editorial acceptance for A/B/C is complete; C was approved on
 2026-12-17. Checkpoint C builder verification is complete. Full independent
 Claude review passed with no findings, owner-confirmed on 2026-12-17. All hosted
 CI passed, also owner-confirmed on 2026-12-17; Batch 5 acceptance is complete.
-CLI PR #145 and Registry PR #154 await owner merge. See `m17c-batch5-verification.md` and
+The owner confirmed CLI PR #145 and Registry PR #154 merged. Local CLI/Registry
+checkouts are back on synchronized `feature/category-hardening`, preserving
+uncommitted acceptance records. See `m17c-batch5-verification.md` and
 `assets/m17c-batch5-c/` for the exact source hashes and receipts.
 
 Full local runs: Registry 1,392 passed / 755 subtests / 4 skipped (PostgreSQL
@@ -752,3 +754,125 @@ and internal targets validated. Combined retention covers nine sources / 132
 sections with explicit pending Reference/Security owners. Approved A/B hashes,
 Batches 1–4, v0.1 and recipes/recordings are preserved. Public latest stays v0.1;
 no complete M17C or docs promotion claim is made.
+
+
+### M17C Batch 6 Checkpoint A builder verification — 2026-12-17
+
+See `m17c-batch6-a-verification.md` and `assets/m17c-batch6-a/` for source
+hashes, exact commands/outputs and limitations. Four A pages are implemented;
+owner A visual/editorial approval passed on 2026-12-17. B may proceed; C/D,
+independent Claude review, hosted CI and final release acceptance remain open.
+
+Released CLI 0.1.48 ran exact public json-transform 0.1.2 with the documented
+input: exit 0, ok true, Ada result, pluck applied and no validation errors.
+Actual Node SDK 0.1.18 hosted two sequential Runs in one real Session with
+separate IDs/reports, three phases and one explicit approved checkpoint each.
+The local CLI candidate includes the existing Batch 2 report identity fix;
+its exact source/binary hash is recorded and Release Band 6 owns release.
+No invented event, paid provider request, Tool/Memory side effect or publication.
+All 74 normal/redacted trace events, source, config and reports are preserved
+and exported in Markdown; keyboard/no-JS event selection uses the shared reader.
+Actual TUI and headless approval/readiness boundaries were also exercised.
+
+Tests: 82 Harness-command + 11 config; full docs 107 passed / 405 subtests
+(including 20 PostgreSQL edition tests / 92 subtests); web 1,244 passed plus
+35 final focused docs checks. Typecheck/native lint and Python quality hooks
+pass. Browser receipts cover 96 A-page visits and 48 revised diagram/reader
+visits; zero scoped axe violations, with narrow-view trace incomplete results
+explicitly retained. Later copy-only refinements receive final compile/SSR
+checks. No manual AT approval is inferred.
+
+All 85 pages compile; ten Run page IDs/types/navigation, 59 routes / 715
+historical fragments and 58 ledger sources remain. A retention maps 36 sections
+with explicit pending CLI/config/protocol reference owners. Earlier accepted
+content, recipes, recordings and public latest v0.1 remain unchanged.
+
+### M17C Batch 6 Checkpoint B builder verification — 2026-12-17
+
+See `m17c-batch6-b-verification.md` and `assets/m17c-batch6-b/` for exact
+source/capture hashes, CLI/SDK versions, commands, outputs and limitations.
+Owner visual/editorial approval of the Node and Python pages passed on
+2026-12-17. The owner explicitly requested that Checkpoint C remain on hold
+until they say they are ready. C/D, whole-batch Claude review, hosted CI and
+public promotion remain open.
+
+Released SDKs 0.1.18 and CLI 0.1.48 execute real Node-to-Python,
+Python-to-Python and credential-free Python-to-Node Tool calls. Both SDKs
+inspect all six kinds in actual Devwork 0.1.11's selected graph and run the
+custom application. Complete deterministic hosts record events, reports,
+Hooks and approvals, then shut down. Missing interpreters/artifacts/versions,
+schema errors, ordinary Tool-domain errors, the CLI machine boundary and
+Ctrl-C cancellation are exercised. Host captures use the existing corrected
+local CLI candidate; Release Band 6 still owns its publication.
+
+All docs tests: 110 passed / 405 subtests. Native metadata SDK suites:
+49 Node and 50 Python passed. Web: 1,247 passed / 153 files; final focused
+docs: 38 passed. Typecheck/native lint and applicable Python quality checks
+pass. Browser: 48 final visits across three engines/four widths/JS on-off;
+eight scoped article axe checks have zero violations and retain incomplete
+color-contrast results. No manual AT or native Windows/Linux run is inferred.
+
+The compiler still validates 85 pages, 59 historical routes, 715 fragments
+and 58 ledger rows. A 66-section SDK retention inventory preserves exact
+Reference ownership as pending. Earlier approved content is unchanged except
+one A cross-link following Python's corrected Agent Package heading;
+reversing that URL reproduces A's accepted Markdown hash. Public latest
+remains v0.1, and v0.2 remains staged. No runtime/schema change, paid request,
+external mutation or package publication occurred.
+
+
+### M17C Batch 6 Checkpoint C builder verification — 2026-12-18
+
+See `m17c-batch6-c-verification.md` and `assets/m17c-batch6-c/` for actual
+source hashes, commands, observations, versions and limits. MCP and provider
+guides received owner visual/editorial approval on 2026-12-18, with D authorized. Whole-batch independent
+review, hosted CI and public promotion remain open.
+
+A real phase-scoped authenticated MCP import completes one Tool call.
+Standalone serve and Codex CLI 0.157.0 initialize/list/call the installed
+JSON Tool successfully with no model turn. Actual external SDK/headless
+export calls return Ada and the endpoints stop with their owners. A complete
+process model records initialization and three requests/responses. Seven
+negative cases reject wrong authorization, missing env, allowlist/phase/server
+problems and process startup/protocol failures without fallback. Both core
+examples also complete with released CLI 0.1.48; captures separately identify
+the already-corrected local candidate queued for Release Band 6.
+
+Reference Knowledge/Memory suites pass 36 mocked/unit conformance tests;
+no live backend is inferred. Native CLI: 145 pass. Native SDK service suites:
+31 pass and one optional configured-workspace skip each. Docs: 114 pass /
+405 subtests; final focused capture checks: 4 pass. Web: 1,249 pass, including
+40 final focused docs checks. Typecheck/native lint and API quality checks pass.
+Browser: 48 three-engine/four-width/JS-on-off visits, with zero scoped axe
+violations and incomplete contrast results retained. No manual AT approval
+or native Windows/Linux run is inferred.
+
+All 85 pages, 59 historical routes/715 fragments and 58 ledger rows remain;
+42 historical sections retain explicit reference owners. Approved A/B and
+previous batches are unchanged. The final recorded model sources include the requested comments and verified
+service usage fields. Public latest remains v0.1; v0.2 is staged.
+No paid request, package publication or runtime/schema change occurred.
+
+
+### M17C Batch 6 Checkpoint D builder integration — 2026-12-18
+
+Owner C visual/editorial acceptance is passed and D authorized. See
+`m17c-batch6-d-verification.md` and `assets/m17c-batch6-d/` for complete deployment
+inputs, actual diagnostics, source hashes and 152-section historical retention.
+All ten Run pages pass the 240-visit browser matrix with JS on/off; Dockerfile
+syntax/copy/download bytes are preserved, including WebKit's extension handling.
+Scoped article/diagram/trace axe checks have zero violations with contrast
+incompletes retained. No manual AT approval is inferred.
+
+Local tests pass: CLI workspace 1,371 plus six separately enabled real Python
+wheel/environment checks; Node SDK 119 and Python SDK 105, each plus its real
+native integration; Registry docs 116 / 405 subtests; web 1,251 including 42
+focused docs checks. Native format/quality/typecheck/lint and production build
+pass. Native SDK optional skips and incomplete contrast remain explicit.
+
+The exact Docker build verifies CLI checksum/version but fails frozen Registry
+access with TLS DecryptError under this arm64 host's amd64 emulation. Actual
+native macOS app/frozen replay passes. The added native Linux CI job built and executed the exact image successfully,
+owner-confirmed on 2026-12-18; the earlier emulation failure is not a native failure.
+Owner D visual/editorial approval passed on 2026-12-18; all four owner checkpoint approvals are complete. Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18. All hosted CI passed, explicitly including native Linux container verification, owner-confirmed on 2026-12-18. Batch 6 acceptance is complete; PR merges and local branch restoration await owner confirmation.
+Public v0.1 and staged v0.2 state, accepted A–C and previous recipes/content remain.
