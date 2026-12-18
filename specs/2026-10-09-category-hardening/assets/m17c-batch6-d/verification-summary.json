@@ -52,7 +52,8 @@
     "native_host_app": "passed",
     "native_host_frozen_replay": "passed",
     "amd64_emulation_build": "failed at Registry TLS DecryptError after checksum/CLI startup pass",
-    "native_linux_ci": "implemented; pending hosted run"
+    "native_linux_ci": "first hosted attempt failed at COPY; tracked readme case and missing lock corrected; rerun pending",
+    "clean_git_build_context": "passed: all COPY inputs and artifact hashes, exact readme case, 85-page compile, two deployment tests"
   },
   "acceptance": {
     "owner_C": "passed",

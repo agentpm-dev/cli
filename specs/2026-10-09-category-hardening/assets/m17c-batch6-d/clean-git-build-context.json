@@ -1,0 +1,18 @@
+{
+  "root": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-clean-index-flk89kk4",
+  "checkout": "Git index only; no untracked/ignored working files copied",
+  "exact_case_readme": true,
+  "manifest_readme": "readme.md",
+  "docker_copy_sources": [
+    "agent.json",
+    "agent.lock",
+    "app.mjs",
+    "package-lock.json",
+    "package.json",
+    "readme.md"
+  ],
+  "all_copy_inputs_tracked_and_allowed": true,
+  "artifact_hashes_valid": true,
+  "compiled_pages": 85,
+  "native_linux_container": "still pending hosted CI rerun"
+}
