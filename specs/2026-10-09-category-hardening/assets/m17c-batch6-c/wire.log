@@ -1,0 +1,4 @@
+{"status":"ended","output":{"summary":"The local process provider completed its task."}}
+
+wire frames 8
+[('host-to-provider', 'initialize', 'initialize'), ('provider-to-host', 'initialized', None), ('host-to-provider', 'request', 'generate'), ('provider-to-host', 'response', None), ('host-to-provider', 'request', 'generate'), ('provider-to-host', 'response', None), ('host-to-provider', 'request', 'generate'), ('provider-to-host', 'response', None)]

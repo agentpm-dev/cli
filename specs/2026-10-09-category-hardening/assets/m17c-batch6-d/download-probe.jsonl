@@ -1,0 +1,12 @@
+{"name":"dockerfile","mime":"application/octet-stream","actual":"dockerfile.txt"}
+{"name":"dockerfile","mime":"application/octet-stream;charset=utf-8","actual":"dockerfile.txt"}
+{"name":"dockerfile","mime":"text/x-dockerfile","actual":"dockerfile"}
+{"name":"dockerfile","mime":"application/x-dockerfile","actual":"dockerfile"}
+{"name":"Dockerfile","mime":"application/octet-stream","actual":"Dockerfile.txt"}
+{"name":"Dockerfile","mime":"application/octet-stream;charset=utf-8","actual":"Dockerfile.txt"}
+{"name":"Dockerfile","mime":"text/x-dockerfile","actual":"Dockerfile"}
+{"name":"Dockerfile","mime":"application/x-dockerfile","actual":"Dockerfile"}
+{"name":"app.dockerfile","mime":"application/octet-stream","actual":"app.dockerfile"}
+{"name":"app.dockerfile","mime":"application/octet-stream;charset=utf-8","actual":"app.dockerfile"}
+{"name":"app.dockerfile","mime":"text/x-dockerfile","actual":"app.dockerfile"}
+{"name":"app.dockerfile","mime":"application/x-dockerfile","actual":"app.dockerfile"}

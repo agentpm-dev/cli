@@ -1,0 +1,15 @@
+
+ RUN  v3.2.4 /Users/zackhine/projects/agentpm-project/agentpm-sdk-node
+
+ ✓ test/load-loop.spec.ts (5 tests) 10ms
+ ✓ test/load-profile.spec.ts (5 tests) 10ms
+ ✓ test/load-knowledge.spec.ts (5 tests) 14ms
+ ✓ test/load-skill.spec.ts (3 tests) 15ms
+ ✓ test/load-agent.spec.ts (12 tests) 29ms
+ ✓ test/load-memory.spec.ts (19 tests) 46ms
+
+ Test Files  6 passed (6)
+      Tests  49 passed (49)
+   Start at  20:58:17
+   Duration  309ms (transform 181ms, setup 0ms, collect 617ms, tests 123ms, environment 1ms, prepare 218ms)
+

@@ -1,0 +1,446 @@
+[
+  {
+    "source": "run/choose-integration",
+    "href": "#call-one-tool-without-harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node#2-inspect-an-agent-package-and-every-kind"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python#2-inspect-an-agent-package-and-every-kind"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/mcp#1-use-an-existing-mcp-server-inside-harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/deploy"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "https://agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/reference/cli/install-cli"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://agentpackagemanager.com/templates/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/v0.1.2/overview"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/providers#knowledge-connect-an-existing-retrieval-backend"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-minimal-agent"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/understand-runs#capture-a-real-multi-run-session"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/reference/cli/harness"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "#reproduce-the-capture"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-python"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/node",
+    "href": "https://www.npmjs.com/package/@agentpm/sdk"
+  },
+  {
+    "source": "run/node",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/node",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/node",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/reference/sdk/node"
+  },
+  {
+    "source": "run/python",
+    "href": "https://pypi.org/project/agentpm/"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/tools/af5f8bac-47b6-44f8-878e-171c6e842392/v0.1.1/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-python"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/reference/sdk/python"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-mcp-bridge"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/cli/serve"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://developers.openai.com/codex/mcp/"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/components/memory#what-the-reference-harness-supports"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-provider-lab"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://www.npmjs.com/package/@agentpm/sdk"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/m13-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/m13-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/m16-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/memory-packages/m16-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/python-dependencies"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/python-dependencies#networks-proxies-and-preprovisioned-hosts"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/release-integrity"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/choose-integration#call-one-tool-without-harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/deploy"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "mailto:support@agentpackagemanager.com"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/reference/cli/harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  }
+]

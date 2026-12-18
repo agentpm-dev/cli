@@ -1,0 +1,558 @@
+[
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "sha256": "b9e92e30a96fabef06fa5f02b6cea855862078644e1073b4748736aafb725959",
+    "primary": "/docs/v0.2/security/telemetry",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/advanced/ci-publishing.mdx",
+    "sha256": "ef59d7135230a652d5752bbd5681dc3692c4710c665c4cba1cec2ed88dda18c6",
+    "primary": "/docs/v0.2/workflows/publish-from-ci",
+    "primary_scaffold": false,
+    "ledger_state": "Verified for Batch 5; owner, Claude and CI passed",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/advanced/environment-variables.mdx",
+    "sha256": "d66fa8bf49dc7fd6dbb7208b4ab94a9d7fec5ae859095a44aae5a13fbe288867",
+    "primary": "/docs/v0.2/reference/environment",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "primary": "/docs/v0.2/reference/harness-config",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [
+      "/docs/v0.2/run/configure-harness",
+      "/docs/v0.2/run/providers",
+      "/docs/v0.2/run/mcp"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "primary": "/docs/v0.2/reference/harness-protocols",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [
+      "/docs/v0.2/run/understand-runs",
+      "/docs/v0.2/run/providers",
+      "/docs/v0.2/run/mcp"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "primary": "/docs/v0.2/run/providers",
+    "primary_scaffold": false,
+    "ledger_state": "Practical integration verified; owner C approved",
+    "practical_destinations": [
+      "/docs/v0.2/run/providers"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/advanced/mixed-runtimes-with-docker.mdx",
+    "sha256": "1078e367c57010a481af669b36962207762f1a5e0389370d7e27b12c6fbf7db1",
+    "primary": "/docs/v0.2/run/deploy",
+    "primary_scaffold": false,
+    "ledger_state": "Complete source authored; native Linux verification pending",
+    "practical_destinations": [
+      "/docs/v0.2/run/deploy",
+      "/docs/v0.2/run/troubleshooting"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/advanced/python-dependencies.mdx",
+    "sha256": "c97ff3ddea4e3795b1ff6a585e5d3db006ebccdbc4778aa9a2f172770311722d",
+    "primary": "/docs/v0.2/reference/python-dependencies",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/advanced/release-integrity.mdx",
+    "sha256": "4c3e2cbd1d6c553e5ee5fe5a7a44d4dcbb371e052dff8cc233d476208703656c",
+    "primary": "/docs/v0.2/reference/release-integrity",
+    "primary_scaffold": true,
+    "ledger_state": "Scenario summarized; reference pending",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/agents.mdx",
+    "sha256": "4bc07593e0c2abfb02c8d1735cbbe4d583c109949ecb8560658eac1d9d92f0d2",
+    "primary": "/docs/v0.2/concepts/composition",
+    "primary_scaffold": false,
+    "ledger_state": "In progress (split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/apds-reference.mdx",
+    "sha256": "a5b89f76943bcd44c03b9629941027392659e0415282608f426b0513f5eb5c8b",
+    "primary": "/docs/v0.2/reference/apds",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/introduction.mdx",
+    "sha256": "2eea7e49805e4ce7a4af14a5c1ac6df249ca0d1f2e544688838c3f3a50df470a",
+    "primary": "/docs/v0.2/reference/manifest",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "sha256": "75756be1c406114f3032e837b67d18fc9a1ad52f94ad0a6d393e2f364c391823",
+    "primary": "/docs/v0.2/components/knowledge",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed; split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "sha256": "676f06fca33bfd9c6f155252a4a70bbbe74e63301c9e136844e256fae9741134",
+    "primary": "/docs/v0.2/components/loops",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed; split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "sha256": "1669e62f82b98af02aaee33c87390a4e8b44ac1941421c4ead89aed7297c7737",
+    "primary": "/docs/v0.2/components/memory",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed; split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "sha256": "bd6ad58e92d66dab0f5e4ecbc8ef59374813894f8cd74fe7195b49b359149b44",
+    "primary": "/docs/v0.2/components/profiles",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "sha256": "56296f4eed3e0955c3b3dfbfd19216d9f8d3c0dfa50d23eedf2b167b4ce73c3b",
+    "primary": "/docs/v0.2/components/skills",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "primary": "/docs/v0.2/templates/author",
+    "primary_scaffold": false,
+    "ledger_state": "Batch 4 accepted; merged",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "sha256": "5ceb4bd5c54e151c0864ba0ad305e65e8b36e1522e4df2682bda8ca3f18fad7a",
+    "primary": "/docs/v0.2/components/tools",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/export.mdx",
+    "sha256": "060cab05db264e1826fa4aa1a5a8a7923ac4ed16e89920a24868bb027e0c4973",
+    "primary": "/docs/v0.2/reference/cli/export",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/cli/harness.mdx",
+    "sha256": "550bbb868d7a786b07bfd70c95a6720e42ff84a0d16666e20380424e543e3746",
+    "primary": "/docs/v0.2/reference/cli/harness",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [
+      "/docs/v0.2/run/harness",
+      "/docs/v0.2/run/understand-runs",
+      "/docs/v0.2/run/configure-harness"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/cli/init.mdx",
+    "sha256": "ad9430cf1d504b3a239890e9730302ad61452a65bbe96599923623116d78c7e6",
+    "primary": "/docs/v0.2/reference/cli/init",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/install-cmd.mdx",
+    "sha256": "d5f2b9acf19d84daf1c340978f057237a6b2285aed4e7bb195c541e6ee1d6b7e",
+    "primary": "/docs/v0.2/reference/cli/install",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/install.mdx",
+    "sha256": "26be3a540a69e9d60a33f1f40bf18dfe479c33a377699491b6d900930022e3d5",
+    "primary": "/docs/v0.2/reference/cli/install-cli",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/keys.mdx",
+    "sha256": "62e1271bc14d0fb3d8c19dbaed899fc7c59df541eb92ece70b05a72658c1249b",
+    "primary": "/docs/v0.2/reference/cli/keys",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "sha256": "b264bfca718a22c2151675c8c4aae2ee7e519e41e8ce49bbec8f0f67ee182cef",
+    "primary": "/docs/v0.2/reference/cli/knowledge",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/lint.mdx",
+    "sha256": "3e76f8f4c5d6a89b694ce08b59230202f8f9ace9dbbcd8b7dd44eb8a7f41938f",
+    "primary": "/docs/v0.2/reference/cli/lint",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "sha256": "5f641cdc5a463be34d37cd2734b6b4ff6167c48c001e78fe9d0bb436cc487bd7",
+    "primary": "/docs/v0.2/reference/cli/login",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/memory.mdx",
+    "sha256": "092883c863f6144863de5e8a804e4bf6c72ee5973964954a29d3c937683ba215",
+    "primary": "/docs/v0.2/reference/cli/memory",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/namespace.mdx",
+    "sha256": "96f72b87e0119fcb7c79d4802a86d89ff34afbecef9270f1cb3c9b619a597ceb",
+    "primary": "/docs/v0.2/reference/cli/namespace",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "primary": "/docs/v0.2/reference/cli/new",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/package.mdx",
+    "sha256": "97898f4fdf757f3a05e21b14a7211a54d7310e34dbe703a962bc54413ed5cd20",
+    "primary": "/docs/v0.2/reference/cli/package",
+    "primary_scaffold": false,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/publish.mdx",
+    "sha256": "48017926f31f66e54d562a6a53f02ceee3165ba8d4dd9fa9f58344b2c3b6ab3a",
+    "primary": "/docs/v0.2/reference/cli/publish",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/cli/run.mdx",
+    "sha256": "089030a561db532426c84aaa9818ded6293facb3d2b268d9ac1e29d5b6e92f8a",
+    "primary": "/docs/v0.2/reference/cli/run",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [
+      "/docs/v0.2/run/choose-integration",
+      "/docs/v0.2/run/troubleshooting"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "sha256": "589d1eaa4f50949c7ffd871d322735ba830ecdb6544b8e74fd11e20ac340a3ca",
+    "primary": "/docs/v0.2/reference/cli/serve",
+    "primary_scaffold": true,
+    "ledger_state": "Practical integration verified; Reference pending",
+    "practical_destinations": [
+      "/docs/v0.2/run/mcp"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "sha256": "230eac4df742a11bb8cecd4194ffa368485f14ca5d3a761f91ab2b3111e613b3",
+    "primary": "/docs/v0.2/reference/cli/whoami",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "sha256": "da77e0776de1167c7f5f1d1e0d013a3f49e5f4158e61f1883605ff8b7637fca6",
+    "primary": "/docs/v0.2/examples",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "sha256": "ee2d93c588fe83570835629377f106c86186b31f5fedfb0e8d266ba1158d1fdb",
+    "primary": "/docs/v0.2/run/mcp",
+    "primary_scaffold": false,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/build-an-agent.mdx",
+    "sha256": "629fe66856541bd5ef2849aad29d39b8dbbe3baac71c26a09fead7fa469076d3",
+    "primary": "/docs/v0.2/start/build-an-agent-package",
+    "primary_scaffold": false,
+    "ledger_state": "Builder verified; review pending",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/explore-the-registry.mdx",
+    "sha256": "4c235d7d7fc04528e8acbd561cd57cf3697dbb6c2dc0c1b124a9dd7486f94bf6",
+    "primary": "/docs/v0.2/workflows/discover-packages",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/introduction.mdx",
+    "sha256": "a6807b841d3f049daf8341848d6d2e7f71fa9ac0cb097c0e6820e97d545df01b",
+    "primary": "/docs/v0.2/concepts/agent-packages",
+    "primary_scaffold": false,
+    "ledger_state": "In progress (split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/quickstart.mdx",
+    "sha256": "6bc879b2b782621dc7a9a574a7da53c21b7c5a0f0b623773119915fc1f0492b6",
+    "primary": "/docs/v0.2/start/try-an-agent-package",
+    "primary_scaffold": false,
+    "ledger_state": "In progress (split)",
+    "practical_destinations": [
+      "/docs/v0.2/start/try-an-agent-package",
+      "/docs/v0.2/run/node",
+      "/docs/v0.2/run/python"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/getting-started/sharing-agent-packages.mdx",
+    "sha256": "6964b7199a1b26e214586aabb1a93454a0c3bf7635726ac8e473522f940ec85e",
+    "primary": "/docs/v0.2/workflows/share-an-agent-package",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/start-from-a-template.mdx",
+    "sha256": "52bff383b58df046406674b2a01dbfb31237190d76ffadfe8545803e504d0b54",
+    "primary": "/docs/v0.2/start/from-a-template",
+    "primary_scaffold": false,
+    "ledger_state": "Builder verified; review pending",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/getting-started/try-an-agent.mdx",
+    "sha256": "3200767c150b62321a1e17ae16a71f845272e22535d734d1f8419c5ec8aa7bb7",
+    "primary": "/docs/v0.2/start/try-an-agent-package",
+    "primary_scaffold": false,
+    "ledger_state": "Builder verified; review pending",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "sha256": "b4f2a47c4056d4f552e3312e67c8c60dc18996d5eb19793cfa2dac573ad6bb28",
+    "primary": "/docs/v0.2/components/tools/author",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "sha256": "5d83bb683802581981e4ba16369e800947eed42de195684248f0b3b823e90aee",
+    "primary": "/docs/v0.2/components/tools/author",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/pubilsh.mdx",
+    "sha256": "73573cb11509532789c4dae839d4f9aa910174dff8ee727ea5d1ddbf3e7b0dae",
+    "primary": "/docs/v0.2/workflows/publish",
+    "primary_scaffold": false,
+    "ledger_state": "Migrated (review needed; split)",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "sha256": "b68e3cb48a499ce48f81690d9db54aca161a4ccd09a64bcd6760b62998292ab8",
+    "primary": "/docs/v0.2/security/signing",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "sha256": "ad6966529403faed219b3d7c2502dca1250499d3f6e17c5662b604f50c01c6c7",
+    "primary": "/docs/v0.2/security/malware-scanning",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "sha256": "7e940525c92a9a804fecfe32bc01ce5dfccdd17e307710a10b898ce83e2d88c9",
+    "primary": "/docs/v0.2/reference/sdk/harness",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [
+      "/docs/v0.2/run/node",
+      "/docs/v0.2/run/python",
+      "/docs/v0.2/run/understand-runs"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "sha256": "86de74acb61fa12e8edc3d48b755c6defcd3f9eee02acd4a4afc8fc9afcf4afa",
+    "primary": "/docs/v0.2/reference/sdk/node",
+    "primary_scaffold": true,
+    "ledger_state": "Practical integration verified; Reference pending",
+    "practical_destinations": [
+      "/docs/v0.2/run/node"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "sha256": "c9dd131d25f1c6300ce14740d0414e88d806fe1694ef8409bed298b0cf9b169f",
+    "primary": "/docs/v0.2/reference/sdk/python",
+    "primary_scaffold": true,
+    "ledger_state": "Practical integration verified; Reference pending",
+    "practical_destinations": [
+      "/docs/v0.2/run/python"
+    ],
+    "classification": "practical Run migration with reserved Reference owner"
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "sha256": "9c4bc4453ac373b2177528a09f5b49ad1efe3ebc88c941a5d18d087cce06d305",
+    "primary": "/docs/v0.2/reference/sdk/discovery",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/security/mfa.mdx",
+    "sha256": "0461932d2005fdc424c18437dfae9f534eec2e670e5e39c0a992b58e2cd78bb5",
+    "primary": "/docs/v0.2/security",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "sha256": "e6be8b649debd810bdc9d29c215f4a8988687c147f4c2c1aadea94476c67245d",
+    "primary": "/docs/v0.2/security/namespaces",
+    "primary_scaffold": true,
+    "ledger_state": "Scenario migrated; reference pending",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "sha256": "f7d41d2a188383bb1f6d92c03619091ebab3ed928389e08d0f9cffef9c3c54a9",
+    "primary": "/docs/v0.2/reference/package-health-api",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "sha256": "ea6bc8f97d8ec07eff026f570d2c1af9ea67e09de4fb9a1f612e3254b0a119fd",
+    "primary": "/docs/v0.2/security/pats",
+    "primary_scaffold": true,
+    "ledger_state": "Not started",
+    "practical_destinations": [],
+    "classification": "prior batch or later batch; no new completeness assertion in Run batch"
+  }
+]

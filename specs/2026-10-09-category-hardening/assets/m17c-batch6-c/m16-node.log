@@ -1,0 +1,45 @@
+TAP version 13
+# Subtest: pgvector capabilities omit semantic and reject the unfinished semantic flag
+ok 1 - pgvector capabilities omit semantic and reject the unfinished semantic flag
+  ---
+  duration_ms: 0.798459
+  ...
+# Subtest: redis capabilities omit semantic and reject the unfinished Redis Stack flag
+ok 2 - redis capabilities omit semantic and reject the unfinished Redis Stack flag
+  ---
+  duration_ms: 0.0875
+  ...
+# Subtest: provider config defaults to the M16 reference package
+ok 3 - provider config defaults to the M16 reference package
+  ---
+  duration_ms: 0.060625
+  ...
+# Subtest: provider config rejects semantic env flags until vector retrieval is implemented
+ok 4 - provider config rejects semantic env flags until vector retrieval is implemented
+  ---
+  duration_ms: 0.065834
+  ...
+# Subtest: store handles direct write, filter read, count, and operation state
+ok 5 - store handles direct write, filter read, count, and operation state
+  ---
+  duration_ms: 0.872583
+  ...
+# Subtest: lifecycle commit writes outputs, mutates sources, and rolls back stale commits
+ok 6 - lifecycle commit writes outputs, mutates sources, and rolls back stale commits
+  ---
+  duration_ms: 0.196542
+  ...
+# Subtest: cross-backend conformance uses one scenario with advertised capability skips
+ok 7 - cross-backend conformance uses one scenario with advertised capability skips
+  ---
+  duration_ms: 12.431916
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50.508333

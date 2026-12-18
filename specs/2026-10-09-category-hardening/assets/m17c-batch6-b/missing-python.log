@@ -1,0 +1,14 @@
+preparing @zack/json-transform: interpreter not found or not executable: python: No such file or directory (os error 2)
+Error: agentpm run --machine failed with runtime error
+file:///private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-b-ajtq8rqy/node_modules/@agentpm/sdk/dist/index.js:2039
+        reject(new Error(redact(`AgentPM ${error.category}: ${error.message}`, redactionEnv)));
+               ^
+
+Error: AgentPM runtime: preparing @zack/json-transform: interpreter not found or not executable: python: No such file or directory (os error 2)
+    at ChildProcess.<anonymous> (file:///private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-b-ajtq8rqy/node_modules/@agentpm/sdk/dist/index.js:2039:16)
+    at Object.onceWrapper (node:events:639:26)
+    at ChildProcess.emit (node:events:524:28)
+    at maybeClose (node:internal/child_process:1104:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+
+Node.js v20.20.2

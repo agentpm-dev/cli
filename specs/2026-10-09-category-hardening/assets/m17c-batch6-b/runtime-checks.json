@@ -1,0 +1,219 @@
+[
+  {
+    "case": "released-sdk-versions",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "import importlib.metadata;print(importlib.metadata.version(\"agentpm\"))"
+    ],
+    "cwd": "<workspace>",
+    "exit": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "case": "Node-to-Python",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "tool.mjs"
+    ],
+    "cwd": "<workspace>/node",
+    "exit": 0,
+    "stdout": "{\"name\":\"Ada\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "Python-to-Python",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "tool.py"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 0,
+    "stdout": "{\"name\": \"Ada\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "Python-to-Node",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "node_tool.py"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 0,
+    "stdout": "{\"name\": \"Ada\"}\n",
+    "stderr": "(node:11057) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///private<workspace>/python/.agentpm/tools/zack/http-fetch/0.1.1/dist/index.js is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /private<workspace>/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "case": "node-all-six-loaders",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "inspect.mjs"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 0,
+    "stdout": "{\n  \"tools\": [\n    {\n      \"ref\": \"@zack/summarize-text@0.1.11\",\n      \"inputs\": [\n        \"text\",\n        \"max_words\"\n      ],\n      \"loadError\": \"Missing environment variable: OPENAI_API_KEY. OPENAI_API_KEY is required and has no default value.\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"ref\": \"@zack/issue-triage-playbook@0.1.1\",\n      \"instructions\": \"# Issue Triage Playbook\",\n      \"references\": [\n        \"references/tool-contract.md\",\n        \"references/triage-decision-cues.md\",\n        \"references/examples.md\"\n      ],\n      \"inheritedTools\": [\n        \"@zack/github-issues@0.1.2\"\n      ]\n    }\n  ],\n  \"knowledge\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-guide@0.1.1\",\n      \"mode\": \"vector\",\n      \"chunks\": \"knowledge/chunks.jsonl\",\n      \"contextDocuments\": 0\n    }\n  ],\n  \"memory\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-state@0.1.1\",\n      \"spaces\": [\n        \"maintainer_profile\",\n        \"active_work_threads\",\n        \"follow_up_notes\"\n      ],\n      \"contracts\": 3,\n      \"schemaType\": \"object\"\n    }\n  ],\n  \"profiles\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-style@0.1.1\",\n      \"role\": \"Repository maintainer copilot\"\n    }\n  ],\n  \"loop\": {\n    \"ref\": \"@zack/devwork-triage-loop@0.1.1\",\n    \"entryPhase\": \"inspect-issue\",\n    \"phases\": [\n      \"inspect-issue\",\n      \"draft-comment\",\n      \"resolve-or-handoff\"\n    ]\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "case": "node-custom-application",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "application.mjs"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 0,
+    "stdout": "{\"skill\":\"@zack/issue-triage-playbook@0.1.1\",\"instructionCharacters\":2173,\"result\":{\"title\":\"Search filters hide results\"}}\n",
+    "stderr": ""
+  },
+  {
+    "case": "python-all-six-loaders",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "inspect_package.py"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 0,
+    "stdout": "{\n  \"tools\": [\n    {\n      \"ref\": \"@zack/summarize-text@0.1.11\",\n      \"inputs\": [\n        \"text\",\n        \"max_words\"\n      ],\n      \"loadError\": \"Missing environment variable: OPENAI_API_KEY. OPENAI_API_KEY is required and has no default value.\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"ref\": \"@zack/issue-triage-playbook@0.1.1\",\n      \"instructions\": \"# Issue Triage Playbook\",\n      \"references\": [\n        \"references/tool-contract.md\",\n        \"references/triage-decision-cues.md\",\n        \"references/examples.md\"\n      ],\n      \"inheritedTools\": [\n        \"@zack/github-issues@0.1.2\"\n      ]\n    }\n  ],\n  \"knowledge\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-guide@0.1.1\",\n      \"mode\": \"vector\",\n      \"chunks\": \"knowledge/chunks.jsonl\",\n      \"contextDocuments\": 0\n    }\n  ],\n  \"memory\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-state@0.1.1\",\n      \"spaces\": [\n        \"maintainer_profile\",\n        \"active_work_threads\",\n        \"follow_up_notes\"\n      ],\n      \"contracts\": 3,\n      \"schemaType\": \"object\"\n    }\n  ],\n  \"profiles\": [\n    {\n      \"ref\": \"@zack/devwork-maintainer-style@0.1.1\",\n      \"role\": \"Repository maintainer copilot\"\n    }\n  ],\n  \"loop\": {\n    \"ref\": \"@zack/devwork-triage-loop@0.1.1\",\n    \"entryPhase\": \"inspect-issue\",\n    \"phases\": [\n      \"inspect-issue\",\n      \"draft-comment\",\n      \"resolve-or-handoff\"\n    ]\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "case": "python-custom-application",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "application.py"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 0,
+    "stdout": "{\"skill\": \"@zack/issue-triage-playbook@0.1.1\", \"instructionCharacters\": 2173, \"result\": {\"title\": \"Search filters hide results\"}}\n",
+    "stderr": ""
+  },
+  {
+    "case": "node-host-run",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "host.mjs"
+    ],
+    "cwd": "<workspace>/host-node",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"terminal\":\"ended\",\"phases\":[\"reason\",\"act\",\"reflect\"]}\n",
+    "stderr": ""
+  },
+  {
+    "case": "python-host-run",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "host.py"
+    ],
+    "cwd": "<workspace>/host-python",
+    "exit": 0,
+    "stdout": "{\"status\": \"ended\", \"terminal\": \"ended\", \"phases\": [\"reason\", \"act\", \"reflect\"]}\n",
+    "stderr": ""
+  },
+  {
+    "case": "node-machine-boundary",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "tool.mjs"
+    ],
+    "cwd": "<workspace>/node",
+    "exit": 0,
+    "stdout": "{\"name\":\"Ada\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "python-machine-boundary",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "tool.py"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 0,
+    "stdout": "{\"name\": \"Ada\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "node-input-schema-rejected",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "--input-type=module",
+      "-e",
+      "import {load} from '@agentpm/sdk';const tool=await load('@zack/json-transform@0.1.2');try{await tool({});throw new Error('should reject')}catch(error){if(!error.message.includes('schema'))throw error;console.log(error.message)}"
+    ],
+    "cwd": "<workspace>/node",
+    "exit": 0,
+    "stdout": "AgentPM schema: tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\n",
+    "stderr": "tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\nError: agentpm run --machine failed with schema error\n"
+  },
+  {
+    "case": "python-input-schema-rejected",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "from agentpm import load\ntry:load('@zack/json-transform@0.1.2')({})\nexcept RuntimeError as error:\n assert 'schema' in str(error);print(error)\nelse:raise AssertionError('should reject')"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 0,
+    "stdout": "AgentPM schema: tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\n",
+    "stderr": "tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\nError: agentpm run --machine failed with schema error\n"
+  },
+  {
+    "case": "python-Tool-domain-error",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "from agentpm import load; result=load('@zack/http-fetch@0.1.1')({'url':'data:application/json,not-json','response_type':'json'});assert result['ok'] is False;print(result)"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 0,
+    "stdout": "{'error': {'code': 'REQUEST_FAILED', 'details': {'message': 'Response was not valid JSON', 'method': 'GET', 'url': 'data:application/json,not-json'}, 'message': 'HTTP request failed'}, 'ok': False}\n",
+    "stderr": "(node:11125) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///private<workspace>/python/.agentpm/tools/zack/http-fetch/0.1.1/dist/index.js is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /private<workspace>/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "case": "missing-Node-interpreter",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "node_tool.py"
+    ],
+    "cwd": "<workspace>/python",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "preparing @zack/http-fetch: interpreter not found or not executable: node: No such file or directory (os error 2)\nError: agentpm run --machine failed with runtime error\nTraceback (most recent call last):\n  File \"/private<workspace>/python/node_tool.py\", line 6, in <module>\n    output = fetch(\n             ^^^^^^\n  File \"/tmp/m17c-batch6-python-sdk/lib/python3.11/site-packages/agentpm/core.py\", line 1287, in func\n    return invoke(project, root, exact_spec, input, timeout_s, caller_env, ep.get(\"env\", {}))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/m17c-batch6-python-sdk/lib/python3.11/site-packages/agentpm/_cli.py\", line 193, in invoke\n    raise RuntimeError(message)\nRuntimeError: AgentPM runtime: preparing @zack/http-fetch: interpreter not found or not executable: node: No such file or directory (os error 2)\n"
+  },
+  {
+    "case": "node-missing-exact-version",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "--input-type=module",
+      "-e",
+      "import {loadSkill} from '@agentpm/sdk';await loadSkill('@zack/issue-triage-playbook@99.0.0')"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "file:///private<workspace>/node_modules/@agentpm/sdk/dist/index.js:3015\n    throw new Error(`Skill \"${spec}\" not found in .agentpm/skills (or overrides).`);\n          ^\n\nError: Skill \"@zack/issue-triage-playbook@99.0.0\" not found in .agentpm/skills (or overrides).\n    at resolveSkillRoot (file:///private<workspace>/node_modules/@agentpm/sdk/dist/index.js:3015:11)\n    at loadSkill (file:///private<workspace>/node_modules/@agentpm/sdk/dist/index.js:3900:47)\n    at file:///private<workspace>/metadata/[eval1]:1:46\n    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)\n    at async ModuleLoader.eval (node:internal/modules/esm/loader:245:24)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v20.20.2\n"
+  },
+  {
+    "case": "python-missing-exact-version",
+    "command": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "from agentpm import load_skill;load_skill('@zack/issue-triage-playbook@99.0.0')"
+    ],
+    "cwd": "<workspace>/metadata",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/m17c-batch6-python-sdk/lib/python3.11/site-packages/agentpm/core.py\", line 1600, in load_skill\n    root, manifest_path = _resolve_skill_root(spec, skill_dir_override)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/m17c-batch6-python-sdk/lib/python3.11/site-packages/agentpm/core.py\", line 378, in _resolve_skill_root\n    raise FileNotFoundError(f'Skill \"{spec}\" not found in .agentpm/skills (or overrides).')\nFileNotFoundError: Skill \"@zack/issue-triage-playbook@99.0.0\" not found in .agentpm/skills (or overrides).\n"
+  },
+  {
+    "case": "missing-Tool-payload-not-repaired",
+    "command": [
+      "/opt/homebrew/bin/node",
+      "tool.mjs"
+    ],
+    "cwd": "<workspace>/node",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "/opt/homebrew/opt/python@3.13/bin/python3.13: No module named json_transform.__main__; 'json_transform' is a package and cannot be directly executed\ntool exited unsuccessfully: 1 (logs: /private<workspace>/node/.agentpm/runs/run-20261218040232785-11134)\nError: agentpm run --machine failed with subprocess_failure error\nfile:///private<workspace>/node_modules/@agentpm/sdk/dist/index.js:2039\n        reject(new Error(redact(`AgentPM ${error.category}: ${error.message}`, redactionEnv)));\n               ^\n\nError: AgentPM subprocess_failure: tool exited unsuccessfully: 1 (logs: /private<workspace>/node/.agentpm/runs/run-20261218040232785-11134)\n    at ChildProcess.<anonymous> (file:///private<workspace>/node_modules/@agentpm/sdk/dist/index.js:2039:16)\n    at Object.onceWrapper (node:events:639:26)\n    at ChildProcess.emit (node:events:524:28)\n    at maybeClose (node:internal/child_process:1104:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:304:5)\n\nNode.js v20.20.2\n"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "surface": "Actual interactive PTY",
+  "command": "agentpm harness --config agentpm.tui.harness.json",
+  "input": "Check this local workspace.",
+  "observed": "The TUI paused at approve-next-action before act; explicit A approval continued to ended. Ctrl+C closed the TUI with exit 0.",
+  "run_id": "run-18f237120d3d8db0-2",
+  "exit": 0,
+  "boundaries": "Deterministic local process model; no external model, Tool or Memory side effect."
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "route": "getting-started/quickstart",
+    "alias": "use-the-tool-from-node",
+    "old": {
+      "page_id": "run.node",
+      "heading_id": "use-the-tool-from-node"
+    },
+    "new": {
+      "page_id": "run.node",
+      "heading_id": "1-invoke-a-python-tool-from-node"
+    }
+  },
+  {
+    "route": "getting-started/quickstart",
+    "alias": "use-the-tool-from-python",
+    "old": {
+      "page_id": "run.python",
+      "heading_id": "use-the-tool-from-python"
+    },
+    "new": {
+      "page_id": "run.python",
+      "heading_id": "1-invoke-a-deterministic-tool"
+    }
+  },
+  {
+    "route": "agent.json/agents",
+    "alias": "mcp-bindings",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "mcp"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "4-expose-authored-agent-capabilities-through-harness"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "goal",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "goal"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "integrate-with-mcp"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "prerequisites",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "prerequisites"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "2-serve-installed-agentpm-tools-to-another-host"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "step-1-install-the-tool",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "step-1-install-the-tool"
+    },
+    "new": {
+      "page_id": "workflows.install-and-update",
+      "heading_id": "two-ways-to-install"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "step-2-run-the-tool-directly",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "step-2-run-the-tool-directly"
+    },
+    "new": {
+      "page_id": "run.choose-integration",
+      "heading_id": "call-one-tool-without-harness"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "step-3-expose-the-same-tool-through-mcp",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "step-3-expose-the-same-tool-through-mcp"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "2-serve-installed-agentpm-tools-to-another-host"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "step-4-export-a-starter-skill-scaffold",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "step-4-export-a-starter-skill-scaffold"
+    },
+    "new": {
+      "page_id": "reference.cli.export",
+      "heading_id": "generate-the-default-scaffold"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "end-to-end-summary",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "end-to-end-summary"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "integrate-with-mcp"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "interoperability-flow",
+    "old": {
+      "page_id": "run.mcp",
+      "heading_id": "mcp"
+    },
+    "new": {
+      "page_id": "run.mcp",
+      "heading_id": "integrate-with-mcp"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "external-knowledge-providers",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "external-knowledge-providers"
+    },
+    "new": {
+      "page_id": "run.providers",
+      "heading_id": "knowledge-connect-an-existing-retrieval-backend"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "external-memory-providers",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "external-memory-providers"
+    },
+    "new": {
+      "page_id": "run.providers",
+      "heading_id": "memory-bring-your-own-durable-storage"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "local-sqlite-memory",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "local-sqlite-memory"
+    },
+    "new": {
+      "page_id": "reference.harness-config",
+      "heading_id": "harness-config"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "shareable-export-semantics",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "shareable-export-semantics"
+    },
+    "new": {
+      "page_id": "reference.harness-config",
+      "heading_id": "harness-config"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "capability-scope",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "capability-scope"
+    },
+    "new": {
+      "page_id": "run.providers",
+      "heading_id": "secrets-and-operational-scope"
+    }
+  },
+  {
+    "route": "advanced/harness-providers",
+    "alias": "harness-providers-and-state",
+    "old": {
+      "page_id": "run.providers",
+      "heading_id": "providers"
+    },
+    "new": {
+      "page_id": "run.providers",
+      "heading_id": "bring-your-own-runtime-providers"
+    }
+  },
+  {
+    "route": "advanced/mixed-runtimes-with-docker",
+    "alias": "build-a-supported-runtime-image",
+    "old": {
+      "page_id": "run.deploy",
+      "heading_id": "build-a-supported-runtime-image"
+    },
+    "new": {
+      "page_id": "run.deploy",
+      "heading_id": "3-use-the-maintained-container-example-as-the-source"
+    }
+  },
+  {
+    "route": "advanced/mixed-runtimes-with-docker",
+    "alias": "apple-silicon-and-amd64-emulation",
+    "old": {
+      "page_id": "run.deploy",
+      "heading_id": "apple-silicon-and-amd64-emulation"
+    },
+    "new": {
+      "page_id": "run.deploy",
+      "heading_id": "1-choose-a-supported-runtime-target"
+    }
+  },
+  {
+    "route": "advanced/mixed-runtimes-with-docker",
+    "alias": "first-use-networking-and-execution",
+    "old": {
+      "page_id": "run.deploy",
+      "heading_id": "first-use-networking-and-execution"
+    },
+    "new": {
+      "page_id": "run.deploy",
+      "heading_id": "4-verify-before-starting-the-service"
+    }
+  },
+  {
+    "route": "advanced/mixed-runtimes-with-docker",
+    "alias": "troubleshooting",
+    "old": {
+      "page_id": "run.deploy",
+      "heading_id": "troubleshooting"
+    },
+    "new": {
+      "page_id": "run.deploy",
+      "heading_id": "6-diagnose-platform-and-initialization-errors"
+    }
+  },
+  {
+    "route": "advanced/mixed-runtimes-with-docker",
+    "alias": "mixed-runtimes-with-docker",
+    "old": {
+      "page_id": "run.deploy",
+      "heading_id": "deploy"
+    },
+    "new": {
+      "page_id": "run.deploy",
+      "heading_id": "deploy-an-agentpm-application"
+    }
+  }
+]
