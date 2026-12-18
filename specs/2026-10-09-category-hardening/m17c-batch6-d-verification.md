@@ -1,6 +1,6 @@
 # M17C Batch 6 Checkpoint D verification
 
-**Date:** 2026-12-18. **Scope:** Deployment, Troubleshooting and final Run & Integrate integration. Owner C visual/editorial approval is recorded; D was authorized on the same date. The owner approved D visually/editorially on 2026-12-18; all four owner checkpoint approvals are complete, with one required technical check still open: **successful native Linux container execution**. Whole-batch independent Claude review passed with no findings, owner-confirmed on 2026-12-18. Hosted CI remains pending. No public documentation promotion or remote push/merge occurred.
+**Date:** 2026-12-18. **Scope:** Deployment, Troubleshooting and final Run & Integrate integration. All four owner checkpoint approvals and full independent Claude review passed with no findings. The owner confirms all hosted CI passed, explicitly including the native Linux container example, on 2026-12-18. **Batch 6 acceptance is complete.** CLI PR #146 and Registry PR #155 await owner merge; local checkouts remain on their Batch 6 branches until the owner confirms those merges. No public documentation promotion or remote push/merge was performed by Codex.
 
 ## Delivered content and source
 
@@ -12,13 +12,13 @@ Troubleshooting starts with symptoms, names actual preflight/report fields, dist
 
 The existing shared docs code block now supports Dockerfile highlighting. A browser-discovered WebKit filename issue is fixed with the Dockerfile MIME type: downloads retain `dockerfile` rather than acquiring `.txt`. Text, copying and downloaded hashes remain identical; other artifact MIME types retain their prior behavior. No AgentPM manifest schema, SDK contract, CLI runtime or new rendering subsystem changed.
 
-## Actual runtime evidence and the outstanding container gate
+## Actual runtime evidence and native container acceptance
 
 The released native macOS CLI **0.1.48**, npm SDK **0.1.18**, Node **20.20.2** and actual installed `@zack/json-transform@0.1.2` produce the recorded Ada output. `agentpm lint` and the final exact frozen replay succeed. The example's real manifest and lock select the same release and artifact digest. See Registry `docs/v0.2/_fixtures/container-app/` and its provenance/diagnostics files.
 
 The exact Linux image build was attempted under Docker Desktop on this **arm64 macOS** host. The base, apt packages, npm SDK and CLI archive download successfully; checksum verification and `agentpm --version` succeed. Registry access during frozen install fails. A separate disposable debug build records the underlying TLS **`DecryptError`**. This matches the boundary warned about by the historical guide; it is **not evidence that a native Linux build fails**, and not a successful container test. No host emulation settings were changed, TLS checks bypassed, installed state fabricated or alternative CLI substituted.
 
-The new Registry `.github/workflows/docs-container.yml` runs on native Ubuntu 24.04 x86-64. It builds the **same documented fixture**, executes the real app with networking disabled and checks the entire JSON result, records CLI/Node/Python/glibc versions, and asserts invalid input fails specifically at schema validation. Workflow YAML and all four shell steps parse locally. **The first hosted attempt failed before install at Docker COPY because Git tracked uppercase `README.md` and omitted the ignored `agent.lock`. The tracked filename and lock inclusion are corrected; native CI success is still required on rerun.**
+The new Registry `.github/workflows/docs-container.yml` runs on native Ubuntu 24.04 x86-64. It builds the **same documented fixture**, executes the real app with networking disabled and checks the entire JSON result, records CLI/Node/Python/glibc versions, and asserts invalid input fails specifically at schema validation. Workflow YAML and all four shell steps parse locally. **The first hosted attempt failed at Docker COPY because Git tracked uppercase `README.md` and omitted the ignored `agent.lock`. After correcting both tracked inputs, the owner confirmed the native Linux job passed on 2026-12-18, closing this requirement.**
 
 This Tool has no third-party Python dependencies, so there is no wheel compatibility claim for it. Separately, all six real managed-Python native CLI checks pass on macOS, including a real Pydantic native wheel, hash/missing-wheel/unrecorded-dependency failures, stale/missing environment repair, frozen replay and Template provisioning. Both SDKs also pass their real native managed-Python tests. These do not establish Linux or Windows wheel support for some other Tool.
 
@@ -59,8 +59,10 @@ Preview is refreshed at:
 - `http://localhost:3000/docs-preview/v0.2/run/deploy`
 - `http://localhost:3000/docs-preview/v0.2/run/troubleshooting`
 
-**Still open:** native Linux container CI success and hosted CI. Reference/Security/Examples content and public v0.2 publication remain later work.
+**Acceptance:** All Batch 6 checkpoint approvals, independent review and hosted CI, including native Linux container verification, passed. Owner PR merges remain pending. Reference/Security/Examples content and public v0.2 publication remain later work.
 
 **Editorial follow-up:** The frozen-lock diagnostic now introduces its own hypothetical manifest/lock mismatch instead of referring to an undefined “this example.” The protected preview, compiler/link/preservation audit and source-backed web fixture were refreshed; focused docs rendering tests pass.
 
-**Native CI build-context correction:** The owner reported a Linux `COPY` failure for `readme.md`. Git had retained uppercase `README.md` on the case-insensitive macOS worktree, and `*.lock` excluded the real portable lock. An explicit case-only Git rename and a narrowly scoped ignore exception include both intended files. A fresh Git-index export now contains every Docker COPY input with exact case, matches every deployment artifact hash, and compiles all 85 docs pages. Both deployment tests pass. Reader-visible source bytes are unchanged; no emulation, TLS or runtime workaround was introduced. Native Linux CI rerun remains pending.
+**Native CI build-context correction:** The owner reported a Linux `COPY` failure for `readme.md`. Git had retained uppercase `README.md` on the case-insensitive macOS worktree, and `*.lock` excluded the real portable lock. An explicit case-only Git rename and a narrowly scoped ignore exception include both intended files. A fresh Git-index export now contains every Docker COPY input with exact case, matches every deployment artifact hash, and compiles all 85 docs pages. Both deployment tests pass. Reader-visible source bytes are unchanged; no emulation, TLS or runtime workaround was introduced. The owner confirmed the native Linux CI rerun and all other CI passed on 2026-12-18.
+
+**Final CI acceptance (owner-confirmed 2026-12-18):** The native Ubuntu x86-64 job successfully builds the documented image, checks the complete app result offline and rejects invalid input at schema validation. This confirmation closes the remaining technical gate. No raw CI logs, run ID or new runtime version measurements are invented; the evidence here is the owner's explicit CI confirmation plus the checked-in workflow assertions. PR merges and local branch restoration follow the owner's separate confirmation.

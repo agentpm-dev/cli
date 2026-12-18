@@ -872,7 +872,7 @@ pass. Native SDK optional skips and incomplete contrast remain explicit.
 
 The exact Docker build verifies CLI checksum/version but fails frozen Registry
 access with TLS DecryptError under this arm64 host's amd64 emulation. Actual
-native macOS app/frozen replay passes. The added native Linux CI job must build
-and execute the exact image before deployment acceptance; it is not claimed run.
-Owner D visual/editorial approval passed on 2026-12-18; all four owner checkpoint approvals are complete. Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18. Hosted CI and native Linux container verification remain pending.
+native macOS app/frozen replay passes. The added native Linux CI job built and executed the exact image successfully,
+owner-confirmed on 2026-12-18; the earlier emulation failure is not a native failure.
+Owner D visual/editorial approval passed on 2026-12-18; all four owner checkpoint approvals are complete. Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18. All hosted CI passed, explicitly including native Linux container verification, owner-confirmed on 2026-12-18. Batch 6 acceptance is complete; PR merges and local branch restoration await owner confirmation.
 Public v0.1 and staged v0.2 state, accepted A–C and previous recipes/content remain.

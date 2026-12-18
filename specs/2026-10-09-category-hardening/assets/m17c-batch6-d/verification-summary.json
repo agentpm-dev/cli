@@ -52,16 +52,18 @@
     "native_host_app": "passed",
     "native_host_frozen_replay": "passed",
     "amd64_emulation_build": "failed at Registry TLS DecryptError after checksum/CLI startup pass",
-    "native_linux_ci": "first hosted attempt failed at COPY; tracked readme case and missing lock corrected; rerun pending",
+    "native_linux_ci": "passed; owner explicitly confirmed native Linux container example and all CI on 2026-12-18",
     "clean_git_build_context": "passed: all COPY inputs and artifact hashes, exact readme case, 85-page compile, two deployment tests"
   },
   "acceptance": {
     "owner_C": "passed",
     "owner_D": "passed",
     "whole_batch_independent_review": "passed with no findings; Claude, owner-confirmed 2026-12-18",
-    "hosted_CI": "pending",
+    "hosted_CI": "passed; owner-confirmed 2026-12-18",
     "owner_D_date": "2026-12-18",
-    "all_owner_checkpoints": "A/B/C/D passed"
+    "all_owner_checkpoints": "A/B/C/D passed",
+    "batch_6": "complete",
+    "merge": "pending owner merge of CLI #146 and Registry #155; local branches unchanged"
   },
   "publication": "Public v0.1 unchanged; v0.2 staged"
 }

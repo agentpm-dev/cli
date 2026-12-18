@@ -1,6 +1,6 @@
 {
   "recorded_on": "2026-12-18",
-  "scope": "Batch 6 A-D integration; all owner checkpoint approvals and full Batch Claude review passed with no findings. Native Linux container verification and hosted CI pending.",
+  "scope": "Batch 6 acceptance complete: all owner checkpoints, independent Claude review with no findings, all hosted CI and native Linux container verification passed. PR merges and local branch restoration await owner confirmation.",
   "heads": {
     "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
     "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
@@ -135,7 +135,7 @@
   "ledger_source_rows": 58,
   "run_historical_sources": 12,
   "substantive_sections": 152,
-  "limits": "Historical link validation is distinct from content migration. Full Reference/Security/Examples and final all-58 factual-retention acceptance remain later batches/M17F. Native Linux container validation is a required pending check.",
+  "limits": "Historical link validation is distinct from content migration. Full Reference/Security/Examples and final all-58 factual-retention acceptance remain later batches/M17F. Native Linux container validation passed, owner-confirmed 2026-12-18; no Linux third-party-wheel measurement beyond the documented dependency-free Tool is inferred.",
   "owner_acceptance": {
     "status": "passed",
     "date": "2026-12-18",
@@ -148,5 +148,12 @@
     "confirmed_by": "owner",
     "date": "2026-12-18",
     "scope": "Full Batch 6"
+  },
+  "ci_acceptance": {
+    "status": "passed",
+    "native_linux_container": "passed",
+    "confirmed_by": "owner",
+    "date": "2026-12-18",
+    "evidence": "Explicit owner confirmation of all CI including the native Linux container example; no fabricated run URL, ID or logs"
   }
 }
