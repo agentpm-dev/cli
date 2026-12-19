@@ -521,3 +521,13 @@ Hosted CI remains open; the combined merge gate above is not yet complete.
 passed. Owner checkpoint approvals and Claude review without findings are passed.
 The owner will merge the paired PRs; local branch restoration waits for merge
 confirmation. No merge or public edition promotion is inferred.
+
+
+### M17C Batch 9 Reference (all gates open)
+
+- [ ] Owner A pilot: command index nested under CLI Commands; simple, nested and structured command pages scan consistently; exact parser/options and behavior, no unnecessary tutorial content; approve before filling other CLI pages.
+- [ ] A full: 18 CLI pages, built help-derived and source-verified public arguments/options/defaults/constraints, examples and output/errors; real CI drift check fails on intentionally missing/renamed/unsupported options/snapshot and succeeds on valid paths, no private repo access from CLI CI; actual paired snapshot sync provenance, owner review.
+- [ ] B: matched JavaDoc-like Node/Python APIs with public export/signature/return types/error coverage, Harness both language code examples readable/copyable with toggle and server/no-JS/full Markdown, schema/protocol facts in consistent tables not tutorial walls; actual source/native fixtures, owner review.
+- [ ] C: manifest approachable/all eight kinds with schema-backed field groups/conditional requirements, default Agent, minimal valid examples and kind selector, canonical all-section source/Markdown/SSR/no-JS/accessible navigation/copy/deep links/search; no exclusive client data, no duplicate agent copy; APDS site normative distinction, all four Component technical contracts and exact format/fixture proof; owner visual/technical review.
+- [ ] D: verified env/Python/release integrity/Health API/discovery technical contracts, earlier deferred facts assigned and actually retained (or explicit reason obsolete), correct privacy/security/version limits; owner review.
+- [ ] E: 35 Reference pages complete, 58-source/59-route/715-fragment migration with explicit fact disposition and verified anchors, actual compiler/DB/link tests, browser/a11y/search/no-JS/Markdown parity and relevant native/hosted CI. Owner full-batch approval, independent Claude review and hosted CI pass before owner merge. No v0.1 edits/new capabilities/production mutation/public promotion/README or Knowledge release. Sync after owner confirmation; M17D/E/F distinct.

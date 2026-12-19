@@ -1173,3 +1173,18 @@ full-batch owner/Claude/hosted CI gates are open; public v0.1 remains latest.
 **Batch 8 independent review (2026-12-19):** Owner confirms Claude full-batch review passed with no findings. A/B owner approvals are recorded. Hosted CI remains open; no additional test execution, merge or publication is inferred.
 
 **Batch 8 hosted CI acceptance (2026-12-19):** The owner confirms all CI passed. Owner A/B approvals and independent Claude review without findings are passed. The owner will merge CLI #148 and Registry #157; local checkout restoration waits for merge confirmation. No additional local test execution or public promotion is inferred.
+
+
+### M17C Batch 9 Reference — planned verification (not executed)
+
+| Gate | Evidence required |
+| --- | --- |
+| A pilot | Actual built CLI revision/version, recursively captured help, parsed invocations and actual isolated whoami/Knowledge/package positive and failure receipts. Index navigation, source/Markdown option table coverage, scoped owner pilot approval. |
+| A CLI drift | Generated deterministic parser snapshot CI and Registry snapshot-doc contract check in relevant CI. Intentional missing/extra/renamed flag, wrong subcommand path, stale parser snapshot, missing positional and valid nested/global/hidden exception cases. Exact source-pin and paired sync check. Neither check compares two independent authored lists; no private Registry access from public CLI CI. |
+| A full | All 16 commands and index/installation; current release/candidate qualifiers; help vs runtime behavior, defaults/constraints/exits/structured output incl frozen/install and package/publish, parser-check samples; valid and negative local fixtures; no real publishes. Owner A. |
+| B SDK/Harness | Actual released SDK import/export/type/syntax checks in both languages, exact signatures/capability/return/error scope and discovery overrides, deterministic provider/Harness lifecycle and cancellation/hook/approval events, config and wire format checks. Toggle both languages SSR/no-JS/Markdown/keyboard/copy/deep link/viewports. Owner B. |
+| C manifest/contracts | Canonical schema and rule coverage all eight kinds, minimal valid examples plus invalid cases, conditional fields, selector/default/shared content/anchors/search/no-JS/full text export and copy/keyboard/responsive/accessible controls; valid data formats and negative Tool/Knowledge/Memory/Loop checks, APDS vs runtime distinction. Owner C visual acceptance. |
+| D infrastructure | Supported env precedence, Python targets/distributions/lock/frozen/legacy behavior, release/signature/keyset and health fields, statuses/reasons/bounds/access/sec no-store, discovery facets/sorts/pins/version/private boundaries verified from actual fixtures and nonmutating exact public reads, no fabricated security evidence. Owner D. |
+| E | Actual compiler/DB/platform tests, all 58 source rows / 59 routes / 715 fragments, no Reference scaffolds, staged Markdown+search+SSR/no-JS/browser and public v0.1 unchanged; native applicable CI; owner final, independent Claude review and hosted CI. |
+
+Record exact source versions, inputs/source pins, commands/action, expected and observed contract, successful and negative receipt, and fixture/illustrative vs executed status in per-checkpoint reports. Never assert parser metadata proves runtime behavior or present unreleased behavior as shipped. Full acceptance pending.
