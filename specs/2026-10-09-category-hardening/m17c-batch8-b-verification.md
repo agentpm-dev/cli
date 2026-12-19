@@ -72,3 +72,24 @@ The owner confirmed both PRs merged on 2026-12-19. CLI `1ddec25` and Registry
 `dd3a264` was already synchronized on that branch. All worktrees were clean
 before restoration. Only local closeout notes were changed afterward; no commit,
 push or edition promotion was performed.
+
+## Post-merge Windows test follow-up
+
+The owner reported that the key-generation/list/export regression stalled beyond
+60 seconds during a native Windows CI rerun. Pinned `rpassword` 7.4.0 opens
+`CONIN$`/`CONOUT$` directly; piping stdin does not prevent it from waiting on an
+attached console. The test now detaches its Windows child using
+`DETACHED_PROCESS`, so the existing visible-stdin fallback receives the fixture
+passphrases. A 30-second deadline kills/reaps a stalled child and includes its
+captured output in the failure. No product or cryptographic settings changed.
+Native Windows verification of this amendment remains pending CI; the previously
+recorded CI acceptance describes the pre-amendment state.
+
+Local verification after the amendment: all nine `ci_publishing` integration
+tests pass, including the real key-generation/list/export round trip; workspace
+all-target Clippy and native formatting checks pass. The first sandboxed suite
+run passed the amended test but blocked two loopback-server tests; the authorized
+rerun passed all nine. Windows execution is still pending hosted CI.
+
+Microsoft documents the test’s console-detachment flag in
+[Process Creation Flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags#flags).
