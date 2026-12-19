@@ -874,5 +874,231 @@ The exact Docker build verifies CLI checksum/version but fails frozen Registry
 access with TLS DecryptError under this arm64 host's amd64 emulation. Actual
 native macOS app/frozen replay passes. The added native Linux CI job built and executed the exact image successfully,
 owner-confirmed on 2026-12-18; the earlier emulation failure is not a native failure.
-Owner D visual/editorial approval passed on 2026-12-18; all four owner checkpoint approvals are complete. Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18. All hosted CI passed, explicitly including native Linux container verification, owner-confirmed on 2026-12-18. Batch 6 acceptance is complete; PR merges and local branch restoration await owner confirmation.
+Owner D visual/editorial approval passed on 2026-12-18; all four owner checkpoint approvals are complete. Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18. All hosted CI passed, explicitly including native Linux container verification, owner-confirmed on 2026-12-18. Batch 6 acceptance, owner PR merges and local branch restoration to synchronized `feature/category-hardening` are complete (2026-12-18).
 Public v0.1 and staged v0.2 state, accepted A–C and previous recipes/content remain.
+
+### M17C Batch 7 Checkpoint A source/catalog verification — 2026-12-18
+
+See `m17c-batch7-a-verification.md` and `assets/m17c-batch7-a/` for the
+46-entry source/README/release register, candidate dispositions, exact commands,
+actual installed outputs, source corrections and published-package decisions.
+All eleven exact published Templates generate with their required variables.
+The already-known released CLI 0.1.48 Python setup defect is reproduced in six;
+the existing corrected local CLI candidate passes all six no-key checks.
+That correction remains a Release Band 6 requirement, not a new release claim.
+
+Thirteen Tool source paths and fourteen application/provider source projects
+were tested/built in isolation. Twelve installed Tool releases have asserted
+outputs, using local HTTP/model fixtures for network and credentialed actions.
+Seventeen non-Tool releases load through published Python SDK 0.1.18.
+Actual source/generated deterministic SDK hosts and MCP import Runs succeed;
+source Harness-managed exports and standalone MCP serve return local Tool
+results. The source CLI worker writes its brief through a loopback model
+fixture. Existing approved paid first-run evidence is reused only after exact
+manifest/receipt-hash matching. No new paid service, real message/mutation,
+database provider setup or package publication occurred.
+
+Final Registry docs regression: **119 passed / 422 subtests**, zero failures
+or skips. Configured Python quality checks pass. Changed example Node tests
+and builds, strict Tool lint, five real consumer installs/frozen replays and
+the unpublished Tool dry-run pass. Public latest remains v0.1 and local staged
+v0.2 preview is refreshed. No frontend/browser or whole-batch CI/review pass
+is claimed; B and C are not started.
+
+Seven published source definitions need explicit standards before current
+authoring lint can pass; two published Templates have an env-file mismatch.
+They remain untouched pending owner decisions, separately from the optional
+MCP Template dependency refresh. README acceptance and final A owner approval
+remain open. Per owner direction, no additional source PR was created; the
+reviewable correction branch and its already-accessible exact source commit
+are recorded, and further commits/pushes are owner-managed.
+
+### M17C Batch 7 authorized package preparation — 2026-12-18
+
+The owner authorized seven Component patches and two Template fixes, stopping
+before publication. See `m17c-batch7-a-release-preparation.md` and
+`assets/m17c-batch7-a-release-preparation/` for the exact versions, source
+hashes, commands, archive inspections and publication order.
+
+All nine candidates pass strict CLI lint, publication dry-run, local packaging
+and independent Registry packaged APDS evaluation. All seven Components pass
+resolved evaluation with complete dependency-free graphs. The Component bodies
+are unchanged apart from standard/schema/version metadata. Rebuilt Memory
+contracts preserve their record rules and update versioned IDs and build hashes.
+
+Both generated Template payloads pass tests/builds (Node host three tests,
+embedding host five), including real env-file loading and terminal overrides.
+The Node host completes a deterministic Run; the embedding process returns the
+expected 1,536-dimensional vector/metadata through a loopback-only fixture.
+No model key, paid embedding or external backend was used. Formatting passes.
+
+Both Template candidates request the new React Loop 0.1.1. Exact generation
+currently rejects that unpublished version, as expected. Payload verification
+uses an isolated copy with only the Loop request changed to the existing
+0.1.0, whose authored body is identical. Installed state and locks are produced
+by the real CLI. This does not claim exact new-version resolution; that check
+remains open after owner publication of the Components, before confirmation of
+the Templates. No publication, source push/commit/PR or dependent-package/app
+update was performed. All nine owner-publication and confirmation gates remain
+unchecked; Checkpoint B has not started.
+
+
+### M17C Batch 7 publication confirmation and dependent preparation
+
+The owner published the first nine patches. Exact anonymous public manifest and
+README checks, seven fresh signed/attested installs and frozen replays, seven
+released-SDK loads, two exact Template generations, eight Template tests and both
+builds pass. Both generated Templates resolve declared React Loop 0.1.1. The
+Node host completes its deterministic Run. See
+`m17c-batch7-a-release-confirmation.md`; the first-group exact-generation gate
+is closed. No new builder publication/commit/push/PR occurred.
+
+The owner then authorized the remaining dependent releases. Full inspection
+found missing standards in incident-response-loop and incident-operator-style;
+the owner explicitly approved their two patches before edits. This second group
+now contains eight candidates: those Components, Ops Console and five Templates.
+All eight pass strict standalone and packaged CLI lint, dry-run, archive/source
+checks and independent packaged APDS evaluation. Ops Console's complete
+candidate graph is conformant using the new actual source candidates and actual
+installed published dependencies; this does not claim unpublished versions are
+available through the Registry.
+
+Five generated Template payloads pass fifteen tests. Python SDK-hosted Harness
+completes a deterministic Run; MCP import and actual managed export pass. The
+provider lab completes with six deterministic model callbacks, one loopback
+embedding request, two local/reference Knowledge requests and one Memory write
+against the updated Memory version. No paid provider/backend, GitHub/Slack action
+or real customer data is used. Support/Triage payload verification temporarily
+selects the old published Ops Console only in isolated copies; final exact
+resolution waits for new Ops Console publication. The existing corrected CLI
+candidate is explicitly used for their known Python setup issue, remaining a
+Release Band 6 release requirement.
+
+Formatting passes. The Ops catalog's earlier no-Loop wording was incorrect and
+is corrected; docs platform regressions pass 26 tests / 104 subtests, and local
+staged preview is refreshed with latest still v0.1. First-group source content,
+unpublished consumer apps and root README remain unchanged. See
+`m17c-batch7-a-dependent-preparation.md` and its receipts. All eight second-group
+publication/confirmation boxes remain open. Catalog Git pins await owner source
+commit/push; no B/C, hosted CI or independent review completion is claimed.
+
+### M17C Batch 7 app refresh and triage publication closeout — 2026-12-18
+
+The earlier dependent-preparation section is a historical pre-publication snapshot.
+All eight second-group exact releases are now owner-published and independently
+confirmed, alongside the first nine. The separately approved triage-worker-python
+0.1.6 correction is also published and confirmed; eighteen patches total.
+
+All seven maintained source apps have current pins and affected source/README
+references, preserving generation provenance. Actual CLI installs write every
+lock; strict signed/attested frozen replay passes. Clean authored-source copies
+pass 26 tests and applicable builds/scoped runtime checks. No paid provider or
+real messaging action is claimed. The Ops adapter now omits Tools missing required
+environment while preserving other validation failures.
+
+Triage 0.1.6 passes strict standalone/packaged lint, dry-run, exact archive match,
+local CLI generation, eight tests and real SDK/LangChain JSON Tool invocation
+without Slack/GitHub credentials. The owner-published exact release then passes
+anonymous manifest/README/source comparison, fresh public Template generation,
+exact payload comparison, signed/attested frozen replay, eight tests and the same
+real local Tool call. Generation uses the existing corrected CLI candidate; this
+is not a claim that the known setup correction is released.
+
+See `m17c-batch7-a-app-refresh.md` and its four command-receipt files. All completed
+app/preparation/publication checks are marked. Owner source commit/push, affected
+catalog source-pin reconciliation and final A approval remain open. No B/C work,
+new hosted CI or independent review acceptance is claimed.
+
+### M17C Batch 7 Checkpoint A source delivery and owner acceptance — 2026-12-18
+
+The owner pushed Examples `90ad39a6e481cc86ba66e6bd921abcc72fbb35f0` and approved the current
+batch work. All 46 catalog source revisions now use that exact commit. All 57
+source/Template README links were fetched anonymously and byte-matched against
+committed source. Unchanged subtrees retain matching earlier receipts; changed
+Components/Templates/apps use the new release and app-refresh evidence.
+Seven former illustrative Component entries are now fixture-verified for their
+actual validation/inspection scope; current totals are 45 fixture-verified and
+one reused live-executed first run. Ops 0.1.7 and seven Template pins, including
+triage 0.1.6, match verified releases. Obsolete source-standard and .env.local
+warnings are removed. CLI setup qualifications remain.
+
+See `m17c-batch7-a-source-reconciliation.md` and its source/entry/summary receipts.
+Owner README/content approval and A source-pin gates are closed. B/C remain
+unstarted. The public latest edition remains v0.1; no promotion is authorized.
+
+### M17C Batch 7 Checkpoint B builder presentation/filter verification — 2026-12-18
+
+See `m17c-batch7-b-verification.md` and `assets/m17c-batch7-b/`. The catalog drops
+its right TOC, shows concise source-authored summaries and badges, and aligns
+paired desktop card rows/actions with a single-column mobile layout. Full
+requirements/outcomes/refs/goals/evidence/provenance stay in native disclosures
+and server HTML; compiler heading IDs are preserved, including filtered cards.
+
+Ordered authored goals, counts, overlap/reset/empty state, GET URLs, ordinary
+history and no-JS behavior are tested. Filtered canonical anchors reveal through
+CSS without JS; hydration covers accessible focus, intercepted History API links,
+malformed hashes and cancelled/modified/new-context focus guards without changing
+shared navigation. Rich and historical payloads both render. Negative schema
+cases cover duplicate/unknown goals/entries, dangling related pages, unsupported
+status, missing/blank evidence and incomplete Template/source pairing.
+
+Web: 1,261 tests / 154 files, typecheck, zero lint errors (five existing unrelated
+warnings), and isolated native production build pass. Registry: 119 Docs tests /
+422 subtests; final platform 26 / 104 pass. Browser: 24 combinations across three
+engines, four widths and JS/no-JS, with full goal/history/anchor/keyboard and
+alignment/no-overflow checks; Chromium axe reports no catalog violations.
+Actual source-backed SSR captures have an explicitly isolated routing boundary;
+live authenticated owner visual/editorial acceptance is still pending. Local
+preview is reconciled with public latest v0.1 and v0.2 staged. No C work, new
+hosted CI, Claude approval, commit/push/PR, publication or promotion is claimed.
+
+**Checkpoint B owner link correction:** Removed Contribute an example, which
+incorrectly pointed to GitHub Issues without contribution instructions. The
+repository link stays; M17D owns contribution guidance. Preview revision
+`m17c-batch7-examples-005` is reconciled. Final copy-only targeted checks pass
+62 tests; compiler/fixture digest, full 46-entry Markdown metadata, canonical
+IDs and absence of the misleading link are explicitly verified.
+
+### M17C Batch 7 Checkpoint C builder integration — 2026-12-18
+
+See `m17c-batch7-c-verification.md` and `assets/m17c-batch7-c/`. All 58 archived
+source rows, 59 routes/715 meaningful fragments and 19 substantive Examples
+sections have actual destinations/scoped dispositions. Three retained canonical
+URLs correctly return documents with legacy maps; 56 other routes redirect.
+The Package Health URL precedence is explicit, with detailed old contract topics
+still assigned to Reference. Valid links do not assert complete later content.
+
+Real PostgreSQL-backed tests compare full catalog/navigation/Markdown projection,
+all 46 search anchors, all 59 route responses/715 target IDs, and unchanged
+representations for all 58 archived/latest pages across staging. Compiler/schema
+negative cases include title/identity/version/source/guide/evidence/Template-pair
+failures. Public staged reads stay blocked; public latest remains v0.1.
+
+Forty exact selected public manifests/READMEs match current source; sixteen older
+manifests match earlier snapshots. Exact A CLI-created install/SDK/Template/runtime
+receipts are reused where unchanged. No new paid provider request/publication or
+false old-archive byte-download claim. Eleven app/Template pairs and both exact
+no-model SDK smokes remain separate from full model-backed execution claims.
+
+Final checks: 1,261 web tests; typecheck/lint/build; 122 Registry Docs tests /
+592 subtests; all configured Python quality equivalents. Twenty-four browser
+combinations cover three engines, four widths and JS/no-JS, including three
+historical SDK aliases per combination, goal/history/focus/keyboard/overflow and
+alignment. The requested top links stack on mobile without a dot and stay inline
+on desktop. Browser fixture hydration is synchronized before synthetic DOM
+injection; product behavior is unchanged. Authenticated real-device/full Next
+routing is not inferred from the isolated source-backed browser boundary.
+
+A/B owner approvals are passed. C/full-batch owner signoff, independent Claude
+review and hosted CI remain open. Forty-one explicit Security/Reference scaffold
+pages, M17D/E and final M17F source retention/promotion remain later work; no
+public v0.2 promotion, commit, push or new PR is performed.
+
+**Batch 7 owner acceptance (2026-12-18):** C and the full batch are approved.
+The subsequent requested definition-inspection sentence removal is incorporated;
+entry scopes/evidence are unchanged. Claude review and hosted CI remain pending.
+
+**Batch 7 independent review (2026-12-18):** The owner confirms Claude passed
+with no findings. A/B/C/full-batch owner approvals are already passed; hosted CI
+remains the only Batch 7 acceptance gate before merge. No new test execution,
+merge or public edition promotion is claimed from the review report.

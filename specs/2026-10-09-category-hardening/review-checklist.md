@@ -480,3 +480,22 @@ Approve | Approve with follow-ups | Changes required | Blocked
   boundaries. Explicit target observers must disconnect and yield to user input.
 - Use [M12C evidence](m12c-verification.md) and keep real Pixel/iOS gestures,
   owner acceptance and this independent review open until actually performed.
+
+### M17C Batch 7 Examples — full-batch review handoff
+
+- [x] Owner Checkpoint A source/content and B visual/editorial approvals are recorded.
+- [x] Check current source SHA, all 46 entry scopes, 40 exact selected releases and 16 historical manifest comparisons against A/B/C receipts; do not confuse Registry signature metadata, local fixture execution and live model/backend proof.
+- [x] Check all 58 source rows/59 routes/715 aliases and the 19 substantive Examples sections, including canonical Package Health URL precedence and exact Python/Node smoke identity. A valid redirect must not stand in for full Reference migration.
+- [x] Check compact cards, complete native/server text disclosures, ordered goal/count/history/no-JS behavior, stable filtered/legacy/search anchors and the catalog-local History API focus guards. Review the explicit isolated browser/Next/auth boundary and hydration-ready test fixture.
+- [x] Confirm archived v0.1, accepted previous batches, recipes/captures and published bytes remain protected. Source/README fixes were separately owner-approved and owner-published; C did not publish, promote or generate installed state.
+- [x] Confirm the 41 Security/Reference placeholders, CLI export detail, contribution guidance/M17D, Knowledge/M17E and final factual-retention/cutover/M17F remain explicitly deferred.
+- [ ] Resolve independent Claude findings and obtain owner C/full-batch acceptance plus hosted CI before merge. No new public edition promotion is authorized by this review.
+
+**Batch 7 owner signoff:** Checkpoints A/B/C and full-batch visual/editorial
+acceptance are passed, owner-confirmed 2026-12-18. The final requested sentence
+removal is incorporated. Independent review and hosted CI remain open.
+
+**Batch 7 independent review passed (2026-12-18):** Owner-confirmed Claude
+review completed with no findings. The review checklist is accepted; no separate
+unreported test procedure is inferred. Owner A/B/C/full-batch approval is passed.
+Hosted CI remains open in the combined merge gate above.

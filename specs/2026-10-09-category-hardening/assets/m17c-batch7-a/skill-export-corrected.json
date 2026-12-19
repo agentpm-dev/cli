@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/homebrew/bin/agentpm",
+    "export",
+    "--skill",
+    "@zack/slack-post-message@0.1.3",
+    "--output",
+    "skills/slack-post-message-starter"
+  ],
+  "exit": 0,
+  "stdout": "",
+  "stderr": "Generated skill scaffold at skills/slack-post-message-starter\n",
+  "existing_tailored_sample_preserved": true,
+  "scope": "Exact published Tool metadata export; no Slack token or message action"
+}

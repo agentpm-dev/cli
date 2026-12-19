@@ -1,0 +1,22 @@
+{
+  "confirmed_public_releases": 8,
+  "public_manifest_and_readme_hash_matches": 8,
+  "fresh_selected_consumers": 3,
+  "selected_consumer_types": [
+    "Loop",
+    "Instruction Profile",
+    "Agent Package"
+  ],
+  "all_ops_dependencies_standard_origin": "declared",
+  "exact_template_generations": 5,
+  "signed_attested_frozen_template_replays": 5,
+  "template_unit_tests_passed": 15,
+  "python_host_deterministic_run": "ended",
+  "mcp_import_run": "passed",
+  "support_triage": "Exact published Ops Console 0.1.7 loads and managed Tool reaches expected INPUT_MISSING_API_KEY without a model request",
+  "cli_qualification": "Support/Triage use existing corrected local CLI candidate for the known Python new/setup fix. Release Band 6 must ship it.",
+  "builder_publications": 0,
+  "new_paid_requests": 0,
+  "commits_pushes_prs": 0,
+  "followup": "Subsequent clean source-adapter check found the existing missing-credential startup issue; owner approved a separate triage-worker-python 0.1.6 patch. Public 0.1.5 artifact verification remains recorded, not a claim that untested credential paths passed."
+}

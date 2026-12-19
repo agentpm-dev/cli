@@ -1,6 +1,6 @@
 # M17C Batch 6 Checkpoint D verification
 
-**Date:** 2026-12-18. **Scope:** Deployment, Troubleshooting and final Run & Integrate integration. All four owner checkpoint approvals and full independent Claude review passed with no findings. The owner confirms all hosted CI passed, explicitly including the native Linux container example, on 2026-12-18. **Batch 6 acceptance is complete.** CLI PR #146 and Registry PR #155 await owner merge; local checkouts remain on their Batch 6 branches until the owner confirms those merges. No public documentation promotion or remote push/merge was performed by Codex.
+**Date:** 2026-12-18. **Scope:** Deployment, Troubleshooting and final Run & Integrate integration. All four owner checkpoint approvals and full independent Claude review passed with no findings. The owner confirms all hosted CI passed, explicitly including the native Linux container example, on 2026-12-18. **Batch 6 acceptance is complete.** CLI PR #146 and Registry PR #155 are merged, owner-confirmed on 2026-12-18; both local checkouts are restored to `feature/category-hardening` and synchronized with origin. No public documentation promotion or remote push/merge was performed by Codex.
 
 ## Delivered content and source
 
@@ -59,10 +59,12 @@ Preview is refreshed at:
 - `http://localhost:3000/docs-preview/v0.2/run/deploy`
 - `http://localhost:3000/docs-preview/v0.2/run/troubleshooting`
 
-**Acceptance:** All Batch 6 checkpoint approvals, independent review and hosted CI, including native Linux container verification, passed. Owner PR merges remain pending. Reference/Security/Examples content and public v0.2 publication remain later work.
+**Acceptance:** All Batch 6 checkpoint approvals, independent review and hosted CI, including native Linux container verification, passed. Owner PR merges and local branch restoration are complete. Reference/Security/Examples content and public v0.2 publication remain later work.
 
 **Editorial follow-up:** The frozen-lock diagnostic now introduces its own hypothetical manifest/lock mismatch instead of referring to an undefined “this example.” The protected preview, compiler/link/preservation audit and source-backed web fixture were refreshed; focused docs rendering tests pass.
 
 **Native CI build-context correction:** The owner reported a Linux `COPY` failure for `readme.md`. Git had retained uppercase `README.md` on the case-insensitive macOS worktree, and `*.lock` excluded the real portable lock. An explicit case-only Git rename and a narrowly scoped ignore exception include both intended files. A fresh Git-index export now contains every Docker COPY input with exact case, matches every deployment artifact hash, and compiles all 85 docs pages. Both deployment tests pass. Reader-visible source bytes are unchanged; no emulation, TLS or runtime workaround was introduced. The owner confirmed the native Linux CI rerun and all other CI passed on 2026-12-18.
 
-**Final CI acceptance (owner-confirmed 2026-12-18):** The native Ubuntu x86-64 job successfully builds the documented image, checks the complete app result offline and rejects invalid input at schema validation. This confirmation closes the remaining technical gate. No raw CI logs, run ID or new runtime version measurements are invented; the evidence here is the owner's explicit CI confirmation plus the checked-in workflow assertions. PR merges and local branch restoration follow the owner's separate confirmation.
+**Final CI acceptance (owner-confirmed 2026-12-18):** The native Ubuntu x86-64 job successfully builds the documented image, checks the complete app result offline and rejects invalid input at schema validation. This confirmation closes the remaining technical gate. No raw CI logs, run ID or new runtime version measurements are invented; the evidence here is the owner's explicit CI confirmation plus the checked-in workflow assertions. The owner subsequently confirmed both PR merges; local branch restoration is complete.
+
+**Merge/local restoration (2026-12-18):** The owner confirmed CLI PR #146 and Registry PR #155 merged on 2026-12-18. Both local checkouts are restored to `feature/category-hardening` and fast-forwarded to origin: CLI `f9b23e904a86`, Registry `b2d4e0b29929`. The two uncommitted Registry acceptance records were preserved and restored without conflicts. No remote push or new merge was performed by Codex.

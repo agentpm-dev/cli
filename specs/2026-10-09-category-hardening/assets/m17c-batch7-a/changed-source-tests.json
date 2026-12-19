@@ -1,0 +1,38 @@
+[
+  {
+    "id": "harness-sdk-host-node",
+    "command": [
+      "pnpm",
+      "test"
+    ],
+    "exit": 0,
+    "output": "\n> app-harness-sdk-host-node@0.1.0 test /private<workspace>/development/harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 210.960125\n  ...\n# Subtest: scaffold includes the Harness SDK host files\nok 2 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.59625\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 3 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.2895\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 243.877125\n"
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "command": [
+      "pnpm",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> app-harness-sdk-host-node@0.1.0 build /private<workspace>/development/harness-sdk-host-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.84 KB\nESM \u26a1\ufe0f Build success in 152ms\n"
+  },
+  {
+    "id": "harness-embedding-provider",
+    "command": [
+      "pnpm",
+      "test"
+    ],
+    "exit": 0,
+    "output": "\n> app-harness-embedding-provider@0.1.0 test /private<workspace>/development/harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 217.089042\n  ...\n# Subtest: scaffold includes the hosted embedding provider files\nok 2 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.60325\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 3 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.477875\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 4 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.194625\n  ...\n# Subtest: credentials stay out of the Harness config\nok 5 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.084917\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 254.314375\n"
+  },
+  {
+    "id": "harness-embedding-provider",
+    "command": [
+      "pnpm",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> app-harness-embedding-provider@0.1.0 build /private<workspace>/development/harness-embedding-provider\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.98 KB\nESM \u26a1\ufe0f Build success in 78ms\n"
+  }
+]

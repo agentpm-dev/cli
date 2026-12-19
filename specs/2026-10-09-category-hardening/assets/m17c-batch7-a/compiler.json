@@ -1,0 +1,11 @@
+{
+  "compiler": "agentpm-docs-edition-5",
+  "revision": "m17c-batch7-examples-002",
+  "digest": "e3dca9d200c46ccbbf25acf61551d0fef0bf7dd1d42cec73a143e09093a644bf",
+  "repeat_compile_same_digest": true,
+  "pages": 85,
+  "scaffolds": 41,
+  "catalog_entries": 46,
+  "historical_routes": 59,
+  "all_source_and_template_paths_exist_at_exact_pinned_revision": true
+}

@@ -1,0 +1,143 @@
+{
+  "command": [
+    "/opt/homebrew/bin/agentpm",
+    "lint",
+    "--apds",
+    "resolved",
+    "--graph",
+    "selected-graph.json",
+    "--format",
+    "json"
+  ],
+  "exit": 1,
+  "stdout": "[\n  {\n    \"file\": \"agent.json\",\n    \"ok\": false,\n    \"issues\": [\n      {\n        \"file\": \".agentpm/loops/zack/incident-response-loop/0.1.0/agent.json\",\n        \"level\": \"error\",\n        \"message\": \"Required field `standard` is missing.\",\n        \"instance_path\": \"/standard\",\n        \"schema_path\": \"\",\n        \"rule_id\": \"APDS-ID-001\"\n      },\n      {\n        \"file\": \".agentpm/profiles/zack/incident-operator-style/0.1.0/agent.json\",\n        \"level\": \"error\",\n        \"message\": \"Required field `standard` is missing.\",\n        \"instance_path\": \"/standard\",\n        \"schema_path\": \"\",\n        \"rule_id\": \"APDS-ID-001\"\n      }\n    ],\n    \"apds\": {\n      \"standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"level\": \"resolved\",\n      \"status\": \"nonconformant\",\n      \"evaluated_rules\": [\n        \"APDS-BIND-001\",\n        \"APDS-BIND-002\",\n        \"APDS-BIND-005\",\n        \"APDS-GRAPH-001\",\n        \"APDS-GRAPH-002\",\n        \"APDS-GRAPH-003\",\n        \"APDS-ID-001\",\n        \"APDS-ID-002\",\n        \"APDS-ID-003\",\n        \"APDS-LOOP-001\",\n        \"APDS-LOOP-002\",\n        \"APDS-LOOP-005\",\n        \"APDS-LOOP-006\",\n        \"APDS-MEM-001\",\n        \"APDS-MEM-003\",\n        \"APDS-MEM-004\",\n        \"APDS-MEM-005\",\n        \"APDS-MEM-007\",\n        \"APDS-MEM-008\",\n        \"APDS-MEM-010\",\n        \"APDS-PROFILE-001\",\n        \"APDS-TOOL-002\"\n      ],\n      \"unevaluated\": [],\n      \"supported_standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"runner_evaluated\": false,\n      \"notes\": []\n    }\n  }\n]\n",
+  "stderr": "Error: Lint failed\n",
+  "graph": {
+    "complete": true,
+    "artifacts": [
+      {
+        "id": "loop:@zack/incident-response-loop@0.1.0",
+        "identity": "@zack/incident-response-loop",
+        "kind": "loop",
+        "version": "0.1.0",
+        "manifest": ".agentpm/loops/zack/incident-response-loop/0.1.0/agent.json"
+      },
+      {
+        "id": "memory:@zack/conversation-continuity@0.1.2",
+        "identity": "@zack/conversation-continuity",
+        "kind": "memory",
+        "version": "0.1.2",
+        "manifest": ".agentpm/memory/zack/conversation-continuity/0.1.2/agent.json"
+      },
+      {
+        "id": "profile:@zack/incident-operator-style@0.1.0",
+        "identity": "@zack/incident-operator-style",
+        "kind": "profile",
+        "version": "0.1.0",
+        "manifest": ".agentpm/profiles/zack/incident-operator-style/0.1.0/agent.json"
+      },
+      {
+        "id": "skill:@zack/incident-handoff-checklist@0.1.1",
+        "identity": "@zack/incident-handoff-checklist",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": ".agentpm/skills/zack/incident-handoff-checklist/0.1.1/agent.json"
+      },
+      {
+        "id": "skill:@zack/issue-triage-playbook@0.1.1",
+        "identity": "@zack/issue-triage-playbook",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": ".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json"
+      },
+      {
+        "id": "skill:@zack/slack-status-update@0.1.1",
+        "identity": "@zack/slack-status-update",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": ".agentpm/skills/zack/slack-status-update/0.1.1/agent.json"
+      },
+      {
+        "id": "tool:@zack/csv-query@0.1.5",
+        "identity": "@zack/csv-query",
+        "kind": "tool",
+        "version": "0.1.5",
+        "manifest": ".agentpm/tools/zack/csv-query/0.1.5/agent.json"
+      },
+      {
+        "id": "tool:@zack/github-issues@0.1.2",
+        "identity": "@zack/github-issues",
+        "kind": "tool",
+        "version": "0.1.2",
+        "manifest": ".agentpm/tools/zack/github-issues/0.1.2/agent.json"
+      },
+      {
+        "id": "tool:@zack/json-transform@0.1.2",
+        "identity": "@zack/json-transform",
+        "kind": "tool",
+        "version": "0.1.2",
+        "manifest": ".agentpm/tools/zack/json-transform/0.1.2/agent.json"
+      },
+      {
+        "id": "tool:@zack/slack-post-message@0.1.3",
+        "identity": "@zack/slack-post-message",
+        "kind": "tool",
+        "version": "0.1.3",
+        "manifest": ".agentpm/tools/zack/slack-post-message/0.1.3/agent.json"
+      }
+    ],
+    "edges": [
+      {
+        "from": "root",
+        "field": "/tools/0",
+        "to": "tool:@zack/csv-query@0.1.5"
+      },
+      {
+        "from": "root",
+        "field": "/tools/1",
+        "to": "tool:@zack/json-transform@0.1.2"
+      },
+      {
+        "from": "root",
+        "field": "/skills/0",
+        "to": "skill:@zack/incident-handoff-checklist@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/skills/1",
+        "to": "skill:@zack/slack-status-update@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/skills/2",
+        "to": "skill:@zack/issue-triage-playbook@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/memory/0",
+        "to": "memory:@zack/conversation-continuity@0.1.2"
+      },
+      {
+        "from": "root",
+        "field": "/profiles/0",
+        "to": "profile:@zack/incident-operator-style@0.1.0"
+      },
+      {
+        "from": "root",
+        "field": "/loop",
+        "to": "loop:@zack/incident-response-loop@0.1.0"
+      },
+      {
+        "from": "skill:@zack/issue-triage-playbook@0.1.1",
+        "field": "/tools/0",
+        "to": "tool:@zack/github-issues@0.1.2"
+      },
+      {
+        "from": "skill:@zack/slack-status-update@0.1.1",
+        "field": "/tools/0",
+        "to": "tool:@zack/slack-post-message@0.1.3"
+      }
+    ]
+  },
+  "scope": "Complete selected inspection graph derived from actual CLI-produced lock and installed manifests; no synthesized installed state or manifest declarations"
+}

@@ -1,0 +1,49 @@
+{
+  "prepared_packages": 8,
+  "strict_lint_passed": 8,
+  "cli_packaged_lint_passed": 8,
+  "publication_dry_run_passed": 8,
+  "archive_source_checks_passed": 8,
+  "independent_packaged_apds_conformant": 8,
+  "ops_complete_candidate_resolved_graph": "conformant; local approved new Loop/Profile source plus actual installed published dependencies",
+  "generated_templates": 5,
+  "generated_unit_tests_passed": 15,
+  "deterministic_python_sdk_harness": "ended; three model callbacks",
+  "mcp_import_run": "completed",
+  "mcp_export": "actual local generated Template export returned Ada",
+  "provider_lab_run": {
+    "terminal_status": "ended",
+    "usage": {
+      "accepted_semantic_actions": 6,
+      "cost": {
+        "amount": null,
+        "currency": null
+      },
+      "duration_ms": 44,
+      "embedding_requests": 1,
+      "knowledge_requests": 2,
+      "memory_requests": 1,
+      "model_calls": 6,
+      "tokens": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      },
+      "tool_calls": 0,
+      "tool_retries": 0
+    },
+    "embedding": "loopback fixture only",
+    "runtime_memory_version": "0.1.1"
+  },
+  "support_triage_exact_resolution": "Pending Ops Console 0.1.7 publication; payload tests use isolated copies with only that dependency selecting 0.1.6",
+  "cli_setup_gate": "Existing corrected local CLI candidate used for support/triage Python environments; real release remains Release Band 6 responsibility",
+  "docs_platform_tests_passed": 26,
+  "docs_subtests_passed": 104,
+  "public_latest": "v0.1",
+  "publications_by_builder": 0,
+  "commits_pushes_prs": 0,
+  "first_nine_published_source_modified": false,
+  "source_consumer_apps_modified": false,
+  "root_README_modified": false,
+  "next_step": "Owner publishes in recorded order, then Codex confirms exact artifacts/consumption"
+}

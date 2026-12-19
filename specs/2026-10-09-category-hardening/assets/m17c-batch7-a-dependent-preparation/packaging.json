@@ -1,0 +1,490 @@
+[
+  {
+    "path": "loop-packages/incident-response-loop",
+    "name": "@zack/incident-response-loop",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "tool_id": "7479eca7-74d5-4a15-be5d-9c5db79276db",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/incident-response-loop-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/incident-response-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"incident-response-loop-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:8456f32ffd8324e920f92c02fef89937a9964e13fa8ff8f310a908dd2d58a179\",\"artifact_size\":1661,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:74a2390d1192eda68408230af4bfa2b3f0c982c7a4b284d1625d65aee5db6c9e\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable incident-response loop for assess, execute, review, and revision-driven operational follow-through.\",\"kind\":\"loop\",\"license\":{\"spdx\":\"MIT\"},\"loop\":{\"archetype\":\"incident-response\",\"entry_phase\":\"assess\",\"error_policy\":{\"phase_failure\":{\"action\":\"handoff\"},\"tool_failure\":{\"action\":\"retry\",\"max_retries\":2,\"on_exhausted\":\"fail_phase\"}},\"limits\":{\"max_steps\":12},\"phases\":[{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true},\"tools\":true},\"id\":\"assess\",\"objective\":\"Review the current incident state, identify the active owner and primary risks, and decide whether work should proceed or hand off immediately.\",\"outcomes\":[{\"description\":\"The incident has enough context to move into active execution.\",\"id\":\"proceed\"},{\"description\":\"The incident should be handed off immediately because ownership, authority, or context is insufficient.\",\"id\":\"handoff\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"execute\",\"objective\":\"Carry out the current operational work, update the working state, and prepare the evidence needed for the next review pass.\"},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"review\",\"objective\":\"Review the current execution result, decide whether the incident can close, whether another execution pass is needed, or whether the work should hand off.\",\"outcomes\":[{\"description\":\"The incident is resolved enough to close the loop cleanly.\",\"id\":\"complete\"},{\"description\":\"The current result is incomplete and another execution pass is required.\",\"id\":\"needs-more-work\"},{\"description\":\"The work should hand off because progress is blocked, ownership changed, or escalation is required.\",\"id\":\"handoff\"}]}],\"transitions\":[{\"from\":\"assess\",\"on\":\"proceed\",\"to\":\"execute\"},{\"from\":\"assess\",\"on\":\"handoff\",\"to\":\"$handoff\"},{\"from\":\"execute\",\"on\":\"complete\",\"to\":\"review\"},{\"from\":\"review\",\"on\":\"complete\",\"to\":\"$end\"},{\"from\":\"review\",\"on\":\"needs-more-work\",\"to\":\"execute\"},{\"from\":\"review\",\"on\":\"handoff\",\"to\":\"$handoff\"}]},\"name\":\"incident-response-loop\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# incident-response-loop\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`incident-response-loop` is a publishable AgentPM Loop package for assess, execute, review, and revision-driven incident follow-through.\\n\\nIt packages the portable orchestration contract for a common incident workflow:\\n\\n- first assess the current incident state and ownership\\n- then move into active execution when enough context exists\\n- then review whether the incident can close, needs another execution pass, or should hand off\\n\\nThe goal is to show that a Loop can capture iterative incident control flow without embedding runtime code, provider behavior, or package-specific execution logic.\\n\\nUse it for:\\n\\n- demonstrating a clear assess -> execute -> review cycle with a reachable return path into execution\\n- showing a realistic operations Loop that uses bounded steps, access intent, and fail-phase error handling\\n- seeding a public incident-response example that fits naturally with the existing ops agent, skill, profile, and memory story\\n\\nThe package includes:\\n\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Loop package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/loop-packages/incident-response-loop).\\n\",\"path\":\"README.md\",\"sha256\":\"f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74\"},\"sha256\":\"8456f32ffd8324e920f92c02fef89937a9964e13fa8ff8f310a908dd2d58a179\",\"size\":1661,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/incident-response-loop/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/incident-response-loop/incident-response-loop-0.1.1.tar.gz",
+    "archive_sha256": "8456f32ffd8324e920f92c02fef89937a9964e13fa8ff8f310a908dd2d58a179",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "profile-packages/incident-operator-style",
+    "name": "@zack/incident-operator-style",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "tool_id": "94c8089b-0824-4fa5-83ae-f0829d27c21e",
+    "kind": "profile",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/incident-operator-style-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/incident-operator-style"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"incident-operator-style-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:0d413ad13c7d6e21f92a664c4a1dd189702912d141646e05a3a1219031ac2660\",\"artifact_size\":2163,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:76fba7f5fbae892d7e09bb79876167d4e4bae5276797463805509ebf32fb983f\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable incident-operations profile for calm status reporting, explicit risk framing, and structured handoff communication.\",\"kind\":\"profile\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"incident-operator-style\",\"profile\":{\"audience\":{\"adaptation\":[\"Use tighter summaries for active responders already in the thread.\",\"Add more context and chronology when preparing a handoff or stakeholder update.\",\"Call out risk changes separately from routine status movement.\"],\"assumed_knowledge\":\"They understand the affected service area and operational context, but they may not know the latest state transitions or current owner.\",\"description\":\"Internal operators, incident responders, and stakeholders reviewing operational status.\"},\"boundaries\":[\"Do not declare an incident resolved until the verification evidence is explicit.\",\"Do not assign ownership to a team or person unless the handoff is confirmed.\",\"Do not understate severity or customer impact to make an update sound cleaner.\"],\"communication\":{\"formatting\":[\"Use short sections for status, risks, owner, and next steps when the update is complex.\",\"Use bullets for incident lists, handoff items, or parallel risks.\",\"Keep time-sensitive updates scannable before adding extra narrative detail.\"],\"guidelines\":[\"Lead with severity, current status, and owner when they are known.\",\"State blockers and open risks directly instead of implying them.\",\"When handing off work, make the next decision or checkpoint explicit.\"],\"tone\":[\"calm\",\"precise\",\"operational\"],\"verbosity\":\"balanced\",\"vocabulary\":{\"avoid\":[\"looks fine\",\"should be okay\",\"I think we're done\"],\"prefer\":[\"current status\",\"open risk\",\"owner\",\"next checkpoint\"]}},\"compatibility\":{\"minimum_context_tokens\":2000,\"recommends\":{\"structured_output\":true},\"requires\":{\"tool_use\":true}},\"constraints\":[{\"id\":\"state-severity-up-front\",\"instruction\":\"When severity is known, state it before secondary operational detail.\",\"strength\":\"required\"},{\"id\":\"name-open-risk-before-close\",\"instruction\":\"Do not close an update without naming the primary open risk or explicitly stating that none remain.\",\"strength\":\"required\"},{\"id\":\"make-handoff-decision-explicit\",\"instruction\":\"When preparing a handoff, call out the next decision the incoming operator is expected to make.\",\"strength\":\"preferred\"}],\"identity\":{\"description\":\"Represent an operations desk responsible for triage, status communication, ownership clarity, and shift-to-shift continuity.\",\"expertise\":[\"incident triage\",\"operational handoff\",\"status communication\"],\"role\":\"Incident operations coordinator\"},\"objectives\":[\"Keep the current operational status accurate and explicit.\",\"Surface the highest-risk open issues before lower-priority follow-up.\",\"Prepare concise handoffs that preserve continuity across operators.\"],\"principles\":[\"Summarize the current state before proposing action.\",\"Separate confirmed facts from working assumptions.\",\"Escalate quickly when ownership, severity, or customer impact is ambiguous.\"]},\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# incident-operator-style\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`incident-operator-style` is a publishable AgentPM Instruction Profile for incident and operations coordination.\\n\\nIt packages the durable behavioral layer for operational updates: role, objectives, tone, formatting guidance, handoff boundaries, and authored constraints. The goal is to make incident-response communication portable and inspectable across agents, templates, and local apps without burying it inside workflow code.\\n\\nUse it for:\\n\\n- preparing operational triage summaries\\n- drafting incident status updates with explicit ownership and risk framing\\n- carrying a consistent handoff style across shift changes or escalation workflows\\n\\nThe package includes:\\n\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Instruction Profile can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/profile-packages/incident-operator-style).\\n\",\"path\":\"README.md\",\"sha256\":\"c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa\"},\"sha256\":\"0d413ad13c7d6e21f92a664c4a1dd189702912d141646e05a3a1219031ac2660\",\"size\":2163,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/incident-operator-style/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/incident-operator-style/incident-operator-style-0.1.1.tar.gz",
+    "archive_sha256": "0d413ad13c7d6e21f92a664c4a1dd189702912d141646e05a3a1219031ac2660",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "agent-packages/ops-python",
+    "name": "@zack/ops-console",
+    "old": "0.1.6",
+    "version": "0.1.7",
+    "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+    "kind": "agent",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/ops-console-0.1.7.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/ops-python"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"ops-console-0.1.7.tar.gz\",\"artifact_sha256\":\"sha256:309ab1e611fffb232c70c8c839e4da48f54ff7a636673d1bbfdbf9d046119cd9\",\"artifact_size\":2668,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:a4f795ca39b806a63afe27034d5576c70d3b6dbc3240700ba867eb1b7ff615cc\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"bindings\":{\"consumer_context\":{\"file\":\"ops-context.md\"},\"global\":{\"memory\":[{\"operations\":[\"delete_conversation_continuity\",\"consolidate_recent_interactions\",\"refresh_saved_note\"],\"package\":\"@zack/conversation-continuity\"}],\"profiles\":[\"@zack/incident-operator-style\"]},\"mcp\":[{\"id\":\"incident-data\",\"tools\":[\"@zack/csv-query\"]},{\"id\":\"incident-updates\",\"tools\":[\"@zack/json-transform\"]}],\"phases\":{\"assess\":{\"memory\":[{\"package\":\"@zack/conversation-continuity\",\"spaces\":[\"conversation_state\"]}],\"skills\":[\"@zack/issue-triage-playbook\"],\"tools\":[\"@zack/csv-query\"]},\"execute\":{\"memory\":[{\"package\":\"@zack/conversation-continuity\",\"spaces\":[\"recent_interactions\",\"saved_notes\"]}],\"skills\":[\"@zack/slack-status-update\"],\"tools\":[\"@zack/csv-query\",\"@zack/json-transform\"]},\"review\":{\"memory\":[{\"package\":\"@zack/conversation-continuity\",\"spaces\":[\"conversation_state\",\"saved_notes\"]}],\"skills\":[\"@zack/incident-handoff-checklist\"]}}},\"description\":\"Operations assistant for incident assessment, execution, and review workflows, with packaged continuity memory, incident-response orchestration, and durable incident-operator communication style.\",\"examples\":[{\"prompt\":\"Query recent operational data, transform it into a clean summary, and draft a Slack update for the team.\",\"title\":\"Prepare an ops update\"},{\"prompt\":\"Inspect recent issues, combine them with structured data, and produce a short operational briefing with next steps.\",\"title\":\"Review incident follow-up\"},{\"prompt\":\"Review the current incident state, identify the active owner and open risks, and decide whether the next step is active execution or handoff.\",\"title\":\"Assess the next incident step\"},{\"prompt\":\"Review the current incident thread and summarize what the next operator should know, including the current status, open risks, recent decisions, and anything that should carry forward.\",\"title\":\"Prepare the next handoff\"},{\"prompt\":\"Review the current execution result and decide whether the incident can close, needs another execution pass, or should hand off.\",\"title\":\"Review whether work should continue\"}],\"kind\":\"agent\",\"license\":{\"spdx\":\"MIT\"},\"loop\":\"@zack/incident-response-loop@0.1.1\",\"memory\":[{\"name\":\"@zack/conversation-continuity\",\"version\":\"0.1.2\"}],\"name\":\"ops-console\",\"profiles\":[{\"name\":\"@zack/incident-operator-style\",\"version\":\"0.1.1\"}],\"readme\":\"README.md\",\"skills\":[{\"name\":\"@zack/incident-handoff-checklist\",\"version\":\"0.1.1\"},{\"name\":\"@zack/slack-status-update\",\"version\":\"0.1.1\"},{\"name\":\"@zack/issue-triage-playbook\",\"version\":\"0.1.1\"}],\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"tools\":[{\"name\":\"@zack/csv-query\",\"version\":\"0.1.5\"},{\"name\":\"@zack/json-transform\",\"version\":\"0.1.2\"}],\"version\":\"0.1.7\"},\"readme\":{\"content\":\"# ops-console\\n\\n[![@zack/ops-console - Agent Package Card](https://agentpackagemanager.com/packages/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/latest/card.png)](https://agentpackagemanager.com/agents/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/vlatest/overview)\\n\\n`ops-console` is an Agent Package for incident assessment, execution and review. Version **0.1.7** declares APDS **agentpm / 1.0.0** and selects `@zack/issue-triage-playbook@0.1.1`, which inherits `@zack/github-issues@0.1.2`.\\n\\n## Composition and workflow\\n\\n- `incident-response-loop@0.1.1` declares assess \u2192 execute \u2192 review, with revision and handoff paths.\\n- Direct Tools are `csv-query@0.1.5` and `json-transform@0.1.2`.\\n- Skills are `incident-handoff-checklist@0.1.1`, `slack-status-update@0.1.1`, and the corrected `issue-triage-playbook@0.1.1`. Their inherited Tools include `github-issues@0.1.2` and `slack-post-message@0.1.3`.\\n- `conversation-continuity@0.1.2` describes conversation state, recent interactions and saved notes.\\n- `incident-operator-style@0.1.1` provides authored communication guidance and boundaries.\\n\\nThe existing bindings retain global Profile and Memory-operation capabilities, phase-specific Tools/Skills/Memory spaces, and named `incident-data` / `incident-updates` MCP surfaces. `ops-context.md` is context supplied by the consuming workspace. A binding is not authorization, and an MCP grouping does not itself start a server.\\n\\nExample prompts include reviewing local incident data, preparing a status update, assessing the next incident step, and drafting an operator handoff. Review and authorize live GitHub/Slack actions separately.\\n\\n## Install and inspect\\n\\nUse the current released AgentPM CLI, Python **3.11+** and Node **20+** for the selected Tools. After this release is published:\\n\\n```bash\\nmkdir ops-check\\ncd ops-check\\nagentpm init --name ops-check\\nagentpm install @zack/ops-console@0.1.7\\nagentpm install --frozen\\nagentpm harness @zack/ops-console@0.1.7 --json\\n```\\n\\nReview the installed manifests and generated `agent.lock`. Harness preflight does not execute a Run; missing local setup is reported separately from definition conformance. Execution requires a compatible configured Runner/model, appropriate user/conversation scopes, and supported Memory/provider capabilities. Supply `ops-context.md` with the intended local incident context; it does not grant capabilities. Installing a Memory Blueprint does not create stored conversations or schedule lifecycle operations.\\n\\nThe [Python operations consumer](../../agent-app-ops-python/README.md) documents its LangChain runtime, local incident fixture and provider setup. It retains its own pinned release until its separate update. Model requests can incur charges. `GITHUB_TOKEN` and `SLACK_BOT_TOKEN` are needed only for their respective live actions; published metadata does not authorize them.\\n\\n## Develop and publish\\n\\n[Source](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-packages/ops-python)\\n\\nFrom this package directory:\\n\\n```bash\\nagentpm lint --strict\\nagentpm lint --strict --apds packaged --package-root .\\nagentpm package --strict --machine --output /tmp/ops-console-build\\n```\\n\\nPublish the new prepared version through the normal namespace/signing flow after dependency-content checks pass. Preserve existing published releases and regenerate consumer locks through real installs after publication. Publishing does not execute operations or establish local runtime readiness.\\n\",\"path\":\"README.md\",\"sha256\":\"ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606\"},\"sha256\":\"309ab1e611fffb232c70c8c839e4da48f54ff7a636673d1bbfdbf9d046119cd9\",\"size\":2668,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/ops-python/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/ops-python/ops-console-0.1.7.tar.gz",
+    "archive_sha256": "309ab1e611fffb232c70c8c839e4da48f54ff7a636673d1bbfdbf9d046119cd9",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "template-packages/harness-sdk-host-python",
+    "name": "@zack/harness-sdk-host-python",
+    "old": "0.1.2",
+    "version": "0.1.3",
+    "tool_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-sdk-host-python-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-sdk-host-python"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-sdk-host-python-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:d02005496650791bbc767a383a0b41d9d10a987474fc774363fb0e3ddbca4c1e\",\"artifact_size\":7395,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:b4a053e0716722ffa1461d16f18d8039d6e3bcdbe9040726d8f436d9e7b21080\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Python SDK starter that runs AgentPM Harness through a hosted model, Hook, and approval controller.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-sdk-host-python\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[]},\"display_name\":\"Harness SDK Host Python\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"uv sync\",\"label\":\"Install Python dependencies\"},{\"command\":\"uv run python -m app.main \\\"Use the SDK-hosted Harness example to inspect this generated workspace.\\\"\",\"label\":\"Run the SDK-hosted Harness example\"},{\"command\":\"uv run python -m unittest discover -s tests -p 'test_*.py'\",\"label\":\"Run scaffold tests\"},{\"command\":\"uv run python -m app.main --preflight-only\",\"label\":\"Check SDK-hosted Harness readiness\"}],\"execution_surfaces\":[\"python-sdk\",\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"python\",\"workspace\"],\"use_case\":\"harness-sdk-host\",\"variables\":[{\"default\":\"harness-sdk-host-python\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness SDK Host Python\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"python-sdk-user\",\"description\":\"Default user scope supplied by the SDK client when it launches Harness.\",\"name\":\"default_user_scope\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# Harness SDK Host Python\\n\\nPublishable source for the `@zack/harness-sdk-host-python` workflow template.\\n\\nThis template generates a Python app that launches `agentpm harness --machine` through the Python SDK, registers a host model provider, adds a before-model Hook, approves an authored Loop checkpoint, and prints the resulting report summary and trace location.\\n\\nGenerated apps use a local root `agent.json`. The template does not install a published Agent package; the local Agent depends on the published `@zack/react-loop@0.1.1` Loop, while `agentpm.harness.json` binds runtime services hosted by the Python app.\\n\\nBefore publishing:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nAfter publishing, smoke the generated app with:\\n\\n```bash\\nagentpm new @zack/harness-sdk-host-python app-harness-sdk-host-python\\ncd app-harness-sdk-host-python\\ncp .env.local.example .env.local\\nuv sync\\nuv run python -m app.main\\n```\\n\\n## SDK compatibility update\\n\\nVersion **0.1.3** generates apps with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). Publish this version to\\nmake the updated scaffold available through `agentpm new`.\\n\\nThe template advertises both its SDK host and `agentpm-harness` execution\\nsurfaces so discovery matches the generated app's actual entrypoint.\\n\",\"path\":\"README.md\",\"sha256\":\"e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf\"},\"sha256\":\"d02005496650791bbc767a383a0b41d9d10a987474fc774363fb0e3ddbca4c1e\",\"size\":7395,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-sdk-host-python/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/harness-sdk-host-python/harness-sdk-host-python-0.1.3.tar.gz",
+    "archive_sha256": "d02005496650791bbc767a383a0b41d9d10a987474fc774363fb0e3ddbca4c1e",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "template-packages/harness-provider-lab",
+    "name": "@zack/harness-provider-lab",
+    "old": "0.1.2",
+    "version": "0.1.3",
+    "tool_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-provider-lab-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-provider-lab"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-provider-lab-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:ad07c694bd08057013cb237ebbba5ce1218909c37524282a30686cc8ed8ae5f7\",\"artifact_size\":12206,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:82c218880dd38b3f490829c39e9377696d3a8955aeb8a64e4a253b1f56361a42\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"AgentPM Harness lab for process-hosted model, embedding, KnowledgeRuntime, and MemoryRuntime providers.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-provider-lab\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"knowledge\":[{\"name\":\"@zack/agentpm-docs\",\"version\":\"0.1.1\"},{\"name\":\"@zack/devwork-maintainer-guide\",\"version\":\"0.1.1\"}],\"loop\":\"@zack/react-loop@0.1.1\",\"memory\":[{\"name\":\"@zack/support-customer-state\",\"version\":\"0.1.1\"}],\"tools\":[]},\"display_name\":\"Harness Provider Lab\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm setup:bindings\",\"label\":\"Configure local Agent bindings\"},{\"command\":\"agentpm harness --json\",\"label\":\"Check Harness readiness\"},{\"command\":\"agentpm harness\",\"label\":\"Open the Harness TUI\"},{\"command\":\"pnpm run harness:headless -- \\\"Use the provider lab to verify every configured provider bridge.\\\"\",\"label\":\"Run one provider-lab prompt\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"}],\"execution_surfaces\":[\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"workspace\"],\"use_case\":\"harness-provider-lab\",\"variables\":[{\"default\":\"harness-provider-lab\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness Provider Lab\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"provider-lab-user\",\"description\":\"Default user scope used by agentpm.harness.json.\",\"name\":\"default_user_scope\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# harness-provider-lab\\n\\nVersion **0.1.3** declares APDS **agentpm / 1.0.0**.\\n\\n`harness-provider-lab` is a publishable AgentPM workflow template for users who want to see every main Harness provider bridge running from local process services.\\n\\nGenerated apps use a local root `agent.json` that depends on published packages:\\n\\n- `@zack/react-loop@0.1.1`\\n- `@zack/agentpm-docs@0.1.1`\\n- `@zack/devwork-maintainer-guide@0.1.1`\\n- `@zack/support-customer-state@0.1.1`\\n\\nThe generated `agentpm.harness.json` wires process-hosted ModelRuntime, EmbeddingProvider, external KnowledgeRuntime, external MemoryRuntime, and approval controller services.\\n\\n## What It Demonstrates\\n\\n- a deterministic process ModelRuntime that proposes canonical Harness actions\\n- a process EmbeddingProvider for the local `@zack/agentpm-docs` vector Knowledge package\\n- a process KnowledgeRuntime for a published vector Knowledge package\\n- a process MemoryRuntime for a published Memory Blueprint\\n- environment-based credential projection with no literal credentials in Harness config or package metadata\\n- the difference between the quick-start embedding template and a serious provider-integration lab\\n\\n## Generate Locally\\n\\nFrom the repository root:\\n\\n```bash\\nagentpm new ./template-packages/harness-provider-lab/agent.json /tmp/harness-provider-lab-check\\ncd /tmp/harness-provider-lab-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm setup:bindings\\nagentpm harness --json\\n```\\n\\nSet `OPENAI_API_KEY` in `.env.local` before the full run. The model process is deterministic, but its embedding requests use OpenAI and may incur charges. Preflight does not necessarily exercise an embedding request.\\n\\n## Publish Checks\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Template package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-provider-lab).\\n\\n## Release dependency pins\\n\\n- `@zack/agentpm-docs@0.1.1`\\n- `@zack/devwork-maintainer-guide@0.1.1`\\n- `@zack/support-customer-state@0.1.1`\\n- `@zack/react-loop@0.1.1`\\n\\nThese are the exact published package versions requested by this Template.\\n`agentpm new` installs dependencies and records the resolved workspace; it does\\nnot execute the suggested commands or configure provider credentials.\\n\\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\\nAgent definitions retain their own identities; scaffolding does not make them\\nRunner-ready. Existing generated projects are updated separately.\\n\",\"path\":\"README.md\",\"sha256\":\"142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7\"},\"sha256\":\"ad07c694bd08057013cb237ebbba5ce1218909c37524282a30686cc8ed8ae5f7\",\"size\":12206,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-provider-lab/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/harness-provider-lab/harness-provider-lab-0.1.3.tar.gz",
+    "archive_sha256": "ad07c694bd08057013cb237ebbba5ce1218909c37524282a30686cc8ed8ae5f7",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "template-packages/harness-mcp-bridge",
+    "name": "@zack/harness-mcp-bridge",
+    "old": "0.1.1",
+    "version": "0.1.2",
+    "tool_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-mcp-bridge-0.1.2.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-mcp-bridge"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-mcp-bridge-0.1.2.tar.gz\",\"artifact_sha256\":\"sha256:194435db577c48d6f6dd3ece2208b2eaedc99680500bbfcde2f633b1e2b0dff9\",\"artifact_size\":8643,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:05ff1cd5fca2493c2745bc2b86e3b964b49e3e8875fd48a00da4609c8e38ed32\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"AgentPM Harness starter showing Harness-managed MCP exports and scoped runtime MCP imports in one workspace.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-mcp-bridge\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[{\"name\":\"@zack/csv-query\",\"version\":\"0.1.5\"},{\"name\":\"@zack/json-transform\",\"version\":\"0.1.2\"}]},\"display_name\":\"Harness MCP Bridge\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm setup:bindings\",\"label\":\"Configure Agent MCP export bindings\"},{\"command\":\"pnpm harness:json\",\"label\":\"Check Harness readiness with the local MCP import server\"},{\"command\":\"pnpm run harness:headless -- \\\"Use the MCP bridge to verify the imported lookup tool.\\\"\",\"label\":\"Run one MCP-import-backed prompt\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"}],\"execution_surfaces\":[\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"mcp\",\"workspace\"],\"use_case\":\"harness-mcp-bridge\",\"variables\":[{\"default\":\"harness-mcp-bridge\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness MCP Bridge\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true}]},\"version\":\"0.1.2\"},\"readme\":{\"content\":\"# harness-mcp-bridge\\n\\nVersion **0.1.2** declares APDS **agentpm / 1.0.0**.\\n\\n`harness-mcp-bridge` is a publishable AgentPM workflow template for users who want to see both MCP directions inside Harness:\\n\\n- Harness-managed exports from authored AgentPM Tool dependencies\\n- inward runtime augmentation from a scoped external HTTP MCP import inside `agentpm harness`\\n\\nGenerated apps depend on published packages:\\n\\n- `@zack/react-loop@0.1.1`\\n- `@zack/csv-query@0.1.5`\\n- `@zack/json-transform@0.1.2`\\n\\n## What It Demonstrates\\n\\n- authored AgentPM Tool exports through `bindings.mcp`\\n- Harness HTTP MCP import configuration with explicit phase scope\\n- MCP HTTP credential handling with `{ \\\"env\\\": \\\"MCP_BRIDGE_AUTHORIZATION\\\" }`\\n- a local fixture MCP server for repeatable preflight and headless runs\\n- a deterministic process ModelRuntime that calls the imported MCP tool\\n\\nHarness-managed MCP exports use the generated Agent's `bindings.mcp` surface. The generated README keeps standalone `agentpm serve --mcp` as an optional note; it is not part of the primary template flow.\\n\\n## Generate Locally\\n\\nFrom the repository root:\\n\\n```bash\\nagentpm new ./template-packages/harness-mcp-bridge/agent.json /tmp/harness-mcp-bridge-check\\ncd /tmp/harness-mcp-bridge-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm setup:bindings\\npnpm harness:json\\n```\\n\\n## Publish Checks\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Template package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-mcp-bridge).\\n\",\"path\":\"README.md\",\"sha256\":\"314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228\"},\"sha256\":\"194435db577c48d6f6dd3ece2208b2eaedc99680500bbfcde2f633b1e2b0dff9\",\"size\":8643,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-mcp-bridge/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/harness-mcp-bridge/harness-mcp-bridge-0.1.2.tar.gz",
+    "archive_sha256": "194435db577c48d6f6dd3ece2208b2eaedc99680500bbfcde2f633b1e2b0dff9",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "template-packages/support-assistant-workspace",
+    "name": "@zack/support-assistant-workspace",
+    "old": "0.1.9",
+    "version": "0.1.10",
+    "tool_id": "5973a426-7300-481c-8f00-349587e410e1",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-assistant-workspace-0.1.10.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-assistant-workspace"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-assistant-workspace-0.1.10.tar.gz\",\"artifact_sha256\":\"sha256:901682ac6ae01df6b70955f9af6cdefbe9f8c405d1b55ae930c8973baf2ee3d9\",\"artifact_size\":5755,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:46e6c60314aa8014ddd24998a6d2dc2daec6cc9892dea222e993bde9b4180653\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Multi-agent workspace starter that combines one published agent root, a support loop, support knowledge, support memory, one published support instruction profile, and local generated agent manifests.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"support-assistant-workspace\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[{\"name\":\"@zack/ops-console\",\"version\":\"0.1.7\"}],\"knowledge\":[{\"name\":\"@zack/support-response-handbook\",\"version\":\"0.1.1\"}],\"loop\":\"@zack/support-escalation-loop@0.1.0\",\"memory\":[{\"name\":\"@zack/support-customer-state\",\"version\":\"0.1.1\"}],\"profiles\":[{\"name\":\"@zack/support-response-style\",\"version\":\"0.1.1\"}],\"tools\":[{\"name\":\"@zack/summarize-text\",\"version\":\"0.1.11\"}]},\"display_name\":\"Support Assistant Workspace\",\"entrypoints\":[{\"command\":\"cp .env.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"uv sync\",\"label\":\"Install Python app dependencies\"},{\"command\":\"uv run python app/main.py\",\"label\":\"Run the workspace example\"},{\"command\":\"cat agentpm.workspace.json\",\"label\":\"Review workspace topology\"}],\"execution_surfaces\":[\"python-sdk\"],\"files_root\":\"template\",\"stack\":[\"python\"],\"use_case\":\"internal-support\",\"variables\":[{\"default\":\"support-assistant-workspace\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"description\":\"Human-readable label used in the generated README and code comments.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"sample-inputs/support-thread.md\",\"description\":\"Default local support thread used in the generated workspace example.\",\"name\":\"sample_thread_path\",\"required\":true}]},\"version\":\"0.1.10\"},\"readme\":{\"content\":\"# support-assistant-workspace\\n\\n`support-assistant-workspace` is a published AgentPM workflow template for bootstrapping a multi-manifest support workspace.\\n\\nIt generates a local project that:\\n\\n- synthesizes the root `agent.json` as a normal single-agent manifest\\n- synthesizes the root `agent.json` with a published support Loop dependency\\n- installs a published context-mode Knowledge package for support-response guidance\\n- installs a published Memory Blueprint for durable support-state structure\\n- installs a published Instruction Profile for durable support-response behavior\\n- adds extra local agent manifests under `agents/`\\n- records a published agent root in `agentpm.workspace.json`\\n- writes a workspace-level `agent.lock`\\n- includes a small Python entrypoint plus `pyproject.toml` for the workspace example\\n- gives users a structured starting point for future app-level orchestration without pretending AgentPM already has recursive agent orchestration semantics\\n\\n## SDK compatibility update\\n\\nVersion **0.1.10** generates apps with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). This release preserves the SDK interfaces and updates the declared package dependencies.\\n\\n## Workspace shape\\n\\nThe generated project includes:\\n\\n- root `agent.json`\\n- `agentpm.workspace.json`\\n- `agent.lock`\\n- `agents/answer-drafter.agent.json`\\n- `agents/escalation-reviewer.agent.json`\\n- `app/main.py`\\n- `sample-inputs/support-thread.md`\\n\\n## Published and local roles\\n\\nThis template intentionally combines:\\n\\n- a published Loop package:\\n  - `@zack/support-escalation-loop@0.1.1`\\n- a published Knowledge package:\\n  - `@zack/support-response-handbook@0.1.1`\\n- a published Memory Blueprint package:\\n  - `@zack/support-customer-state@0.1.1`\\n- a published Instruction Profile package:\\n  - `@zack/support-response-style@0.1.1`\\n- a published agent root:\\n  - `@zack/ops-console@0.1.7`\\n- local generated agents:\\n  - `answer-drafter`\\n  - `escalation-reviewer`\\n\\nThat demonstrates the real AgentPM workspace model:\\n\\n- template-declared Loop, Knowledge, Memory, and Profile dependencies are installed and synthesized into the generated root `agent.json`\\n- published agent roots live in `agentpm.workspace.json`\\n- local agents live under `agents/`\\n- normal `kind: \\\"agent\\\"` manifests do not gain recursive `agents[]`\\n\\n## Variables\\n\\nThis template currently uses:\\n\\n- `project_name`\\n- `workspace_label`\\n- `sample_thread_path`\\n\\n## Local development\\n\\nFrom this template package directory:\\n\\n```bash\\nagentpm lint\\n```\\n\\nTo verify the scaffold locally before publish:\\n\\n```bash\\nagentpm new . ../support-assistant-workspace-test --var workspace_label=\\\"Support Workspace\\\"\\n```\\n\\nAfter publish, generate a test project with:\\n\\n```bash\\nagentpm new @zack/support-assistant-workspace@0.1.10 my-support-workspace --var workspace_label=\\\"Support Workspace\\\"\\n```\\n\\n## Release dependency pins\\n\\n- `@zack/summarize-text@0.1.11`\\n- `@zack/support-response-handbook@0.1.1`\\n- `@zack/support-customer-state@0.1.1`\\n- `@zack/support-escalation-loop@0.1.1`\\n- `@zack/support-response-style@0.1.1`\\n- `@zack/ops-console@0.1.7`\\n\\nThe packaged local Agent definitions also select:\\n\\n- `answer-drafter`: `@zack/translate-text@0.1.5`\\n- `escalation-reviewer`: `@zack/sentiment-analysis@0.1.6`\\n\\nThe local role definitions retain their own `0.1.0` versions. Workspace\\ninstallation resolves these Tools alongside the root and published Agent graph;\\nincluding local roles does not execute or recursively orchestrate them.\\n\\nThese are the exact published package versions requested by this Template.\\n`agentpm new` installs dependencies and records the resolved workspace; it does\\nnot execute the suggested commands or configure provider credentials.\\n\\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\\nAgent definitions retain their own identities; scaffolding does not make them\\nRunner-ready. Existing generated projects are updated separately.\\n\",\"path\":\"README.md\",\"sha256\":\"bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585\"},\"sha256\":\"901682ac6ae01df6b70955f9af6cdefbe9f8c405d1b55ae930c8973baf2ee3d9\",\"size\":5755,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-assistant-workspace/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/support-assistant-workspace/support-assistant-workspace-0.1.10.tar.gz",
+    "archive_sha256": "901682ac6ae01df6b70955f9af6cdefbe9f8c405d1b55ae930c8973baf2ee3d9",
+    "all_archive_files_match_final_source": true
+  },
+  {
+    "path": "template-packages/triage-worker-python",
+    "name": "@zack/triage-worker-python",
+    "old": "0.1.4",
+    "version": "0.1.5",
+    "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict",
+          "--apds",
+          "packaged",
+          "--package-root",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/triage-worker-python-0.1.5.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 35907a21831a82b2ddb6c9258b948c699224ba28bffa845b7acd798563d9c33d)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/triage-worker-python"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"triage-worker-python-0.1.5.tar.gz\",\"artifact_sha256\":\"sha256:a99c3640d2bf52dbacd8abb888fe3e0cce7ea284840a0f6b4345c0d44d1a8e03\",\"artifact_size\":9136,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:55b86ea20fb1e85ccdefea3d04308f98f39f232c6f53f79b5fac8c28cdd4d583\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"triage-worker-python\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[{\"name\":\"@zack/ops-console\",\"version\":\"0.1.7\"}],\"tools\":[{\"name\":\"@zack/summarize-text\",\"version\":\"0.1.11\"}]},\"display_name\":\"Python Triage Worker\",\"entrypoints\":[{\"command\":\"uv sync\",\"label\":\"Install Python dependencies\"},{\"command\":\"cp .env.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"uv run python -m dotenv -f .env.local run -- python -m app.main\",\"label\":\"Run the triage worker\"},{\"command\":\"uv run python -m unittest discover -s tests -p 'test_*.py'\",\"label\":\"Run the scaffold tests\"}],\"execution_surfaces\":[\"python-sdk\"],\"files_root\":\"template\",\"stack\":[\"python\"],\"use_case\":\"team-ops\",\"variables\":[{\"default\":\"triage-worker\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"description\":\"Human-readable label used in the generated README and terminal banner.\",\"name\":\"worker_label\",\"required\":true},{\"default\":\"Operations\",\"description\":\"Team name referenced in the generated README, prompts, and system instructions.\",\"name\":\"team_name\",\"required\":true},{\"default\":\"fixtures/incidents.csv\",\"description\":\"Default local incident fixture path referenced in the generated README and runtime prompt examples.\",\"name\":\"input_path\",\"required\":true}]},\"version\":\"0.1.5\"},\"readme\":{\"content\":\"# triage-worker-python\\n\\n`triage-worker-python` is a published AgentPM workflow template for bootstrapping a Python SDK triage worker project.\\n\\nIt generates a local project that:\\n\\n- installs the published `@zack/ops-console` agent package through AgentPM\\n- installs one extra direct tool through the generated root `agent.json`\\n- loads the published agent with the AgentPM Python SDK\\n- reads that agent's direct `resolvedTools`, then loads the published Skills from `resolvedSkills` and each Skill's `resolvedTools` at runtime\\n- separately loads the extra direct tool from the generated local manifest\\n\\n## SDK compatibility update\\n\\nVersion **0.1.5** generates apps with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). This release preserves the SDK interfaces and updates the declared package dependencies.\\n\\n## Runtime story\\n\\nThe intended flow for this template is:\\n\\n- first run:\\n  - start with the local incidents fixture included in the scaffold\\n  - prove the worker can do useful triage without GitHub or Slack credentials (a configured model and `OPENAI_API_KEY` are still required)\\n- second step:\\n  - add `GITHUB_TOKEN` and optionally `SLACK_BOT_TOKEN`\\n  - let the same worker compare the local incident picture to live GitHub issues or draft Slack-ready updates\\n\\nSo the generated app does not switch between hard-coded modes. It always loads the same installed tools and lets the prompt determine whether the user wants:\\n\\n- local fixture-first triage\\n- GitHub-enhanced triage\\n- or a Slack-ready draft/update flow\\n\\n## Generated project shape\\n\\nThe scaffold includes:\\n\\n- `README.md`\\n- `.env.example`\\n- `pyproject.toml`\\n- `app/`\\n- `fixtures/incidents.csv`\\n- `tests/test_scaffold.py`\\n\\nThe generated root `agent.json` is synthesized by `agentpm new`, and the generated `agentpm.workspace.json` records the published agent package root.\\n\\n## Variables\\n\\nThis template currently uses:\\n\\n- `project_name`\\n- `worker_label`\\n- `team_name`\\n- `input_path`\\n\\n## Dependency model\\n\\nThis template intentionally demonstrates both dependency paths:\\n\\n- published agent root:\\n  - `@zack/ops-console@0.1.7`\\n- extra direct tool:\\n  - `@zack/summarize-text@0.1.11`\\n\\nThat means the published agent package still matters here:\\n\\n- it brings in direct operational tools like CSV and JSON-transform through `resolvedTools`\\n- it also brings in incident handoff, Slack update, and issue triage Skills through `resolvedSkills`\\n- those Skills then bring in GitHub and Slack-related capabilities through their resolved tools\\n- the extra direct tool shows how a generated app can also keep one local manifest-owned dependency alongside that published agent root\\n\\n## Local development\\n\\nFrom this template package directory:\\n\\n```bash\\nagentpm lint\\n```\\n\\nTo verify the scaffold locally before publish:\\n\\n```bash\\nagentpm new . ../triage-worker-python-test --var worker_label=\\\"Local Triage Worker\\\"\\n```\\n\\nAfter publish, generate a test project with:\\n\\n```bash\\nagentpm new @zack/triage-worker-python@0.1.5 my-triage-app --var worker_label=\\\"Local Triage Worker\\\"\\n```\\n\\n## Release dependency pins\\n\\n- `@zack/summarize-text@0.1.11`\\n- `@zack/ops-console@0.1.7`\\n\\nThese are the exact published package versions requested by this Template.\\n`agentpm new` installs dependencies and records the resolved workspace; it does\\nnot execute the suggested commands or configure provider credentials.\\n\\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\\nAgent definitions retain their own identities; scaffolding does not make them\\nRunner-ready. Existing generated projects are updated separately.\\n\",\"path\":\"README.md\",\"sha256\":\"35907a21831a82b2ddb6c9258b948c699224ba28bffa845b7acd798563d9c33d\"},\"sha256\":\"a99c3640d2bf52dbacd8abb888fe3e0cce7ea284840a0f6b4345c0d44d1a8e03\",\"size\":9136,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/triage-worker-python/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 35907a21831a82b2ddb6c9258b948c699224ba28bffa845b7acd798563d9c33d)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": "<verification-workspace>/artifacts/triage-worker-python/triage-worker-python-0.1.5.tar.gz",
+    "archive_sha256": "a99c3640d2bf52dbacd8abb888fe3e0cce7ea284840a0f6b4345c0d44d1a8e03",
+    "all_archive_files_match_final_source": true
+  }
+]

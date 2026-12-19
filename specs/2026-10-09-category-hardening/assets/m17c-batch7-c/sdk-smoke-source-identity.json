@@ -1,0 +1,16 @@
+[
+  {
+    "source_directory": "agent-app-devwork-python",
+    "source_revision": "90ad39a6e481cc86ba66e6bd921abcc72fbb35f0",
+    "git_tree": "59875ac3ad57f8c69f0756e04c30addabced3a97",
+    "identical_to_tested_a_source": true,
+    "scope": "Reuse exact A published-SDK no-model smoke; INPUT_MISSING_API_KEY is expected Tool data, not successful model execution."
+  },
+  {
+    "source_directory": "agent-app-research-node",
+    "source_revision": "90ad39a6e481cc86ba66e6bd921abcc72fbb35f0",
+    "git_tree": "ce0192cd376ebdad42d2fa2e0258bd61da17ae83",
+    "identical_to_tested_a_source": true,
+    "scope": "Reuse exact A published-SDK no-model smoke; INPUT_MISSING_API_KEY is expected Tool data, not successful model execution."
+  }
+]

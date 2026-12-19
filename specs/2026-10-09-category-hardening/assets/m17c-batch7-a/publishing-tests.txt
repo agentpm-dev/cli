@@ -1,0 +1,6 @@
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 2.136s
+
+OK
+Verified exact Agent and declared Tool dependencies; no SDK/model run required.

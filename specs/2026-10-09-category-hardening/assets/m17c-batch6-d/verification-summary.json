@@ -63,7 +63,16 @@
     "owner_D_date": "2026-12-18",
     "all_owner_checkpoints": "A/B/C/D passed",
     "batch_6": "complete",
-    "merge": "pending owner merge of CLI #146 and Registry #155; local branches unchanged"
+    "merge": "complete; owner confirmed CLI #146 and Registry #155 merged on 2026-12-18"
   },
-  "publication": "Public v0.1 unchanged; v0.2 staged"
+  "publication": "Public v0.1 unchanged; v0.2 staged",
+  "local_restoration": {
+    "branch": "feature/category-hardening",
+    "heads": {
+      "agentpm": "f9b23e904a86f75015783c5249b44a3dfbf137dd",
+      "agentpm-api": "b2d4e0b29929e5b9dafd44d21c447f38b944b91a"
+    },
+    "synchronized_with_origin": true,
+    "preserved_registry_acceptance_records": true
+  }
 }

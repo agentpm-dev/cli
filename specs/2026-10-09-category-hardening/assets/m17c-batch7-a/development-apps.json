@@ -1,0 +1,478 @@
+[
+  {
+    "id": "cli-automation-worker",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "seconds": 0.05
+      }
+    ]
+  },
+  {
+    "id": "research-assistant-node",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\u2009WARN\u2009 1 deprecated subdependencies found: node-domexception@1.0.0\nPackages: +92\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 167, reused 88, downloaded 4, added 0\nProgress: resolved 167, reused 88, downloaded 4, added 92, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n+ openai 4.104.0 (7.79.0 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.6s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.75
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 test /private<workspace>/development/research-assistant-node\n> node --test\n\nTAP version 13\n# Subtest: research assistant loads direct tools and local skills from the generated manifest\nok 1 - research assistant loads direct tools and local skills from the generated manifest\n  ---\n  duration_ms: 2.27225\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 87.021791\n",
+        "stderr": "",
+        "seconds": 0.36
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 build /private<workspace>/development/research-assistant-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 8.57 KB\nESM \u26a1\ufe0f Build success in 642ms\n",
+        "stderr": "",
+        "seconds": 1.35
+      }
+    ]
+  },
+  {
+    "id": "triage-worker-python",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 652ms\nDownloading openai (2.7MiB)\nDownloading langsmith (1.1MiB)\n Downloaded langsmith\n Downloaded openai\nPrepared 27 packages in 1.14s\nInstalled 48 packages in 112ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.10\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n",
+        "seconds": 2.0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n",
+        "seconds": 0.13
+      }
+    ]
+  },
+  {
+    "id": "support-assistant-workspace",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 400ms\nPrepared 2 packages in 167ms\nInstalled 4 packages in 4ms\n + agentpm==0.1.18\n + click==8.5.1\n + python-dotenv==1.2.4\n + semver==3.2.2\n",
+        "seconds": 0.61
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "seconds": 0.13
+      }
+    ]
+  },
+  {
+    "id": "mcp-tool-server",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "seconds": 0.04
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.3s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.37
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 test /private<workspace>/development/harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: scaffold includes the Harness SDK host files\nok 1 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.650375\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 2 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.279958\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 40.934291\n",
+        "stderr": "",
+        "seconds": 0.25
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 build /private<workspace>/development/harness-sdk-host-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.79 KB\nESM \u26a1\ufe0f Build success in 326ms\n",
+        "stderr": "",
+        "seconds": 1.51
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 106ms\nInstalled 3 packages in 2ms\n + agentpm==0.1.18\n + python-dotenv==1.2.4\n + semver==3.2.2\n",
+        "seconds": 0.13
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n",
+        "seconds": 0.07
+      }
+    ]
+  },
+  {
+    "id": "devwork-langgraph",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 8ms\nInstalled 48 packages in 67ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.10\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n",
+        "seconds": 0.1
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK\n",
+        "seconds": 5.15
+      }
+    ]
+  },
+  {
+    "id": "harness-mcp-bridge",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 131ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.18
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 test /private<workspace>/development/harness-mcp-bridge\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: harness config uses scoped HTTP MCP import with env-projected credential\nok 1 - harness config uses scoped HTTP MCP import with env-projected credential\n  ---\n  duration_ms: 1.029375\n  ...\n# Subtest: runtime and setup scripts exist\nok 2 - runtime and setup scripts exist\n  ---\n  duration_ms: 0.091042\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 38.886166\n",
+        "stderr": "",
+        "seconds": 0.24
+      }
+    ]
+  },
+  {
+    "id": "harness-embedding-provider",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.09
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 test /private<workspace>/development/harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: scaffold includes the hosted embedding provider files\nok 1 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.613167\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 2 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.412959\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 3 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.110334\n  ...\n# Subtest: credentials stay out of the Harness config\nok 4 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.090583\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 45.0915\n",
+        "stderr": "",
+        "seconds": 0.29
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 build /private<workspace>/development/harness-embedding-provider\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.92 KB\nESM \u26a1\ufe0f Build success in 409ms\n",
+        "stderr": "",
+        "seconds": 1.12
+      }
+    ]
+  },
+  {
+    "id": "harness-provider-lab",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 135ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.19
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-provider-lab@0.1.0 test /private<workspace>/development/harness-provider-lab\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: harness config wires all process provider bridges without literal secrets\nok 1 - harness config wires all process provider bridges without literal secrets\n  ---\n  duration_ms: 0.884792\n  ...\n# Subtest: template runtime services exist\nok 2 - template runtime services exist\n  ---\n  duration_ms: 0.084292\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 42.911041\n",
+        "stderr": "",
+        "seconds": 0.25
+      }
+    ]
+  },
+  {
+    "id": "knowledge-reference-providers",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +15\n+++++++++++++++\nProgress: resolved 15, reused 11, downloaded 4, added 15, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ pg 8.23.1\n\nDone in 729ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.79
+      },
+      {
+        "command": [
+          "pnpm",
+          "test:node"
+        ],
+        "exit": 0,
+        "stdout": "\n> agentpm-examples-m13-reference-providers@0.1.0 test:node /private<workspace>/development/knowledge-reference-providers\n> node --test test/*.mjs\n\nTAP version 13\n# Subtest: live KnowledgeRuntime process returns normalized results\nok 1 - live KnowledgeRuntime process returns normalized results # SKIP\n  ---\n  duration_ms: 0.527667\n  ...\n# Subtest: capabilities advertise exact package corpus attestation\nok 2 - capabilities advertise exact package corpus attestation\n  ---\n  duration_ms: 0.745334\n  ...\n# Subtest: pinecone metadata maps to normalized Knowledge results and citations\nok 3 - pinecone metadata maps to normalized Knowledge results and citations\n  ---\n  duration_ms: 0.191958\n  ...\n# Subtest: omitted return_citations follows package retrieval default\nok 4 - omitted return_citations follows package retrieval default\n  ---\n  duration_ms: 0.647541\n  ...\n# Subtest: explicit return_citations false suppresses citations\nok 5 - explicit return_citations false suppresses citations\n  ---\n  duration_ms: 0.098459\n  ...\n# Subtest: score_threshold filters normalized rows before ranking and citations\nok 6 - score_threshold filters normalized rows before ranking and citations\n  ---\n  duration_ms: 0.199167\n  ...\n# Subtest: pinecone query body maps top_k and fixed attestation filters\nok 7 - pinecone query body maps top_k and fixed attestation filters\n  ---\n  duration_ms: 0.183708\n  ...\n# Subtest: pgvector query values map vector, attestation filters, and top_k\nok 8 - pgvector query values map vector, attestation filters, and top_k\n  ---\n  duration_ms: 0.071333\n  ...\n# Subtest: pgvector rows normalize to stable results and citations\nok 9 - pgvector rows normalize to stable results and citations\n  ---\n  duration_ms: 0.125584\n  ...\n# Subtest: pgvector SQL helpers reject unsafe identifiers and serialize vectors\nok 10 - pgvector SQL helpers reject unsafe identifiers and serialize vectors\n  ---\n  duration_ms: 0.294958\n  ...\n# Subtest: provider failures use typed Knowledge failure result shape\nok 11 - provider failures use typed Knowledge failure result shape\n  ---\n  duration_ms: 0.2035\n  ...\n# Subtest: pinecone metadata identity mismatch is rejected\nok 12 - pinecone metadata identity mismatch is rejected\n  ---\n  duration_ms: 0.069625\n  ...\n1..12\n# tests 12\n# suites 0\n# pass 11\n# fail 0\n# cancelled 0\n# skipped 1\n# todo 0\n# duration_ms 47.717375\n",
+        "stderr": "",
+        "seconds": 0.25
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 16 packages in 344ms\nInstalled 2 packages in 2ms\n + agentpm==0.1.18\n + semver==3.2.2\n",
+        "seconds": 0.36
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--extra",
+          "test",
+          "--extra",
+          "pgvector",
+          "pytest"
+        ],
+        "exit": 0,
+        "stdout": "============================= test session starts ==============================\nplatform darwin -- Python 3.11.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: /private<workspace>/development/knowledge-reference-providers\nconfigfile: pyproject.toml\ntestpaths: test\ncollected 13 items\n\ntest/test_python_provider.py .............                               [100%]\n\n============================== 13 passed in 2.05s ==============================\n",
+        "stderr": "Downloading pygments (1.2MiB)\nDownloading psycopg-binary (3.9MiB)\n Downloaded pygments\n Downloaded psycopg-binary\nInstalled 8 packages in 8ms\n",
+        "seconds": 3.12
+      }
+    ]
+  },
+  {
+    "id": "memory-reference-providers",
+    "scope": "Pinned standalone source copy; dependency setup/build/local tests only, credentials and live-provider env removed; no configured live model/backend execution",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +25\n+++++++++++++++++++++++++\nProgress: resolved 25, reused 25, downloaded 0, added 25, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ pg 8.23.1\n+ redis 4.7.1 (6.4.0 is available)\n\nDone in 684ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.74
+      },
+      {
+        "command": [
+          "pnpm",
+          "test:node"
+        ],
+        "exit": 0,
+        "stdout": "\n> agentpm-examples-m16-reference-providers@0.1.0 test:node /private<workspace>/development/memory-reference-providers\n> node --test test/*.mjs\n\nTAP version 13\n# Subtest: live MemoryRuntime provider passes advertised conformance scenario\nok 1 - live MemoryRuntime provider passes advertised conformance scenario # SKIP\n  ---\n  duration_ms: 1.211333\n  ...\n# Subtest: pgvector capabilities omit semantic and reject the unfinished semantic flag\nok 2 - pgvector capabilities omit semantic and reject the unfinished semantic flag\n  ---\n  duration_ms: 0.911042\n  ...\n# Subtest: redis capabilities omit semantic and reject the unfinished Redis Stack flag\nok 3 - redis capabilities omit semantic and reject the unfinished Redis Stack flag\n  ---\n  duration_ms: 0.0975\n  ...\n# Subtest: provider config defaults to the M16 reference package\nok 4 - provider config defaults to the M16 reference package\n  ---\n  duration_ms: 0.066542\n  ...\n# Subtest: provider config rejects semantic env flags until vector retrieval is implemented\nok 5 - provider config rejects semantic env flags until vector retrieval is implemented\n  ---\n  duration_ms: 0.077875\n  ...\n# Subtest: store handles direct write, filter read, count, and operation state\nok 6 - store handles direct write, filter read, count, and operation state\n  ---\n  duration_ms: 0.798667\n  ...\n# Subtest: lifecycle commit writes outputs, mutates sources, and rolls back stale commits\nok 7 - lifecycle commit writes outputs, mutates sources, and rolls back stale commits\n  ---\n  duration_ms: 0.224958\n  ...\n# Subtest: cross-backend conformance uses one scenario with advertised capability skips\nok 8 - cross-backend conformance uses one scenario with advertised capability skips\n  ---\n  duration_ms: 11.612875\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 7\n# fail 0\n# cancelled 0\n# skipped 1\n# todo 0\n# duration_ms 59.23675\n",
+        "stderr": "",
+        "seconds": 0.26
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 19 packages in 249ms\nInstalled 2 packages in 2ms\n + agentpm==0.1.18\n + semver==3.2.2\n",
+        "seconds": 0.27
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--python",
+          "3.13",
+          "--extra",
+          "test",
+          "pytest",
+          "test/"
+        ],
+        "exit": 0,
+        "stdout": "============================= test session starts ==============================\nplatform darwin -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0\nrootdir: /private<workspace>/development/memory-reference-providers\nconfigfile: pyproject.toml\ncollected 5 items\n\ntest/test_python_provider.py .....                                       [100%]\n\n============================== 5 passed in 0.02s ===============================\n",
+        "stderr": "Using CPython 3.13.15 interpreter at: /opt/homebrew/opt/python@3.13/bin/python3.13\nRemoved virtual environment at: .venv\nCreating virtual environment at: .venv\nInstalled 7 packages in 13ms\n",
+        "seconds": 0.71
+      }
+    ]
+  },
+  {
+    "id": "harness-minimal-agent",
+    "scope": "Actual isolated source app scaffold tests, separate from generated workspace tests",
+    "runs": [
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n"
+      }
+    ]
+  }
+]
