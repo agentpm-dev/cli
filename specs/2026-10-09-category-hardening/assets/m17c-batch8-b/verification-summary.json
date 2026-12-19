@@ -53,10 +53,7 @@
     "OS paths checked against pinned directories implementation and current-host fixture behavior; no native Windows/Linux shell verification inferred.",
     "Reference Batch 9 retains precise login/namespace/telemetry configuration and historical technical contracts."
   ],
-  "remaining": [
-    "Owner merge confirmation and local branch restoration",
-    "Later Reference Batch 9 and M17D/E/F"
-  ],
+  "remaining": ["Later Reference Batch 9 and M17D/E/F"],
   "publication": "Public latest remains v0.1; v0.2 protected/staged; no commit, push, publication or promotion.",
   "owner_acceptance": {
     "checkpoint_a": "passed",
@@ -79,5 +76,15 @@
     "status": "passed",
     "owner_confirmed_date": "2026-12-19"
   },
-  "batch_acceptance": "passed; owner merge confirmation pending"
+  "batch_acceptance": "passed; merged and local checkouts restored",
+  "local_restoration": {
+    "date": "2026-12-19",
+    "branch": "feature/category-hardening",
+    "cli": "1ddec25",
+    "registry": "698be58",
+    "web": "dd3a264",
+    "origin_synchronized": true,
+    "existing_worktrees": "clean before restoration",
+    "closeout_notes": "local only; not committed or pushed"
+  }
 }

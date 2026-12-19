@@ -64,3 +64,11 @@ Owner checkpoint approval and independent Claude review with no findings are
 recorded. All hosted CI passed, owner-confirmed on 2026-12-19. The owner will
 merge the paired PRs; local branch restoration waits for merge confirmation.
 Batch 9 and M17D/E/F remain outside this checkpoint.
+
+## Merge and local restoration
+
+The owner confirmed both PRs merged on 2026-12-19. CLI `1ddec25` and Registry
+`698be58` were fast-forwarded onto local `feature/category-hardening`; web
+`dd3a264` was already synchronized on that branch. All worktrees were clean
+before restoration. Only local closeout notes were changed afterward; no commit,
+push or edition promotion was performed.
