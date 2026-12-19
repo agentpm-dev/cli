@@ -43,7 +43,7 @@
   "v02_state": "staged",
   "owner_b_acceptance": "passed, owner-confirmed 2026-12-18",
   "claude_review": "passed with no findings; owner-confirmed 2026-12-18",
-  "hosted_ci": "pending",
+  "hosted_ci": "passed; owner-confirmed 2026-12-18",
   "checkpoint_c_started": true,
   "new_catalog_search": false,
   "publications_commits_pushes_prs": false,

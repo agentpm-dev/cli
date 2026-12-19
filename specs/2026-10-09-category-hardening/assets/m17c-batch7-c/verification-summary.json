@@ -1,12 +1,12 @@
 {
   "checkpoint": "M17C Batch 7 C",
   "date": "2026-12-18",
-  "builder_state": "complete; owner full-batch approval and independent review passed; hosted CI pending",
+  "builder_state": "complete; owner approval, independent review and hosted CI passed",
   "owner_a": "approved",
   "owner_b": "approved",
   "owner_c": "approved; owner-confirmed 2026-12-18",
   "independent_claude": "passed with no findings; owner-confirmed 2026-12-18",
-  "hosted_ci": "pending",
+  "hosted_ci": "passed; owner-confirmed 2026-12-18",
   "edition_revision": "m17c-batch7-examples-007",
   "source_digest": "3051180542b16863ed7125344cc09089a78afca76f76bc158397f2e9c70a6488",
   "catalog_entries": 46,
@@ -33,9 +33,19 @@
   "preview_state": "Local protected v0.2 reconciled; public latest v0.1; no promotion",
   "owner_mobile_links": "Stacked without separator on mobile; inline on desktop; browser measured and screenshot inspected",
   "source_publication_scope": "18 owner-published patches confirmed in A; C makes read-only public metadata comparisons and reuses exact install/archive/runtime evidence. Historical manifest comparisons are not a new claim of re-downloading every old archive.",
-  "remaining": "Hosted CI before Batch 7 merge. Security/Reference batches, M17D/E and final M17F factual retention/public cutover remain later work.",
+  "remaining": "Owner merges CLI/Registry/Examples PRs, then confirms before local branch restoration. Remaining documentation batches/M17D\u2013F stay open.",
   "builder_commits_pushes_prs_publications": false,
   "owner_full_batch": "approved; owner-confirmed 2026-12-18",
   "final_copy_amendment": "Removed definition-inspection sentence; 59 targeted web tests pass",
-  "post_copy_browser_combinations": 4
+  "post_copy_browser_combinations": 4,
+  "merge_and_local_restoration": "pending owner merge confirmation; no branch switches performed",
+  "post_ci_amendment": "Owner requested plain package-link styling in concepts/agent-packages.mdx; hosted confirmation preceded this cosmetic edit, which is validated locally.",
+  "post_ci_validation": {
+    "source_revision": "m17c-batch7-examples-008",
+    "source_digest": "b45f15184b0cd208f4f340e0ec8e6a6bd7869f57a6bf3aefa742cd0f475ba3b9",
+    "targeted_web_tests": 42,
+    "plain_package_link_verified": true,
+    "name_and_destination_unchanged": true,
+    "preview_refreshed": true
+  }
 }

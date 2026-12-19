@@ -489,7 +489,7 @@ Approve | Approve with follow-ups | Changes required | Blocked
 - [x] Check compact cards, complete native/server text disclosures, ordered goal/count/history/no-JS behavior, stable filtered/legacy/search anchors and the catalog-local History API focus guards. Review the explicit isolated browser/Next/auth boundary and hydration-ready test fixture.
 - [x] Confirm archived v0.1, accepted previous batches, recipes/captures and published bytes remain protected. Source/README fixes were separately owner-approved and owner-published; C did not publish, promote or generate installed state.
 - [x] Confirm the 41 Security/Reference placeholders, CLI export detail, contribution guidance/M17D, Knowledge/M17E and final factual-retention/cutover/M17F remain explicitly deferred.
-- [ ] Resolve independent Claude findings and obtain owner C/full-batch acceptance plus hosted CI before merge. No new public edition promotion is authorized by this review.
+- [x] Resolve independent Claude findings and obtain owner C/full-batch acceptance plus hosted CI before merge. No new public edition promotion is authorized by this review.
 
 **Batch 7 owner signoff:** Checkpoints A/B/C and full-batch visual/editorial
 acceptance are passed, owner-confirmed 2026-12-18. The final requested sentence
@@ -499,3 +499,9 @@ removal is incorporated. Independent review and hosted CI remain open.
 review completed with no findings. The review checklist is accepted; no separate
 unreported test procedure is inferred. Owner A/B/C/full-batch approval is passed.
 Hosted CI remains open in the combined merge gate above.
+
+**Batch 7 final acceptance (2026-12-18):** Owner A/B/C/full-batch approval, Claude
+review without findings and all hosted CI are passed. Merges and restoration of
+the CLI, Registry and Examples locals await the owner's merge confirmation. The
+subsequent requested inline-code removal from the linked package name is a
+locally checked cosmetic amendment; no new hosted run is inferred for it.

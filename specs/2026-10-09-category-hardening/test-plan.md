@@ -1102,3 +1102,9 @@ entry scopes/evidence are unchanged. Claude review and hosted CI remain pending.
 with no findings. A/B/C/full-batch owner approvals are already passed; hosted CI
 remains the only Batch 7 acceptance gate before merge. No new test execution,
 merge or public edition promotion is claimed from the review report.
+
+**Batch 7 CI acceptance (2026-12-18):** All hosted CI passed, owner-confirmed.
+All owner approvals and Claude review (no findings) already passed. Owner merges
+CLI/Registry/Examples first, then confirms before local branch restoration. No
+merge or promotion is inferred. The following owner-requested plain-package-link
+markup amendment has separate local validation; hosted confirmation preceded it.

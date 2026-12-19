@@ -147,3 +147,23 @@ The owner confirmed Claude's complete Batch 7 review passed with no findings.
 All A/B/C and full-batch owner approvals are passed. Hosted CI is the only
 remaining batch gate before merge. No new tests, merge, push or public edition
 promotion is inferred from this review confirmation.
+
+## Hosted CI acceptance and owner delivery — 2026-12-18
+
+The owner confirms all CI passed. Owner A/B/C/full-batch acceptance and Claude
+review with no findings were already passed. Batch 7 acceptance gates are complete.
+Owner-operated merges into the CLI, Registry and Examples feature/category-hardening
+branches are pending; Codex will restore/synchronize those three locals after the
+owner confirms. No merge, push, branch switch or public promotion is inferred.
+
+After reporting CI, the owner requested a cosmetic correction to the existing
+Agent Packages concept link: remove inline-code backticks around the linked
+Devwork package name, preserving its words and destination. This explicitly
+approved markup change follows the earlier previous-batch preservation snapshot;
+it is not an unreported rewrite. Targeted local SSR/compiler verification is
+recorded separately; the earlier hosted result is not claimed for this amendment.
+
+Post-CI link validation: 42 targeted SSR/compiler tests pass. The exported
+Markdown contains the same package name and destination without inline-code
+backticks. Preview revision `m17c-batch7-examples-008` is reconciled. See
+[local amendment tests](assets/m17c-batch7-c/post-ci-package-link-tests.txt).
