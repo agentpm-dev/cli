@@ -1109,8 +1109,15 @@ CLI/Registry/Examples first, then confirms before local branch restoration. No
 merge or promotion is inferred. The following owner-requested plain-package-link
 markup amendment has separate local validation; hosted confirmation preceded it.
 
+**Batch 7 merge/local restoration (2026-12-18):** The owner confirmed CLI #147,
+Registry #156 and Examples #46 merged. All three local checkouts are restored to
+feature/category-hardening and fast-forwarded to origin (8aadddc4c6b8,
+33de594efa19, d5e2da8dc602 respectively); review-branch ancestry and zero
+commit divergence were checked. Worktrees were clean before switching. These
+closeout notes are local edits; no new tests, merge commit, push or promotion.
 
-### M17C Batch 8 — Security & Trust (planned; no execution receipt yet)
+
+### M17C Batch 8 — Security & Trust verification gates
 
 Use the paired Registry draft and tasks checkpoints as the scope. Evidence for a concrete claim must identify exact code revision, CLI version/build, package/version or fixture, actual command/action, expected/observed result and source/observer/time/scope where relevant. Capture sanitized receipts at `m17c-batch8-a-verification.md`, `m17c-batch8-b-verification.md` and a final closeout with links to fixtures/assets. Do not duplicate old accepted evidence unless scope/revisions match; no production mutation or credentialed external service test.
 
@@ -1123,3 +1130,44 @@ Use the paired Registry draft and tasks checkpoints as the scope. Evidence for a
 | B / PAT | Profile create/reveal and revoke behavior in test, scopes (all eight kinds and older Tool-only), no-scope install, flag/env/cache and whoami, device/paste/no-write where documented, token expiry/revocation only if implemented; no real token exposed. |
 | B / privacy | Browser/Registry/CLI payloads and exclusions, DNT/GPC, first-use/Run events per mode and outcome, no SDK duplicate, anonymous transport, env/config opt-out precedence and state/enqueue/send suppression, fail closed on invalid config, no actual feedback or telemetry sent. Distinguish provider/local trace/operational logs. |
 | Final | Native Registry docs compiler/DB/link tests, unchanged public/latest v0.1; 59 routes and 715 fragments, 58 source rows, preserved Reference destination; agent-readable Markdown/browser parity and accessible responsive review; applicable native CLI/Web verification. All gates currently unchecked; owner A/B/final, Claude and hosted CI mandatory before merge. |
+
+### M17C Batch 8 Checkpoint A builder verification — 2026-12-19
+
+[Verification](m17c-batch8-a-verification.md) records the four package-trust pages,
+exact public release and isolated incomplete publication, strict positive/negative
+CLI consequences, existing crypto/policy/scan tests and native checks. Public
+Devwork Copilot 0.1.11 and JSON Transform 0.1.2 Health are dated observations;
+no fixture is described as a public release or actual GuardDuty execution.
+The optional unsigned fixture has verified attestation and queued/incomplete scan,
+not a fabricated clean result. The released CLI rejects it before download.
+
+Registry trust: 240 tests; docs/publication/signer integration: 164 tests / 632
+subtests. Web SSR/compiler: 42 tests. Selected Rust: 23 executed, one explicitly
+optional historical proof-replay case ignored. Browser: 24 engine/width/JS
+combinations and 96 page visits. Checkpoint B drafts are unchanged; full-batch
+owner/Claude/CI gates and Reference Batch 9 remain open. A owner review pending.
+Public v0.1 and all 58 archive files remain unchanged; v0.2 stays protected/staged.
+
+**Batch 8 A owner acceptance (2026-12-19):** The owner confirms visual/editorial approval after the recorded copy refinements and authorizes B. This does not imply B, full-batch Claude/CI acceptance or public promotion.
+
+### M17C Batch 8 Checkpoint B builder verification — 2026-12-19
+
+[Verification](m17c-batch8-b-verification.md) records 415 Registry tests / 735
+subtests, 105 targeted web tests and 26 selected Rust checks. New regressions
+exercise actual temporary-database PAT creation/revocation and one-time device
+issuance, denied/expired device flows and 28 entitlement combinations; actual
+profile scope/reveal/copy/revoke controls; real CLI credential precedence,
+stdin/no-write/device flow; and suppression of an event queued before opt-out.
+Existing suites retain role/visibility/publish-scope, private metadata/SEO,
+post-commit operational events, browser DNT/GPC, feedback and all Run-mode privacy.
+No real accounts, billing, analytics, feedback or external model requests.
+
+All seven security pages pass 24 browser combinations / 168 visits. Shell-toggle
+checks now read authored options, checking selected/copied commands and no-JS
+fallback for the telemetry and credential examples. All 58 archive files and
+59 routes/715 fragments remain; approved A content hashes are unchanged. B and
+full-batch owner/Claude/hosted CI gates are open; public v0.1 remains latest.
+
+**Batch 8 B owner acceptance (2026-12-19):** Visual/editorial approval passed, owner-confirmed. Both checkpoints are approved; independent full-batch Claude review and hosted CI remain open. The owner additionally requested a matching Python SDK API link beside Node SDK API in Home’s technical-reference section.
+
+**Batch 8 independent review (2026-12-19):** Owner confirms Claude full-batch review passed with no findings. A/B owner approvals are recorded. Hosted CI remains open; no additional test execution, merge or publication is inferred.

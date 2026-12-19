@@ -1,0 +1,27 @@
+[
+  {
+    "path": "crates/agentpm-cli/src/commands/login.rs",
+    "same_as_released_v0148_tag": true,
+    "sha256": "9f9c757397d007bf063877f548787c78ee065267537d785a0e46c0edd76c7029"
+  },
+  {
+    "path": "crates/agentpm-cli/src/commands/whoami.rs",
+    "same_as_released_v0148_tag": true,
+    "sha256": "067b79b99ebc5a3ce72b6af26d9869f254ec96cc3fb9bec4d429b62280878fd6"
+  },
+  {
+    "path": "crates/agentpm-cli/src/auth.rs",
+    "same_as_released_v0148_tag": true,
+    "sha256": "b3df5661823d4c7849a6d4a52b044a32ce481466230b4b49d9a3641875113fc5"
+  },
+  {
+    "path": "crates/agentpm-cli/src/config.rs",
+    "same_as_released_v0148_tag": true,
+    "sha256": "bbbcb176fdbcd2792b9fea0354b9955c56ae55bb5f2ccb75bba91e7fa5c716ed"
+  },
+  {
+    "path": "crates/agentpm-cli/src/telemetry.rs",
+    "same_as_released_v0148_tag": true,
+    "sha256": "dcf8cc1531c63723ac2a3bc3df8dcd2a215c5296bd7b9e22f0a62f74289e0bf8"
+  }
+]

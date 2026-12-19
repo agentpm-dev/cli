@@ -1,0 +1,20 @@
+{
+  "scope": "Real CLI against isolated publication's verification material; no production requests",
+  "command": [
+    "/opt/homebrew/bin/agentpm",
+    "--base-url",
+    "http://127.0.0.1:49569",
+    "install",
+    "@fixture/example@0.1.0",
+    "--require-signature",
+    "--token",
+    "not-a-real-token-local-fixture-only"
+  ],
+  "cli_version": "agentpm 0.1.48",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Error: Provenance verification failed for @fixture/example@0.1.0: at least one valid trusted author signature is required\n",
+  "requests": ["/v1/tools/install/resolve", "/v1/tools/install/init"],
+  "lock_exists": false,
+  "installed_directory_exists": false
+}

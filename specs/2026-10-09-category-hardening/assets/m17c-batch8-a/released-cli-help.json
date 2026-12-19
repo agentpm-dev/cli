@@ -1,0 +1,22 @@
+[
+  {
+    "command": ["agentpm", "--version"],
+    "output": "agentpm 0.1.48\n"
+  },
+  {
+    "command": ["agentpm", "new", "--help"],
+    "output": "Create a project from a published Template or a local Template directory/agent.json, resolving and installing its declared workspace dependencies. Optional --var KEY=VALUE arguments customize generation.\n\nScaffolding does not execute authored entrypoints. Review the generated project and its suggested commands before running them.\n\nUsage: agentpm new [OPTIONS] <TEMPLATE_REF> [TARGET_DIR]\n\nArguments:\n  <TEMPLATE_REF>\n          Template source: @namespace/name[@version], a local template directory, or a local agent.json path\n\n  [TARGET_DIR]\n          Optional target directory for the generated project\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=]\n          [default: https://api.agentpackagemanager.com]\n\n      --var <KEY=VALUE>\n          Generation-time variable overrides (repeatable, KEY=VALUE)\n\n      --quiet\n          Reduce output\n\n      --token <PAT>\n          Personal Access Token for registry-backed templates (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n"
+  },
+  {
+    "command": ["agentpm", "install", "--help"],
+    "output": "Resolve a package or the dependencies in agent.json, record selected versions in agent.lock and install them locally. Use --frozen to replay the existing lock without changing it.\n\nInstallation does not establish execution readiness. SDKs load installed definitions and resolved references from this workspace; loading alone does not start a Run.\n\nUsage: agentpm install [OPTIONS] [SPEC]\n\nArguments:\n  [SPEC]\n          Optional spec like @owner/name@^1.2\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=]\n          [default: https://api.agentpackagemanager.com]\n\n      --manifest <MANIFEST>\n          Path to the consumer manifest (agent.json)\n          \n          [default: agent.json]\n\n      --frozen\n          Replay the portable lock without changing it; never substitute a locked version\n\n      --refresh\n          Refresh AgentPM packages and repair local runtimes; Python dependencies replay the recorded resolution\n\n      --update-range\n          Update range in agent.json if spec conflicts\n\n      --quiet\n          Reduce output\n\n      --require-attestation\n          Require a cryptographically verified Registry attestation for every package\n\n      --require-signature\n          Require at least one valid trusted author signature for every package\n\n      --machine\n          Emit a structured JSON result; never prompt for compatibility recovery\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n"
+  },
+  {
+    "command": ["agentpm", "keys", "generate", "--help"],
+    "output": "Create a new ed25519 keypair locally\n\nUsage: agentpm keys generate [OPTIONS] --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: https://api.agentpackagemanager.com]\n      --label <LABEL>        \n  -h, --help                 Print help\n"
+  },
+  {
+    "command": ["agentpm", "namespace", "add-signer", "--help"],
+    "output": "Add a signer (public key) to a namespace\n\nUsage: agentpm namespace add-signer [OPTIONS] --namespace <NAMESPACE> --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>    API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=] [default: https://api.agentpackagemanager.com]\n      --namespace <NAMESPACE>  \n      --label <LABEL>          \n      --pubkey <PUBKEY>        Path to a file containing the public key (SSH, PEM, or raw base64). If omitted, read from stdin\n      --token <PAT>            Personal Access Token (overrides env/file) [env: AGENTPM_TOKEN=]\n  -h, --help                   Print help\n"
+  }
+]

@@ -77,6 +77,10 @@ fn disabled_invalid_or_unreadable_config_fails_closed_without_state_creation() {
     )
     .unwrap();
     assert!(!policy_enabled(&directory.0, None));
+    assert!(!policy_enabled(
+        &directory.0,
+        Some(std::ffi::OsStr::new("1"))
+    ));
     assert!(Telemetry::start(directory.0.clone(), "http://127.0.0.1:9", None).is_none());
     assert!(!directory.0.join("telemetry-id").exists());
     assert!(!directory.0.join("telemetry-first-used").exists());
@@ -217,4 +221,81 @@ fn telemetry_endpoint_preserves_registry_prefix_and_rejects_credentials_or_queri
     ] {
         assert!(endpoint(base).is_none());
     }
+}
+
+#[test]
+fn a_queued_event_is_not_sent_after_configuration_opts_out() {
+    use std::io::{BufRead, BufReader};
+    use std::net::TcpListener;
+    use std::time::Instant;
+
+    let directory = Directory::new();
+    let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+    listener.set_nonblocking(true).unwrap();
+    let origin = format!("http://{}", listener.local_addr().unwrap());
+    let (accepted, received) = mpsc::channel();
+    let (release, continue_response) = mpsc::channel();
+    let collector = std::thread::spawn(move || {
+        let deadline = Instant::now() + Duration::from_secs(5);
+        let (mut socket, _) = loop {
+            match listener.accept() {
+                Ok(connection) => break connection,
+                Err(error) if error.kind() == std::io::ErrorKind::WouldBlock => {
+                    assert!(Instant::now() < deadline, "first event did not arrive");
+                    std::thread::sleep(Duration::from_millis(2));
+                }
+                Err(error) => panic!("fixture collector: {error}"),
+            }
+        };
+        socket.set_nonblocking(false).unwrap();
+        socket
+            .set_read_timeout(Some(Duration::from_secs(2)))
+            .unwrap();
+        let mut reader = BufReader::new(socket.try_clone().unwrap());
+        let mut header = String::new();
+        let mut length = 0;
+        loop {
+            header.clear();
+            reader.read_line(&mut header).unwrap();
+            if header == "\r\n" {
+                break;
+            }
+            if let Some((name, value)) = header.split_once(':')
+                && name.eq_ignore_ascii_case("content-length")
+            {
+                length = value.trim().parse().unwrap();
+            }
+        }
+        let mut body = vec![0; length];
+        std::io::Read::read_exact(&mut reader, &mut body).unwrap();
+        accepted.send(()).unwrap();
+        continue_response
+            .recv_timeout(Duration::from_secs(2))
+            .unwrap();
+        socket
+            .write_all(b"HTTP/1.1 204 No Content\r\nConnection: close\r\n\r\n")
+            .unwrap();
+        let deadline = Instant::now() + Duration::from_millis(1500);
+        while Instant::now() < deadline {
+            match listener.accept() {
+                Ok(_) => panic!("queued event was sent after telemetry was disabled"),
+                Err(error) if error.kind() == std::io::ErrorKind::WouldBlock => {
+                    std::thread::sleep(Duration::from_millis(2));
+                }
+                Err(error) => panic!("fixture collector: {error}"),
+            }
+        }
+    });
+    let client = Telemetry::start(directory.0.clone(), &origin, None).unwrap();
+    assert!(client.send(Event::CliFirstUsed(Platform::current())));
+    received.recv_timeout(Duration::from_secs(5)).unwrap();
+    assert!(client.send(Event::CliFirstUsed(Platform::current())));
+    fs::write(
+        directory.0.join("config.toml"),
+        "[telemetry]\nenabled = false\n",
+    )
+    .unwrap();
+    drop(client);
+    release.send(()).unwrap();
+    collector.join().unwrap();
 }

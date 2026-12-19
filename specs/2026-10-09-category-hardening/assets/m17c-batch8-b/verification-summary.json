@@ -1,0 +1,78 @@
+{
+  "checkpoint": "M17C Batch 8 B",
+  "date": "2026-12-19",
+  "builder_status": "complete; owner Checkpoint B visual/editorial acceptance passed",
+  "preview": "http://localhost:3000/docs-preview/v0.2/security/namespaces",
+  "revision": "m17c-batch8-security-004",
+  "digest": "42c53a2883c619cb6725e130778cb9068f8c3f7775c6b0ec7939c1d5441d2a74",
+  "pages": ["security/namespaces", "security/pats", "security/telemetry"],
+  "approved_a_sources_unchanged": true,
+  "registry_suites": {
+    "baseline_access_auth_analytics_billing_publish": 243,
+    "identity_discovery_sitemap": 118,
+    "docs_compiler_database": 54,
+    "total_distinct_tests": 415,
+    "total_subtests": 735,
+    "new_identity_lifecycle_entitlement_tests": 32
+  },
+  "web_suites": {
+    "existing_privacy_profile_metadata_tests": 60,
+    "docs_ssr_and_new_pat_ui": 45,
+    "new_pat_ui_tests": 3,
+    "new_pat_ui_final_clipboard_repeat": "3 passed",
+    "total_distinct_tests": 105
+  },
+  "rust_suites": {
+    "telemetry_unit_and_runtime": 12,
+    "telemetry_integration": 6,
+    "messaging_authentication": 8,
+    "total_selected_tests": 26
+  },
+  "browser": {
+    "engines": ["chromium", "webkit", "firefox"],
+    "widths": [1440, 768, 390, 320],
+    "javascript": [true, false],
+    "combinations": 24,
+    "page_visits": 168,
+    "scope": "Actual source-backed SSR + isolated interactions; no Clerk or account mutation"
+  },
+  "checks": {
+    "python_configured_hooks": "all equivalents passed",
+    "clippy": "workspace/all targets passed",
+    "rust_format": "passed",
+    "typecheck": "passed",
+    "modified_web_test_eslint": "passed",
+    "historical_routes": 59,
+    "historical_fragments": 715,
+    "archived_sources_unchanged": 58,
+    "b_historical_sections": 52
+  },
+  "limitations": [
+    "No real account token creation/revocation, billing change, analytics delivery or feedback submission.",
+    "UI auth/token checks use actual components with mocked service boundaries; no live Clerk authentication smoke inferred.",
+    "OS paths checked against pinned directories implementation and current-host fixture behavior; no native Windows/Linux shell verification inferred.",
+    "Reference Batch 9 retains precise login/namespace/telemetry configuration and historical technical contracts."
+  ],
+  "remaining": [
+    "Hosted CI and owner merge confirmation",
+    "Later Reference Batch 9 and M17D/E/F"
+  ],
+  "publication": "Public latest remains v0.1; v0.2 protected/staged; no commit, push, publication or promotion.",
+  "owner_acceptance": {
+    "checkpoint_a": "passed",
+    "checkpoint_b": "passed",
+    "confirmed_date": "2026-12-19"
+  },
+  "home_reference_followup": {
+    "python_sdk_api": "added beside Node SDK API using manifest related pages",
+    "compiler_tests": "27 passed, 111 subtests",
+    "web_docs_tests": "42 passed",
+    "local_preview": "refreshed; public latest v0.1"
+  },
+  "independent_review": {
+    "reviewer": "Claude",
+    "status": "passed",
+    "findings": 0,
+    "owner_confirmed_date": "2026-12-19"
+  }
+}

@@ -63,6 +63,15 @@ impl Drop for Project {
 }
 
 fn mock_response(status: u16, body: Value) -> (String, std::thread::JoinHandle<()>) {
+    mock_response_with_authorization(status, body, None)
+}
+
+fn mock_response_with_authorization(
+    status: u16,
+    body: Value,
+    authorization: Option<&str>,
+) -> (String, std::thread::JoinHandle<()>) {
+    let authorization = authorization.map(str::to_owned);
     let listener = TcpListener::bind("127.0.0.1:0").unwrap();
     let address = listener.local_addr().unwrap();
     listener.set_nonblocking(true).unwrap();
@@ -104,10 +113,161 @@ fn mock_response(status: u16, body: Value) -> (String, std::thread::JoinHandle<(
                 }
             }
         }
+        if let Some(expected) = authorization {
+            let request = String::from_utf8(request).unwrap();
+            let actual = request.lines().find_map(|line| {
+                let (name, value) = line.split_once(':')?;
+                name.eq_ignore_ascii_case("authorization")
+                    .then(|| value.trim())
+            });
+            assert_eq!(actual, Some(expected.as_str()));
+        }
         let body = body.to_string();
         write!(stream, "HTTP/1.1 {status} Fixture\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}", body.len()).unwrap();
     });
     (format!("http://{address}"), worker)
+}
+
+fn fixture_login(project: &Project, token: &str, no_write: bool) -> Output {
+    use std::process::Stdio;
+
+    let expected = format!("Bearer {token}");
+    let (url, server) = mock_response_with_authorization(
+        200,
+        json!({"kind":"pat","sub":"fixture","email":"reader@example.test","scopes":[]}),
+        Some(&expected),
+    );
+    let mut command = project.command();
+    command
+        .env_remove("AGENTPM_TOKEN")
+        .args(["--base-url", &url, "login", "--stdin"])
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped());
+    if no_write {
+        command.arg("--no-write");
+    }
+    let mut child = command.spawn().unwrap();
+    child
+        .stdin
+        .take()
+        .unwrap()
+        .write_all(token.as_bytes())
+        .unwrap();
+    let result = child.wait_with_output().unwrap();
+    server.join().unwrap();
+    assert!(result.status.success());
+    result
+}
+
+#[test]
+fn authenticated_identity_uses_flag_then_environment_then_saved_token() {
+    let project = Project::new();
+    let cached = "apm_fixture.cached_test_only";
+    let logged_in = fixture_login(&project, cached, false);
+    let output = String::from_utf8(logged_in.stdout).unwrap();
+    let cache = output
+        .lines()
+        .find_map(|line| line.strip_prefix("Saved credentials to: "))
+        .map(PathBuf::from)
+        .unwrap();
+    assert!(cache.starts_with(&project.0));
+    let original = fs::read(&cache).unwrap();
+    for (flag, environment, expected) in [
+        (None, None, cached),
+        (
+            None,
+            Some("apm_fixture.environment_only"),
+            "apm_fixture.environment_only",
+        ),
+        (
+            Some("apm_fixture.explicit_only"),
+            Some("apm_fixture.environment_only"),
+            "apm_fixture.explicit_only",
+        ),
+    ] {
+        let expected = format!("Bearer {expected}");
+        let (url, server) = mock_response_with_authorization(
+            200,
+            json!({"kind":"pat","sub":"fixture","email":"reader@example.test","scopes":[]}),
+            Some(&expected),
+        );
+        let mut command = project.command();
+        command
+            .env_remove("AGENTPM_TOKEN")
+            .args(["--base-url", &url, "whoami"]);
+        if let Some(token) = environment {
+            command.env("AGENTPM_TOKEN", token);
+        }
+        if let Some(token) = flag {
+            command.args(["--token", token]);
+        }
+        let result = command.output().unwrap();
+        server.join().unwrap();
+        assert!(result.status.success());
+        assert!(String::from_utf8_lossy(&result.stdout).contains("reader@example.test"));
+    }
+    fixture_login(&project, "apm_fixture.not_saved", true);
+    assert_eq!(fs::read(cache).unwrap(), original);
+}
+
+#[tokio::test(flavor = "multi_thread", worker_threads = 2)]
+async fn device_login_requests_scope_and_validates_the_returned_pat_without_saving() {
+    use axum::{
+        Json, Router,
+        http::HeaderMap,
+        routing::{get, post},
+    };
+
+    let project = Project::new();
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let origin = format!("http://{}", listener.local_addr().unwrap());
+    let app = Router::new()
+        .route("/cli/device/start", post(|Json(body): Json<Value>| async move {
+            assert_eq!(body["scopes"], json!(["packages:publish"]));
+            Json(json!({"device_code":"docs-fixture","user_code":"ABCD-EFGH","verification_uri":"http://127.0.0.1/approval-fixture","interval":1,"expires_in":600}))
+        }))
+        .route("/cli/device/poll", post(|Json(body): Json<Value>| async move {
+            assert_eq!(body["device_code"], "docs-fixture");
+            Json(json!({"pat":"apm_fixture.device_only","scopes":["packages:publish"],"created_at":"2026-12-19T00:00:00Z"}))
+        }))
+        .route("/v1/whoami", get(|headers: HeaderMap| async move {
+            assert_eq!(headers.get("authorization").unwrap(), "Bearer apm_fixture.device_only");
+            Json(json!({"kind":"pat","sub":"fixture","email":"reader@example.test","scopes":["packages:publish"]}))
+        }));
+    let server = tokio::spawn(async move { axum::serve(listener, app).await.unwrap() });
+    let result = project
+        .command()
+        .args([
+            "--base-url",
+            &origin,
+            "login",
+            "--device",
+            "--no-open",
+            "--no-write",
+            "--scope",
+            "packages:publish",
+            "--timeout",
+            "3",
+        ])
+        .output()
+        .unwrap();
+    server.abort();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stderr)
+    );
+    let output = String::from_utf8(result.stdout).unwrap();
+    assert!(output.contains("Token valid for reader@example.test"));
+    assert!(output.contains("nothing saved"));
+    assert!(!output.contains("apm_fixture.device_only"));
+    assert!(
+        !walkdir::WalkDir::new(&project.0)
+            .into_iter()
+            .filter_map(Result::ok)
+            .any(|entry| entry.file_name() == "token.json")
+    );
 }
 
 #[test]

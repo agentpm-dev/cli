@@ -33,12 +33,12 @@
   "preview_state": "Local protected v0.2 reconciled; public latest v0.1; no promotion",
   "owner_mobile_links": "Stacked without separator on mobile; inline on desktop; browser measured and screenshot inspected",
   "source_publication_scope": "18 owner-published patches confirmed in A; C makes read-only public metadata comparisons and reuses exact install/archive/runtime evidence. Historical manifest comparisons are not a new claim of re-downloading every old archive.",
-  "remaining": "Owner merges CLI/Registry/Examples PRs, then confirms before local branch restoration. Remaining documentation batches/M17D\u2013F stay open.",
+  "remaining": "Batch 7 acceptance and local restoration complete. Remaining documentation batches/M17D\u2013F remain open; no public promotion.",
   "builder_commits_pushes_prs_publications": false,
   "owner_full_batch": "approved; owner-confirmed 2026-12-18",
   "final_copy_amendment": "Removed definition-inspection sentence; 59 targeted web tests pass",
   "post_copy_browser_combinations": 4,
-  "merge_and_local_restoration": "pending owner merge confirmation; no branch switches performed",
+  "merge_and_local_restoration": "complete; owner confirmed all PRs merged; three local feature/category-hardening branches fast-forwarded to origin",
   "post_ci_amendment": "Owner requested plain package-link styling in concepts/agent-packages.mdx; hosted confirmation preceded this cosmetic edit, which is validated locally.",
   "post_ci_validation": {
     "source_revision": "m17c-batch7-examples-008",
@@ -47,5 +47,15 @@
     "plain_package_link_verified": true,
     "name_and_destination_unchanged": true,
     "preview_refreshed": true
+  },
+  "merged_prs": {
+    "agentpm": 147,
+    "agentpm-api": 156,
+    "agentpm-examples": 46
+  },
+  "restored_local_heads": {
+    "agentpm": "8aadddc4c6b8b21ce8c32e2a7cff6d27a381d6f2",
+    "agentpm-api": "33de594efa19edea1be98f6a3ec5693dd7bb0a05",
+    "agentpm-examples": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05"
   }
 }

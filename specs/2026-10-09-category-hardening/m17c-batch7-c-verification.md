@@ -167,3 +167,13 @@ Post-CI link validation: 42 targeted SSR/compiler tests pass. The exported
 Markdown contains the same package name and destination without inline-code
 backticks. Preview revision `m17c-batch7-examples-008` is reconciled. See
 [local amendment tests](assets/m17c-batch7-c/post-ci-package-link-tests.txt).
+
+## Merge and local restoration — 2026-12-18
+
+The owner confirmed CLI #147, Registry #156 and Examples #46 merged. All three
+local checkouts are back on `feature/category-hardening`, fast-forwarded to origin:
+CLI `8aadddc4c6b8`, Registry `33de594efa19`, Examples `d5e2da8dc602`. The review
+branches are ancestors of the restored heads. Worktrees were clean before the
+switch; these acceptance notes are recorded afterward as local changes.
+No new merge commit or remote push was created. Public latest remains v0.1;
+v0.2 is staged. Batch 7 acceptance and branch restoration are complete.

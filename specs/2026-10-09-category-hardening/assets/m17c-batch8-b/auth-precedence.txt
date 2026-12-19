@@ -1,0 +1,9 @@
+   Compiling agentpm-cli v0.1.48 (/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.76s
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 1 test
+test authenticated_identity_uses_flag_then_environment_then_saved_token ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.57s
+

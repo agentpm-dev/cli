@@ -1,0 +1,194 @@
+[
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/package-health#read-the-scope-of-validation",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/signing#key-concepts",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/signing#what-gets-signed",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/signing#verify-during-installation",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/malware-scanning#interpret-scan-results",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/package-health#inspect-a-selected-release",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/run/configure-harness#5-add-advanced-features-when-required",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/package-health",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/run/configure-harness",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/malware-scanning",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/namespaces",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security",
+    "href": "/docs/v0.2/security/telemetry",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/package-health",
+    "href": "/docs/v0.2/run/configure-harness",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/package-health",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/package-health",
+    "href": "/docs/v0.2/templates/use",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/package-health",
+    "href": "/docs/v0.2/reference/package-health-api",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/workflows/publish",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/security/package-health",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/security/package-health#example-evidence-available",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/security/package-health",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/signing",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/malware-scanning",
+    "href": "/docs/v0.2/security/package-health",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/malware-scanning",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/malware-scanning",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/malware-scanning",
+    "href": "/docs/v0.2/workflows/publish",
+    "valid": true,
+    "reference_scaffold": false
+  }
+]

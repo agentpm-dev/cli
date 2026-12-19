@@ -1,0 +1,227 @@
+[
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Signing",
+    "fragment": "signing",
+    "text_sha256": "923e178b21be3d6a511a9a514534253c30bb51cdaf5502bcfb08792d9f94b0f4",
+    "source_text": "# Signing\n\nProvenance and trust for AgentPM artifacts.\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#signing-and-verification",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Goal",
+    "fragment": "goal",
+    "text_sha256": "9866285a1580a3ab09cebb229a88e4a4c64ce265fb790d76c31151e1ec9dc3cf",
+    "source_text": "## Goal\n\nAgentPM attaches signatures to published packages so consumers can verify what they\u2019re installing.\n\nThere are two, complementary signatures:\n\n1. **Author-signing** (optional per namespace) \u2014 you sign the package at publish time using an Ed25519 key you control.\n2. **Registry-attested** \u2014 the AgentPM registry signs the package on receipt to attest what it stored. New-format releases require successful attestation before publication.\n\n<Callout type=\"info\" title=\"Signing mode\">\n  Signing mode is set per namespace on your profile (\u201cManage\u201d button): off |\n  optional | required. Required mode needs at least one valid registered author\n  signature. Off and optional do not require one, but every supplied author\n  signature must be valid.\n</Callout>\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#key-concepts",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Key concepts",
+    "fragment": "key-concepts",
+    "text_sha256": "1aff469b3d4f3f62adfa1b401572078cfdf53597c088ae723fd7b290d1b03b30",
+    "source_text": "## Key concepts\n\n- **Author keypairs live locally** and are passphrase-encrypted on disk.\n- **Namespaces own the signer allow-list**. You must register your public key with the namespace before using it to sign.\n- **Publish flow can be gated**: if a namespace is set to required, the registry will reject unsigned publishes or keys not on the allow-list.\n- **Explicit signing must succeed**: `agentpm publish --sign` fails if the key is unregistered/inactive, the statement does not match, or the signature is invalid, including in optional namespaces. Register a key separately in each Registry environment you publish to.\n- **Key IDs are display fingerprints**: CLI and Registry use the same 16-character fingerprint. Verification matches the full public key. Existing local key filenames stay valid.\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#key-concepts",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "CLI workflows",
+    "fragment": "cli-workflows",
+    "text_sha256": "a470b4a9bd909163298fd39badc96135cd8b63dc1209a6e9054cd5f131bd4443",
+    "source_text": "## CLI workflows\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#cli-workflows",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "1) Local key management: agentpm keys",
+    "fragment": "1-local-key-management-agentpm-keys",
+    "text_sha256": "e022e393cffb21ac06c295a84ddd0071cda09577e5725012025b9832540dfe0d",
+    "source_text": "### 1) Local key management: agentpm keys\n\nGenerate, list, and export **public** keys.\n\n```bash\n# Create a new Ed25519 keypair (stores encrypted private key locally)\nagentpm keys generate --label \"Zack Prod CLI Key\"\n# \u2192 prompts twice for a passphrase\n# \u2192 prints key id and storage path\n\n# List local keys\nagentpm keys list\n# ZPVjHbC9CN0-cKTk   Zack Prod CLI Key   2025-10-25T21:20:47.646678Z\n\n# Export the public key (base64, 32 bytes) for registration\nagentpm keys export --key-id ZPVjHbC9CN0-cKTk --out pub.txt\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#local-key-management",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "2) Namespace signer management: agentpm namespace",
+    "fragment": "2-namespace-signer-management-agentpm-namespace",
+    "text_sha256": "b16efb10e4d0b87184f025898c96954a42c1889326cd91e3edf6c691eb609fcb",
+    "source_text": "### 2) Namespace signer management: agentpm namespace\n\nAdd or revoke signers on a namespace (auth required).\n\n```bash\n# Add a signer (public key) to a namespace\nagentpm namespace add-signer --namespace your-namespace --label \"Zack Prod\" --pubkey pub.txt\n# stdin also supported if --pubkey is omitted\n\n# Revoke a signer (by id displayed in UI)\nagentpm namespace revoke-signer --namespace your-namespace --signer-id <UUID>\n```\n\n<Callout type=\"tip\" title=\"UI Note\">\n  Create keys locally and register signer public keys through the CLI. The\n  website lists existing signers and allows revoke/deactivate actions, but it\n  does not provide an add-signer flow.\n</Callout>\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#namespace-signer-management",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "End-to-end author-sign flow (example)",
+    "fragment": "end-to-end-author-sign-flow-example",
+    "text_sha256": "8a299e11a2db8c4bbe4c0d2feed67fd2174411a6b7f88f0829795e623951886a",
+    "source_text": "## End-to-end author-sign flow (example)\n\n```bash\n# 1) Create a local key, export public key\nagentpm keys generate --label \"Zack Prod CLI Key\"\nagentpm keys export --key-id ZPVjHbC9CN0-cKTk --out pub.txt\n\n# 2) Register the public key with your namespace\nagentpm namespace add-signer --namespace your-namespace --label \"Zack Prod\" --pubkey pub.txt\n\n# 3) Publish with signing\nagentpm publish --namespace your-namespace --sign --key-id ZPVjHbC9CN0-cKTk\n# \u2192 prompts for key passphrase, uploads signed package\n```\n\nIf your namespace requires author-signing and you forget `--sign`, you\u2019ll see:\n\n```bash\nError: HTTP 422: signature_required: At least one valid registered author signature is required\n```\n\nAn unregistered key produces `unregistered_signer` with an instruction to register\nthe public key in the publish namespace. An inactive key produces `inactive_signer`.\nA failed signed attempt does not become an unsigned successful publication. If an\nolder Registry does not confirm signature acceptance, the CLI reports that failure;\ncheck the published version's signing state before retrying with a new version.\nSignatures cannot be attached retroactively to an already-published unsigned version.\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#end-to-end-author-sign-flow-example",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "What gets signed",
+    "fragment": "what-gets-signed",
+    "text_sha256": "d7391bfc5b1b9de07921c3c829e6e8ca02634c50c624b3c416b8ef3f9c7e3371",
+    "source_text": "## What gets signed\n\n- **Author-signed statement (Ed25519)**. At publish time, the author signs a small JSON \u201cstatement\u201d that includes the tool identity and the SHA-256 digest of the packaged tarball. The signature is an Ed25519 signature over the UTF-8 bytes of that JSON, base64-encoded.\n\nExample:\n\n```json\n{\n  \"name\": \"wikipedia-scrape\",\n  \"type\": \"agentpm.package.signature.v1\",\n  \"kind\": \"tool\",\n  \"version\": \"0.1.3\",\n  \"createdAt\": \"2025-10-25T21:31:05Z\",\n  \"artifactDigest\": \"sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n}\n```\n\n- **Registry attestation**. After upload, the registry creates its own attested signature for the stored artifact. `agentpm install --require-attestation` verifies that signature using the Registry's authenticated public key list, using the root public key shipped with the CLI. Legacy Registry signing failures retain their historical behavior, so an attestation may be absent; such a package cannot satisfy this flag.\n\nExample:\n\n```json\n{\n  \"name\": \"wikipedia-scrape\",\n  \"type\": \"agentpm.registry.attestation.v2\",\n  \"kind\": \"tool\",\n  \"version\": \"0.1.3\",\n  \"storedAt\": \"2025-10-25T21:31:08Z\",\n  \"namespace\": \"zack\",\n  \"registryKeyId\": \"apm-prod-1\",\n  \"artifactDigest\": \"sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n  \"publishedByAccountId\": \"user_xxx\"\n}\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#what-gets-signed",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Best practices",
+    "fragment": "best-practices",
+    "text_sha256": "4fb3d4fc35a3deff75c186e5db7433f868e4c41440bb0adcb0f65509b33a855a",
+    "source_text": "## Best practices\n\n- **Use per-machine keys** with clear labels; keep passphrases in your password manager.\n- **Register only the keys you intend to use** for a namespace. Revoke unused ones.\n- **Automate in CI**: materialize the encrypted author key JSON as a private runner file and supply its passphrase separately with `AGENTPM_KEY_PASSPHRASE`; select it with `--sign --key-file`. Never store raw private-key bytes as the recommended CI secret.\n- **Require verified provenance** with `--require-signature` and/or `--require-attestation` when installing.\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#best-practices",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Release-format statements",
+    "fragment": "release-format-statements",
+    "text_sha256": "3953a4356c56e72d7ee108ef1068b7b7b07038f3bf93687cccf4836ef45b3e46",
+    "source_text": "## Release-format statements\n\nNew-format Python Tool publication uses `agentpm.package.signature.v2` author statements\nand `agentpm.registry.attestation.v3` Registry statements. Both bind the same\nrelease digest: one signature covers the qualified package name/version,\nmanifest, recorded Python resolution and complete target-artifact inventory.\nThe Registry independently verifies stored artifact hashes and sizes before\npublication. A missing Registry signing key or failed attestation write leaves\nthe new-format release unpublished.\n\nThe official Registry uses the new release format for newly published Python Tools;\nother package kinds retain their legacy single-archive publication format.\nExisting author v1 and Registry v1/v2 signatures retain their historical byte\nformat, including the older `agentpm.package.attestation.v1` Registry variant.\nThese old attestations can be verified without republishing their packages.\n\nCLI **0.1.42 or newer** also verifies the original\n`agentpm.tool.signature.v1` author statements on historical Tool releases,\nincluding statements that omit `kind`. This compatibility uses the original\nsigned bytes and still requires matching package identity, version, Tool kind\nand artifact digest, plus a valid Ed25519 signature. New publications continue\nusing `agentpm.package.signature.v1` or v2 as appropriate; no historical release\nneeds to be rewritten or republished.\n\nOrdinary signer revocation prevents new publications with that key. Signatures\naccepted while the key was authorized remain attached to their historical\nversions; current activation/revocation status is reported separately.\n\n",
+    "mapped_destination": "/docs/v0.2/security/signing#what-gets-signed",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "heading": "Verify during installation",
+    "fragment": "verify-during-installation",
+    "text_sha256": "d1d525b1e56027a5b71b19b0741c4139a421b4c7bf1fcf3c0fe198331e56de32",
+    "source_text": "## Verify during installation\n\n```bash\nagentpm install @namespace/tool --require-signature --require-attestation\n```\n\n`--require-signature` requires at least one cryptographically valid author signature\nfrom the namespace's recorded publish-time signers. A namespace requiring signing\nenforces that policy even without the flag. A signer's current revoked status is\nseparate from whether its historically accepted signature remains valid.\n\n`--require-attestation` verifies the Registry's actual signature, including for\nalready-published legacy packages. The CLI authenticates the Registry signing-key\nlist using an audited root public key shipped with the CLI. It does not trust a\nboolean badge, a truncated digest or an arbitrary public key beside a signature.\nRetired Registry keys remain available for old attestations.\n\nThe official Registry serves a root-signed `agentpm.registry.keyset.v1` document\nat `/v1/registry/signing-keys`. The CLI verifies its RFC 8785/JCS canonical payload\nwith the pinned root before trusting attestation keys. Unconfigured roots, unknown\nkeys, invalid signatures and expired key lists produce errors. Only authenticated, unexpired key lists can\nbe reused from the local cache. Normal legacy installs without an attestation\nrequirement still allow unattested packages where namespace policy permits them.\n\nThe Security tab exposes new-format release integrity, available artifact digests\nand scan results, and recorded signing information. It does not perform browser\ncryptographic verification or treat ordinary signer revocation as proof that an\nold package was altered. CLI 0.1.43+ verifies the release and selected artifact before installation. See\n[Releases and Integrity](../advanced/release-integrity) for the complete chain.",
+    "mapped_destination": "/docs/v0.2/security/signing#verify-during-installation",
+    "disposition": "Publisher/consumer flow verified in A; exact versioned statement/keyset/JCS and full flag contracts remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Malware Scanning",
+    "fragment": "malware-scanning",
+    "text_sha256": "9b8f76f6cc498dae2d2f0344623cbae7a85f5bee799cbee4a95e733df3990379",
+    "source_text": "# Malware Scanning\n\nAsynchronous malware screening for published package payloads.\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#malware-scanning",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Overview",
+    "fragment": "overview",
+    "text_sha256": "a34e630125d493321623d2bc07040aae0a1b8dc2be52a0ca0c2f2bce79fe8485",
+    "source_text": "## Overview\n\nAfter each publish, AgentPM runs **asynchronous** scans on the uploaded artifact. Results surface on the tool page and influence install/search behavior (e.g., yanked versions cannot be installed).\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#malware-scanning",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "What happens after publish",
+    "fragment": "what-happens-after-publish",
+    "text_sha256": "227b61156a43015596cdbbffceed4642455b1fe47966ed6d8ab3e1c17ed23ed7",
+    "source_text": "## What happens after publish\n\n1. **Scan queued**. Newly published artifacts are sent to our scanner (GuardDuty-backed).\n2. **Result recorded & shown on registry**. Each version displays its latest scan outcome.\n3. **Automatic protection**. If a threat is detected, the version is **Yanked**:\n   - **Cannot be installed** (install will fail).\n   - Still **visible** on the website with a **Yanked** badge (for audit/traceability). Omitted from search results.\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#what-happens-after-publish",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Scan outcome \u2192 status mapping",
+    "fragment": "scan-outcome-\u2192-status-mapping",
+    "text_sha256": "aca1c1fca4aff71320e49fc94f2a02ea4cef0c98a8d1bca9d5bc13661dd06472",
+    "source_text": "## Scan outcome \u2192 status mapping\n\nScanner code \u2192 (malware status, scan status):\n\n- `NO_THREATS_FOUND` \u2192 **(clean, complete)**\n- `THREATS_FOUND` \u2192 **(infected, complete)** \u2192 version is **Yanked**\n- `UNSUPPORTED` \u2192 **(unknown, failed)** (format/limits prevented scanning)\n- `ACCESS_DENIED` \u2192 **(unknown, failed)**\n- `FAILED` \u2192 **(unknown, failed)** (scanner error)\n- `SCAN_IN_PROGRESS` \u2192 **(unknown, running)**\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#interpret-scan-results",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Additional publish-time hardening",
+    "fragment": "additional-publish-time-hardening",
+    "text_sha256": "52e53eb17d8fec6a695f3f0c69f720530c38f906a39b74d613fb0eb3c01e3734",
+    "source_text": "## Additional publish-time hardening\n\nBeyond malware scanning, we perform **structural and safety checks** both in the CLI (pre-upload) and again on the server (publish finalize):\n\n- **Artifact size cap**: the Registry supplies its current size policy. Defaults are 1,000,000,000 bytes per artifact and the same aggregate budget across all artifacts in one new-format release; these are deployment-configurable.\n- **Valid gzip-tar**: quick magic-byte check.\n- **Tar entry limits**: reject if `> 15,000 members`.\n- **Embedded archive blocklist**: reject if any member ends in `.zip`, `.whl`, `.7z`, `.rar`, `.tar`, `.tgz`, `.tar.gz`.\n- **Path safety**: reject absolute paths or parent traversals (e.g., `/\u2026`, `../\u2026`).\n\nThese checks help prevent risky bundles, nested archives, and tarbomb-style issues from ever landing in the registry.\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#additional-publish-time-hardening",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Developer impact",
+    "fragment": "developer-impact",
+    "text_sha256": "0d3e35b6e139ca6d5006244c1e28054e3ab37348569210a209fb4c070b6c5728",
+    "source_text": "## Developer impact\n\n- **Clean** versions install normally and appear in search/trending.\n- **Yanked** versions remain browsable (for history/diagnosis) but are **not installable** and are hidden from discovery surfaces.\n- If your upload is rejected at publish time, the CLI/server response will include a **clear reason** (\u201ctoo large\u201d, \u201cembedded archive detected\u201d, \u201cunsafe path\u201d, etc.).\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#developer-impact",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Best practices",
+    "fragment": "best-practices",
+    "text_sha256": "b470e214f21321541a52d49d98d96872de86b2a7f5ed1fdfa64d2682290faed7",
+    "source_text": "## Best practices\n\n- Keep artifacts lean; package only what your `entrypoint` needs.\n- Avoid bundling archives within archives.\n- Validate locally with `agentpm publish --dry-run` and keep CLI up to date to benefit from the latest checks.\n- If a version is yanked, **publish a fixed version** with a clear changelog note.\n\n",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#developer-impact",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "heading": "Multi-artifact releases and dependency scope",
+    "fragment": "multi-artifact-releases-and-dependency-scope",
+    "text_sha256": "c7ac3b7842b0bccf2ed1e3ace202417087d53c99ba4405d4be388ddd9cf72bc3",
+    "source_text": "## Multi-artifact releases and dependency scope\n\nEach new-format target artifact has its own malware scan. Publication does not\nwait for asynchronous scanning to finish. A release is clean only when every\nexpected artifact has a clean result; queued, running, failed and missing results\nmust not be interpreted as clean. An infected artifact yanks the logical version.\n\nDeclared Python dependencies are downloaded separately during consumer install,\nso scanning a Tool archive does not scan those dependency wheels. AgentPM does\nnot currently claim resolution-scoped dependency vulnerability analysis or\ncompleted SBOM/Grype/OSV/pip-audit results. Exact dependency versions and hashes\nare recorded for inspection, but that is distinct from vulnerability scanning.",
+    "mapped_destination": "/docs/v0.2/security/malware-scanning#multi-artifact-releases-and-dependency-scope",
+    "disposition": "Scan lifecycle, progress/result/coverage and withdrawal verified in A; exact codes/structural limits remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "heading": "Package Health evidence API",
+    "fragment": "package-health-evidence-api",
+    "text_sha256": "a5846568348815ef50dfe8f0825f6df5110714132c7a0bed60e45220de45292e",
+    "source_text": "# Package Health evidence API\n\nRead objective evidence for a published package version:\n\n```http\nGET /tools/{package_id}/{version}/health\n```\n\nThe route supports Tools, Skills, Agents, Templates, Knowledge, Memory Blueprints,\nInstruction Profiles and Loops. The historical `/tools` route name is shared by\nall eight kinds. Public packages allow anonymous reads; private packages require\nthe same namespace access as other package details. Inaccessible packages and\nmissing versions return 404. A temporary database failure returns 503 with code\n`health_unavailable`.\n\nUse an exact version for repeatable inspection. `latest` resolves to a concrete\nversion, which is included in the response. Responses use\n`Cache-Control: private, no-store`; a previously retrieved verification result\nmust not be treated as a fresh check.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/package-health-api#package-health-api",
+    "disposition": "Practical interpretation verified in A; exact API fields, policy, bounds and reason codes remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "heading": "Response",
+    "fragment": "response",
+    "text_sha256": "ddb10f0fac41fabcbc4caa1780ea5c12c399440a8c114877bee6256489d6d7d4",
+    "source_text": "## Response\n\nThe response contains `schema_version: 1`, package identity, selected version and\npublication date, `observed_at`, universal `signals`, target-specific `artifacts`,\nand `extensions` for the package kind. It has no overall score. Stars and install\ncounts remain package popularity metrics on the existing detail endpoints.\n\nEach signal supplies a `signal_key`, `scope`, `status`, `label`, structured\n`value`, optional `reason`, `explanation`, and `evidence`. Evidence names the\nsource, observer, check and trust context where applicable. Evaluation,\nverification and observation timestamps are separate; an absent timestamp is\n`null`, not the publication date or current time.\nOlder timestamps without a timezone offset retain that form; Health does not\ninvent an offset for them.\n\n- `declared` and `advisory` describe metadata and hints, not completed checks.\n- `passed` describes a particular completed check at its recorded scope.\n- `verified` requires an actual integrity/signature check, attributed to its\n  observer. For example, **Author signature verified by Registry** describes a\n  Registry-performed check. It is not independent verification by your machine\n  or protection against a compromised Registry. Keep the observer and check in\n  visible labels and accessible names; never render a bare \u201cVerified\u201d badge.\n- `incomplete`, `unknown` and `not_evaluated` retain partial or missing evidence.\n  `failed` means a check produced a negative result. `not_applicable` means the\n  signal is irrelevant to that package or release format.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/package-health-api#response",
+    "disposition": "Practical interpretation verified in A; exact API fields, policy, bounds and reason codes remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "heading": "What the evidence establishes",
+    "fragment": "what-the-evidence-establishes",
+    "text_sha256": "3f0f25e5e399307e2bb9c92ddb51f83d66466b0bb774eb99d8949693257b612c",
+    "source_text": "## What the evidence establishes\n\nAn APDS declaration is separate from recorded standalone, packaged and resolved\nvalidation. Historical `legacy_inferred` interpretation is not an authored\ndeclaration or conformance certificate. Older validation reports may have no\nevaluation timestamp; new Registry validations record their actual completion\ntime. These checks do not prove Runner execution or local readiness.\n\nA logical release digest binds its canonical manifest, resolution and artifact\ninventory. Artifact entries contain their full expected SHA-256 digests. Health\ndoes not download archives to check their bytes on every read. Recorded expected\ndigests and recomputed release metadata are different evidence.\nFor Tools, a passed Python resolution check validates the recorded dependency\nmetadata; it does not mean wheels were installed or a runtime was provisioned.\n\nRegistry attestation verification requires an authenticated, unexpired root-signed\nkey set and matching statement/key history. If current trust material is expired\nor unavailable, its current verification status becomes unknown. That does not\nprove the package bytes invalid. Normal author-key revocation does not erase a\nvalid signature accepted for a historical publication.\n\nMalware scan progress, result, timestamps and artifact coverage are distinct. A\ncompleted clean release summary requires every expected artifact to have a\ncompleted clean scan. \u201cNo threats found\u201d is not a safety guarantee. Missing or\nfailed scans, unavailable scanner versions, and absent vulnerability/SBOM reports\ndo not become positive results.\n\nDependency evidence is a current authorized metadata resolution with concrete\nversions and expected digests. It is not a historical lock or verification of\ndownloaded dependency bytes. If a dependency cannot be inspected, the partial\ngraph is withheld rather than exposing private identities. Inspection is bounded\nto 256 distinct selections/nodes, 4,096 edges and 16 MiB of manifest metadata;\nreaching a bound returns incomplete evidence.\n\nLicense and compatibility metadata are declarations, not legal assurance or\nruntime enforcement. Publication age alone does not establish maintenance\nquality. Withdrawal is recorded separately from formal deprecation, for which\nthere is no dedicated data source yet.\n\nFor local verification of installable Agent Packages and Components, use the existing install policy:\n\n```sh\nagentpm install --require-signature --require-attestation\n```\n\nThis command performs checks when run; displaying it is an instruction, not a\ncompleted verification result. Strict installation remains fail-closed when\nrequired trust material is unavailable. See [install](../cli/install).\n\nThe existing Security endpoint remains available with its established proof,\nsignature, license and scan details. Health returns a limited summary and omits\nraw signed statements, publisher account IDs, internal storage paths and scanner\nnotes. It does not change published artifact bytes or backfill missing proof.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/package-health-api#what-the-evidence-establishes",
+    "disposition": "Practical interpretation verified in A; exact API fields, policy, bounds and reason codes remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "heading": "Inspect Health & Security on the website",
+    "fragment": "inspect-health--security-on-the-website",
+    "text_sha256": "5af89d71a44dd424561ece3432577bf5eecb79f7776e194fb93e5dd6a98ae078",
+    "source_text": "## Inspect Health & Security on the website\n\nEvery kind's existing **Health & Security** tab shows evidence for the selected\nrelease, with the same scope captions and source/observer language. Definition,\nintegrity/provenance, scanning, artifacts and metadata remain separate. Expand a\ncheck to inspect its source, trust context and recorded timestamps. Retrieval is\nnot re-evaluation. Unknown or not-evaluated evidence does not become a green pass.\n\nAPDS scope results use the same validated projection as the Health and Security\nAPIs, never the raw stored validation JSON. Scope `issues` expose recorded rule\nidentifiers (or null when unavailable) and preserve finding counts. Diagnostic\nmessages, filenames, paths and notes remain withheld to avoid leaking private\ndependency or host details. Rule links explain the normative requirements. A\nrecorded violation takes precedence over incomplete inspection context; each\nscope's explanation remains independent. Passed scopes do not produce empty\nfinding disclosures. Older projections without detailed findings remain usable\nand explicitly say when the detail was not supplied.\n\nExpand **Recorded malware scan** to inspect its source, progress, result,\ncoverage and recorded times together. These details describe the same release\nscan summary; individual artifact scan results remain under **Artifacts**.\n\nArtifacts are listed individually by target with full expected digests, size,\nformat and independent scan results. Scanning includes progress, coverage and\nrecorded times where available. A complete clean summary requires every expected\ntarget; a known threat is not hidden by incomplete coverage elsewhere. Complete\npublic signature/attestation records and license inspection remain available\nthrough disclosures. Their presence is separate from the Registry's current\nverification result.\n\nThe sidebar is intentionally sparse. Agents retain local Harness preflight\ninstructions and explicit unevaluated support/readiness boundaries. A Python Tool\nwith a recorded resolution check can show that metadata-consistency result and\na link to its distribution snapshot on Overview; this is not dependency vulnerability assessment or\nverification of installed bytes. Node Tools and Tools without a recorded check\nshow verification guidance alone. Targets remain in the artifact inventory. The Tool target-support metadata row\nis shown only on Tools; other kinds do not inherit a Tool-only checklist. Empty\nmetadata objects are not shown as JSON details.\nSkills, Knowledge, Memory Blueprints, Instruction Profiles, Loops and Templates\nalso show verification guidance alone rather than repeating Overview declarations\nor the Definition section's APDS scope checks. Python distribution snapshots span\nplatforms; they are not a universal wheel set.\n\nThe copyable verification command pins the selected version and invokes strict\nsignature and attestation checks when you run it locally. **Templates are an\nexception:** `agentpm install` rejects Templates, and `agentpm new` currently has\nno `--require-signature` or `--require-attestation` flags. The Template page states\nthat limitation instead of offering an unsupported verification command. Creating\na project is not presented as independent signature verification.\n\nPrivate or missing root packages remain inaccessible. When optional evidence is\nunavailable or inconsistent with the selected identity, the page retains the\nauthorized definition and explains the missing evidence without exposing a\npartial private graph or borrowing another version's result.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/package-health-api#inspect-health-security-on-the-website",
+    "disposition": "Practical interpretation verified in A; exact API fields, policy, bounds and reason codes remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "heading": "Supported evidence versus unavailable evidence",
+    "fragment": "supported-evidence-versus-unavailable-evidence",
+    "text_sha256": "9b8169f0b9abf5db624a3db8e96bef7f2bdbd7a096a44fdad7c8dff7f646f1fc",
+    "source_text": "### Supported evidence versus unavailable evidence\n\nThe website renders checks supported by the current pipeline. It does not show\npermanent placeholder rows for vulnerability/SBOM assessment or formal deprecation\nchecks, because no corresponding report writer exists. The API's existing\nplaceholder signals remain compatible; their presence is not a feature claim.\nMalware scanning and publication/withdrawal metadata remain inspectable, with a\nbrief explanation of those pipeline boundaries.\n\nEvidence details show actual recorded fields. Observation time identifies the\nRegistry snapshot. Evaluation time is relevant to recorded APDS validations and\nscan runs; verification time identifies an actual Registry integrity/signature\ncheck. Trust-expiry time is shown when a check supplies it, such as an authenticated\nRegistry key set. Absent times are omitted instead of producing empty fields on\nartifact inventories and ordinary metadata. A stored archive digest does not\nacquire a verification timestamp just because it is displayed.\n\nKind-specific metadata is not automatically Health evidence. Authored modes,\nstack declarations, record-index presence and inventory counts remain in Overview.\nModel behavioral compliance, provider readiness, scheduler execution and successful\nscaffolding are not presented as pending Registry checks.\n\nSome earlier reports lack the current publication-policy marker even though their\nstored scopes say conformant. They remain unknown with reason\n`validation_policy_unrecorded`, and the website explains the missing metadata.\nThis does not silently certify, rewrite or revalidate the historical release.\nReports with other consistency failures remain `validation_report_inconsistent`.\n\nCurrent package-dependency inspection is shown only for Agent Packages, Skills\nand Templates when actual dependency metadata is available or inspection is\nincomplete. Empty dependency graphs are omitted. Knowledge, Memory Blueprints,\nInstruction Profiles, Loops and Tools do not inherit that generic advisory row;\nPython distribution resolution is a separate check. Current resolution is not a\nhistorical install lock or verification of downloaded dependency bytes.\n\nArtifact labels describe the stored packaging format. Original-format releases\nshow **Single archive** for Node Tools and the other package kinds, including\nnewly published releases. Python Tools using that original format show **Legacy\narchive**, because Python Tools now support the newer release/artifact workflow.\nNew-format records retain their actual target names. This is display copy only;\nthe API's `legacy` target and stored digests/scans are unchanged. It is independent\nof APDS `legacy_inferred`, which describes a missing standard declaration.",
+    "mapped_destination": "/docs/v0.2/reference/package-health-api#supported-evidence-versus-unavailable-evidence",
+    "disposition": "Practical interpretation verified in A; exact API fields, policy, bounds and reason codes remain Reference Batch 9"
+  },
+  {
+    "source": "docs/v0.1/security/mfa.mdx",
+    "heading": "MFA",
+    "fragment": "mfa",
+    "text_sha256": "b12e8d87df6534cea17853dcf5f7c09d8b434ab8a7cefcb15e098224a6be2e47",
+    "source_text": "# MFA\n\n<Callout type=\"warn\">\n  Coming Soon\n</Callout>",
+    "mapped_destination": "/docs/v0.2/security#security-trust",
+    "disposition": "Retire unimplemented Coming Soon placeholder; retained route/fragment; no claim of MFA implementation"
+  }
+]
