@@ -2768,7 +2768,7 @@ The Registry editorial PR on `docs/m17c-batch2-start-here` supplies new immutabl
 
 ### Batch 6 — Run & Integrate: Codex implementation and verification (paired Registry editorial PR)
 
-**Branches:** `docs/m17c-batch6-run-integrate` in Registry and CLI, both against `feature/category-hardening`. Registry has ten authored Run & Integrate pages, one source-owned Session/Run diagram, a revised 58-source ledger and staged `m17c-batch6-run-integrate-001`. **Checkpoint A visual/editorial approval passed on 2026-12-17** (see [A verification](m17c-batch6-a-verification.md)); **Checkpoint B visual/editorial approval passed on 2026-12-17** (see [B verification](m17c-batch6-b-verification.md)); **Checkpoint C visual/editorial approval passed on 2026-12-18** (see [C verification](m17c-batch6-c-verification.md)); the owner authorized Checkpoint D on 2026-12-18. **Checkpoint D visual/editorial approval passed on 2026-12-18. All four owner checkpoint approvals are complete.** **Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18.** **All hosted CI passed, including the native Linux container example, owner-confirmed on 2026-12-18. Batch 6 acceptance is complete; CLI PR #146 and Registry PR #155 await owner merge. Local checkouts remain on the Batch 6 branches until merge confirmation** (see [D verification](m17c-batch6-d-verification.md)). Run checkpoints A → B → C → D with owner approval between checkpoints, then independent Claude review and hosted CI. Keep previous Batch 1–5 accepted content untouched unless a verified issue requires correction.
+**Branches:** `docs/m17c-batch6-run-integrate` in Registry and CLI, both against `feature/category-hardening`. Registry has ten authored Run & Integrate pages, one source-owned Session/Run diagram, a revised 58-source ledger and staged `m17c-batch6-run-integrate-001`. **Checkpoint A visual/editorial approval passed on 2026-12-17** (see [A verification](m17c-batch6-a-verification.md)); **Checkpoint B visual/editorial approval passed on 2026-12-17** (see [B verification](m17c-batch6-b-verification.md)); **Checkpoint C visual/editorial approval passed on 2026-12-18** (see [C verification](m17c-batch6-c-verification.md)); the owner authorized Checkpoint D on 2026-12-18. **Checkpoint D visual/editorial approval passed on 2026-12-18. All four owner checkpoint approvals are complete.** **Full Batch 6 independent Claude review passed with no findings, owner-confirmed on 2026-12-18.** **All hosted CI passed, including the native Linux container example, owner-confirmed on 2026-12-18. Batch 6 acceptance is complete; CLI PR #146 and Registry PR #155 are merged, owner-confirmed on 2026-12-18. Both locals are back on `feature/category-hardening` and synchronized with origin** (see [D verification](m17c-batch6-d-verification.md)). Run checkpoints A → B → C → D with owner approval between checkpoints, then independent Claude review and hosted CI. Keep previous Batch 1–5 accepted content untouched unless a verified issue requires correction.
 
 **Cross-cutting rule:** Every main copyable example needs an actual maintained source, compatible released CLI/SDK/interpreter/published package pins, complete workspace/setup, credentials and costs disclosed, command/test, observed output/error/report, exact tested provenance and a safe retry path. Separate expected results from observed results, source-controlled fixtures from generated state, deterministic tests from paid/live service runs. No fabricated traces or model outcomes; no unauthorized publishing, external API calls, billing changes or side-effecting GitHub writes. Render full code and observations in Markdown/agent-consumable exports as well as the site, preserving copy buttons, accessibility, SSR/no-JS and mobile. No required runtime changes to make docs examples pass without explicitly scoped approval.
 
@@ -2821,9 +2821,212 @@ The Registry editorial PR on `docs/m17c-batch2-start-here` supplies new immutabl
 
 - [x] **Batch 6 independent Claude review.** Passed with no findings, owner-confirmed on 2026-12-18. All hosted CI and the native Linux container check passed, owner-confirmed on 2026-12-18.
 
-- [x] **Batch 6 hosted CI and native Linux container acceptance.** All CI passed, explicitly including the native Linux container example, owner-confirmed on 2026-12-18. CLI PR #146 and Registry PR #155 are ready for owner merge; do not switch local branches until the owner confirms both merges.
+- [x] **Batch 6 hosted CI and native Linux container acceptance.** All CI passed, explicitly including the native Linux container example, owner-confirmed on 2026-12-18. CLI PR #146 and Registry PR #155 are merged, owner-confirmed on 2026-12-18; both local checkouts are back on `feature/category-hardening` and synchronized with origin.
+
+- [x] **Batch 6 merge and local restoration.** The owner confirmed CLI PR #146 and Registry PR #155 merged on 2026-12-18. Both local checkouts are restored to `feature/category-hardening` and fast-forwarded to origin: CLI `f9b23e904a86`, Registry `b2d4e0b29929`. The two uncommitted Registry acceptance records were preserved and restored without conflicts. No remote push or new merge was performed by Codex.
 
 **Batch 6 boundary:** ten practical Run & Integrate pages, not a new Runner framework or exhaustive Reference and Examples content. Run/SDK/MCP/Provider paths are deliberately distinct; the page content is editorial until Codex proves exact runnable behavior. M17C remains open for Examples, Security & Trust and Reference, and public v0.2 remains staged.
+
+
+### Batch 7 — Examples: curated catalog, usability and verification (paired Registry editorial PR)
+
+**Branches:** `docs/m17c-batch7-examples` in Registry and CLI, both targeting `feature/category-hardening`. Batch 6 PRs #146/#155 are merged with owner, independent Claude and CI acceptance. Registry draft supplies the initial source-owned catalog of **46 candidate examples** at `agentpm-dev/agentpm-examples@6777a1d903e3c1d4ccfb1b6f3534527943ca31db`, all 11 maintained Template/generated-app pairs, rich metadata, concise MDX intro with full repository link, manifest revision `m17c-batch7-examples-001`, historical fragment mapping and the 58-source ledger. It includes additive catalog validation and Markdown export for the new metadata; the frontend and full verification remain Codex-owned. **All candidate statuses are illustrative, all checks below start unchecked.** No fixed minimum/maximum/card count target: add other useful maintained examples when their audience, working scope and README are verifiable; remove or repair unsuitable candidates with an explicit disposition. Continue with A → B → C and owner review at each checkpoint, then Claude review and hosted CI. Preserve previous accepted batches; v0.2 remains staged.
+
+**Editorial/UX contract:** Use `M17A_v0.2_docs_high_level_mock.html` as the approved high-level visual and interaction reference, plus the owner-approved Batch 7 refinements. This is **a goal-based maintained source catalog**, not Registry Explore, a flat folder index or parallel instructional articles. Keep it card-first and light on prose, maintain the existing Docs layout, shared design tokens/typography/spacing, responsive two-column grid (single-column where needed), concise title/description, top link to the full public Examples GitHub repository, and goal chips in editorial order: All examples, First run, Components & composition, Templates, Integrations, Advanced. An entry can match multiple goals without duplication. Display difficulty and credential needs, distinguish actual runnable workflow versus inspect/develop source, useful result and runtime requirements, a clear source action, relevant existing documentation links and optional exact Template-generation action (only after publication/command verification). Detailed prerequisites, exact source revision and scoped verification metadata should be discoverable without swamping the card; no made-up readiness or safety badges. For the expanded catalog, review a compact catalog-only text search if it materially improves discovery, using its own query param distinct from global Docs search; no complex Explore-style filters. Obtain owner visual approval before extending controls beyond approved goal chips. Do not hardcode catalog content in JSX.
+
+**Checkpoint A — Source inventory, working examples and metadata**
+
+**Owner scope clarification (2026-12-18):** Checkpoint A is authorized. Narrow corrections to unpublished examples may be implemented on a reviewable source branch. Before editing source, READMEs, manifests or versions belonging to any already-published package (including a published Template's embedded files), report the proposed changes to the owner. Deliver that published-package change list as part of A for discussion/authorization before B. Do not republish or assume approval from this audit.
+
+
+- [x] Audit all 46 initial candidate rows against their pinned actual public source directory, README and manifest/app lock, and consider additional maintained projects without an artificial count target. Record source commit, intent, approachability, expected outcome, runtime/interpreter/SDK/CLI compatibility, external service needs, actual release IDs/pins, per-entry scope and exact source-link path. Source manifest version is not proof of publication; checked-in generated app lock is not necessarily the same as today's Template release. Preserve the example's source-vs-consumer distinction and do not imply dependency installation runs an Agent.
+- [x] Ensure approachable first-run paths and a meaningful breadth across Tools, procedural and Tool-inheriting Skills, context/vector Knowledge, simple and multi-space Memory Blueprints, Instruction Profiles, branching/iterative Loops, complete and no-Loop Agent compositions, Templates, standalone/SDK/Harness/MCP surfaces and custom runtimes. Treat inspectable source examples as first-class, not falsely runnable standalone Components. Verify source validation or local development instructions and useful result appropriate to their kind; no standalone Agent Run claim for a Profile, Loop or Blueprint.
+- [x] Verify all 11 Template-generated app paths (minimal Harness; Node/Python host; embedding/provider/MCP bridge; research, ops, support, CLI worker and MCP server). Inspect source and current published exact Template release, verify `agentpm new` generation and relevant runtime instructions/lock, identify actual generated app vs authored Template source, and verify any advertised generation command with the released CLI or explicitly record release blockers. Do not republish an immutable artifact or silently conflate source/app and published Template. If source/readme pins need updates, coordinate a separate authorized release rather than guess.
+- [x] Execute each advertised deterministic Tool or app workflow in fresh isolated consumers or reuse an exact existing Batch 2–6 receipt when its artifact/source/commands/runtime and claimed outcome truly match. Exercise the actual README's source workflow, including non-model Tool inputs/output, native managed Python dependencies, hosted deterministic Harness, no-Loop inspection, MCP and independent-framework consumers. Existing docs examples adapted from maintained projects are not by themselves tests of those entire projects. The no-model Python Devwork and Node Research SDK smokes expect the actual Tool-level `INPUT_MISSING_API_KEY` error; distinguish this from a successful Tool/model invocation. Capture separate tested fixture versus live service outcomes.
+- [x] For provider-backed examples, record what was run: local fixture/mock contract versus real authorized model/backend call. Full provider lab embedding needs a model key even though the minimal process-provider docs example is deterministic; Knowledge providers need the compatible corpus/embedding service and backend; PostgreSQL/Redis capabilities differ. No service setup/billing/publish/Slack send/GitHub mutation/paid model request without applicable authorization. Use mocks/controlled local fixtures for otherwise side-effecting cases; if the main advertised result can't be verified, qualify the card and scope or exclude it from the launch catalog pending actual evidence. Never mark a mock as a live success.
+- [x] **README usability acceptance:** a reader following each pinned source link can understand what the sample does, dependencies, setup, the exact copyable commands/files, expected observable result/inspection, cost/credential/external action requirements and safe troubleshooting. Validate READMEs from fresh environments, not just their existence. Fix narrow example-specific README gaps/stale instructions, include source-owned fixtures where necessary, coordinate tracked changes in the actual `agentpm-examples` repository on a reviewable branch/PR (not direct main pushes, nor source changes hidden in Registry/CLI). Record new confirmed source commit and update affected catalog pins after the source is accessible. Do not broadly rewrite root READMEs/contributing surfaces (M17D), change earlier accepted docs or republish packages without separate approval. Exclude stale/archival examples if not worth repairing now.
+  - [x] Complete the authorized narrow source/README repairs, actual CLI-generated clean consumer checks and all eighteen owner-publication confirmations; preserve historical versions and root README scope. See [app and follow-up evidence](m17c-batch7-a-app-refresh.md).
+  - [x] Record the owner-pushed source commit and refresh affected catalog source/release/evidence pins before closing README usability acceptance.
+- [x] Finalize structured per-entry metadata and real evidence references (source SHA, tested versions, commands and observed results or clearly scoped source-inspection/mock result); verify each supplied URI, explicit tested revision and exact guide/Template references. Keep final status/evidence truthful instead of marking all candidates verified blindly. Deliver `m17c-batch7-a-verification.md` containing inventory, candidate/add/remove disposition and source/test/evidence matrix; obtain owner editorial/content approval.
+
+**Checkpoint A implementation evidence (2026-12-18):** [verification report](m17c-batch7-a-verification.md) and [per-entry inventory](assets/m17c-batch7-a/inventory.json). All 46 candidates are audited; all 11 published Templates generate; actual source/installed Tool, deterministic SDK-host, MCP and local fixture checks are captured. Statuses are scoped: 38 fixture-verified, one reused authorized live receipt, seven illustrative authoring cases. Registry docs regressions pass: **119 tests / 422 subtests**; configured Python quality checks and changed example tests/builds pass. The local staged preview is refreshed; public latest remains v0.1. No frontend work or B/C acceptance is claimed.
+
+**Owner-authorized package preparation:** The owner approved preparation of the seven Component patches and two Template fixes below, stopping before publication. The owner will publish them, Codex will verify the exact releases, and dependent packages/apps follow afterward. No additional PRs, commits or pushes are requested. The existing CLI new/setup correction remains a separate Release Band 6 gate. README acceptance and final A owner approval remain open until the authorized source work and publication verification are complete.
+
+**First publication group — published and verified**
+
+- [x] **`@zack/incident-handoff-checklist` 0.1.0 → 0.1.1** (`skill-packages/incident-handoff-checklist`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/support-response-handbook` 0.1.0 → 0.1.1** (`knowledge-packages/support-response-handbook`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/support-customer-state` 0.1.0 → 0.1.1** (`memory-packages/support-customer-state`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/conversation-continuity` 0.1.1 → 0.1.2** (`memory-packages/conversation-continuity`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/support-response-style` 0.1.0 → 0.1.1** (`profile-packages/support-response-style`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/support-escalation-loop` 0.1.0 → 0.1.1** (`loop-packages/support-escalation-loop`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/react-loop` 0.1.0 → 0.1.1** (`loop-packages/react-loop`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/harness-embedding-provider` 0.1.2 → 0.1.3** (`template-packages/harness-embedding-provider`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+- [x] **`@zack/harness-sdk-host-node` 0.1.2 → 0.1.3** (`template-packages/harness-sdk-host-node`).
+  - [x] Prepare manifest, source/README and derived files as needed; run relevant tests, strict lint and local packaging/dry-run checks.
+  - [x] Owner publishes the new immutable version.
+  - [x] Confirm published manifest/README/artifact and clean consumption. Catalog source pins await the owner’s source commit/push; confirmation evidence is recorded.
+
+The two Template patches also adopt React Loop 0.1.1; publish the Components first. Exact remote generation against that dependency is verified after it is published. There are eight dependent published packages in total, including these two Templates; the remaining six (`ops-console`, `harness-sdk-host-python`, `harness-provider-lab`, `harness-mcp-bridge`, `support-assistant-workspace`, `triage-worker-python`) and seven unpublished source apps wait for the next authorized group.
+
+**First-group preparation complete:** [Publish handoff](m17c-batch7-a-release-preparation.md) and [machine-readable plan](assets/m17c-batch7-a-release-preparation/publication-plan.json). All nine strict lint/dry-runs, archive checks and independent packaged APDS evaluations pass; all seven Component resolved evaluations are conformant. Generated Template payloads pass 3 + 5 tests and builds; the Node host completes a deterministic Run. The exact published Template generation gate is now closed: both resolve declared React Loop 0.1.1. All nine owner publications and clean-consumer confirmations pass; see [confirmation](m17c-batch7-a-release-confirmation.md). No source apps or additional dependents were changed during first-group confirmation.
+
+**Second publication group — published and artifact-verified**
+
+The owner authorized preparation after first-group confirmation. The original eight dependent releases include the two Templates already completed; these are the six remaining unique releases. Source consumer apps wait until their dependencies are published. Stop before publication.
+
+**Additional upstream cleanup approved:** The full selected-graph check found missing standards in the existing Incident Loop and Profile. The owner approved their new patches before source edits. These two releases make this group eight packages; publish them before Ops Console.
+
+- [x] **`@zack/incident-response-loop` 0.1.0 → 0.1.1** (`loop-packages/incident-response-loop`).
+  - [x] Add explicit standard/pinned schema and new version; validate source/README, strict lint and packaging.
+  - [x] Owner publishes the new version before Ops Console.
+  - [x] Confirm exact published artifact and clean consumption.
+- [x] **`@zack/incident-operator-style` 0.1.0 → 0.1.1** (`profile-packages/incident-operator-style`).
+  - [x] Add explicit standard/pinned schema and new version; validate source/README, strict lint and packaging.
+  - [x] Owner publishes the new version before Ops Console.
+  - [x] Confirm exact published artifact and clean consumption.
+
+- [x] **`@zack/ops-console` 0.1.6 → 0.1.7** (`agent-packages/ops-python`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+- [x] **`@zack/harness-sdk-host-python` 0.1.2 → 0.1.3** (`template-packages/harness-sdk-host-python`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+- [x] **`@zack/harness-provider-lab` 0.1.2 → 0.1.3** (`template-packages/harness-provider-lab`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+- [x] **`@zack/harness-mcp-bridge` 0.1.1 → 0.1.2** (`template-packages/harness-mcp-bridge`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+- [x] **`@zack/support-assistant-workspace` 0.1.9 → 0.1.10** (`template-packages/support-assistant-workspace`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+- [x] **`@zack/triage-worker-python` 0.1.4 → 0.1.5** (`template-packages/triage-worker-python`).
+  - [x] Refresh dependency pins, manifest/schema and all affected source/README references; validate lint, packaging and applicable generated tests/workflows.
+  - [x] Owner publishes the new version (Ops Console before Templates that request it).
+  - [x] Confirm exact published artifact and clean consumption; catalog/source pin reconciliation waits for the owner source commit/push.
+
+**Second-group preparation snapshot (before owner publication):** [Publish handoff](m17c-batch7-a-dependent-preparation.md) and [exact release plan](assets/m17c-batch7-a-dependent-preparation/publication-plan.json). All eight strict lint, packaged lint, dry-run, archive and independent packaged APDS checks pass. Ops Console’s complete candidate inspection graph is conformant after both upstream patches; no standard declaration or installed state was fabricated. Five generated Template payloads pass fifteen tests; deterministic SDK/MCP/provider workflows are recorded. Exact final Registry resolution awaits owner publication in the stated dependency order. No second-group publication, source-app update, commit/push/PR or B/C work was performed.
+
+**Second-group publication confirmation:** All eight exact public manifests/READMEs match preparation. Fresh signed installs and SDK loads confirm both Components and Ops Console; five exact published Template workspaces pass frozen replay and fifteen tests. [Evidence](assets/m17c-batch7-a-dependent-confirmation/verification-summary.json). A later real source-adapter smoke exposed an existing missing-credential startup path absent from those unit checks; the separately approved 0.1.6 follow-up below holds its correction. No published artifact is rewritten.
+
+**Source app refresh — owner-authorized after publication**
+
+Refresh the seven maintained consumers in place using actual AgentPM installs. Preserve original generation provenance, app identities, unrelated customizations and existing published package bytes. No source-app publication is required.
+
+- [x] **`agent-app-ops-python`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`agent-app-support-assistant-workspace`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`app-harness-sdk-host-node`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`app-harness-sdk-host-python`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`app-harness-embedding-provider`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`app-harness-mcp-bridge`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+- [x] **`app-harness-provider-lab`**
+  - [x] Update current pins and affected code/README references; preserve original generation provenance.
+  - [x] Regenerate the lock through `agentpm install` and verify strict signed/attested frozen replay.
+  - [x] Verify a clean source setup, tests/build and applicable deterministic or explicitly scoped runtime flow.
+
+**Approved follow-up — triage Tool credential startup**
+
+The clean source Ops adapter check found an existing eager-loading failure when SLACK_BOT_TOKEN is absent. The unpublished app is corrected and verified. The owner explicitly approved a triage-worker-python 0.1.6 patch, with publication still owner-operated. Missing-required-environment errors omit the unavailable Tool with an actionable message; other loader errors remain fatal. No SDK contracts or published 0.1.5 bytes are changed.
+
+- [x] Prepare triage-worker-python **0.1.6**, update affected README/source and add missing-variable/configured-variable/unrelated-error regression cases.
+- [x] Generate the actual local candidate with `agentpm new`, install/freeze through the CLI, and verify real SDK/LangChain local Tool invocation with messaging credentials absent.
+- [x] Owner publishes triage-worker-python **0.1.6**. Owner-confirmed and independently verified on 2026-12-18.
+- [x] Confirm the exact published follow-up and consume it cleanly: exact source/payload match, signed/attested frozen replay, eight tests and real SDK/LangChain local Tool invocation with messaging credentials absent.
+- [x] Refresh affected source/catalog pins after the owner-pushed Examples commit `90ad39a6e481cc86ba66e6bd921abcc72fbb35f0`; all 57 public source/Template README links match committed source.
+
+**App and follow-up evidence:** [Verification report](m17c-batch7-a-app-refresh.md) and [receipts](assets/m17c-batch7-a-app-refresh/verification-summary.json). All seven apps pass real CLI installs/frozen replay and clean source tests/scoped runtime checks (26 unit tests); the eighteenth published patch, triage-worker-python 0.1.6, is confirmed. The known CLI candidate qualification and final source-pin/owner acceptance gates remain explicit.
+
+**Source delivery clarification:** The unpublished corrections are on reviewable Examples branch `docs/m17c-batch7-example-usability`, exact accessible source `fe40135aa4a43556ab3cd05a655f6c4eb358b407`. That branch was pushed before the owner clarified that no additional PRs are wanted. No PR was created; further commits/pushes are owner-managed. At the initial audit commit, published source/Template files and root README were unchanged. The owner-authorized first-group source preparation is now tracked locally; existing published Registry artifacts and root README remain unchanged.
+
+**Checkpoint A closure (2026-12-18):** The owner confirmed the Examples source push and approved the current batch work. [Final source reconciliation](m17c-batch7-a-source-reconciliation.md) supersedes the earlier pending source-pin/publication/approval notes: all 46 source pins, seven corrected Component references, Ops Console 0.1.7 and seven Template references (including triage 0.1.6) now match verified source/releases. All 57 public source/Template README links are byte-matched. Scoped statuses are 45 fixture-verified and one reused live-executed receipt. README usability and final A owner editorial/content approval are complete. No B/C work, new hosted CI or Claude acceptance is inferred.
+
+**Checkpoint B — Catalog presentation and filtering**
+
+- [x] Refine the existing website `src/components/docs/DocsDiscovery.tsx` `DocsCatalog` and typed contracts (`src/lib/docs-contracts.ts`) instead of a new standalone page. Consume ordered Registry `goals` metadata and per-entry summary, difficulty, credential needs, example type, scope, requirements, package and Template references, source revision and evidence. Add backward-compatible schema handling for historical/old payloads; keep `catalog` view, existing page ID/slug/type, same docs shell, no independent source of catalog data. Ensure related docs links are edition/preview-aware. Show exact Template generation only when the release/command is verified; use source links when not.
+- [x] Card-first layout: user-readable action titles, concise summary and result (avoid redundant prose), visually useful level/credential badges with explicit source/workflow distinction and meaningful requirements, actionable source plus guide actions and optional Template action. Place full repository link near top. Keep dark/light product conventions as applicable, consistent card height/spacing, no large raw SHA/status block in the main card, reveal details through accessible native disclosure or equivalent. No added lengthy tutorial, decorative hero, popularity/ranking or redundant navigation.
+- [x] Goal chips in source-defined order with All examples as reset, intuitive counts/empty result, multi-goal entries included once, responsive wrapping and GET/query URL history/back/forward/shareability. A catalog-only search, if owner-approved after preview, composes with goals without colliding with global Docs search. Maintain no-JS server-rendering with equivalent filtering and full source-linked entries. Filter/deep-link interaction must preserve exact stable compiler-generated card anchors, restore/match the card if a historical fragment or docs search deep link targets a currently filtered-out example, maintain keyboard focus and avoid flooding right-hand TOC with 46+ individual card headings (keep useful section navigation while retaining all card IDs).
+- [x] Preserve exact Registry Markdown/SSR/headings/normalized search parity; all catalog data needed by humans and AgentPM Developer must be available in deterministic text without interaction or JS. Goal labels, descriptions, type, difficulty, credentials, prerequisites, outcomes, source revision/URI, verification scope and useful links all originate in the versioned catalog; no website-only essential guidance. Verify link, schema, duplicate/title/goal/source mutation tests and compiler version/provenance compatibility, and evidence labels are not color-only. Extend targeted tests if needed.
+- [x] Compare the actual protected preview against the approved mock and Batch 7 refinements; provide desktop and mobile screenshots, selected goal example and actual source/guide/Template destination audit, keyboard/no-JS/browser evidence. Record `m17c-batch7-b-verification.md` and obtain owner visual/editorial approval before C.
+
+  - [x] Builder comparison/screenshots, source/guide/Template link audit and 24-combination browser/no-JS/keyboard matrix complete; report recorded.
+  - [x] Owner Checkpoint B visual/editorial approval of the live protected preview, owner-confirmed on 2026-12-18. The owner authorized Checkpoint C.
+
+**Checkpoint B builder evidence (2026-12-18):** [Verification report](m17c-batch7-b-verification.md) and [summary](assets/m17c-batch7-b/verification-summary.json). Catalog-only right TOC removal, compact badges/summaries, aligned cards/actions and native detail disclosures are implemented. All 46 source-owned entries retain full server-rendered information and canonical filtered/search anchors. Web 1,261 tests, typecheck, lint (five unrelated existing warnings) and isolated production build pass; Registry Docs 119 tests / 422 subtests and final platform 26 / 104 pass. Browser checks cover three engines, four widths and JS/no-JS, including intercepted fragment links and history. Protected local preview is refreshed; public latest stays v0.1. The owner-requested misleading contribution link is removed; 62 targeted tests and final compiler parity pass after that copy correction. Owner B approval, Claude and hosted CI are not inferred; C has not started.
+
+**Checkpoint B owner acceptance (2026-12-18):** Visual/editorial approval passed, owner-confirmed. Checkpoint C is now authorized; independent Claude review and hosted CI remain full-batch gates.
+
+**Checkpoint C — Whole-page acceptance**
+
+- [x] Reconcile all 58 historical MDX source rows and all 59 routes/715 meaningful fragments; the former `examples/example-project` maps to intro/card headings and exact SDK source smokes, the `examples/interoperability-flow` retains Batch 6 routes plus the separately reserved CLI export reference. Preserve source details, historical concrete v0.1 pages, valid old anchor links, incoming docs/home catalog links and navigation titles; link to earlier guides instead of reproducing them. Record exact disposition of superseded/obsolete examples and remaining Reference/M17F coverage, not merely a successful redirect.
+- [x] Test final staged edition compilation and deterministic digest, actual API navigation/catalog projection and Markdown/search/SSR parity, old-payload compatibility, all goal filters/no-JS and keyboard/desktop/mobile in established browser matrix, source and guide links, verified examples/README/source-version traceability, invalid schema/unknown goals/dangling pages/unpinned source and missing verification evidence negative cases. Keep public v0.1 latest, protected v0.2 isolation, historical bytes and old package releases. Ensure no unfinished scaffold text on Examples and no catalog card claims of unavailable published releases, unexecuted workflows or production readiness.
+- [x] Produce `m17c-batch7-c-verification.md` and reviewable fixtures/matrix (exact CLI/Registry/website/SDK/example source SHAs, actual release and tested dependency pins, commands and per-entry results, readme changes/source PRs, route/fragment/browser evidence, tests/CI and explicit limitations). Close A/B/C with owner acceptance, independent Claude review and hosted CI before merge. **No publication or public edition promotion** from this checklist.
+
+
+  - [x] Produce the final C report and evidence matrix; reconcile source/fragment/publication scope and run final native checks.
+  - [x] Owner Checkpoint C/full-batch acceptance, owner-confirmed on 2026-12-18.
+  - [x] Independent Claude review of the complete Batch 7 changes passed with no findings, owner-confirmed on 2026-12-18.
+  - [x] Hosted CI passes before merge, owner-confirmed on 2026-12-18.
+
+**Checkpoint C builder evidence (2026-12-18):** [Final verification](m17c-batch7-c-verification.md) and [summary](assets/m17c-batch7-c/verification-summary.json). All 58 source rows, 59 routes/715 aliases and 19 substantive Examples sections are reconciled without claiming later Reference completeness. Forty current manifests/READMEs and sixteen old manifests match their exact snapshots. Web 1,261 tests, typecheck/lint/build; Registry Docs 122 tests / 592 subtests; all configured Python checks and the final 24-combination browser matrix pass. Mobile top links stack without a separator; desktop stays inline. A/B owner approvals are recorded. C/full-batch owner acceptance passed; independent Claude review and hosted CI remain open; v0.2 stays staged with public latest v0.1.
+
+**Full Batch 7 owner acceptance (2026-12-18):** Checkpoint C and the complete batch are approved. The subsequent requested removal of the definition-inspection sentence is incorporated. Independent Claude review and hosted CI are the only remaining batch acceptance gates before merge; no public edition promotion is authorized.
+
+**Batch 7 independent review (2026-12-18):** Claude passed the full batch with no findings, owner-confirmed. A/B/C and full-batch owner approvals are already passed. Hosted CI is the only remaining Batch 7 acceptance gate before merge; no merge or public edition promotion is performed.
+
+**Batch 7 acceptance complete (2026-12-18):** The owner confirms all CI passed. A/B/C/full-batch owner approvals and independent Claude review (no findings) are already passed. The owner will merge CLI, Registry and Examples PRs into their `feature/category-hardening` branches, then confirm before Codex switches/synchronizes the three local checkouts. No merge or branch switch is inferred yet. A subsequent owner-requested package-link markup correction is recorded separately with local validation; the reported hosted result precedes that cosmetic amendment.
+
+- [ ] After owner merge confirmation, restore CLI, Registry and Examples local checkouts to `feature/category-hardening` and synchronize them while preserving local acceptance notes.
+
+**Batch 7 boundary:** catalog and targeted maintained source usability only. No new runtime capability, separate Explore index, duplicate articles, broad README overhaul or final Knowledge version. Batches 8 Security & Trust, 9 Reference and M17D/E/F remain open.
 
 **Binding requirements** — from `spec.md`.
 

@@ -1,0 +1,101 @@
+{
+  "retained": [
+    "json-transform",
+    "devwork-copilot",
+    "harness-minimal-agent",
+    "csv-query",
+    "sentiment-analysis",
+    "markdown-chunk",
+    "document-convert",
+    "table-extract",
+    "web-page-extract",
+    "robots-aware-crawl",
+    "validate-order",
+    "summarize-text",
+    "translate-text",
+    "github-issues",
+    "slack-post-message",
+    "incident-handoff-checklist",
+    "issue-triage-playbook",
+    "research-brief-playbook",
+    "slack-status-update",
+    "support-response-handbook",
+    "devwork-maintainer-guide",
+    "support-customer-state",
+    "conversation-continuity",
+    "devwork-maintainer-state",
+    "devwork-maintainer-style",
+    "support-response-style",
+    "support-escalation-loop",
+    "react-loop",
+    "devwork-triage-loop",
+    "research-console",
+    "ops-console",
+    "cli-automation-worker",
+    "research-assistant-node",
+    "triage-worker-python",
+    "support-assistant-workspace",
+    "mcp-tool-server",
+    "harness-sdk-host-node",
+    "harness-sdk-host-python",
+    "devwork-langgraph",
+    "harness-mcp-bridge",
+    "skill-workflow-slack",
+    "harness-embedding-provider",
+    "harness-provider-lab",
+    "knowledge-reference-providers",
+    "memory-reference-providers",
+    "publish-from-ci"
+  ],
+  "removed": [],
+  "additional_candidates": [
+    {
+      "path": "tools-python/pdf-to-text",
+      "disposition": "Not added: additional document-specialist candidate; current conversion/table/chunk examples already cover this goal. Not independently revalidated for this checkpoint."
+    },
+    {
+      "path": "tools-node/http-fetch",
+      "disposition": "Not added: overlapping Node/network/image specialist source; no fresh usability/runtime proof obtained in this checkpoint."
+    },
+    {
+      "path": "tools-node/wikipedia-scrape",
+      "disposition": "Not added: overlapping Node/network/image specialist source; no fresh usability/runtime proof obtained in this checkpoint."
+    },
+    {
+      "path": "tools-node/resize-image",
+      "disposition": "Not added: overlapping Node/network/image specialist source; no fresh usability/runtime proof obtained in this checkpoint."
+    },
+    {
+      "path": "tools-node/html-to-markdown",
+      "disposition": "Not added: overlapping Node/network/image specialist source; no fresh usability/runtime proof obtained in this checkpoint."
+    },
+    {
+      "path": "knowledge-packages/m13-reference-corpus",
+      "disposition": "Not a separate card: covered by Knowledge provider source prerequisites; rebuilding its hosted embeddings needs separate paid-service authorization."
+    },
+    {
+      "path": "knowledge-packages/agentpm-docs",
+      "disposition": "Not added: corpus preparation is linked in Knowledge docs; final v0.2 regeneration/publication remains M17E."
+    },
+    {
+      "path": "memory-packages/m16-reference-memory",
+      "disposition": "Not a separate card: companion Blueprint is covered by the Memory reference-provider entry."
+    },
+    {
+      "path": "profile-packages/incident-operator-style",
+      "disposition": "Not added as a duplicate standalone Profile; available through the Ops source composition, without a new authoring/runtime claim."
+    },
+    {
+      "path": "loop-packages/incident-response-loop",
+      "disposition": "Not added as a duplicate Loop; Ops application composition and existing Loop entries provide this goal."
+    },
+    {
+      "path": "agent-app-node",
+      "disposition": "Excluded as a legacy generic app under repo guidance; maintained Research/Ops/Devwork examples are preferred."
+    },
+    {
+      "path": "agent-app-python",
+      "disposition": "Excluded as a legacy generic app under repo guidance; maintained Research/Ops/Devwork examples are preferred."
+    }
+  ]
+}

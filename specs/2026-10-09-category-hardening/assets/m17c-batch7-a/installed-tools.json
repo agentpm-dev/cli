@@ -1,0 +1,332 @@
+[
+  {
+    "case": "init-consumer",
+    "command": [
+      "agentpm",
+      "init",
+      "--name",
+      "catalog-tool-consumer",
+      "--kind",
+      "agent"
+    ],
+    "exit": 0,
+    "stdout": "Created /private<workspace>/tool-consumer/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+    "stderr": "",
+    "seconds": 0.05
+  },
+  {
+    "case": "install-public-tools",
+    "command": [
+      "agentpm",
+      "install",
+      "--require-signature",
+      "--require-attestation",
+      "--machine"
+    ],
+    "exit": 0,
+    "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+    "stderr": "",
+    "seconds": 3.84
+  },
+  {
+    "case": "json-transform",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/json-transform@0.1.2",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"applied_operations\":[\"pluck\"],\"ok\":true,\"result\":{\"name\":\"Ada\"},\"validation_errors\":[]}\n",
+    "stderr": "",
+    "seconds": 0.07,
+    "input": {
+      "input": {
+        "user": {
+          "name": "Ada",
+          "role": "admin"
+        }
+      },
+      "operations": [
+        {
+          "op": "pluck",
+          "path": "user.name",
+          "as": "name"
+        }
+      ]
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "csv-query",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/csv-query@0.1.5",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"columns\":[\"name\",\"score\"],\"ok\":true,\"row_count\":1,\"rows\":[{\"name\":\"B\",\"score\":\"5\"}],\"summary\":{\"filtered\":true}}\n",
+    "stderr": "",
+    "seconds": 0.04,
+    "input": {
+      "csv_text": "name,score\nA,2\nB,5",
+      "filter": [
+        {
+          "column": "score",
+          "op": "gt",
+          "value": "2"
+        }
+      ]
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "sentiment-analysis",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/sentiment-analysis@0.1.6",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"label\":\"positive\",\"ok\":true,\"scores\":{\"compound\":0.8478,\"neg\":0.0,\"neu\":0.379,\"pos\":0.621}}\n",
+    "stderr": "",
+    "seconds": 0.11,
+    "input": {
+      "text": "This is wonderful and I love it!"
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "markdown-chunk",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/markdown-chunk@0.1.2",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"chunks\":[{\"char_count\":11,\"end_offset\":19,\"heading_path\":[\"Intro\"],\"id\":\"7b3b7bc2fa6e\",\"start_offset\":8,\"text\":\"Hello world\"}],\"metadata\":{\"chunk_count\":1,\"fallback_order\":[\"heading\",\"paragraph\",\"sentence\",\"window\"],\"max_chars\":1200,\"overlap\":150,\"strategy\":\"hybrid\"},\"ok\":true}\n",
+    "stderr": "",
+    "seconds": 0.05,
+    "input": {
+      "text": "# Intro\n\nHello world",
+      "strategy": "hybrid"
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "document-convert",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/document-convert@0.1.1",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"content\":\"# Hello Ada\\nLocal conversion fixture\",\"media_type\":\"text/html\",\"metadata\":{\"file_name\":\"sample.html\",\"line_count\":1,\"output_format\":\"markdown\",\"size_bytes\":49},\"ok\":true,\"path\":\"<workspace>/tool-consumer/sample.html\"}\n",
+    "stderr": "",
+    "seconds": 0.05,
+    "input": {
+      "path": "<workspace>/tool-consumer/sample.html",
+      "to_format": "markdown"
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "table-extract",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/table-extract@0.1.1",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"detected_count\":1,\"metadata\":{\"source_type\":\"html\",\"table_index\":0},\"ok\":true,\"tables\":[{\"columns\":[\"Name\"],\"rows\":[{\"Name\":\"Ada\"}]}],\"warnings\":[]}\n",
+    "stderr": "",
+    "seconds": 0.04,
+    "input": {
+      "html_text": "<table><tr><th>Name</th></tr><tr><td>Ada</td></tr></table>",
+      "source_type": "html"
+    },
+    "fixture_http_calls": [],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "web-page-extract",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/web-page-extract@0.1.4",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"canonical_url\":\"http://127.0.0.1:63226/index.html\",\"content\":\"Catalog fixture\\n\\n# Alpha launch\\n\\nA local readable page.\\n[Second page](http://127.0.0.1:63226/second)\",\"final_url\":\"http://127.0.0.1:63226/index.html\",\"format\":\"markdown\",\"links\":[{\"href\":\"http://127.0.0.1:63226/second\",\"text\":\"Second page\"}],\"metadata\":{\"content_chars\":100,\"source_bytes\":152,\"truncated\":false},\"ok\":true,\"title\":\"Catalog fixture\",\"url\":\"http://127.0.0.1:63226/index.html\"}\n",
+    "stderr": "",
+    "seconds": 0.11,
+    "input": {
+      "url": "http://127.0.0.1:63226/index.html",
+      "format": "markdown"
+    },
+    "fixture_http_calls": [
+      {
+        "method": "GET",
+        "path": "/index.html"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "robots-aware-crawl",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/robots-aware-crawl@0.1.3",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"errors\":[],\"metadata\":{\"max_depth\":1,\"max_pages\":2,\"respect_robots\":true},\"ok\":true,\"pages\":[{\"depth\":0,\"excerpt\":\"A local readable page.\",\"final_url\":\"http://127.0.0.1:63226/index.html\",\"links\":[{\"href\":\"http://127.0.0.1:63226/second\",\"text\":\"Second page\"}],\"title\":\"Catalog fixture\",\"url\":\"http://127.0.0.1:63226/index.html\"},{\"depth\":1,\"excerpt\":\"A local readable page.\",\"final_url\":\"http://127.0.0.1:63226/second\",\"links\":[{\"href\":\"http://127.0.0.1:63226/second\",\"text\":\"Second page\"}],\"title\":\"Catalog fixture\",\"url\":\"http://127.0.0.1:63226/second\"}],\"skipped\":[],\"visited_count\":2}\n",
+    "stderr": "",
+    "seconds": 0.11,
+    "input": {
+      "start_urls": [
+        "http://127.0.0.1:63226/index.html"
+      ],
+      "max_pages": 2,
+      "max_depth": 1,
+      "respect_robots": true
+    },
+    "fixture_http_calls": [
+      {
+        "method": "GET",
+        "path": "/robots.txt"
+      },
+      {
+        "method": "GET",
+        "path": "/index.html"
+      },
+      {
+        "method": "GET",
+        "path": "/second"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "summarize-text",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/summarize-text@0.1.11",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"ok\":true,\"summary\":\"A concise fixture summary.\"}\n",
+    "stderr": "",
+    "seconds": 1.07,
+    "input": {
+      "text": "A local note for the fixture",
+      "max_words": 50
+    },
+    "fixture_http_calls": [
+      {
+        "method": "POST",
+        "path": "/v1/chat/completions"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "translate-text",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/translate-text@0.1.5",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"ok\":true,\"translated\":\"Hola mundo\"}\n",
+    "stderr": "",
+    "seconds": 0.08,
+    "input": {
+      "text": "Hello world",
+      "target_language": "Spanish"
+    },
+    "fixture_http_calls": [
+      {
+        "method": "POST",
+        "path": "/v1/chat/completions"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "github-issues",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/github-issues@0.1.2",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"action\":\"list_issues\",\"issues\":[{\"assignees\":[],\"author\":\"fixture\",\"body\":\"Catalog fixture\",\"created_at\":\"2026-01-01T00:00:00Z\",\"labels\":[],\"number\":1,\"state\":\"open\",\"title\":\"Fixture issue\",\"updated_at\":\"2026-01-01T00:00:00Z\",\"url\":\"http://fixture.invalid/issue/1\"}],\"metadata\":{\"per_page\":20,\"state\":\"open\"},\"ok\":true,\"repository\":\"example/catalog\"}\n",
+    "stderr": "",
+    "seconds": 0.1,
+    "input": {
+      "action": "list_issues",
+      "owner": "example",
+      "repo": "catalog",
+      "state": "open"
+    },
+    "fixture_http_calls": [
+      {
+        "method": "GET",
+        "path": "/github/repos/example/catalog/issues?state=open&per_page=20"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  },
+  {
+    "case": "slack-post-message",
+    "command": [
+      "agentpm",
+      "run",
+      "@zack/slack-post-message@0.1.3",
+      "--input-file",
+      "input.json"
+    ],
+    "exit": 0,
+    "stdout": "{\"action\":\"post_message\",\"channel\":\"C_FIXTURE\",\"message\":{\"blocks\":[],\"text\":\"Local fixture only\",\"user\":null},\"metadata\":{\"threaded\":false},\"ok\":true,\"ts\":\"1234.5678\"}\n",
+    "stderr": "",
+    "seconds": 0.11,
+    "input": {
+      "action": "post_message",
+      "channel": "C_FIXTURE",
+      "text": "Local fixture only"
+    },
+    "fixture_http_calls": [
+      {
+        "method": "POST",
+        "path": "/slack/chat.postMessage"
+      }
+    ],
+    "scope": "Actual installed release invocation; service calls, where present, redirected to loopback fixture only; no paid/live service execution"
+  }
+]

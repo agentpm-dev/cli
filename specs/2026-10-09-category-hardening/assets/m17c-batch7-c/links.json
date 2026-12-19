@@ -1,0 +1,2250 @@
+[
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/agent-packages"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/cli"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/agent-packages"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/examples"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/cli"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "",
+    "href": "/docs/v0.2/reference/sdk/node"
+  },
+  {
+    "source": "start/try-an-agent-package",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "start/try-an-agent-package",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "#recorded-report"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "#full-event-trace"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "start/understand-your-first-run",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/reference/cli/install-cli"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "start/build-an-agent-package",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "start/from-a-template",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "start/from-a-template",
+    "href": "/docs/v0.2/templates/author"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/agent-package-management"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/artifact-types"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/artifact-types"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/agent-packages",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/agent-packages"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/knowledge"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "concepts/artifact-types",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/knowledge"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/reference/cli/run"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/reference/tool-execution"
+  },
+  {
+    "source": "concepts/choose-a-component",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/artifact-types#components-independently-reusable-parts"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/memory-contracts"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/components/loops/author"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/concepts/artifact-types"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/composition",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/agent-package-management"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/discover-packages"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/agent-package-management"
+  },
+  {
+    "source": "concepts/lifecycle",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/security/package-health"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/security/signing"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/docs/v0.2/reference/cli/harness"
+  },
+  {
+    "source": "concepts/validity-and-readiness",
+    "href": "/standards/agentpm/1.0.0"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/cli/run"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/tool-execution#defining-inputs-and-outputs-json-schema"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/components/tools/author"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/reference/tool-execution"
+  },
+  {
+    "source": "components/tools",
+    "href": "/standards/agentpm/1.0.0#tool-execution-contracts"
+  },
+  {
+    "source": "components/tools",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/reference/cli/install-cli"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "components/tools/author",
+    "href": "/standards/agentpm/1.0.0#tool-execution-contracts"
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/skills",
+    "href": "/standards/agentpm/1.0.0#5-skills-and-inherited-tools"
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "components/skills",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/context"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/agentpm-docs"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/context"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/standards/agentpm/1.0.0#8-knowledge"
+  },
+  {
+    "source": "components/knowledge",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "components/knowledge/context",
+    "href": "/standards/agentpm/1.0.0#8-knowledge"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/agentpm-docs"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/agentpm-docs/scripts/build_corpus.py"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/agentpm-docs/scripts/openai_embeddings.py"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/docs/v0.2/components/knowledge"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/knowledge/vector",
+    "href": "/standards/agentpm/1.0.0#apds-know-003"
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/concepts/choose-a-component#knowledge-or-memory-blueprint"
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/reference/memory-contracts"
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#apds-mem-013"
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#apds-mem-003"
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/components/memory/lifecycle"
+  },
+  {
+    "source": "components/memory",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/memory",
+    "href": "/standards/agentpm/1.0.0#9-memory-blueprints-spaces-and-lifecycle-operations"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/components/memory#author-and-build-a-blueprint"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-008"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-009"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-011"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/standards/agentpm/1.0.0#apds-mem-010"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "components/memory/lifecycle",
+    "href": "/docs/v0.2/reference/memory-contracts"
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "components/profiles",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "components/profiles",
+    "href": "/standards/agentpm/1.0.0#7-instruction-profiles"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/loops/author"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/components/loops/author"
+  },
+  {
+    "source": "components/loops",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "components/loops",
+    "href": "/standards/agentpm/1.0.0#6-loops-and-authored-orchestration"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#apds-loop-005"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#apds-loop-006"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "components/loops/author",
+    "href": "/standards/agentpm/1.0.0#6-loops-and-authored-orchestration"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/templates/8b738be0-596e-404f-b053-086ff4d7cfea/v0.1.1/overview"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/templates/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/v0.1.2/overview"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/tools/9462ad49-3ce6-4626-888f-f2ce446f940f/v0.1.1/overview"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/v0.1.11/overview"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/cli-automation-worker"
+  },
+  {
+    "source": "templates/use",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-minimal-agent"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/templates/author"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "templates/use",
+    "href": "/docs/v0.2/reference/cli/new"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "templates/author",
+    "href": "https://agentpackagemanager.com/tools/9462ad49-3ce6-4626-888f-f2ce446f940f/v0.1.1/overview"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "templates/author",
+    "href": "/standards/agentpm/1.0.0#10-templates-and-project-scaffolding"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "templates/author",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/support-assistant-workspace"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/agent-app-support-assistant-workspace/agentpm.workspace.json"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/cli/lint#older-local-manifests"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/templates/author"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/cli/new"
+  },
+  {
+    "source": "templates/workspace",
+    "href": "/docs/v0.2/reference/manifest"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/explore"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/reference/registry-discovery"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/agent-packages"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/knowledge"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/security/package-health"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/private-packages"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "workflows/discover-packages",
+    "href": "/docs/v0.2/workflows/share-an-agent-package"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/discover-packages"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install-cli"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/security/package-health"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/private-packages"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/reference/tool-execution"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/concepts/validity-and-readiness"
+  },
+  {
+    "source": "workflows/install-and-update",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/start/build-an-agent-package"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/components/tools/author"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/templates/author"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/private-packages"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/signIn"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/profile#namespaces"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/login"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/concepts/choose-a-component"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/templates/author"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/security/signing"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-new-version"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/workflows/share-an-agent-package"
+  },
+  {
+    "source": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/release-integrity"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/share-an-agent-package"
+  },
+  {
+    "source": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/discover-packages"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/private-packages"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/release-integrity"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/package"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/security/signing"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/security/pats"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/publish"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/publishing"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/.github/workflows/publish-native-example.yml"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/publishing/README.md"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/package"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/reference/cli/publish"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "workflows/publish-from-ci",
+    "href": "/docs/v0.2/workflows/publish-new-version"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "https://agentpackagemanager.com/pricing"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/signIn"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/profile#billing"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/profile#namespaces"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/reference/cli/login"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/pats"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/namespaces"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/pats"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/security/package-health"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "workflows/private-packages",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "#call-one-tool-without-harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node#2-inspect-an-agent-package-and-every-kind"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python#2-inspect-an-agent-package-and-every-kind"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/mcp#1-use-an-existing-mcp-server-inside-harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/deploy"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "https://agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/reference/cli/install-cli"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "run/choose-integration",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://agentpackagemanager.com/templates/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/v0.1.2/overview"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/providers#knowledge-connect-an-existing-retrieval-backend"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-minimal-agent"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/understand-runs#capture-a-real-multi-run-session"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/reference/cli/harness"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/harness",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "#reproduce-the-capture"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/understand-runs",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-python"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/configure-harness",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/node",
+    "href": "https://www.npmjs.com/package/@agentpm/sdk"
+  },
+  {
+    "source": "run/node",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/node",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node"
+  },
+  {
+    "source": "run/node",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/node",
+    "href": "/docs/v0.2/reference/sdk/node"
+  },
+  {
+    "source": "run/python",
+    "href": "https://pypi.org/project/agentpm/"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/tools/af5f8bac-47b6-44f8-878e-171c6e842392/v0.1.1/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-python"
+  },
+  {
+    "source": "run/python",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/python",
+    "href": "/docs/v0.2/reference/sdk/python"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-mcp-bridge"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/cli/serve"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://developers.openai.com/codex/mcp/"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/components/memory#what-the-reference-harness-supports"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-provider-lab"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://www.npmjs.com/package/@agentpm/sdk"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/m13-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/m13-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/m16-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/memory-packages/m16-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/python-dependencies"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/python-dependencies#networks-proxies-and-preprovisioned-hosts"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/run/troubleshooting"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/cli/install"
+  },
+  {
+    "source": "run/deploy",
+    "href": "/docs/v0.2/reference/release-integrity"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/workflows/install-and-update"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/choose-integration#call-one-tool-without-harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/deploy"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "mailto:support@agentpackagemanager.com"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/reference/cli/harness"
+  },
+  {
+    "source": "run/troubleshooting",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples"
+  },
+  {
+    "source": "examples",
+    "href": "/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/json-transform"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/devwork-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/start/try-an-agent-package"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/start/understand-your-first-run"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-minimal-agent"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/harness"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-minimal-agent"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/csv-query"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/sentiment-analysis"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/python-dependencies"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/markdown-chunk"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/document-convert"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/context"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/table-extract"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/web-page-extract"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/robots-aware-crawl"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/validate-order"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools/author"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/python-dependencies"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/summarize-text"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/python-dependencies"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/translate-text"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/github-issues"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/slack-post-message"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/tools"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/incident-handoff-checklist"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/issue-triage-playbook"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/research-brief-playbook"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/slack-status-update"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/support-response-handbook"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/context"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/devwork-maintainer-guide"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/support-customer-state"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/conversation-continuity"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/memory/lifecycle"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/devwork-maintainer-state"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/memory"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/devwork-maintainer-style"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/support-response-style"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/profiles"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/support-escalation-loop"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/loops/author"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/react-loop"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/loops"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/devwork-triage-loop"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/loops/author"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/research-node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/ops-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-cli-automation-worker"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/start/from-a-template"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/cli-automation-worker"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-research-node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/research-assistant-node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-ops-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/triage-worker-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-support-assistant-workspace"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/workspace"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/support-assistant-workspace"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-mcp-tool-server"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/mcp-tool-server"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/templates/use"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-node"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/understand-runs"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-devwork-python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/choose-integration"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/concepts/composition"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-mcp-bridge"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-mcp-bridge"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-workflow-slack-post-message"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/cli/export"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/skills"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/mcp"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-embedding-provider"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-embedding-provider"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-provider-lab"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-provider-lab"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/m13-reference-providers"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/knowledge/vector"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/knowledge-formats"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/m16-reference-providers"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/components/memory/lifecycle"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/memory-contracts"
+  },
+  {
+    "source": "examples",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/publishing"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/workflows/publish-from-ci"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/workflows/publish"
+  },
+  {
+    "source": "examples",
+    "href": "/docs/v0.2/reference/release-integrity"
+  }
+]

@@ -1,0 +1,9 @@
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 9ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2354ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 354ms
+
+ Test Files  154 passed (154)
+      Tests  1261 passed (1261)
+   Start at  20:35:29
+   Duration  18.99s (transform 9.05s, setup 16.97s, collect 48.60s, tests 56.92s, environment 61.05s, prepare 10.84s)
+

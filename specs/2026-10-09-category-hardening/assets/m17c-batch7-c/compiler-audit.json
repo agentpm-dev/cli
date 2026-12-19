@@ -1,0 +1,27 @@
+{
+  "compiler": "agentpm-docs-edition-5",
+  "revision": "m17c-batch7-examples-007",
+  "digest": "3051180542b16863ed7125344cc09089a78afca76f76bc158397f2e9c70a6488",
+  "repeat_compile_same_digest": true,
+  "pages": 85,
+  "authored_pages": 44,
+  "scaffold_pages": 41,
+  "catalog_entries": 46,
+  "catalog_scaffold": false,
+  "ledger_sources": 58,
+  "historical_routes": 59,
+  "meaningful_fragments": 715,
+  "static_historical_headings": 691,
+  "dynamic_historical_fragments": 12,
+  "additional_aliases": 12,
+  "matrix_rows_including_roots": 774,
+  "unchanged_prior_batches_and_archived_v01": true,
+  "example_source_sections": 19,
+  "canonical_legacy_routes": [
+    "security/namespaces",
+    "security/pats",
+    "security/package-health"
+  ],
+  "reference_export_reserved": true,
+  "scope": "Batch 7 practical catalog/source retention complete; Security/Reference scaffolds, M17D/E and final all-source factual retention/publication remain later work."
+}

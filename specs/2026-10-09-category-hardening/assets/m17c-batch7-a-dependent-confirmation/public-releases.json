@@ -1,0 +1,98 @@
+[
+  {
+    "name": "@zack/incident-response-loop",
+    "version": "0.1.1",
+    "tool_id": "7479eca7-74d5-4a15-be5d-9c5db79276db",
+    "tool_version_id": 180,
+    "url": "https://api.agentpackagemanager.com/tools/7479eca7-74d5-4a15-be5d-9c5db79276db/0.1.1",
+    "manifest_sha256": "74a2390d1192eda68408230af4bfa2b3f0c982c7a4b284d1625d65aee5db6c9e",
+    "readme_sha256": "f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/incident-operator-style",
+    "version": "0.1.1",
+    "tool_id": "94c8089b-0824-4fa5-83ae-f0829d27c21e",
+    "tool_version_id": 181,
+    "url": "https://api.agentpackagemanager.com/tools/94c8089b-0824-4fa5-83ae-f0829d27c21e/0.1.1",
+    "manifest_sha256": "76fba7f5fbae892d7e09bb79876167d4e4bae5276797463805509ebf32fb983f",
+    "readme_sha256": "c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/ops-console",
+    "version": "0.1.7",
+    "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+    "tool_version_id": 182,
+    "url": "https://api.agentpackagemanager.com/tools/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/0.1.7",
+    "manifest_sha256": "a4f795ca39b806a63afe27034d5576c70d3b6dbc3240700ba867eb1b7ff615cc",
+    "readme_sha256": "ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/harness-sdk-host-python",
+    "version": "0.1.3",
+    "tool_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+    "tool_version_id": 183,
+    "url": "https://api.agentpackagemanager.com/tools/890cd558-6087-4cef-9315-cfc17a7251c4/0.1.3",
+    "manifest_sha256": "b4a053e0716722ffa1461d16f18d8039d6e3bcdbe9040726d8f436d9e7b21080",
+    "readme_sha256": "e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/harness-provider-lab",
+    "version": "0.1.3",
+    "tool_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+    "tool_version_id": 184,
+    "url": "https://api.agentpackagemanager.com/tools/c6f1384f-2d2c-4961-9f03-7b0e6ddb744d/0.1.3",
+    "manifest_sha256": "82c218880dd38b3f490829c39e9377696d3a8955aeb8a64e4a253b1f56361a42",
+    "readme_sha256": "142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/harness-mcp-bridge",
+    "version": "0.1.2",
+    "tool_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+    "tool_version_id": 185,
+    "url": "https://api.agentpackagemanager.com/tools/d65f3565-60fe-4ecc-a5e6-12f0b3af596d/0.1.2",
+    "manifest_sha256": "05ff1cd5fca2493c2745bc2b86e3b964b49e3e8875fd48a00da4609c8e38ed32",
+    "readme_sha256": "314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/support-assistant-workspace",
+    "version": "0.1.10",
+    "tool_id": "5973a426-7300-481c-8f00-349587e410e1",
+    "tool_version_id": 186,
+    "url": "https://api.agentpackagemanager.com/tools/5973a426-7300-481c-8f00-349587e410e1/0.1.10",
+    "manifest_sha256": "46e6c60314aa8014ddd24998a6d2dc2daec6cc9892dea222e993bde9b4180653",
+    "readme_sha256": "bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  },
+  {
+    "name": "@zack/triage-worker-python",
+    "version": "0.1.5",
+    "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "tool_version_id": 187,
+    "url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.5",
+    "manifest_sha256": "55b86ea20fb1e85ccdefea3d04308f98f39f232c6f53f79b5fac8c28cdd4d583",
+    "readme_sha256": "35907a21831a82b2ddb6c9258b948c699224ba28bffa845b7acd798563d9c33d",
+    "signed_metadata": true,
+    "public_anonymous_read": true,
+    "matches_prepared_source": true
+  }
+]

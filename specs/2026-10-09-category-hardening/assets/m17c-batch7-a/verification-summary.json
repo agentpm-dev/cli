@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "checkpoint": "M17C Batch 7 A",
+  "recorded_local_date": "2026-12-18",
+  "candidate_count": 46,
+  "statuses": {
+    "illustrative": 7,
+    "fixture-verified": 38,
+    "live-executed": 1
+  },
+  "published_manifests_identical": 29,
+  "template_pairs_generated": 11,
+  "local_corrected_cli_template_checks": 6,
+  "published_authoring_decisions": 7,
+  "published_template_env_decisions": 2,
+  "source_revision": "fe40135aa4a43556ab3cd05a655f6c4eb358b407",
+  "source_branch": "docs/m17c-batch7-example-usability",
+  "source_pr": null,
+  "source_pr_note": "No PR at owner direction; source correction commit was already pushed before that instruction. Further commits/pushes belong to the owner.",
+  "new_paid_requests": 0,
+  "new_publications": 0,
+  "public_latest_edition": "v0.1",
+  "owner_acceptance": "pending",
+  "checkpoint_b_started": false,
+  "registry_docs_tests": {
+    "passed": 119,
+    "subtests_passed": 422,
+    "failed": 0
+  },
+  "registry_quality_checks": [
+    "black",
+    "isort",
+    "flake8",
+    "pylint",
+    "mypy",
+    "bandit",
+    "pyupgrade"
+  ],
+  "preview_refreshed": true
+}

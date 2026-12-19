@@ -1,0 +1,31 @@
+{
+  "branch": "docs/m17c-batch7-example-usability",
+  "base": "6777a1d903e3c1d4ccfb1b6f3534527943ca31db",
+  "commit": "fe40135aa4a43556ab3cd05a655f6c4eb358b407",
+  "protected_published_paths_unchanged": true,
+  "files": [
+    "app-harness-embedding-provider/README.md",
+    "app-harness-embedding-provider/agent.json",
+    "app-harness-embedding-provider/agent.lock",
+    "app-harness-embedding-provider/src/main.ts",
+    "app-harness-mcp-bridge/README.md",
+    "app-harness-mcp-bridge/agent.json",
+    "app-harness-mcp-bridge/agent.lock",
+    "app-harness-minimal-agent/README.md",
+    "app-harness-provider-lab/README.md",
+    "app-harness-sdk-host-node/README.md",
+    "app-harness-sdk-host-node/agent.json",
+    "app-harness-sdk-host-node/agent.lock",
+    "app-harness-sdk-host-node/src/main.ts",
+    "app-harness-sdk-host-python/README.md",
+    "app-harness-sdk-host-python/agent.json",
+    "app-harness-sdk-host-python/agent.lock",
+    "skill-workflow-slack-post-message/README.md",
+    "skill-workflow-slack-post-message/agent.json",
+    "skill-workflow-slack-post-message/agent.lock",
+    "tools-python/validate-order/README.md",
+    "tools-python/validate-order/agent.json",
+    "app-harness-embedding-provider/tests/env-file.mjs",
+    "app-harness-sdk-host-node/tests/env-file.mjs"
+  ]
+}

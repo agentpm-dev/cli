@@ -1,0 +1,169 @@
+{
+  "worker": {
+    "id": "cli-automation-worker",
+    "command": [
+      "bash",
+      "scripts/run-daily-brief.sh"
+    ],
+    "exit": 0,
+    "stdout": "[1/3] Converting source document...\n[2/3] Preparing summarize-text input...\n[3/3] Running summarization and writing markdown brief...\nWrote brief to /private<workspace>/development/cli-automation-worker/outputs/daily-brief.md\n",
+    "stderr": "",
+    "scope": "Actual source shell workflow; real installed Tools, OpenAI request redirected to loopback fixture only.",
+    "output": "# zack-worker\n\nSource: sample-inputs/daily-notes.md\n\nA concise fixture summary.\n",
+    "fixture_calls": [
+      {
+        "path": "/v1/chat/completions",
+        "messages": 2
+      }
+    ]
+  },
+  "mcp": {
+    "id": "mcp-tool-server",
+    "command": [
+      "/opt/homebrew/bin/agentpm",
+      "serve",
+      "--mcp",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "49338"
+    ],
+    "responses": [
+      {
+        "method": "initialize",
+        "response": {
+          "id": 1,
+          "jsonrpc": "2.0",
+          "result": {
+            "capabilities": {
+              "tools": {
+                "listChanged": false
+              }
+            },
+            "protocolVersion": "2025-03-26",
+            "serverInfo": {
+              "name": "agentpm",
+              "version": "0.1.48"
+            }
+          }
+        }
+      },
+      {
+        "method": "tools/list",
+        "response": {
+          "id": 2,
+          "jsonrpc": "2.0",
+          "result": {
+            "tools": [
+              {
+                "description": "Convert local documents into normalized markdown or plain text with lightweight metadata.",
+                "inputSchema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "extract_metadata": {
+                      "default": true,
+                      "description": "Whether to include file and conversion metadata in the output.",
+                      "type": "boolean"
+                    },
+                    "path": {
+                      "description": "Path to the local document to convert.",
+                      "type": "string"
+                    },
+                    "to_format": {
+                      "default": "markdown",
+                      "description": "Desired output format for the converted document.",
+                      "enum": [
+                        "markdown",
+                        "text"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "path"
+                  ],
+                  "type": "object"
+                },
+                "name": "zack__document_convert"
+              },
+              {
+                "description": "Summarize long text to a concise abstract.",
+                "inputSchema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "max_words": {
+                      "default": 200,
+                      "maximum": 1000,
+                      "minimum": 50,
+                      "type": "integer"
+                    },
+                    "text": {
+                      "description": "The text to be summarized",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text"
+                  ],
+                  "type": "object"
+                },
+                "name": "zack__summarize_text"
+              },
+              {
+                "description": "Translate text into a target language using LLM.",
+                "inputSchema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "target_language": {
+                      "description": "The language to translate the text into",
+                      "type": "string"
+                    },
+                    "text": {
+                      "description": "The text to be translated",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "target_language"
+                  ],
+                  "type": "object"
+                },
+                "name": "zack__translate_text"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "method": "tools/call",
+        "response": {
+          "id": 3,
+          "jsonrpc": "2.0",
+          "result": {
+            "content": [
+              {
+                "text": "{\"content\":\"# Hello MCP\\n\\nThis is a sample local document for the generated MCP server template.\\n\\nUse it to test:\\n\\n- `document-convert`\\n- `summarize-text`\\n- `translate-text`\\n\\nThe goal is to provide one low-friction local file that proves the server can expose useful tools before you wire it into a real client.\\n\",\"media_type\":\"text/markdown\",\"metadata\":{\"file_name\":\"hello.md\",\"line_count\":11,\"output_format\":\"markdown\",\"size_bytes\":299},\"ok\":true,\"path\":\"<workspace>/development/mcp-tool-server/sample-inputs/hello.md\"}",
+                "type": "text"
+              }
+            ],
+            "isError": false,
+            "structuredContent": {
+              "content": "# Hello MCP\n\nThis is a sample local document for the generated MCP server template.\n\nUse it to test:\n\n- `document-convert`\n- `summarize-text`\n- `translate-text`\n\nThe goal is to provide one low-friction local file that proves the server can expose useful tools before you wire it into a real client.\n",
+              "media_type": "text/markdown",
+              "metadata": {
+                "file_name": "hello.md",
+                "line_count": 11,
+                "output_format": "markdown",
+                "size_bytes": 299
+              },
+              "ok": true,
+              "path": "<workspace>/development/mcp-tool-server/sample-inputs/hello.md"
+            }
+          }
+        }
+      }
+    ],
+    "scope": "Actual source MCP HTTP server, initialize/list/local document conversion. No external model request or token needed for conversion."
+  }
+}

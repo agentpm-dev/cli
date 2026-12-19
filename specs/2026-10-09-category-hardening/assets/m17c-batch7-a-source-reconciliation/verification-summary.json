@@ -1,0 +1,39 @@
+{
+  "source_revision": "90ad39a6e481cc86ba66e6bd921abcc72fbb35f0",
+  "entries": 46,
+  "public_source_links_verified": 57,
+  "statuses": {
+    "fixture-verified": 45,
+    "live-executed": 1
+  },
+  "updated_component_refs": [
+    "conversation-continuity",
+    "incident-handoff-checklist",
+    "react-loop",
+    "support-customer-state",
+    "support-escalation-loop",
+    "support-response-handbook",
+    "support-response-style"
+  ],
+  "updated_template_refs": [
+    "harness-embedding-provider",
+    "harness-mcp-bridge",
+    "harness-provider-lab",
+    "harness-sdk-host-node",
+    "harness-sdk-host-python",
+    "support-assistant-workspace",
+    "triage-worker-python"
+  ],
+  "owner_checkpoint_a_approval": "Passed; owner-confirmed after Examples push on 2026-12-18",
+  "checkpoint_b_started": false,
+  "historical_evidence": "Original audit/preparation/publication captures preserved; current reconciliation records supersede their pending gates.",
+  "registry_docs_tests": {
+    "passed": 119,
+    "subtests_passed": 422,
+    "failed": 0
+  },
+  "compiler_digest": "c9cb9d21fdaba38af3f10095e0dbfd2930806418193640b68f3d11c56fb97ff3",
+  "preview_refreshed": true,
+  "public_latest_edition": "v0.1",
+  "staged_edition": "v0.2"
+}

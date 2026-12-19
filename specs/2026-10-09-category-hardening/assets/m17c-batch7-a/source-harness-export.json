@@ -1,0 +1,316 @@
+{
+  "scope": "Source app, unchanged Harness configuration and actual managed exports; exact installed Tool invoked through MCP. No paid model or backend call.",
+  "initialize": {
+    "mcp_exports": [
+      {
+        "endpoint": "http://127.0.0.1:50212/mcp",
+        "host": "127.0.0.1",
+        "id": "authored-tools",
+        "port": 50212,
+        "state": "ready",
+        "tools": [
+          "@zack/csv-query",
+          "@zack/json-transform"
+        ]
+      }
+    ],
+    "preflight": {
+      "apds": {
+        "artifacts": [
+          {
+            "artifact_id": "loop:@zack/react-loop@0.1.0",
+            "evaluated_rules": [],
+            "file": ".agentpm/loops/zack/react-loop/0.1.0/agent.json",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "legacy_inferred",
+            "status": "legacy_inferred",
+            "unevaluated": [
+              "APDS-ID-001"
+            ]
+          },
+          {
+            "artifact_id": "local:agent",
+            "evaluated_rules": [
+              "APDS-BIND-001",
+              "APDS-BIND-002",
+              "APDS-BIND-005",
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-002",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-LOOP-001",
+              "APDS-LOOP-002",
+              "APDS-LOOP-005",
+              "APDS-LOOP-006",
+              "APDS-TOOL-002"
+            ],
+            "file": "agent.json",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "status": "conformant",
+            "unevaluated": []
+          },
+          {
+            "artifact_id": "tool:@zack/csv-query@0.1.5",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TOOL-002"
+            ],
+            "file": ".agentpm/tools/zack/csv-query/0.1.5/agent.json",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "status": "conformant",
+            "unevaluated": []
+          },
+          {
+            "artifact_id": "tool:@zack/json-transform@0.1.2",
+            "evaluated_rules": [
+              "APDS-GRAPH-001",
+              "APDS-GRAPH-003",
+              "APDS-ID-001",
+              "APDS-ID-002",
+              "APDS-ID-003",
+              "APDS-TOOL-002"
+            ],
+            "file": ".agentpm/tools/zack/json-transform/0.1.2/agent.json",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "status": "conformant",
+            "unevaluated": []
+          }
+        ],
+        "checked_levels": [
+          "standalone",
+          "resolved"
+        ],
+        "runner_evaluated": false,
+        "status": "legacy_inferred"
+      },
+      "diagnostics": [
+        {
+          "code": "legacy_standard_inferred",
+          "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.",
+          "severity": "info"
+        }
+      ],
+      "harness_support": "supported",
+      "local_readiness": "ready",
+      "mcp_exports": {
+        "enabled": true,
+        "host": "127.0.0.1",
+        "restart": {
+          "backoff_ms": 250,
+          "max_attempts": 1
+        },
+        "surfaces": [
+          {
+            "id": "authored-tools",
+            "tools": [
+              "@zack/csv-query",
+              "@zack/json-transform"
+            ]
+          }
+        ]
+      },
+      "mcp_imports": {
+        "enabled": true,
+        "servers": [
+          {
+            "env": [
+              "MCP_BRIDGE_AUTHORIZATION"
+            ],
+            "headers": [
+              "X-AgentPM-Workspace",
+              "Authorization"
+            ],
+            "id": "bridge-search",
+            "request_timeout_ms": null,
+            "restart": null,
+            "scope": "[redacted]",
+            "startup_timeout_ms": null,
+            "tools": [
+              "lookup"
+            ],
+            "transport": "http"
+          }
+        ]
+      },
+      "status": "ready",
+      "supported_standards": [
+        {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "required_host_services": [],
+    "session": {
+      "protocol": "agentpm-harness-machine",
+      "version": 1
+    }
+  },
+  "responses": [
+    {
+      "method": "initialize",
+      "response": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "result": {
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "protocolVersion": "2025-03-26",
+          "serverInfo": {
+            "name": "agentpm",
+            "version": "0.1.48"
+          }
+        }
+      }
+    },
+    {
+      "method": "tools/list",
+      "response": {
+        "id": 2,
+        "jsonrpc": "2.0",
+        "result": {
+          "tools": [
+            {
+              "description": "Query CSV data with structured filter, sort, select, and aggregate operations.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "aggregations": {
+                    "description": "Aggregate computations to run over the filtered rows or groups.",
+                    "items": {
+                      "description": "An aggregation object such as count, sum, avg, min, or max.",
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "csv_text": {
+                    "description": "Raw CSV content to query directly. Provide either csv_text or path.",
+                    "type": "string"
+                  },
+                  "filter": {
+                    "description": "Filter conditions applied before grouping, sorting, and limiting.",
+                    "items": {
+                      "description": "A filter object with at least column, op, and value fields.",
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "group_by": {
+                    "description": "Columns to group by before computing aggregations.",
+                    "items": {
+                      "description": "Name of a CSV column to group rows by.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "limit": {
+                    "description": "Maximum number of rows to return after all other operations.",
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "path": {
+                    "description": "Path to a local CSV file to query. Provide either path or csv_text.",
+                    "type": "string"
+                  },
+                  "select": {
+                    "description": "Subset of columns to keep in the returned rows.",
+                    "items": {
+                      "description": "Name of a CSV column to include in the output.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "sort": {
+                    "description": "Sort operations applied in order.",
+                    "items": {
+                      "description": "A sort object with column and optional direction fields.",
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "name": "zack__csv_query"
+            },
+            {
+              "description": "Apply deterministic transformation operations to JSON objects and arrays.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "input": {
+                    "description": "Input JSON value to transform. Can be an object, array, or primitive."
+                  },
+                  "operations": {
+                    "description": "Ordered list of transformation operations to apply to the input value.",
+                    "items": {
+                      "description": "An operation object such as pick, rename, set, delete, flatten, pluck, or filter_array.",
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "input",
+                  "operations"
+                ],
+                "type": "object"
+              },
+              "name": "zack__json_transform"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "tools/call",
+      "response": {
+        "id": 3,
+        "jsonrpc": "2.0",
+        "result": {
+          "content": [
+            {
+              "text": "{\"applied_operations\":[\"pluck\"],\"ok\":true,\"result\":{\"name\":\"Ada\"},\"validation_errors\":[]}",
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "applied_operations": [
+              "pluck"
+            ],
+            "ok": true,
+            "result": {
+              "name": "Ada"
+            },
+            "validation_errors": []
+          }
+        }
+      }
+    }
+  ]
+}

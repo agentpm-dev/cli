@@ -1,0 +1,22 @@
+{
+  "owner_reported_all_published": true,
+  "exact_public_manifests_and_readmes_match_preparation": 9,
+  "public_releases_signed_metadata": 9,
+  "fresh_cli_created_component_consumers": 7,
+  "required_signature_and_attestation_installs": 7,
+  "frozen_replays": 7,
+  "published_python_sdk": "0.1.18",
+  "sdk_loads": 7,
+  "installed_component_files_match_source": true,
+  "exact_published_template_generations": 2,
+  "resolved_loop": "@zack/react-loop@0.1.1; standard_origin declared",
+  "generated_payloads_match_preparation": true,
+  "template_tests_passed": 8,
+  "template_builds_passed": 2,
+  "node_host_run": "ended with three deterministic model callbacks",
+  "embedding_host": "No-key preflight correctly diagnoses missing OpenAI model credential; no paid Run",
+  "builder_publications": 0,
+  "commits_pushes_prs": 0,
+  "catalog_source_pin_refresh": "Pending owner commit/push of new example source; do not claim unpublished Git SHA is accessible",
+  "next_group": "Six remaining published dependents; two of the original eight were completed in this first group"
+}

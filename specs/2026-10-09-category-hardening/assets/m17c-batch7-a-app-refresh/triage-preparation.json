@@ -1,0 +1,111 @@
+{
+  "name": "@zack/triage-worker-python",
+  "version": "0.1.6",
+  "runs": [
+    {
+      "command": ["/opt/homebrew/bin/agentpm", "lint", "--strict"],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict",
+        "--apds",
+        "packaged",
+        "--package-root",
+        "."
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "command": ["/opt/homebrew/bin/agentpm", "publish", "--dry-run", "--strict"],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/triage-worker-python-0.1.6.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 fc75332462335ac57aa708f8bc454597c5beb9cd5d25026be4ecb0ca01a595ce)\n\u2713 License: MIT\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "package",
+        "--strict",
+        "--machine",
+        "--output",
+        "<verification-workspace>/triage-followup/artifact"
+      ],
+      "exit": 0,
+      "stdout": "{\"build\":{\"artifact_path\":\"triage-worker-python-0.1.6.tar.gz\",\"artifact_sha256\":\"sha256:e1ff7f8423a41a51b3490379a5f41d820ef73b2112dade8f5a17d7d55327f354\",\"artifact_size\":9909,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:d874b295762c5e45cb2f193a9c650b57237de091503dc7e65734a5fa88bfe1e8\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"triage-worker-python\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[{\"name\":\"@zack/ops-console\",\"version\":\"0.1.7\"}],\"tools\":[{\"name\":\"@zack/summarize-text\",\"version\":\"0.1.11\"}]},\"display_name\":\"Python Triage Worker\",\"entrypoints\":[{\"command\":\"uv sync\",\"label\":\"Install Python dependencies\"},{\"command\":\"cp .env.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"uv run python -m dotenv -f .env.local run -- python -m app.main\",\"label\":\"Run the triage worker\"},{\"command\":\"uv run python -m unittest discover -s tests -p 'test_*.py'\",\"label\":\"Run the scaffold tests\"}],\"execution_surfaces\":[\"python-sdk\"],\"files_root\":\"template\",\"stack\":[\"python\"],\"use_case\":\"team-ops\",\"variables\":[{\"default\":\"triage-worker\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"description\":\"Human-readable label used in the generated README and terminal banner.\",\"name\":\"worker_label\",\"required\":true},{\"default\":\"Operations\",\"description\":\"Team name referenced in the generated README, prompts, and system instructions.\",\"name\":\"team_name\",\"required\":true},{\"default\":\"fixtures/incidents.csv\",\"description\":\"Default local incident fixture path referenced in the generated README and runtime prompt examples.\",\"name\":\"input_path\",\"required\":true}]},\"version\":\"0.1.6\"},\"readme\":{\"content\":\"# triage-worker-python\\n\\n`triage-worker-python` is a published AgentPM workflow template for bootstrapping a Python SDK triage worker project.\\n\\nIt generates a local project that:\\n\\n- installs the published `@zack/ops-console` agent package through AgentPM\\n- installs one extra direct tool through the generated root `agent.json`\\n- loads the published agent with the AgentPM Python SDK\\n- reads that agent's direct `resolvedTools`, then loads the published Skills from `resolvedSkills` and each Skill's `resolvedTools` at runtime\\n- separately loads the extra direct tool from the generated local manifest\\n\\n## SDK compatibility update\\n\\nVersion **0.1.6** generates apps with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). This release preserves the SDK interfaces and updates the declared package dependencies.\\n\\n## Runtime story\\n\\nThe intended flow for this template is:\\n\\n- first run:\\n  - start with the local incidents fixture included in the scaffold\\n  - prove the worker can do useful triage without GitHub or Slack credentials (a configured model and `OPENAI_API_KEY` are still required)\\n- second step:\\n  - add `GITHUB_TOKEN` and optionally `SLACK_BOT_TOKEN`\\n  - let the same worker compare the local incident picture to live GitHub issues or draft Slack-ready updates\\n\\nSo the generated app does not switch between hard-coded modes. It always loads the same installed tools and lets the prompt determine whether the user wants:\\n\\n- local fixture-first triage\\n- GitHub-enhanced triage\\n- or a Slack-ready draft/update flow\\n\\n## Generated project shape\\n\\nThe scaffold includes:\\n\\n- `README.md`\\n- `.env.example`\\n- `pyproject.toml`\\n- `app/`\\n- `fixtures/incidents.csv`\\n- `tests/test_scaffold.py`\\n\\nThe generated root `agent.json` is synthesized by `agentpm new`, and the generated `agentpm.workspace.json` records the published agent package root.\\n\\n## Variables\\n\\nThis template currently uses:\\n\\n- `project_name`\\n- `worker_label`\\n- `team_name`\\n- `input_path`\\n\\n## Dependency model\\n\\nThis template intentionally demonstrates both dependency paths:\\n\\n- published agent root:\\n  - `@zack/ops-console@0.1.7`\\n- extra direct tool:\\n  - `@zack/summarize-text@0.1.11`\\n\\nThat means the published agent package still matters here:\\n\\n- it brings in direct operational tools like CSV and JSON-transform through `resolvedTools`\\n- it also brings in incident handoff, Slack update, and issue triage Skills through `resolvedSkills`\\n- those Skills then bring in GitHub and Slack-related capabilities through their resolved tools\\n- the extra direct tool shows how a generated app can also keep one local manifest-owned dependency alongside that published agent root\\n\\n## Local development\\n\\nFrom this template package directory:\\n\\n```bash\\nagentpm lint\\n```\\n\\nTo verify the scaffold locally before publish:\\n\\n```bash\\nagentpm new . ../triage-worker-python-test --var worker_label=\\\"Local Triage Worker\\\"\\n```\\n\\nAfter publish, generate a test project with:\\n\\n```bash\\nagentpm new @zack/triage-worker-python@0.1.6 my-triage-app --var worker_label=\\\"Local Triage Worker\\\"\\n```\\n\\n## Release dependency pins\\n\\n- `@zack/summarize-text@0.1.11`\\n- `@zack/ops-console@0.1.7`\\n\\nThese are the exact published package versions requested by this Template.\\n`agentpm new` installs dependencies and records the resolved workspace; it does\\nnot execute the suggested commands or configure provider credentials.\\n\\nThis Template declares APDS `agentpm / 1.0.0`. Generated root and packaged local\\nAgent definitions retain their own identities; scaffolding does not make them\\nRunner-ready. Existing generated projects are updated separately.\\n\\n## Tool credential availability\\n\\nThe generated app skips Tools that the SDK reports as missing required environment variables, so local-only tasks do not require Slack or GitHub credentials. The startup message identifies unavailable Tools; configure the required variable and restart when you need that integration.\\n\",\"path\":\"README.md\",\"sha256\":\"fc75332462335ac57aa708f8bc454597c5beb9cd5d25026be4ecb0ca01a595ce\"},\"sha256\":\"e1ff7f8423a41a51b3490379a5f41d820ef73b2112dade8f5a17d7d55327f354\",\"size\":9909,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/triage-followup/artifact/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 fc75332462335ac57aa708f8bc454597c5beb9cd5d25026be4ecb0ca01a595ce)\n\u2713 License: MIT\n"
+    },
+    {
+      "command": [
+        "<workspace>/agentpm/target/debug/agentpm",
+        "--base-url",
+        "https://api.agentpackagemanager.com",
+        "new",
+        "<workspace>/agentpm-examples/template-packages/triage-worker-python/agent.json",
+        "<verification-workspace>/triage-followup/generated",
+        "--var",
+        "worker_label=Credential regression check"
+      ],
+      "exit": 0,
+      "stdout": "Created project: <verification-workspace>/triage-followup/generated\nNext: run `agentpm lint` from <verification-workspace>/triage-followup/generated, then review <verification-workspace>/triage-followup/generated/README.md before running the generated entrypoints.\nInstall Python dependencies: uv sync\nCreate local env file: cp .env.example .env.local\nRun the triage worker: uv run python -m dotenv -f .env.local run -- python -m app.main\nRun the scaffold tests: uv run python -m unittest discover -s tests -p 'test_*.py'\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": ["uv", "sync", "--python", "3.11"],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 641ms\nDownloading openai (2.7MiB)\nDownloading pydantic-core (2.0MiB)\nDownloading langsmith (1.1MiB)\n Downloaded langsmith\n Downloaded pydantic-core\n Downloaded openai\nPrepared 48 packages in 617ms\nInstalled 48 packages in 71ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.19\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "-c",
+        "import json\nfrom app.tooling import load_langchain_tools\nagent,tools,metas=load_langchain_tools()\nassert agent['manifest']['version']=='0.1.7'\nnames=[tool.name for tool in tools]\nassert not any('slack' in name for name in names)\nassert not any('github' in name for name in names)\ntool=next(tool for tool in tools if tool.name.replace('-','_').endswith('json_transform'))\nresult=tool.invoke({'input':{'user':{'name':'Ada'}},'operations':[{'op':'pluck','path':'user.name','as':'name'}]})\nassert json.loads(result)['result']['name']=='Ada'\nprint(json.dumps({'agent':'ops-console@0.1.7','available_tools':names,'local_tool_result':json.loads(result)}))\n"
+      ],
+      "exit": 0,
+      "stdout": "[tool result]\n{\"applied_operations\": [\"pluck\"], \"ok\": true, \"result\": {\"name\": \"Ada\"}, \"validation_errors\": []}\n{\"agent\": \"ops-console@0.1.7\", \"available_tools\": [\"csv-query\", \"json-transform\", \"summarize-text\"], \"local_tool_result\": {\"applied_operations\": [\"pluck\"], \"ok\": true, \"result\": {\"name\": \"Ada\"}, \"validation_errors\": []}}\n",
+      "stderr": "Skipping unavailable Tool @zack/slack-post-message@0.1.3: Missing environment variable: SLACK_BOT_TOKEN. SLACK_BOT_TOKEN is required and has no default value.\nSkipping unavailable Tool @zack/github-issues@0.1.2: Missing environment variable: GITHUB_TOKEN. GITHUB_TOKEN is required and has no default value.\n"
+    }
+  ],
+  "cli_candidate_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+  "archive": "<verification-workspace>/triage-followup/artifact/triage-worker-python-0.1.6.tar.gz",
+  "archive_sha256": "e1ff7f8423a41a51b3490379a5f41d820ef73b2112dade8f5a17d7d55327f354",
+  "scope": "Actual local candidate Template generated by AgentPM; real frozen installation and real SDK/LangChain -> AgentPM CLI JSON Tool call with Slack/GitHub credentials absent. No installed state generated by the checker, no paid request or message. Existing corrected local CLI handles known new/setup issue; no publication performed."
+}

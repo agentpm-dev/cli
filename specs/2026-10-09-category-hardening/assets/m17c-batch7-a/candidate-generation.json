@@ -1,0 +1,202 @@
+{
+  "cli_path": "<agentpm-project>/agentpm/target/debug/agentpm",
+  "version": "agentpm 0.1.48",
+  "sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+  "qualification": "Existing corrected local candidate containing already-authorized Batch 2 new/identity fixes. Not a claimed released binary; no CLI code changed for Batch 7.",
+  "cases": [
+    {
+      "id": "harness-minimal-agent",
+      "template_ref": "@zack/harness-minimal-agent@0.1.2",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/harness-minimal-agent@0.1.2",
+            "<workspace>/candidate-generated/harness-minimal-agent"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/harness-minimal-agent\nNext: run `agentpm lint` from <workspace>/candidate-generated/harness-minimal-agent, then review <workspace>/candidate-generated/harness-minimal-agent/README.md before running the generated entrypoints.\nCreate local env file: cp .env.local.example .env.local\nExport local env for this shell: set -a; source .env.local; set +a\nCheck Harness readiness: agentpm harness --json\nOpen the Harness TUI: agentpm harness\nRun one headless prompt: agentpm harness --headless --input \"Review this generated workspace and summarize what the installed Agent can do.\" --report reports/first-run.json\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "cli-automation-worker",
+      "template_ref": "@zack/cli-automation-worker@0.1.1",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/cli-automation-worker@0.1.1",
+            "<workspace>/candidate-generated/cli-automation-worker",
+            "--var",
+            "workflow_label=catalog-cli-automation-worker"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/cli-automation-worker\nNext: run `agentpm lint` from <workspace>/candidate-generated/cli-automation-worker, then review <workspace>/candidate-generated/cli-automation-worker/README.md before running the generated entrypoints.\nCreate local env file: cp .env.example .env.local\nRun the automation worker: bash scripts/run-daily-brief.sh\nReview the generated brief: cat {{ output_path }}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "research-assistant-node",
+      "template_ref": "@zack/research-assistant-node@0.1.2",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/research-assistant-node@0.1.2",
+            "<workspace>/candidate-generated/research-assistant-node"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/research-assistant-node\nNext: run `agentpm lint` from <workspace>/candidate-generated/research-assistant-node, then review <workspace>/candidate-generated/research-assistant-node/README.md before running the generated entrypoints.\nInstall Node dependencies: pnpm install\nCreate local env file: cp .env.example .env.local\nRun the research assistant: pnpm dev\nBuild and run the compiled app: pnpm build && pnpm start\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "triage-worker-python",
+      "template_ref": "@zack/triage-worker-python@0.1.4",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/triage-worker-python@0.1.4",
+            "<workspace>/candidate-generated/triage-worker-python",
+            "--var",
+            "worker_label=catalog-triage-worker-python"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/triage-worker-python\nNext: run `agentpm lint` from <workspace>/candidate-generated/triage-worker-python, then review <workspace>/candidate-generated/triage-worker-python/README.md before running the generated entrypoints.\nInstall Python dependencies: uv sync\nCreate local env file: cp .env.example .env.local\nRun the triage worker: uv run python -m dotenv -f .env.local run -- python -m app.main\nRun the scaffold tests: uv run python -m unittest discover -s tests -p 'test_*.py'\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "support-assistant-workspace",
+      "template_ref": "@zack/support-assistant-workspace@0.1.9",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/support-assistant-workspace@0.1.9",
+            "<workspace>/candidate-generated/support-assistant-workspace",
+            "--var",
+            "workspace_label=catalog-support-assistant-workspace"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/support-assistant-workspace\nNext: run `agentpm lint` from <workspace>/candidate-generated/support-assistant-workspace, then review <workspace>/candidate-generated/support-assistant-workspace/README.md before running the generated entrypoints.\nCreate local env file: cp .env.example .env.local\nInstall Python app dependencies: uv sync\nRun the workspace example: uv run python app/main.py\nReview workspace topology: cat agentpm.workspace.json\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "mcp-tool-server",
+      "template_ref": "@zack/mcp-tool-server@0.1.1",
+      "runs": [
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "--base-url",
+            "https://api.agentpackagemanager.com",
+            "new",
+            "@zack/mcp-tool-server@0.1.1",
+            "<workspace>/candidate-generated/mcp-tool-server",
+            "--var",
+            "server_label=catalog-mcp-tool-server"
+          ],
+          "exit": 0,
+          "stdout": "Created project: <workspace>/candidate-generated/mcp-tool-server\nNext: run `agentpm lint` from <workspace>/candidate-generated/mcp-tool-server, then review <workspace>/candidate-generated/mcp-tool-server/README.md before running the generated entrypoints.\nCreate local env file: cp .env.example .env.local\nStart the MCP server: agentpm serve --mcp\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "<agentpm-project>/agentpm/target/debug/agentpm",
+            "run",
+            "@zack/summarize-text@0.1.11",
+            "--input",
+            "{\"text\":\"Check initialization only\",\"max_words\":50}"
+          ],
+          "exit": 0,
+          "stdout": "{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ]
+}

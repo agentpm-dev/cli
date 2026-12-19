@@ -1,0 +1,124 @@
+{
+  "name": "@zack/triage-worker-python",
+  "version": "0.1.6",
+  "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+  "tool_version_id": 188,
+  "public_url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.6",
+  "public_anonymous_read": true,
+  "signed_metadata": true,
+  "manifest_matches_source": true,
+  "readme_matches_source": true,
+  "generated_files_match_source": [
+    {
+      "path": ".env.example",
+      "sha256": "1aee1c039c359573ddeaae7afd2b2afb9255219229bc3cac7923380727c904b7"
+    },
+    {
+      "path": "README.md",
+      "sha256": "cfdca067fd61f536bb5064525f08bf70fb95bd9df6b0ea6619e16cfa30c9636f"
+    },
+    {
+      "path": "app/__init__.py",
+      "sha256": "95f1c19e2213356bd8e6e0201ba7da9d8f18dcf847d8446d535aaee0eaa019cf"
+    },
+    {
+      "path": "app/callbacks.py",
+      "sha256": "44e19c477b8b3b4518dd7ab37d565ae70304b4e4e15e2e840ca69761d4f61b4b"
+    },
+    {
+      "path": "app/main.py",
+      "sha256": "d3a120b321f157d1703f7d10cc0bc6b2981ff09608ab6488685af12b077a5006"
+    },
+    {
+      "path": "app/settings.py",
+      "sha256": "0482bce07f19f71d09af2636050d0ae1f811aecb46d91289996c62102e6dd859"
+    },
+    {
+      "path": "app/tooling.py",
+      "sha256": "9ac888476defcc41cabaaa87d1dd4e498dc6e76919fbb3393f749fb5228cd0fe"
+    },
+    {
+      "path": "fixtures/incidents.csv",
+      "sha256": "90ac06612ffbf98eaf632b4aa99249e105177fcc4787552849544ee572403d30"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "609139651f9b636ee68a7e2ac5452e9894c081b5a0670cce5cccc6f05e1313db"
+    },
+    {
+      "path": "tests/test_scaffold.py",
+      "sha256": "8c69c2449755b4ed7567963b2aec3183fbaef8f78adec7c42dc075fdcb310c9a"
+    },
+    {
+      "path": "tests/test_tool_environment.py",
+      "sha256": "ab49e556ac8e683a04156ed0f5c408a9f73dbabc3e99705343bbdafcf42554ea"
+    }
+  ],
+  "runs": [
+    {
+      "command": [
+        "<workspace>/agentpm/target/debug/agentpm",
+        "--base-url",
+        "https://api.agentpackagemanager.com",
+        "new",
+        "@zack/triage-worker-python@0.1.6",
+        "<verification-workspace>/triage-followup/published-6kaypr9v/triage",
+        "--var",
+        "worker_label=Published credential check"
+      ],
+      "exit": 0,
+      "stdout": "Created project: <verification-workspace>/triage-followup/published-6kaypr9v/triage\nNext: run `agentpm lint` from <verification-workspace>/triage-followup/published-6kaypr9v/triage, then review <verification-workspace>/triage-followup/published-6kaypr9v/triage/README.md before running the generated entrypoints.\nInstall Python dependencies: uv sync\nCreate local env file: cp .env.example .env.local\nRun the triage worker: uv run python -m dotenv -f .env.local run -- python -m app.main\nRun the scaffold tests: uv run python -m unittest discover -s tests -p 'test_*.py'\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "--frozen",
+        "--require-signature",
+        "--require-attestation"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": ["uv", "sync", "--python", "3.11"],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 41ms\nInstalled 48 packages in 60ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.19\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "-c",
+        "import json\nfrom app.tooling import load_langchain_tools\nagent,tools,metas=load_langchain_tools()\nassert agent['manifest']['version']=='0.1.7'\nnames=[tool.name for tool in tools]\nassert not any('slack' in name for name in names)\nassert not any('github' in name for name in names)\ntool=next(tool for tool in tools if tool.name.replace('-','_').endswith('json_transform'))\nresult=tool.invoke({'input':{'user':{'name':'Ada'}},'operations':[{'op':'pluck','path':'user.name','as':'name'}]})\nassert json.loads(result)['result']['name']=='Ada'\nprint(json.dumps({'agent':'ops-console@0.1.7','available_tools':names,'local_tool_result':json.loads(result)}))\n"
+      ],
+      "exit": 0,
+      "stdout": "[tool result]\n{\"applied_operations\": [\"pluck\"], \"ok\": true, \"result\": {\"name\": \"Ada\"}, \"validation_errors\": []}\n{\"agent\": \"ops-console@0.1.7\", \"available_tools\": [\"csv-query\", \"json-transform\", \"summarize-text\"], \"local_tool_result\": {\"applied_operations\": [\"pluck\"], \"ok\": true, \"result\": {\"name\": \"Ada\"}, \"validation_errors\": []}}\n",
+      "stderr": "Skipping unavailable Tool @zack/slack-post-message@0.1.3: Missing environment variable: SLACK_BOT_TOKEN. SLACK_BOT_TOKEN is required and has no default value.\nSkipping unavailable Tool @zack/github-issues@0.1.2: Missing environment variable: GITHUB_TOKEN. GITHUB_TOKEN is required and has no default value.\n"
+    }
+  ],
+  "cli_candidate_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+  "workspace": "<verification-workspace>/triage-followup/published-6kaypr9v/triage",
+  "qualification": "Exact published Template; new uses existing corrected local CLI candidate for the known managed-Python setup issue. Frozen replay uses released CLI 0.1.48. Real SDK/LangChain local JSON Tool invocation with Slack/GitHub credentials absent. No paid model or messaging action."
+}

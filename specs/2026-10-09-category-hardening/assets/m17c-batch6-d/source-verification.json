@@ -1,6 +1,6 @@
 {
   "recorded_on": "2026-12-18",
-  "scope": "Batch 6 acceptance complete: all owner checkpoints, independent Claude review with no findings, all hosted CI and native Linux container verification passed. PR merges and local branch restoration await owner confirmation.",
+  "scope": "Batch 6 acceptance complete: all owner checkpoints, independent Claude review with no findings, all hosted CI and native Linux container verification passed. Owner PR merges and local restoration to synchronized feature/category-hardening are complete (2026-12-18).",
   "heads": {
     "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
     "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
@@ -155,5 +155,17 @@
     "confirmed_by": "owner",
     "date": "2026-12-18",
     "evidence": "Explicit owner confirmation of all CI including the native Linux container example; no fabricated run URL, ID or logs"
+  },
+  "merge_and_local_restoration": {
+    "date": "2026-12-18",
+    "CLI_PR": 146,
+    "Registry_PR": 155,
+    "merge_confirmed_by": "owner",
+    "branch": "feature/category-hardening",
+    "heads": {
+      "agentpm": "f9b23e904a86f75015783c5249b44a3dfbf137dd",
+      "agentpm-api": "b2d4e0b29929e5b9dafd44d21c447f38b944b91a"
+    },
+    "synchronized_with_origin": true
   }
 }

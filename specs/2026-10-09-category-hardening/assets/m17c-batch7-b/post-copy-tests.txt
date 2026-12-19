@@ -1,0 +1,9 @@
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 4764ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 3116ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 1115ms
+
+ Test Files  5 passed (5)
+      Tests  62 passed (62)
+   Start at  20:38:34
+   Duration  6.70s (transform 870ms, setup 359ms, collect 3.85s, tests 9.44s, environment 2.62s, prepare 251ms)
+

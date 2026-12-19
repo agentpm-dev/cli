@@ -1,0 +1,9 @@
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2525ms
+   ✓ agent search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 303ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 379ms
+
+ Test Files  154 passed (154)
+      Tests  1261 passed (1261)
+   Start at  21:01:45
+   Duration  19.50s (transform 7.31s, setup 17.96s, collect 50.07s, tests 56.30s, environment 67.40s, prepare 9.33s)
+

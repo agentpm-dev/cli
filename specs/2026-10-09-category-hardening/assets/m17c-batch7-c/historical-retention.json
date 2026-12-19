@@ -1,0 +1,211 @@
+[
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "example-project",
+    "heading": "Example Project",
+    "section_sha256": "54356d63ccf901d59e38abad0d3f65c2d8d1815f50d6b65aca17115bc724b2cf",
+    "substantive_text": "# Example Project\n\nSee real tools, agents, templates, and generated projects wired up end-to-end.\n\n",
+    "destination": "/docs/v0.2/examples#find-a-working-example",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "goal",
+    "heading": "Goal",
+    "section_sha256": "658b5f474a8001487c4a687a627d86b7bca8484929cde7b29d233aada2bcc489",
+    "substantive_text": "## Goal\n\nPoint you to a working repo with runnable examples across the current AgentPM surfaces. It is useful for learning manifests, publishing, `agentpm new`, workspaces, CLI execution, MCP exposure, and the SDKs together.\n\n",
+    "destination": "/docs/v0.2/examples#find-a-working-example",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "repository",
+    "heading": "Repository",
+    "section_sha256": "35ee2baf52f869c75037bf23f73ae04058dd065db3dcbfd59e275f29a56ce518",
+    "substantive_text": "## Repository\n\n- **GitHub**: https://github.com/agentpm-dev/agentpm-examples\n- **Published tools namespace**: https://agentpackagemanager.com/namespaces/e6363bd8-e70c-4c11-928b-ebee22de7ede\n\n<Callout title=\"Demo-quality code\" type=\"warn\">\n  These examples are for education and demos, not production hardening. Expect\n  simple error handling and minimal security hardening.\n</Callout>\n\n",
+    "destination": "/docs/v0.2/examples#find-a-working-example",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "what\u2019s-inside",
+    "heading": "What\u2019s inside",
+    "section_sha256": "f594a339b671a9e5669c3baa4ecdbd2c12b80fb62755e263081e5de55f54ece0",
+    "substantive_text": "## What\u2019s inside\n\n- **Tools** \u2014 Each has a `agent.json` (`kind:\"tool\"`), an entrypoint, `files[]`, and IO schemas.\n- **Agent packages** \u2014 Published reusable `kind:\"agent\"` package sources under `agent-packages/*`.\n- **Workflow templates** \u2014 Published `kind:\"template\"` package sources under [`template-packages/*`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages).\n- **Generated example apps** \u2014 Checked-in projects created from published templates, showing the actual output of `agentpm new`.\n- **Direct package app examples** \u2014 Older and current apps that install published agent packages or tools directly rather than starting from a workflow template.\n- **SDK usage** \u2014 Node and Python examples that `load()` tools or published agent roots.\n\n",
+    "destination": "/docs/v0.2/examples#browse-examples",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "current-recommended-example-paths",
+    "heading": "Current recommended example paths",
+    "section_sha256": "dcb558869f6542bc26b77bafe916852a1411128a7ac2fd2437b288a19b5ee8c7",
+    "substantive_text": "## Current recommended example paths\n\nThe examples repo now teaches two complementary flows:\n\n1. **Start from a workflow template**\n   Use `agentpm new` to generate a project, then work inside the generated app.\n2. **Install published packages directly**\n   Use `agentpm install` in a hand-maintained app when you want to learn the lower-level package flow.\n\nThe clearest current examples are:\n\n- **Harness minimal Agent starter**\n  - [`app-harness-minimal-agent`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-minimal-agent)\n  - Generated from [`template-packages/harness-minimal-agent`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-minimal-agent); current published Template: `@zack/harness-minimal-agent@0.1.2`\n  - Best first Harness template for most users: install one published Agent, run the TUI, or run one-shot `--headless`.\n- **Harness SDK host starters**\n  - [`app-harness-sdk-host-node`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-node)\n  - [`app-harness-sdk-host-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-sdk-host-python)\n  - Generated from [`template-packages/harness-sdk-host-node`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-sdk-host-node) and [`template-packages/harness-sdk-host-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-sdk-host-python)\n  - Best path when your Node or Python app owns model providers, Hooks, approvals, cancellation, or report handling.\n- **Harness embedding-provider starter**\n  - [`app-harness-embedding-provider`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-embedding-provider)\n  - Generated from [`template-packages/harness-embedding-provider`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-embedding-provider)\n  - Shows a local EmbeddingProvider host wired to the published `@zack/agentpm-docs` Knowledge package.\n- **Harness provider lab**\n  - [`app-harness-provider-lab`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-provider-lab)\n  - Generated from [`template-packages/harness-provider-lab`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-provider-lab); current published Template: `@zack/harness-provider-lab@0.1.2`\n  - Shows process-backed model, embedding, KnowledgeRuntime, and MemoryRuntime provider contracts.\n- **Harness MCP bridge**\n  - [`app-harness-mcp-bridge`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-mcp-bridge)\n  - Generated from [`template-packages/harness-mcp-bridge`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-mcp-bridge)\n  - Shows Agent-authored MCP exports and explicitly scoped runtime MCP imports.\n- **Template-generated Node SDK app**\n  - [`agent-app-research-node`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-research-node)\n  - Generated from [`template-packages/research-assistant-node`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/research-assistant-node); current published Template: `@zack/research-assistant-node@0.1.2`\n- **Template-generated Python SDK app**\n  - [`agent-app-ops-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-ops-python)\n  - Generated from [`template-packages/triage-worker-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/triage-worker-python); current published Template: `@zack/triage-worker-python@0.1.4`\n- **Template-generated CLI automation app**\n  - [`app-cli-automation-worker`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-cli-automation-worker)\n  - Generated from [`template-packages/cli-automation-worker`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/cli-automation-worker); current published Template: `@zack/cli-automation-worker@0.1.1`\n- **Template-generated MCP server app**\n  - [`app-mcp-tool-server`](https://github.com/agentpm-dev/agentpm-examples/tree/main/app-mcp-tool-server)\n  - Generated from [`template-packages/mcp-tool-server`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/mcp-tool-server); current published Template: `@zack/mcp-tool-server@0.1.1`\n- **Template-generated multi-agent workspace**\n  - [`agent-app-support-assistant-workspace`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-support-assistant-workspace)\n  - Generated from [`template-packages/support-assistant-workspace`](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/support-assistant-workspace); current published Template: `@zack/support-assistant-workspace@0.1.9`\n- **Direct published-agent app**\n  - [`agent-app-devwork-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-devwork-python)\n  - Consumes the published `@zack/devwork-copilot` agent package without starting from a workflow template\n\nOlder [`agent-app-node`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-node) and [`agent-app-python`](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-python) directories are still useful for historical context, but they are no longer the main starting point.\n\n",
+    "destination": "/docs/v0.2/examples#browse-examples",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "harness-template-family",
+    "heading": "Harness Template Family",
+    "section_sha256": "fb79b54148dc61eafbe31622eb57450d620409157ad3b5277df1d575c5835ff7",
+    "substantive_text": "## Harness Template Family\n\nUse the focused Harness templates when you want a runnable starter rather than a full reference matrix.\n\n```bash\nagentpm new @zack/harness-minimal-agent@0.1.2 my-harness-agent\nagentpm new @zack/harness-sdk-host-node my-node-host\nagentpm new @zack/harness-sdk-host-python my-python-host\nagentpm new @zack/harness-embedding-provider my-embedding-host\nagentpm new @zack/harness-provider-lab@0.1.2 my-provider-lab\nagentpm new @zack/harness-mcp-bridge my-mcp-bridge\n```\n\nThe family is intentionally split by entry point:\n\n- Start with `harness-minimal-agent` for ordinary TUI/headless Harness usage.\n- Use the SDK host templates when your app should drive `agentpm harness --machine`.\n- Use `harness-embedding-provider` when you need a small copyable EmbeddingProvider shape.\n- Use `harness-provider-lab` when you are building external runtime providers.\n- Use `harness-mcp-bridge` when you need MCP import/export behavior.\n\nAgentPM does not ship a single \"full reference\" Harness template. Focused templates are easier to run, easier to copy, and less likely to mix unrelated runtime surfaces into a confusing starter. Broad compatibility and non-ended terminal-path verification live in Harness docs and manual verification rather than in a beginner scaffold.\n\n",
+    "destination": "/docs/v0.2/examples#create-a-minimal-harness-workspace",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "how-to-read-the-repo",
+    "heading": "How to read the repo",
+    "section_sha256": "06dc05af853bc5b3aa72947c7863525cc106c01bc0dfd03e16180a90bbd50294",
+    "substantive_text": "## How to read the repo\n\nIf you want to learn:\n\n- **How to author and publish a workflow template**\n  - start in `template-packages/*`\n- **What a real generated project looks like after `agentpm new`**\n  - start in the matching generated app directory such as `agent-app-research-node` or `app-mcp-tool-server`\n- **How published tools and agent packages are authored**\n  - start in `tools-node/*`, `tools-python/*`, or `agent-packages/*`\n- **How a hand-maintained app can consume published packages directly**\n  - start in `agent-app-devwork-python`\n\n",
+    "destination": "/docs/v0.2/examples#find-a-working-example",
+    "destination_scaffold": false,
+    "classification": "Retained through catalog introduction/cards and tested source links",
+    "notes": "Relevant canonical guides and exact source/app/Template distinctions replace the repeated folder walkthrough; old versioned source remains unchanged."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "contributing",
+    "heading": "Contributing",
+    "section_sha256": "238f4bfde8e51ce7ed1bc662d5dbb5d8785f430f3f713583c95aa3037e74ce8e",
+    "substantive_text": "## Contributing\n\nIssues and PRs welcome, especially corrections, new tool examples, template examples, and small agent demos that illustrate good manifest patterns.\n\n",
+    "destination": "/docs/v0.2/examples#find-a-working-example",
+    "destination_scaffold": false,
+    "classification": "Contribution instructions deferred to M17D",
+    "notes": "Misleading Issues contribution link removed at owner request. Repository link remains; legacy fragment gives catalog context, not an invented contribution guide."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "sdk-smoke-without-a-model-request",
+    "heading": "SDK smoke without a model request",
+    "section_sha256": "ebc12f51f67f0519742b2b9e126f66c09d4864abe231a6e9c1f9687e7ae6b42f",
+    "substantive_text": "## SDK smoke without a model request\n\nUse CLI **0.1.43+**, Python **3.11+** and SDK **0.1.17+**. Both maintained\nsmokes call `summarize-text@0.1.11` with an explicitly empty model key. The\nexpected result is the Tool's `INPUT_MISSING_API_KEY` data after importing its\ninstalled dependencies; no model request is made.\n\n",
+    "destination": "/docs/v0.2/examples#consume-devwork-with-langgraph",
+    "destination_scaffold": false,
+    "classification": "Exact source SDK smoke retained and tested; no model success claim",
+    "notes": "Unchanged Devwork/Research source subtrees preserve the actual published-SDK smoke, exact selected pins and INPUT_MISSING_API_KEY expected data. Reuse A receipts; no new model request."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "python-published-devwork-agent",
+    "heading": "Python: published Devwork Agent",
+    "section_sha256": "3ded564224bf3fa50748046ff1ef865e35abe48b75f5b524e63445ff273c02da",
+    "substantive_text": "### Python: published Devwork Agent\n\nThe repository's `agent-app-devwork-python/app/sdk_smoke.py` loads\n`@zack/devwork-copilot@0.1.11`, then resolves its Skill-transitive summarizer.\nCreate a fresh consumer directory and install that exact Agent:\n\n```bash\nmkdir python-sdk-consumer\ncd python-sdk-consumer\nagentpm install @zack/devwork-copilot@0.1.11 --require-signature --require-attestation\n```\n\nFollow the [Python example's smoke command](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-devwork-python#sdk-smoke-without-a-model-request),\npointing it at the absolute consumer path.\n\n",
+    "destination": "/docs/v0.2/examples#consume-devwork-with-langgraph",
+    "destination_scaffold": false,
+    "classification": "Exact source SDK smoke retained and tested; no model success claim",
+    "notes": "Unchanged Devwork/Research source subtrees preserve the actual published-SDK smoke, exact selected pins and INPUT_MISSING_API_KEY expected data. Reuse A receipts; no new model request."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "source_fragment": "node-published-research-skill",
+    "heading": "Node: published Research Skill",
+    "section_sha256": "a1afe4e330a995554b5f66f8304ae6d7f1c3c2c988cadb5489a6acb3e81388ab",
+    "substantive_text": "### Node: published Research Skill\n\n`agent-app-research-node/src/sdk-smoke.ts` loads\n`@zack/research-brief-playbook@0.1.1` and verifies all six inherited Tool versions:\n`web-page-extract@0.1.4`, `robots-aware-crawl@0.1.3`, `document-convert@0.1.1`,\n`table-extract@0.1.1`, `markdown-chunk@0.1.2` and `summarize-text@0.1.11`.\nCreate a separate fresh consumer directory and install that exact Skill:\n\n```bash\nmkdir node-sdk-consumer\ncd node-sdk-consumer\nagentpm install @zack/research-brief-playbook@0.1.1 --require-signature --require-attestation\n```\n\nFollow the [Node example's smoke command](https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-app-research-node#calling-a-managed-python-tool-from-node).\nFor this separate consumer, run `pnpm sdk:smoke /absolute/path/to/node-sdk-consumer`\nfrom the Node example directory after its pnpm setup. The smoke inspects the\nResearch Skill, not the Devwork Agent.\n\nInstall the SDK with uv/pnpm from the published package index; a local SDK source\noverride does not verify distribution packaging. Use the same Python interpreter\nselection during installation and Tool invocation. Consumers retain portable\nlocks while selected artifacts and managed runtime state stay under `.agentpm/`.\nThe `agent-app-*` directories are consumer apps, not published Agent packages.\nUse CLI install for AgentPM dependency updates and uv/pnpm for SDK updates; do\nnot edit generated install state by hand.",
+    "destination": "/docs/v0.2/examples#generate-a-node-research-assistant",
+    "destination_scaffold": false,
+    "classification": "Exact source SDK smoke retained and tested; no model success claim",
+    "notes": "Unchanged Devwork/Research source subtrees preserve the actual published-SDK smoke, exact selected pins and INPUT_MISSING_API_KEY expected data. Reuse A receipts; no new model request."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "interoperability-flow",
+    "heading": "Interoperability Flow",
+    "section_sha256": "4ffd625713898d61370d7f270fda50c2243dfcb91f247b5e39560d696b7f4e96",
+    "substantive_text": "# Interoperability Flow\n\nThis walkthrough shows the current interoperability story:\n\n1. Install a packaged tool with AgentPM.\n2. Run it directly from the shell with `agentpm run`.\n3. Expose it through the built-in MCP adapter with `agentpm serve --mcp`.\n4. Export a starter Skill scaffold with `agentpm export --skill`.\n\nThe principle is:\n\n> Author and package with AgentPM. Expose through ecosystem adapters when needed.\n\n",
+    "destination": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "goal",
+    "heading": "Goal",
+    "section_sha256": "a053cadbce84a42a00b8189e43c36370e64ca8ff0444365ce2a6761b96d67d1a",
+    "substantive_text": "## Goal\n\nUse one installed tool as the source of truth for:\n\n- shell execution\n- MCP exposure\n- Skill scaffold generation\n\nThe example below uses `@zack/capitalize`, but the same flow applies to other installed tools.\n\n",
+    "destination": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "prerequisites",
+    "heading": "Prerequisites",
+    "section_sha256": "66ad49d313fd475b6afea037e1efc1deef20bb700f8f193447d69eab852c3922",
+    "substantive_text": "## Prerequisites\n\n- A project with an `agent.json`\n- AgentPM installed\n\n",
+    "destination": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "step-1-install-the-tool",
+    "heading": "Step 1: Install the tool",
+    "section_sha256": "ebd4b34f0e91fa0fb272b4ff405302537d2fda11a970d0acfc38148323499912",
+    "substantive_text": "## Step 1: Install the tool\n\n```bash\nagentpm install @zack/capitalize\n```\n\nThis prepares the tool under:\n\n```text\n.agentpm/tools/<namespace>/<name>/<version>\n```\n\nand records the resolved version in:\n\n```text\nagent.lock\n```\n\n",
+    "destination": "/docs/v0.2/workflows/install-and-update#two-ways-to-install",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "step-2-run-the-tool-directly",
+    "heading": "Step 2: Run the tool directly",
+    "section_sha256": "75bfd7c49960b36a988bb0f249b2af5e50fdd81a4c738cd00827aaadee5f1308",
+    "substantive_text": "## Step 2: Run the tool directly\n\nUse the version pinned in `agent.lock`:\n\n```bash\nagentpm run @zack/capitalize --input '{\"text\":\"hello world\"}'\n```\n\nExample result:\n\n```json\n{\"upper\":\"HELLO WORLD\"}\n```\n\nYou can also provide JSON through stdin:\n\n```bash\necho '{\"text\":\"hello world\"}' | agentpm run @zack/capitalize\n```\n\nor through a file:\n\n```bash\nagentpm run @zack/capitalize --input-file payload.json\n```\n\n",
+    "destination": "/docs/v0.2/run/choose-integration#call-one-tool-without-harness",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "step-3-expose-the-same-tool-through-mcp",
+    "heading": "Step 3: Expose the same tool through MCP",
+    "section_sha256": "1d161c0fc03705a4a0faf360aee4b83a04d6bab9f0f95219b0f276ccddf11544",
+    "substantive_text": "## Step 3: Expose the same tool through MCP\n\nStart the built-in MCP adapter:\n\n```bash\nagentpm serve --mcp\n```\n\nDefault bind:\n\n```text\n127.0.0.1:7331\n```\n\nBy default, AgentPM exposes every tool pinned in `agent.lock`.\n\nYou can verify the tool list directly:\n\n```bash\ncurl -X POST http://127.0.0.1:7331/mcp \\\n  -H 'content-type: application/json' \\\n  -d '{\n    \"jsonrpc\": \"2.0\",\n    \"id\": 2,\n    \"method\": \"tools/list\",\n    \"params\": {}\n  }'\n```\n\nAnd call the tool:\n\n```bash\ncurl -X POST http://127.0.0.1:7331/mcp \\\n  -H 'content-type: application/json' \\\n  -d '{\n    \"jsonrpc\": \"2.0\",\n    \"id\": 3,\n    \"method\": \"tools/call\",\n    \"params\": {\n      \"name\": \"zack__capitalize\",\n      \"arguments\": {\n        \"text\": \"hello world\"\n      }\n    }\n  }'\n```\n\n<Callout type=\"info\" title=\"Adapter boundary\">\n  MCP is the first built-in ecosystem adapter. Tool metadata and execution still come from AgentPM's canonical install + runner model rather than a separate MCP-specific runtime.\n</Callout>\n\n<Callout type=\"info\" title=\"Future work\">\n  Public third-party adapters, including WASM-loaded plugins, are future work. Today, AgentPM ships the built-in MCP adapter.\n</Callout>\n\n",
+    "destination": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "step-4-export-a-starter-skill-scaffold",
+    "heading": "Step 4: Export a starter Skill scaffold",
+    "section_sha256": "8ca54f6135c26ee43d809de278e1f69df5bc7e3a4a8ae4bf55189d31c6ceba53",
+    "substantive_text": "## Step 4: Export a starter Skill scaffold\n\nGenerate a starter Skill from the installed tool metadata:\n\n```bash\nagentpm export --skill @zack/capitalize\n```\n\nDefault output:\n\n```text\nskills/capitalize/\n  SKILL.md\n  references/\n    tool-contract.md\n    examples.md\n  scripts/\n    run.sh\n```\n\nThe generated files keep progressive disclosure:\n\n- `SKILL.md` stays concise and workflow-oriented.\n- `references/tool-contract.md` holds deeper manifest-derived details.\n- `references/examples.md` holds starter invocation examples.\n- `scripts/run.sh` delegates back to `agentpm run`.\n\nThe scaffold is intentionally a starting point, not a polished final workflow artifact.\n\n<Callout type=\"info\" title=\"Optional manifest\">\n  Add `--manifest` if you want the export to include a starter `kind: \"skill\"` `agent.json` that you can edit into a publishable Skill package.\n</Callout>\n\nExample:\n\n```bash\nagentpm export --skill @zack/capitalize --manifest --force\n```\n\n",
+    "destination": "/docs/v0.2/reference/cli/export#generate-the-default-scaffold",
+    "destination_scaffold": true,
+    "classification": "Skill-export source verified; exact CLI Reference remains Batch 9",
+    "notes": "Current Slack Skill-export source is tested and catalog-linked. Default generated paths, --manifest/--force and complete CLI flags remain reserved for reference/cli/export and M17F; a valid old anchor does not complete that article."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "source_fragment": "end-to-end-summary",
+    "heading": "End-to-end summary",
+    "section_sha256": "fc047885249873538e49b0213b12570d56b229f90a62e6f0adec7e4780dc8ce2",
+    "substantive_text": "## End-to-end summary\n\n```bash\nagentpm install @zack/capitalize\nagentpm run @zack/capitalize --input '{\"text\":\"hello world\"}'\nagentpm serve --mcp\nagentpm export --skill @zack/capitalize\n```\n\nThat is the intended interoperability story today:\n\n- AgentPM stays the source of truth for packaging and execution.\n- `run` makes tools shell-friendly.\n- `serve --mcp` makes them available to MCP-compatible clients.\n- `export --skill` generates a starter workflow scaffold without changing the tool contract.",
+    "destination": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "destination_scaffold": false,
+    "classification": "Practical counterpart retained in accepted Run/Install docs; detailed reference remains separately owned",
+    "notes": "Unversioned capitalize teaching commands are not re-advertised as verified releases. Current deterministic Tool/MCP/export source paths have exact A/Batch 6 receipts; no universal adapter or production-readiness claim."
+  }
+]
