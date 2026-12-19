@@ -2,7 +2,7 @@
 
 Date: 2026-12-19. Owner visual/editorial acceptance passed for both A and B.
 Independent full-batch Claude review passed with no findings, owner-confirmed
-on 2026-12-19. Hosted CI remains open.
+on 2026-12-19. All hosted CI passed, owner-confirmed on 2026-12-19.
 
 ## Delivered content
 
@@ -61,5 +61,6 @@ UI service mocks do not establish live Clerk authentication acceptance. OS paths
 are implementation-checked; native Windows/Linux shell execution is not claimed.
 
 Owner checkpoint approval and independent Claude review with no findings are
-recorded. Hosted CI must still pass before the owner merges the paired PRs. Batch 9 and M17D/E/F
-remain outside this checkpoint.
+recorded. All hosted CI passed, owner-confirmed on 2026-12-19. The owner will
+merge the paired PRs; local branch restoration waits for merge confirmation.
+Batch 9 and M17D/E/F remain outside this checkpoint.

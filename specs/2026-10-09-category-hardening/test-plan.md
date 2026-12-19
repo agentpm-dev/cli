@@ -1171,3 +1171,5 @@ full-batch owner/Claude/hosted CI gates are open; public v0.1 remains latest.
 **Batch 8 B owner acceptance (2026-12-19):** Visual/editorial approval passed, owner-confirmed. Both checkpoints are approved; independent full-batch Claude review and hosted CI remain open. The owner additionally requested a matching Python SDK API link beside Node SDK API in Home’s technical-reference section.
 
 **Batch 8 independent review (2026-12-19):** Owner confirms Claude full-batch review passed with no findings. A/B owner approvals are recorded. Hosted CI remains open; no additional test execution, merge or publication is inferred.
+
+**Batch 8 hosted CI acceptance (2026-12-19):** The owner confirms all CI passed. Owner A/B approvals and independent Claude review without findings are passed. The owner will merge CLI #148 and Registry #157; local checkout restoration waits for merge confirmation. No additional local test execution or public promotion is inferred.

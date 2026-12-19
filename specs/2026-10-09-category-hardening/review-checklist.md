@@ -507,12 +507,17 @@ subsequent requested inline-code removal from the linked package name is a
 locally checked cosmetic amendment; no new hosted run is inferred for it.
 
 
-### M17C Batch 8 — Security & Trust (Claude passed; hosted CI open)
+### M17C Batch 8 — Security & Trust (acceptance passed; merge confirmation pending)
 
 - [x] Owner Checkpoint A (owner-approved 2026-12-19): Package Health understandable for someone unfamiliar with AgentPM or specialized security concepts. Scope/source/observer/timestamps and missing vs failed are plain language; illustrations correspond to actual evidence. Positive exact release and genuinely possible missing-evidence example are verified with scoped source receipts (fixture clearly identified where used). Show consumer consequence, no safety score, no unsupported Template strict flags. Approvals included without claiming sandboxing. Signing/attestation/scan distinctions and publisher/consumer steps are actually tested. Verify no legacy or MFA feature overclaim.
 - [x] Owner Checkpoint B (owner-approved 2026-12-19): precise access matrix, entitlement and visibility boundaries, PAT and signer credential distinctions, result-based scope and token revocation, telemetry/privacy opt-out and execution/feedback distinctions. No leaked private identities/secrets, real production mutations, provider traffic or invented analytics receipts.
-- [ ] Final review: seven canonical pages remain source-owned; no product semantics changes, duplicated tutorials, public v0.2 promotion or v0.1 edits. Historical 58-source/59-route/715-fragment migration with actual target headings and complete disposition; old MFA placeholder retired, existing Health API detail retained for Batch 9. Version-specific evidence and agent-readable/browser parity, actual applicable tests and known limitations recorded. Owner full-batch approval, independent Claude review with findings resolved and hosted CI pass before owner merge. Sync only after confirmation. M17D/E/F and Batch 9 remain separate.
+- [x] Final review: seven canonical pages remain source-owned; no product semantics changes, duplicated tutorials, public v0.2 promotion or v0.1 edits. Historical 58-source/59-route/715-fragment migration with actual target headings and complete disposition; old MFA placeholder retired, existing Health API detail retained for Batch 9. Version-specific evidence and agent-readable/browser parity, actual applicable tests and known limitations recorded. Owner full-batch approval, independent Claude review with findings resolved and hosted CI pass before owner merge. Sync only after confirmation. M17D/E/F and Batch 9 remain separate.
 
 **Batch 8 independent review passed (2026-12-19):** The owner confirms Claude
 review passed with no findings. Both owner checkpoint approvals are recorded.
 Hosted CI remains open; the combined merge gate above is not yet complete.
+
+**Batch 8 acceptance complete (2026-12-19):** The owner confirms all hosted CI
+passed. Owner checkpoint approvals and Claude review without findings are passed.
+The owner will merge the paired PRs; local branch restoration waits for merge
+confirmation. No merge or public edition promotion is inferred.

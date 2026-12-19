@@ -54,7 +54,7 @@
     "Reference Batch 9 retains precise login/namespace/telemetry configuration and historical technical contracts."
   ],
   "remaining": [
-    "Hosted CI and owner merge confirmation",
+    "Owner merge confirmation and local branch restoration",
     "Later Reference Batch 9 and M17D/E/F"
   ],
   "publication": "Public latest remains v0.1; v0.2 protected/staged; no commit, push, publication or promotion.",
@@ -74,5 +74,10 @@
     "status": "passed",
     "findings": 0,
     "owner_confirmed_date": "2026-12-19"
-  }
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "owner_confirmed_date": "2026-12-19"
+  },
+  "batch_acceptance": "passed; owner merge confirmation pending"
 }
