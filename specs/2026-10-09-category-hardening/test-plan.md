@@ -1108,3 +1108,18 @@ All owner approvals and Claude review (no findings) already passed. Owner merges
 CLI/Registry/Examples first, then confirms before local branch restoration. No
 merge or promotion is inferred. The following owner-requested plain-package-link
 markup amendment has separate local validation; hosted confirmation preceded it.
+
+
+### M17C Batch 8 — Security & Trust (planned; no execution receipt yet)
+
+Use the paired Registry draft and tasks checkpoints as the scope. Evidence for a concrete claim must identify exact code revision, CLI version/build, package/version or fixture, actual command/action, expected/observed result and source/observer/time/scope where relevant. Capture sanitized receipts at `m17c-batch8-a-verification.md`, `m17c-batch8-b-verification.md` and a final closeout with links to fixtures/assets. Do not duplicate old accepted evidence unless scope/revisions match; no production mutation or credentialed external service test.
+
+| Gate | Cases and required observations |
+| --- | --- |
+| A / Health | Exact public selected version + UI/API evidence; positive path and genuinely achievable incomplete path. Valid optional unsigned example or equivalent verified missing state, explicit fixture/live label, actual consumer strict policy consequence. No fabricated proof. Verify missing/failed/unknown/NA distinction, scope, observer and actual timestamps, no overall safety score, legacy policy, private graph withholding, Template strict flag exception, Python target/dependency scope. |
+| A / signing | Isolated generation/export/registration, modes, active vs inactive/unregistered signer, signed publish actual result, no unsigned fallback, strict positive plus missing/invalid/root/expired/mismatch rejection, recorded signer revocation history, new-format complete release vs historical single archive. Preserve receipts without secret material. |
+| A / scan | Fixture clean complete vs partial/queued/running/failed/missing, suspicious/infected precedence, infected yank, independent targets vs aggregate, benign invalid archives and limits, no dependency vulnerability promise or test malware upload; discovery/installation/withdrawal boundaries. |
+| B / access | User/org role matrix and signer operations, owner safeguard, public anonymous and private authorized vs unauthorized metadata/search/install, noindex/canonical/shared-link controls, entitlement state matrix (trial/active/manual/past_due/canceled/paused), local files not remotely revoked. |
+| B / PAT | Profile create/reveal and revoke behavior in test, scopes (all eight kinds and older Tool-only), no-scope install, flag/env/cache and whoami, device/paste/no-write where documented, token expiry/revocation only if implemented; no real token exposed. |
+| B / privacy | Browser/Registry/CLI payloads and exclusions, DNT/GPC, first-use/Run events per mode and outcome, no SDK duplicate, anonymous transport, env/config opt-out precedence and state/enqueue/send suppression, fail closed on invalid config, no actual feedback or telemetry sent. Distinguish provider/local trace/operational logs. |
+| Final | Native Registry docs compiler/DB/link tests, unchanged public/latest v0.1; 59 routes and 715 fragments, 58 source rows, preserved Reference destination; agent-readable Markdown/browser parity and accessible responsive review; applicable native CLI/Web verification. All gates currently unchecked; owner A/B/final, Claude and hosted CI mandatory before merge. |
