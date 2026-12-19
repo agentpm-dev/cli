@@ -1,0 +1,55 @@
+black
+All done! ✨ 🍰 ✨
+2 files would be left unchanged.
+
+isort
+
+flake8
+
+pylint
+
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+
+
+mypy
+app/tools/application/cli.py:2018: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+app/tools/application/cli.py:2196: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+Success: no issues found in 2 source files
+
+bandit
+Run started:2026-12-16 18:00:04.784664
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 283
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 2
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: B101
+[main]	INFO	running on Python 3.13.15
+
+pyupgrade
+
+trailing_whitespace_fixer
+
+end_of_file_fixer
+
+check_merge_conflict

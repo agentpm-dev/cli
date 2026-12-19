@@ -1,0 +1,133 @@
+{
+  "digest": "098f3cb20c869134764670f5929426ddc95d58cd6d65601147cb17dfc3e092c1",
+  "canonical_pages": 85,
+  "scaffolds": 73,
+  "historical_sources": 58,
+  "aliases": 59,
+  "mapped_fragments": 715,
+  "markdown_exports": 85,
+  "guide_exports": 2,
+  "incoming_website_links": 32,
+  "artifacts": [
+    {
+      "file": "_fixtures/maintainer-handoff/report.json",
+      "sha256": "75ddc40e6e8ffaa1cb44f95872eb1c488bb2dddec5c26ec79ad4d6c0b172e040"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/events.jsonl",
+      "sha256": "5ffe4551a49b40d09c0d38f3843f0956fb5c0543254d1d1e0eedec6cd16658c3"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/starter-prompt.txt",
+      "sha256": "c7b9e1e5d88d32825707a189eef58c8f27378cadf30d7e64884de36b414b54f0"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/agentpm.harness.json",
+      "sha256": "98f2ee885793af0c74b8c12226aed880bd87f5465bc3fcd4cc06cd8feddc48fa"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/maintainer-context.md",
+      "sha256": "ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/executed-recipe.json",
+      "sha256": "1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f"
+    },
+    {
+      "file": "_fixtures/maintainer-handoff/provenance.json",
+      "sha256": "5662ed6b710ed5f69455d3a838f8ae5381bb28af53488847a5725edb62f5ca9d"
+    }
+  ],
+  "quickstart_routes": {
+    "getting-started/quickstart": {
+      "page_id": "start.try-an-agent-package",
+      "fragments": {
+        "quickstart": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "guide-title"
+        },
+        "initialize-an-agent-manifest": {
+          "page_id": "start.build-an-agent-package",
+          "heading_id": "1-start-a-definition"
+        },
+        "add-a-tool-to-your-agent": {
+          "page_id": "start.build-an-agent-package",
+          "heading_id": "2-add-a-tool"
+        },
+        "option-a---cli-adds-it-for-you": {
+          "page_id": "start.build-an-agent-package",
+          "heading_id": "2-add-a-tool"
+        },
+        "option-b---edit-manifest-then-install": {
+          "page_id": "start.build-an-agent-package",
+          "heading_id": "2-add-a-tool"
+        },
+        "what-gets-installed": {
+          "page_id": "workflows.install-and-update",
+          "heading_id": "what-gets-installed"
+        },
+        "use-the-tool-from-node": {
+          "page_id": "run.node",
+          "heading_id": "use-the-tool-from-node"
+        },
+        "use-the-tool-from-python": {
+          "page_id": "run.python",
+          "heading_id": "use-the-tool-from-python"
+        }
+      }
+    },
+    "start/quickstart": {
+      "page_id": "start.try-an-agent-package",
+      "fragments": {
+        "quickstart": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "guide-title"
+        },
+        "guide-title": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "guide-title"
+        },
+        "cli-install": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "cli-install"
+        },
+        "install": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "install"
+        },
+        "configure": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "configure"
+        },
+        "credential": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "credential"
+        },
+        "preflight": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "preflight"
+        },
+        "run": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "run"
+        },
+        "expected": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "expected"
+        },
+        "report": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "report"
+        },
+        "tui": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "tui"
+        },
+        "next-steps": {
+          "page_id": "start.try-an-agent-package",
+          "heading_id": "next-steps"
+        }
+      }
+    }
+  }
+}

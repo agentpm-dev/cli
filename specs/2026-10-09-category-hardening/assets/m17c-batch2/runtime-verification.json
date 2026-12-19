@@ -1,0 +1,313 @@
+{
+  "initial_released_cli": {
+    "date": "2026-12-15T01:55:28.751128+00:00",
+    "commands": [
+      {
+        "command": [
+          "agentpm",
+          "--version"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "agentpm",
+          "install",
+          "@zack/devwork-copilot@0.1.11",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "agentpm",
+          "harness",
+          "@zack/devwork-copilot@0.1.11",
+          "--json"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "agentpm",
+          "harness",
+          "@zack/devwork-copilot@0.1.11",
+          "--headless",
+          "--input-file",
+          "starter-prompt.txt",
+          "--report",
+          "first-run.json"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  "initial_build_template": [
+    {
+      "label": "build-init",
+      "command": [
+        "agentpm",
+        "init",
+        "--name",
+        "my-note-assistant"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-initial-lint",
+      "command": [
+        "agentpm",
+        "lint"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-tool-lint",
+      "command": [
+        "agentpm",
+        "lint"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-profile-lint",
+      "command": [
+        "agentpm",
+        "lint"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-loop-lint",
+      "command": [
+        "agentpm",
+        "lint"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-final-lint",
+      "command": [
+        "agentpm",
+        "lint"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-install",
+      "command": [
+        "agentpm",
+        "install"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-frozen",
+      "command": [
+        "agentpm",
+        "install",
+        "--frozen"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-preflight",
+      "command": [
+        "agentpm",
+        "harness",
+        "--json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "build-run",
+      "command": [
+        "agentpm",
+        "harness",
+        "--headless",
+        "--input-file",
+        "prompt.txt",
+        "--report",
+        "first-run.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "template-scaffold",
+      "command": [
+        "bash",
+        "-eu",
+        "-c",
+        "agentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "template-prepare-1",
+      "command": [
+        "bash",
+        "-eu",
+        "-c",
+        "agentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "template-prepare-2",
+      "command": [
+        "bash",
+        "-eu",
+        "-c",
+        "cat sample-inputs/daily-notes.md"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "template-run",
+      "command": [
+        "bash",
+        "-eu",
+        "-c",
+        "bash scripts/run-daily-brief.sh"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "final_try_attempts": [
+    {
+      "attempt": 1,
+      "recipe_sha256": "1a311897d4e60162e1d0ebdcce4d5d6777266ae4d07104529edc564d3974bf9f",
+      "prompt": "Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
+      "exit_code": 0,
+      "terminal_status": "handed_off",
+      "usage": {
+        "accepted_semantic_actions": 2,
+        "cost": {
+          "amount": null,
+          "currency": null
+        },
+        "duration_ms": 8200,
+        "embedding_requests": 0,
+        "knowledge_requests": 0,
+        "memory_requests": 0,
+        "model_calls": 2,
+        "tokens": {
+          "input_tokens": 6779,
+          "output_tokens": 136,
+          "total_tokens": 6915
+        },
+        "tool_calls": 1,
+        "tool_retries": 0
+      }
+    }
+  ],
+  "final_build": {
+    "command": "agentpm harness --headless --input-file prompt.txt --report first-run.json",
+    "first_attempt": "invalid_arguments: summarize-text required text was missing; no repair allowed by the documented zero repair limit",
+    "first_status": "failed",
+    "second_status": "handed_off",
+    "usage": {
+      "accepted_semantic_actions": 1,
+      "cost": {
+        "amount": null,
+        "currency": null
+      },
+      "duration_ms": 2340,
+      "embedding_requests": 0,
+      "knowledge_requests": 0,
+      "memory_requests": 0,
+      "model_calls": 1,
+      "tokens": {
+        "input_tokens": 1228,
+        "output_tokens": 75,
+        "total_tokens": 1303
+      },
+      "tool_calls": 0,
+      "tool_retries": 0
+    },
+    "agent": {
+      "name": "my-note-assistant",
+      "version": "0.1.0"
+    }
+  },
+  "final_template": {
+    "date": "2026-12-15T03:20:31.608190+00:00",
+    "cli_build": "Local corrected CLI build; not an already released binary",
+    "binary_sha256": "dff3db562242b72626c788055b9daa1b5341c5e7581594cbfe01f9c2c04d3a08",
+    "recipe_sha256": "cc4bc413ca488db5f41ed9c0169b0eddcc9f0b7ece72c8b06592c5f8f014e988",
+    "steps": [
+      {
+        "step": "scaffold",
+        "command": "agentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project",
+        "exit_code": 0
+      },
+      {
+        "step": "prepare-1",
+        "command": "agentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'",
+        "exit_code": 0
+      },
+      {
+        "step": "prepare-2",
+        "command": "cat sample-inputs/daily-notes.md",
+        "exit_code": 0
+      },
+      {
+        "step": "run",
+        "command": "bash scripts/run-daily-brief.sh",
+        "exit_code": 0
+      },
+      {
+        "step": "inspect",
+        "command": "cat outputs/daily-brief.md",
+        "exit_code": 0
+      }
+    ],
+    "no_second_install": true,
+    "workspace": "<temporary-project-parent>",
+    "cli_version": "agentpm 0.1.48",
+    "environments_ready_after_new": [
+      ".agentpm/runtimes/python/zack/summarize-text/0.1.11/aarch64-apple-darwin/0ba4c20cd75692206d8afd5b499a3409c3d7d2f1e4761712154c4ff81250ed46/ready.json"
+    ],
+    "output_sha256": "49302c801e1dbcec6fc91dea88393bd5f50f884f9451fa543f404a8568da4c30",
+    "cli_source_revision": "038e6c5e88c56fe69b90b4f59e113db1a27997e9",
+    "runtime_patch_sha256": "055ca986744c44eca1131ca3b80c85f6d84b51c2f197a11162d564ca8377a973",
+    "recorded_binary_matches_current_build": true
+  },
+  "local_starter_migration": {
+    "agent": "ignored local-agent-preview@revision-001",
+    "template": "ignored local-template-preview@revision-001",
+    "production_selectors": "unchanged",
+    "api_and_homepage": "both compiled local selections and copyable commands verified"
+  },
+  "template_before_new_fix": {
+    "recipe_sha256": "b0b4fdbe2666a0d1d29e0efb8e6f80901db2e02c4437c593057c70422be95053",
+    "steps": [
+      {
+        "step": "scaffold",
+        "command": "agentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project",
+        "exit_code": 0
+      },
+      {
+        "step": "prepare-1",
+        "command": "agentpm install\nagentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'",
+        "exit_code": 0
+      },
+      {
+        "step": "prepare-2",
+        "command": "cat sample-inputs/daily-notes.md",
+        "exit_code": 0
+      },
+      {
+        "step": "run",
+        "command": "bash scripts/run-daily-brief.sh",
+        "exit_code": 0
+      },
+      {
+        "step": "inspect",
+        "command": "cat outputs/daily-brief.md",
+        "exit_code": 0
+      }
+    ]
+  }
+}

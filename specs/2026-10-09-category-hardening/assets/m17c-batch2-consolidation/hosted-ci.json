@@ -1,0 +1,53 @@
+{
+  "cli": {
+    "sha": "b6bdcc18f6d6c4b1ef7fd4f14f892fbc9921417b",
+    "workflow_runs": [
+      {
+        "id": 49676406424,
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 436,
+        "jobs_url": "https://api.github.com/repos/agentpm-dev/cli/actions/runs/49676406424/jobs",
+        "logs_url": "https://api.github.com/repos/agentpm-dev/cli/actions/runs/49676406424/logs",
+        "workflow_id": 180380917
+      },
+      {
+        "id": 49676406350,
+        "name": "Resolver Contract",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 82,
+        "jobs_url": "https://api.github.com/repos/agentpm-dev/cli/actions/runs/49676406350/jobs",
+        "logs_url": "https://api.github.com/repos/agentpm-dev/cli/actions/runs/49676406350/logs",
+        "workflow_id": 393561929
+      }
+    ]
+  },
+  "registry": {
+    "sha": "efc0c6ef5737b9fa96283d1cd9bd718dbf0035f1",
+    "workflow_runs": [
+      {
+        "id": 49676161350,
+        "name": "APDS conformance parity",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 70,
+        "jobs_url": "https://api.github.com/repos/agentpm-dev/registry/actions/runs/49676161350/jobs",
+        "logs_url": "https://api.github.com/repos/agentpm-dev/registry/actions/runs/49676161350/logs",
+        "workflow_id": 419354917
+      },
+      {
+        "id": 49676161483,
+        "name": "Release Contract Parity",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 94,
+        "jobs_url": "https://api.github.com/repos/agentpm-dev/registry/actions/runs/49676161483/jobs",
+        "logs_url": "https://api.github.com/repos/agentpm-dev/registry/actions/runs/49676161483/logs",
+        "workflow_id": 396442385
+      }
+    ]
+  },
+  "note": "These are fetched branch heads. Local integration fixes have not been pushed; no hosted success is inferred for them."
+}

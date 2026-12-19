@@ -1,0 +1,16 @@
+{
+  "cli": "agentpm 0.1.48",
+  "command": [
+    "agentpm",
+    "publish",
+    "--build",
+    "target/agentpm/build/package-build.json",
+    "--token",
+    "[FIXTURE TOKEN]"
+  ],
+  "registry": "http://127.0.0.1:1",
+  "exit": 1,
+  "stdout": "",
+  "stderr": "Error: Python release publication requires --namespace <handle>\n",
+  "scope": "Released CLI actual publication preflight; no namespace supplied, no upload possible."
+}

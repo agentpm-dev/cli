@@ -1,6 +1,48 @@
 use super::*;
 
 use crate::harness_runtime::{McpExportRuntimeSnapshot, McpImportRuntimeSnapshot};
+
+#[test]
+fn run_report_uses_the_selected_agent_identity_and_marks_missing_identity_unknown() {
+    for selected in [
+        Some(("@acme/maintainer", "2.3.4")),
+        Some(("local-agent", "0.2.0")),
+        None,
+    ] {
+        let mut runtime = RuntimeSnapshot::empty("identity-test".into());
+        runtime.agent =
+            selected.map(
+                |(name, version)| crate::harness_runtime::model::PackageSnapshot {
+                    kind: "agent".into(),
+                    name: name.into(),
+                    version: version.into(),
+                    root: None,
+                },
+            );
+        let mut session = HarnessSession::with_runtime_snapshot(runtime);
+        let mut engine = HarnessEngine::new(base_loop(), HarnessEngineOptions::new(limits()));
+        let mut model = ScriptedModelRuntime::new(vec![
+            completion("a", "execute"),
+            completion("b", "review"),
+            completion("c", "ready"),
+        ]);
+        let result = engine
+            .execute_run(
+                &mut session,
+                "identity test",
+                &mut model,
+                &mut ScriptedActionDispatcher::default(),
+                &mut ScriptedApprovalController::default(),
+            )
+            .unwrap();
+        let HarnessRunResult::Terminal(result) = result else {
+            panic!("expected terminal report")
+        };
+        let (name, version) = selected.unwrap_or(("unknown-agent", "0.0.0"));
+        assert_eq!(result.report.agent.name, name);
+        assert_eq!(result.report.agent.version, version);
+    }
+}
 #[test]
 fn executes_multi_phase_loop_and_accumulates_session_usage() {
     let (result, session, model) = run_engine(

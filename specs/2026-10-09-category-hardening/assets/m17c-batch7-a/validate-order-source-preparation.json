@@ -1,0 +1,27 @@
+{
+  "runs": [
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "tool.py"
+      ],
+      "exit": 0,
+      "stdout": "{\"total\": 9.0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run",
+        "--refresh-python"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/validate-order-0.1.1-python311.tar.gz\n",
+      "stderr": "\u2713 Python dependencies resolved: 5 distributions, sha256:e818169b8766c90b8890e28da6006329199da4f6bef7337cdba52240726dda62\n\u2713 Tool payload: any (format: tar.gz)\n\u2713 README: \"README.md\" (sha256 ae316f81b328f1b94c6d0e48a866e4b98826c2211cca5fdbb97cc5f922cb5d7a)\n\u2713 License: MIT\n"
+    }
+  ],
+  "scope": "Local source execution and publication dry-run only; no upload or publication"
+}

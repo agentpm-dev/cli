@@ -361,6 +361,7 @@ mod tests {
     fn skill_resource_dispatch_reads_authorized_resource() {
         let temp = temp_dir("resource-dispatch");
         std::fs::write(temp.join("entrypoint.md"), "Use short replies.").unwrap();
+        std::fs::write(temp.join("README.md"), "Package documentation.").unwrap();
         let mut runtime = RuntimeSnapshot::empty("session".into());
         runtime.workspace_root = temp.clone();
         runtime.skills.push(SkillRuntimeSnapshot {
@@ -385,6 +386,30 @@ mod tests {
         });
         assert!(result.ok);
         assert_eq!(result.output["content"], json!("Use short replies."));
+        let readme = SemanticAction::SkillResourceRead {
+            skill: "@zack/support-style".into(),
+            resource: "README.md".into(),
+        };
+        let undeclared = dispatcher.dispatch(&readme);
+        assert!(!undeclared.ok);
+        assert!(
+            undeclared
+                .error
+                .unwrap()
+                .contains("does not expose resource")
+        );
+
+        runtime.skills[0].resources.push(SkillResourceSnapshot {
+            id: "README.md".into(),
+            path: "README.md".into(),
+            kind: "reference".into(),
+        });
+        let mut dispatcher =
+            AgentPmActionDispatcher::with_agentpm_binary(&runtime, PathBuf::from("agentpm"))
+                .unwrap();
+        let declared = dispatcher.dispatch(&readme);
+        assert!(declared.ok);
+        assert_eq!(declared.output["content"], json!("Package documentation."));
     }
 
     #[test]

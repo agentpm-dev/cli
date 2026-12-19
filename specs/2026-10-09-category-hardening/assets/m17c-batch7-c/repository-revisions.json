@@ -1,0 +1,114 @@
+{
+  "agentpm": {
+    "head": "6dfc61c117a009ea0ef01525368ef15e8e37095f",
+    "branch": "docs/m17c-batch7-examples",
+    "working_tree_dirty": true,
+    "implementation_and_docs_files": [],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  },
+  "agentpm-api": {
+    "head": "29a6cd6edcc6002a209231cfd8d40f102e73a2f1",
+    "branch": "docs/m17c-batch7-examples",
+    "working_tree_dirty": true,
+    "implementation_and_docs_files": [
+      {
+        "path": "app/docs/edition_compiler.py",
+        "sha256": "7aeca46a28249379ccb3dbb1c528934d9a5294ff194c99e67c034338aa1116b6"
+      },
+      {
+        "path": "docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+        "sha256": "fd5c0aecefffa37526f161f4300ff27a99c77fa3a0ef983c99d0b8827a717c02"
+      },
+      {
+        "path": "docs/v0.2/docs.manifest.json",
+        "sha256": "222162c0119ee63508a52948116bf9c8a7b1a356802a7be357eaaf8d06a6519f"
+      },
+      {
+        "path": "docs/v0.2/examples.catalog.json",
+        "sha256": "a3fe6c7f4b2cd88e6f0c937bb3b7452f05e259da38fa7fa6dc85ebe22e84006a"
+      },
+      {
+        "path": "docs/v0.2/examples.mdx",
+        "sha256": "cd98b858666faa1e66ac6c3b9da1a595bb1fd28358a0be3f19cf6db8a8779191"
+      },
+      {
+        "path": "tests/test_docs_editions_db.py",
+        "sha256": "dfbe1489d725a90945f07610fcc9b6715905596bb95a60f651854867af72adc9"
+      },
+      {
+        "path": "tests/test_docs_platform.py",
+        "sha256": "86f27ffdbcd655333d707534c626909e1b5cc011c841163174dff4c52d671908"
+      }
+    ],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  },
+  "agentpm-web": {
+    "head": "77689f830449d6fdf821c4d3661715b3ed0df972",
+    "branch": "feature/category-hardening",
+    "working_tree_dirty": true,
+    "implementation_and_docs_files": [
+      {
+        "path": "scripts/check-docs-browser.mjs",
+        "sha256": "666fbc008f91f47e6fe70f26c3631a650975c5a3614edc95ba52dad4ceba927f"
+      },
+      {
+        "path": "scripts/fixtures/docs-interactions.tsx",
+        "sha256": "0e4a71353dc02c6c3f0f044c2b6bfb546fff877c0d24cb14600e6275d87aa27d"
+      },
+      {
+        "path": "src/components/docs/DocsCatalog.test.tsx",
+        "sha256": "3e168c891a92cd0981f6a2d76b90eda660b2ffdd8c5bcfd8e52bc2a81c42334d"
+      },
+      {
+        "path": "src/components/docs/DocsCatalogFragment.tsx",
+        "sha256": "eee49b9ba05d015b5d4d65f99f270b58faadf33b06003f2986171c26eddb9516"
+      },
+      {
+        "path": "src/components/docs/DocsDiscovery.tsx",
+        "sha256": "16e2c2be1e8c9f372e64de7c7cdbb5b02f2a6b78b5673fe9dce8a9a795b94512"
+      },
+      {
+        "path": "src/components/docs/DocsExperience.test.tsx",
+        "sha256": "163cfce877602d7ba4532f5e9b95fe06489c89db487ba0b34b0c94b92aa98581"
+      },
+      {
+        "path": "src/components/docs/DocsExperience.tsx",
+        "sha256": "a56271fc65fad065511b3a481bf38fb57fde6ac8a8c602b97ad64abce54d537d"
+      },
+      {
+        "path": "src/components/docs/DocsPlatform.test.tsx",
+        "sha256": "5637d53f927c29055704c94a29226dd4af067831af9767e286a026962cf4385f"
+      },
+      {
+        "path": "src/lib/docs-contracts.ts",
+        "sha256": "2d3a182a691e4e51612cf5f1cf6c9be31cfdd61f0dd9d887ae7d19a84a6152e8"
+      },
+      {
+        "path": "src/test-fixtures/m17b/edition.json",
+        "sha256": "5ef03d4eb2cb925c105b5956f8142b42ab33d35ff4a22968648e822c3f67f8ba"
+      }
+    ],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  },
+  "agentpm-sdk-node": {
+    "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "branch": "feature/category-hardening",
+    "working_tree_dirty": false,
+    "implementation_and_docs_files": [],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  },
+  "agentpm-sdk-python": {
+    "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+    "branch": "feature/category-hardening",
+    "working_tree_dirty": false,
+    "implementation_and_docs_files": [],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  },
+  "agentpm-examples": {
+    "head": "90ad39a6e481cc86ba66e6bd921abcc72fbb35f0",
+    "branch": "docs/m17c-batch7-example-usability",
+    "working_tree_dirty": false,
+    "implementation_and_docs_files": [],
+    "hash_scope": "Final implementation/tests/docs source; evolving acceptance records excluded."
+  }
+}

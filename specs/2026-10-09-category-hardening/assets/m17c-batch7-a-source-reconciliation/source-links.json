@@ -1,0 +1,344 @@
+[
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-devwork-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-devwork-python/README.md",
+    "sha256": "a8f525c98d69a4736c966a135eaa46e26326403ecedd3eca5a07e1ecef7aa4ff",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-ops-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-ops-python/README.md",
+    "sha256": "d2fe9bfcf3e193f6045abfab8ec832ed142b5852c37aaa4362eec1e509a16b42",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-research-node",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-research-node/README.md",
+    "sha256": "55f1a7447ec20a6b971141210f89ece66b28de862a8e229e2d341690786d79f3",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-support-assistant-workspace",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-support-assistant-workspace/README.md",
+    "sha256": "4816967ab904649250b6e57ab6cd2f7fa061fcf4e2dee687b6df08a5e7e3aa98",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/devwork-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/devwork-python/README.md",
+    "sha256": "b7457474c52edf046e81423a2fccc926fb952b58141272916259c8ca37a0023f",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/ops-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/ops-python/README.md",
+    "sha256": "ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/research-node",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/research-node/README.md",
+    "sha256": "067bd03c4e2f936313868366685a238e368f3e5c5eebf3ff0c16a6c4ec79a2fd",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-cli-automation-worker",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-cli-automation-worker/README.md",
+    "sha256": "adda79fd94ab9550d720e61d2bc3a48078a0968a7c85a1138e6d1233b9445346",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-embedding-provider",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-embedding-provider/README.md",
+    "sha256": "fea908856d0cbe619fb2f3e5b1925e98b80261b3da8c0c5eceb5586f8e26a2ba",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-mcp-bridge",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-mcp-bridge/README.md",
+    "sha256": "55024078db1683690d9ec9ad8ccb2f08e9467ce1fe127c985601828154f9fd19",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-minimal-agent",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-minimal-agent/README.md",
+    "sha256": "9c1e46e1b1b6fe10424fb90decb4acbf08f6485a80756e623e258f07f757f25a",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-provider-lab",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-provider-lab/README.md",
+    "sha256": "39872960abb94e1f249364ee556ffb0a4ec6c124f7150461134c4dbfc7571389",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-node",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-node/README.md",
+    "sha256": "a46deb85daaebb95f3645e956d41ab766459c65c6432a7f673c7b3a06cae4b8f",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-python/README.md",
+    "sha256": "b9d92b34e1004b541d76793f6d6facaa27b09fd744c88afa03cf212151d529f0",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-mcp-tool-server",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-mcp-tool-server/README.md",
+    "sha256": "ee132186a59108d74e1b0a39d3a37945f2d47402cc3d24c7a402929b0fc5b560",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/devwork-maintainer-guide",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/devwork-maintainer-guide/README.md",
+    "sha256": "b0194e412bdcacee8403ce2d6ab2e8f105c567f8b18eec4ed4b14a165098dcbd",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/m13-reference-providers",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/m13-reference-providers/README.md",
+    "sha256": "e76f83bb7328c8eca0ec0f8edda9a8d2bf2cb89c478a318eafa44e2cfae48098",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/support-response-handbook",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/support-response-handbook/README.md",
+    "sha256": "db6781660b67850157083c81a694039deac60e9c49110fcd46e7babd67bd0bfe",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/devwork-triage-loop",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/devwork-triage-loop/README.md",
+    "sha256": "02267d50ddcdaad16f235b7d8a9c5c08ddf237d5a440653bb80e6c68a305a400",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/react-loop",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/react-loop/README.md",
+    "sha256": "f1e4075e3c7dd64a2e23fed8b541ef0326ba38ad27c1167febf03bb52f2d14f6",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/support-escalation-loop",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/support-escalation-loop/README.md",
+    "sha256": "0834b95d4548ff6b7c98a00fb19cb586e9962594991b50056b44d3d224eec59c",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/conversation-continuity",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/conversation-continuity/README.md",
+    "sha256": "f4906b71db3e7cbbdd7193b8963dd29df8387ad9f135f538310de5e43995564a",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/devwork-maintainer-state",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/devwork-maintainer-state/README.md",
+    "sha256": "c1f027f127d7beb1b0ad6eab1b063c86cbb4e542812dd52355c67e7598dd06fc",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/m16-reference-providers",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/m16-reference-providers/README.md",
+    "sha256": "e61ed07f0f50b6661560600688d590ec39326ddd8a055316ea75bfc80a9fc70b",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/support-customer-state",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/support-customer-state/README.md",
+    "sha256": "5e891f32da81e3e1d780b1c507fd75afd3506d4543795be917e2ebac3871f70c",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/devwork-maintainer-style",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/devwork-maintainer-style/README.md",
+    "sha256": "698211457d227b9c55639eddac8af8e66a57f928bfb48221c98c7f08b985160f",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/support-response-style",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/support-response-style/README.md",
+    "sha256": "d7f4e7b15273d9fff1b1bd8caa84333766fdb7a71acc2f76c1a625240255b224",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/publishing",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/publishing/README.md",
+    "sha256": "0b0f3f9f081a64763e78b779294d496178c0fbbc1f4f75ecf2f38c6b857275a3",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/incident-handoff-checklist",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/incident-handoff-checklist/README.md",
+    "sha256": "10b96886198cbd1cb6b6e8aae9f6607b8d8f7d385db674d4ecf74680d024eb36",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/issue-triage-playbook",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/issue-triage-playbook/README.md",
+    "sha256": "c214f1bee6aa679446174a0fc2495b422e6c053a122190ed8794c9111c22641c",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/research-brief-playbook",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/research-brief-playbook/README.md",
+    "sha256": "c5ec79e69e542673534a2da1d74c27feb8801f37d85defcc7870a76516d280d4",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/slack-status-update",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/slack-status-update/README.md",
+    "sha256": "0f32aaf5b0ec643781ab939c8ec8967aa6662f477ede51cfd50eba9445646817",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-workflow-slack-post-message",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-workflow-slack-post-message/README.md",
+    "sha256": "99a6fc1ded0b81dfb2eef6a4fd69e3ee856b79f44b0b04a403b68cff9ceca6fe",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/cli-automation-worker",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/cli-automation-worker/README.md",
+    "sha256": "f8b5fec62b3ec0d3d0eb3e1d8239f2139186731f990aed9874ccb7c6cdc7e9e8",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-embedding-provider",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-embedding-provider/README.md",
+    "sha256": "bd9c90a463cf4db8dea39d07052196d4918ea75848df4b9d61e89807a4c737f1",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-mcp-bridge",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-mcp-bridge/README.md",
+    "sha256": "314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-minimal-agent",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-minimal-agent/README.md",
+    "sha256": "7b6020a08af019d0f9542c750aa554611e17c5194c400142af26efcfc716dc40",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-provider-lab",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-provider-lab/README.md",
+    "sha256": "142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-node",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-node/README.md",
+    "sha256": "31844ac05a89570a1e57dfc485e08d0d238f0f7cd00701188569cdf738c256ea",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-python/README.md",
+    "sha256": "e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/mcp-tool-server",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/mcp-tool-server/README.md",
+    "sha256": "d80eae09e269594c5568790d4e0b71559587e5b9edf927ba97e900df38281365",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/research-assistant-node",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/research-assistant-node/README.md",
+    "sha256": "e18c8b1ad3219d505d0dfd4d1cd8a94d93d214279cb03c12db238060d4e3ae6f",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/support-assistant-workspace",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/support-assistant-workspace/README.md",
+    "sha256": "bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/triage-worker-python",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/triage-worker-python/README.md",
+    "sha256": "fc75332462335ac57aa708f8bc454597c5beb9cd5d25026be4ecb0ca01a595ce",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/github-issues",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/github-issues/README.md",
+    "sha256": "a797c6d862d7b3fe07e686a7fe50e758cb3eae41c91a60fa25d9e0df89d5a3db",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/robots-aware-crawl",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/robots-aware-crawl/README.md",
+    "sha256": "4c001e75fe4f6571f42dd0704f180abbfe262e280dc67e8b75b86e731a5a1122",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/slack-post-message",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/slack-post-message/README.md",
+    "sha256": "4b54b6c56a84b61bac775afdf54eafeab327d2a98fe6e3839e5f71d2771646ad",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/translate-text",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/translate-text/README.md",
+    "sha256": "8743d3bc6232de4950f00e838fd5e70e5c6afa77793e3b908eac9dd168adb00a",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/web-page-extract",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/web-page-extract/README.md",
+    "sha256": "d9e4b816bd986997b9b6ad672dca87ac687633c4408b6236df8beda28b9ba804",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/csv-query",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/csv-query/README.md",
+    "sha256": "3296c5747d888812ca01b521ed0877ce4c8a8d6877dad5627a67e4c5bd7363be",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/document-convert",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/document-convert/README.md",
+    "sha256": "26c1158051ec391e82a5f100b2b00a062b46944d851180d215d727870848f607",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/json-transform",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/json-transform/README.md",
+    "sha256": "ce6d7bb74a4268f9d9c506682766f1cda916e3d87346835d085c45b36aa7f42b",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/markdown-chunk",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/markdown-chunk/README.md",
+    "sha256": "a7dcb46ae7f5dffb1179fe29995d4ece9f40dd31d81307c5c062e8d0499149d7",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/sentiment-analysis",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/sentiment-analysis/README.md",
+    "sha256": "159f3644158052c9dc9fb9ac169f4bbdeb85a34876e48a50fe2e801a80a44e73",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/summarize-text",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/summarize-text/README.md",
+    "sha256": "1370734539180a767b0b80d8c675d227135db850a3625d73a7521b47f6a34fc0",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/table-extract",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/table-extract/README.md",
+    "sha256": "a87983f168eb5c28c961ef91078d3c0648974d89d2859c6940beb8da9b6d14d2",
+    "matches_pushed_source": true
+  },
+  {
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/validate-order",
+    "raw_readme_url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/validate-order/README.md",
+    "sha256": "ee17ff249514f8eca9b1d794779f53882d0e5520936c934451e41f8fe8e00c33",
+    "matches_pushed_source": true
+  }
+]

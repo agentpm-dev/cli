@@ -1,0 +1,33 @@
+headless 0 {
+  "summary": "The local process provider completed its task."
+}
+ AgentPM Harness preflight
+Harness supported APDS standards: agentpm / 1.0.0
+APDS definition (standalone/resolved checks): legacy_inferred; Runner behavior not evaluated.
+Harness support: supported; local runtime readiness: ready.
+Workspace: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-c-89q3j9pm/bridge
+Lockfile: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-c-89q3j9pm/bridge/agent.lock
+State dir: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch6-c-89q3j9pm/bridge/.agentpm-state
+Config: headless.harness.json
+Agent: mcp-bridge-example@0.1.0
+Loop: @zack/react-loop@0.1.0
+Resolved packages: 2
+Runtime scopes: 0
+Consumer context: not configured
+
+Static capabilities:
+- pending runtime activation: 3
+
+MCP exports:
+- enabled: true
+- host: 127.0.0.1
+- restart: max_attempts=1, backoff_ms=250
+- surfaces: 1
+  - `authored-tools`: tools: @zack/json-transform
+
+Diagnostics:
+- [info] legacy_standard_inferred — Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.
+
+Status: Ready
+Execution: starting one-shot headless run after preflight.
+

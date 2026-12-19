@@ -1,0 +1,24 @@
+[
+  {
+    "language": "node",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "approval `approve-next-action` failed: run cancellation requested\n",
+    "result": {
+      "code": "run_failed",
+      "message": "approval `approve-next-action` failed: run cancellation requested"
+    },
+    "test_setup": "The documented source was copied into the isolated workspace and its deterministic model callback delayed 700ms. SIGINT sent only to the host after the callback began. Production source unmodified."
+  },
+  {
+    "language": "python",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "approval `approve-next-action` failed: run cancellation requested\n",
+    "result": {
+      "code": "run_failed",
+      "message": "approval `approve-next-action` failed: run cancellation requested"
+    },
+    "test_setup": "The documented source was copied into the isolated workspace and its deterministic model callback delayed 700ms. SIGINT sent only to the host after the callback began. Production source unmodified."
+  }
+]

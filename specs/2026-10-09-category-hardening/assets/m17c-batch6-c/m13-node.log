@@ -1,0 +1,65 @@
+TAP version 13
+# Subtest: capabilities advertise exact package corpus attestation
+ok 1 - capabilities advertise exact package corpus attestation
+  ---
+  duration_ms: 0.696667
+  ...
+# Subtest: pinecone metadata maps to normalized Knowledge results and citations
+ok 2 - pinecone metadata maps to normalized Knowledge results and citations
+  ---
+  duration_ms: 0.202917
+  ...
+# Subtest: omitted return_citations follows package retrieval default
+ok 3 - omitted return_citations follows package retrieval default
+  ---
+  duration_ms: 0.394334
+  ...
+# Subtest: explicit return_citations false suppresses citations
+ok 4 - explicit return_citations false suppresses citations
+  ---
+  duration_ms: 0.064875
+  ...
+# Subtest: score_threshold filters normalized rows before ranking and citations
+ok 5 - score_threshold filters normalized rows before ranking and citations
+  ---
+  duration_ms: 0.093458
+  ...
+# Subtest: pinecone query body maps top_k and fixed attestation filters
+ok 6 - pinecone query body maps top_k and fixed attestation filters
+  ---
+  duration_ms: 0.327792
+  ...
+# Subtest: pgvector query values map vector, attestation filters, and top_k
+ok 7 - pgvector query values map vector, attestation filters, and top_k
+  ---
+  duration_ms: 0.061125
+  ...
+# Subtest: pgvector rows normalize to stable results and citations
+ok 8 - pgvector rows normalize to stable results and citations
+  ---
+  duration_ms: 0.159958
+  ...
+# Subtest: pgvector SQL helpers reject unsafe identifiers and serialize vectors
+ok 9 - pgvector SQL helpers reject unsafe identifiers and serialize vectors
+  ---
+  duration_ms: 0.312042
+  ...
+# Subtest: provider failures use typed Knowledge failure result shape
+ok 10 - provider failures use typed Knowledge failure result shape
+  ---
+  duration_ms: 0.180875
+  ...
+# Subtest: pinecone metadata identity mismatch is rejected
+ok 11 - pinecone metadata identity mismatch is rejected
+  ---
+  duration_ms: 0.068292
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 45.441916

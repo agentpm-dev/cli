@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/fe40135aa4a43556ab3cd05a655f6c4eb358b407/app-harness-sdk-host-node/README.md",
+    "http_status": 200,
+    "public_unauthenticated": true,
+    "sha256": "7a3c65256666f84219080851e3da8ac0041d8c0553bb5e51a9646b36ba8efce3",
+    "matches_git_source": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/fe40135aa4a43556ab3cd05a655f6c4eb358b407/app-harness-sdk-host-node/src/main.ts",
+    "http_status": 200,
+    "public_unauthenticated": true,
+    "sha256": "7ce821d34a6ea00bda396efb9fb0e1eeaf05f14e11b04613aad5e5c7edda8ef1",
+    "matches_git_source": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agentpm-dev/agentpm-examples/fe40135aa4a43556ab3cd05a655f6c4eb358b407/tools-python/validate-order/agent.json",
+    "http_status": 200,
+    "public_unauthenticated": true,
+    "sha256": "00d3ba30ff3e5d913a9784a90a920cf4aa89273b8a8cbc69037f498a09b313f7",
+    "matches_git_source": true
+  }
+]

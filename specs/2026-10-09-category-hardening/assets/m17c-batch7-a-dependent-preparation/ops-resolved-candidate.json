@@ -1,0 +1,197 @@
+{
+  "command": [
+    "/opt/homebrew/bin/agentpm",
+    "lint",
+    "--strict",
+    "--apds",
+    "resolved",
+    "--graph",
+    "<verification-workspace>/ops-candidate-graph.json",
+    "--format",
+    "json",
+    "<agentpm-project>/agentpm-examples/agent-packages/ops-python/agent.json"
+  ],
+  "exit": 0,
+  "stdout": "[\n  {\n    \"file\": \"<agentpm-project>/agentpm-examples/agent-packages/ops-python/agent.json\",\n    \"ok\": true,\n    \"issues\": [],\n    \"apds\": {\n      \"standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"level\": \"resolved\",\n      \"status\": \"conformant\",\n      \"evaluated_rules\": [\n        \"APDS-BIND-001\",\n        \"APDS-BIND-002\",\n        \"APDS-BIND-005\",\n        \"APDS-GRAPH-001\",\n        \"APDS-GRAPH-002\",\n        \"APDS-GRAPH-003\",\n        \"APDS-ID-001\",\n        \"APDS-ID-002\",\n        \"APDS-ID-003\",\n        \"APDS-LOOP-001\",\n        \"APDS-LOOP-002\",\n        \"APDS-LOOP-005\",\n        \"APDS-LOOP-006\",\n        \"APDS-MEM-001\",\n        \"APDS-MEM-003\",\n        \"APDS-MEM-004\",\n        \"APDS-MEM-005\",\n        \"APDS-MEM-007\",\n        \"APDS-MEM-008\",\n        \"APDS-MEM-010\",\n        \"APDS-PROFILE-001\",\n        \"APDS-TOOL-002\"\n      ],\n      \"unevaluated\": [],\n      \"supported_standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"runner_evaluated\": false,\n      \"notes\": []\n    }\n  }\n]\n",
+  "stderr": "",
+  "graph": {
+    "complete": true,
+    "artifacts": [
+      {
+        "id": "loop:@zack/incident-response-loop@0.1.1",
+        "identity": "@zack/incident-response-loop",
+        "kind": "loop",
+        "version": "0.1.1",
+        "manifest": "<agentpm-project>/agentpm-examples/loop-packages/incident-response-loop/agent.json"
+      },
+      {
+        "id": "memory:@zack/conversation-continuity@0.1.2",
+        "identity": "@zack/conversation-continuity",
+        "kind": "memory",
+        "version": "0.1.2",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/memory/zack/conversation-continuity/0.1.2/agent.json"
+      },
+      {
+        "id": "profile:@zack/incident-operator-style@0.1.1",
+        "identity": "@zack/incident-operator-style",
+        "kind": "profile",
+        "version": "0.1.1",
+        "manifest": "<agentpm-project>/agentpm-examples/profile-packages/incident-operator-style/agent.json"
+      },
+      {
+        "id": "skill:@zack/incident-handoff-checklist@0.1.1",
+        "identity": "@zack/incident-handoff-checklist",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/skills/zack/incident-handoff-checklist/0.1.1/agent.json"
+      },
+      {
+        "id": "skill:@zack/issue-triage-playbook@0.1.1",
+        "identity": "@zack/issue-triage-playbook",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json"
+      },
+      {
+        "id": "skill:@zack/slack-status-update@0.1.1",
+        "identity": "@zack/slack-status-update",
+        "kind": "skill",
+        "version": "0.1.1",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/skills/zack/slack-status-update/0.1.1/agent.json"
+      },
+      {
+        "id": "tool:@zack/csv-query@0.1.5",
+        "identity": "@zack/csv-query",
+        "kind": "tool",
+        "version": "0.1.5",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/tools/zack/csv-query/0.1.5/agent.json"
+      },
+      {
+        "id": "tool:@zack/github-issues@0.1.2",
+        "identity": "@zack/github-issues",
+        "kind": "tool",
+        "version": "0.1.2",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/tools/zack/github-issues/0.1.2/agent.json"
+      },
+      {
+        "id": "tool:@zack/json-transform@0.1.2",
+        "identity": "@zack/json-transform",
+        "kind": "tool",
+        "version": "0.1.2",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/tools/zack/json-transform/0.1.2/agent.json"
+      },
+      {
+        "id": "tool:@zack/slack-post-message@0.1.3",
+        "identity": "@zack/slack-post-message",
+        "kind": "tool",
+        "version": "0.1.3",
+        "manifest": "<verification-workspace>/ops-console-source/.agentpm/tools/zack/slack-post-message/0.1.3/agent.json"
+      }
+    ],
+    "edges": [
+      {
+        "from": "root",
+        "field": "/tools/0",
+        "to": "tool:@zack/csv-query@0.1.5"
+      },
+      {
+        "from": "root",
+        "field": "/tools/1",
+        "to": "tool:@zack/json-transform@0.1.2"
+      },
+      {
+        "from": "root",
+        "field": "/skills/0",
+        "to": "skill:@zack/incident-handoff-checklist@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/skills/1",
+        "to": "skill:@zack/slack-status-update@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/skills/2",
+        "to": "skill:@zack/issue-triage-playbook@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/memory/0",
+        "to": "memory:@zack/conversation-continuity@0.1.2"
+      },
+      {
+        "from": "root",
+        "field": "/profiles/0",
+        "to": "profile:@zack/incident-operator-style@0.1.1"
+      },
+      {
+        "from": "root",
+        "field": "/loop",
+        "to": "loop:@zack/incident-response-loop@0.1.1"
+      },
+      {
+        "from": "skill:@zack/issue-triage-playbook@0.1.1",
+        "field": "/tools/0",
+        "to": "tool:@zack/github-issues@0.1.2"
+      },
+      {
+        "from": "skill:@zack/slack-status-update@0.1.1",
+        "field": "/tools/0",
+        "to": "tool:@zack/slack-post-message@0.1.3"
+      }
+    ]
+  },
+  "origins": [
+    {
+      "id": "loop:@zack/incident-response-loop@0.1.1",
+      "origin": "Approved unpublished source candidate",
+      "manifest_sha256": "74a2390d1192eda68408230af4bfa2b3f0c982c7a4b284d1625d65aee5db6c9e"
+    },
+    {
+      "id": "memory:@zack/conversation-continuity@0.1.2",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "d45d9ebee4f4e2def2c4fdc4a3db8a0419569f8afe201ec328b85483db15e3d5"
+    },
+    {
+      "id": "profile:@zack/incident-operator-style@0.1.1",
+      "origin": "Approved unpublished source candidate",
+      "manifest_sha256": "76fba7f5fbae892d7e09bb79876167d4e4bae5276797463805509ebf32fb983f"
+    },
+    {
+      "id": "skill:@zack/incident-handoff-checklist@0.1.1",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "781021537abe463d87cee6d6163e71eb04b195d947c452e160734ad16ae3f8fd"
+    },
+    {
+      "id": "skill:@zack/issue-triage-playbook@0.1.1",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "1658a698427c5c768b038a0d58725d05bfe60fb20e82339c38395e978fbfa8fa"
+    },
+    {
+      "id": "skill:@zack/slack-status-update@0.1.1",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "ee5f584360333e205e5696f72f1dc90c341aec86e9a3070abcac964755cd31e7"
+    },
+    {
+      "id": "tool:@zack/csv-query@0.1.5",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "e3a348ab9992b3179b9c7cc2c9636c35b14794840c288a665bc764f73c91c529"
+    },
+    {
+      "id": "tool:@zack/github-issues@0.1.2",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "42a0a51328d0d25c699e25f7622d71387e9bdc6be74bfb18cffc6df3c4769171"
+    },
+    {
+      "id": "tool:@zack/json-transform@0.1.2",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "341366fca18bfc89cff7e45422a75f8ca34973c07dcece8410f3c3934dacfafc"
+    },
+    {
+      "id": "tool:@zack/slack-post-message@0.1.3",
+      "origin": "Actual published CLI-installed artifact",
+      "manifest_sha256": "72bec8dd87401995e1c69259a584be3e5b13d82e97f63ae6931dcb8521a46cf8"
+    }
+  ],
+  "scope": "Offline complete inspection graph; newly approved unpublished Loop/Profile source candidates, remaining nodes are actual installed releases. Not a claim of Registry availability for new versions."
+}

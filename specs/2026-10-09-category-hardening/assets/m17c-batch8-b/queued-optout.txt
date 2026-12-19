@@ -1,0 +1,99 @@
+   Compiling agentpm-cli v0.1.48 (/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 41.48s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 1 test
+test telemetry::tests::a_queued_event_is_not_sent_after_configuration_opts_out ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1190 filtered out; finished in 1.51s
+
+     Running tests/apds_install.rs (target/debug/deps/apds_install-b36808c1e51b6d86)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/apds_schema.rs (target/debug/deps/apds_schema-db604a9de255d7c2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/apds_validation.rs (target/debug/deps/apds_validation-ae7d518c3f65b65d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/authoring.rs (target/debug/deps/authoring-d9edabee0495197d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running tests/authoring_validation.rs (target/debug/deps/authoring_validation-1794de1e3e9bdf54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/ci_publishing.rs (target/debug/deps/ci_publishing-41f5ff746395f359)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s
+
+     Running tests/harness_standard.rs (target/debug/deps/harness_standard-7af3e0a6a93ea2f0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running tests/help.rs (target/debug/deps/help-788c1c17ffbf5f4f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/payload_compatibility.rs (target/debug/deps/payload_compatibility-e4a0c75b4de545ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/python_resolution.rs (target/debug/deps/python_resolution-8998fdc1f989aa48)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/target_install.rs (target/debug/deps/target_install-a2c11ae5021c68b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+

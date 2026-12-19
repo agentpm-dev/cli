@@ -1,0 +1,95 @@
+[
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "black",
+      "--check",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": "All done! \u2728 \ud83c\udf70 \u2728\n3 files would be left unchanged.\n"
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "isort",
+      "--profile",
+      "black",
+      "--check-only",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "flake8",
+      "--max-line-length=120",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "pylint",
+      "--rcfile=.pylintrc",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n"
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "mypy",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": "app/tools/application/cli.py:2018: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]\napp/tools/application/cli.py:2196: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]\nSuccess: no issues found in 3 source files\n"
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "bandit",
+      "--skip",
+      "B101",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": "Run started:2026-12-19 04:01:34.738491\n\nTest results:\n\tNo issues identified.\n\nCode scanned:\n\tTotal lines of code: 1944\n\tTotal lines skipped (#nosec): 0\n\tTotal potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 4\n\nRun metrics:\n\tTotal issues (by severity):\n\t\tUndefined: 0\n\t\tLow: 0\n\t\tMedium: 0\n\t\tHigh: 0\n\tTotal issues (by confidence):\n\t\tUndefined: 0\n\t\tLow: 0\n\t\tMedium: 0\n\t\tHigh: 0\nFiles skipped (0):\n[main]\tINFO\tprofile include tests: None\n[main]\tINFO\tprofile exclude tests: None\n[main]\tINFO\tcli include tests: None\n[main]\tINFO\tcli exclude tests: B101\n[main]\tINFO\trunning on Python 3.11.16\n[manager]\tWARNING\tTest in comment: fixed is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: repository is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: Pyway is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: fixture is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: exercises is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: an is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: unset is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: preview is not a test name or id, ignoring\n[manager]\tWARNING\tTest in comment: credential is not a test name or id, ignoring\n[tester]\tWARNING\tnosec encountered (B105), but no failed test on line 209\n"
+  },
+  {
+    "command": [
+      "<quality-environment>/bin/python",
+      "-m",
+      "pyupgrade",
+      "--py39-plus",
+      "app/docs/edition_compiler.py",
+      "tests/test_docs_platform.py",
+      "tests/test_docs_editions_db.py"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

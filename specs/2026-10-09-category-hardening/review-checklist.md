@@ -245,7 +245,8 @@ owner acceptance into invented participant findings. The owner confirms M16B ind
 - [ ] **M17B source model:** Git-owned edition manifest/MDX or JSON recipe is sole source; nested navigation, page roles/journeys and example catalog are Registry-served. The Next website does not hardcode another document tree or instructional commands.
 - [ ] **M17B staging/redirects:** v0.2 protected preview is absent from public versions/pages/search/canonicals/sitemap/cache; explicit atomic promote/rollback, per-version reconcile/dry-run/prune, v0.1 concrete routes and historical recipe baseline, `/latest` old-slug and stable heading-fragment aliases all have tests. Compare heading IDs to actual SSR/TOC, including `&`/Unicode/duplicates and D22 scroll.
 - [ ] **M17B JSON-guides:** Try/Template first-class immutable exact-release recipe+manifest digest; one validated build-time guide IR drives SSR, TOC and complete Markdown/text retrieval; no React-only essential instructions or JSX scraping, no live homepage selection changing published docs; Template’s actual surface (Tool script versus Harness) is honored.
-- [ ] **M17C content/examples:** short complete Quickstart (including CLI install/credentials), Try/Build/Template, choose-the-Component, Package/Agent semantics, SDK load versus Harness execution, `agentpm package` vs `publish --dry-run` vs real `publish`; every required codebox has role, provenance, pinned tested version or an explicit illustrative/negative label.
+- [ ] **M17C content/examples:** single short-enough complete Try first-run guide (including CLI install/credentials), Try → Understand and separate Build/Template, choose-the-Component, Package/Agent semantics, SDK load versus Harness execution, `agentpm package` vs `publish --dry-run` vs real `publish`; every required codebox has role, provenance, pinned tested version or an explicit illustrative/negative label.
+- [ ] **M17C authored-claim parity (every batch, standing check):** the content is authored by one tool and integrated by another, so editorial prose can drift from what integration actually verifies while both halves look correct in isolation. For each batch, resolve the prose against the real source, not against the ledger: every `@zack/<name>@<version>` pin exists at that exact version in the live Registry; every package UUID in a detail link matches that package; every stated composition, count, phase, flag or field matches the published manifest or the shipped code. Check the claim, not just the pin — "a Tool, a Skill, Knowledge, a Memory Blueprint, a Profile and a Loop" is six separate assertions. Any simplified diagram or excerpt states that it is partial. **Also re-run the fragment-target check as scaffolds fill in:** every `from-v0.1.json` fragment `heading_id` must resolve to a real heading on its target page; unresolved targets are acceptable only while that page is still `scaffold: true`, and become live broken deep links the moment it is authored.
 - [ ] **M17D OSS:** four public root READMEs and appropriate maintained nested owned READMEs support contribution/testing/security without decorative AI boilerplate; historical fixtures, private maintainer docs and hosted user/publisher READMEs are treated by their actual ownership and permissions.
 - [ ] **M17E public Knowledge:** exactly approved v0.2, exported guides, category explainer, immutable APDS and individually licensed/verified example sources; no private/third-party dump, source authority conflicts, stale duplicated chunks, fake provenance or changes to existing published `agentpm-docs` bytes. Verify real retrieval citations and version linkage.
 - [ ] **M17F released evidence:** actual CLI/SDK/Registry/web outputs, bounded real Harness/Template tasks, negative/legacy cases, no-JS and mobile/keyboard/assistive states, SEO/search/Health and historical regressions, owner-approved promotion and Claude release review before Stage 2 closeout. Cite actual `T-DOCS-05–12` test paths/results, not only this checklist.
@@ -479,3 +480,44 @@ Approve | Approve with follow-ups | Changes required | Blocked
   boundaries. Explicit target observers must disconnect and yield to user input.
 - Use [M12C evidence](m12c-verification.md) and keep real Pixel/iOS gestures,
   owner acceptance and this independent review open until actually performed.
+
+### M17C Batch 7 Examples — full-batch review handoff
+
+- [x] Owner Checkpoint A source/content and B visual/editorial approvals are recorded.
+- [x] Check current source SHA, all 46 entry scopes, 40 exact selected releases and 16 historical manifest comparisons against A/B/C receipts; do not confuse Registry signature metadata, local fixture execution and live model/backend proof.
+- [x] Check all 58 source rows/59 routes/715 aliases and the 19 substantive Examples sections, including canonical Package Health URL precedence and exact Python/Node smoke identity. A valid redirect must not stand in for full Reference migration.
+- [x] Check compact cards, complete native/server text disclosures, ordered goal/count/history/no-JS behavior, stable filtered/legacy/search anchors and the catalog-local History API focus guards. Review the explicit isolated browser/Next/auth boundary and hydration-ready test fixture.
+- [x] Confirm archived v0.1, accepted previous batches, recipes/captures and published bytes remain protected. Source/README fixes were separately owner-approved and owner-published; C did not publish, promote or generate installed state.
+- [x] Confirm the 41 Security/Reference placeholders, CLI export detail, contribution guidance/M17D, Knowledge/M17E and final factual-retention/cutover/M17F remain explicitly deferred.
+- [x] Resolve independent Claude findings and obtain owner C/full-batch acceptance plus hosted CI before merge. No new public edition promotion is authorized by this review.
+
+**Batch 7 owner signoff:** Checkpoints A/B/C and full-batch visual/editorial
+acceptance are passed, owner-confirmed 2026-12-18. The final requested sentence
+removal is incorporated. Independent review and hosted CI remain open.
+
+**Batch 7 independent review passed (2026-12-18):** Owner-confirmed Claude
+review completed with no findings. The review checklist is accepted; no separate
+unreported test procedure is inferred. Owner A/B/C/full-batch approval is passed.
+Hosted CI remains open in the combined merge gate above.
+
+**Batch 7 final acceptance (2026-12-18):** Owner A/B/C/full-batch approval, Claude
+review without findings and all hosted CI are passed. Merges and restoration of
+the CLI, Registry and Examples locals await the owner's merge confirmation. The
+subsequent requested inline-code removal from the linked package name is a
+locally checked cosmetic amendment; no new hosted run is inferred for it.
+
+
+### M17C Batch 8 — Security & Trust (acceptance passed; merge confirmation pending)
+
+- [x] Owner Checkpoint A (owner-approved 2026-12-19): Package Health understandable for someone unfamiliar with AgentPM or specialized security concepts. Scope/source/observer/timestamps and missing vs failed are plain language; illustrations correspond to actual evidence. Positive exact release and genuinely possible missing-evidence example are verified with scoped source receipts (fixture clearly identified where used). Show consumer consequence, no safety score, no unsupported Template strict flags. Approvals included without claiming sandboxing. Signing/attestation/scan distinctions and publisher/consumer steps are actually tested. Verify no legacy or MFA feature overclaim.
+- [x] Owner Checkpoint B (owner-approved 2026-12-19): precise access matrix, entitlement and visibility boundaries, PAT and signer credential distinctions, result-based scope and token revocation, telemetry/privacy opt-out and execution/feedback distinctions. No leaked private identities/secrets, real production mutations, provider traffic or invented analytics receipts.
+- [x] Final review: seven canonical pages remain source-owned; no product semantics changes, duplicated tutorials, public v0.2 promotion or v0.1 edits. Historical 58-source/59-route/715-fragment migration with actual target headings and complete disposition; old MFA placeholder retired, existing Health API detail retained for Batch 9. Version-specific evidence and agent-readable/browser parity, actual applicable tests and known limitations recorded. Owner full-batch approval, independent Claude review with findings resolved and hosted CI pass before owner merge. Sync only after confirmation. M17D/E/F and Batch 9 remain separate.
+
+**Batch 8 independent review passed (2026-12-19):** The owner confirms Claude
+review passed with no findings. Both owner checkpoint approvals are recorded.
+Hosted CI remains open; the combined merge gate above is not yet complete.
+
+**Batch 8 acceptance complete (2026-12-19):** The owner confirms all hosted CI
+passed. Owner checkpoint approvals and Claude review without findings are passed.
+The owner will merge the paired PRs; local branch restoration waits for merge
+confirmation. No merge or public edition promotion is inferred.

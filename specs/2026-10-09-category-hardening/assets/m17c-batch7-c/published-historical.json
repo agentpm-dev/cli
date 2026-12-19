@@ -1,0 +1,162 @@
+[
+  {
+    "ref": "@zack/ops-console@0.1.6",
+    "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+    "tool_version_id": 161,
+    "url": "https://api.agentpackagemanager.com/tools/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/0.1.6",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "6f940ef26ab009b29c6416e331ab10c22bc4db393f3bc35a9adccf9cc96b0132",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/triage-worker-python@0.1.4",
+    "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "tool_version_id": 168,
+    "url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.4",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "0431fc580ff365b76d902da62dc6f8117e32d5a3194321567f8745479b979e91",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/support-assistant-workspace@0.1.9",
+    "tool_id": "5973a426-7300-481c-8f00-349587e410e1",
+    "tool_version_id": 170,
+    "url": "https://api.agentpackagemanager.com/tools/5973a426-7300-481c-8f00-349587e410e1/0.1.9",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "1686b732c276b5650b5c2f1bb782d3fb6a5c3df5a06e83e1a64295a2d21aa39a",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/harness-sdk-host-node@0.1.2",
+    "tool_id": "10a43786-3bf0-4d75-abcf-803cea6e7707",
+    "tool_version_id": 136,
+    "url": "https://api.agentpackagemanager.com/tools/10a43786-3bf0-4d75-abcf-803cea6e7707/0.1.2",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "bee212d6843488ddb6e979a297ed222a39e402b2e4017fc1c0122d66d239dde8",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/harness-sdk-host-python@0.1.2",
+    "tool_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+    "tool_version_id": 137,
+    "url": "https://api.agentpackagemanager.com/tools/890cd558-6087-4cef-9315-cfc17a7251c4/0.1.2",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "c541da89517b7d1680df8cc2552fb4361070919a70d596fe9a52d581d3d4bd49",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/harness-mcp-bridge@0.1.1",
+    "tool_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+    "tool_version_id": 121,
+    "url": "https://api.agentpackagemanager.com/tools/d65f3565-60fe-4ecc-a5e6-12f0b3af596d/0.1.1",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "423c7b485362fc15da8d63e7a6cd11226a0e399c276e4815fd5e66fe915ed054",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/harness-embedding-provider@0.1.2",
+    "tool_id": "5761e5e9-4238-4c4a-93c7-0b431df0d505",
+    "tool_version_id": 132,
+    "url": "https://api.agentpackagemanager.com/tools/5761e5e9-4238-4c4a-93c7-0b431df0d505/0.1.2",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "a17badb5fd12f7826031433b154cf2db15073cf3cff2cdee262a62971d96d59d",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/harness-provider-lab@0.1.2",
+    "tool_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+    "tool_version_id": 165,
+    "url": "https://api.agentpackagemanager.com/tools/c6f1384f-2d2c-4961-9f03-7b0e6ddb744d/0.1.2",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "82480452aa4cf320b84151f2d5d129d89987e4e7bd466773bac7914a17ea368f",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/triage-worker-python@0.1.5",
+    "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+    "tool_version_id": 187,
+    "url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.5",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "55b86ea20fb1e85ccdefea3d04308f98f39f232c6f53f79b5fac8c28cdd4d583",
+    "scope": "Exact pre-patch manifest matches earlier source/preparation snapshot. No claim of an earlier archive-byte comparison beyond the recorded A installation/publication receipts."
+  },
+  {
+    "ref": "@zack/incident-handoff-checklist@0.1.0",
+    "tool_id": "045c4e70-8773-403f-8b7c-d741a8f6fa5f",
+    "tool_version_id": 73,
+    "url": "https://api.agentpackagemanager.com/tools/045c4e70-8773-403f-8b7c-d741a8f6fa5f/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "90d397500e65fab5e10650c1c6bb6f749b8e98d8e7fb3e2aaa701279c7ef09e7",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/support-response-handbook@0.1.0",
+    "tool_id": "2bae5ffb-cf25-4bdd-bc6f-e251f1b56751",
+    "tool_version_id": 84,
+    "url": "https://api.agentpackagemanager.com/tools/2bae5ffb-cf25-4bdd-bc6f-e251f1b56751/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "136d41265372fec42d935b04c91f5f95702e198b11731f5454752524c44a59ce",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/support-customer-state@0.1.0",
+    "tool_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+    "tool_version_id": 89,
+    "url": "https://api.agentpackagemanager.com/tools/71e367e1-0789-4303-8e95-6e60c6141470/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "3c9486f5ea12caaf4ae4fab5b290990108546dd7f61fb3f2e8dc8c35a88d4ea8",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/conversation-continuity@0.1.1",
+    "tool_id": "31c63d45-866d-4e33-94ba-fff309fef7d3",
+    "tool_version_id": 110,
+    "url": "https://api.agentpackagemanager.com/tools/31c63d45-866d-4e33-94ba-fff309fef7d3/0.1.1",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "90f6d34b71c69f4ee013721dcd5a83cd8076c6c7a59720e267e32931102b87de",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/support-response-style@0.1.0",
+    "tool_id": "d0dc08a6-a772-49a4-b357-24c7617fb93f",
+    "tool_version_id": 95,
+    "url": "https://api.agentpackagemanager.com/tools/d0dc08a6-a772-49a4-b357-24c7617fb93f/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "7bba90e27a89e993fa886ac1b5bfb7abe0f9808041fb30eca2bafff581c241c4",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/support-escalation-loop@0.1.0",
+    "tool_id": "043800f9-3af7-4325-a724-c8025ae357e5",
+    "tool_version_id": 101,
+    "url": "https://api.agentpackagemanager.com/tools/043800f9-3af7-4325-a724-c8025ae357e5/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "805c8ff804ab9a48d2a10fc66986ca11a1f887df865513a1e2a625f6039ad090",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  },
+  {
+    "ref": "@zack/react-loop@0.1.0",
+    "tool_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+    "tool_version_id": 109,
+    "url": "https://api.agentpackagemanager.com/tools/29e07d82-7f2e-4f11-a89a-69d37c103f01/0.1.0",
+    "public_anonymous_read": true,
+    "manifest_matches_pre_patch_snapshot": true,
+    "manifest_sha256": "932d68e7c4c2d99cbdf35f0fd435e91503e485951ab1d17768886b6632be8794",
+    "scope": "Pre-patch declarative Component manifest matches its earlier publication/source snapshot; no new claim of archive-byte re-download."
+  }
+]

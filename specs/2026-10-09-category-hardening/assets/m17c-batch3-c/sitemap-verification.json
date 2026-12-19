@@ -1,0 +1,13 @@
+{
+  "verification": "Local read-only service/database inspection and existing web tests, not a claim of production crawl coverage",
+  "public_sitemap_feed_counts": {
+    "v0.1": 59
+  },
+  "staged_v02_excluded_from_public": true,
+  "all_staged_pages_in_compatibility_sidebar_feed": 85,
+  "web_tests": [
+    "src/app/sitemap.test.ts: 12 passed",
+    "src/lib/get-docs.test.ts: 8 passed"
+  ],
+  "discovery": "/sitemap.xml \u2192 /sitemap/pages.xml \u2192 visible, published, concrete docs versions and their sidebar pages"
+}

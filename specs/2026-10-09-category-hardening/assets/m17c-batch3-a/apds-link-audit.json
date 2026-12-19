@@ -1,0 +1,25 @@
+{
+  "renderer": "ReactMarkdown + rehypeSlug; frozen APDS 1.0.0 semantics",
+  "checks": [
+    {
+      "file": "tools.mdx",
+      "href": "/standards/agentpm/1.0.0#tool-execution-contracts",
+      "rendered_anchor_exists": true
+    },
+    {
+      "file": "tools/author.mdx",
+      "href": "/standards/agentpm/1.0.0#tool-execution-contracts",
+      "rendered_anchor_exists": true
+    },
+    {
+      "file": "skills.mdx",
+      "href": "/standards/agentpm/1.0.0#5-skills-and-inherited-tools",
+      "rendered_anchor_exists": true
+    },
+    {
+      "file": "profiles.mdx",
+      "href": "/standards/agentpm/1.0.0#7-instruction-profiles",
+      "rendered_anchor_exists": true
+    }
+  ]
+}

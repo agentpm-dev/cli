@@ -1,0 +1,8 @@
+Headless login validates a fixture token without storing credentials 0
+whoami reads a headless environment token 0
+Revoked token is rejected at login 1
+Authenticated outsider cannot install the private package 1
+Authorized member installs the exact private fixture 0
+Authorized frozen replay retains the lock 0
+Expired owner entitlement rejects frozen replay despite lock/cache 1
+Private namespace dry-run syntax, no upload 0

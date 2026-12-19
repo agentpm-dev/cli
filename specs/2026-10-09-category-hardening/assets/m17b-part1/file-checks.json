@@ -1,0 +1,35 @@
+[
+  {
+    "repo": "agentpm-api",
+    "files_checked": 128,
+    "failures": [],
+    "preserved_intentional_markdown": []
+  },
+  {
+    "repo": "agentpm",
+    "files_checked": 10,
+    "failures": [],
+    "preserved_intentional_markdown": [
+      [
+        "specs/2026-10-09-category-hardening/tasks.md",
+        3,
+        "unchanged Markdown hard line break"
+      ],
+      [
+        "specs/2026-10-09-category-hardening/tasks.md",
+        4,
+        "unchanged Markdown hard line break"
+      ],
+      [
+        "specs/2026-10-09-category-hardening/test-plan.md",
+        3,
+        "unchanged Markdown hard line break"
+      ],
+      [
+        "specs/2026-10-09-category-hardening/test-plan.md",
+        4,
+        "unchanged Markdown hard line break"
+      ]
+    ]
+  }
+]

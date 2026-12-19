@@ -1,0 +1,19 @@
+...........................................s............................ [ 67%]
+..................................s                                      [100%]
+=============================== warnings summary ===============================
+tests/test_cli_bridge.py::test_public_callable_sends_exact_context_and_unwraps
+tests/test_cli_bridge.py::test_public_callable_sends_exact_context_and_unwraps
+tests/test_cli_bridge.py::test_rejects_changed_selected_manifest_version
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:212: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    return all(semver_match(ver, tok) for tok in tokens)
+
+tests/test_load_memory.py::test_load_memory_fails_clearly_for_invalid_version_selector
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:504: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    _ = all(semver_match("0.0.0", token) for token in normalized.split() if token)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+105 passed, 3 skipped, 8 warnings in 4.60s

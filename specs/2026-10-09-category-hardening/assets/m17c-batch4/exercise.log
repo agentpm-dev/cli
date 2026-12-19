@@ -1,0 +1,9 @@
+builder version 0
+released version 0
+released template scaffold 0
+released authored strict lint 0
+builder authored strict lint 0
+local Template generation 0
+generated strict lint 0
+{"case": "authored Python script invokes real installed Tool", "command": ["python3", "scripts/show-notes.py"], "exit": 0, "stdout": "# Daily handoff\n\nThe nightly import failed. Check the source format and rerun the import\nafter confirming the corrected input.\n\n", "stderr": ""}
+COMPLETE /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9

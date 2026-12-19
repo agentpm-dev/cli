@@ -1,0 +1,19 @@
+{
+  "prepared_packages": 9,
+  "strict_lint_passed": 9,
+  "publish_dry_run_passed": 9,
+  "archive_checks_passed": 9,
+  "independent_packaged_apds_conformant": 9,
+  "component_resolved_apds_conformant": 7,
+  "node_host_tests_passed": 3,
+  "embedding_host_tests_passed": 5,
+  "node_builds_passed": 2,
+  "deterministic_node_harness_result": "ended; three model callbacks; existing unchanged Loop body 0.1.0 used only in verification copy",
+  "embedding_preflight": "Expected missing OPENAI_API_KEY diagnostic, no live model call",
+  "embedding_process_contract": "Loopback fixture returned correct 1536-dimensional metadata/vector",
+  "exact_template_generation": "Pending new React Loop publication",
+  "new_paid_requests": 0,
+  "publications": 0,
+  "remaining_dependent_packages_changed": false,
+  "root_README_changed": false
+}

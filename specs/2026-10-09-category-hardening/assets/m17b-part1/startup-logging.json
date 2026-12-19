@@ -1,0 +1,15 @@
+{
+  "change": "Limit markdown_it logger to WARNING while preserving application DEBUG in local/dev.",
+  "baseline": {
+    "validation_seconds": 15.21,
+    "log_lines": 134843
+  },
+  "after": {
+    "validation_seconds": 0.256,
+    "parser_debug_lines": 0,
+    "application_debug_preserved": true,
+    "parser_warning_preserved": true
+  },
+  "measurement_scope": "One local process per case, compiling the same v0.1 inputs and v0.2 edition; excludes Flask/DB startup.",
+  "notes": "No content/compiler/publication behavior changed. Production root INFO already suppressed parser DEBUG."
+}

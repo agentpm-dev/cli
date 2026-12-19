@@ -1,0 +1,360 @@
+[
+  {
+    "name": "@zack/harness-embedding-provider",
+    "version": "0.1.3",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "new",
+          "@zack/harness-embedding-provider@0.1.3",
+          "<verification-workspace>/generated/harness-embedding-provider"
+        ],
+        "exit": 0,
+        "stdout": "Created project: <verification-workspace>/generated/harness-embedding-provider\nNext: run `agentpm lint` from <verification-workspace>/generated/harness-embedding-provider, then review <verification-workspace>/generated/harness-embedding-provider/README.md before running the generated entrypoints.\nCreate local env file: cp .env.local.example .env.local\nInstall Node dependencies: pnpm install\nConfigure local Agent Knowledge bindings: pnpm setup:bindings\nCheck standalone Harness readiness: agentpm harness --json\nOpen the Harness TUI: agentpm harness\nCheck SDK-hosted embedding readiness: pnpm dev -- --preflight-only\nRun one Knowledge-backed prompt: pnpm dev -- \"Use the AgentPM docs Knowledge package to explain how Harness SDK-hosted providers work.\"\nRun scaffold tests: pnpm test\n",
+        "stderr": "",
+        "seconds": 2.45
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 959ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-embedding-provider@0.1.0 test /private<verification-workspace>/generated/harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 461.36875\n  ...\n# Subtest: scaffold includes the hosted embedding provider files\nok 2 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.580458\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 3 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.362166\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 4 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.09825\n  ...\n# Subtest: credentials stay out of the Harness config\nok 5 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.082625\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 495.3485\n",
+        "stderr": "",
+        "seconds": 0.68
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-embedding-provider@0.1.0 build /private<verification-workspace>/generated/harness-embedding-provider\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.98 KB\nESM \u26a1\ufe0f Build success in 277ms\n",
+        "stderr": "",
+        "seconds": 1.12
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-embedding-provider@0.1.0 dev /private<verification-workspace>/generated/harness-embedding-provider\n> node scripts/configure-agent-bindings.mjs && tsx src/main.ts -- --preflight-only\n\nConfigured @zack/agentpm-docs Knowledge bindings for reason.\nHarness session initialized\nPreflight status: failed\nHost services: 2\n- embedding:local-openai-embeddings active=true\n- approval:controller active=true\n[\n  {\n    \"code\": \"legacy_standard_inferred\",\n    \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\",\n    \"severity\": \"info\"\n  },\n  {\n    \"code\": \"model_provider_not_ready\",\n    \"message\": \"Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.\",\n    \"path\": \"agentpm.harness.json#/model/provider\",\n    \"severity\": \"fatal\"\n  }\n]\n",
+        "stderr": "",
+        "seconds": 0.88
+      }
+    ],
+    "generated_manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Generated from harness-embedding-provider@0.1.3.",
+      "kind": "agent",
+      "knowledge": [
+        {
+          "name": "@zack/agentpm-docs",
+          "version": "0.1.1"
+        }
+      ],
+      "loop": {
+        "name": "@zack/react-loop",
+        "version": "0.1.1"
+      },
+      "memory": [],
+      "name": "harness-embedding-provider",
+      "profiles": [],
+      "skills": [],
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "tools": [],
+      "version": "0.1.0",
+      "bindings": {
+        "phases": {
+          "reason": {
+            "knowledge": [
+              "@zack/agentpm-docs"
+            ]
+          }
+        }
+      }
+    },
+    "generated_lock": {
+      "generated": "2026-12-19T02:14:56.907774Z",
+      "lockfile_version": 4,
+      "packages": {
+        "knowledge:@zack/agentpm-docs@0.1.1": {
+          "integrity": "aefe7fb3cb019e4e42dd791ecddfad84e8bd9b356cf6a95140c5d858a51616ef",
+          "kind": "knowledge",
+          "name": "@zack/agentpm-docs",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "legacy_inferred",
+          "version": "0.1.1"
+        },
+        "loop:@zack/react-loop@0.1.1": {
+          "integrity": "4ad7fa769f10495a52311abbaa80cdced0a4a18a962d0bf2824af0fd91964533",
+          "kind": "loop",
+          "name": "@zack/react-loop",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "version": "0.1.1"
+        }
+      },
+      "roots": {
+        "local:agent": {
+          "knowledge": [
+            "knowledge:@zack/agentpm-docs@0.1.1"
+          ],
+          "loop": "loop:@zack/react-loop@0.1.1",
+          "name": "harness-embedding-provider",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [],
+          "version": "0.1.0"
+        }
+      }
+    },
+    "generated_files_match_prepared_payload": [
+      {
+        "path": ".env.local.example",
+        "sha256": "7fdf7ef37703ae736602881ec5b67381f27738d266f7aef6b0a6dd2f316a9a06"
+      },
+      {
+        "path": "agentpm.sdk.harness.json",
+        "sha256": "7027c1275e1a9961b41d47c82c69bc46a5369bd39879e83e9a18756e1bd61911"
+      },
+      {
+        "path": "README.md",
+        "sha256": "570ce1daf8c69da3f239c5fc0d2f42237b66c9a964b7a3108b8187f73d022a0c"
+      },
+      {
+        "path": "agentpm.harness.json",
+        "sha256": "c426a0ff6d35fc7272c16123ab342c325e01540406cf55cfa9bc772a3d658f53"
+      },
+      {
+        "path": ".gitignore",
+        "sha256": "fae43deea4aa9c7039f3bf440396070a21aedcdadd152ad54e5abdbb95c38c10"
+      },
+      {
+        "path": "package.json",
+        "sha256": "9ada300d7ee55644efe1e8b0ab18aa0b89004c9b8280c7e27e1e98d91e894c18"
+      },
+      {
+        "path": "tsconfig.json",
+        "sha256": "8b4b5318bfe0ad28f3359fcb8f5bbec4dc7c35b2a441be388bc42bec78d462cf"
+      },
+      {
+        "path": "runtime/openai-embedding-provider.mjs",
+        "sha256": "65dcf8dafcda87a6a30bcca9a0717ae6aa182dc4c686193721bdd419fbd1e47b"
+      },
+      {
+        "path": "tests/test_scaffold.mjs",
+        "sha256": "0cefad3c89ab2c506dc827230f0cfd183a5f82d3e850c9b04abcb03915cef530"
+      },
+      {
+        "path": "tests/env-file.mjs",
+        "sha256": "a1a92a62241bd2d3d1097808c3263a3f6c166e59e99e85d86fe117041f4650e1"
+      },
+      {
+        "path": "scripts/configure-agent-bindings.mjs",
+        "sha256": "35a7f36630606f0d670f5e3e28b093b209c4c6692298bcc6ecbd62b730c4a204"
+      },
+      {
+        "path": "reports/.gitkeep",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "path": "src/main.ts",
+        "sha256": "367e3ce48d7a50da1245ee7a86e28682653f43df7aec66821ad2467a60c8aff1"
+      }
+    ],
+    "scope": "Exact published Template generation resolves declared React Loop 0.1.1; actual fresh dependency install/tests/build. Node host executes deterministic Run; embedding host no-key preflight only, no paid provider request."
+  },
+  {
+    "name": "@zack/harness-sdk-host-node",
+    "version": "0.1.3",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "new",
+          "@zack/harness-sdk-host-node@0.1.3",
+          "<verification-workspace>/generated/harness-sdk-host-node"
+        ],
+        "exit": 0,
+        "stdout": "Created project: <verification-workspace>/generated/harness-sdk-host-node\nNext: run `agentpm lint` from <verification-workspace>/generated/harness-sdk-host-node, then review <verification-workspace>/generated/harness-sdk-host-node/README.md before running the generated entrypoints.\nCreate local env file: cp .env.local.example .env.local\nInstall Node dependencies: pnpm install\nRun the SDK-hosted Harness example: pnpm dev -- \"Use the SDK-hosted Harness example to inspect this generated workspace.\"\nRun scaffold tests: pnpm test\nCheck SDK-hosted Harness readiness: pnpm dev -- --preflight-only\n",
+        "stderr": "",
+        "seconds": 1.87
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                               \u2502\n   \u2502     Update available! 10.15.0 \u2192 12.30.1.      \u2502\n   \u2502     Changelog: https://pnpm.io/v/12.30.1      \u2502\n   \u2502   To update, run: corepack use pnpm@12.30.1   \u2502\n   \u2502                                               \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.13
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 test /private<verification-workspace>/generated/harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 554.228958\n  ...\n# Subtest: scaffold includes the Harness SDK host files\nok 2 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.622792\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 3 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.193625\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 589.844375\n",
+        "stderr": "",
+        "seconds": 0.77
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 build /private<verification-workspace>/generated/harness-sdk-host-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.84 KB\nESM \u26a1\ufe0f Build success in 438ms\n",
+        "stderr": "",
+        "seconds": 1.12
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 dev /private<verification-workspace>/generated/harness-sdk-host-node\n> tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: ready\nHost services: 3\n- model:node-host-model active=true\n- hook:sdk-before-model active=true\n- approval:controller active=true\n",
+        "stderr": "",
+        "seconds": 0.81
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "Inspect this published deterministic workspace."
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 dev /private<verification-workspace>/generated/harness-sdk-host-node\n> tsx src/main.ts -- 'Inspect this published deterministic workspace.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f285f7c659dab8-3\n[event] phase_started run-18f285f7c659dab8-3\n[event] phase_result_ready run-18f285f7c659dab8-3\n[event] approval_requested run-18f285f7c659dab8-3\n[event] approval_approved run-18f285f7c659dab8-3\n[event] phase_started run-18f285f7c659dab8-3\n[event] phase_result_ready run-18f285f7c659dab8-3\n[event] phase_started run-18f285f7c659dab8-3\n[event] phase_result_ready run-18f285f7c659dab8-3\n[event] run_completed run-18f285f7c659dab8-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<verification-workspace>/generated/harness-sdk-host-node/.agentpm-state/runs/run-18f285f7c659dab8-3/events.jsonl\n",
+        "stderr": "",
+        "seconds": 0.35
+      }
+    ],
+    "generated_manifest": {
+      "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+      "description": "Generated from harness-sdk-host-node@0.1.3.",
+      "kind": "agent",
+      "knowledge": [],
+      "loop": {
+        "name": "@zack/react-loop",
+        "version": "0.1.1"
+      },
+      "memory": [],
+      "name": "harness-sdk-host-node",
+      "profiles": [],
+      "skills": [],
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "tools": [],
+      "version": "0.1.0"
+    },
+    "generated_lock": {
+      "generated": "2026-12-19T02:14:56.332494Z",
+      "lockfile_version": 4,
+      "packages": {
+        "loop:@zack/react-loop@0.1.1": {
+          "integrity": "4ad7fa769f10495a52311abbaa80cdced0a4a18a962d0bf2824af0fd91964533",
+          "kind": "loop",
+          "name": "@zack/react-loop",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "version": "0.1.1"
+        }
+      },
+      "roots": {
+        "local:agent": {
+          "loop": "loop:@zack/react-loop@0.1.1",
+          "name": "harness-sdk-host-node",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "tools": [],
+          "version": "0.1.0"
+        }
+      }
+    },
+    "generated_files_match_prepared_payload": [
+      {
+        "path": ".env.local.example",
+        "sha256": "40cf7804117552ecb1976a813636132386cced9c2fdc86670c5186f6c677c114"
+      },
+      {
+        "path": "README.md",
+        "sha256": "3fd9371c7d7f0aceb15aaa8ae480480c2fa8ceac462c6a72211652c974ab0448"
+      },
+      {
+        "path": "agentpm.harness.json",
+        "sha256": "9047d3634bdae38bd2c5f5a7ce0f81a01ff880d22e8bbdfbf58d051f53dacab6"
+      },
+      {
+        "path": ".gitignore",
+        "sha256": "cf48db85e097192b530d64929d35fefebbf50ea8ca9eed8dcde5d689e4059c5b"
+      },
+      {
+        "path": "package.json",
+        "sha256": "392e770d6bed0f1bcc51a4866cc283fbe7b88d968dbdb493c051717800df8afa"
+      },
+      {
+        "path": "tsconfig.json",
+        "sha256": "15948192fdbf74a56cd55f4e73aa642c2a815c85e1e2189007b9234123faa2ff"
+      },
+      {
+        "path": "tests/test_scaffold.mjs",
+        "sha256": "762e1884d719cf07cba325debe22f6c4aa33eefe5ea274ab5a1a848746fc9aa5"
+      },
+      {
+        "path": "tests/env-file.mjs",
+        "sha256": "a1a92a62241bd2d3d1097808c3263a3f6c166e59e99e85d86fe117041f4650e1"
+      },
+      {
+        "path": "reports/.gitkeep",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "path": "src/main.ts",
+        "sha256": "7ce821d34a6ea00bda396efb9fb0e1eeaf05f14e11b04613aad5e5c7edda8ef1"
+      }
+    ],
+    "scope": "Exact published Template generation resolves declared React Loop 0.1.1; actual fresh dependency install/tests/build. Node host executes deterministic Run; embedding host no-key preflight only, no paid provider request."
+  }
+]

@@ -906,9 +906,158 @@ fn real_uv_venv_does_not_require_ensurepip() {
 }
 
 #[cfg(unix)]
+fn package_files(files: &[(&str, Vec<u8>)]) -> Vec<u8> {
+    let mut archive = tar::Builder::new(flate2::write::GzEncoder::new(
+        Vec::new(),
+        flate2::Compression::default(),
+    ));
+    for (name, bytes) in files {
+        let mut header = tar::Header::new_gnu();
+        header.set_size(bytes.len() as u64);
+        header.set_mode(0o644);
+        header.set_cksum();
+        archive
+            .append_data(&mut header, name, bytes.as_slice())
+            .unwrap();
+    }
+    archive.into_inner().unwrap().finish().unwrap()
+}
+
+fn write_python_template(path: &Path, transitive: bool) {
+    fs::create_dir_all(path.join("template")).unwrap();
+    fs::write(path.join("template/README.md"), "# Generated fixture\n").unwrap();
+    let dependencies = if transitive {
+        json!({"tools":[],"agents":["@fixture/worker@1.0.0"]})
+    } else {
+        json!({"tools":["@fixture/tool@1.0.0"],"agents":[]})
+    };
+    fs::write(
+        path.join("agent.json"),
+        serde_json::to_vec(&json!({
+            "standard":{"id":"agentpm","version":"1.0.0"}, "kind":"template",
+            "name":"template", "version":"1.0.0", "description":"Python provisioning fixture.",
+            "template":{"display_name":"Fixture", "use_case":"automation",
+            "files_root":"template", "variables":[], "dependencies":dependencies,
+            "execution_surfaces":["agentpm-run"], "stack":["python"], "entrypoints":[{"label":"Inspect generated project","command":"cat README.md"}]}
+        }))
+        .unwrap(),
+    )
+    .unwrap();
+}
+
+#[cfg(unix)]
 #[test]
 #[ignore = "requires verified AGENTPM_TEST_UV and local HTTP fixtures"]
 fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
+    for bad_hash in [true, false] {
+        check_cli_python_provisioning(
+            false,
+            false,
+            false,
+            if bad_hash {
+                PythonInstallCase::BadHash
+            } else {
+                PythonInstallCase::Valid
+            },
+        );
+    }
+}
+
+#[cfg(unix)]
+#[test]
+#[ignore = "requires verified AGENTPM_TEST_UV and local HTTP fixtures"]
+fn real_cli_new_provisions_python_tools_directly_and_through_agents_before_success() {
+    for transitive in [false, true] {
+        for registry_template in [false, true] {
+            for bad_hash in [false, true] {
+                check_cli_python_provisioning(
+                    true,
+                    transitive,
+                    registry_template,
+                    if bad_hash {
+                        PythonInstallCase::BadHash
+                    } else {
+                        PythonInstallCase::Valid
+                    },
+                );
+            }
+        }
+    }
+}
+
+#[cfg(unix)]
+#[test]
+fn new_rejects_missing_python_metadata_before_finalize_and_cleans_up() {
+    for transitive in [false, true] {
+        for registry_template in [false, true] {
+            check_cli_python_provisioning(
+                true,
+                transitive,
+                registry_template,
+                PythonInstallCase::MissingMetadata,
+            );
+        }
+    }
+}
+
+#[cfg(unix)]
+#[test]
+fn new_honors_explicit_python_selection_and_cleans_up_when_it_is_unavailable() {
+    check_cli_python_provisioning(true, false, false, PythonInstallCase::MissingInterpreter);
+}
+
+#[test]
+fn new_without_python_dependencies_does_not_require_python_or_uv() {
+    let workspace = Workspace::new();
+    let template = workspace.0.join("template-source");
+    write_python_template(&template, false);
+    let manifest_path = template.join("agent.json");
+    let mut manifest: Value = serde_json::from_slice(&fs::read(&manifest_path).unwrap()).unwrap();
+    manifest["template"]["dependencies"] = json!({"tools":[],"agents":[]});
+    fs::write(&manifest_path, serde_json::to_vec(&manifest).unwrap()).unwrap();
+    let output = Command::new(cli_binary())
+        .current_dir(&workspace.0)
+        .env("AGENTPM_TELEMETRY", "0")
+        .env(
+            "AGENTPM_PYTHON",
+            workspace.0.join("must-not-execute-python"),
+        )
+        .env("AGENTPM_UV_PATH", workspace.0.join("must-not-execute-uv"))
+        .args(["--base-url", "http://127.0.0.1:1", "new"])
+        .arg(template)
+        .args(["generated", "--quiet"])
+        .output()
+        .unwrap();
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(workspace.0.join("generated/agent.lock").is_file());
+    assert_eq!(
+        fs::read_to_string(workspace.0.join("generated/README.md")).unwrap(),
+        "# Generated fixture\n"
+    );
+}
+
+#[cfg(unix)]
+enum PythonInstallCase {
+    Valid,
+    BadHash,
+    MissingMetadata,
+    MissingInterpreter,
+}
+
+#[cfg(unix)]
+fn check_cli_python_provisioning(
+    new_project: bool,
+    transitive: bool,
+    registry_template: bool,
+    case: PythonInstallCase,
+) {
+    let bad_hash = matches!(case, PythonInstallCase::BadHash);
+    let missing_metadata = matches!(case, PythonInstallCase::MissingMetadata);
+    let missing_interpreter = matches!(case, PythonInstallCase::MissingInterpreter);
     use std::io::{Read, Write};
     use std::net::TcpListener;
     use std::os::unix::fs::PermissionsExt;
@@ -917,7 +1066,7 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
         atomic::{AtomicBool, AtomicUsize, Ordering},
     };
     use std::time::{Duration, Instant};
-    for bad_hash in [true, false] {
+    {
         let workspace = Workspace::new();
         let (file, hash) = wheel(&workspace, "m11c-dep", "py3-none-any", "");
         let resolution = locked(
@@ -935,11 +1084,17 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
             &resolution,
             "import json\nfrom m11c_dep import VALUE\nprint(json.dumps({'value':VALUE}))\n",
         );
+        if missing_metadata {
+            fs::remove_file(tool.tool_dir.join("agentpm-python.json")).unwrap();
+        }
         let mut archive = tar::Builder::new(flate2::write::GzEncoder::new(
             Vec::new(),
             flate2::Compression::default(),
         ));
         for name in ["agent.json", "agentpm-python.json", "tool.py"] {
+            if missing_metadata && name == "agentpm-python.json" {
+                continue;
+            }
             let bytes = fs::read(tool.tool_dir.join(name)).unwrap();
             let mut header = tar::Header::new_gnu();
             header.set_size(bytes.len() as u64);
@@ -953,7 +1108,8 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
         fs::remove_file(workspace.0.join("agent.lock")).unwrap();
         fs::write(workspace.0.join("agent.json"),serde_json::to_vec(&json!({"kind":"agent","name":"consumer","version":"1.0.0","tools":["@fixture/tool@1.0.0"]})).unwrap()).unwrap();
         let wrapper = workspace.0.join("uv-wrapper");
-        let source = PathBuf::from(std::env::var_os("AGENTPM_TEST_UV").unwrap());
+        let source = std::env::var_os("AGENTPM_TEST_UV").map(PathBuf::from);
+        let source = source.as_deref().unwrap_or(Path::new("must-not-execute"));
         // Test-only index injection after the normal managed command scrubs UV_*.
         // The actual pinned binary performs venv, hash verification and sync.
         let quote = |path: &Path| format!("'{}'", path.to_string_lossy().replace('\'', "'\\''"));
@@ -962,11 +1118,30 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
             format!(
                 "#!/bin/sh\nexport UV_NO_INDEX=1\nexport UV_FIND_LINKS={}\nexec {} \"$@\"\n",
                 quote(file.parent().unwrap()),
-                quote(&source)
+                quote(source)
             ),
         )
         .unwrap();
         fs::set_permissions(&wrapper, fs::Permissions::from_mode(0o755)).unwrap();
+        let template = workspace.0.join("template-source");
+        write_python_template(&template, transitive);
+        let agent_bytes = package_files(&[(
+            "agent.json",
+            serde_json::to_vec(&json!({
+                "kind":"agent", "name":"worker", "version":"1.0.0",
+                "description":"A fixture Agent.", "tools":["@fixture/tool@1.0.0"]
+            }))
+            .unwrap(),
+        )]);
+        let agent_integrity = format!("{:x}", Sha256::digest(&agent_bytes));
+        let template_bytes = package_files(&[
+            ("agent.json", fs::read(template.join("agent.json")).unwrap()),
+            (
+                "template/README.md",
+                fs::read(template.join("template/README.md")).unwrap(),
+            ),
+        ]);
+        let template_integrity = format!("{:x}", Sha256::digest(&template_bytes));
         let listener = TcpListener::bind("127.0.0.1:0").unwrap();
         listener.set_nonblocking(true).unwrap();
         let url = format!("http://{}", listener.local_addr().unwrap());
@@ -1015,20 +1190,52 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
                     assert!(n > 0);
                     request.extend_from_slice(&chunk[..n]);
                 }
+                let request_body: Value =
+                    serde_json::from_slice(&request[end..end + length]).unwrap_or(Value::Null);
+                let template_request = request_body["items"][0]["kind"] == "template";
+                let mut items = vec![
+                    json!({"kind":"tool","name":"@fixture/tool","version":"1.0.0","integrity":integrity,"python_resolution":resolution}),
+                ];
+                let mut artifacts = vec![
+                    json!({"kind":"tool","name":"@fixture/tool","version":"1.0.0","integrity":integrity,"presigned_url":format!("{endpoint}/artifact"),"python_resolution":resolution}),
+                ];
+                if new_project && transitive {
+                    items.push(json!({"kind":"agent","name":"@fixture/worker","version":"1.0.0","integrity":agent_integrity}));
+                    artifacts.push(json!({"kind":"agent","name":"@fixture/worker","version":"1.0.0","integrity":agent_integrity,"presigned_url":format!("{endpoint}/agent")}));
+                }
                 let body = if header.starts_with("POST /v1/tools/install/resolve ") {
-                    serde_json::to_vec(&json!({"items":[{"kind":"tool","name":"@fixture/tool","version":"1.0.0","integrity":integrity,"python_resolution":resolution}]})).unwrap()
+                    if template_request {
+                        items = vec![
+                            json!({"kind":"template","name":"@fixture/template","version":"1.0.0","integrity":template_integrity}),
+                        ];
+                    }
+                    serde_json::to_vec(&json!({"items":items})).unwrap()
                 } else if header.starts_with("POST /v1/tools/install/init ") {
-                    serde_json::to_vec(&json!({"session_id":"fixture-session","expires_at":"2099-01-01T00:00:00Z","artifacts":[{
-                        "kind":"tool","name":"@fixture/tool","version":"1.0.0","integrity":integrity,"presigned_url":format!("{endpoint}/artifact"),"python_resolution":resolution
-                    }]})).unwrap()
+                    if template_request {
+                        artifacts = vec![
+                            json!({"kind":"template","name":"@fixture/template","version":"1.0.0","integrity":template_integrity,"presigned_url":format!("{endpoint}/template")}),
+                        ];
+                    } else {
+                        assert!(
+                            request_body["consumer"]["python"]["version"].is_string(),
+                            "Python consumer context must be passed by install and new: {request_body}"
+                        );
+                    }
+                    serde_json::to_vec(&json!({"session_id":if template_request {"template-session"} else {"fixture-session"},"expires_at":"2099-01-01T00:00:00Z","artifacts":artifacts})).unwrap()
                 } else if header.starts_with("GET /artifact ") {
                     bytes.clone()
+                } else if header.starts_with("GET /agent ") {
+                    agent_bytes.clone()
+                } else if header.starts_with("GET /template ") {
+                    template_bytes.clone()
                 } else {
                     assert!(
                         header.starts_with("POST /v1/tools/install/finalize "),
                         "{header}"
                     );
-                    count.fetch_add(1, Ordering::SeqCst);
+                    if request_body["session_id"] == "fixture-session" {
+                        count.fetch_add(1, Ordering::SeqCst);
+                    }
                     b"{}".to_vec()
                 };
                 write!(
@@ -1052,44 +1259,106 @@ fn real_cli_install_finalizes_only_after_provisioning_and_keeps_frozen_lock() {
                 .env("XDG_CACHE_HOME", workspace.0.join("cache"))
                 .env("AGENTPM_UV_PATH", &wrapper)
                 .env("AGENTPM_PYTHON", python())
-                .args(["--base-url", &url, "install", "--quiet"]);
-            if frozen {
-                command.arg("--frozen");
+                .args(["--base-url", &url]);
+            if missing_interpreter {
+                command.env(
+                    "AGENTPM_PYTHON",
+                    workspace.0.join("must-not-execute-python"),
+                );
+            }
+            if new_project {
+                command.arg("new");
+                if registry_template {
+                    command.arg("@fixture/template@1.0.0");
+                } else {
+                    command.arg(&template);
+                }
+                command.args(["generated", "--quiet"]);
+            } else {
+                command.args(["install", "--quiet"]);
+                if frozen {
+                    command.arg("--frozen");
+                }
             }
             command.output().unwrap()
         };
         let output = invoke(false);
         let initial_text = String::from_utf8_lossy(&output.stderr).to_string();
-        let lock = workspace.0.join("agent.lock");
+        let project = if new_project {
+            workspace.0.join("generated")
+        } else {
+            workspace.0.clone()
+        };
+        let lock = project.join("agent.lock");
         let success = output.status.success();
         let mut frozen_result = None;
-        if success && !bad_hash {
+        if success && !bad_hash && !missing_metadata && !new_project {
             let before = fs::read(&lock).unwrap();
             frozen_result = Some((invoke(true), before));
         }
         done.store(true, Ordering::SeqCst);
         worker.join().unwrap();
-        if bad_hash {
-            assert!(!success, "must reject the wheel digest");
-            assert!(initial_text.contains("digest mismatch"), "{initial_text}");
+        if bad_hash || missing_metadata || missing_interpreter {
+            assert!(!success, "must reject invalid Python dependencies");
+            if bad_hash {
+                assert!(initial_text.contains("digest mismatch"), "{initial_text}");
+            } else if missing_interpreter {
+                assert!(
+                    initial_text.contains("must-not-execute-python"),
+                    "{initial_text}"
+                );
+            } else {
+                assert!(
+                    initial_text.contains("agentpm-python.json"),
+                    "{initial_text}"
+                );
+            }
+            if new_project {
+                assert!(!project.exists(), "failed scaffold must be cleaned up");
+            }
             assert_eq!(finalized.load(Ordering::SeqCst), 0);
             assert!(!lock.exists());
             assert!(
-                !walkdir::WalkDir::new(workspace.0.join(".agentpm/runtimes"))
+                !walkdir::WalkDir::new(project.join(".agentpm/runtimes"))
                     .into_iter()
                     .filter_map(|e| e.ok())
                     .any(|e| e.file_name() == "ready.json")
             );
         } else {
             assert!(success, "{initial_text}");
-            let (frozen, before) = frozen_result.unwrap();
-            assert!(
-                frozen.status.success(),
-                "{}",
-                String::from_utf8_lossy(&frozen.stderr)
+            let before = fs::read(&lock).unwrap();
+            if let Some((frozen, expected)) = frozen_result {
+                assert!(
+                    frozen.status.success(),
+                    "{}",
+                    String::from_utf8_lossy(&frozen.stderr)
+                );
+                assert_eq!(before, expected);
+            }
+            assert_eq!(
+                finalized.load(Ordering::SeqCst),
+                if new_project { 1 } else { 2 }
             );
-            assert_eq!(fs::read(&lock).unwrap(), before);
-            assert_eq!(finalized.load(Ordering::SeqCst), 2);
+            // Execute immediately after new; no install invocation can repair a
+            // missing environment before this regression assertion.
+            if new_project {
+                let output = Command::new(&binary)
+                    .current_dir(&project)
+                    .env("AGENTPM_TELEMETRY", "0")
+                    .env("AGENTPM_PYTHON", python())
+                    .args(["run", "@fixture/tool@1.0.0", "--input", "{}"])
+                    .output()
+                    .unwrap();
+                assert!(
+                    output.status.success(),
+                    "{}",
+                    String::from_utf8_lossy(&output.stderr)
+                );
+                assert_eq!(
+                    serde_json::from_slice::<Value>(&output.stdout).unwrap()["value"],
+                    "installed-from-locked-wheel"
+                );
+            }
             let lock: Value = serde_json::from_slice(&before).unwrap();
             assert_eq!(lock["lockfile_version"], 4);
             assert!(

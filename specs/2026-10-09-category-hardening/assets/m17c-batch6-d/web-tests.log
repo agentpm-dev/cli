@@ -1,0 +1,370 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/navigation-scroll.test.ts (31 tests) 82ms
+stderr | src/app/sitemap.test.ts > an empty blog feed is valid and a failed blog feed retains static/docs routes
+[sitemap] content section unavailable { section: 'blog' }
+[sitemap] content section unavailable { section: 'blog' }
+
+stderr | src/app/sitemap.test.ts > registry failure remains explicit while docs-version failure retains static routes
+[sitemap] content section unavailable { section: 'docs-versions' }
+[sitemap] content section unavailable { section: 'blog' }
+
+ ✓ src/app/sitemap.test.ts (12 tests) 26ms
+ ✓ src/lib/package-presentation.test.ts (48 tests) 106ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (13 tests) 546ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (7 tests) 789ms
+ ✓ src/lib/history-positions.test.ts (13 tests) 16ms
+ ✓ src/components/packages/PackagePrimitives.test.tsx (40 tests) 784ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (22 tests) 1057ms
+ ✓ src/components/Shell.test.tsx (6 tests) 188ms
+ ✓ src/app/memory/[memoryId]/[version]/contracts/page.test.tsx (8 tests) 272ms
+ ✓ src/app/namespaces/[namespaceId]/page.test.tsx (19 tests) 1153ms
+ ✓ src/lib/seo.test.ts (38 tests) 42ms
+ ✓ src/lib/get-agent-inspection.test.ts (13 tests) 240ms
+ ✓ src/components/tools/PackageConformance.test.tsx (22 tests) 146ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (36 tests) 1178ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (13 tests) 355ms
+ ✓ src/app/profiles/[profileId]/[version]/overview/page.test.tsx (10 tests) 382ms
+ ✓ src/components/packages/AgentActions.test.tsx (13 tests) 679ms
+   ✓ selected-version Install → Run → SDK order, truthful prerequisites and SDK copy bytes 388ms
+ ✓ src/app/agents/[agentId]/[version]/overview/page.test.tsx (8 tests) 702ms
+   ✓ real six-kind composition and exact inherited links lead; full unmodified selected manifest remains secondary 338ms
+ ✓ src/app/agent-package-management/page.test.tsx (9 tests) 626ms
+ ✓ src/components/packages/ToolActions.test.tsx (10 tests) 1131ms
+ ✓ src/components/ui/StarRail.test.tsx (8 tests) 314ms
+ ✓ src/app/agents/[agentId]/[version]/bindings/page.test.tsx (7 tests) 237ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 478ms
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > one PNG URL is fixed-size/flat, conditional bytes only after anonymous eligibility
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 2
+}
+[package-image] {
+  variant: 'card',
+  status: 304,
+  cache: 'not-rendered',
+  reason: 'conditional',
+  bytes: 0,
+  duration_ms: 1
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > an unchanged model with a pre-contrast-fix ETag receives updated pixels
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a warm public cache/ETag cannot expose a now-private or missing subject, even with owner cookies
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 30
+}
+[package-image] {
+  variant: 'card',
+  status: 404,
+  cache: 'not-rendered',
+  reason: 'not-found',
+  bytes: 0,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > model changes invalidate cached image identity and render overload/errors are retryable, not private detail leaks
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'not-rendered',
+  reason: 'render-failed',
+  bytes: 0,
+  duration_ms: 6
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a live package-total change {"star_count":3} invalidates an otherwise unchanged preview
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a live package-total change {"installs_all_time":13} invalidates an otherwise unchanged preview
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > thumbnail and social conditional identities are separate and both recheck public eligibility
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 304,
+  cache: 'not-rendered',
+  reason: 'conditional',
+  bytes: 0,
+  duration_ms: 1
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 404,
+  cache: 'not-rendered',
+  reason: 'not-found',
+  bytes: 0,
+  duration_ms: 0
+}
+
+ ✓ src/app/packages/[packageId]/[version]/card.png/route.test.ts (10 tests) 65ms
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > upstream throttling and renderer saturation are separately observable and retryable
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'not-rendered',
+  reason: 'upstream-throttled',
+  bytes: 0,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'busy',
+  reason: 'render-busy',
+  bytes: 0,
+  duration_ms: 0
+}
+
+ ✓ src/components/profile/BillingPanel.test.tsx (9 tests) 407ms
+ ✓ src/lib/get-docs.test.ts (8 tests) 56ms
+ ✓ src/app/page.test.tsx (9 tests) 1053ms
+   ✓ approved category hero leads with CLI, full pinned Card and real destinations instead of placeholder tools or stats 399ms
+ ✓ src/components/landing/Trending.test.tsx (1 test) 211ms
+ ✓ src/components/packages/PackageExamples.test.tsx (1 test) 70ms
+ ✓ src/app/memory/[memoryId]/[version]/overview/page.test.tsx (8 tests) 661ms
+ ✓ src/components/packages/PhaseBindings.test.tsx (8 tests) 319ms
+ ✓ src/app/agents/[agentId]/[version]/layout.test.tsx (4 tests) 402ms
+stderr | src/app/signIn/page.test.tsx > sign-up retains password confirmation and email verification states using a mocked provider only
+Warning: A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://reactjs.org/link/controlled-components
+    at input
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/Input.tsx:7:59
+    at div
+    at form
+    at div
+    at Panel (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/Panel.tsx:14:3)
+    at SignUpForm (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/signIn/SignUpForm.tsx:18:23)
+    at div
+    at section
+
+ ✓ src/app/signIn/page.test.tsx (6 tests) 235ms
+ ✓ src/components/packages/PackageHealthDetail.test.tsx (91 tests) 5181ms
+   ✓ agent shares scoped evidence, attribution, preserved records and applicable actions 427ms
+ ✓ src/app/loops/[loopId]/[version]/layout.test.tsx (5 tests) 378ms
+ ✓ src/app/loops/[loopId]/[version]/overview/page.test.tsx (12 tests) 489ms
+ ✓ src/components/GlobalSearchClient.test.tsx (14 tests) 191ms
+ ✓ src/app/templates/[templateId]/[version]/overview/page.test.tsx (10 tests) 355ms
+ ✓ src/components/docs/LegacyDocsFragment.test.tsx (7 tests) 114ms
+ ✓ src/components/docs/LoopExample.test.tsx (3 tests) 454ms
+ ✓ src/app/standards/[standardId]/[version]/page.test.tsx (9 tests) 1014ms
+   ✓ reference renders frozen text, pinned resources and working chapter/rule anchors without any fetch 565ms
+   ✓ keyboard users can reach reference links and expand rule navigation 330ms
+ ✓ src/components/SearchAnalytics.test.tsx (19 tests) 1173ms
+ ✓ src/components/packages/PackageRow.test.tsx (20 tests) 274ms
+ ✓ src/app/templates/[templateId]/[version]/layout.test.tsx (4 tests) 426ms
+ ✓ src/components/ui/CodeBox.test.tsx (7 tests) 454ms
+ ✓ src/app/memory/[memoryId]/[version]/layout.test.tsx (4 tests) 473ms
+   ✓ shared Memory frame uses exact version, real mark, inspect/load and selected release time without implying execution 304ms
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 816ms
+   ✓ homepage composition preserves public actions and shell for anonymous 503ms
+ ✓ src/components/tools/PackageSecurity.test.tsx (17 tests) 1030ms
+ ✓ src/app/profiles/[profileId]/[version]/layout.test.tsx (4 tests) 244ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/layout.test.tsx (4 tests) 297ms
+ ✓ src/components/packages/PackageTabLinks.test.tsx (14 tests) 333ms
+ ✓ src/lib/get-health-detail.test.ts (22 tests) 41ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (3 tests) 243ms
+ ✓ src/lib/get-first-run-agent.test.ts (26 tests) 29ms
+ ✓ src/lib/get-first-run-template.test.ts (16 tests) 21ms
+ ✓ src/components/packages/PackageCardFace.test.tsx (4 tests) 381ms
+ ✓ src/app/explore/ExploreSearchClient.test.tsx (7 tests) 167ms
+ ✓ src/lib/flask.test.ts (6 tests) 7ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (33 tests) 7421ms
+   ✓ Component and Template pages retain every authored code example in SSR and exported Markdown 778ms
+   ✓ recorded JavaScript source uses syntax highlighting without changing its text 1208ms
+   ✓ the node SDK guide renders every source artifact and kind badge with exact export parity 487ms
+   ✓ the python SDK guide renders every source artifact and kind badge with exact export parity 448ms
+   ✓ the mcp guide preserves complete source and recorded artifacts in SSR and Markdown 395ms
+   ✓ keyboard trace selection maps sequence gaps to actual file lines, preserves focus, announces and copies exact events 722ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 1918ms
+ ✓ src/lib/health-presentation.test.ts (7 tests) 11ms
+ ✓ src/lib/get-memory-inspection.test.ts (4 tests) 9ms
+ ✓ src/app/loops/[loopId]/[version]/phases/page.test.tsx (3 tests) 203ms
+ ✓ src/components/Feedback.test.tsx (3 tests) 240ms
+ ✓ src/components/landing/CompositionReveal.test.tsx (3 tests) 168ms
+ ✓ src/components/packages/MetadataList.test.tsx (5 tests) 138ms
+ ✓ src/lib/tool-starter.test.ts (25 tests) 393ms
+ ✓ src/components/docs/DocsNavigation.test.tsx (3 tests) 382ms
+ ✓ src/components/tools/PackageDefinition.test.tsx (14 tests) 279ms
+ ✓ src/lib/get-public-card.test.ts (16 tests) 18ms
+ ✓ src/components/docs/FirstRunAgentGuide.test.tsx (3 tests) 466ms
+   ✓ compiled Agent guide supplies every exact snippet, optional step, checkpoint and source 433ms
+ ✓ src/lib/analytics.test.tsx (5 tests) 17ms
+ ✓ src/app/memory/[memoryId]/[version]/lifecycle/page.test.tsx (3 tests) 165ms
+ ✓ src/lib/analytics-proxy.test.ts (4 tests) 7ms
+ ✓ src/components/tools/VersionToggle.test.tsx (17 tests) 238ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx (4 tests) 122ms
+ ✓ src/lib/template-inspection.test.ts (5 tests) 11ms
+ ✓ src/components/docs/CodeCopyButtons.test.tsx (3 tests) 103ms
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 9105ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 6010ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 2279ms
+ ✓ src/components/ui/Pagination.test.tsx (4 tests) 92ms
+ ✓ src/lib/get-template-inspection.test.ts (3 tests) 7ms
+ ✓ src/lib/get-profile-inspection.test.ts (3 tests) 6ms
+ ✓ src/app/explore/page.test.tsx (4 tests) 117ms
+ ✓ src/app/packages/[packageId]/[version]/agent.json/route.test.ts (18 tests) 13ms
+ ✓ src/components/ui/NavigationLink.test.tsx (4 tests) 37ms
+ ✓ src/components/docs/FirstRunTemplateGuide.test.tsx (3 tests) 270ms
+ ✓ src/components/packages/ClipboardAccessibility.test.tsx (6 tests) 206ms
+ ✓ src/lib/get-loop-inspection.test.ts (3 tests) 7ms
+ ✓ src/components/docs/DocsDetailFrame.test.tsx (3 tests) 248ms
+ ✓ src/lib/get-knowledge-inspection.test.ts (3 tests) 5ms
+ ✓ src/lib/get-featured-agent.test.ts (17 tests) 17ms
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ src/lib/package-structured-data.test.tsx (10 tests) 21ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 200ms
+ ✓ src/lib/skill-inspection.test.ts (5 tests) 7ms
+ ✓ src/lib/get-namespace.test.ts (9 tests) 30ms
+ ✓ src/components/packages/MemoryGovernanceTable.test.tsx (2 tests) 100ms
+ ✓ src/app/namespaces/[namespaceId]/NamespacePinControls.test.tsx (5 tests) 132ms
+ ✓ src/app/explore/ExploreActiveFilters.test.tsx (3 tests) 135ms
+ ✓ src/app/agent-package-management/ReadingIndex.test.tsx (1 test) 119ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceFrame.test.tsx (1 test) 143ms
+ ✓ src/app/pricing/page.test.tsx (3 tests) 214ms
+ ✓ src/components/profile/ProfileModal.test.tsx (7 tests) 266ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 128ms
+ ✓ src/app/metadata.test.ts (3 tests) 3ms
+ ✓ src/lib/package-latest.test.ts (3 tests) 5ms
+ ✓ src/lib/agent-inspection.test.ts (3 tests) 26ms
+ ✓ src/lib/explore-search.test.ts (4 tests) 4ms
+ ✓ src/lib/observed-trace.test.ts (16 tests) 4ms
+ ✓ src/lib/get-search-results.test.ts (3 tests) 9ms
+ ✓ src/components/search/SearchResultsMessage.test.tsx (3 tests) 93ms
+ ✓ src/components/ui/TemplateCard.test.tsx (1 test) 96ms
+ ✓ src/lib/explore-discovery.test.ts (5 tests) 5ms
+ ✓ src/components/packages/CopyableHash.test.tsx (2 tests) 89ms
+ ✓ src/lib/get-skill-inspection.test.ts (2 tests) 3ms
+ ✓ src/components/ui/AgentCard.test.tsx (2 tests) 94ms
+ ✓ src/app/templates/[templateId]/[version]/readme/page.test.tsx (2 tests) 59ms
+ ✓ src/app/profiles/[profileId]/[version]/readme/page.test.tsx (2 tests) 68ms
+ ✓ src/app/memory/[memoryId]/[version]/readme/page.test.tsx (2 tests) 80ms
+ ✓ src/app/explore/ResultsWhenReady.test.tsx (1 test) 97ms
+ ✓ src/app/explore/ExploreCategoryShortcuts.test.tsx (1 test) 135ms
+ ✓ src/app/loops/[loopId]/[version]/readme/page.test.tsx (2 tests) 61ms
+ ✓ src/lib/get-landing-packages.test.ts (5 tests) 21ms
+ ✓ src/components/packages/SchemaInspection.test.tsx (4 tests) 86ms
+ ✓ src/app/agents/[agentId]/[version]/examples/page.test.tsx (2 tests) 64ms
+ ✓ src/components/AnalyticsSession.test.tsx (2 tests) 12ms
+ ✓ src/components/packages/CompositionNavigation.test.tsx (1 test) 312ms
+   ✓ a deep link opens its kind and bypasses the large-group cap inside its kind card without adding kind nodes 312ms
+ ✓ src/app/explore/CatalogResults.onboarding.test.tsx (2 tests) 53ms
+ ✓ src/components/ui/KnowledgeCard.test.tsx (1 test) 79ms
+ ✓ src/components/ui/ProfileCard.test.tsx (1 test) 79ms
+ ✓ src/lib/docs-preview-access.test.ts (6 tests) 2ms
+ ✓ src/components/Header.test.tsx (3 tests) 116ms
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (2 tests) 66ms
+ ✓ src/lib/landing-composition.test.ts (2 tests) 13ms
+ ✓ src/lib/tool-python-resolution.test.ts (5 tests) 8ms
+ ✓ src/lib/docs-guide-integrity.test.ts (3 tests) 10ms
+ ✓ src/components/landing/AgentHarnessSection.test.tsx (2 tests) 148ms
+ ✓ src/components/ui/MemoryCard.test.tsx (1 test) 84ms
+ ✓ src/components/ui/LoopCard.test.tsx (1 test) 83ms
+ ✓ src/components/ui/SafeMarkdown.test.tsx (2 tests) 92ms
+ ✓ src/components/ui/HeroBand.test.tsx (1 test) 61ms
+ ✓ src/components/ui/SkillCard.test.tsx (1 test) 89ms
+ ✓ src/app/tools/[toolId]/[version]/readme/page.test.tsx (2 tests) 74ms
+ ✓ src/lib/get-knowledge.test.ts (2 tests) 4ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/readme/page.test.tsx (2 tests) 63ms
+ ✓ src/components/tools/ToolDetailPanel.test.tsx (1 test) 113ms
+ ✓ src/components/packages/PublishedDate.test.tsx (2 tests) 50ms
+ ✓ src/lib/date/ago.test.ts (9 tests) 2ms
+ ✓ src/lib/memory-interval.test.ts (2 tests) 3ms
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 12ms
+ ✓ src/seo-config.test.mjs (1 test) 1ms
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 28ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 42ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2520ms
+   ✓ agent search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 326ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 375ms
+
+ Test Files  153 passed (153)
+      Tests  1251 passed (1251)
+   Start at  11:43:51
+   Duration  20.62s (transform 8.49s, setup 18.06s, collect 54.60s, tests 56.92s, environment 72.17s, prepare 10.45s)
+

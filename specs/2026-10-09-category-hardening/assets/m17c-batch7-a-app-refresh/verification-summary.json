@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "published_patch_releases_confirmed": 18,
+  "initial_publication_groups": 17,
+  "triage_followup_version": "0.1.6",
+  "apps_updated": 7,
+  "app_unit_tests": 26,
+  "published_triage_unit_tests": 8,
+  "installed_state": "AgentPM CLI installs, new and frozen replay only; no fabricated locks or install payloads",
+  "scope": "Clean source tests/builds, deterministic SDK host Runs, MCP import, local inspection, missing-key diagnostics and real credential-free SDK/LangChain JSON Tool invocation. No paid model/backend or real Slack/GitHub action. Provider-lab full fixture Run is recorded separately for the matching published Template; updated source-app check covers setup, tests and preflight. Embedding source check covers build/tests and expected missing-key preflight, not live retrieval.",
+  "remaining": [
+    "Owner commits/pushes current Examples source; then refresh affected catalog source revisions and release/evidence pins.",
+    "Checkpoint A final owner editorial approval; Checkpoints B/C remain untouched.",
+    "Existing corrected local CLI new/setup fix remains a separate release gate; no released-fix claim."
+  ],
+  "owner_publication_confirmed": true,
+  "builder_publish_commit_push_pr": false
+}

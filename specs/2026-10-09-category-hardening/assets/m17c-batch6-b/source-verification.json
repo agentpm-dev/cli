@@ -1,0 +1,140 @@
+{
+  "heads": {
+    "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
+    "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
+    "agentpm-web": "a16ee4acb059af26fe89ed1d98db7da45591e9c7",
+    "agentpm-examples": "d536a73426f3083c097ad3ae42daf608e49ba258",
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437"
+  },
+  "source_identity": "Original batch PR heads plus uncommitted integration. Exact page/artifact hashes identify tested content.",
+  "revision": "m17c-batch6-run-integrate-001",
+  "edition_digest": "6bf878a643679e81be08fcca8a3a98d4eb1f733a3c5f46cd30edaedee08ca3c3",
+  "pages": 85,
+  "remaining_scaffolds": 42,
+  "checkpoint_b": {
+    "run.node": {
+      "slug": "run/node",
+      "type": "guide",
+      "sha256": "6962e10f71c466de4e1daa49b1585af87c265e689b1e2334658299a981a3404b",
+      "headings": [
+        {
+          "id": "use-agentpm-with-nodejs",
+          "text": "Use AgentPM with Node.js",
+          "level": 1,
+          "source": "run/node.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-invoke-a-python-tool-from-node",
+          "text": "1. Invoke a Python Tool from Node",
+          "level": 2,
+          "source": "run/node.mdx",
+          "line": 5
+        },
+        {
+          "id": "2-inspect-an-agent-package-and-every-kind",
+          "text": "2. Inspect an Agent Package and every kind",
+          "level": 2,
+          "source": "run/node.mdx",
+          "line": 48
+        },
+        {
+          "id": "use-the-content-in-your-own-application",
+          "text": "Use the content in your own application",
+          "level": 3,
+          "source": "run/node.mdx",
+          "line": 257
+        },
+        {
+          "id": "3-host-harness-from-node",
+          "text": "3. Host Harness from Node",
+          "level": 2,
+          "source": "run/node.mdx",
+          "line": 297
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "run/node.mdx",
+          "line": 527
+        }
+      ]
+    },
+    "run.python": {
+      "slug": "run/python",
+      "type": "guide",
+      "sha256": "ef079c3ff59a009082091d17ed41e6e9cf04d49ea3933595bb60a6e08473fd42",
+      "headings": [
+        {
+          "id": "use-agentpm-with-python",
+          "text": "Use AgentPM with Python",
+          "level": 1,
+          "source": "run/python.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-invoke-a-deterministic-tool",
+          "text": "1. Invoke a deterministic Tool",
+          "level": 2,
+          "source": "run/python.mdx",
+          "line": 5
+        },
+        {
+          "id": "call-a-node-tool-from-python",
+          "text": "Call a Node Tool from Python",
+          "level": 3,
+          "source": "run/python.mdx",
+          "line": 57
+        },
+        {
+          "id": "2-inspect-an-agent-package-and-every-kind",
+          "text": "2. Inspect an Agent Package and every kind",
+          "level": 2,
+          "source": "run/python.mdx",
+          "line": 98
+        },
+        {
+          "id": "use-the-content-in-your-own-application",
+          "text": "Use the content in your own application",
+          "level": 3,
+          "source": "run/python.mdx",
+          "line": 329
+        },
+        {
+          "id": "3-host-harness-from-python",
+          "text": "3. Host Harness from Python",
+          "level": 2,
+          "source": "run/python.mdx",
+          "line": 379
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "run/python.mdx",
+          "line": 632
+        }
+      ]
+    }
+  },
+  "accepted_a_preservation": [
+    {
+      "page": "run.choose-integration",
+      "reason": "Exact Python inspection heading link repaired to follow the B terminology correction. Reversing this one URL reproduces the owner-accepted A Markdown hash. No other A copy/source changed."
+    }
+  ],
+  "approved_batches_1_to_5_v01_recipes_recording_unchanged": true,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "ledger_rows": 58,
+  "sdk_retention_sections": 66,
+  "owner_acceptance": "Checkpoint B visual/editorial approval passed on 2026-12-17. Checkpoint C remains explicitly on hold until the owner says they are ready.",
+  "qualification": "SDK calls and public installs used released CLI 0.1.48 and released SDKs 0.1.18. Host captures use the corrected local CLI candidate already covered by A; Release Band 6 still owns publication. No SDK/CLI runtime or agent.json schema change, paid model request, package publication or docs promotion.",
+  "owner_visual_editorial_approval": {
+    "date": "2026-12-17",
+    "status": "passed",
+    "scope": "Node and Python SDK guides; Checkpoint C is on hold at the owner's explicit request."
+  }
+}

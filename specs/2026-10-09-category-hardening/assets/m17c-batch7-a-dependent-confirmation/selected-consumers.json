@@ -1,0 +1,160 @@
+[
+  {
+    "name": "@zack/incident-response-loop",
+    "version": "0.1.1",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "init",
+          "--kind",
+          "agent",
+          "--name",
+          "verify-incident-response-loop"
+        ],
+        "exit": 0,
+        "stdout": "Created /private<verification-workspace>/consumers/incident-response-loop/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/incident-response-loop@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<verification-workspace>/load-selected.py",
+          "<agentpm-project>/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch7-a-dependent-preparation/publication-plan.json",
+          "@zack/incident-response-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"name\": \"@zack/incident-response-loop\", \"version\": \"0.1.1\", \"root\": \"/private<verification-workspace>/consumers/incident-response-loop/.agentpm/loops/zack/incident-response-loop/0.1.1\", \"sdk\": \"0.1.18\", \"resolvedLoop\": null, \"resolvedMemory\": null, \"resolvedProfiles\": null}\n",
+        "stderr": ""
+      }
+    ],
+    "installed_files": [
+      {
+        "path": "README.md",
+        "sha256": "f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74"
+      }
+    ],
+    "all_files_match_prepared_source": true
+  },
+  {
+    "name": "@zack/incident-operator-style",
+    "version": "0.1.1",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "init",
+          "--kind",
+          "agent",
+          "--name",
+          "verify-incident-operator-style"
+        ],
+        "exit": 0,
+        "stdout": "Created /private<verification-workspace>/consumers/incident-operator-style/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/incident-operator-style@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<verification-workspace>/load-selected.py",
+          "<agentpm-project>/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch7-a-dependent-preparation/publication-plan.json",
+          "@zack/incident-operator-style"
+        ],
+        "exit": 0,
+        "stdout": "{\"name\": \"@zack/incident-operator-style\", \"version\": \"0.1.1\", \"root\": \"/private<verification-workspace>/consumers/incident-operator-style/.agentpm/profiles/zack/incident-operator-style/0.1.1\", \"sdk\": \"0.1.18\", \"resolvedLoop\": null, \"resolvedMemory\": null, \"resolvedProfiles\": null}\n",
+        "stderr": ""
+      }
+    ],
+    "installed_files": [
+      {
+        "path": "README.md",
+        "sha256": "c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa"
+      }
+    ],
+    "all_files_match_prepared_source": true
+  },
+  {
+    "name": "@zack/ops-console",
+    "version": "0.1.7",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/ops-console@0.1.7",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<verification-workspace>/load-selected.py",
+          "<agentpm-project>/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch7-a-dependent-preparation/publication-plan.json",
+          "@zack/ops-console"
+        ],
+        "exit": 0,
+        "stdout": "{\"name\": \"@zack/ops-console\", \"version\": \"0.1.7\", \"root\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/agents/zack/ops-console/0.1.7\", \"sdk\": \"0.1.18\", \"resolvedLoop\": {\"packageKey\": \"loop:@zack/incident-response-loop@0.1.1\", \"kind\": \"loop\", \"name\": \"@zack/incident-response-loop\", \"version\": \"0.1.1\", \"integrity\": \"8456f32ffd8324e920f92c02fef89937a9964e13fa8ff8f310a908dd2d58a179\", \"root\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/loops/zack/incident-response-loop/0.1.1\", \"manifestPath\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/loops/zack/incident-response-loop/0.1.1/agent.json\"}, \"resolvedMemory\": [{\"packageKey\": \"memory:@zack/conversation-continuity@0.1.2\", \"kind\": \"memory\", \"name\": \"@zack/conversation-continuity\", \"version\": \"0.1.2\", \"integrity\": \"d62d370c00c2c54b5996dadcbcd90e5aab0709786b942b368ff9a57d78cc8972\", \"root\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/memory/zack/conversation-continuity/0.1.2\", \"manifestPath\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/memory/zack/conversation-continuity/0.1.2/agent.json\"}], \"resolvedProfiles\": [{\"packageKey\": \"profile:@zack/incident-operator-style@0.1.1\", \"kind\": \"profile\", \"name\": \"@zack/incident-operator-style\", \"version\": \"0.1.1\", \"integrity\": \"0d413ad13c7d6e21f92a664c4a1dd189702912d141646e05a3a1219031ac2660\", \"root\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/profiles/zack/incident-operator-style/0.1.1\", \"manifestPath\": \"/private<verification-workspace>/consumers/ops-console/.agentpm/profiles/zack/incident-operator-style/0.1.1/agent.json\"}]}\n",
+        "stderr": ""
+      }
+    ],
+    "installed_files": [
+      {
+        "path": "README.md",
+        "sha256": "ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606"
+      }
+    ],
+    "all_files_match_prepared_source": true
+  }
+]

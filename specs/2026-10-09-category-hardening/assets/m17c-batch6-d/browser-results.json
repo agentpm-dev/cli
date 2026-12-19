@@ -1,0 +1,416 @@
+{
+  "boundary": "Isolated source-backed SSR with real CodeBox hydration; API authorization and D22 routing separately tested in Vitest. Table focus in all engines; native horizontal keys in Chrome/Firefox and wheel in WebKit (its minimal native control also ignores ArrowRight).",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "javaScriptEnabled": false,
+      "pages": 10
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 10
+    }
+  ],
+  "traceAccessibility": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ]
+    }
+  ],
+  "diagramAccessibility": [
+    {
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 768,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 320,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "loopAccessibility": [],
+  "cardAccessibility": [],
+  "workflowAccessibility": [],
+  "integrationAccessibility": [
+    {
+      "slug": "run/node",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/python",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/mcp",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/providers",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/deploy",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/troubleshooting",
+      "width": 1440,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/node",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/python",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/mcp",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/providers",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/deploy",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/troubleshooting",
+      "width": 768,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/node",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/python",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/mcp",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/providers",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/deploy",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/troubleshooting",
+      "width": 390,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/node",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/python",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/mcp",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/providers",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/deploy",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "slug": "run/troubleshooting",
+      "width": 320,
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

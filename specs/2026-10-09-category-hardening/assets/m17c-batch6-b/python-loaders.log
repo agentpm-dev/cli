@@ -1,0 +1,28 @@
+..................................................                       [100%]
+=============================== warnings summary ===============================
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:212: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    return all(semver_match(ver, tok) for tok in tokens)
+
+tests/test_load_memory.py::test_load_memory_fails_clearly_for_invalid_version_selector
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:504: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    _ = all(semver_match("0.0.0", token) for token in normalized.split() if token)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.15-final-0 _______________
+
+Name                                Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------
+src/agentpm/__init__.py                15      6    60%   172-173, 182-186
+src/agentpm/_cli.py                   115     96    17%   24, 28-40, 44-57, 69-203
+src/agentpm/adapters/__init__.py        0      0   100%
+src/agentpm/adapters/langchain.py      91     91     0%   1-157
+src/agentpm/core.py                   978    388    60%   54-55, 59-60, 64-70, 84, 90-91, 120, 131, 147, 151, 153, 155, 157, 159, 163, 166, 172, 175-180, 183-198, 208, 213-214, 219-286, 294, 307, 319, 328, 335, 344-345, 353, 366, 378-404, 412, 425, 441-465, 473, 486, 511-533, 541, 554, 570-601, 609, 622, 638-669, 675-679, 685, 692, 694, 741-742, 755, 761, 767, 769, 773, 783, 790, 794, 801, 808, 821, 839, 858, 869, 871, 883, 888, 891, 893, 910, 916, 929, 951, 960, 1018, 1040, 1049, 1062, 1084, 1106, 1128, 1165-1310, 1329, 1357, 1378, 1399, 1426, 1447, 1505, 1528, 1531-1537, 1554-1564, 1569, 1604, 1609
+src/agentpm/harness.py                788    409    48%   490-491, 503-579, 591-668, 711-732, 735-751, 754-760, 763-767, 771-790, 793-797, 800, 803-804, 807-808, 811-816, 819-824, 827-835, 840-853, 865-877, 884, 887, 895-900, 913-918, 931-936, 949-954, 1004, 1023-1031, 1041-1047, 1056, 1070, 1084, 1098, 1112, 1126, 1140, 1154, 1166-1174, 1182-1194, 1197-1198, 1201-1217, 1220-1247, 1250-1263, 1266-1298, 1301-1303, 1306-1352, 1355-1359, 1362, 1373-1377, 1380-1388, 1398-1407, 1411-1413, 1420-1421, 1436-1437, 1445-1447, 1454, 1458, 1462, 1474-1479, 1485-1491, 1495-1497, 1501-1503, 1507-1523, 1530-1560
+src/agentpm/types.py                  459      0   100%
+-----------------------------------------------------------------
+TOTAL                                2446    990    60%

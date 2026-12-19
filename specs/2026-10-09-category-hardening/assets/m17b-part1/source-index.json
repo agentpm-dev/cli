@@ -1,0 +1,6267 @@
+{
+  "edition": "v0.2",
+  "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+  "compiler": "agentpm-docs-1",
+  "page_count": 86,
+  "scaffold_count": 80,
+  "pages": [
+    {
+      "id": "docs.home",
+      "slug": "",
+      "type": "landing",
+      "source_format": "mdx",
+      "scaffold": false,
+      "sha256": "a3f7116dd4b404e3b940a12e58060a9a2935d3eccca5c248553f950c3f2bfa14",
+      "headings": [
+        {
+          "id": "agentpm-documentation",
+          "text": "AgentPM documentation",
+          "level": 1,
+          "source": "index.mdx",
+          "line": 1
+        },
+        {
+          "id": "choose-your-starting-point",
+          "text": "Choose your starting point",
+          "level": 2,
+          "source": "index.mdx",
+          "line": 5
+        },
+        {
+          "id": "explore-independently",
+          "text": "Explore independently",
+          "level": 2,
+          "source": "index.mdx",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "id": "start.quickstart",
+      "slug": "start/quickstart",
+      "type": "guide",
+      "source_format": "recipe-summary",
+      "scaffold": false,
+      "sha256": "7bbe0aba247e89f0b4503e589b0b1d21fd9cf0f692f8cb913e635dde2bdcfd87",
+      "headings": [
+        {
+          "id": "guide-title",
+          "text": "Prepare a maintainer handoff",
+          "level": 1,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "install",
+          "text": "Install in a new workspace",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "configure",
+          "text": "Configure the Runner",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "credential",
+          "text": "Set the model credential",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "preflight",
+          "text": "Check Runner readiness",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "run",
+          "text": "Run the supplied task",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "expected",
+          "text": "What to expect",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "report",
+          "text": "Inspect the Run report",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "tui",
+          "text": "Use the interactive TUI",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        }
+      ]
+    },
+    {
+      "id": "start.try-an-agent-package",
+      "slug": "start/try-an-agent-package",
+      "type": "guide",
+      "source_format": "structured-recipe",
+      "scaffold": false,
+      "sha256": "7bbe0aba247e89f0b4503e589b0b1d21fd9cf0f692f8cb913e635dde2bdcfd87",
+      "headings": [
+        {
+          "id": "guide-title",
+          "text": "Prepare a maintainer handoff",
+          "level": 1,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "install",
+          "text": "Install in a new workspace",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "configure",
+          "text": "Configure the Runner",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "credential",
+          "text": "Set the model credential",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "preflight",
+          "text": "Check Runner readiness",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "run",
+          "text": "Run the supplied task",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "expected",
+          "text": "What to expect",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "report",
+          "text": "Inspect the Run report",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "tui",
+          "text": "Use the interactive TUI",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        }
+      ]
+    },
+    {
+      "id": "start.understand-your-first-run",
+      "slug": "start/understand-your-first-run",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f79097f5ba9e24238b2c94420d1a4123351bfbcdb9119f67d7b83d627cdab25d",
+      "headings": [
+        {
+          "id": "understand-your-first-run",
+          "text": "Understand your first run",
+          "level": 1,
+          "source": "start/understand-your-first-run.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "start.build-an-agent-package",
+      "slug": "start/build-an-agent-package",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b3d8470fb6012326271d353321bca2d29e4400924a5833e21a92b059860bba1b",
+      "headings": [
+        {
+          "id": "build-an-agent-package",
+          "text": "Build an agent package",
+          "level": 1,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-start-a-definition",
+          "text": "1. Start a definition",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 7
+        },
+        {
+          "id": "2-compose-the-agent-package",
+          "text": "2. Compose the Agent Package",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 11
+        },
+        {
+          "id": "3-validate-and-install",
+          "text": "3. Validate and install",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 15
+        },
+        {
+          "id": "4-configure-and-test",
+          "text": "4. Configure and test",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 19
+        },
+        {
+          "id": "5-optionally-publish-and-share",
+          "text": "5. Optionally publish and share",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 23
+        },
+        {
+          "id": "what-next",
+          "text": "What next?",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 27
+        },
+        {
+          "id": "initialize-an-agent-manifest",
+          "text": "Initialize an agent (manifest)",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 31
+        },
+        {
+          "id": "add-a-tool-to-your-agent",
+          "text": "Add a tool to your agent",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 35
+        },
+        {
+          "id": "option-a---cli-adds-it-for-you",
+          "text": "Option A - CLI adds it for you",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 39
+        },
+        {
+          "id": "option-b---edit-manifest-then-install",
+          "text": "Option B - Edit manifest, then install",
+          "level": 2,
+          "source": "start/build-an-agent-package.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "start.from-a-template",
+      "slug": "start/from-a-template",
+      "type": "guide",
+      "source_format": "structured-recipe",
+      "scaffold": false,
+      "sha256": "6540ee9154cd0bbe14f0a3fbd05926d4940c4222b1a1797b23749a7986aabf5b",
+      "headings": [
+        {
+          "id": "guide-title",
+          "text": "Turn local notes into a daily brief",
+          "level": 1,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "scaffold",
+          "text": "Create your project",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "prepare-1",
+          "text": "Inspect and test the generated project",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "prepare-2",
+          "text": "Customize the input",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "credential-1",
+          "text": "Set OPENAI_API_KEY",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "run",
+          "text": "Run the generated workflow",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "expected",
+          "text": "What to expect",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "inspect",
+          "text": "Inspect the generated output",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        }
+      ]
+    },
+    {
+      "id": "concepts.agent-packages",
+      "slug": "concepts/agent-packages",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "82b27ab4d9ccc2ddbf1b98434c84756d171a1fa0a0c7db9322822aadd5a583a5",
+      "headings": [
+        {
+          "id": "agent-packages",
+          "text": "Agent Packages",
+          "level": 1,
+          "source": "concepts/agent-packages.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-agentpm",
+          "text": "What is AgentPM™?",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 7
+        },
+        {
+          "id": "why-agentpm",
+          "text": "Why AgentPM?",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 11
+        },
+        {
+          "id": "key-features",
+          "text": "Key features",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 15
+        },
+        {
+          "id": "artifact-kinds",
+          "text": "Artifact kinds",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 19
+        },
+        {
+          "id": "package-pages-and-stars",
+          "text": "Package pages and stars",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 23
+        },
+        {
+          "id": "install-the-cli",
+          "text": "Install the CLI",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 27
+        },
+        {
+          "id": "macos-linux",
+          "text": "macOS & Linux",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 31
+        },
+        {
+          "id": "windows",
+          "text": "Windows",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 35
+        },
+        {
+          "id": "search-filters-and-namespace-discovery",
+          "text": "Search, filters and namespace discovery",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 39
+        },
+        {
+          "id": "featured-and-trending",
+          "text": "Featured and Trending",
+          "level": 2,
+          "source": "concepts/agent-packages.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "concepts.artifact-types",
+      "slug": "concepts/artifact-types",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "ee652d808b6a290e13a9f942848cf986e5489437b2bda4faac1e8a7359bb5128",
+      "headings": [
+        {
+          "id": "artifact-types",
+          "text": "Artifact types",
+          "level": 1,
+          "source": "concepts/artifact-types.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "concepts.choose-a-component",
+      "slug": "concepts/choose-a-component",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": false,
+      "sha256": "913c71d9c1b4705f6ed62e39985af225a8602c7e519fc8162b838b92ea1c1bb9",
+      "headings": [
+        {
+          "id": "choose-the-right-component",
+          "text": "Choose the right Component",
+          "level": 1,
+          "source": "concepts/choose-a-component.mdx",
+          "line": 1
+        },
+        {
+          "id": "choose-for-your-task",
+          "text": "Choose for your task",
+          "level": 2,
+          "source": "concepts/choose-a-component.mdx",
+          "line": 7
+        },
+        {
+          "id": "keep-the-execution-boundary-clear",
+          "text": "Keep the execution boundary clear",
+          "level": 2,
+          "source": "concepts/choose-a-component.mdx",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "id": "concepts.composition",
+      "slug": "concepts/composition",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "3846d0e535885d36f239edc8c9e081821a52fc7878666e8fb302c1cf4456da95",
+      "headings": [
+        {
+          "id": "composition",
+          "text": "Composition",
+          "level": 1,
+          "source": "concepts/composition.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-an-agent",
+          "text": "What is an “agent”?",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 7
+        },
+        {
+          "id": "inspect-a-selected-release-on-the-registry",
+          "text": "Inspect a selected release on the Registry",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 11
+        },
+        {
+          "id": "use-an-authored-example",
+          "text": "Use an authored example",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 15
+        },
+        {
+          "id": "scaffold-an-agent",
+          "text": "Scaffold an agent",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 19
+        },
+        {
+          "id": "field-reference-overview",
+          "text": "Field reference (overview)",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 23
+        },
+        {
+          "id": "declaring-tools",
+          "text": "Declaring tools",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 27
+        },
+        {
+          "id": "string-spec-concise",
+          "text": "String spec (concise)",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 31
+        },
+        {
+          "id": "object-form-explicit",
+          "text": "Object form (explicit)",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 35
+        },
+        {
+          "id": "declaring-skills",
+          "text": "Declaring skills",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 39
+        },
+        {
+          "id": "declaring-knowledge",
+          "text": "Declaring knowledge",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 43
+        },
+        {
+          "id": "declaring-memory",
+          "text": "Declaring memory",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 47
+        },
+        {
+          "id": "declaring-profiles",
+          "text": "Declaring profiles",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 51
+        },
+        {
+          "id": "declaring-a-loop",
+          "text": "Declaring a loop",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 55
+        },
+        {
+          "id": "bindings",
+          "text": "Bindings",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 59
+        },
+        {
+          "id": "memory-bindings",
+          "text": "Memory bindings",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 63
+        },
+        {
+          "id": "mcp-bindings",
+          "text": "MCP bindings",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 67
+        },
+        {
+          "id": "consumer-context",
+          "text": "Consumer context",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 71
+        },
+        {
+          "id": "loop-access-versus-bindings",
+          "text": "Loop access versus bindings",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 75
+        },
+        {
+          "id": "installing-tools-skills-knowledge-memory-profiles-and-loops-for-an-agent",
+          "text": "Installing tools, skills, knowledge, memory, profiles, and loops for an agent",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 79
+        },
+        {
+          "id": "direct-package-install-vs-manifest-driven-install",
+          "text": "Direct package install vs manifest-driven install",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 83
+        },
+        {
+          "id": "manifest-driven-install",
+          "text": "Manifest-driven install",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 87
+        },
+        {
+          "id": "direct-package-install",
+          "text": "Direct package install",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 91
+        },
+        {
+          "id": "lockfile-high-level",
+          "text": "Lockfile (high level)",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 95
+        },
+        {
+          "id": "example-two-agents-two-versions-of-the-same-tool",
+          "text": "Example: two agents, two versions of the same tool",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 99
+        },
+        {
+          "id": "how-agents-and-tools-work-together",
+          "text": "How agents and tools work together",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 103
+        },
+        {
+          "id": "best-practices",
+          "text": "Best practices",
+          "level": 2,
+          "source": "concepts/composition.mdx",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "id": "concepts.lifecycle",
+      "slug": "concepts/lifecycle",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "7dda71d737d25465acec771300c35bd867105c1d91dd2a752dbf285189992376",
+      "headings": [
+        {
+          "id": "lifecycle",
+          "text": "Lifecycle",
+          "level": 1,
+          "source": "concepts/lifecycle.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "concepts.validity-and-readiness",
+      "slug": "concepts/validity-and-readiness",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b0098472ff145bf620d2d646c81f88a1504a9db8d21e7d196e3cdd55069c39b5",
+      "headings": [
+        {
+          "id": "validity-and-readiness",
+          "text": "Validity and readiness",
+          "level": 1,
+          "source": "concepts/validity-and-readiness.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "components.tools",
+      "slug": "components/tools",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "4bd48efbb8ce6ccba1babc9995913169bb0105d2bf088c8a020fa189d4b6163c",
+      "headings": [
+        {
+          "id": "tools",
+          "text": "Tools",
+          "level": 1,
+          "source": "components/tools.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-tool",
+          "text": "What is a “tool”?",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 7
+        },
+        {
+          "id": "inspect-and-run-a-selected-release",
+          "text": "Inspect and run a selected release",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 11
+        },
+        {
+          "id": "scaffold-a-tool",
+          "text": "Scaffold a tool",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 15
+        },
+        {
+          "id": "field-reference-overview",
+          "text": "Field reference (overview)",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 19
+        },
+        {
+          "id": "defining-the-entrypoint",
+          "text": "Defining the entrypoint",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 23
+        },
+        {
+          "id": "defining-the-environment",
+          "text": "Defining the environment",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 27
+        },
+        {
+          "id": "defining-inputs-and-outputs-json-schema",
+          "text": "Defining inputs and outputs (JSON Schema)",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 31
+        },
+        {
+          "id": "1-minimal-object-with-a-required-field",
+          "text": "1) Minimal object with a required field",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 35
+        },
+        {
+          "id": "2-optional-params-with-defaults-document-in-description",
+          "text": "2) Optional params with defaults (document in description)",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 39
+        },
+        {
+          "id": "3-enums-unions-and-nullable",
+          "text": "3) Enums, unions, and nullable",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 43
+        },
+        {
+          "id": "4-arrays-and-item-schemas",
+          "text": "4) Arrays and item schemas",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 47
+        },
+        {
+          "id": "5-numbers-with-constraints-good-for-budgetslimits",
+          "text": "5) Numbers with constraints (good for budgets/limits)",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 51
+        },
+        {
+          "id": "6-nested-objects-and-patternproperties",
+          "text": "6) Nested objects and patternProperties",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 55
+        },
+        {
+          "id": "7-discriminated-unions-advanced",
+          "text": "7) Discriminated unions (advanced)",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 59
+        },
+        {
+          "id": "packaging-files",
+          "text": "Packaging files",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 63
+        },
+        {
+          "id": "best-practices",
+          "text": "Best practices",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 67
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "components/tools.mdx",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "id": "components.tools.author",
+      "slug": "components/tools/author",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f7fe5d19b5784ba412eb6cb232d0f42a88b6f873dc2b059693f06665e6bcf30b",
+      "headings": [
+        {
+          "id": "author",
+          "text": "Author",
+          "level": 1,
+          "source": "components/tools/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 7
+        },
+        {
+          "id": "starting-point-from-init",
+          "text": "Starting point (from init)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 11
+        },
+        {
+          "id": "1-entrypoint-interpreter-script",
+          "text": "1) Entrypoint (interpreter + script)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 15
+        },
+        {
+          "id": "2-files-everything-the-tool-needs-at-runtime",
+          "text": "2) Files (everything the tool needs at runtime)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 19
+        },
+        {
+          "id": "3-inputs-outputs-json-schema-draft-2020-12",
+          "text": "3) Inputs & outputs (JSON Schema, Draft 2020-12)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 23
+        },
+        {
+          "id": "4-minimal-publishable-manifest-complete-example",
+          "text": "4) Minimal publishable manifest (complete example)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 27
+        },
+        {
+          "id": "quick-validation-before-publishing",
+          "text": "Quick validation before publishing",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 31
+        },
+        {
+          "id": "1-scaffold-a-tool",
+          "text": "1) Scaffold a tool",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 35
+        },
+        {
+          "id": "2-quick-sanity-checks-optional-now",
+          "text": "2) Quick sanity checks (optional now)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 39
+        },
+        {
+          "id": "what-youll-complete-on-the-next-page-agentjson",
+          "text": "What you’ll complete on the next page (agent.json)",
+          "level": 2,
+          "source": "components/tools/author.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "components.skills",
+      "slug": "components/skills",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "d73f8019c0a324bbb2f4556a885d634f8a80399494ff23e17aa1c4689adfcdf4",
+      "headings": [
+        {
+          "id": "skills",
+          "text": "Skills",
+          "level": 1,
+          "source": "components/skills.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-skill",
+          "text": "What is a skill?",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 7
+        },
+        {
+          "id": "when-to-use-a-skill",
+          "text": "When to use a Skill",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 11
+        },
+        {
+          "id": "inspect-a-selected-skill-release",
+          "text": "Inspect a selected Skill release",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 15
+        },
+        {
+          "id": "scaffold-a-skill",
+          "text": "Scaffold a skill",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 19
+        },
+        {
+          "id": "tool-backed-example",
+          "text": "Tool-backed example",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 23
+        },
+        {
+          "id": "field-reference",
+          "text": "Field reference",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 27
+        },
+        {
+          "id": "top-level-tools",
+          "text": "Top-level tools",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 31
+        },
+        {
+          "id": "skillentrypoint-references-scripts-and-compatibility",
+          "text": "skill.entrypoint, references, scripts, and compatibility",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 35
+        },
+        {
+          "id": "skillentrypoint",
+          "text": "skill.entrypoint",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 39
+        },
+        {
+          "id": "skillreferences",
+          "text": "skill.references",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 43
+        },
+        {
+          "id": "skillscripts",
+          "text": "skill.scripts",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 47
+        },
+        {
+          "id": "skillcompatibility",
+          "text": "skill.compatibility",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 51
+        },
+        {
+          "id": "safe-path-rules",
+          "text": "Safe path rules",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 55
+        },
+        {
+          "id": "packaging-rules",
+          "text": "Packaging rules",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 59
+        },
+        {
+          "id": "dependency-rules",
+          "text": "Dependency rules",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 63
+        },
+        {
+          "id": "typical-workflow",
+          "text": "Typical workflow",
+          "level": 2,
+          "source": "components/skills.mdx",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "id": "components.knowledge",
+      "slug": "components/knowledge",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "30d2703228ae96b72e84bb6fe22c3cb032eb1568eb633a4e71f4e79f150f7481",
+      "headings": [
+        {
+          "id": "knowledge",
+          "text": "Knowledge",
+          "level": 1,
+          "source": "components/knowledge.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-knowledge-package",
+          "text": "What is a Knowledge package?",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 7
+        },
+        {
+          "id": "inspect-a-selected-knowledge-release",
+          "text": "Inspect a selected Knowledge release",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 11
+        },
+        {
+          "id": "when-to-use-knowledge",
+          "text": "When to use Knowledge",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 15
+        },
+        {
+          "id": "the-two-modes",
+          "text": "The two modes",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 19
+        },
+        {
+          "id": "mode-context",
+          "text": "mode: \"context\"",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 23
+        },
+        {
+          "id": "mode-vector",
+          "text": "mode: \"vector\"",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 27
+        },
+        {
+          "id": "scaffold-a-knowledge-package",
+          "text": "Scaffold a Knowledge package",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 31
+        },
+        {
+          "id": "context-starter",
+          "text": "Context starter",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 35
+        },
+        {
+          "id": "vector-starter",
+          "text": "Vector starter",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 39
+        },
+        {
+          "id": "field-reference",
+          "text": "Field reference",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 43
+        },
+        {
+          "id": "context-mode-details",
+          "text": "Context mode details",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 47
+        },
+        {
+          "id": "vector-mode-details",
+          "text": "Vector mode details",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 51
+        },
+        {
+          "id": "chunks-jsonl",
+          "text": "Chunks JSONL",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 55
+        },
+        {
+          "id": "sources-jsonl",
+          "text": "Sources JSONL",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 59
+        },
+        {
+          "id": "raw-vector-file",
+          "text": "Raw vector file",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 63
+        },
+        {
+          "id": "embedding-metadata",
+          "text": "Embedding metadata",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 67
+        },
+        {
+          "id": "index-metadata",
+          "text": "Index metadata",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 71
+        },
+        {
+          "id": "typical-workflows",
+          "text": "Typical workflows",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 75
+        },
+        {
+          "id": "context-mode",
+          "text": "Context mode",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 79
+        },
+        {
+          "id": "vector-mode",
+          "text": "Vector mode",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 83
+        },
+        {
+          "id": "build-and-publish-rules",
+          "text": "Build and publish rules",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 87
+        },
+        {
+          "id": "query-vector-and-embedding-adapter-inputs",
+          "text": "Query vector and embedding adapter inputs",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 91
+        },
+        {
+          "id": "harness-readiness",
+          "text": "Harness readiness",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 95
+        },
+        {
+          "id": "security-and-authorship-guidance",
+          "text": "Security and authorship guidance",
+          "level": 2,
+          "source": "components/knowledge.mdx",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "components.knowledge.context",
+      "slug": "components/knowledge/context",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "e64462b67054d0ec533d90c4d06c48eee76fab7f3f941319ee30e6e81ccf8634",
+      "headings": [
+        {
+          "id": "context",
+          "text": "Context",
+          "level": 1,
+          "source": "components/knowledge/context.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "components.knowledge.vector",
+      "slug": "components/knowledge/vector",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "ae3e1ec71c625da011f12d4f2ff86811df941b622cbc97da5e4184eb66d69ffd",
+      "headings": [
+        {
+          "id": "vector",
+          "text": "Vector",
+          "level": 1,
+          "source": "components/knowledge/vector.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "components.memory",
+      "slug": "components/memory",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "757f94ea65a92d4b85a93b877ef4863ff0baba1500f428b8543fbc3cbfac00fe",
+      "headings": [
+        {
+          "id": "memory-blueprints",
+          "text": "Memory Blueprints",
+          "level": 1,
+          "source": "components/memory.mdx",
+          "line": 1
+        },
+        {
+          "id": "inspect-a-selected-memory-blueprint-release",
+          "text": "Inspect a selected Memory Blueprint release",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-is-a-memory-blueprint",
+          "text": "What is a Memory Blueprint?",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 11
+        },
+        {
+          "id": "when-to-use-memory",
+          "text": "When to use Memory",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 15
+        },
+        {
+          "id": "scaffold-a-memory-blueprint",
+          "text": "Scaffold a Memory Blueprint",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 19
+        },
+        {
+          "id": "field-reference",
+          "text": "Field reference",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 23
+        },
+        {
+          "id": "scopes",
+          "text": "Scopes",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 27
+        },
+        {
+          "id": "record-types",
+          "text": "Record types",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 31
+        },
+        {
+          "id": "spaces",
+          "text": "Spaces",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 35
+        },
+        {
+          "id": "supported-models",
+          "text": "Supported models",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 39
+        },
+        {
+          "id": "example",
+          "text": "Example",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 43
+        },
+        {
+          "id": "retrieval-modes",
+          "text": "Retrieval modes",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 47
+        },
+        {
+          "id": "retention-capacity-and-constraints",
+          "text": "Retention, capacity, and constraints",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 51
+        },
+        {
+          "id": "lifecycle-operations",
+          "text": "Lifecycle operations",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 55
+        },
+        {
+          "id": "triggers",
+          "text": "Triggers",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 59
+        },
+        {
+          "id": "governance-annotations",
+          "text": "Governance annotations",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 63
+        },
+        {
+          "id": "canonical-logical-record-envelope",
+          "text": "Canonical logical record envelope",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 67
+        },
+        {
+          "id": "generated-outputs",
+          "text": "Generated outputs",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 71
+        },
+        {
+          "id": "publish-readiness",
+          "text": "Publish readiness",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 75
+        },
+        {
+          "id": "agent-and-template-dependencies",
+          "text": "Agent and template dependencies",
+          "level": 2,
+          "source": "components/memory.mdx",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "id": "components.memory.lifecycle",
+      "slug": "components/memory/lifecycle",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "4ecb198c5ffc67efa68d9f8cb19d6c2968f023069a7af503bb75f30f1664fdc7",
+      "headings": [
+        {
+          "id": "lifecycle",
+          "text": "Lifecycle",
+          "level": 1,
+          "source": "components/memory/lifecycle.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "components.profiles",
+      "slug": "components/profiles",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "cd703b68a84be74b893cff46369cfd448405e8f4a4efa23567bfe5dc2fddb76e",
+      "headings": [
+        {
+          "id": "instruction-profiles",
+          "text": "Instruction Profiles",
+          "level": 1,
+          "source": "components/profiles.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-profile",
+          "text": "What is a profile?",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 7
+        },
+        {
+          "id": "scaffold-a-profile",
+          "text": "Scaffold a profile",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 11
+        },
+        {
+          "id": "field-reference",
+          "text": "Field reference",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 15
+        },
+        {
+          "id": "required-core",
+          "text": "Required core",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 19
+        },
+        {
+          "id": "full-example",
+          "text": "Full example",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 23
+        },
+        {
+          "id": "constraints",
+          "text": "Constraints",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 27
+        },
+        {
+          "id": "profile-vs-skill",
+          "text": "Profile vs skill",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 31
+        },
+        {
+          "id": "dependencies-and-package-boundaries",
+          "text": "Dependencies and package boundaries",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 35
+        },
+        {
+          "id": "install-and-load-flows",
+          "text": "Install and load flows",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 39
+        },
+        {
+          "id": "use-in-an-agent-package",
+          "text": "Use in an Agent Package",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 43
+        },
+        {
+          "id": "inspect-a-published-profile-on-the-website",
+          "text": "Inspect a published Profile on the website",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 47
+        },
+        {
+          "id": "readme-and-license-behavior",
+          "text": "README and license behavior",
+          "level": 2,
+          "source": "components/profiles.mdx",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "id": "components.loops",
+      "slug": "components/loops",
+      "type": "component",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f86490c1fc150f40dcf91e1fefac54e89f58d43d7117bbdb671e712d0d43378d",
+      "headings": [
+        {
+          "id": "loops",
+          "text": "Loops",
+          "level": 1,
+          "source": "components/loops.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-loop",
+          "text": "What is a Loop?",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 7
+        },
+        {
+          "id": "when-to-use-a-loop",
+          "text": "When to use a Loop",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 11
+        },
+        {
+          "id": "scaffold-a-loop",
+          "text": "Scaffold a Loop",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 15
+        },
+        {
+          "id": "field-reference",
+          "text": "Field reference",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 19
+        },
+        {
+          "id": "stable-identifiers",
+          "text": "Stable identifiers",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 23
+        },
+        {
+          "id": "phases-and-outcomes",
+          "text": "Phases and outcomes",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 27
+        },
+        {
+          "id": "scope-tools-deliberately",
+          "text": "Scope tools deliberately",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 31
+        },
+        {
+          "id": "implicit-complete",
+          "text": "Implicit complete",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 35
+        },
+        {
+          "id": "transitions-and-terminal-targets",
+          "text": "Transitions and terminal targets",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 39
+        },
+        {
+          "id": "checkpoints",
+          "text": "Checkpoints",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 43
+        },
+        {
+          "id": "limits-and-error-policy",
+          "text": "Limits and error policy",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 47
+        },
+        {
+          "id": "full-example",
+          "text": "Full example",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 51
+        },
+        {
+          "id": "package-boundaries",
+          "text": "Package boundaries",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 55
+        },
+        {
+          "id": "runtime-concerns-deliberately-absent-here",
+          "text": "Runtime concerns deliberately absent here",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 59
+        },
+        {
+          "id": "use-in-an-agent-package",
+          "text": "Use in an Agent Package",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 63
+        },
+        {
+          "id": "inspect-a-published-loop-on-the-website",
+          "text": "Inspect a published Loop on the website",
+          "level": 2,
+          "source": "components/loops.mdx",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "id": "components.loops.author",
+      "slug": "components/loops/author",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "2e33aded3d3ea0e21f21d93ea054939c42b054bcb290eba250ccddf10e0c7cdf",
+      "headings": [
+        {
+          "id": "author",
+          "text": "Author",
+          "level": 1,
+          "source": "components/loops/author.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "templates.use",
+      "slug": "templates/use",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "258c71209c59c3741be1ee81936521521c08f67ad0a6b69ee50829e83e145963",
+      "headings": [
+        {
+          "id": "use",
+          "text": "Use",
+          "level": 1,
+          "source": "templates/use.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "templates.author",
+      "slug": "templates/author",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "712d2e92cfddaca20935b2a1ae3b64565aa27a008dff9b1cc54b248a8cb723da",
+      "headings": [
+        {
+          "id": "author",
+          "text": "Author",
+          "level": 1,
+          "source": "templates/author.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-a-template",
+          "text": "What is a template?",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 7
+        },
+        {
+          "id": "scaffold-a-template",
+          "text": "Scaffold a template",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 11
+        },
+        {
+          "id": "minimal-example",
+          "text": "Minimal example",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 15
+        },
+        {
+          "id": "key-fields",
+          "text": "Key fields",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 19
+        },
+        {
+          "id": "templatefiles_root",
+          "text": "template.files_root",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 23
+        },
+        {
+          "id": "templatevariables",
+          "text": "template.variables",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 27
+        },
+        {
+          "id": "templatedependenciestools",
+          "text": "template.dependencies.tools",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 31
+        },
+        {
+          "id": "templatedependenciesskills",
+          "text": "template.dependencies.skills",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 35
+        },
+        {
+          "id": "templatedependenciesknowledge",
+          "text": "template.dependencies.knowledge",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 39
+        },
+        {
+          "id": "templatedependenciesmemory",
+          "text": "template.dependencies.memory",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 43
+        },
+        {
+          "id": "templatedependenciesprofiles",
+          "text": "template.dependencies.profiles",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 47
+        },
+        {
+          "id": "templatedependenciesloop",
+          "text": "template.dependencies.loop",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 51
+        },
+        {
+          "id": "templatedependenciesagents",
+          "text": "template.dependencies.agents",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 55
+        },
+        {
+          "id": "templateentrypoints",
+          "text": "template.entrypoints",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 59
+        },
+        {
+          "id": "generated-project-layout",
+          "text": "Generated project layout",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 63
+        },
+        {
+          "id": "the-agents-convention",
+          "text": "The agents/ convention",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 67
+        },
+        {
+          "id": "editable-generated-manifests",
+          "text": "Editable generated manifests",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 71
+        },
+        {
+          "id": "readme-split",
+          "text": "README split",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 75
+        },
+        {
+          "id": "typical-workflow",
+          "text": "Typical workflow",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 79
+        },
+        {
+          "id": "harness-execution-surface",
+          "text": "Harness execution surface",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 83
+        },
+        {
+          "id": "inspect-a-published-template-on-the-website",
+          "text": "Inspect a published Template on the website",
+          "level": 2,
+          "source": "templates/author.mdx",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "templates.workspace",
+      "slug": "templates/workspace",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "603fbfe8c4f793908caacc37bc9fa673d29da25ecba25aec6362fc5d152dc387",
+      "headings": [
+        {
+          "id": "workspace",
+          "text": "Workspace",
+          "level": 1,
+          "source": "templates/workspace.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "workflows.discover-packages",
+      "slug": "workflows/discover-packages",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "742b3d4955df2e9ab61f8bea6c8662f4633dfec0fe77f5defb0fd8ab6ccf48a6",
+      "headings": [
+        {
+          "id": "discover-packages",
+          "text": "Discover packages",
+          "level": 1,
+          "source": "workflows/discover-packages.mdx",
+          "line": 1
+        },
+        {
+          "id": "browsing-and-searching",
+          "text": "Browsing and searching",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 7
+        },
+        {
+          "id": "reading-results",
+          "text": "Reading results",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 11
+        },
+        {
+          "id": "a-publishers-catalog",
+          "text": "A publisher’s catalog",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 15
+        },
+        {
+          "id": "keyboard-navigation",
+          "text": "Keyboard navigation",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "workflows.install-and-update",
+      "slug": "workflows/install-and-update",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "7c887a035c1bfc488f234a35fce8ae5d25f6948a9aa6c6b946d5695b18a95d1a",
+      "headings": [
+        {
+          "id": "install-and-update",
+          "text": "Install and update",
+          "level": 1,
+          "source": "workflows/install-and-update.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-gets-installed",
+          "text": "What gets installed",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "workflows.publish",
+      "slug": "workflows/publish",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "4f8fd15ccbadddda1805ddb9342e1a8038886a33ea34910da710795b857aead3",
+      "headings": [
+        {
+          "id": "publish",
+          "text": "Publish",
+          "level": 1,
+          "source": "workflows/publish.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 7
+        },
+        {
+          "id": "0-namespace-required",
+          "text": "0) Namespace required",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 11
+        },
+        {
+          "id": "1-sanity-check-optional-but-recommended",
+          "text": "1) Sanity check (optional but recommended)",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 15
+        },
+        {
+          "id": "2-publish-for-real",
+          "text": "2) Publish for real",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 19
+        },
+        {
+          "id": "3-versioning-immutability",
+          "text": "3) Versioning & immutability",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 23
+        },
+        {
+          "id": "common-options",
+          "text": "Common options",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 27
+        },
+        {
+          "id": "tool-execution-contract",
+          "text": "Tool execution contract",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 31
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 35
+        },
+        {
+          "id": "after-publishing",
+          "text": "After publishing",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 39
+        },
+        {
+          "id": "python-release-and-ci-workflows",
+          "text": "Python release and CI workflows",
+          "level": 2,
+          "source": "workflows/publish.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "workflows.publish-new-version",
+      "slug": "workflows/publish-new-version",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "a09a4d726dd10b6ff77080c767364dbae9b39034e3b964f4edbac1ece09a8ddc",
+      "headings": [
+        {
+          "id": "publish-new-version",
+          "text": "Publish new version",
+          "level": 1,
+          "source": "workflows/publish-new-version.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "workflows.share-an-agent-package",
+      "slug": "workflows/share-an-agent-package",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "cb94d5749caff4e5a52e1f63524d815956567137982b710cfef8986560ad8985",
+      "headings": [
+        {
+          "id": "share-an-agent-package",
+          "text": "Share an agent package",
+          "level": 1,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 1
+        },
+        {
+          "id": "latest-or-one-release",
+          "text": "Latest or one release",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-the-card-means",
+          "text": "What the Card means",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 11
+        },
+        {
+          "id": "public-images-and-caching",
+          "text": "Public images and caching",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 15
+        },
+        {
+          "id": "package-link-previews",
+          "text": "Package link previews",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 19
+        },
+        {
+          "id": "search-thumbnails",
+          "text": "Search thumbnails",
+          "level": 2,
+          "source": "workflows/share-an-agent-package.mdx",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "workflows.publish-from-ci",
+      "slug": "workflows/publish-from-ci",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "31dde52550b269464d1c943258b6156f85ee0925eccef596bfde06de04319c01",
+      "headings": [
+        {
+          "id": "publish-from-ci",
+          "text": "Publish from ci",
+          "level": 1,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 1
+        },
+        {
+          "id": "signing-credentials",
+          "text": "Signing credentials",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 7
+        },
+        {
+          "id": "build-first-publish-once",
+          "text": "Build first, publish once",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 11
+        },
+        {
+          "id": "maintained-examples",
+          "text": "Maintained examples",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 15
+        },
+        {
+          "id": "github-actions-fan-in-wiring",
+          "text": "GitHub Actions fan-in wiring",
+          "level": 2,
+          "source": "workflows/publish-from-ci.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "workflows.private-packages",
+      "slug": "workflows/private-packages",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "1200b99eafd487e033a36d7cd311a4b63211e2aa90b91b99e8f594cd32d9a3e6",
+      "headings": [
+        {
+          "id": "private-packages",
+          "text": "Private packages",
+          "level": 1,
+          "source": "workflows/private-packages.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "run.choose-integration",
+      "slug": "run/choose-integration",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "e16615fe34650f0882b7937cbacadb65c5e3662e5204839add65e35249358748",
+      "headings": [
+        {
+          "id": "choose-integration",
+          "text": "Choose integration",
+          "level": 1,
+          "source": "run/choose-integration.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "run.harness",
+      "slug": "run/harness",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "d9cbe7409742585dddd001d414744bb4521af3e30079eff5eef7d15cbe0f2a11",
+      "headings": [
+        {
+          "id": "harness",
+          "text": "Harness",
+          "level": 1,
+          "source": "run/harness.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "run.understand-runs",
+      "slug": "run/understand-runs",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "ec7e270975a4d262540d786ee81523f4f5e591a1485b0a7430e13fa92010af99",
+      "headings": [
+        {
+          "id": "understand-runs",
+          "text": "Understand runs",
+          "level": 1,
+          "source": "run/understand-runs.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "run.configure-harness",
+      "slug": "run/configure-harness",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "bcc554046afdc7cb39ee9240449bc1bbc2204e5db7329f5ccc34a31615149852",
+      "headings": [
+        {
+          "id": "configure-harness",
+          "text": "Configure harness",
+          "level": 1,
+          "source": "run/configure-harness.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "run.node",
+      "slug": "run/node",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "85715cffe60a392eb14bb1097f00561611ccae5b4f703725426f91bcc8d5bb35",
+      "headings": [
+        {
+          "id": "node",
+          "text": "Node",
+          "level": 1,
+          "source": "run/node.mdx",
+          "line": 1
+        },
+        {
+          "id": "use-the-tool-from-node",
+          "text": "Use the tool from Node",
+          "level": 2,
+          "source": "run/node.mdx",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "run.python",
+      "slug": "run/python",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "99b64087edac84ec11c1ad147eabeb631d02188941e26705e062deca6700a8c7",
+      "headings": [
+        {
+          "id": "python",
+          "text": "Python",
+          "level": 1,
+          "source": "run/python.mdx",
+          "line": 1
+        },
+        {
+          "id": "use-the-tool-from-python",
+          "text": "Use the tool from Python",
+          "level": 2,
+          "source": "run/python.mdx",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "run.mcp",
+      "slug": "run/mcp",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "caaa9213376bcd1d34f07dcb06f0c64df5194ab109c51f0b977ed3ece29fdc8f",
+      "headings": [
+        {
+          "id": "mcp",
+          "text": "MCP",
+          "level": 1,
+          "source": "run/mcp.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 7
+        },
+        {
+          "id": "prerequisites",
+          "text": "Prerequisites",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 11
+        },
+        {
+          "id": "step-1-install-the-tool",
+          "text": "Step 1: Install the tool",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 15
+        },
+        {
+          "id": "step-2-run-the-tool-directly",
+          "text": "Step 2: Run the tool directly",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 19
+        },
+        {
+          "id": "step-3-expose-the-same-tool-through-mcp",
+          "text": "Step 3: Expose the same tool through MCP",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 23
+        },
+        {
+          "id": "step-4-export-a-starter-skill-scaffold",
+          "text": "Step 4: Export a starter Skill scaffold",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 27
+        },
+        {
+          "id": "end-to-end-summary",
+          "text": "End-to-end summary",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "run.providers",
+      "slug": "run/providers",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "5794d2d63217cd237f9eccfbd90cc5cb37528088ff0dbfff85b9eac67a2834e6",
+      "headings": [
+        {
+          "id": "providers",
+          "text": "Providers",
+          "level": 1,
+          "source": "run/providers.mdx",
+          "line": 1
+        },
+        {
+          "id": "external-knowledge-providers",
+          "text": "External Knowledge Providers",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 7
+        },
+        {
+          "id": "external-memory-providers",
+          "text": "External Memory Providers",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 11
+        },
+        {
+          "id": "local-sqlite-memory",
+          "text": "Local SQLite Memory",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 15
+        },
+        {
+          "id": "shareable-export-semantics",
+          "text": "Shareable Export Semantics",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 19
+        },
+        {
+          "id": "capability-scope",
+          "text": "Capability Scope",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "run.deploy",
+      "slug": "run/deploy",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b1b612094543342b481e57dd74edeec3562b97c1b650ee111f6ae48f3a5511b9",
+      "headings": [
+        {
+          "id": "deploy",
+          "text": "Deploy",
+          "level": 1,
+          "source": "run/deploy.mdx",
+          "line": 1
+        },
+        {
+          "id": "build-a-supported-runtime-image",
+          "text": "Build a supported runtime image",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 7
+        },
+        {
+          "id": "apple-silicon-and-amd64-emulation",
+          "text": "Apple Silicon and amd64 emulation",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 11
+        },
+        {
+          "id": "first-use-networking-and-execution",
+          "text": "First-use networking and execution",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 15
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "run/deploy.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "run.troubleshooting",
+      "slug": "run/troubleshooting",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "bd9afb5469c7fc8d24590c2dbf203e4326736f908cfde5afc286989b12ab1443",
+      "headings": [
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 1,
+          "source": "run/troubleshooting.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "slug": "examples",
+      "type": "catalog",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b69cd65e7cf697bcb5ee5f7b2a67dadbbf2dbbfa99267ee75e661e5cce26a8d1",
+      "headings": [
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 1,
+          "source": "examples.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 7
+        },
+        {
+          "id": "repository",
+          "text": "Repository",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 11
+        },
+        {
+          "id": "whats-inside",
+          "text": "What’s inside",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 15
+        },
+        {
+          "id": "current-recommended-example-paths",
+          "text": "Current recommended example paths",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 19
+        },
+        {
+          "id": "harness-template-family",
+          "text": "Harness Template Family",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 23
+        },
+        {
+          "id": "how-to-read-the-repo",
+          "text": "How to read the repo",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 27
+        },
+        {
+          "id": "contributing",
+          "text": "Contributing",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 31
+        },
+        {
+          "id": "sdk-smoke-without-a-model-request",
+          "text": "SDK smoke without a model request",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 35
+        },
+        {
+          "id": "python-published-devwork-agent",
+          "text": "Python: published Devwork Agent",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 39
+        },
+        {
+          "id": "node-published-research-skill",
+          "text": "Node: published Research Skill",
+          "level": 2,
+          "source": "examples.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "slug": "security",
+      "type": "hub",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "809ab85cc8111f905903bf0731ad5ee45a107461174a77074768ec7d95edebcf",
+      "headings": [
+        {
+          "id": "security",
+          "text": "Security",
+          "level": 1,
+          "source": "security.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "security.package-health",
+      "slug": "security/package-health",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "af062901392afa344750633b908506bc77ae510a7320844066df999cdde7cc8b",
+      "headings": [
+        {
+          "id": "package-health",
+          "text": "Package health",
+          "level": 1,
+          "source": "security/package-health.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "security.signing",
+      "slug": "security/signing",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "315e9f9566483823dd294c16b9afb6918a701070eca2563ae570c29abfdd505c",
+      "headings": [
+        {
+          "id": "signing",
+          "text": "Signing",
+          "level": 1,
+          "source": "security/signing.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 7
+        },
+        {
+          "id": "key-concepts",
+          "text": "Key concepts",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 11
+        },
+        {
+          "id": "cli-workflows",
+          "text": "CLI workflows",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 15
+        },
+        {
+          "id": "1-local-key-management-agentpm-keys",
+          "text": "1) Local key management: agentpm keys",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 19
+        },
+        {
+          "id": "2-namespace-signer-management-agentpm-namespace",
+          "text": "2) Namespace signer management: agentpm namespace",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 23
+        },
+        {
+          "id": "end-to-end-author-sign-flow-example",
+          "text": "End-to-end author-sign flow (example)",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 27
+        },
+        {
+          "id": "what-gets-signed",
+          "text": "What gets signed",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 31
+        },
+        {
+          "id": "best-practices",
+          "text": "Best practices",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 35
+        },
+        {
+          "id": "release-format-statements",
+          "text": "Release-format statements",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 39
+        },
+        {
+          "id": "verify-during-installation",
+          "text": "Verify during installation",
+          "level": 2,
+          "source": "security/signing.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "security.malware-scanning",
+      "slug": "security/malware-scanning",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "780e070d75a7e2c320e7411a6689829c29c783260ee21d4d2c03dc5c6fd3e07e",
+      "headings": [
+        {
+          "id": "malware-scanning",
+          "text": "Malware scanning",
+          "level": 1,
+          "source": "security/malware-scanning.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-happens-after-publish",
+          "text": "What happens after publish",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 11
+        },
+        {
+          "id": "scan-outcome-status-mapping",
+          "text": "Scan outcome → status mapping",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 15
+        },
+        {
+          "id": "additional-publish-time-hardening",
+          "text": "Additional publish-time hardening",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 19
+        },
+        {
+          "id": "developer-impact",
+          "text": "Developer impact",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 23
+        },
+        {
+          "id": "best-practices",
+          "text": "Best practices",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 27
+        },
+        {
+          "id": "multi-artifact-releases-and-dependency-scope",
+          "text": "Multi-artifact releases and dependency scope",
+          "level": 2,
+          "source": "security/malware-scanning.mdx",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "security.namespaces",
+      "slug": "security/namespaces",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "12c1020f3a9533c102ce5c96887db470dca3632de0bfafdf202f3802e8e4f6bf",
+      "headings": [
+        {
+          "id": "namespaces",
+          "text": "Namespaces",
+          "level": 1,
+          "source": "security/namespaces.mdx",
+          "line": 1
+        },
+        {
+          "id": "reserved-handles",
+          "text": "Reserved handles",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 7
+        },
+        {
+          "id": "namespace-kinds",
+          "text": "Namespace kinds",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 11
+        },
+        {
+          "id": "user-namespaces",
+          "text": "User namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 15
+        },
+        {
+          "id": "org-namespaces",
+          "text": "Org namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 19
+        },
+        {
+          "id": "public-vs-private-namespaces",
+          "text": "Public vs private namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 23
+        },
+        {
+          "id": "public-namespaces",
+          "text": "Public namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 27
+        },
+        {
+          "id": "private-namespaces",
+          "text": "Private namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 31
+        },
+        {
+          "id": "visibility-is-immutable-after-creation",
+          "text": "Visibility is immutable after creation",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 35
+        },
+        {
+          "id": "org-roles-and-permissions",
+          "text": "Org roles and permissions",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 39
+        },
+        {
+          "id": "permission-summary",
+          "text": "Permission summary",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 43
+        },
+        {
+          "id": "owner-safeguards",
+          "text": "Owner safeguards",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 47
+        },
+        {
+          "id": "billing-and-plan-behavior",
+          "text": "Billing and plan behavior",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 51
+        },
+        {
+          "id": "free",
+          "text": "Free",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 55
+        },
+        {
+          "id": "private-user-namespaces",
+          "text": "Private user namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 59
+        },
+        {
+          "id": "private-org-namespaces",
+          "text": "Private org namespaces",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 63
+        },
+        {
+          "id": "trial-behavior",
+          "text": "Trial behavior",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 67
+        },
+        {
+          "id": "past-due-behavior",
+          "text": "Past-due behavior",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 71
+        },
+        {
+          "id": "canceled-or-paused-behavior",
+          "text": "Canceled or paused behavior",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 75
+        },
+        {
+          "id": "private-install-flow",
+          "text": "Private install flow",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 79
+        },
+        {
+          "id": "interactive-login",
+          "text": "Interactive login",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 83
+        },
+        {
+          "id": "headless-auth-with-a-pat",
+          "text": "Headless auth with a PAT",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 87
+        },
+        {
+          "id": "lockfiles-do-not-grant-access",
+          "text": "Lockfiles do not grant access",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 91
+        },
+        {
+          "id": "search-and-detail-page-behavior",
+          "text": "Search and detail-page behavior",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 95
+        },
+        {
+          "id": "search-engine-visibility-and-shared-links",
+          "text": "Search engine visibility and shared links",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 99
+        },
+        {
+          "id": "anonymous-or-unauthorized-users",
+          "text": "Anonymous or unauthorized users",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 103
+        },
+        {
+          "id": "authorized-users",
+          "text": "Authorized users",
+          "level": 2,
+          "source": "security/namespaces.mdx",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "id": "security.pats",
+      "slug": "security/pats",
+      "type": "guide",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "814e9a1dda5b7846721d03aa451ca3a23dca0a579d8d5dc4c6fce176b6dc51e5",
+      "headings": [
+        {
+          "id": "pats",
+          "text": "Pats",
+          "level": 1,
+          "source": "security/pats.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-pats-are-for",
+          "text": "What PATs are for",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 7
+        },
+        {
+          "id": "current-publish-scope",
+          "text": "Current publish scope",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 11
+        },
+        {
+          "id": "using-a-pat-with-the-cli",
+          "text": "Using a PAT with the CLI",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 15
+        },
+        {
+          "id": "per-command",
+          "text": "Per command",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 19
+        },
+        {
+          "id": "environment-variable",
+          "text": "Environment variable",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 23
+        },
+        {
+          "id": "persist-locally-with-login",
+          "text": "Persist locally with login",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 27
+        },
+        {
+          "id": "scope-examples",
+          "text": "Scope examples",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 31
+        },
+        {
+          "id": "best-practices",
+          "text": "Best practices",
+          "level": 2,
+          "source": "security/pats.mdx",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "id": "security.telemetry",
+      "slug": "security/telemetry",
+      "type": "concept",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "d59654b2893a7744526b8d8ff92119ede8fbfc0998a8cfbc4fc722af588859f8",
+      "headings": [
+        {
+          "id": "telemetry",
+          "text": "Telemetry",
+          "level": 1,
+          "source": "security/telemetry.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-measured",
+          "text": "What Is Measured",
+          "level": 2,
+          "source": "security/telemetry.mdx",
+          "line": 7
+        },
+        {
+          "id": "cli-and-harness-telemetry",
+          "text": "CLI and Harness Telemetry",
+          "level": 2,
+          "source": "security/telemetry.mdx",
+          "line": 11
+        },
+        {
+          "id": "send-feedback",
+          "text": "Send Feedback",
+          "level": 2,
+          "source": "security/telemetry.mdx",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "id": "reference.cli",
+      "slug": "reference/cli",
+      "type": "hub",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "fc1ee6279ff89311bb60434648b63002a09182c2f07d0ec7296a3c58a3719aa7",
+      "headings": [
+        {
+          "id": "cli",
+          "text": "CLI",
+          "level": 1,
+          "source": "reference/cli.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.install-cli",
+      "slug": "reference/cli/install-cli",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f229c2a7348d6be66c4880d4b67fa9535ec2d9bf33940b31ccfab3554c52abe1",
+      "headings": [
+        {
+          "id": "install-cli",
+          "text": "Install cli",
+          "level": 1,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 1
+        },
+        {
+          "id": "macos-linux",
+          "text": "macOS & Linux",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 7
+        },
+        {
+          "id": "upgrade",
+          "text": "Upgrade",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 11
+        },
+        {
+          "id": "uninstall",
+          "text": "Uninstall",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 15
+        },
+        {
+          "id": "verify",
+          "text": "Verify",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 19
+        },
+        {
+          "id": "windows",
+          "text": "Windows",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 23
+        },
+        {
+          "id": "discover-commands",
+          "text": "Discover commands",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 27
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/install-cli.mdx",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.init",
+      "slug": "reference/cli/init",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "88e8f85ab486ea6aeb160244ba5bf0fb3d6a2a9f69e801c116a1eb8355f79695",
+      "headings": [
+        {
+          "id": "init",
+          "text": "Init",
+          "level": 1,
+          "source": "reference/cli/init.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 19
+        },
+        {
+          "id": "create-an-agent",
+          "text": "Create an agent",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 23
+        },
+        {
+          "id": "create-a-skill",
+          "text": "Create a skill",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 27
+        },
+        {
+          "id": "create-a-tool",
+          "text": "Create a tool",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 31
+        },
+        {
+          "id": "create-a-knowledge-package",
+          "text": "Create a knowledge package",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 35
+        },
+        {
+          "id": "create-a-memory-blueprint",
+          "text": "Create a memory blueprint",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 39
+        },
+        {
+          "id": "create-a-loop",
+          "text": "Create a loop",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 43
+        },
+        {
+          "id": "create-an-instruction-profile",
+          "text": "Create an instruction profile",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 47
+        },
+        {
+          "id": "create-a-workflow-template",
+          "text": "Create a workflow template",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 51
+        },
+        {
+          "id": "whats-next",
+          "text": "What's next?",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 55
+        },
+        {
+          "id": "notes-gotchas",
+          "text": "Notes & gotchas",
+          "level": 2,
+          "source": "reference/cli/init.mdx",
+          "line": 59
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.login",
+      "slug": "reference/cli/login",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "7769e103cc10b0c3b177a3f56bc7f7c8f664083e43da84d820df1b051aa2eefb",
+      "headings": [
+        {
+          "id": "login",
+          "text": "Login",
+          "level": 1,
+          "source": "reference/cli/login.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 15
+        },
+        {
+          "id": "three-ways-to-authenticate",
+          "text": "Three ways to authenticate",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 19
+        },
+        {
+          "id": "1-pass-a-token-to-the-command-youre-running-no-login-needed",
+          "text": "1) Pass a token to the command you’re running (no login needed)",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 23
+        },
+        {
+          "id": "2-provide-a-pat-via-login-paste-or-stdin",
+          "text": "2) Provide a PAT via login (paste or stdin)",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 27
+        },
+        {
+          "id": "3-device-code-flow-default",
+          "text": "3) Device code flow (default)",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 31
+        },
+        {
+          "id": "resolution-order",
+          "text": "Resolution order",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 35
+        },
+        {
+          "id": "where-credentials-are-stored",
+          "text": "Where credentials are stored",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 39
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 43
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/login.mdx",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.lint",
+      "slug": "reference/cli/lint",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "9c90c45d9dfdfef215096f94e0d613fbb208ae8a64f1fb1e717c7e552d26cc74",
+      "headings": [
+        {
+          "id": "lint",
+          "text": "Lint",
+          "level": 1,
+          "source": "reference/cli/lint.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 15
+        },
+        {
+          "id": "explicit-apds-evaluation",
+          "text": "Explicit APDS evaluation",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 19
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 23
+        },
+        {
+          "id": "lint-the-current-manifest",
+          "text": "Lint the current manifest",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 27
+        },
+        {
+          "id": "lint-multiple-paths-file-directory-glob",
+          "text": "Lint multiple paths (file + directory + glob)",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 31
+        },
+        {
+          "id": "load-a-development-schema-override",
+          "text": "Load a development schema override",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 35
+        },
+        {
+          "id": "strict-mode-warnings-become-errors",
+          "text": "Strict mode (warnings become errors)",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 39
+        },
+        {
+          "id": "machine-readable-output",
+          "text": "Machine-readable output",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 43
+        },
+        {
+          "id": "auto-fix-safe-issues",
+          "text": "Auto-fix safe issues",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 47
+        },
+        {
+          "id": "how-lint-classifies-issues",
+          "text": "How lint classifies issues",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 51
+        },
+        {
+          "id": "exit-codes",
+          "text": "Exit codes",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 55
+        },
+        {
+          "id": "older-local-manifests",
+          "text": "Older local manifests",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 59
+        },
+        {
+          "id": "recommended-workflow",
+          "text": "Recommended workflow",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 63
+        },
+        {
+          "id": "loop-and-binding-boundary",
+          "text": "Loop and binding boundary",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 67
+        },
+        {
+          "id": "notes-gotchas",
+          "text": "Notes & gotchas",
+          "level": 2,
+          "source": "reference/cli/lint.mdx",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.install",
+      "slug": "reference/cli/install",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "144d7f9ae20bc014199eb6eba16edb0a9343bdf3909d54fa9dea46591055b258",
+      "headings": [
+        {
+          "id": "install",
+          "text": "Install",
+          "level": 1,
+          "source": "reference/cli/install.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 15
+        },
+        {
+          "id": "target-aware-python-releases",
+          "text": "Target-aware Python releases",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 19
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 23
+        },
+        {
+          "id": "install-all-tools-declared-in-a-local-agent-manifest",
+          "text": "Install all tools declared in a local agent manifest",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 27
+        },
+        {
+          "id": "add-install-a-specific-tool-by-spec",
+          "text": "Add + install a specific tool by spec",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 31
+        },
+        {
+          "id": "install-a-published-agent-package-directly",
+          "text": "Install a published agent package directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 35
+        },
+        {
+          "id": "install-a-published-skill-package-directly",
+          "text": "Install a published skill package directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 39
+        },
+        {
+          "id": "install-a-published-knowledge-package-directly",
+          "text": "Install a published knowledge package directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 43
+        },
+        {
+          "id": "install-a-published-memory-package-directly",
+          "text": "Install a published memory package directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 47
+        },
+        {
+          "id": "install-a-published-profile-package-directly",
+          "text": "Install a published profile package directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 51
+        },
+        {
+          "id": "install-a-published-loop-directly",
+          "text": "Install a published loop directly",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 55
+        },
+        {
+          "id": "re-resolve-and-re-download-everything",
+          "text": "Re-resolve and re-download everything",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 59
+        },
+        {
+          "id": "prevent-any-changes-to-the-resolved-set",
+          "text": "Prevent any changes to the resolved set",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 63
+        },
+        {
+          "id": "update-the-manifests-version-range-to-match-your-spec",
+          "text": "Update the manifest’s version range to match your spec",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 67
+        },
+        {
+          "id": "what-install-does",
+          "text": "What install does",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 71
+        },
+        {
+          "id": "lockfile-agentlock",
+          "text": "Lockfile (agent.lock)",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 75
+        },
+        {
+          "id": "apds-metadata-and-cli-upgrades",
+          "text": "APDS metadata and CLI upgrades",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 79
+        },
+        {
+          "id": "manifest-driven-vs-direct-package-install",
+          "text": "Manifest-driven vs direct package install",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 83
+        },
+        {
+          "id": "verify-registry-attestation-on-install",
+          "text": "Verify registry attestation on install",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 87
+        },
+        {
+          "id": "private-installs",
+          "text": "Private installs",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 91
+        },
+        {
+          "id": "agentlock-does-not-grant-access",
+          "text": "agent.lock does not grant access",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 95
+        },
+        {
+          "id": "common-flows",
+          "text": "Common flows",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 99
+        },
+        {
+          "id": "errors-troubleshooting",
+          "text": "Errors & troubleshooting",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 103
+        },
+        {
+          "id": "recommended-workflow",
+          "text": "Recommended workflow",
+          "level": 2,
+          "source": "reference/cli/install.mdx",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.new",
+      "slug": "reference/cli/new",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "d2828a705247c19e379b954899dba586f32aa0501b8a1c0de87e4367692e3526",
+      "headings": [
+        {
+          "id": "new",
+          "text": "New",
+          "level": 1,
+          "source": "reference/cli/new.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 15
+        },
+        {
+          "id": "discover-templates",
+          "text": "Discover templates",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 19
+        },
+        {
+          "id": "published-template-flow",
+          "text": "Published-template flow",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 23
+        },
+        {
+          "id": "local-template-flow",
+          "text": "Local-template flow",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 27
+        },
+        {
+          "id": "variables-and-prompting",
+          "text": "Variables and prompting",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 31
+        },
+        {
+          "id": "what-agentpm-new-writes",
+          "text": "What agentpm new writes",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 35
+        },
+        {
+          "id": "agentpmworkspacejson",
+          "text": "agentpm.workspace.json",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 39
+        },
+        {
+          "id": "agentpmtemplatejson",
+          "text": ".agentpm/template.json",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 43
+        },
+        {
+          "id": "multi-agent-workspaces",
+          "text": "Multi-agent workspaces",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 47
+        },
+        {
+          "id": "post-generation-workflow",
+          "text": "Post-generation workflow",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 51
+        },
+        {
+          "id": "upgrading-generated-local-manifests",
+          "text": "Upgrading generated local manifests",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 55
+        },
+        {
+          "id": "template-authoring-notes",
+          "text": "Template authoring notes",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 59
+        },
+        {
+          "id": "errors-and-safety",
+          "text": "Errors and safety",
+          "level": 2,
+          "source": "reference/cli/new.mdx",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.package",
+      "slug": "reference/cli/package",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": false,
+      "sha256": "35d6e221da9a23cde56cb25f74cf5610dd8886e71d301d2e836c259798203d89",
+      "headings": [
+        {
+          "id": "agentpm-package",
+          "text": "agentpm package",
+          "level": 1,
+          "source": "reference/cli/package.mdx",
+          "line": 1
+        },
+        {
+          "id": "synopsis",
+          "text": "Synopsis",
+          "level": 2,
+          "source": "reference/cli/package.mdx",
+          "line": 5
+        },
+        {
+          "id": "publication-is-separate",
+          "text": "Publication is separate",
+          "level": 2,
+          "source": "reference/cli/package.mdx",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.publish",
+      "slug": "reference/cli/publish",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "37cfbc7698a60cb95a9d51da73af726acec691c2ffe6463b6c991958b2b74ae2",
+      "headings": [
+        {
+          "id": "publish",
+          "text": "Publish",
+          "level": 1,
+          "source": "reference/cli/publish.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 7
+        },
+        {
+          "id": "registry-validation",
+          "text": "Registry validation",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 11
+        },
+        {
+          "id": "upgrade-an-older-publisher",
+          "text": "Upgrade an older publisher",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 15
+        },
+        {
+          "id": "what-the-registry-checks",
+          "text": "What the Registry checks",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 19
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 23
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 27
+        },
+        {
+          "id": "authentication-required",
+          "text": "Authentication required",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 31
+        },
+        {
+          "id": "namespace-required",
+          "text": "Namespace required",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 35
+        },
+        {
+          "id": "signing-author-registry",
+          "text": "Signing (author & registry)",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 39
+        },
+        {
+          "id": "requirements",
+          "text": "Requirements",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 43
+        },
+        {
+          "id": "helpful-commands",
+          "text": "Helpful commands",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 47
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 51
+        },
+        {
+          "id": "dry-run-no-upload",
+          "text": "Dry-run (no upload)",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 55
+        },
+        {
+          "id": "dry-run-with-strict-warnings-become-errors",
+          "text": "Dry-run with strict (warnings become errors)",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 59
+        },
+        {
+          "id": "actual-publish",
+          "text": "Actual publish",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 63
+        },
+        {
+          "id": "what-gets-packaged",
+          "text": "What gets packaged",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 67
+        },
+        {
+          "id": "shared-package-contents",
+          "text": "Shared package contents",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 71
+        },
+        {
+          "id": "skill-packages",
+          "text": "Skill packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 75
+        },
+        {
+          "id": "tool-packages",
+          "text": "Tool packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 79
+        },
+        {
+          "id": "agent-packages",
+          "text": "Agent packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 83
+        },
+        {
+          "id": "loop-packages",
+          "text": "Loop packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 87
+        },
+        {
+          "id": "template-packages",
+          "text": "Template packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 91
+        },
+        {
+          "id": "knowledge-packages",
+          "text": "Knowledge packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 95
+        },
+        {
+          "id": "memory-packages",
+          "text": "Memory packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 99
+        },
+        {
+          "id": "profile-packages",
+          "text": "Profile packages",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 103
+        },
+        {
+          "id": "typical-workflow",
+          "text": "Typical workflow",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 107
+        },
+        {
+          "id": "exit-codes",
+          "text": "Exit codes",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 111
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 115
+        },
+        {
+          "id": "notes-best-practices",
+          "text": "Notes & best practices",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 119
+        },
+        {
+          "id": "automated-publication",
+          "text": "Automated publication",
+          "level": 2,
+          "source": "reference/cli/publish.mdx",
+          "line": 123
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.run",
+      "slug": "reference/cli/run",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "9758d47eb16a012ce97e9f69563d7b0ebf511c7e0c2b3fe56f04be46f36485ac",
+      "headings": [
+        {
+          "id": "run",
+          "text": "Run",
+          "level": 1,
+          "source": "reference/cli/run.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 19
+        },
+        {
+          "id": "use-the-version-pinned-in-agentlock",
+          "text": "Use the version pinned in agent.lock",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 23
+        },
+        {
+          "id": "execute-an-exact-installed-version",
+          "text": "Execute an exact installed version",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 27
+        },
+        {
+          "id": "execute-the-highest-installed-prepared-version",
+          "text": "Execute the highest installed prepared version",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 31
+        },
+        {
+          "id": "execute-the-highest-installed-version-matching-a-semver-range",
+          "text": "Execute the highest installed version matching a semver range",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 35
+        },
+        {
+          "id": "pipe-json-through-stdin",
+          "text": "Pipe JSON through stdin",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 39
+        },
+        {
+          "id": "read-json-from-a-file",
+          "text": "Read JSON from a file",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 43
+        },
+        {
+          "id": "override-timeout-for-a-single-run",
+          "text": "Override timeout for a single run",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 47
+        },
+        {
+          "id": "emit-a-machine-readable-envelope",
+          "text": "Emit a machine-readable envelope",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 51
+        },
+        {
+          "id": "resolution-behavior",
+          "text": "Resolution behavior",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 55
+        },
+        {
+          "id": "output-behavior",
+          "text": "Output behavior",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 59
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/run.mdx",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.serve",
+      "slug": "reference/cli/serve",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "c60d2e2379f994c77cee0e3206c8906e298c8120f9601cbd76adae906eba03eb",
+      "headings": [
+        {
+          "id": "serve",
+          "text": "Serve",
+          "level": 1,
+          "source": "reference/cli/serve.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 19
+        },
+        {
+          "id": "expose-all-locked-tools",
+          "text": "Expose all locked tools",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 23
+        },
+        {
+          "id": "bind-to-a-different-port",
+          "text": "Bind to a different port",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 27
+        },
+        {
+          "id": "expose-only-one-locked-tool",
+          "text": "Expose only one locked tool",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 31
+        },
+        {
+          "id": "expose-a-selected-set-of-locked-tools",
+          "text": "Expose a selected set of locked tools",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 35
+        },
+        {
+          "id": "emit-readiness-and-call-events-for-a-host-process",
+          "text": "Emit readiness and call events for a host process",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 39
+        },
+        {
+          "id": "behavior",
+          "text": "Behavior",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 43
+        },
+        {
+          "id": "http-endpoints",
+          "text": "HTTP endpoints",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 47
+        },
+        {
+          "id": "example-initialize",
+          "text": "Example: initialize",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 51
+        },
+        {
+          "id": "example-list-tools",
+          "text": "Example: list tools",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 55
+        },
+        {
+          "id": "example-call-a-tool",
+          "text": "Example: call a tool",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 59
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/serve.mdx",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.harness",
+      "slug": "reference/cli/harness",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "03460cd4f000dd685dcf2c9d2c7a029cf22a90a046568fc7468ed6b9bba37e93",
+      "headings": [
+        {
+          "id": "harness",
+          "text": "Harness",
+          "level": 1,
+          "source": "reference/cli/harness.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 7
+        },
+        {
+          "id": "execution-surfaces",
+          "text": "Execution Surfaces",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 11
+        },
+        {
+          "id": "interactive-tui",
+          "text": "Interactive TUI",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 15
+        },
+        {
+          "id": "one-shot-headless",
+          "text": "One-shot Headless",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 19
+        },
+        {
+          "id": "machinesdk",
+          "text": "Machine/SDK",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 23
+        },
+        {
+          "id": "apds-support-and-readiness",
+          "text": "APDS Support And Readiness",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 27
+        },
+        {
+          "id": "options",
+          "text": "Options",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 31
+        },
+        {
+          "id": "config-precedence-and-sources",
+          "text": "Config Precedence And Sources",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 35
+        },
+        {
+          "id": "state-directory",
+          "text": "State Directory",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 39
+        },
+        {
+          "id": "limits",
+          "text": "Limits",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 43
+        },
+        {
+          "id": "approvals-and-cancellation",
+          "text": "Approvals And Cancellation",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 47
+        },
+        {
+          "id": "terminal-statuses",
+          "text": "Terminal Statuses",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 51
+        },
+        {
+          "id": "reports-and-traces",
+          "text": "Reports And Traces",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 55
+        },
+        {
+          "id": "runnable-templates",
+          "text": "Runnable Templates",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 59
+        },
+        {
+          "id": "consumer-context",
+          "text": "Consumer Context",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 63
+        },
+        {
+          "id": "related-pages",
+          "text": "Related Pages",
+          "level": 2,
+          "source": "reference/cli/harness.mdx",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.export",
+      "slug": "reference/cli/export",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "fbe8ad2be6ab9b4325ec2063e114b36690b63c386717bf8c79559480dfcbfbaf",
+      "headings": [
+        {
+          "id": "export",
+          "text": "Export",
+          "level": 1,
+          "source": "reference/cli/export.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 19
+        },
+        {
+          "id": "generate-the-default-scaffold",
+          "text": "Generate the default scaffold",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 23
+        },
+        {
+          "id": "write-the-scaffold-somewhere-else",
+          "text": "Write the scaffold somewhere else",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 27
+        },
+        {
+          "id": "generate-a-publishable-starter-manifest-too",
+          "text": "Generate a publishable starter manifest too",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 31
+        },
+        {
+          "id": "overwrite-an-existing-scaffold",
+          "text": "Overwrite an existing scaffold",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 35
+        },
+        {
+          "id": "behavior",
+          "text": "Behavior",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 39
+        },
+        {
+          "id": "troubleshooting",
+          "text": "Troubleshooting",
+          "level": 2,
+          "source": "reference/cli/export.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.knowledge",
+      "slug": "reference/cli/knowledge",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "bde2743e76a89e628bacad1c36bfcf165773d94eb670f96424183fb6a1b74653",
+      "headings": [
+        {
+          "id": "knowledge",
+          "text": "Knowledge",
+          "level": 1,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 11
+        },
+        {
+          "id": "subcommands",
+          "text": "Subcommands",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 15
+        },
+        {
+          "id": "agentpm-knowledge-build",
+          "text": "agentpm knowledge build",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 19
+        },
+        {
+          "id": "context-mode",
+          "text": "Context mode",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 23
+        },
+        {
+          "id": "vector-mode",
+          "text": "Vector mode",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 27
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 31
+        },
+        {
+          "id": "agentpm-knowledge-inspect",
+          "text": "agentpm knowledge inspect",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 35
+        },
+        {
+          "id": "agentpm-knowledge-query",
+          "text": "agentpm knowledge query",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 39
+        },
+        {
+          "id": "query-behavior",
+          "text": "Query behavior",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 43
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 47
+        },
+        {
+          "id": "build-the-knowledge-package-in-the-current-directory",
+          "text": "Build the Knowledge package in the current directory",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 51
+        },
+        {
+          "id": "build-from-an-explicit-manifest-path",
+          "text": "Build from an explicit manifest path",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 55
+        },
+        {
+          "id": "inspect-a-local-knowledge-package",
+          "text": "Inspect a local Knowledge package",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 59
+        },
+        {
+          "id": "inspect-an-installed-knowledge-package",
+          "text": "Inspect an installed Knowledge package",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 63
+        },
+        {
+          "id": "query-a-vector-mode-package-with-a-json-vector",
+          "text": "Query a vector-mode package with a JSON vector",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 67
+        },
+        {
+          "id": "query-a-vector-mode-package-with-an-embedding-adapter-command",
+          "text": "Query a vector-mode package with an embedding adapter command",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 71
+        },
+        {
+          "id": "typical-local-workflow",
+          "text": "Typical local workflow",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 75
+        },
+        {
+          "id": "failure-cases",
+          "text": "Failure cases",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 79
+        },
+        {
+          "id": "notes",
+          "text": "Notes",
+          "level": 2,
+          "source": "reference/cli/knowledge.mdx",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.memory",
+      "slug": "reference/cli/memory",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "7c2b96ce48837932d3a75e59c34d2ef32ff640c2a184c01ab00fd33a7956c585",
+      "headings": [
+        {
+          "id": "memory-blueprints",
+          "text": "Memory Blueprints",
+          "level": 1,
+          "source": "reference/cli/memory.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 7
+        },
+        {
+          "id": "commands",
+          "text": "Commands",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 11
+        },
+        {
+          "id": "build",
+          "text": "Build",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 15
+        },
+        {
+          "id": "inspect",
+          "text": "Inspect",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 19
+        },
+        {
+          "id": "build-outputs",
+          "text": "Build outputs",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 23
+        },
+        {
+          "id": "memorycontractsindexjson",
+          "text": "memory/contracts/index.json",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 27
+        },
+        {
+          "id": "memorybuildjson",
+          "text": "memory/build.json",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 31
+        },
+        {
+          "id": "example-build-a-blueprint",
+          "text": "Example: build a blueprint",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 35
+        },
+        {
+          "id": "example-inspect-a-local-package",
+          "text": "Example: inspect a local package",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 39
+        },
+        {
+          "id": "publish-readiness",
+          "text": "Publish readiness",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 43
+        },
+        {
+          "id": "common-failure-cases",
+          "text": "Common failure cases",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 47
+        },
+        {
+          "id": "not-built-yet",
+          "text": "Not built yet",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 51
+        },
+        {
+          "id": "authored-inputs-changed",
+          "text": "Authored inputs changed",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 55
+        },
+        {
+          "id": "modified-or-missing-generated-output",
+          "text": "Modified or missing generated output",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 59
+        },
+        {
+          "id": "sdk-boundary",
+          "text": "SDK boundary",
+          "level": 2,
+          "source": "reference/cli/memory.mdx",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.whoami",
+      "slug": "reference/cli/whoami",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f59bff15140cc319ae7905c519783b29a1f1a48ef6087b790751d833ce655230",
+      "headings": [
+        {
+          "id": "whoami",
+          "text": "Whoami",
+          "level": 1,
+          "source": "reference/cli/whoami.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/whoami.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/whoami.mdx",
+          "line": 11
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/cli/whoami.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/whoami.mdx",
+          "line": 19
+        },
+        {
+          "id": "registry-connection-failures",
+          "text": "Registry connection failures",
+          "level": 2,
+          "source": "reference/cli/whoami.mdx",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.keys",
+      "slug": "reference/cli/keys",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "4ceaf4c75c95c233a0707fb229920001417ecae06a8a82930575ef22a2a619cb",
+      "headings": [
+        {
+          "id": "keys",
+          "text": "Keys",
+          "level": 1,
+          "source": "reference/cli/keys.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/keys.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/keys.mdx",
+          "line": 11
+        },
+        {
+          "id": "subcommands-arguments",
+          "text": "Subcommands & arguments",
+          "level": 2,
+          "source": "reference/cli/keys.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/keys.mdx",
+          "line": 19
+        },
+        {
+          "id": "notes-best-practices",
+          "text": "Notes & best practices",
+          "level": 2,
+          "source": "reference/cli/keys.mdx",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "reference.cli.namespace",
+      "slug": "reference/cli/namespace",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "66460827dbb134ecc37a75c4a1579c6af2da9aab73611348d0a0e6069cf24067",
+      "headings": [
+        {
+          "id": "namespace",
+          "text": "Namespace",
+          "level": 1,
+          "source": "reference/cli/namespace.mdx",
+          "line": 1
+        },
+        {
+          "id": "overview",
+          "text": "Overview",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 7
+        },
+        {
+          "id": "command-synopsis",
+          "text": "Command synopsis",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 11
+        },
+        {
+          "id": "subcommands-arguments",
+          "text": "Subcommands & arguments",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 15
+        },
+        {
+          "id": "examples",
+          "text": "Examples",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 19
+        },
+        {
+          "id": "workflow-sign-publish-quick-recap",
+          "text": "Workflow: sign & publish (quick recap)",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 23
+        },
+        {
+          "id": "notes-best-practices",
+          "text": "Notes & best practices",
+          "level": 2,
+          "source": "reference/cli/namespace.mdx",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "reference.sdk.node",
+      "slug": "reference/sdk/node",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "831494023a0c6194329926fa9baed3c84065cef55fccb4b1430d8d2d9ad0b45e",
+      "headings": [
+        {
+          "id": "node",
+          "text": "Node",
+          "level": 1,
+          "source": "reference/sdk/node.mdx",
+          "line": 1
+        },
+        {
+          "id": "cli-and-lock-compatibility",
+          "text": "CLI and lock compatibility",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 7
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 11
+        },
+        {
+          "id": "1-install-a-tool",
+          "text": "1) Install a tool",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 15
+        },
+        {
+          "id": "2-install-the-node-sdk",
+          "text": "2) Install the Node SDK",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 19
+        },
+        {
+          "id": "3-the-load-function-core-api",
+          "text": "3) The load() function (core API)",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 23
+        },
+        {
+          "id": "basic-usage",
+          "text": "Basic usage",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 27
+        },
+        {
+          "id": "type-signature-simplified",
+          "text": "Type signature (simplified)",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 31
+        },
+        {
+          "id": "options",
+          "text": "Options",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 35
+        },
+        {
+          "id": "example-with-environment-and-timeout",
+          "text": "Example with environment and timeout",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 39
+        },
+        {
+          "id": "4-loading-with-metadata",
+          "text": "4) Loading with metadata",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 43
+        },
+        {
+          "id": "using-meta-to-configure-an-agent-tool-example",
+          "text": "Using meta to configure an agent tool (example)",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 47
+        },
+        {
+          "id": "5-loading-an-installed-agent-package",
+          "text": "5) Loading an installed agent package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 51
+        },
+        {
+          "id": "6-loading-an-installed-skill-package",
+          "text": "6) Loading an installed skill package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 55
+        },
+        {
+          "id": "7-loading-an-installed-knowledge-package",
+          "text": "7) Loading an installed knowledge package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 59
+        },
+        {
+          "id": "8-loading-an-installed-memory-package",
+          "text": "8) Loading an installed memory package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 63
+        },
+        {
+          "id": "9-loading-an-installed-profile-package",
+          "text": "9) Loading an installed profile package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 67
+        },
+        {
+          "id": "10-loading-an-installed-loop-package",
+          "text": "10) Loading an installed loop package",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 71
+        },
+        {
+          "id": "load-stays-tool-only",
+          "text": "load() stays tool-only",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 75
+        },
+        {
+          "id": "11-execution-contract-how-tools-must-behave",
+          "text": "11) Execution contract (how tools must behave)",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 79
+        },
+        {
+          "id": "12-loading-and-invocation-checks",
+          "text": "12) Loading and invocation checks",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 83
+        },
+        {
+          "id": "13-cli-owned-execution",
+          "text": "13) CLI-owned execution",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 87
+        },
+        {
+          "id": "14-troubleshooting",
+          "text": "14) Troubleshooting",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 91
+        },
+        {
+          "id": "15-best-practices",
+          "text": "15) Best practices",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 95
+        },
+        {
+          "id": "release-and-migration-reference",
+          "text": "Release and migration reference",
+          "level": 2,
+          "source": "reference/sdk/node.mdx",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "reference.sdk.python",
+      "slug": "reference/sdk/python",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "59bf039586cf4e5e9487ae48f706a8e0a041041b7e111748256ff3f5bef3104e",
+      "headings": [
+        {
+          "id": "python",
+          "text": "Python",
+          "level": 1,
+          "source": "reference/sdk/python.mdx",
+          "line": 1
+        },
+        {
+          "id": "cli-and-lock-compatibility",
+          "text": "CLI and lock compatibility",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 7
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 11
+        },
+        {
+          "id": "1-install-a-tool",
+          "text": "1) Install a tool",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 15
+        },
+        {
+          "id": "2-install-the-python-sdk",
+          "text": "2) Install the Python SDK",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 19
+        },
+        {
+          "id": "3-the-load-function-core-api",
+          "text": "3) The load() function (core API)",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 23
+        },
+        {
+          "id": "basic-usage",
+          "text": "Basic usage",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 27
+        },
+        {
+          "id": "type-signature-overloads",
+          "text": "Type signature (overloads)",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 31
+        },
+        {
+          "id": "arguments",
+          "text": "Arguments",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 35
+        },
+        {
+          "id": "example-with-environment-and-timeout",
+          "text": "Example with environment and timeout",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 39
+        },
+        {
+          "id": "4-loading-with-metadata",
+          "text": "4) Loading with metadata",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 43
+        },
+        {
+          "id": "using-meta-to-configure-an-agent-tool-example",
+          "text": "Using meta to configure an agent tool (example)",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 47
+        },
+        {
+          "id": "5-loading-an-installed-agent-package",
+          "text": "5) Loading an installed agent package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 51
+        },
+        {
+          "id": "6-loading-an-installed-skill-package",
+          "text": "6) Loading an installed skill package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 55
+        },
+        {
+          "id": "7-loading-an-installed-knowledge-package",
+          "text": "7) Loading an installed knowledge package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 59
+        },
+        {
+          "id": "8-loading-an-installed-memory-blueprint-package",
+          "text": "8) Loading an installed memory blueprint package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 63
+        },
+        {
+          "id": "9-loading-an-installed-instruction-profile-package",
+          "text": "9) Loading an installed instruction profile package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 67
+        },
+        {
+          "id": "10-loading-an-installed-loop-package",
+          "text": "10) Loading an installed loop package",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 71
+        },
+        {
+          "id": "load-stays-tool-only",
+          "text": "load() stays tool-only",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 75
+        },
+        {
+          "id": "11-execution-contract-how-tools-must-behave",
+          "text": "11) Execution contract (how tools must behave)",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 79
+        },
+        {
+          "id": "12-loading-and-invocation-checks",
+          "text": "12) Loading and invocation checks",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 83
+        },
+        {
+          "id": "13-cli-owned-execution",
+          "text": "13) CLI-owned execution",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 87
+        },
+        {
+          "id": "14-troubleshooting",
+          "text": "14) Troubleshooting",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 91
+        },
+        {
+          "id": "15-best-practices",
+          "text": "15) Best practices",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 95
+        },
+        {
+          "id": "release-and-migration-reference",
+          "text": "Release and migration reference",
+          "level": 2,
+          "source": "reference/sdk/python.mdx",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "reference.sdk.harness",
+      "slug": "reference/sdk/harness",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "6e37f30a019be22771f20edc4d9d8a49766c7530ea6459a1e34f57e8ed7b9d0d",
+      "headings": [
+        {
+          "id": "harness",
+          "text": "Harness",
+          "level": 1,
+          "source": "reference/sdk/harness.mdx",
+          "line": 1
+        },
+        {
+          "id": "node",
+          "text": "Node",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 7
+        },
+        {
+          "id": "python",
+          "text": "Python",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 11
+        },
+        {
+          "id": "host-providers",
+          "text": "Host Providers",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 15
+        },
+        {
+          "id": "hook-decisions",
+          "text": "Hook Decisions",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 19
+        },
+        {
+          "id": "provider-processes",
+          "text": "Provider Processes",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 23
+        },
+        {
+          "id": "runnable-templates",
+          "text": "Runnable Templates",
+          "level": 2,
+          "source": "reference/sdk/harness.mdx",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "reference.sdk.discovery",
+      "slug": "reference/sdk/discovery",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "55e82cb45ca6dd3972b5cf02a221c662cbef435fcb5e7362bd7bd27bccb3d421",
+      "headings": [
+        {
+          "id": "discovery",
+          "text": "Discovery",
+          "level": 1,
+          "source": "reference/sdk/discovery.mdx",
+          "line": 1
+        },
+        {
+          "id": "goal",
+          "text": "Goal",
+          "level": 2,
+          "source": "reference/sdk/discovery.mdx",
+          "line": 7
+        },
+        {
+          "id": "resolution-order",
+          "text": "Resolution order",
+          "level": 2,
+          "source": "reference/sdk/discovery.mdx",
+          "line": 11
+        },
+        {
+          "id": "directory-layout",
+          "text": "Directory layout",
+          "level": 2,
+          "source": "reference/sdk/discovery.mdx",
+          "line": 15
+        },
+        {
+          "id": "not-included-here",
+          "text": "Not included here",
+          "level": 2,
+          "source": "reference/sdk/discovery.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "reference.manifest",
+      "slug": "reference/manifest",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "a42be6cb280631ae66079a7b18bc5e844dcd8d2e6ee56311b07e3cbf21d779fe",
+      "headings": [
+        {
+          "id": "manifest",
+          "text": "Manifest",
+          "level": 1,
+          "source": "reference/manifest.mdx",
+          "line": 1
+        },
+        {
+          "id": "what-is-agentjson",
+          "text": "What is agent.json?",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 7
+        },
+        {
+          "id": "why-its-important",
+          "text": "Why it’s important",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 11
+        },
+        {
+          "id": "the-schema-high-level",
+          "text": "The schema (high level)",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 15
+        },
+        {
+          "id": "declaring-the-standard",
+          "text": "Declaring the standard",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 19
+        },
+        {
+          "id": "design-notes",
+          "text": "Design notes",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 23
+        },
+        {
+          "id": "versioning-stability",
+          "text": "Versioning & stability",
+          "level": 2,
+          "source": "reference/manifest.mdx",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "reference.apds",
+      "slug": "reference/apds",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "dc9f764ec1909875cebbe9ce7cee9b8305c7ee999b0f03bef3d93f85f6f8256e",
+      "headings": [
+        {
+          "id": "apds",
+          "text": "APDS",
+          "level": 1,
+          "source": "reference/apds.mdx",
+          "line": 1
+        },
+        {
+          "id": "navigate-the-website",
+          "text": "Navigate the website",
+          "level": 2,
+          "source": "reference/apds.mdx",
+          "line": 7
+        },
+        {
+          "id": "from-a-package-page",
+          "text": "From a package page",
+          "level": 2,
+          "source": "reference/apds.mdx",
+          "line": 11
+        },
+        {
+          "id": "read-evaluation-evidence-separately",
+          "text": "Read evaluation evidence separately",
+          "level": 2,
+          "source": "reference/apds.mdx",
+          "line": 15
+        },
+        {
+          "id": "interpret-composition-separately",
+          "text": "Interpret composition separately",
+          "level": 2,
+          "source": "reference/apds.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "reference.harness-config",
+      "slug": "reference/harness-config",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "f59b33e3fa3ef50e121f27220177d0b27efb392aad81cf53ce228a1cda159963",
+      "headings": [
+        {
+          "id": "harness-config",
+          "text": "Harness config",
+          "level": 1,
+          "source": "reference/harness-config.mdx",
+          "line": 1
+        },
+        {
+          "id": "minimal-config",
+          "text": "Minimal Config",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 7
+        },
+        {
+          "id": "complete-version-1-reference",
+          "text": "Complete Version-1 Reference",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 11
+        },
+        {
+          "id": "runtime-limits",
+          "text": "Runtime Limits",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 15
+        },
+        {
+          "id": "implementation-descriptors",
+          "text": "Implementation Descriptors",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 19
+        },
+        {
+          "id": "model-and-provider-config",
+          "text": "Model And Provider Config",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 23
+        },
+        {
+          "id": "hooks",
+          "text": "Hooks",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 27
+        },
+        {
+          "id": "mcp",
+          "text": "MCP",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 31
+        },
+        {
+          "id": "trace-and-branding",
+          "text": "Trace And Branding",
+          "level": 2,
+          "source": "reference/harness-config.mdx",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "id": "reference.harness-protocols",
+      "slug": "reference/harness-protocols",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "5c73f1516014b30c9a62451580d712f2f2759038e75e193dcc09400a896aa298",
+      "headings": [
+        {
+          "id": "harness-protocols",
+          "text": "Harness protocols",
+          "level": 1,
+          "source": "reference/harness-protocols.mdx",
+          "line": 1
+        },
+        {
+          "id": "harness-machine-protocol",
+          "text": "Harness Machine Protocol",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 7
+        },
+        {
+          "id": "common-process-service-protocol",
+          "text": "Common Process-Service Protocol",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 11
+        },
+        {
+          "id": "agentpm-run---machine",
+          "text": "agentpm run --machine",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 15
+        },
+        {
+          "id": "knowledge-query-machine-behavior",
+          "text": "Knowledge Query Machine Behavior",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 19
+        },
+        {
+          "id": "agentpm-serve---mcp---machine",
+          "text": "agentpm serve --mcp --machine",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 23
+        },
+        {
+          "id": "protocol-stability-rules",
+          "text": "Protocol Stability Rules",
+          "level": 2,
+          "source": "reference/harness-protocols.mdx",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "reference.tool-execution",
+      "slug": "reference/tool-execution",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "033b48abb01983a9f0d09999edac5f3aa362393fc906b6fc1a385afc0690c00f",
+      "headings": [
+        {
+          "id": "tool-execution",
+          "text": "Tool execution",
+          "level": 1,
+          "source": "reference/tool-execution.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "reference.knowledge-formats",
+      "slug": "reference/knowledge-formats",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "d8cfc62a0022f447e2d1b23758e6acbd1389ebff6799711118b533d67f3b617a",
+      "headings": [
+        {
+          "id": "knowledge-formats",
+          "text": "Knowledge formats",
+          "level": 1,
+          "source": "reference/knowledge-formats.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "reference.memory-contracts",
+      "slug": "reference/memory-contracts",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "cb1857779a3c78dc4de6d0ddd8b8a7292a2539ba34c0d6bffa94b7f1063d609f",
+      "headings": [
+        {
+          "id": "memory-contracts",
+          "text": "Memory contracts",
+          "level": 1,
+          "source": "reference/memory-contracts.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "reference.loop-contract",
+      "slug": "reference/loop-contract",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "12dd2d08af7a8f28ff51ea923cc61817de37a3e8ccabb249db944d00f051b74b",
+      "headings": [
+        {
+          "id": "loop-contract",
+          "text": "Loop contract",
+          "level": 1,
+          "source": "reference/loop-contract.mdx",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "reference.environment",
+      "slug": "reference/environment",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b74cd789128d3e1468ef98a100a36438c3674178bc49daa1591ed08afb608b5b",
+      "headings": [
+        {
+          "id": "environment",
+          "text": "Environment",
+          "level": 1,
+          "source": "reference/environment.mdx",
+          "line": 1
+        },
+        {
+          "id": "tool-environment-precedence",
+          "text": "Tool environment precedence",
+          "level": 2,
+          "source": "reference/environment.mdx",
+          "line": 7
+        },
+        {
+          "id": "pass-caller-overrides",
+          "text": "Pass caller overrides",
+          "level": 2,
+          "source": "reference/environment.mdx",
+          "line": 11
+        },
+        {
+          "id": "host-settings",
+          "text": "Host settings",
+          "level": 2,
+          "source": "reference/environment.mdx",
+          "line": 15
+        },
+        {
+          "id": "migrating-older-sdk-configuration",
+          "text": "Migrating older SDK configuration",
+          "level": 2,
+          "source": "reference/environment.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "reference.python-dependencies",
+      "slug": "reference/python-dependencies",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "b5f36702c59fd36b4219c72d8374f9598d2615e277c1887571ba62e4ecbcecba",
+      "headings": [
+        {
+          "id": "python-dependencies",
+          "text": "Python dependencies",
+          "level": 1,
+          "source": "reference/python-dependencies.mdx",
+          "line": 1
+        },
+        {
+          "id": "prepare-and-publish",
+          "text": "Prepare and publish",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 7
+        },
+        {
+          "id": "tool-payload-compatibility",
+          "text": "Tool Payload Compatibility",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 11
+        },
+        {
+          "id": "directory-collection-and-explicit-inclusion",
+          "text": "Directory Collection and Explicit Inclusion",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 15
+        },
+        {
+          "id": "binary-recognition-and-diagnostics",
+          "text": "Binary Recognition and Diagnostics",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 19
+        },
+        {
+          "id": "install-and-run-a-dependency-bearing-tool",
+          "text": "Install and Run a Dependency-Bearing Tool",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 23
+        },
+        {
+          "id": "what-agentpm-resolves",
+          "text": "What AgentPM Resolves",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 27
+        },
+        {
+          "id": "managed-resolver",
+          "text": "Managed Resolver",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 31
+        },
+        {
+          "id": "portable-resolution-shape",
+          "text": "Portable resolution shape",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 35
+        },
+        {
+          "id": "migrate-a-vendored-python-tool",
+          "text": "Migrate a vendored Python Tool",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 39
+        },
+        {
+          "id": "networks-proxies-and-preprovisioned-hosts",
+          "text": "Networks, proxies and preprovisioned hosts",
+          "level": 2,
+          "source": "reference/python-dependencies.mdx",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "reference.release-integrity",
+      "slug": "reference/release-integrity",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "e8e64ec5fd27720f0ac338957a0e29bdb4aa0a2d56a368dd90a7215103757d99",
+      "headings": [
+        {
+          "id": "release-integrity",
+          "text": "Release integrity",
+          "level": 1,
+          "source": "reference/release-integrity.mdx",
+          "line": 1
+        },
+        {
+          "id": "one-version-multiple-artifacts",
+          "text": "One version, multiple artifacts",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 7
+        },
+        {
+          "id": "the-canonical-release-document",
+          "text": "The canonical release document",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 11
+        },
+        {
+          "id": "digests-and-signatures",
+          "text": "Digests and signatures",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 15
+        },
+        {
+          "id": "what-install-verifies",
+          "text": "What install verifies",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 19
+        },
+        {
+          "id": "trust-and-key-rotation",
+          "text": "Trust and key rotation",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 23
+        },
+        {
+          "id": "portable-and-local-state",
+          "text": "Portable and local state",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 27
+        },
+        {
+          "id": "advanced-publishing-and-storage",
+          "text": "Advanced publishing and storage",
+          "level": 2,
+          "source": "reference/release-integrity.mdx",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "reference.package-health-api",
+      "slug": "reference/package-health-api",
+      "type": "api",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "2d58ca254dc9013d88878f1506da0fa6c6a928b2344c5b6a0499fb270ee30c5b",
+      "headings": [
+        {
+          "id": "package-health-api",
+          "text": "Package health api",
+          "level": 1,
+          "source": "reference/package-health-api.mdx",
+          "line": 1
+        },
+        {
+          "id": "response",
+          "text": "Response",
+          "level": 2,
+          "source": "reference/package-health-api.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-the-evidence-establishes",
+          "text": "What the evidence establishes",
+          "level": 2,
+          "source": "reference/package-health-api.mdx",
+          "line": 11
+        },
+        {
+          "id": "inspect-health-security-on-the-website",
+          "text": "Inspect Health & Security on the website",
+          "level": 2,
+          "source": "reference/package-health-api.mdx",
+          "line": 15
+        },
+        {
+          "id": "supported-evidence-versus-unavailable-evidence",
+          "text": "Supported evidence versus unavailable evidence",
+          "level": 2,
+          "source": "reference/package-health-api.mdx",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "reference.registry-discovery",
+      "slug": "reference/registry-discovery",
+      "type": "reference",
+      "source_format": "mdx",
+      "scaffold": true,
+      "sha256": "a425514bcb7a7d874704684156af2af07be985b1921f9f0b7c55d786db71846c",
+      "headings": [
+        {
+          "id": "registry-discovery",
+          "text": "Registry discovery",
+          "level": 1,
+          "source": "reference/registry-discovery.mdx",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "source_digests": {
+    "docs.manifest.json": "feade326caa76d40805d31798f82e0aa17e08a08ffe3ef4d0f9ef517706daeee",
+    "index.mdx": "43b4b6df7e94506b1176a04f66e464e9ea346cf0fef455cdee6f6510a681d4fa",
+    "try-maintainer-handoff@revision-001": {
+      "edition": "v0.2",
+      "page_id": "start.try-an-agent-package",
+      "recipe_ref": "try-maintainer-handoff@revision-001",
+      "recipe_sha256": "85a29d017c83ab856fc15dbd63fc400e6cef8b7b412f8342fd2f731454e1f304",
+      "release_source_sha256": "03cbb6caef96d1399b34c3c0de659e4033f4029dcc1e9a99cf6b62bbd3c73181",
+      "package": {
+        "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+        "kind": "agent",
+        "name": "@zack/devwork-copilot",
+        "version": "0.1.11"
+      },
+      "manifest_sha256": "909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
+      "manifest_origin": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11",
+      "source_revision": "public-release-0.1.11",
+      "license": "MIT",
+      "compiler": "agentpm-docs-1",
+      "ir_sha256": "438a421d39c0cb3919ec42b5f1eef58ad2c3ef9ce532b6c6a0c8d176f2e545f9",
+      "markdown_sha256": "7bbe0aba247e89f0b4503e589b0b1d21fd9cf0f692f8cb913e635dde2bdcfd87",
+      "canonical_uri": "https://agentpackagemanager.com/docs/v0.2/start/try-an-agent-package",
+      "headings": [
+        {
+          "id": "guide-title",
+          "text": "Prepare a maintainer handoff",
+          "level": 1,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "install",
+          "text": "Install in a new workspace",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "configure",
+          "text": "Configure the Runner",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "credential",
+          "text": "Set the model credential",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "preflight",
+          "text": "Check Runner readiness",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "run",
+          "text": "Run the supplied task",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "expected",
+          "text": "What to expect",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "report",
+          "text": "Inspect the Run report",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "tui",
+          "text": "Use the interactive TUI",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001"
+        }
+      ],
+      "status": "compiled",
+      "tested_versions": {}
+    },
+    "start/understand-your-first-run.mdx": "20fa98ab01ef8688c980b33959f7f2bf69dd5e0b3ab3882b444eac0b45340eac",
+    "start/build-an-agent-package.mdx": "e166b94b4dbae8fa6535a578321e915fc490d33c8108c1f00157aa0346429891",
+    "template-daily-brief@revision-001": {
+      "edition": "v0.2",
+      "page_id": "start.from-a-template",
+      "recipe_ref": "template-daily-brief@revision-001",
+      "recipe_sha256": "e9deeb4e1974350ee2ec3253c575b0228759f833e779cc59dfc45d2a13bb4dba",
+      "release_source_sha256": "3e38c597b27b9b0427825c09200322077417f38661f41f5836a129861289bd07",
+      "package": {
+        "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+        "kind": "template",
+        "name": "@zack/cli-automation-worker",
+        "version": "0.1.1"
+      },
+      "manifest_sha256": "a7b1c8560727effb200dd3a962203ebe40485c0995385fd540ac73d43136e4a3",
+      "manifest_origin": "https://api.agentpackagemanager.com/tools/8b738be0-596e-404f-b053-086ff4d7cfea/0.1.1",
+      "source_revision": "public-release-0.1.1",
+      "license": "MIT",
+      "compiler": "agentpm-docs-1",
+      "ir_sha256": "234a1f98ec0a83f489ac35c2771858a44cd046b9bed682c2ff55a19781602918",
+      "markdown_sha256": "6540ee9154cd0bbe14f0a3fbd05926d4940c4222b1a1797b23749a7986aabf5b",
+      "canonical_uri": "https://agentpackagemanager.com/docs/v0.2/start/from-a-template",
+      "headings": [
+        {
+          "id": "guide-title",
+          "text": "Turn local notes into a daily brief",
+          "level": 1,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "scaffold",
+          "text": "Create your project",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "prepare-1",
+          "text": "Inspect and test the generated project",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "prepare-2",
+          "text": "Customize the input",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "credential-1",
+          "text": "Set OPENAI_API_KEY",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "run",
+          "text": "Run the generated workflow",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "expected",
+          "text": "What to expect",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "inspect",
+          "text": "Inspect the generated output",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "template-daily-brief@revision-001"
+        }
+      ],
+      "status": "compiled",
+      "tested_versions": {}
+    },
+    "concepts/agent-packages.mdx": "e7afa135edd0b6dece9cdf514d6f1497c26b763cff63d900969ca36b1c50f9a8",
+    "concepts/artifact-types.mdx": "2fbdf1f95f880a24f0a440aa56b606c14f7bb21b9eec70b1a8733c08d1d1209d",
+    "concepts/choose-a-component.mdx": "e0b4679ada27ae815c8810044d64b32749c9cee8186f15a25d70d8cead27f858",
+    "concepts/choose-a-component.blocks.json": "98ef3a9625a4c66f732a34bf23c907e40ea7647afc3631a8e26f1cf952452c6a",
+    "concepts/composition.mdx": "e8d13d3dc6e3a02d035aaca4f5249e8e1fd6cca2cdfa332731651d3395ac7a08",
+    "concepts/lifecycle.mdx": "5ab291e92678c693cf4be39ee62a7b6fc3839fc89f84234830889ba7606c813a",
+    "concepts/validity-and-readiness.mdx": "acde9fbf1c1a2c7148b6a348cf380b22f2c8275c2db26f78b009686d52f317e8",
+    "components/tools.mdx": "10cb4f02160e75a5c180de32d9505afbedd49417e98933b87439894164e4a052",
+    "components/tools/author.mdx": "202b513996ecb0880f1bad120279bf8458a1fe8aeeb61001d8f4c4055da1da39",
+    "components/skills.mdx": "de6b977f865d981c0985f021547dbf5e2c38b904d75b94772ae04b6457dc2c2e",
+    "components/knowledge.mdx": "fc15bc2ef96a92cff107841276c416fe77bcc6a13ac0a2ef5bc616596dbbe2be",
+    "components/knowledge/context.mdx": "55f1d5057c802990d08a54cca503dfc5ab3a05f4fd6f2d0c343853602d1fe08c",
+    "components/knowledge/vector.mdx": "e437aa0c2ae1da170ac48e65841d59a803131f7aba9270efed4c8c2b9b86109b",
+    "components/memory.mdx": "c8c32b93f25cc0f674b8a780adc3f94f33fc3960ec2bd0f543fed09560a176c9",
+    "components/memory/lifecycle.mdx": "6b185f121b1054e498f4ac9f8338e652ef15f755a30ff3c41a11a1592418ceca",
+    "components/profiles.mdx": "a4bfdd9b8924c169464aa74c8c889b1010cd1d58df85dd1b7ee4632f3581fc5e",
+    "components/loops.mdx": "68b2e3722dc7b146bb6ec73a3d154ea98d552a596a3944eb0daba8e18c0a1514",
+    "components/loops/author.mdx": "cde5ce8a20fb40a5dc3e4758eb49298e0e90d86403dad5fc133c9181ab69968d",
+    "templates/use.mdx": "45a519954133160db66af04c26b4f75e2e7d045be34e6c2b4bb1bdf54eb71b20",
+    "templates/author.mdx": "fe9b4cc085546d1131d4a30b869ff27313f4764bc8d1b834ab5adb90383e46cc",
+    "templates/workspace.mdx": "75203249844794c65a674ddb4d86533148cbd9998403fe1d60f383adb3c9ee69",
+    "workflows/discover-packages.mdx": "b9740a08fbebc19895bcbb1d293337d7ccc439cd960f92d2caaceca2aaa0134b",
+    "workflows/install-and-update.mdx": "a17dcf2e57e535b33dcaa0daf753b9ccb50a76e22837d6516e840c165ab98595",
+    "workflows/publish.mdx": "37653403b2772971724c9faddfd951af103eecbede40744fbb10d2116301d42f",
+    "workflows/publish-new-version.mdx": "205ac2f334f7f171937c9fb37bcf622cd12344fd4ff6af962d79a3189310c5e1",
+    "workflows/share-an-agent-package.mdx": "f563da20289b614fba9791b4576b6bd6fe1a6518d9af8779101f5eadbbda701f",
+    "workflows/publish-from-ci.mdx": "124a9a1556d03acc234c4ca8e615746ff911e16f8156efc3bc95074ab042abc5",
+    "workflows/private-packages.mdx": "3bc18ec97623287781354c8da10befcd02009e6e4b62cd9e64e822c9be0ae6c3",
+    "run/choose-integration.mdx": "00a031c3ed715041fe1123ae163b03431a0fae1a5c8cb7801410cf3efa3370ad",
+    "run/harness.mdx": "7df6c0419d7b50ff75ac0b5f5fcfaa05433409e3e08c4ec3ad28b7d27937a338",
+    "run/understand-runs.mdx": "61ea52bf974397ac9b3d5aeef3981347f5f7fbae4bb2bf1365d16dec5aca7fbd",
+    "run/configure-harness.mdx": "4ca8395163f3c870ad69dc3a3ea2336ae2a66ee0bc91eaf5591512c36dab0a02",
+    "run/node.mdx": "047180672f5150afcfe04eabfd9be6d92b8029c6009058a7416362e6a6334f57",
+    "run/python.mdx": "bb8467314a4e5cce631ab99cc0ca3bb90e692c54593925dcb230af581ece5bb0",
+    "run/mcp.mdx": "13e47f437f3475ce4e93142313672976678ffb8d3ecbe889083a39f26a2b7aad",
+    "run/providers.mdx": "8ceddaa14f8a41de2b54ba3f54772c4720004a00fd7c4429351bb3dc8eefb252",
+    "run/deploy.mdx": "57c6f716ff53ee0278a59f400d3d63bc573b4d58d6631903169850f33fa81b6c",
+    "run/troubleshooting.mdx": "c838121108fb415430dc5f9931d5edc266e2405d1bd1c75f75c7cdfb2d013333",
+    "examples.mdx": "d247b155a3465b19367f60a512ea4e0e2577402a9445dcfd1d629e4bfc9f6a76",
+    "security.mdx": "1f29fd799c151b3da5b23bfe817da5d1fc6c4f5a5ea00bfaca9fd2cfe9953dd7",
+    "security/package-health.mdx": "1a0a7b2b9451348d5b43cea427bb95f2d5603aced6cae2f8177085f88c2070af",
+    "security/signing.mdx": "b6f0706b0b91a3d454f0150652eb1ec64e0a202d5829105fa97666efdb947262",
+    "security/malware-scanning.mdx": "48108482a3c2a7c5f035a6358c66c01048acfca49323dc4769b9afcb78eaaed9",
+    "security/namespaces.mdx": "fe99a20151f6789a506be1a9cf2a00c3a1b8f5b1d1e94b12c992214d46039eda",
+    "security/pats.mdx": "5e09723457dba74f082e39cda97344150e66e15e19c47fa769af8cc52787854c",
+    "security/telemetry.mdx": "45eefb423da8670ae16d784c549920fa3f285732518a1028d0c222481ceafb64",
+    "reference/cli.mdx": "13edd4cb1e1c57775411d59b569d917a183ce486fe39a12b09904eac67d94d1b",
+    "reference/cli/install-cli.mdx": "bb7839390d221f7a745b535e5d0021498063ca3db5d60b0c0f2e4ec6d4b1275d",
+    "reference/cli/init.mdx": "b154431a80ad60d16d0740e89cd8cfe8a440a2a1417e30b6a67faabe1670b3d1",
+    "reference/cli/login.mdx": "cab0f2d04edfc21a6572b1dacb56770f64540fd835429eb535f397b14602016c",
+    "reference/cli/lint.mdx": "1ea42d17896891905b7340e4478f392c8daa4034ffe0d0d7e8be6bd1c43969e4",
+    "reference/cli/install.mdx": "4097f52311c0f0772bf318f829cba49c34106b4817259085aaaaad8eb90f7c0b",
+    "reference/cli/new.mdx": "0db0f8acfb5b259fe290a3437a99d23e903ae156dec03afc67266777f1d75360",
+    "reference/cli/package.mdx": "60e772bc11e83b10ee832eca030108dc6e931fd2fc71f17e6131174460079eea",
+    "reference/cli/package.blocks.json": "523baf3c65e2b894ee77b05d033b806280fc486d850675d915d1870079b1ef63",
+    "reference/cli/publish.mdx": "d141d537fec1dbe6e4e4652ddf510c4059bda01ef972049169bfc9f44b228255",
+    "reference/cli/run.mdx": "4df7429ff458e30149f41a85d07d1eabeb2152e0677380a83c16d21e183a0efc",
+    "reference/cli/serve.mdx": "8a9a3b67d053a5136db30a501af3aad24ff3a417f76cd60c7423e3b880974f1b",
+    "reference/cli/harness.mdx": "f8def5696d9603b4275423b0b24daffbc172027ac920fa24cb3c8204be7d7a48",
+    "reference/cli/export.mdx": "ea4120aa07a8580281f23c5d79a34eca358b4a8abc91e254fe6a0d6657984e63",
+    "reference/cli/knowledge.mdx": "81b1fb2d42eba26c3a407c6a92bbd793e7bf6ac01dc9645644c28ef8a55c56d5",
+    "reference/cli/memory.mdx": "8a052747fd5e7d3f3280c32168fd074e89f73ac35a53669a97e8a1ec04ff522f",
+    "reference/cli/whoami.mdx": "1c6b39b039ef62cf3d8de14062f8bf5b36e857a73a7b0152fc759a167b08e1b4",
+    "reference/cli/keys.mdx": "c100d2928a1ec605e73f0f758b72954ccd1a9ea108c5f67aaff8a892b441b4e6",
+    "reference/cli/namespace.mdx": "c707704ff0bda6c07b8e92baf587b32a368bdcbfdc4f96fe27668ced356c46fa",
+    "reference/sdk/node.mdx": "25215ec7d7522840a2efdfc9d29af69335fcf50e7fd45d7a6528ba24890fb467",
+    "reference/sdk/python.mdx": "2484c8d581f8eb9a1d7c7a359cd203251cd9858d24fe03fc73b8923d3a232602",
+    "reference/sdk/harness.mdx": "035dd920ab5bab462f7762d4090e7ec89352692c0a96bc25c06b0b52a840660c",
+    "reference/sdk/discovery.mdx": "dc1d967a83c3b4b15a058af588b226d1954d1ab5fa33c05a4c6925b160f5950b",
+    "reference/manifest.mdx": "b9dda47809fb70d87288f9f5c37d5ba24105277e369826ca39b2105d963dc61e",
+    "reference/apds.mdx": "a5422b6209482a5d34f07af6278edfa1eec0c056c66d918717cd72b47235f4e6",
+    "reference/harness-config.mdx": "a7226156ee90282097ab496029f7c182579756a6d8f152c4ed05e2e812509a29",
+    "reference/harness-protocols.mdx": "ef2be49b92a7b52e647304ebb5cea684a087d16a4375bc6134a5454750f47dc6",
+    "reference/tool-execution.mdx": "58e2b38261f09ff76ec2db3d9ed1911e7e6e437e54d8a4655febb73b30efd790",
+    "reference/knowledge-formats.mdx": "9080f5bb7c2941989146b7cc6f6a3042837997d447c50d5256ea23a9bbdf5ba2",
+    "reference/memory-contracts.mdx": "b85d414cb548ad68f2936e3bc837c081385adbebcc920a04067faba37115dd5f",
+    "reference/loop-contract.mdx": "e6655410d6a3901594d7c5d3611f3694bd177dbd337eb2b285f71ebbcb27a200",
+    "reference/environment.mdx": "e8eae209ce6e1565ae67ef6189e1afe99ed2dd84a3c59bfffa535649c28dfbed",
+    "reference/python-dependencies.mdx": "893cf6fa118a44cc360bf0083aff9e14a24775562c533ba2e9a60380e659c5d0",
+    "reference/release-integrity.mdx": "3778814418d493193e6e94475cdf56a9dcddbfb7f0369e1fab8f50050cb26edc",
+    "reference/package-health-api.mdx": "7362ea76b2ff9714183e7b7e8e503e5c56c302e5c99a04658ded4b73754041ad",
+    "reference/registry-discovery.mdx": "54ce46d06403bb457575817d4485fc966d8466f4eabd3a1d16afae8549150c09",
+    "examples.catalog.json": "12c9551493b243bb9b682a205569a29bc4afff896ff00d989b128117f4d79078",
+    "migrations/from-v0.1.json": "919ac7d9a207b4cbeec734ef3b6128b680d687845cdc9edd9f89332a994272d7"
+  }
+}

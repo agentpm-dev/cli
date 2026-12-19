@@ -1,0 +1,12 @@
+
+ RUN  v3.2.4 $WORKSPACE/agentpm-sdk-node
+
+ ✓ test/load-profile.spec.ts (5 tests) 8ms
+ ✓ test/load-skill.spec.ts (3 tests) 11ms
+ ✓ test/cli-bridge.spec.ts (24 tests) 825ms
+
+ Test Files  3 passed (3)
+      Tests  32 passed (32)
+   Start at  10:21:18
+   Duration  1.09s (transform 116ms, setup 0ms, collect 287ms, tests 843ms, environment 0ms, prepare 104ms)
+

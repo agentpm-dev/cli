@@ -1,0 +1,222 @@
+[
+  {
+    "source_path": "app-harness-sdk-host-node",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.03
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.08
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.01
+      }
+    ]
+  },
+  {
+    "source_path": "app-harness-sdk-host-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.03
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.31
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.3
+      }
+    ]
+  },
+  {
+    "source_path": "app-harness-mcp-bridge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.67
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.93
+      }
+    ]
+  },
+  {
+    "source_path": "app-harness-embedding-provider",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.86
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.99
+      }
+    ]
+  },
+  {
+    "source_path": "skill-workflow-slack-post-message",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.34
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.71
+      }
+    ]
+  },
+  {
+    "source_path": "tools-python/validate-order",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      }
+    ]
+  }
+]

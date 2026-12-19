@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "integrity": "d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b",
+      "kind": "tool",
+      "name": "@zack/json-transform",
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "standard_origin": "declared",
+      "version": "0.1.2"
+    }
+  ]
+}

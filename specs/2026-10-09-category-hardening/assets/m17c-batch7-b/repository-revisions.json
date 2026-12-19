@@ -1,0 +1,106 @@
+{
+  "agentpm": {
+    "head": "6dfc61c117a009ea0ef01525368ef15e8e37095f",
+    "branch": "docs/m17c-batch7-examples",
+    "working_tree_files": [],
+    "working_tree_dirty": true,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  },
+  "agentpm-api": {
+    "head": "29a6cd6edcc6002a209231cfd8d40f102e73a2f1",
+    "branch": "docs/m17c-batch7-examples",
+    "working_tree_files": [
+      {
+        "path": "app/docs/edition_compiler.py",
+        "sha256": "7aeca46a28249379ccb3dbb1c528934d9a5294ff194c99e67c034338aa1116b6"
+      },
+      {
+        "path": "docs/v0.2/docs.manifest.json",
+        "sha256": "398728e60f90852fcb226d95f1f6db2825e52c0fc729caf0015895c5ca0c2eaf"
+      },
+      {
+        "path": "docs/v0.2/examples.catalog.json",
+        "sha256": "a3fe6c7f4b2cd88e6f0c937bb3b7452f05e259da38fa7fa6dc85ebe22e84006a"
+      },
+      {
+        "path": "docs/v0.2/examples.mdx",
+        "sha256": "4c9ca2e54189c23844127956ffa6063d46c73594fe188cc6cb8ec787fbc9b04d"
+      },
+      {
+        "path": "tests/test_docs_platform.py",
+        "sha256": "b14038c190994bc1a762d1291da5e07356661c4cb828974165a80a1841c6ad8b"
+      }
+    ],
+    "working_tree_dirty": true,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  },
+  "agentpm-web": {
+    "head": "77689f830449d6fdf821c4d3661715b3ed0df972",
+    "branch": "feature/category-hardening",
+    "working_tree_files": [
+      {
+        "path": "scripts/check-docs-browser.mjs",
+        "sha256": "6d2250e277b850989b8ad805145c5015516d2cf89a83fe583fe2349420b8e7aa"
+      },
+      {
+        "path": "scripts/fixtures/docs-interactions.tsx",
+        "sha256": "8b346bd9ee61841b7ffd08f412c27ae2e4175ce74fbebe7beb08a825c21f63d7"
+      },
+      {
+        "path": "src/components/docs/DocsCatalog.test.tsx",
+        "sha256": "3e168c891a92cd0981f6a2d76b90eda660b2ffdd8c5bcfd8e52bc2a81c42334d"
+      },
+      {
+        "path": "src/components/docs/DocsCatalogFragment.tsx",
+        "sha256": "eee49b9ba05d015b5d4d65f99f270b58faadf33b06003f2986171c26eddb9516"
+      },
+      {
+        "path": "src/components/docs/DocsDiscovery.tsx",
+        "sha256": "16e2c2be1e8c9f372e64de7c7cdbb5b02f2a6b78b5673fe9dce8a9a795b94512"
+      },
+      {
+        "path": "src/components/docs/DocsExperience.test.tsx",
+        "sha256": "3cb292c5b933b69edae6dd8027ece04a735841ac5116318dc02617edb40f836b"
+      },
+      {
+        "path": "src/components/docs/DocsExperience.tsx",
+        "sha256": "4ebaa6a8ed186ff5e0b0a096e0940db43fbae4fb5b80ef6900f24c09471ef943"
+      },
+      {
+        "path": "src/components/docs/DocsPlatform.test.tsx",
+        "sha256": "5637d53f927c29055704c94a29226dd4af067831af9767e286a026962cf4385f"
+      },
+      {
+        "path": "src/lib/docs-contracts.ts",
+        "sha256": "2d3a182a691e4e51612cf5f1cf6c9be31cfdd61f0dd9d887ae7d19a84a6152e8"
+      },
+      {
+        "path": "src/test-fixtures/m17b/edition.json",
+        "sha256": "21a5f53675db5bdf3b1810aedf4b5bb6373eed216dfd0941c01a1949bf1a3d7a"
+      }
+    ],
+    "working_tree_dirty": true,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  },
+  "agentpm-sdk-node": {
+    "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "branch": "feature/category-hardening",
+    "working_tree_files": [],
+    "working_tree_dirty": false,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  },
+  "agentpm-sdk-python": {
+    "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+    "branch": "feature/category-hardening",
+    "working_tree_files": [],
+    "working_tree_dirty": false,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  },
+  "agentpm-examples": {
+    "head": "90ad39a6e481cc86ba66e6bd921abcc72fbb35f0",
+    "branch": "docs/m17c-batch7-example-usability",
+    "working_tree_files": [],
+    "working_tree_dirty": false,
+    "hash_scope": "Current implementation/docs sources; evolving specs/acceptance records excluded to avoid self-referential hashes."
+  }
+}

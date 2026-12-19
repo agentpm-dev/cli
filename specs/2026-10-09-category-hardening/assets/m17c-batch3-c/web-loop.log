@@ -1,0 +1,11 @@
+
+ RUN  v2.1.9 $WORKSPACE/agentpm-web
+
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 158ms
+ ✓ src/components/docs/LoopExample.test.tsx (3 tests) 176ms
+
+ Test Files  2 passed (2)
+      Tests  5 passed (5)
+   Start at  13:13:53
+   Duration  1.50s (transform 246ms, setup 108ms, collect 1.04s, tests 334ms, environment 639ms, prepare 63ms)
+

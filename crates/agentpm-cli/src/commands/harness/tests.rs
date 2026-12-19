@@ -2924,6 +2924,10 @@ fn machine_repeated_runs_reuse_session_and_reset_run_state() {
         .unwrap();
 
     let (first, second, session_usage, runtime_session_id) = terminal.join().unwrap().unwrap();
+    for report in [&first.report, &second.report] {
+        assert_eq!(report.agent.name, "@zack/test-agent");
+        assert_eq!(report.agent.version, "0.1.0");
+    }
     assert_eq!(first.status, HarnessTerminalStatus::Ended);
     assert_eq!(second.status, HarnessTerminalStatus::Ended);
     assert_eq!(first.report.session_id, second.report.session_id);
@@ -3377,6 +3381,12 @@ fn headless_execution_runs_one_engine_run_and_writes_report() {
     );
     let report_json: serde_json::Value =
         serde_json::from_str(&fs::read_to_string(&report_path).unwrap()).unwrap();
+    assert_eq!(result.report.agent.name, "@zack/test-agent");
+    assert_eq!(result.report.agent.version, "0.1.0");
+    assert_eq!(
+        report_json["agent"],
+        json!({"name":"@zack/test-agent", "version":"0.1.0"})
+    );
     assert_eq!(
         report_json["trace_path"],
         events_path.to_string_lossy().as_ref()

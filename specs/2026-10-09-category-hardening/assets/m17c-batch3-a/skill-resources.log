@@ -1,0 +1,15 @@
+   Compiling agentpm-cli v0.1.48 ($WORKSPACE/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 13.61s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 7 tests
+test harness_runtime::tool::tests::skill_resource_dispatch_reads_authorized_resource ... ok
+test harness_runtime::tool::tests::skill_resource_loader_rejects_path_escape ... ok
+test harness_runtime::tool::tests::tool_dispatch_invokes_machine_subprocess_with_json_stdin ... ok
+test harness_runtime::tool::tests::tool_dispatch_preserves_machine_error_category ... ok
+test harness_runtime::tool::tests::tool_dispatch_rejects_unsupported_machine_schema_version ... ok
+test harness_runtime::tool::tests::tool_runtime_cancellation_sends_catchable_signal_before_kill ... ok
+test harness_runtime::tool::tests::tool_runtime_spawns_public_agentpm_run_machine_binary ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 1183 filtered out; finished in 1.41s
+

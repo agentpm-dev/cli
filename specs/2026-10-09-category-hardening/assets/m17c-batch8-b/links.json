@@ -1,0 +1,74 @@
+[
+  {
+    "source": "security/namespaces",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/namespaces",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/namespaces",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/namespaces",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/namespaces",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/pats",
+    "href": "/docs/v0.2/security/namespaces",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/pats",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/pats",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/pats",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/pats",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "reference_scaffold": true
+  },
+  {
+    "source": "security/telemetry",
+    "href": "/docs/v0.2/run/configure-harness",
+    "valid": true,
+    "reference_scaffold": false
+  },
+  {
+    "source": "security/telemetry",
+    "href": "/docs/v0.2/run/understand-runs",
+    "valid": true,
+    "reference_scaffold": false
+  }
+]

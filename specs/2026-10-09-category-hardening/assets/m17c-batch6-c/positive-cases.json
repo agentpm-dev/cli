@@ -1,0 +1,26 @@
+[
+  {
+    "case": "released-mcp-import",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"output\":{\"summary\":\"The imported lookup completed in the act phase.\"}}\n",
+    "stderr": ""
+  },
+  {
+    "case": "released-process-model",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"output\":{\"summary\":\"The local process provider completed its task.\"}}\n",
+    "stderr": ""
+  },
+  {
+    "case": "candidate-mcp-import",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"output\":{\"summary\":\"The imported lookup completed in the act phase.\"}}\n",
+    "stderr": ""
+  },
+  {
+    "case": "candidate-process-model",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"output\":{\"summary\":\"The local process provider completed its task.\"}}\n",
+    "stderr": ""
+  }
+]

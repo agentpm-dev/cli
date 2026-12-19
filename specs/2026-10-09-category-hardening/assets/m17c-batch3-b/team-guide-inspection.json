@@ -1,0 +1,15 @@
+{
+  "build": {
+    "content_hash": "sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f",
+    "document_count": 2,
+    "total_bytes": 240
+  },
+  "manifest_metadata_fresh": true,
+  "manifest_metadata_mismatches": [],
+  "manifest_path": "/private$WORKSPACE/team-guide/./agent.json",
+  "mode": "context",
+  "name": "team-guide",
+  "package_root": "/private$WORKSPACE/team-guide",
+  "target": ".",
+  "version": "0.1.0"
+}

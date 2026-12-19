@@ -1,0 +1,16 @@
+[
+  {
+    "origin": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11",
+    "name": "@zack/devwork-copilot",
+    "version": "0.1.11",
+    "manifest_sha256": "909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
+    "matches_snapshot": true
+  },
+  {
+    "origin": "https://api.agentpackagemanager.com/tools/8b738be0-596e-404f-b053-086ff4d7cfea/0.1.1",
+    "name": "@zack/cli-automation-worker",
+    "version": "0.1.1",
+    "manifest_sha256": "a7b1c8560727effb200dd3a962203ebe40485c0995385fd540ac73d43136e4a3",
+    "matches_snapshot": true
+  }
+]

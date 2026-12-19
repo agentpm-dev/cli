@@ -1,0 +1,160 @@
+{
+  "allowed_package_directories": [
+    "skill-packages/incident-handoff-checklist",
+    "knowledge-packages/support-response-handbook",
+    "memory-packages/support-customer-state",
+    "memory-packages/conversation-continuity",
+    "profile-packages/support-response-style",
+    "loop-packages/support-escalation-loop",
+    "loop-packages/react-loop",
+    "template-packages/harness-embedding-provider",
+    "template-packages/harness-sdk-host-node"
+  ],
+  "changed_files": [
+    "knowledge-packages/support-response-handbook/README.md",
+    "knowledge-packages/support-response-handbook/agent.json",
+    "loop-packages/react-loop/README.md",
+    "loop-packages/react-loop/agent.json",
+    "loop-packages/support-escalation-loop/README.md",
+    "loop-packages/support-escalation-loop/agent.json",
+    "memory-packages/conversation-continuity/README.md",
+    "memory-packages/conversation-continuity/agent.json",
+    "memory-packages/conversation-continuity/memory/build.json",
+    "memory-packages/conversation-continuity/memory/contracts/conversation_state.conversation_summary.schema.json",
+    "memory-packages/conversation-continuity/memory/contracts/index.json",
+    "memory-packages/conversation-continuity/memory/contracts/recent_interactions.interaction.schema.json",
+    "memory-packages/conversation-continuity/memory/contracts/saved_notes.saved_note.schema.json",
+    "memory-packages/support-customer-state/README.md",
+    "memory-packages/support-customer-state/agent.json",
+    "memory-packages/support-customer-state/memory/build.json",
+    "memory-packages/support-customer-state/memory/contracts/customer_state.customer_state.schema.json",
+    "memory-packages/support-customer-state/memory/contracts/index.json",
+    "profile-packages/support-response-style/README.md",
+    "profile-packages/support-response-style/agent.json",
+    "skill-packages/incident-handoff-checklist/README.md",
+    "skill-packages/incident-handoff-checklist/agent.json",
+    "template-packages/harness-embedding-provider/README.md",
+    "template-packages/harness-embedding-provider/agent.json",
+    "template-packages/harness-embedding-provider/template/README.md",
+    "template-packages/harness-embedding-provider/template/src/main.ts",
+    "template-packages/harness-sdk-host-node/README.md",
+    "template-packages/harness-sdk-host-node/agent.json",
+    "template-packages/harness-sdk-host-node/template/README.md",
+    "template-packages/harness-sdk-host-node/template/src/main.ts",
+    "template-packages/harness-embedding-provider/template/tests/env-file.mjs",
+    "template-packages/harness-sdk-host-node/template/tests/env-file.mjs"
+  ],
+  "remaining_consumers_untouched": true,
+  "root_README_untouched": true,
+  "manifest_payload_checks": [
+    {
+      "name": "@zack/incident-handoff-checklist",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/support-response-handbook",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/support-customer-state",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/conversation-continuity",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/support-response-style",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/support-escalation-loop",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/react-loop",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version"
+      ]
+    },
+    {
+      "name": "@zack/harness-embedding-provider",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version",
+        "template.dependencies.loop"
+      ]
+    },
+    {
+      "name": "@zack/harness-sdk-host-node",
+      "semantic_payload_unchanged": true,
+      "allowed_changes": [
+        "standard",
+        "$schema",
+        "version",
+        "template.dependencies.loop"
+      ]
+    }
+  ],
+  "memory_contract_checks": [
+    {
+      "path": "memory-packages/support-customer-state/memory/contracts/customer_state.customer_state.schema.json",
+      "old_id": "agentpm://memory/support-customer-state/0.1.0/customer_state/customer_state/1.0.0",
+      "new_id": "agentpm://memory/support-customer-state/0.1.1/customer_state/customer_state/1.0.0",
+      "record_schema_unchanged_except_versioned_id": true
+    },
+    {
+      "path": "memory-packages/conversation-continuity/memory/contracts/conversation_state.conversation_summary.schema.json",
+      "old_id": "agentpm://memory/conversation-continuity/0.1.1/conversation_state/conversation_summary/1.0.0",
+      "new_id": "agentpm://memory/conversation-continuity/0.1.2/conversation_state/conversation_summary/1.0.0",
+      "record_schema_unchanged_except_versioned_id": true
+    },
+    {
+      "path": "memory-packages/conversation-continuity/memory/contracts/saved_notes.saved_note.schema.json",
+      "old_id": "agentpm://memory/conversation-continuity/0.1.1/saved_notes/saved_note/1.0.0",
+      "new_id": "agentpm://memory/conversation-continuity/0.1.2/saved_notes/saved_note/1.0.0",
+      "record_schema_unchanged_except_versioned_id": true
+    },
+    {
+      "path": "memory-packages/conversation-continuity/memory/contracts/recent_interactions.interaction.schema.json",
+      "old_id": "agentpm://memory/conversation-continuity/0.1.1/recent_interactions/interaction/1.0.0",
+      "new_id": "agentpm://memory/conversation-continuity/0.1.2/recent_interactions/interaction/1.0.0",
+      "record_schema_unchanged_except_versioned_id": true
+    }
+  ]
+}

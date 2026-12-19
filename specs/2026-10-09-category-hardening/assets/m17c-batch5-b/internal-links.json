@@ -1,0 +1,142 @@
+[
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/components/tools/author",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/templates/author",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/signIn",
+    "destination_scaffold": null
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/profile#namespaces",
+    "destination_scaffold": null
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/login",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/concepts/choose-a-component",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/templates/author",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/security/signing",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-new-version",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/cli/install",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "destination_scaffold": true
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/share-an-agent-package",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/publish-new-version",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "destination_scaffold": null
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/discover-packages",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "destination_scaffold": null
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+    "destination_scaffold": null
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/publish",
+    "destination_scaffold": false
+  },
+  {
+    "page": "workflows/share-an-agent-package",
+    "href": "/docs/v0.2/workflows/private-packages",
+    "destination_scaffold": false
+  }
+]

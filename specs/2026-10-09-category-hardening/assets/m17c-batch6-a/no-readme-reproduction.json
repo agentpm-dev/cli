@@ -1,0 +1,31 @@
+[
+  {
+    "command": [
+      "/opt/homebrew/bin/agentpm",
+      "install"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "pnpm",
+      "add",
+      "--offline",
+      "@agentpm/sdk@0.1.18"
+    ],
+    "exit": 0,
+    "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\nProgress: resolved 1, reused 1, downloaded 0, added 1, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n\nDone in 327ms using pnpm v10.15.0\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "sdk-host.mjs"
+    ],
+    "exit": 0,
+    "stdout": "{\"run\":1,\"status\":\"ended\",\"report\":\"ended\"}\n{\"run\":2,\"status\":\"ended\",\"report\":\"ended\"}\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,591 @@
+[
+  {
+    "id": "harness-minimal-agent",
+    "template_ref": "@zack/harness-minimal-agent@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.03
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+        "seconds": 0.05
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "cli-automation-worker",
+    "template_ref": "@zack/cli-automation-worker@0.1.1",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.03
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+        "seconds": 0.05
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "research-assistant-node",
+    "template_ref": "@zack/research-assistant-node@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\u2009WARN\u2009 1 deprecated subdependencies found: node-domexception@1.0.0\nPackages: +92\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 167, reused 92, downloaded 0, added 91\nProgress: resolved 167, reused 92, downloaded 0, added 92, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n+ openai 4.104.0 (7.79.0 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.4s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.47
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> research-assistant-node@0.1.0 test /private<workspace>/generated/research-assistant-node\n> node --test\n\nTAP version 13\n# Subtest: research assistant loads tools from the generated local manifest\nok 1 - research assistant loads tools from the generated local manifest\n  ---\n  duration_ms: 1.986833\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 40.850958\n",
+        "stderr": "",
+        "seconds": 0.22
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "triage-worker-python",
+    "template_ref": "@zack/triage-worker-python@0.1.4",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 270ms\nInstalled 48 packages in 139ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.10\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n",
+        "seconds": 0.5
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK\n",
+        "seconds": 0.1
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "support-assistant-workspace",
+    "template_ref": "@zack/support-assistant-workspace@0.1.9",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 3ms\nInstalled 4 packages in 3ms\n + agentpm==0.1.18\n + click==8.5.1\n + python-dotenv==1.2.4\n + semver==3.2.2\n",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+        "seconds": 0.07
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "mcp-tool-server",
+    "template_ref": "@zack/mcp-tool-server@0.1.1",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "seconds": 0.04
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "run",
+          "@zack/summarize-text@0.1.11",
+          "--input",
+          "{\"text\":\"Check initialization only\",\"max_words\":50}"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: preparing @zack/summarize-text\n\nCaused by:\n    0: managed Python environment is missing or stale for @zack/summarize-text@0.1.11; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages)\n    1: No such file or directory (os error 2)\n",
+        "scope": "No-key execution guard; no model request. Missing/stale environment is distinct from INPUT_MISSING_API_KEY."
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "template_ref": "@zack/harness-sdk-host-node@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 995ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.09
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 test /private<workspace>/generated/harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: scaffold includes the Harness SDK host files\nok 1 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.9785\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 2 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.362958\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 37.566792\n",
+        "stderr": "",
+        "seconds": 0.22
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 dev /private<workspace>/generated/harness-sdk-host-node\n> tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: ready\nHost services: 3\n- model:node-host-model active=true\n- hook:sdk-before-model active=true\n- approval:controller active=true\n",
+        "stderr": "",
+        "seconds": 0.94
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "Inspect the generated deterministic host."
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-sdk-host-node@0.1.0 dev /private<workspace>/generated/harness-sdk-host-node\n> tsx src/main.ts -- 'Inspect the generated deterministic host.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f283489d1a1f20-3\n[event] phase_started run-18f283489d1a1f20-3\n[event] phase_result_ready run-18f283489d1a1f20-3\n[event] approval_requested run-18f283489d1a1f20-3\n[event] approval_approved run-18f283489d1a1f20-3\n[event] phase_started run-18f283489d1a1f20-3\n[event] phase_result_ready run-18f283489d1a1f20-3\n[event] phase_started run-18f283489d1a1f20-3\n[event] phase_result_ready run-18f283489d1a1f20-3\n[event] run_completed run-18f283489d1a1f20-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<workspace>/generated/harness-sdk-host-node/.agentpm-state/runs/run-18f283489d1a1f20-3/events.jsonl\n",
+        "stderr": "",
+        "seconds": 0.32
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "template_ref": "@zack/harness-sdk-host-python@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 3ms\nInstalled 3 packages in 2ms\n + agentpm==0.1.18\n + python-dotenv==1.2.4\n + semver==3.2.2\n",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n",
+        "seconds": 0.07
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.main",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\nHost services: 3\n- model:python-host-model active=True\n- hook:sdk-before-model active=True\n- approval:controller active=True\n",
+        "stderr": "",
+        "seconds": 0.12
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.main",
+          "Inspect the generated deterministic host."
+        ],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\n[event] run_started run-18f2834848ec8bb8-3\n[event] phase_started run-18f2834848ec8bb8-3\n[event] phase_result_ready run-18f2834848ec8bb8-3\n[event] approval_requested run-18f2834848ec8bb8-3\n[event] approval_approved run-18f2834848ec8bb8-3\n[event] phase_started run-18f2834848ec8bb8-3\n[event] phase_result_ready run-18f2834848ec8bb8-3\n[event] phase_started run-18f2834848ec8bb8-3\n[event] phase_result_ready run-18f2834848ec8bb8-3\n[event] run_completed run-18f2834848ec8bb8-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<workspace>/generated/harness-sdk-host-python/.agentpm-state/runs/run-18f2834848ec8bb8-3/events.jsonl\n",
+        "stderr": "",
+        "seconds": 0.08
+      }
+    ]
+  },
+  {
+    "id": "harness-mcp-bridge",
+    "template_ref": "@zack/harness-mcp-bridge@0.1.1",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 119ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.17
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-mcp-bridge@0.1.0 test /private<workspace>/generated/harness-mcp-bridge\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: harness config uses scoped HTTP MCP import with env-projected credential\nok 1 - harness config uses scoped HTTP MCP import with env-projected credential\n  ---\n  duration_ms: 1.234334\n  ...\n# Subtest: runtime and setup scripts exist\nok 2 - runtime and setup scripts exist\n  ---\n  duration_ms: 0.2935\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 39.139625\n",
+        "stderr": "",
+        "seconds": 0.22
+      },
+      {
+        "command": [
+          "pnpm",
+          "setup:bindings"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-mcp-bridge@0.1.0 setup:bindings /private<workspace>/generated/harness-mcp-bridge\n> node scripts/configure-agent-bindings.mjs\n\nConfigured MCP export surface authored-tools.\n",
+        "stderr": "",
+        "seconds": 0.19
+      },
+      {
+        "command": [
+          "pnpm",
+          "run",
+          "harness:headless",
+          "--",
+          "Use the MCP bridge to verify the imported lookup tool."
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-mcp-bridge@0.1.0 harness:headless /private<workspace>/generated/harness-mcp-bridge\n> node scripts/run-headless.mjs -- 'Use the MCP bridge to verify the imported lookup tool.'\n\n{\n  \"final\": \"MCP bridge completed: AgentPM authored tools are exportable outward, and the scoped HTTP MCP import ran inside Harness.\"\n}\n",
+        "stderr": "MCP bridge fixture listening on http://127.0.0.1:18241/mcp\nAgentPM Harness preflight\nHarness supported APDS standards: agentpm / 1.0.0\nAPDS definition (standalone/resolved checks): legacy_inferred; Runner behavior not evaluated.\nHarness support: supported; local runtime readiness: ready.\nWorkspace: /private<workspace>/generated/harness-mcp-bridge\nLockfile: /private<workspace>/generated/harness-mcp-bridge/agent.lock\nState dir: /private<workspace>/generated/harness-mcp-bridge/.agentpm-state\nConfig: /private<workspace>/generated/harness-mcp-bridge/agentpm.harness.json\nAgent: harness-mcp-bridge@0.1.0\nLoop: @zack/react-loop@0.1.0\nResolved packages: 3\nRuntime scopes: 1\nConsumer context: not configured\n\nStatic capabilities:\n- pending runtime activation: 4\n\nMCP exports:\n- enabled: true\n- host: 127.0.0.1\n- restart: max_attempts=1, backoff_ms=250\n- surfaces: 1\n  - `authored-tools`: tools: @zack/csv-query, @zack/json-transform\n\nMCP imports:\n- servers: 1\n  - `bridge-search`: transport: http, scope: phases:act, tools: lookup, env: MCP_BRIDGE_AUTHORIZATION, headers: X-AgentPM-Workspace, Authorization\n\nDiagnostics:\n- [info] legacy_standard_inferred \u2014 Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\n\nStatus: Ready\nExecution: starting one-shot headless run after preflight.\n",
+        "seconds": 0.47
+      }
+    ]
+  },
+  {
+    "id": "harness-embedding-provider",
+    "template_ref": "@zack/harness-embedding-provider@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 936ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.99
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-embedding-provider@0.1.0 test /private<workspace>/generated/harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: scaffold includes the hosted embedding provider files\nok 1 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.771625\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 2 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.659875\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 3 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.161375\n  ...\n# Subtest: credentials stay out of the Harness config\nok 4 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.092291\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 36.359125\n",
+        "stderr": "",
+        "seconds": 0.2
+      }
+    ]
+  },
+  {
+    "id": "harness-provider-lab",
+    "template_ref": "@zack/harness-provider-lab@0.1.2",
+    "scope": "Actual generated workspace from released immutable Template; released CLI 0.1.48; no paid/provider backend call",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": "",
+        "seconds": 0.01
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 115ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.16
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> harness-provider-lab@0.1.0 test /private<workspace>/generated/harness-provider-lab\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: harness config wires all process provider bridges without literal secrets\nok 1 - harness config wires all process provider bridges without literal secrets\n  ---\n  duration_ms: 0.93425\n  ...\n# Subtest: template runtime services exist\nok 2 - template runtime services exist\n  ---\n  duration_ms: 0.098916\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 35.064958\n",
+        "stderr": "",
+        "seconds": 0.21
+      }
+    ]
+  }
+]

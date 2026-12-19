@@ -1,0 +1,65 @@
+   Compiling agentpm-cli v0.1.48 ($WORKSPACE/agentpm/crates/agentpm-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 43.15s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 57 tests
+test harness_engine::tests::core::action_ledger_digest_is_stable_lossy_and_diverges_on_distinguishing_arguments ... ok
+test harness_engine::tests::core::action_ledger_prompt_context_is_not_controlled_by_trace_content_policy ... ok
+test harness_engine::tests::core::action_ledger_records_one_logical_action_after_retry_without_result_payload ... ok
+test harness_engine::tests::core::ambiguous_completion_plus_action_requests_repair_without_executing_action ... ok
+test harness_engine::tests::core::approval_checkpoints_are_ordered_and_first_rejection_routes ... ok
+test harness_engine::tests::core::authored_abort_and_cancellation_have_distinct_terminal_statuses ... ok
+test harness_engine::tests::core::consumer_context_deleted_before_run_start_is_evented_and_non_fatal ... ok
+test harness_engine::tests::core::consumer_context_is_snapshotted_per_run_and_reloaded_next_run ... ok
+test harness_engine::tests::core::default_action_failure_becomes_runtime_failed ... ok
+test harness_engine::tests::core::deterministic_tool_failure_categories_do_not_retry ... ok
+test harness_engine::tests::core::direct_tool_failure_policies_route_with_structured_terminal_status ... ok
+test harness_engine::tests::core::effective_phase_injects_profiles_global_then_phase_and_dedupes ... ok
+test harness_engine::tests::core::embedding_provider_failures_emit_embedding_failed_event ... ok
+test harness_engine::tests::core::executes_multi_phase_loop_and_accumulates_session_usage ... ok
+test harness_engine::tests::core::explicit_completion_output_remains_authoritative ... ok
+test harness_engine::tests::core::explicit_completion_without_assistant_reports_unavailable_fallback ... ok
+test harness_engine::tests::core::explicit_completion_without_output_uses_completing_turn_assistant_content ... ok
+test harness_engine::tests::core::implicit_and_invalid_explicit_outcomes_are_handled_with_repair ... ok
+test harness_engine::tests::core::imported_mcp_tool_retry_and_phase_local_result_use_shared_tool_pipeline ... ok
+test harness_engine::tests::core::invalid_tool_arguments_request_repair_before_dispatch ... ok
+test harness_engine::tests::core::keeps_phase_transcripts_isolated ... ok
+test harness_engine::tests::core::knowledge_backend_failure_is_returned_to_phase_transcript ... ok
+test harness_engine::tests::core::knowledge_dispatch_usage_is_reported_and_rolled_up ... ok
+test harness_engine::tests::core::knowledge_packages_remain_distinct_model_visible_surfaces ... ok
+test harness_engine::tests::core::loop_access_gates_tools_knowledge_and_memory_but_not_skill_resources ... ok
+test harness_engine::tests::core::loop_access_suppresses_skill_inherited_tools_but_not_skill_resources ... ok
+test harness_engine::tests::core::m6b_global_and_phase_skill_inheritance_stays_additive_and_scoped ... ok
+test harness_engine::tests::core::max_step_exhaustion_returns_limit_reached ... ok
+test harness_engine::tests::core::missing_consumer_context_without_resolved_path_is_evented_and_non_fatal ... ok
+test harness_engine::tests::core::missing_explicit_completion_repair_tells_model_to_preserve_prior_answer_as_output ... ok
+test harness_engine::tests::core::model_request_contains_canonical_prompt_sections_and_runtime_snapshot ... ok
+test harness_engine::tests::core::multi_turn_phase_carries_provider_native_call_ids_into_ordered_turns ... ok
+test harness_engine::tests::core::multi_turn_phase_processes_multiple_ordered_actions ... ok
+test harness_engine::tests::core::multiple_sequential_runs_reuse_session_and_reset_run_state ... ok
+test harness_engine::tests::core::non_tool_action_failures_emit_specific_failed_event_types ... ok
+test harness_engine::tests::core::persistence_review_complete_is_rejected_in_normal_phase_before_dispatch ... ok
+test harness_engine::tests::core::phase_completion_output_can_use_latest_safe_prior_assistant ... ok
+test harness_engine::tests::core::phase_completion_output_rejects_prior_assistant_after_action_result ... ok
+test harness_engine::tests::core::phase_failure_policy_can_abort_or_handoff ... ok
+test harness_engine::tests::core::phase_scoped_tool_candidates_are_active_only_for_matching_phase ... ok
+test harness_engine::tests::core::post_action_assistant_intention_is_not_promoted_to_output ... ok
+test harness_engine::tests::core::prior_phase_assistant_content_does_not_leak_to_terminal_phase ... ok
+test harness_engine::tests::core::rejects_starting_second_run_while_pending_approval_without_mutating_active_run ... ok
+test harness_engine::tests::core::report_and_events_include_phase_transition_action_and_usage_data ... ok
+test harness_engine::tests::core::retry_exhaustion_tool_policies_route_terminal_status ... ok
+test harness_engine::tests::core::run_report_includes_mcp_runtime_summaries_and_import_details ... ok
+test harness_engine::tests::core::run_report_uses_the_selected_agent_identity_and_marks_missing_identity_unknown ... ok
+test harness_engine::tests::core::runtime_limits_cover_model_action_tool_and_repair_exhaustion ... ok
+test harness_engine::tests::core::schema_valid_tool_domain_failure_is_returned_to_phase_transcript ... ok
+test harness_engine::tests::core::skill_resource_content_is_loaded_on_demand_and_phase_local ... ok
+test harness_engine::tests::core::supports_cycles_and_phase_reentry ... ok
+test harness_engine::tests::core::terminal_tool_failure_status_does_not_retry ... ok
+test harness_engine::tests::core::tool_call_repair_limit_exhaustion_fails_before_dispatch ... ok
+test harness_engine::tests::core::tool_retry_counts_additional_attempts_after_initial_failure ... ok
+test harness_engine::tests::core::two_tools_preserve_order_and_validate_against_each_tool_schema ... ok
+test harness_engine::tests::core::unavailable_tool_is_suppressed_from_effective_phase ... ok
+test harness_engine::tests::core::unresolved_approval_terminalizes_as_approval_required_when_not_retained ... ok
+
+test result: ok. 57 passed; 0 failed; 0 ignored; 0 measured; 1133 filtered out; finished in 0.06s
+

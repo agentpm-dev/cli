@@ -1,0 +1,35 @@
+[
+  {
+    "omitted": null,
+    "command": [
+      "agentpm",
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "omitted": "agents",
+    "command": [
+      "agentpm",
+      "lint",
+      "--strict"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 agent.json\n  [ERROR] [APDS-ID-003] Missing required field \"agents\".\n        at instance /template/dependencies\n        vs schema  /properties/template/properties/dependencies/required\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "omitted": "tools",
+    "command": [
+      "agentpm",
+      "lint",
+      "--strict"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 agent.json\n  [ERROR] [APDS-ID-003] Missing required field \"tools\".\n        at instance /template/dependencies\n        vs schema  /properties/template/properties/dependencies/required\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  }
+]

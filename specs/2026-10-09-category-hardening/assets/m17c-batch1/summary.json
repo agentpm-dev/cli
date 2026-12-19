@@ -1,0 +1,146 @@
+{
+  "milestone": "M17C Batch 1",
+  "status": "Batch 1 complete: builder verification, review, visual/editorial acceptance and CI passed; PRs merged",
+  "date": "2026-12-13",
+  "pull_requests": {
+    "registry": {
+      "number": 150,
+      "url": "https://github.com/agentpm-dev/registry/pull/150",
+      "reviewed_head": "86783baf5cc339f277375fb570a9593625fe8c01",
+      "base": "a7e575f4509fc5ee1359e9f3a806a9a0d6e61879",
+      "state": "merged",
+      "merge_commit_sha": "40182bbc9dd0aaecaa2fc0456b909502088a9739"
+    },
+    "cli": {
+      "number": 141,
+      "url": "https://github.com/agentpm-dev/cli/pull/141",
+      "reviewed_head": "eb3c2e1ff56fb1bb9e1cb16a850273f9db411763",
+      "base": "784c7ce880175b9f5166df6f0a39b7a5352ad695",
+      "state": "merged",
+      "merge_commit_sha": "b2f705c8365b3b5cfcd9796a6729f7c9d3444f07"
+    }
+  },
+  "integration": {
+    "registry_branch": "feature/category-hardening",
+    "cli_branch": "feature/category-hardening",
+    "web_branch": "feature/category-hardening",
+    "remote_prs": "Merged by owner into feature/category-hardening; merge commits independently observed by fetch",
+    "integration_changes": "Committed/pushed/merged by owner; local checkouts synchronized; closeout records updated locally"
+  },
+  "source": {
+    "edition": "v0.2",
+    "revision": "m17c-batch1-001",
+    "digest": "1865516ea73387a1f8e78fcc9bdb18e599eb10da00609ef0526b1b7ae3b3de0d",
+    "pages": 86,
+    "unfinished_scaffolds": 75,
+    "all_six_concepts_authored": true,
+    "public_latest": "v0.1",
+    "publication_state": "staged",
+    "edition_compiler": "agentpm-docs-edition-3",
+    "guide_recipes": "unchanged"
+  },
+  "checks": {
+    "web_full": {
+      "passed": 1201,
+      "files": 151
+    },
+    "registry_full": {
+      "passed": 1106,
+      "skipped": 236,
+      "subtests": 623
+    },
+    "docs_postgresql": {
+      "passed": 51,
+      "subtests": 401,
+      "driver": "psycopg"
+    },
+    "docs_components_after_copy_edit": {
+      "passed": 36
+    },
+    "final_table_reflow_ssr": {
+      "passed": 17
+    },
+    "typecheck": "passed",
+    "lint": "passed; five existing warnings",
+    "build": "passed in isolated temporary copy before final small copy/spacing changes",
+    "python_hooks": "formatter/lint/Bandit/pyupgrade and narrow mypy on four touched modules passed; no new full import-following mypy claim",
+    "browser": {
+      "engines": ["Chrome", "Firefox", "WebKit"],
+      "widths": [1440, 768, 390, 320],
+      "javascript": [true, false],
+      "combinations": 24,
+      "page_visits": 168,
+      "last_delta": "Shared table header top padding added after the matrix; targeted lint/typecheck passed.",
+      "boundary": "Actual SSR/interactive components, isolated Next/Clerk boundary. Native table keys tested in Chrome/Firefox; wheel/focus in WebKit, whose minimal native overflow control also ignores ArrowRight."
+    },
+    "diagram_provenance_followup": {
+      "platform_tests_passed": 11,
+      "lint": "passed",
+      "format": "passed",
+      "browser_matrix_rerun": false
+    },
+    "nested_composition_followup": {
+      "platform_tests_passed": 12,
+      "page_platform_capture_tests_passed": 17,
+      "typecheck": "passed",
+      "lint": "passed",
+      "format": "passed",
+      "browser_visits": 24,
+      "engines": ["Chrome", "Firefox", "WebKit"],
+      "javascript": [true, false],
+      "widths": [1440, 768, 390, 320]
+    },
+    "nested_chooser_followup": {
+      "browser_visits": 24,
+      "engines": ["Chrome", "Firefox", "WebKit"],
+      "javascript": [true, false],
+      "widths": [1440, 768, 390, 320]
+    },
+    "loop_heading_followup": {
+      "platform_and_fragment_tests_passed": 16,
+      "edition_compilation": "passed"
+    }
+  },
+  "owner_changes": [
+    "Reuse exact Trending KindLabel/Badge primitive instead of colored kind text.",
+    "Remove supplied-text/GitHub sentence from Agent Packages.",
+    "Keep comparison-table first column on one line; other columns may wrap.",
+    "Add top padding to shared Docs table headers.",
+    "Move diagram provenance into collapsed Source details disclosures.",
+    "Start each Composition parts-list item with its kind badge, removing leading A.",
+    "Link Component kinds directly to Artifact types #components-independently-reusable-parts.",
+    "Enclose referenced Component cards inside an Agent Package container using shared DocsDiagram.",
+    "Rename Composition heading to A Loop can further restrict access and update the historical alias target.",
+    "Start the Lifecycle roles-explanation sentence with its link, dropping The public website's."
+  ],
+  "pending": [
+    "Remaining M17C batches and full snippet register/runtime verification",
+    "Final M17C independent technical review and CI acceptance",
+    "Later explicit docs publication gate"
+  ],
+  "activity": "Builder performed read-only package metadata checks and local source/preview integration; owner committed/pushed and merged the PRs. No package publication, model calls or public docs promotion performed by builder.",
+  "owner_visual_acceptance": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "editorial_acceptance_inferred": false
+  },
+  "owner_editorial_acceptance": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation"
+  },
+  "batch_review": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "remaining_findings": 0,
+    "reviewer": "not explicitly named"
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "ci_run_details_independently_fetched": false
+  }
+}

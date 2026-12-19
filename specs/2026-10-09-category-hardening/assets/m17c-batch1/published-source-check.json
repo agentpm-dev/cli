@@ -1,0 +1,39 @@
+{
+  "agent": {
+    "name": "@zack/devwork-copilot",
+    "version": "0.1.11",
+    "kind": "agent"
+  },
+  "excerpt_matches_authored_declarations": true,
+  "captured_recipe_manifest_matches_current_exact_release": true,
+  "selected_dependencies": [
+    {
+      "name": "@zack/summarize-text",
+      "version": "0.1.11",
+      "kind": "tool",
+      "url": "https://api.agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/0.1.11",
+      "manifest_sha256": "daee9c19d910f5b357415a5d21179102bee2f4352565c5f03ad6579c56c197c7"
+    },
+    {
+      "name": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "kind": "skill",
+      "url": "https://api.agentpackagemanager.com/tools/6fc3b173-8bea-4486-b2cb-0dbddc6945c9/0.1.1",
+      "manifest_sha256": "40217b8fabbf9473bfbfb3db6c6265908ec1e3c4468ca76ef084bb893606a978"
+    },
+    {
+      "name": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "kind": "knowledge",
+      "url": "https://api.agentpackagemanager.com/tools/d9d0f329-dce5-4da0-b86b-75c9694c85c6/0.1.1",
+      "manifest_sha256": "f276a1730cd3c1ae5ad2a2061356968ccd4b9fffcb406c9623a8daa004c40ed5"
+    },
+    {
+      "name": "@zack/devwork-triage-loop",
+      "version": "0.1.1",
+      "kind": "loop",
+      "url": "https://api.agentpackagemanager.com/tools/b3a18958-5a80-4e14-bf2f-8cf5be32c316/0.1.1"
+    }
+  ],
+  "boundary": "Read-only public release metadata; no install or provider execution."
+}

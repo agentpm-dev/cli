@@ -1,0 +1,239 @@
+{
+  "heads": {
+    "agentpm": "1a079426c08c5dd64dd0bf007dafe498efd54f69",
+    "agentpm-api": "06849d6f457e21bf0dd3bb9bb43d0cc345c60c1e",
+    "agentpm-web": "505f36f0ca8849e568c1de80f5edff4a5843152d",
+    "agentpm-examples": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c"
+  },
+  "source_identity": "Head commits plus uncommitted builder integration; tested page digests below identify exact compiled content.",
+  "edition_digest": "b262bfd2c2283e1d644eb153c2d0168238073ba6b9bae2549c66303dd6ca42e1",
+  "revision": "m17c-batch5-workflows-001",
+  "pages": 85,
+  "unrelated_scaffolds": 52,
+  "checkpoint_a": {
+    "workflows.discover-packages": {
+      "slug": "workflows/discover-packages",
+      "type": "guide",
+      "sha256": "1a3a7eefa702362ae66de0dd74137f83c0e0084894f53d23db543ea802394aae",
+      "headings": [
+        {
+          "id": "discover-packages",
+          "text": "Discover packages",
+          "level": 1,
+          "source": "workflows/discover-packages.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-start-with-explore",
+          "text": "1. Start with Explore",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 9
+        },
+        {
+          "id": "2-open-a-package-and-select-a-release",
+          "text": "2. Open a package and select a release",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 21
+        },
+        {
+          "id": "3-inspect-what-matters-for-the-kind",
+          "text": "3. Inspect what matters for the kind",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 29
+        },
+        {
+          "id": "4-read-evidence-without-overinterpreting-it",
+          "text": "4. Read evidence without overinterpreting it",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 44
+        },
+        {
+          "id": "5-inspect-a-publishers-catalog",
+          "text": "5. Inspect a publisher's catalog",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 56
+        },
+        {
+          "id": "next-install-intentionally",
+          "text": "Next: install intentionally",
+          "level": 2,
+          "source": "workflows/discover-packages.mdx",
+          "line": 62
+        }
+      ]
+    },
+    "workflows.install-and-update": {
+      "slug": "workflows/install-and-update",
+      "type": "guide",
+      "sha256": "a660c9988e5de738788e679ba6a5b7d7efb7a2538fb81ebdd0e74ae1c9d936bb",
+      "headings": [
+        {
+          "id": "install-and-update",
+          "text": "Install and update",
+          "level": 1,
+          "source": "workflows/install-and-update.mdx",
+          "line": 1
+        },
+        {
+          "id": "two-ways-to-install",
+          "text": "Two ways to install",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 9
+        },
+        {
+          "id": "exact-versions-ranges-and-the-lockfile",
+          "text": "Exact versions, ranges and the lockfile",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 34
+        },
+        {
+          "id": "reuse-the-locked-graph",
+          "text": "Reuse the locked graph",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 63
+        },
+        {
+          "id": "update-deliberately",
+          "text": "Update deliberately",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 81
+        },
+        {
+          "id": "where-did-agentpm-put-the-packages",
+          "text": "Where did AgentPM put the packages?",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 96
+        },
+        {
+          "id": "what-installation-establishes",
+          "text": "What installation establishes",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 125
+        },
+        {
+          "id": "next-steps",
+          "text": "Next steps",
+          "level": 2,
+          "source": "workflows/install-and-update.mdx",
+          "line": 133
+        }
+      ]
+    }
+  },
+  "all_approved_batches_1_to_4_recipes_recordings_and_historical_v01_unchanged": true,
+  "legacy_routes": 59,
+  "legacy_fragment_targets": 715,
+  "installed_packages": [
+    {
+      "kind": "agent",
+      "name": "@zack/devwork-copilot",
+      "version": "0.1.11",
+      "integrity": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+      "manifest_sha256": "69416a199f7a2fca265c07075ab4f61cef01a8b32c3199d7bb7e73002d492cad",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "knowledge",
+      "name": "@zack/devwork-maintainer-guide",
+      "version": "0.1.1",
+      "integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+      "manifest_sha256": "cc31808a55352b5d612aa63f1cdc6f659d9dfa806ae39d316779fbc0e90c02dd",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "loop",
+      "name": "@zack/devwork-triage-loop",
+      "version": "0.1.1",
+      "integrity": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+      "manifest_sha256": "6a5e517f174f4ebeec0be9e6449b5cc9a7936f8b722316318c403c9b6615bf14",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "memory",
+      "name": "@zack/devwork-maintainer-state",
+      "version": "0.1.1",
+      "integrity": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+      "manifest_sha256": "276061ebb44def590dd02744ced4074f60c8cb7af4b389442be383bd30006b70",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "profile",
+      "name": "@zack/devwork-maintainer-style",
+      "version": "0.1.1",
+      "integrity": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+      "manifest_sha256": "e8d3f17fda852cc1f1e621386a196007061f54e43f444f07b0375a6db6e7dd7c",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "skill",
+      "name": "@zack/issue-triage-playbook",
+      "version": "0.1.1",
+      "integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+      "manifest_sha256": "3ce8936ec7242ce4fa812befc7dcc4750fdc0bab80ee7a6e841c4f120ff410fa",
+      "runtime": null,
+      "has_python_resolution": false
+    },
+    {
+      "kind": "tool",
+      "name": "@zack/github-issues",
+      "version": "0.1.2",
+      "integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+      "manifest_sha256": "f973319aac4de8166218f07f310c4c4e185075df759cefce2a549668302dd8d5",
+      "runtime": {
+        "type": "node",
+        "version": "20"
+      },
+      "has_python_resolution": false
+    },
+    {
+      "kind": "tool",
+      "name": "@zack/summarize-text",
+      "version": "0.1.11",
+      "integrity": "96d000097411d07263e8ba0daf126f2e82529c6577aa39aa2ca1f644450d2b89",
+      "manifest_sha256": "e8a0bc7428b6cbb2037fd2fb4e3f0e52671e8464736ee3e00e6081acc2998394",
+      "runtime": {
+        "type": "python",
+        "version": "3.11",
+        "dependencies": [
+          "openai>=1.51.0,<2"
+        ]
+      },
+      "has_python_resolution": true
+    }
+  ],
+  "observed_managed_python_path": ".agentpm/runtimes/python/zack/summarize-text/0.1.11/aarch64-apple-darwin/0ba4c20cd75692206d8afd5b499a3409c3d7d2f1e4761712154c4ff81250ed46/venv/bin/python",
+  "user_cache_source": {
+    "resolver_binary": "config::project_dirs().cache_dir()/runtimes/uv",
+    "author_resolution": "cache_dir()/python-resolutions",
+    "python_distribution_cache": "cache_dir()/python-index"
+  },
+  "eight_kind_ui_sources": [
+    "agentpm-web/src/lib/package-kinds.ts",
+    "agentpm-web/src/components/packages/SpecializedDetailFrame.tsx",
+    "agentpm-web/src/components/packages/HealthKindDetails.tsx"
+  ],
+  "discovery_sources": [
+    "agentpm-web/src/lib/explore-discovery.ts",
+    "agentpm-web/src/app/explore/ExploreFiltersRail.tsx",
+    "agentpm-api/tests/test_explore_browse.py",
+    "agentpm-api/tests/test_install_helpers.py",
+    "agentpm-api/tests/test_semver_resolver.py"
+  ],
+  "scope": "Only Checkpoint A builder-verified. B/C remain drafts; repaired 27 obsolete fragment targets, two wrong reference links and an unregistered CI block tag solely to allow full edition preview compilation."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "hook": "trailing_whitespace_fixer",
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "hook": "end_of_file_fixer",
+    "exit": 0,
+    "output": ""
+  },
+  {
+    "hook": "check_merge_conflict",
+    "exit": 0,
+    "output": ""
+  }
+]

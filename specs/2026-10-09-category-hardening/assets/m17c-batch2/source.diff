@@ -1,0 +1,512 @@
+diff --git a/docs/v0.2/_editorial/m17c-content-migration-ledger.md b/docs/v0.2/_editorial/m17c-content-migration-ledger.md
+index 1fdc733..65d0e86 100644
+--- a/docs/v0.2/_editorial/m17c-content-migration-ledger.md
++++ b/docs/v0.2/_editorial/m17c-content-migration-ledger.md
+@@ -38,10 +38,10 @@ The **primary destination** below comes from the current committed M17B v0.2 mig
+ | v0.1 source MDX | Primary v0.2 route | Status | Notes |
+ |---|---|---|---|
+ | `docs/v0.1/getting-started/introduction.mdx` | `concepts/agent-packages` | In progress (split) | Intro and AgentPM mental model moved to concepts; CLI install, discovery, Health and homepage curation still need owner-page migration. |
+-| `docs/v0.1/getting-started/quickstart.mdx` | `start/quickstart` | In progress (split) | Replaced Tool/SDK-oriented Quickstart with self-contained summary of revision-002 Try recipe. Prior authoring material moves to Build; independent Tool/SDK portions remain for Run & Integrate. Compiler/render and pin verification pending. |
+-| `docs/v0.1/getting-started/build-an-agent.mdx` | `start/build-an-agent-package` | Drafted for review | Incremental Build MDX retains complete authored manifest, local files, environment, preflight, headless Run and optional publishing pointer; exact runtime and CLI verification pending. |
+-| `docs/v0.1/getting-started/try-an-agent.mdx` | `start/try-an-agent-package` | Drafted for review | Immutable revision-002 Try recipe owns complete steps and first-run source; Quickstart uses the same exact recipe. Builder must compile, verify and render both distinct presentations. |
+-| `docs/v0.1/getting-started/start-from-a-template.mdx` | `start/from-a-template` | Drafted for review | Immutable revision-002 Template recipe owns selected release, standalone Tool shell workflow, credentials, output and next steps; verify original execution surface and commands. |
++| `docs/v0.1/getting-started/quickstart.mdx` | `start/quickstart` | In progress (split) | Compact summary shares exact Try revision-002 commands/files. Owner-requested prerequisite reduction is shared with the full Try recipe; substantive Tool/SDK examples are retained in run/node and run/python as explicitly illustrative pending their own batch. Installation-depth reference remains pending. |
++| `docs/v0.1/getting-started/build-an-agent.mdx` | `start/build-an-agent-package` | Builder verified; review pending | Released CLI 0.1.48: init, incremental Tool/Profile/Loop lint, final files, install, unchanged frozen replay, preflight and bounded headless handoff pass. No publication required. Text-exportable credentials include the retained historical component. |
++| `docs/v0.1/getting-started/try-an-agent.mdx` | `start/try-an-agent-package` | Builder verified; review pending | Same revision-002 recipe supplies complete Try and compact Quickstart. Real pinned Run returned handed_off after two Harness model calls and one summarize-text Tool call; all 25 trace events, exact files, provenance and annotated report are captured. |
++| `docs/v0.1/getting-started/start-from-a-template.mdx` | `start/from-a-template` | Builder verified; review pending | Exact cli-automation-worker@0.1.1 scaffold, lint, generated tests, Bash entrypoint and Daily Brief output verified from a fresh workspace using the corrected CLI; new prepares Python environments without a second install. No Harness Run. Bash-only credential presentation corrected. |
+ | `docs/v0.1/getting-started/sharing-agent-packages.mdx` | `workflows/share-an-agent-package` | Not started | Primary route identified; substantive migration and technical verification pending. |
+ | `docs/v0.1/getting-started/explore-the-registry.mdx` | `workflows/discover-packages` | Not started | Primary route identified; substantive migration and technical verification pending. |
+ | `docs/v0.1/agent.json/introduction.mdx` | `reference/manifest` | Not started | Primary route identified; substantive migration and technical verification pending. |
+@@ -155,6 +155,13 @@ approved for this batch; the two historical-source splits and remaining mileston
+ coverage are still incomplete. No public promotion or PR merge is implied.
+ 
+ 
++**Batch 1 CI and merge closeout (2026-12-13):** The owner confirms all CI passed
++and Registry #150 / CLI #141 were merged into `feature/category-hardening`. Local
++feature checkouts were synchronized to the observed merge commits. Batch 1 is
++complete; no new CI run details are inferred. The two partial historical-source
++splits and remaining M17C coverage remain open. No public edition was promoted
++by this closeout, and Batch 2 has not started.
++
+ ## Batch 2 — Start Here (editorial PR draft)
+ 
+ **Source branch:** `docs/m17c-batch2-start-here` based on `feature/category-hardening`. **Status:** editorially authored, integration/test evidence pending. Do not promote the public docs edition from this branch.
+@@ -175,4 +182,81 @@ coverage are still incomplete. No public promotion or PR merge is implied.
+ 
+ **Historical migration:** preserve all 58 tracked source rows. Batch 2 relocates earlier Quickstart Tool/SDK details to Run & Integrate rather than dropping them. The old Build/Quickstart anchors remap to the authored incremental guide; Try/Template recipe heading anchors stay stable. Verify with the actual M17B compiler and redirect tests.
+ 
+-**Truthfulness:** No headless run, snippet tests, real Registry API pin resolution, browser verification, Claude review or docs publication is asserted in this draft. All remain gates for Codex/owner to record.
++**Original editorial draft:** no execution or review was asserted at authoring time. The builder checkpoint below records subsequent execution; independent and owner acceptance remain separate gates.
++
++
++## Batch 2 builder checkpoint — 2026-12-14
++
++CLI PR #142 (`038e6c5e88c56fe69b90b4f59e113db1a27997e9`) and Registry PR #151
++(`e3b8e1f9db07ab9bda5e9c07c89f628181f6035e`) are checked out on
++`docs/m17c-batch2-start-here`, tracking the actual same-name remote branches.
++The saved Batch 1 closeout was preserved when resolving the ledger append overlap.
++
++All five Start Here pages compile within the 86-page staged edition; 73 other
++pages remain unfinished. Quickstart is a compact presentation of the same pinned
++Try recipe, with complete commands/files/cost/checks and a link to the full Try.
++Owner-directed prerequisite reductions and the preflight explanatory note are recipe-owned and shared by Quickstart and Try.
++Shell variants are explicit; the shell-first Template does not advertise native
++PowerShell execution. Revision-001 source/generated bytes and live selection files
++remain unchanged.
++
++Initial released CLI 0.1.48 execution verified the supplied-text Try and incremental Build flows. That recording exposed the hardcoded agent identity in the shared Run-report builder. The owner authorized correcting it and shipping the CLI fix in Release Band 6. The report now uses the selected identity from the existing runtime snapshot; headless persisted JSON, repeated machine Runs, TUI controller reports and lower-level missing identity are covered by regression checks.
++
++The current Try fixture uses that explicitly identified local CLI build, the exact revised natural prompt “Summarize this handoff for the next maintainer”, and the same pinned release. The first revised-prompt attempt completed handed_off in 8,200 ms with 6,915 reported Harness tokens, two Harness model calls and one completed summarize-text Tool call. The 25-event recording is complete; original recordings remain in CLI verification evidence. The selected identity is now correctly reported as @zack/devwork-copilot0.1.11. The corrected local build is not described as an already released binary.
++
++Build uses the same natural prompt framing. Its first revised-prompt Run rejected a Tool call missing the required text argument; a same-prompt retry completed handed_off in 2,340 ms with one model call and no Tool calls. Both outcomes are retained honestly. A particular Tool decision or paragraph is not guaranteed. Template scaffolding, explicit installation, lint, generated tests, Bash entrypoint and Daily Brief output passed from a fresh project. The initial missing managed environment was repaired with agentpm install --refresh, and the final clean-project guide succeeded with its explicit install step. No repository operation or publication was performed. Installations may have used cached Registry credentials and are not claimed as anonymous fresh-identity tests. Actual monetary cost was not reported, and model-backed Tool usage is additional to Harness token counts.
++
++The complete sanitized Try trace/report/prompt/config/context/executed recipe and
++provenance are edition-owned `_fixtures/maintainer-handoff` sources. Semantic
++artifact blocks retain exact bytes/digests, offer native downloads behind the same
++preview gate, and export full fenced text plus standalone files for Knowledge
++consumption. No public static asset route bypasses staging. The exact executed recipe snapshot and reviewed recipe digests match for the current fixture, and all file contents are compared with final compiler output. Trace redaction masks recognized content fields; it is not blanket string anonymization. The report retains structured answer fields, and local paths are sanitized separately. The obsolete identity-warning paragraph was removed after capturing the corrected Run.
++
++Consumer context is optional in Harness: an absent file warns and execution continues without injection. This guide deliberately includes it, clearly labeled “Save as maintainer-context.md”; the file grants no capability authorization. Shared prerequisites and the Knowledge preflight explanation are consistent on Quickstart and Try. Metadata begins collapsed. All MDX, recipe and fixture code boxes share copy/scroll controls and syntax highlighting, with full uncolored SSR/no-JS text. Local v1 starter overrides were migrated to ignored compiled local recipes, preserving their selections and leaving production selectors untouched.
++
++The 58-source ledger and all 703 historical fragment destinations are validated.
++Independent Node/Python Tool examples from old Quickstart are retained in their
++Run destinations, explicitly illustrative pending that later verification batch;
++no stale support-agent pin is advertised. The website audit records 32 incoming
++Docs links, keeping published/latest and concrete v0.1 semantics. Shared handoffs
++now preserve queries and dt/doc-article/top fragments. Homepage snippets are read
++by authored step, command role and shell instead of revision-specific snippet IDs.
++
++Detailed evidence, tests, limitations and local review URLs are in the paired CLI
++spec's `m17c-batch2-verification.md` and `assets/m17c-batch2/`. Builder browser
++coverage is an isolated real-component SSR/hydration fixture, not a Clerk login
++or native Windows/real-device/screen-reader certification. Owner confirmed the
++actual authorized local preview works after signing in. Batch 2 owner visual and
++editorial approval, independent review, hosted CI and remote merge are still open.
++Public latest remains v0.1; no edition promotion or full M17C closeout occurred.
++
++
++### Owner acceptance and Template creation correction — 2026-12-14
++
++The owner approves Batch 2 visual/editorial content except the Template setup issue, and authorizes its correction. The earlier explicit-install workaround above is superseded: `agentpm new` now uses the same consumer-aware Python selection, runtime validation and managed environment provisioning as `install`, before dependency-session finalization. Local/published Template tests cover direct and Agent-transitive Tools, real locked-wheel execution without a second install, bad hashes, missing metadata, selected-interpreter failure and generated-project cleanup. No-dependency scaffolds require neither Python nor uv. A fresh `@zack/cli-automation-worker@0.1.1` walkthrough passed new, lint, generated tests, the declared Bash workflow and output inspection with the Python environment already present immediately after new. The shared recipe/export no longer instructs a redundant install. This uses the local corrected CLI build; Release Band 6 must ship both CLI fixes and update guide minimum-version references to the actual released version before publication. Independent review and hosted CI remain open; v0.2 is still staged.
++
++### Owner-requested observed-trace enhancement — 2026-12-14
++
++The observed-path table remains ordinary authored MDX. It now sits with the full
++event trace and is progressively enhanced into a keyboard-accessible linked
++reader. Selecting a recorded sequence reveals its exact event records under the
++row and highlights the matching physical file lines. Sequence 20–21 maps to
++lines 17–18; sequence 30 maps to line 25. Links keep focus, announce selection,
++and scroll only the code pane. Both JSONL views remain single-line per event
++with horizontal scrolling. Native links and the entire trace remain usable
++without JavaScript; complete Markdown, fixture bytes and download hashes are
++unchanged. The web renderer rejects stale sequence/event-name annotations.
++`provenance.json` remains available under the clearer optional “How this example
++was recorded” explanation. The earlier owner visual/editorial approval predates
++this requested enhancement; no additional visual or assistive-technology
++acceptance is inferred. Independent review and hosted CI remain pending.
++
++### Batch 2 final owner and review acceptance — 2026-12-14
++
++The owner approves the final experience, including the linked trace reader, and
++reports Claude review passed with no findings. This supersedes the earlier
++Template/viewer acceptance exceptions and pending-review notes. Specific manual
++assistive-technology procedures are not inferred from the general approval.
++Hosted CI is still awaiting confirmation. Public latest remains v0.1, v0.2 stays
++staged, and remaining M17C batches and later publication gates remain open. No
++remote merge or CI run/SHA was independently inspected.
+diff --git a/docs/v0.2/docs.manifest.json b/docs/v0.2/docs.manifest.json
+index b2d4e81..59a3f1b 100644
+--- a/docs/v0.2/docs.manifest.json
++++ b/docs/v0.2/docs.manifest.json
+@@ -46,7 +46,8 @@
+       "view": "article",
+       "source_format": "mdx",
+       "source": "start/understand-your-first-run.mdx",
+-      "navigation_title": "Understand your first Run"
++      "navigation_title": "Understand your first Run",
++      "blocks_source": "start/understand-your-first-run.blocks.json"
+     },
+     {
+       "id": "start.build-an-agent-package",
+diff --git a/docs/v0.2/run/node.mdx b/docs/v0.2/run/node.mdx
+index 0f68886..738e66c 100644
+--- a/docs/v0.2/run/node.mdx
++++ b/docs/v0.2/run/node.mdx
+@@ -12,4 +12,31 @@ End-to-end Node Tool/Agent metadata/hosted Harness entry paths with goal choice
+ 
+ ## Use the tool from Node
+ 
+-This is an unfinished scaffold for the corresponding historical Quickstart section.
++The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.
++
++Use CLI 0.1.48+, SDK 0.1.18+, Node 20+ and a compatible Python 3.11+ interpreter, and `OPENAI_API_KEY` for the paid summarization request. Install the Tool in the workspace first; SDK loading does not install or repair dependencies.
++
++```bash
++agentpm install @zack/summarize-text@0.1.11
++pnpm add @agentpm/sdk@^0.1.18
++```
++
++Set the model credential in that terminal without committing it. For Node, use an ES module file (for example `example.mjs`). Then inspect this example:
++
++```ts
++import { load, loadAgent } from "@agentpm/sdk";
++
++const summarize = await load("@zack/summarize-text@0.1.11");
++const out = await summarize({ text: "AgentPM makes tools portable across stacks." });
++console.log(out);
++
++// Metadata inspection is separate from execution.
++const agent = await loadAgent("@zack/devwork-copilot@0.1.11");
++console.log(agent.resolvedTools);
++```
++
++The Tool executes through the CLI-managed subprocess runtime. Host language and Tool runtime can differ; required interpreters and installed environments still matter. A subprocess boundary does not establish a security sandbox.
++
++The final metadata inspection requires a separate `agentpm install @zack/devwork-copilot@0.1.11` beforehand. `loadAgent` / `load_agent` inspects the installed definition and resolved Tool identities; it does not start a Harness Run. This replaces the unresolved historical `support-agent@0.1.0` example without treating a missing package as runnable.
++
++For a complete tested Agent Package path, use [Try an Agent Package](/docs/v0.2/start/try-an-agent-package). For an owned local manifest and lockfile, use [Build an Agent Package](/docs/v0.2/start/build-an-agent-package).
+diff --git a/docs/v0.2/run/python.mdx b/docs/v0.2/run/python.mdx
+index 41c1d9d..ff1070e 100644
+--- a/docs/v0.2/run/python.mdx
++++ b/docs/v0.2/run/python.mdx
+@@ -12,4 +12,31 @@ End-to-end Python Tool/Agent metadata/hosted Harness entry paths with goal choic
+ 
+ ## Use the tool from Python
+ 
+-This is an unfinished scaffold for the corresponding historical Quickstart section.
++The independent Tool path from the previous Quickstart is retained here. This section is an **illustrative SDK example pending the Run & Integrate verification batch**, not a requirement to use Harness or create an Agent Package.
++
++Use CLI 0.1.48+, SDK 0.1.18+, a compatible Python 3.11+ interpreter, and `OPENAI_API_KEY` for the paid summarization request. Install the Tool in the workspace first; SDK loading does not install or repair dependencies.
++
++```bash
++agentpm install @zack/summarize-text@0.1.11
++python3 -m pip install "agentpm>=0.1.18"
++```
++
++Set the model credential in that terminal without committing it. Use a Python virtual environment for the host SDK. Then inspect this example:
++
++```python
++from agentpm import load, load_agent
++
++summarize = load("@zack/summarize-text@0.1.11")
++out = summarize({"text": "AgentPM makes tools portable across stacks."})
++print(out)
++
++# Metadata inspection is separate from execution.
++agent = load_agent("@zack/devwork-copilot@0.1.11")
++print(agent["resolvedTools"])
++```
++
++The Tool executes through the CLI-managed subprocess runtime. Host language and Tool runtime can differ; required interpreters and installed environments still matter. A subprocess boundary does not establish a security sandbox.
++
++The final metadata inspection requires a separate `agentpm install @zack/devwork-copilot@0.1.11` beforehand. `loadAgent` / `load_agent` inspects the installed definition and resolved Tool identities; it does not start a Harness Run. This replaces the unresolved historical `support-agent@0.1.0` example without treating a missing package as runnable.
++
++For a complete tested Agent Package path, use [Try an Agent Package](/docs/v0.2/start/try-an-agent-package). For an owned local manifest and lockfile, use [Build an Agent Package](/docs/v0.2/start/build-an-agent-package).
+diff --git a/docs/v0.2/start/build-an-agent-package.mdx b/docs/v0.2/start/build-an-agent-package.mdx
+index 8da4313..dba55b0 100644
+--- a/docs/v0.2/start/build-an-agent-package.mdx
++++ b/docs/v0.2/start/build-an-agent-package.mdx
+@@ -8,7 +8,7 @@ scaffold: false
+ 
+ In this guide you'll create an Agent Package that prepares a maintainer handoff from a supplied issue note. Unlike [Try an Agent Package](/docs/v0.2/start/try-an-agent-package), where you install someone else's published system, **you'll own the definition and choose its reusable parts**.
+ 
+-An **Agent Package** is a versioned definition of an authored agent system. Its reusable parts are called **Components**. We'll add only three: a Tool that can summarize text, an Instruction Profile that provides behavioral guidance, and a Loop that describes a workflow.
++An **Agent Package** is a versioned definition of an authored agent system. Its reusable parts are called **Components**. We'll add only three: a **Tool** that can summarize text, an **Instruction Profile** that provides behavioral guidance, and a **Loop** that defines phases and transitions.
+ 
+ You'll end with a valid local definition, installed dependencies and an optional first Run through **Harness**, AgentPM's built-in Runner. Publishing to the Registry is **not** required.
+ 
+@@ -71,7 +71,7 @@ An **Instruction Profile** describes the intended role, objectives and behaviora
+ 
+ For our first task, we want a concise handoff that names the issue, workaround and next action. The Profile is part of the authored definition, but it is not a program you execute independently.
+ 
+-## 4. Add a workflow
++## 4. Add a Loop
+ 
+ A **Loop** describes phases, possible outcomes and transitions. Harness needs a compatible Loop to execute an Agent Package.
+ 
+@@ -101,7 +101,7 @@ Add a `bindings` object:
+ 
+ Bindings don't create new dependencies, override Loop restrictions or run Tools automatically. They describe intended participation using package identities that the definition already declares.
+ 
+-The `consumer_context` file is supplied by the workspace at execution time. Create `maintainer-context.md` alongside `agent.json`:
++Consumer context is **optional**. This example uses `maintainer-context.md` for workspace guidance, but Harness can run without it. To follow this example, create the file alongside `agent.json`:
+ 
+ ```text
+ Work only from the supplied note. Prepare a concise handoff with the problem,
+@@ -195,21 +195,23 @@ Harness needs a supported model and a local runtime environment. Save `agentpm.h
+ }
+ ```
+ 
++This trace policy redacts recognized content fields; it does not hide every string in the report or terminal answer. Review saved files before sharing them.
++
+ Set the OpenAI credential **in your terminal**, not in `agent.json` or the config file. Choose the syntax for your shell.
+ 
+ **Bash (macOS/Linux/WSL):**
+ 
+-```bash
++```bash title="Set model credential"
+ export OPENAI_API_KEY='your-key'
+ ```
+ 
+ **PowerShell (native Windows):**
+ 
+-```powershell
++```powershell title="Set model credential"
+ $env:OPENAI_API_KEY='your-key'
+ ```
+ 
+-These command blocks are part of the source documentation so they remain available in the generated Markdown for text-only readers and AgentPM Developer.
++The PowerShell example shows credential syntax only. The complete Build workflow above uses Bash or WSL. Keep the credential in the terminal used to run Harness.
+ 
+ Check local readiness before executing:
+ 
+@@ -224,7 +226,7 @@ Preflight inspects the Runner's support and environment; it does **not** run the
+ Create `prompt.txt` in the workspace:
+ 
+ ```text
+-Prepare a concise maintainer handoff: Changing search filters sometimes hides
++Summarize this handoff for the next maintainer: Changing search filters sometimes hides
+ all results on mobile and desktop. Refreshing restores them. We need a regression
+ test before merging a fix. Explain the problem, workaround and next action using
+ only this note.
+@@ -244,10 +246,12 @@ An appropriate result should mention the disappearing results, refresh workaroun
+ cat first-run.json
+ ```
+ 
+-A terminal status such as `handed_off` may be an appropriate successful outcome if the next task belongs to a maintainer; a provider error or limit failure is not success. The report and associated event trace show what actually happened—don't infer Tool execution from the fact that one was installed.
++A terminal status such as `handed_off` may be an appropriate successful outcome if the next task belongs to a maintainer; a provider error or limit failure is not success. The report and associated event trace show what actually happened; don't infer Tool execution from the fact that one was installed.
+ 
+ For help interpreting the outcome, read [Understand your first Run](/docs/v0.2/start/understand-your-first-run).
+ 
++To use the interactive terminal UI instead, run `agentpm harness --input-file prompt.txt` in the same configured workspace. This opens a new interactive session; it is optional after the headless Run.
++
+ ## 10. What can you change?
+ 
+ You now own `agent.json`, its local files and the authored behavior of your package. Try updating the description, input note or consumer context, then revalidate and rerun.
+diff --git a/docs/v0.2/start/understand-your-first-run.mdx b/docs/v0.2/start/understand-your-first-run.mdx
+index 194bb0d..2691cbd 100644
+--- a/docs/v0.2/start/understand-your-first-run.mdx
++++ b/docs/v0.2/start/understand-your-first-run.mdx
+@@ -28,7 +28,9 @@ The Try walkthrough installs a pinned published Agent Package, `@zack/devwork-co
+ 
+ The `agent.lock` file records installed package selections. That file is not the Run report, and installation does not mean any Tool was invoked.
+ 
+-The separate `agentpm.harness.json` file configures Harness for your environment, including the selected model, limits and trace settings. The `maintainer-context.md` file limits this example to the supplied note. A configured Runner uses the selected authored definition; it does not rewrite the published Agent Package.
++The separate `agentpm.harness.json` file configures Harness for your environment, including the selected model, limits and trace settings. A configured Runner uses the selected authored definition; it does not rewrite the published Agent Package.
++
++The optional `maintainer-context.md` file provides task-specific guidance: use the note supplied in the prompt to produce a concise maintainer handoff. These are instructions to the Agent, not enforced access restrictions.
+ 
+ A **Loop** describes the possible workflow phases and transitions. **Bindings** describe where declared Components participate. Neither forces every Component to be used on every Run. For deeper definitions, see [Composition](/docs/v0.2/concepts/composition).
+ 
+@@ -57,7 +59,7 @@ The report is structured JSON intended for inspection and programmatic use. Star
+ | Field | What to look for |
+ |---|---|
+ | `agent`, `loop_package` | The selected Agent Package and Loop identities |
+-| `preflight_status`, `diagnostics` | What local readiness checks reported |
++| `preflight_status`, `diagnostics` | Recorded report readiness fields; keep the separate preflight output for complete setup diagnostics |
+ | `terminal_status`, `terminal_output` | How the Run ended and what it returned |
+ | `phase_summaries` | Which phases were entered and their recorded outcomes |
+ | `action_summaries`, `tool_summaries` | Whether semantic actions or Tools actually ran |
+@@ -82,7 +84,7 @@ For a deeper walkthrough of these terms, read [Loops](/docs/v0.2/components/loop
+ 
+ Harness writes a JSONL trace when tracing is enabled. **JSONL** means *one JSON object per line*. Each line is an event, and the file preserves the recorded order.
+ 
+-The Try configuration uses `trace.level: "normal"` with `trace.content: "redacted"`. This makes the trace suitable for understanding the Run's structure while avoiding the assumption that every prompt or content field is exposed. Redaction does not remove the need to review traces before sharing them.
++The Try configuration uses `trace.level: "normal"` with `trace.content: "redacted"`. This redacts recognized content fields such as Tool arguments, Tool results and terminal-event output while retaining structural metadata. It is field-based redaction, not blanket removal of every string: the report can retain structured answer fields. Review reports and traces before sharing them.
+ 
+ Start by finding the path in the report's `trace_path`; don't guess a path from your Run ID. Open the file in a text editor, or inspect it with the command-line tools available in your environment.
+ 
+@@ -95,7 +97,7 @@ Event names are part of Harness's observability model. For a first Run, pay atte
+ | `run_started` | This Run began |
+ | `phase_started` | A particular workflow phase began |
+ | `model_request_completed` | A model request finished; this alone doesn't prove the task succeeded |
+-| `semantic_action_completed` | A requested semantic action completed, if one occurred |
++| `outcome_selected`, `transition_selected` | The chosen phase outcome and its destination |
+ | `phase_result_ready` | A phase reached an explicit result |
+ | `run_completed` | A successful terminal Run event; inspect the corresponding terminal status and output |
+ 
+@@ -109,11 +111,64 @@ For detailed event schemas, trace controls and machine consumers, see the [Harne
+ 
+ ## 6. Explore a complete verified trace (optional)
+ 
+-For this documentation edition, the complete maintainer-handoff fixture must come from **a real, bounded, headless Run of the pinned Try recipe**. It will be published with its sanitized `events.jsonl`, `report.json`, exact input, package/CLI/recipe revisions, trace policy, recorded outcome and an event-by-event written explanation.
++This example was recorded on **15 December 2026 UTC** using the CLI build identified in the fixture provenance (Rust SDK **0.1.17**), OpenAI `gpt-4o-mini`, `@zack/devwork-copilot@0.1.11` and the exact supplied-text prompt from `try-maintainer-handoff@revision-002`. It completed in **8,200 ms** with **two Harness model calls**, **6,915 reported tokens** (6,779 input and 136 output), **one completed Tool call** and terminal status **`handed_off`**. The report does not record monetary cost.
++
++The full normal/redacted trace has **25 recorded events**. Its original sequence numbers have gaps; the fixture preserves those numbers and all recorded events. Local absolute paths were sanitized, and recognized trace content fields were redacted by Harness. The report retains its structured final answer. The full provenance records file digests and the sanitization policy. Review your own traces before sharing them.
++
++### The observed path
++
++Recorded sequences refer to `session_sequence` in the events, not physical file line numbers. The trace preserves its sequence gaps.
++
++| Recorded sequence | Event | What happened |
++|---|---|---|
++| 1 | `run_started` | Harness began the supplied task. |
++| 5 | `tool_candidates_computed` | Two Tool candidates were available. Availability does not mean invocation. |
++| 13 | `phase_started` | The `inspect-issue` phase began. |
++| 18 | `model_request_completed` | The first model response proposed an `agentpm_tool` action for `@zack/summarize-text`. A proposal alone does not establish execution. |
++| 20–21 | `tool_invoked`, `tool_completed` | Harness invoked the summarization Tool and recorded successful completion. |
++| 25 | `model_request_completed` | After receiving the Tool result, the model proposed `phase_completion` with outcome `handoff`. |
++| 26–27 | `outcome_selected`, `phase_result_ready` | The phase completed with `handoff`. |
++| 28 | `transition_selected` | The Loop selected `$handoff`. |
++| 29 | `run_completed` | Harness returned `handed_off` with the problem, workaround and next action. |
++| 30 | `session_usage_updated` | Usage confirmed two Harness model calls, one Tool call and zero Knowledge, Memory or embedding requests. |
++
++### Full event trace
++
++<DocsBlock id="fixture-events-jsonl" />
++
++The answer covered the disappearing search results, refresh workaround and regression test. Only **one phase** ran; this example did not traverse the entire Loop, read a repository or modify Memory. `action_summaries` and `tool_summaries` both record the completed `@zack/summarize-text` invocation.
++
++The model chose the Tool naturally from the summarization request. Future Runs can take a different path; a good handoff does not require a Tool call every time. The provider's `finish_reason: "tool_calls"` is not sufficient evidence by itself. Here, the separate `tool_invoked` and `tool_completed` events establish that a Tool actually ran.
++
++The reported token totals cover Harness model requests. A model-backed Tool can make its own paid requests; do not treat the Harness totals as a complete bill for the workflow.
++
++### Recorded report
++
++<DocsBlock id="fixture-report-json" />
++
++### Exact prompt
++
++<DocsBlock id="fixture-starter-prompt-txt" />
++
++### Harness configuration
++
++<DocsBlock id="fixture-agentpm-harness-json" />
++
++### Supplied consumer context
++
++<DocsBlock id="fixture-maintainer-context-md" />
++
++### Executed recipe snapshot
++
++<DocsBlock id="fixture-executed-recipe-json" />
++
++### How this example was recorded
++
++The optional `provenance.json` file records the package and CLI build, model, input files, sanitization and file hashes used to capture this example. You do not need it to follow the Run.
+ 
+-The fixture is **not yet included in this editorial draft**. Until the verified files are produced and inspected, this page deliberately makes no claim about which specific phases, model calls or Tools occurred in a recorded example. The integration checklist for this batch requires capturing the fixture and adding its durable, accessible source links and annotated events before approval.
++<DocsBlock id="fixture-provenance-json" />
+ 
+-You can still understand your own Run using the report and trace steps above.
++You can [read the recorded report](#recorded-report) or [inspect the full event trace](#full-event-trace) independently. Each file can be downloaded or read as complete structured text; no screenshot or browser script is needed to interpret it.
+ 
+ ## 7. What to explore next
+ 
+diff --git a/guide-recipes/template-daily-brief/revision-002.json b/guide-recipes/template-daily-brief/revision-002.json
+index 8a297cf..6a3aa8f 100644
+--- a/guide-recipes/template-daily-brief/revision-002.json
++++ b/guide-recipes/template-daily-brief/revision-002.json
+@@ -50,7 +50,7 @@
+     {
+       "id": "scaffold",
+       "title": "Create your project",
+-      "explanation": "Choose the pinned public Template and create an owned workspace with agentpm new. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.",
++      "explanation": "Choose the pinned public Template and create an owned workspace with `agentpm new`. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.",
+       "check": "Enter the generated directory before running later commands.",
+       "actions": [
+         {
+@@ -62,7 +62,7 @@
+     {
+       "id": "prepare-1",
+       "title": "Inspect and test the generated project",
+-      "explanation": "Inspect agent.json, the generated README and the declared shell script. The generated workspace uses two standalone Tools rather than an Agent Package with Harness. Lint and the generated tests check the scaffold without making a model request.",
++      "explanation": "Review `agent.json`, the generated README and the declared shell script. `agentpm new` installs the declared dependencies and prepares the Python Tool environments. Lint the generated project and run its tests before continuing; these checks do not make a model request.",
+       "check": "Review the output before continuing.",
+       "actions": [
+         {
+@@ -176,5 +176,8 @@
+   "next_pages": [
+     "templates.workspace",
+     "templates.author"
++  ],
++  "execution_shells": [
++    "bash"
+   ]
+ }
+diff --git a/guide-recipes/try-maintainer-handoff/revision-002.json b/guide-recipes/try-maintainer-handoff/revision-002.json
+index 738824f..d566e93 100644
+--- a/guide-recipes/try-maintainer-handoff/revision-002.json
++++ b/guide-recipes/try-maintainer-handoff/revision-002.json
+@@ -10,9 +10,7 @@
+   "prerequisites": [
+     "A terminal on macOS or Linux (Homebrew) or Windows (Scoop and PowerShell). If you work in WSL, install and run AgentPM inside WSL; do not mix WSL and native Windows installations. Choose only the commands for your shell.",
+     "A compatible local Python 3.11+ and Node 20+ runtime for this selected Agent Package and its dependencies. The CLI installation and version check are shown below.",
+-    "An OpenAI API key with access to gpt-4o-mini. The example calls a paid model. If a model-backed Tool is invoked, its own usage can add cost.",
+-    "The first task uses supplied text, not a GitHub repository. No GITHUB_TOKEN or permission to read/write a repository is needed. Avoid using private notes for your first run.",
+-    "A preflight may report limited Knowledge support for this release's illustrative embeddings; this task doesn't request Knowledge retrieval or Memory changes. Read any diagnostics rather than treating the warning as a guaranteed failure."
++    "An OpenAI API key with access to gpt-4o-mini. The example calls a paid model. If a model-backed Tool is invoked, its own usage can add cost."
+   ],
+   "cost_note": "This is a paid model-backed example. For the short supplied task with gpt-4o-mini, the existing example's budget estimate is under US$0.01, not a guarantee: provider pricing, model usage and optional model-backed Tool calls can change the actual charge.",
+   "expected_outcome": "A concise handoff that identifies disappearing search results, the refresh workaround and the missing regression test. The agent may finish without invoking a Tool. Check the terminal status and recorded report: a handed_off status can be an appropriate successful outcome when the next action belongs to a maintainer; provider or limit failures are not success.",
+@@ -30,7 +28,7 @@
+       "max_model_calls_per_phase": 3,
+       "max_actions_per_phase": 4
+     },
+-    "prompt": "Prepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
++    "prompt": "Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
+     "consumer_context": "This workspace is for reviewing supplied maintainer notes. It has no authorization to fetch GitHub data or perform repository writes. Use only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.",
+     "workspace": "agentpm-starter"
+   },
+@@ -141,18 +139,19 @@
+           "type": "harness-preflight"
+         }
+       ],
+-      "optional": false
++      "optional": false,
++      "note": "This example can run with a limited Knowledge-support warning."
+     },
+     {
+       "id": "run",
+       "title": "Run the supplied task",
+       "explanation": "Save the supplied prompt to starter-prompt.txt, then execute one headless Harness Run from the same workspace. The result is based only on the note in the prompt. Harness writes a structured report at first-run.json and a JSONL event trace in the local runtime state directory.",
+-      "check": "Inspect the report for the actual terminal status; provider and limit failures are not success.",
++      "check": "Inspect first-run.json for the actual terminal status; provider and limit failures are not success.",
+       "actions": [
+         {
+           "type": "write-file",
+           "path": "starter-prompt.txt",
+-          "content": "Prepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
++          "content": "Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.",
+           "role": "source-file",
+           "language": "text"
+         },
+@@ -193,7 +192,7 @@
+         {
+           "type": "inspect-output",
+           "snippet": {
+-            "id": "agent.report",
++            "id": "agent.report.bash",
+             "text": "cat first-run.json",
+             "role": "command",
+             "language": "bash",
+@@ -202,6 +201,19 @@
+             "status": "compiled",
+             "working_directory": "."
+           }
++        },
++        {
++          "type": "inspect-output",
++          "snippet": {
++            "id": "agent.report.powershell",
++            "text": "Get-Content first-run.json",
++            "role": "command",
++            "language": "powershell",
++            "shell": "powershell",
++            "source": "try-maintainer-handoff@revision-002",
++            "status": "compiled",
++            "working_directory": "."
++          }
+         }
+       ],
+       "optional": false
+@@ -222,5 +234,9 @@
+   "next_pages": [
+     "start.understand-your-first-run",
+     "start.build-an-agent-package"
++  ],
++  "execution_shells": [
++    "bash",
++    "powershell"
+   ]
+ }

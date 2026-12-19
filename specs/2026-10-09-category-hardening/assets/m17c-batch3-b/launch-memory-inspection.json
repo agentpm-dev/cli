@@ -1,0 +1,237 @@
+{
+  "build_metadata": {
+    "agentpm_version": "0.1.48",
+    "built_at": "2026-12-16T18:29:55Z",
+    "contract_count": 3,
+    "contracts_hash": "sha256:bb9575d330ee3eb95b8b21efecb72524b36e724eab853636d946de002fb1abd5",
+    "contracts_index_hash": "sha256:4abfe0b4227807564c957d5ba396a8f6f197358aa3a21dac7ee2f9108a3c5fc0",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:2076eb9110d8e7060dd05acea046530de86beab08a5ee713fa512444d932c785",
+    "source_manifest_hash": "sha256:f822c23b559dff67efed8cd29058124217adcd63700b342ec1f693b47cd15d68",
+    "source_schemas": [
+      {
+        "path": "schemas/entry.schema.json",
+        "sha256": "sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e"
+      }
+    ],
+    "source_schemas_hash": "sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734",
+    "type": "agentpm-memory-contracts"
+  },
+  "contract_index": {
+    "contracts": [
+      {
+        "model": "sequence",
+        "path": "memory/contracts/activity.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "activity"
+      },
+      {
+        "model": "collection",
+        "path": "memory/contracts/findings.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "findings"
+      },
+      {
+        "model": "document",
+        "path": "memory/contracts/status.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "status"
+      }
+    ],
+    "format_version": 1,
+    "type": "agentpm-memory-contract-index"
+  },
+  "contracts": [
+    {
+      "available": true,
+      "model": "sequence",
+      "path": "memory/contracts/activity.entry.schema.json",
+      "record_type": "entry",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358",
+      "source_schema": "schemas/entry.schema.json",
+      "space": "activity"
+    },
+    {
+      "available": true,
+      "model": "collection",
+      "path": "memory/contracts/findings.entry.schema.json",
+      "record_type": "entry",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153",
+      "source_schema": "schemas/entry.schema.json",
+      "space": "findings"
+    },
+    {
+      "available": true,
+      "model": "document",
+      "path": "memory/contracts/status.entry.schema.json",
+      "record_type": "entry",
+      "schema_version": "1.0.0",
+      "sha256": "sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd",
+      "source_schema": "schemas/entry.schema.json",
+      "space": "status"
+    }
+  ],
+  "expected_build_metadata": {
+    "agentpm_version": "0.1.48",
+    "built_at": "2026-12-16T18:29:55Z",
+    "contract_count": 3,
+    "contracts_hash": "sha256:bb9575d330ee3eb95b8b21efecb72524b36e724eab853636d946de002fb1abd5",
+    "contracts_index_hash": "sha256:4abfe0b4227807564c957d5ba396a8f6f197358aa3a21dac7ee2f9108a3c5fc0",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:2076eb9110d8e7060dd05acea046530de86beab08a5ee713fa512444d932c785",
+    "source_manifest_hash": "sha256:f822c23b559dff67efed8cd29058124217adcd63700b342ec1f693b47cd15d68",
+    "source_schemas": [
+      {
+        "path": "schemas/entry.schema.json",
+        "sha256": "sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e"
+      }
+    ],
+    "source_schemas_hash": "sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734",
+    "type": "agentpm-memory-contracts"
+  },
+  "expected_contract_index": {
+    "contracts": [
+      {
+        "model": "sequence",
+        "path": "memory/contracts/activity.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "activity"
+      },
+      {
+        "model": "collection",
+        "path": "memory/contracts/findings.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "findings"
+      },
+      {
+        "model": "document",
+        "path": "memory/contracts/status.entry.schema.json",
+        "record_type": "entry",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd",
+        "source_schema": "schemas/entry.schema.json",
+        "space": "status"
+      }
+    ],
+    "format_version": 1,
+    "type": "agentpm-memory-contract-index"
+  },
+  "kind": "memory",
+  "memory": {
+    "operations": {},
+    "record_types": {
+      "entry": {
+        "description": "A short project note.",
+        "schema": "schemas/entry.schema.json",
+        "version": "1.0.0"
+      }
+    },
+    "scopes": {
+      "project": {
+        "description": "The project whose records are retained."
+      }
+    },
+    "spaces": {
+      "activity": {
+        "capacity": null,
+        "constraints": {
+          "append_only": true
+        },
+        "description": "An ordered project activity log.",
+        "model": "sequence",
+        "record_types": [
+          "entry"
+        ],
+        "retention": {
+          "on_expire": "delete",
+          "ttl": "P30D"
+        },
+        "retrieval": {
+          "modes": [
+            "chronological"
+          ]
+        },
+        "scope": [
+          "project"
+        ]
+      },
+      "findings": {
+        "capacity": {
+          "max_records": 50
+        },
+        "constraints": null,
+        "description": "Distinct research findings for the project.",
+        "model": "collection",
+        "record_types": [
+          "entry"
+        ],
+        "retention": null,
+        "retrieval": {
+          "modes": [
+            "filter",
+            "full_text"
+          ]
+        },
+        "scope": [
+          "project"
+        ]
+      },
+      "status": {
+        "capacity": null,
+        "constraints": null,
+        "description": "The current project status.",
+        "model": "document",
+        "record_types": [
+          "entry"
+        ],
+        "retention": null,
+        "retrieval": {
+          "modes": [
+            "key"
+          ]
+        },
+        "scope": [
+          "project"
+        ]
+      }
+    }
+  },
+  "mismatches": [],
+  "name": "launch-memory",
+  "source_schemas": [
+    {
+      "exists": true,
+      "path": "schemas/entry.schema.json",
+      "record_type": "entry",
+      "sha256": "sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e"
+    }
+  ],
+  "status": "fresh",
+  "target": {
+    "build_path": "/private$WORKSPACE/launch-memory/memory/build.json",
+    "contract_index_path": "/private$WORKSPACE/launch-memory/memory/contracts/index.json",
+    "input": ".",
+    "manifest_path": "/private$WORKSPACE/launch-memory/./agent.json",
+    "package_root": "/private$WORKSPACE/launch-memory"
+  },
+  "version": "0.1.0"
+}

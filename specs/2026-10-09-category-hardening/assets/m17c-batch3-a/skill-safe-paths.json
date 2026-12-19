@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "path": "../SKILL.md",
+      "exit": 1,
+      "output": "\u2717 agent.json\n  [ERROR] [APDS-ID-004] Value must match pattern ^(?!/)(?!\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$.\n        at instance /skill/entrypoint\n        vs schema  /properties/skill/properties/entrypoint/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\nError: Lint failed\n"
+    },
+    {
+      "path": "/tmp/SKILL.md",
+      "exit": 1,
+      "output": "\u2717 agent.json\n  [ERROR] [APDS-ID-004] Value must match pattern ^(?!/)(?!\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$.\n        at instance /skill/entrypoint\n        vs schema  /properties/skill/properties/entrypoint/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\nError: Lint failed\n"
+    },
+    {
+      "path": "C:\\SKILL.md",
+      "exit": 1,
+      "output": "\u2717 agent.json\n  [ERROR] [APDS-ID-004] Value must match pattern ^(?!/)(?!\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$.\n        at instance /skill/entrypoint\n        vs schema  /properties/skill/properties/entrypoint/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\nError: Lint failed\n"
+    },
+    {
+      "path": "\\\\host\\share\\SKILL.md",
+      "exit": 1,
+      "output": "\u2717 agent.json\n  [ERROR] [APDS-ID-004] Value must match pattern ^(?!/)(?!\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$.\n        at instance /skill/entrypoint\n        vs schema  /properties/skill/properties/entrypoint/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\nError: Lint failed\n"
+    }
+  ],
+  "packaged_positive": "Dry-run: artifact created at target/agentpm/incident-review-0.1.0.tar.gz\n\u2713 README: \"README.md\" (sha256 443bc477a861e26d23e10520c0f950fbaa3bacb8b2669f3ee0092a5a4484085f)\n\u2713 Skill manual: \"SKILL.md\" (sha256 ca70cb1ac728347809d2c91df043d06790c3d20c79d70c7583b695c02099d18f)\n"
+}

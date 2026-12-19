@@ -1,0 +1,231 @@
+{
+  "cli": "0.1.48",
+  "cli_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "source_sha256": "042b2818b6c913df8a5abae4b0529fcd3b34c5998ddc9748a7e4a28a356ddb8e",
+  "receipts": [
+    {
+      "case": "released CLI",
+      "command": [
+        "agentpm",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    },
+    {
+      "case": "scaffold",
+      "command": [
+        "agentpm",
+        "init",
+        "--kind",
+        "loop",
+        "--name",
+        "handoff-loop",
+        "--description",
+        "Bounded incident handoff workflow"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/agent.json\nCreated /private$WORKSPACE/README.md\n",
+      "stderr": ""
+    },
+    {
+      "case": "complete authored example",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "local archive, no publication",
+      "command": [
+        "agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/handoff-loop-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 860c1adbfd2ec126cf03c1bde105d25c152a4b74d382dbdff1144c8f8eed757a)\n"
+    },
+    {
+      "case": "missing transition",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-002] phase `investigate` outcome `escalate` must declare exactly one transition\n        at instance /loop/transitions\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "ambiguous transition",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-002] phase `investigate` outcome `ready` must have exactly one transition (found 2)\n        at instance /loop/transitions\n  [ERROR] [APDS-LOOP-002] Duplicate phase/outcome transition.\n        at instance /loop/transitions/3\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "invalid destination",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-002] phase `summarize` is unreachable from entry_phase\n        at instance /loop/phases/1/id\n  [ERROR] [APDS-LOOP-002] transition destination `missing` must be a declared phase or supported terminal\n        at instance /loop/transitions/0/to\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "invalid entry",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-001] loop entry_phase `missing` must match a declared phase id\n        at instance /loop/entry_phase\n  [ERROR] [APDS-LOOP-002] loop must be able to reach at least one terminal outcome\n        at instance /loop/transitions\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "unreachable phase",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-002] phase `unreachable` is unreachable from entry_phase\n        at instance /loop/phases/2/id\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "explicit complete must be authored",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "explicit outcomes replace default complete",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-002] phase `investigate` outcome `ready` must declare exactly one transition\n        at instance /loop/transitions\n  [ERROR] [APDS-LOOP-002] transition outcome `complete` is not valid for phase `investigate`\n        at instance /loop/transitions/0/on\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "zero step limit",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-001] Schema constraint `minimum` was not satisfied.\n        at instance /loop/limits/max_steps\n        vs schema  /properties/loop/oneOf/1/properties/limits/properties/max_steps/minimum\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "optional checkpoint and error policy",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "invalid checkpoint phase",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-005] checkpoint target phase `missing` must match a declared phase id\n        at instance /loop/checkpoints/0/before_phase\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "fail_phase requires a phase failure policy",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-LOOP-006] phase_failure is required when tool_failure can fail the current phase\n        at instance /loop/error_policy/phase_failure\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "valid terminal $end",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "valid terminal $abort",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "valid terminal $handoff",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "bounded cycle with reachable handoff",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "restore final authored example",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    }
+  ]
+}

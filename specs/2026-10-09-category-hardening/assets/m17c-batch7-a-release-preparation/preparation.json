@@ -1,0 +1,907 @@
+[
+  {
+    "path": "skill-packages/incident-handoff-checklist",
+    "name": "@zack/incident-handoff-checklist",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "skill",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/incident-handoff-checklist-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 520fd31d8784f505d063eb09c5605102b70fa7b29c2dda7e1c57784f921c2649)\n\u2713 Skill manual: \"SKILL.md\" (sha256 6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/incident-handoff-checklist"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"incident-handoff-checklist-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:2dbca3fa6636663ab15c474a4b9ad2cfccfa5a02a99a185733290ed5d2b5c5fd\",\"artifact_size\":1962,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:781021537abe463d87cee6d6163e71eb04b195d947c452e160734ad16ae3f8fd\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Operational handoff checklist for incident updates, shift changes, and follow-through tracking.\",\"kind\":\"skill\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"incident-handoff-checklist\",\"readme\":\"README.md\",\"skill\":{\"entrypoint\":\"SKILL.md\",\"references\":[\"references/handoff-template.md\"]},\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"tools\":[],\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# incident-handoff-checklist\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`incident-handoff-checklist` is a publishable AgentPM Skill package for operational handoffs.\\n\\nIt is intentionally procedural-only. The point of this package is to show that a Skill can capture reusable know-how even when there is no tool to execute.\\n\\nUse it for:\\n- incident status handoffs between teammates or shifts\\n- drafting a concise operational update before paging in another team\\n- making sure ownership, next step, and risk are explicit before an agent stops\\n\\nThe core manual lives in [SKILL.md](SKILL.md). A reusable handoff skeleton lives in [references/handoff-template.md](references/handoff-template.md).\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Skill package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/skill-packages/incident-handoff-checklist).\\n\",\"path\":\"README.md\",\"sha256\":\"520fd31d8784f505d063eb09c5605102b70fa7b29c2dda7e1c57784f921c2649\"},\"sha256\":\"2dbca3fa6636663ab15c474a4b9ad2cfccfa5a02a99a185733290ed5d2b5c5fd\",\"size\":1962,\"skill_manual\":{\"content\":\"---\\nname: incident-handoff-checklist\\ndescription: Operational handoff checklist for incident updates, shift changes, and follow-through tracking.\\n---\\n\\n# Incident Handoff Checklist\\n\\nUse this Skill when an agent needs to leave behind a clear operational state for another person or another agent.\\n\\n## When to use this Skill\\n\\nReach for this checklist when:\\n- an incident is still active and ownership may change\\n- the current investigation window is ending\\n- a status update needs to summarize what is known, what is blocked, and what should happen next\\n- the agent has partial findings but should not keep exploring without human review\\n\\nDo not use this Skill for a polished incident retrospective. It is for live operational continuity.\\n\\n## Required output\\n\\nEvery handoff should make these seven points explicit:\\n\\n1. Current severity and customer impact.\\n2. Current owner.\\n3. What has already been checked.\\n4. What evidence matters most right now.\\n5. What is still unknown.\\n6. The single highest-priority next step.\\n7. Whether escalation, rollback, or stakeholder communication is pending.\\n\\n## Writing rules\\n\\n- Prefer short bullets over long paragraphs.\\n- Do not bury the current risk.\\n- If a decision is blocked by missing evidence, say exactly what evidence is missing.\\n- If the agent changed its confidence level during the investigation, say why.\\n- If there is no clear owner, say that explicitly instead of implying one.\\n\\n## Suggested structure\\n\\nUse the outline in [references/handoff-template.md](references/handoff-template.md) as the default shape.\\n\\n## Failure cases to avoid\\n\\n- Do not end with \\\"monitoring\\\" unless monitoring has a concrete owner and trigger.\\n- Do not say \\\"everything looks fine\\\" if any customer impact is still unknown.\\n- Do not mark an item as complete if it was only proposed.\\n- Do not hide unresolved questions inside a generic notes section.\\n\",\"path\":\"SKILL.md\",\"sha256\":\"6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07\"}},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/incident-handoff-checklist/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 520fd31d8784f505d063eb09c5605102b70fa7b29c2dda7e1c57784f921c2649)\n\u2713 Skill manual: \"SKILL.md\" (sha256 6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/incident-handoff-checklist/incident-handoff-checklist-0.1.1.tar.gz",
+      "sha256": "319bdf0818360d274734a113e9e8819bd281afe7b47c952e9d7ed765a188571a",
+      "members": [
+        "agent.json",
+        "SKILL.md",
+        "references/handoff-template.md",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/incident-handoff-checklist-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 10b96886198cbd1cb6b6e8aae9f6607b8d8f7d385db674d4ecf74680d024eb36)\n\u2713 Skill manual: \"SKILL.md\" (sha256 6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/incident-handoff-checklist"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"incident-handoff-checklist-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:319bdf0818360d274734a113e9e8819bd281afe7b47c952e9d7ed765a188571a\",\"artifact_size\":1964,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:781021537abe463d87cee6d6163e71eb04b195d947c452e160734ad16ae3f8fd\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Operational handoff checklist for incident updates, shift changes, and follow-through tracking.\",\"kind\":\"skill\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"incident-handoff-checklist\",\"readme\":\"README.md\",\"skill\":{\"entrypoint\":\"SKILL.md\",\"references\":[\"references/handoff-template.md\"]},\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"tools\":[],\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# incident-handoff-checklist\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`incident-handoff-checklist` is a publishable AgentPM Skill package for operational handoffs.\\n\\nIt is intentionally procedural-only. The point of this package is to show that a Skill can capture reusable know-how even when there is no tool to execute.\\n\\nUse it for:\\n\\n- incident status handoffs between teammates or shifts\\n- drafting a concise operational update before paging in another team\\n- making sure ownership, next step, and risk are explicit before an agent stops\\n\\nThe core manual lives in [SKILL.md](SKILL.md). A reusable handoff skeleton lives in [references/handoff-template.md](references/handoff-template.md).\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Skill package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/skill-packages/incident-handoff-checklist).\\n\",\"path\":\"README.md\",\"sha256\":\"10b96886198cbd1cb6b6e8aae9f6607b8d8f7d385db674d4ecf74680d024eb36\"},\"sha256\":\"319bdf0818360d274734a113e9e8819bd281afe7b47c952e9d7ed765a188571a\",\"size\":1964,\"skill_manual\":{\"content\":\"---\\nname: incident-handoff-checklist\\ndescription: Operational handoff checklist for incident updates, shift changes, and follow-through tracking.\\n---\\n\\n# Incident Handoff Checklist\\n\\nUse this Skill when an agent needs to leave behind a clear operational state for another person or another agent.\\n\\n## When to use this Skill\\n\\nReach for this checklist when:\\n- an incident is still active and ownership may change\\n- the current investigation window is ending\\n- a status update needs to summarize what is known, what is blocked, and what should happen next\\n- the agent has partial findings but should not keep exploring without human review\\n\\nDo not use this Skill for a polished incident retrospective. It is for live operational continuity.\\n\\n## Required output\\n\\nEvery handoff should make these seven points explicit:\\n\\n1. Current severity and customer impact.\\n2. Current owner.\\n3. What has already been checked.\\n4. What evidence matters most right now.\\n5. What is still unknown.\\n6. The single highest-priority next step.\\n7. Whether escalation, rollback, or stakeholder communication is pending.\\n\\n## Writing rules\\n\\n- Prefer short bullets over long paragraphs.\\n- Do not bury the current risk.\\n- If a decision is blocked by missing evidence, say exactly what evidence is missing.\\n- If the agent changed its confidence level during the investigation, say why.\\n- If there is no clear owner, say that explicitly instead of implying one.\\n\\n## Suggested structure\\n\\nUse the outline in [references/handoff-template.md](references/handoff-template.md) as the default shape.\\n\\n## Failure cases to avoid\\n\\n- Do not end with \\\"monitoring\\\" unless monitoring has a concrete owner and trigger.\\n- Do not say \\\"everything looks fine\\\" if any customer impact is still unknown.\\n- Do not mark an item as complete if it was only proposed.\\n- Do not hide unresolved questions inside a generic notes section.\\n\",\"path\":\"SKILL.md\",\"sha256\":\"6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07\"}},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/incident-handoff-checklist/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 10b96886198cbd1cb6b6e8aae9f6607b8d8f7d385db674d4ecf74680d024eb36)\n\u2713 Skill manual: \"SKILL.md\" (sha256 6d36c1aeca926f2c86583cd4ac57548b1f6fbff52da341e6dc7ede3960246b07)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "knowledge-packages/support-response-handbook",
+    "name": "@zack/support-response-handbook",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "knowledge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "knowledge",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "Knowledge build complete: support-response-handbook@0.1.1\nMode: context\nDocuments: 3\nTotal bytes: 4717\nContent hash: sha256:6d1bdc762b4469df4f2a320d223afad243245c6c8c8731ef63a64fdc27e23d58\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "knowledge",
+          "inspect",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "Knowledge: support-response-handbook@0.1.1\nTarget: .\nStatus: fresh\nManifest: agent.json\nMode: context\nManifest status: fresh\nDocuments: 3\nTotal bytes: 4717\nContent hash: sha256:6d1bdc762b4469df4f2a320d223afad243245c6c8c8731ef63a64fdc27e23d58\nDocument: knowledge/docs/response-principles.md\n  Content type: text/markdown\n  Role: context\n  Bytes: 1661\n  SHA256: sha256:8fe07112ebec2bee9824f6174e41d7324891796c6b49749c7c06bbf961baffd3\nDocument: knowledge/docs/escalation-guidelines.md\n  Content type: text/markdown\n  Role: reference\n  Bytes: 1868\n  SHA256: sha256:10184d5e21948b13fc2b0cc46bc1a9d38bd85c8c13e832e799ce563165d05b9d\nDocument: knowledge/docs/message-templates.md\n  Content type: text/markdown\n  Role: reference\n  Bytes: 1188\n  SHA256: sha256:5a1cfa37356dd484ed18b8100a8f5bd30550f84a7a4ed256b4f9a3c95fc60fd1\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-response-handbook-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 c7e244e227ff5fe2d435544c4eacbe61510e711b1d2e2262f45c0ab0b5cd154a)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-response-handbook"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-response-handbook-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:418303d1d5d2c75955e90842f425bc857c8fe0dcb9b578aeb12d612492159a06\",\"artifact_size\":3857,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:b5ae3e255658ee64451c73c769e56de05232ced599beb2955f456ca6b4e81b40\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Multi-file support response handbook for direct context loading across drafting, escalation, and customer messaging workflows.\",\"kind\":\"knowledge\",\"knowledge\":{\"context\":{\"content_hash\":\"sha256:6d1bdc762b4469df4f2a320d223afad243245c6c8c8731ef63a64fdc27e23d58\",\"document_count\":3,\"total_bytes\":4717},\"documents\":[{\"bytes\":1661,\"content_type\":\"text/markdown\",\"description\":\"Core support-response principles for tone, structure, and next-step clarity.\",\"path\":\"knowledge/docs/response-principles.md\",\"role\":\"context\",\"sha256\":\"sha256:8fe07112ebec2bee9824f6174e41d7324891796c6b49749c7c06bbf961baffd3\"},{\"bytes\":1868,\"content_type\":\"text/markdown\",\"description\":\"Escalation thresholds and handoff guidance for billing, outage, and account-risk cases.\",\"path\":\"knowledge/docs/escalation-guidelines.md\",\"role\":\"reference\",\"sha256\":\"sha256:10184d5e21948b13fc2b0cc46bc1a9d38bd85c8c13e832e799ce563165d05b9d\"},{\"bytes\":1188,\"content_type\":\"text/markdown\",\"description\":\"Reusable message patterns for acknowledgements, follow-ups, and escalation notices.\",\"path\":\"knowledge/docs/message-templates.md\",\"role\":\"reference\",\"sha256\":\"sha256:5a1cfa37356dd484ed18b8100a8f5bd30550f84a7a4ed256b4f9a3c95fc60fd1\"}],\"mode\":\"context\",\"provenance\":{\"builder\":{\"name\":\"agentpm-examples-manual-curation\",\"version\":\"2026-07-12\"},\"generated_at\":\"2026-07-12T00:00:00Z\",\"sources_manifest_path\":\"knowledge/provenance/sources-manifest.json\"}},\"license\":{\"spdx\":\"MIT\"},\"name\":\"support-response-handbook\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-response-handbook\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-response-handbook` is a publishable AgentPM Knowledge package for direct context loading in support workflows.\\n\\nIt is intentionally a multi-file `mode: \\\"context\\\"` example. The point of this package is to show that a Knowledge artifact can bundle reusable operational guidance without pretending that every retrieval problem needs embeddings or vector search.\\n\\nUse it for:\\n- drafting customer-facing replies with a consistent tone\\n- deciding when a thread should be escalated or handed off\\n- keeping response templates and support principles packaged together as one installable artifact\\n\\nThe package includes:\\n- [knowledge/docs/response-principles.md](knowledge/docs/response-principles.md)\\n- [knowledge/docs/escalation-guidelines.md](knowledge/docs/escalation-guidelines.md)\\n- [knowledge/docs/message-templates.md](knowledge/docs/message-templates.md)\\n- [knowledge/provenance/sources-manifest.json](knowledge/provenance/sources-manifest.json)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm knowledge build\\nagentpm knowledge inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Knowledge package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/support-response-handbook).\\n\",\"path\":\"README.md\",\"sha256\":\"c7e244e227ff5fe2d435544c4eacbe61510e711b1d2e2262f45c0ab0b5cd154a\"},\"sha256\":\"418303d1d5d2c75955e90842f425bc857c8fe0dcb9b578aeb12d612492159a06\",\"size\":3857,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-response-handbook/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 c7e244e227ff5fe2d435544c4eacbe61510e711b1d2e2262f45c0ab0b5cd154a)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/support-response-handbook/support-response-handbook-0.1.1.tar.gz",
+      "sha256": "c11f412831f81e66c141c1215401bdd739e7fffd5a2fc6b950c25f7ebb7624f6",
+      "members": [
+        "agent.json",
+        "knowledge/docs/response-principles.md",
+        "knowledge/docs/escalation-guidelines.md",
+        "knowledge/docs/message-templates.md",
+        "knowledge/provenance/sources-manifest.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-response-handbook-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 db6781660b67850157083c81a694039deac60e9c49110fcd46e7babd67bd0bfe)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-response-handbook"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-response-handbook-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:c11f412831f81e66c141c1215401bdd739e7fffd5a2fc6b950c25f7ebb7624f6\",\"artifact_size\":3859,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:b5ae3e255658ee64451c73c769e56de05232ced599beb2955f456ca6b4e81b40\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Multi-file support response handbook for direct context loading across drafting, escalation, and customer messaging workflows.\",\"kind\":\"knowledge\",\"knowledge\":{\"context\":{\"content_hash\":\"sha256:6d1bdc762b4469df4f2a320d223afad243245c6c8c8731ef63a64fdc27e23d58\",\"document_count\":3,\"total_bytes\":4717},\"documents\":[{\"bytes\":1661,\"content_type\":\"text/markdown\",\"description\":\"Core support-response principles for tone, structure, and next-step clarity.\",\"path\":\"knowledge/docs/response-principles.md\",\"role\":\"context\",\"sha256\":\"sha256:8fe07112ebec2bee9824f6174e41d7324891796c6b49749c7c06bbf961baffd3\"},{\"bytes\":1868,\"content_type\":\"text/markdown\",\"description\":\"Escalation thresholds and handoff guidance for billing, outage, and account-risk cases.\",\"path\":\"knowledge/docs/escalation-guidelines.md\",\"role\":\"reference\",\"sha256\":\"sha256:10184d5e21948b13fc2b0cc46bc1a9d38bd85c8c13e832e799ce563165d05b9d\"},{\"bytes\":1188,\"content_type\":\"text/markdown\",\"description\":\"Reusable message patterns for acknowledgements, follow-ups, and escalation notices.\",\"path\":\"knowledge/docs/message-templates.md\",\"role\":\"reference\",\"sha256\":\"sha256:5a1cfa37356dd484ed18b8100a8f5bd30550f84a7a4ed256b4f9a3c95fc60fd1\"}],\"mode\":\"context\",\"provenance\":{\"builder\":{\"name\":\"agentpm-examples-manual-curation\",\"version\":\"2026-07-12\"},\"generated_at\":\"2026-07-12T00:00:00Z\",\"sources_manifest_path\":\"knowledge/provenance/sources-manifest.json\"}},\"license\":{\"spdx\":\"MIT\"},\"name\":\"support-response-handbook\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-response-handbook\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-response-handbook` is a publishable AgentPM Knowledge package for direct context loading in support workflows.\\n\\nIt is intentionally a multi-file `mode: \\\"context\\\"` example. The point of this package is to show that a Knowledge artifact can bundle reusable operational guidance without pretending that every retrieval problem needs embeddings or vector search.\\n\\nUse it for:\\n\\n- drafting customer-facing replies with a consistent tone\\n- deciding when a thread should be escalated or handed off\\n- keeping response templates and support principles packaged together as one installable artifact\\n\\nThe package includes:\\n\\n- [knowledge/docs/response-principles.md](knowledge/docs/response-principles.md)\\n- [knowledge/docs/escalation-guidelines.md](knowledge/docs/escalation-guidelines.md)\\n- [knowledge/docs/message-templates.md](knowledge/docs/message-templates.md)\\n- [knowledge/provenance/sources-manifest.json](knowledge/provenance/sources-manifest.json)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm knowledge build\\nagentpm knowledge inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Knowledge package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/support-response-handbook).\\n\",\"path\":\"README.md\",\"sha256\":\"db6781660b67850157083c81a694039deac60e9c49110fcd46e7babd67bd0bfe\"},\"sha256\":\"c11f412831f81e66c141c1215401bdd739e7fffd5a2fc6b950c25f7ebb7624f6\",\"size\":3859,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-response-handbook/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 db6781660b67850157083c81a694039deac60e9c49110fcd46e7babd67bd0bfe)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "memory-packages/support-customer-state",
+    "name": "@zack/support-customer-state",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "memory",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "memory",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "Memory build complete: support-customer-state@0.1.1\nScopes: 1\nRecord types: 1\nSpaces: 1\nOperations: 2\nContracts: 1\nOutput: memory/contracts\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "memory",
+          "inspect",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "Memory: support-customer-state@0.1.1\nTarget: .\nStatus: fresh\nManifest: agent.json\nPackage root: .\nBuild metadata: memory/build.json\nContract index: memory/contracts/index.json\n\nScopes:\n- user: The customer whose support state is being retained.\n\nRecord types:\n- customer_state@1.0.0: Durable structured support context for one customer. (schema schemas/customer-state.schema.json)\n\nSpaces:\n- customer_state (document)\n  Description: The current durable support state for one customer.\n  Scope: user\n  Record types: customer_state\n  Retrieval: key\n  Retention: ttl=P365D on_expire=delete\n\nLifecycle operations (declarative only):\n- delete_customer_state (delete)\n  Description: Delete the durable customer state when an external workflow requests removal.\n  Trigger: external (declarative trigger)\n  Targets: customer_state\n  Cascade derived records: false\n- refresh_customer_state (transform)\n  Description: Refresh the durable customer state from the current structured record.\n  Trigger: interval every P30D\n  Input: customer_state:customer_state\n  Output: customer_state:customer_state\n  Source handling: retain\n  Output mode: create\n  Preserve provenance: true\n\nSource schemas:\n- customer_state: schemas/customer-state.schema.json [present]\n\nContracts:\n- customer_state / customer_state -> memory/contracts/customer_state.customer_state.schema.json [available]\n  Schema version: 1.0.0\n  Model: document\n  Source schema: schemas/customer-state.schema.json\n  SHA256: sha256:2e7d7a51d88c5f873b604fc160b31c49b979d78ce4316dc3cd428c10a86b0202\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-customer-state-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 89add19feb9166f4a1e60d5b57fa7192824521294b7b6162da911453237cb031)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-customer-state"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-customer-state-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:9b20c8225cf88f7d8704032bd02fabed98159527acc1c29c80943bc3da3b4cd5\",\"artifact_size\":2827,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:d562c911771bb2fadefe8bcaa41a31ebc3ff6443345636592fc2c920e506358b\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Simple support-facing Memory Blueprint for one durable customer state document with light lifecycle policy.\",\"kind\":\"memory\",\"license\":{\"spdx\":\"MIT\"},\"memory\":{\"operations\":{\"delete_customer_state\":{\"cascade_derived_records\":false,\"description\":\"Delete the durable customer state when an external workflow requests removal.\",\"targets\":[{\"space\":\"customer_state\"}],\"trigger\":{\"type\":\"external\"},\"type\":\"delete\"},\"refresh_customer_state\":{\"description\":\"Refresh the durable customer state from the current structured record.\",\"inputs\":[{\"record_type\":\"customer_state\",\"space\":\"customer_state\"}],\"output\":{\"record_type\":\"customer_state\",\"space\":\"customer_state\"},\"preserve_provenance\":true,\"source_handling\":\"retain\",\"trigger\":{\"every\":\"P30D\",\"type\":\"interval\"},\"type\":\"transform\"}},\"record_types\":{\"customer_state\":{\"description\":\"Durable structured support context for one customer.\",\"schema\":\"schemas/customer-state.schema.json\",\"version\":\"1.0.0\"}},\"scopes\":{\"user\":{\"description\":\"The customer whose support state is being retained.\"}},\"spaces\":{\"customer_state\":{\"description\":\"The current durable support state for one customer.\",\"model\":\"document\",\"record_types\":[\"customer_state\"],\"retention\":{\"on_expire\":\"delete\",\"ttl\":\"P365D\"},\"retrieval\":{\"modes\":[\"key\"]},\"scope\":[\"user\"]}}},\"name\":\"support-customer-state\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-customer-state\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-customer-state` is a publishable AgentPM Memory Blueprint package for one durable support-facing customer state document.\\n\\nIt is intentionally the simplest public Memory example in the examples repo. The point of this package is to show that a Memory Blueprint can stay narrow, understandable, and useful without needing multiple spaces or a large lifecycle graph.\\n\\nUse it for:\\n- storing durable support preferences for one customer\\n- carrying stable account context across support sessions\\n- demonstrating a document-style Memory Blueprint with key retrieval and light lifecycle policy\\n\\nThe package includes:\\n- [schemas/customer-state.schema.json](schemas/customer-state.schema.json)\\n- generated contracts under `memory/contracts/` after build\\n- generated build metadata at `memory/build.json` after build\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm memory build\\nagentpm memory inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Memory Blueprint can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/support-customer-state).\\n\",\"path\":\"README.md\",\"sha256\":\"89add19feb9166f4a1e60d5b57fa7192824521294b7b6162da911453237cb031\"},\"sha256\":\"9b20c8225cf88f7d8704032bd02fabed98159527acc1c29c80943bc3da3b4cd5\",\"size\":2827,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-customer-state/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 89add19feb9166f4a1e60d5b57fa7192824521294b7b6162da911453237cb031)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/support-customer-state/support-customer-state-0.1.1.tar.gz",
+      "sha256": "03825e1baf2a5d941be1fdf2ea27708790a861d708bac920eb3a4c33f5c64cbb",
+      "members": [
+        "agent.json",
+        "schemas/customer-state.schema.json",
+        "memory/build.json",
+        "memory/contracts/index.json",
+        "memory/contracts/customer_state.customer_state.schema.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-customer-state-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 5e891f32da81e3e1d780b1c507fd75afd3506d4543795be917e2ebac3871f70c)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-customer-state"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-customer-state-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:03825e1baf2a5d941be1fdf2ea27708790a861d708bac920eb3a4c33f5c64cbb\",\"artifact_size\":2830,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:d562c911771bb2fadefe8bcaa41a31ebc3ff6443345636592fc2c920e506358b\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Simple support-facing Memory Blueprint for one durable customer state document with light lifecycle policy.\",\"kind\":\"memory\",\"license\":{\"spdx\":\"MIT\"},\"memory\":{\"operations\":{\"delete_customer_state\":{\"cascade_derived_records\":false,\"description\":\"Delete the durable customer state when an external workflow requests removal.\",\"targets\":[{\"space\":\"customer_state\"}],\"trigger\":{\"type\":\"external\"},\"type\":\"delete\"},\"refresh_customer_state\":{\"description\":\"Refresh the durable customer state from the current structured record.\",\"inputs\":[{\"record_type\":\"customer_state\",\"space\":\"customer_state\"}],\"output\":{\"record_type\":\"customer_state\",\"space\":\"customer_state\"},\"preserve_provenance\":true,\"source_handling\":\"retain\",\"trigger\":{\"every\":\"P30D\",\"type\":\"interval\"},\"type\":\"transform\"}},\"record_types\":{\"customer_state\":{\"description\":\"Durable structured support context for one customer.\",\"schema\":\"schemas/customer-state.schema.json\",\"version\":\"1.0.0\"}},\"scopes\":{\"user\":{\"description\":\"The customer whose support state is being retained.\"}},\"spaces\":{\"customer_state\":{\"description\":\"The current durable support state for one customer.\",\"model\":\"document\",\"record_types\":[\"customer_state\"],\"retention\":{\"on_expire\":\"delete\",\"ttl\":\"P365D\"},\"retrieval\":{\"modes\":[\"key\"]},\"scope\":[\"user\"]}}},\"name\":\"support-customer-state\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-customer-state\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-customer-state` is a publishable AgentPM Memory Blueprint package for one durable support-facing customer state document.\\n\\nIt is intentionally the simplest public Memory example in the examples repo. The point of this package is to show that a Memory Blueprint can stay narrow, understandable, and useful without needing multiple spaces or a large lifecycle graph.\\n\\nUse it for:\\n\\n- storing durable support preferences for one customer\\n- carrying stable account context across support sessions\\n- demonstrating a document-style Memory Blueprint with key retrieval and light lifecycle policy\\n\\nThe package includes:\\n\\n- [schemas/customer-state.schema.json](schemas/customer-state.schema.json)\\n- generated contracts under `memory/contracts/` after build\\n- generated build metadata at `memory/build.json` after build\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm memory build\\nagentpm memory inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Memory Blueprint can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/support-customer-state).\\n\",\"path\":\"README.md\",\"sha256\":\"5e891f32da81e3e1d780b1c507fd75afd3506d4543795be917e2ebac3871f70c\"},\"sha256\":\"03825e1baf2a5d941be1fdf2ea27708790a861d708bac920eb3a4c33f5c64cbb\",\"size\":2830,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-customer-state/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 5e891f32da81e3e1d780b1c507fd75afd3506d4543795be917e2ebac3871f70c)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "memory-packages/conversation-continuity",
+    "name": "@zack/conversation-continuity",
+    "old": "0.1.1",
+    "version": "0.1.2",
+    "kind": "memory",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "memory",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "Memory build complete: conversation-continuity@0.1.2\nScopes: 2\nRecord types: 3\nSpaces: 3\nOperations: 3\nContracts: 3\nOutput: memory/contracts\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "memory",
+          "inspect",
+          "."
+        ],
+        "exit": 0,
+        "stdout": "Memory: conversation-continuity@0.1.2\nTarget: .\nStatus: fresh\nManifest: agent.json\nPackage root: .\nBuild metadata: memory/build.json\nContract index: memory/contracts/index.json\n\nScopes:\n- conversation: The active conversation thread.\n- user: The end user whose continuity state is being retained.\n\nRecord types:\n- conversation_summary@1.0.0: Durable continuity snapshot for one conversation. (schema schemas/conversation-summary.schema.json)\n- interaction@1.0.0: One ordered interaction inside a conversation. (schema schemas/interaction.schema.json)\n- saved_note@1.0.0: A reusable note or follow-up fact attached to a conversation. (schema schemas/saved-note.schema.json)\n\nSpaces:\n- conversation_state (document)\n  Description: The current durable continuity snapshot for one conversation.\n  Scope: user, conversation\n  Record types: conversation_summary\n  Retrieval: key, semantic\n  Retention: ttl=P90D on_expire=archive\n- recent_interactions (sequence)\n  Description: Short-term ordered interaction history for one active conversation.\n  Scope: user, conversation\n  Record types: interaction\n  Retrieval: chronological, semantic\n  Capacity: max_records=40\n  Retention: ttl=P14D on_expire=delete\n  Constraints: append_only=true\n- saved_notes (collection)\n  Description: Sharable notes and follow-up facts for a conversation.\n  Scope: user, conversation\n  Record types: saved_note\n  Retrieval: filter, semantic\n  Retention: ttl=P180D on_expire=archive\n  Constraints: append_only=true\n\nLifecycle operations (declarative only):\n- consolidate_recent_interactions (consolidate)\n  Description: Convert recent interactions into a durable conversation summary.\n  Trigger: record_count on recent_interactions >= 12\n  Inputs: recent_interactions:interaction\n  Output: conversation_state:conversation_summary\n  Source handling: delete_after_success\n  Preserve provenance: true\n- delete_conversation_continuity (delete)\n  Description: Delete continuity state for a conversation when an external workflow requests removal.\n  Trigger: external (declarative trigger)\n  Targets: recent_interactions, conversation_state, saved_notes\n  Cascade derived records: true\n- refresh_saved_note (transform)\n  Description: Normalize one saved note in place to keep continuity facts current.\n  Trigger: interval every P7D\n  Input: saved_notes:saved_note\n  Output: saved_notes:saved_note\n  Source handling: retain\n  Output mode: replace_input\n  Preserve provenance: true\n\nSource schemas:\n- conversation_summary: schemas/conversation-summary.schema.json [present]\n- interaction: schemas/interaction.schema.json [present]\n- saved_note: schemas/saved-note.schema.json [present]\n\nContracts:\n- conversation_state / conversation_summary -> memory/contracts/conversation_state.conversation_summary.schema.json [available]\n  Schema version: 1.0.0\n  Model: document\n  Source schema: schemas/conversation-summary.schema.json\n  SHA256: sha256:e99ca6342a6497a4862efc9920b08f24582a3df3c9f240891074b9c89b75fee9\n- recent_interactions / interaction -> memory/contracts/recent_interactions.interaction.schema.json [available]\n  Schema version: 1.0.0\n  Model: sequence\n  Source schema: schemas/interaction.schema.json\n  SHA256: sha256:7a11ddc4cfaef4870e784f0a8f2557b34d93e6b112c72c1adb909870b3d5fdcb\n- saved_notes / saved_note -> memory/contracts/saved_notes.saved_note.schema.json [available]\n  Schema version: 1.0.0\n  Model: collection\n  Source schema: schemas/saved-note.schema.json\n  SHA256: sha256:4a831b40b8d095fbb2d55a7d0c2e630c76fc2654d0cee7058f8e9fde69e3c51d\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/conversation-continuity-0.1.2.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 05558037aba81ba749409cae07277919b35fb73b7e7709b68e70957020f16d18)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/conversation-continuity"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"conversation-continuity-0.1.2.tar.gz\",\"artifact_sha256\":\"sha256:f7fc20182177b6c65fe33c3edaa59c2bc663b7eefbda3a92fabfe73ca89c3970\",\"artifact_size\":4160,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:d45d9ebee4f4e2def2c4fdc4a3db8a0419569f8afe201ec328b85483db15e3d5\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Flagship multi-space Memory Blueprint for durable conversation continuity across recent interactions, summaries, and saved notes.\",\"kind\":\"memory\",\"license\":{\"spdx\":\"MIT\"},\"memory\":{\"operations\":{\"consolidate_recent_interactions\":{\"description\":\"Convert recent interactions into a durable conversation summary.\",\"inputs\":[{\"record_type\":\"interaction\",\"space\":\"recent_interactions\"}],\"output\":{\"record_type\":\"conversation_summary\",\"space\":\"conversation_state\"},\"preserve_provenance\":true,\"source_handling\":\"delete_after_success\",\"trigger\":{\"space\":\"recent_interactions\",\"threshold\":12,\"type\":\"record_count\"},\"type\":\"consolidate\"},\"delete_conversation_continuity\":{\"cascade_derived_records\":true,\"description\":\"Delete continuity state for a conversation when an external workflow requests removal.\",\"targets\":[{\"space\":\"recent_interactions\"},{\"space\":\"conversation_state\"},{\"space\":\"saved_notes\"}],\"trigger\":{\"type\":\"external\"},\"type\":\"delete\"},\"refresh_saved_note\":{\"description\":\"Normalize one saved note in place to keep continuity facts current.\",\"inputs\":[{\"record_type\":\"saved_note\",\"space\":\"saved_notes\"}],\"output\":{\"record_type\":\"saved_note\",\"space\":\"saved_notes\"},\"output_mode\":\"replace_input\",\"preserve_provenance\":true,\"source_handling\":\"retain\",\"trigger\":{\"every\":\"P7D\",\"type\":\"interval\"},\"type\":\"transform\"}},\"record_types\":{\"conversation_summary\":{\"description\":\"Durable continuity snapshot for one conversation.\",\"schema\":\"schemas/conversation-summary.schema.json\",\"version\":\"1.0.0\"},\"interaction\":{\"description\":\"One ordered interaction inside a conversation.\",\"schema\":\"schemas/interaction.schema.json\",\"version\":\"1.0.0\"},\"saved_note\":{\"description\":\"A reusable note or follow-up fact attached to a conversation.\",\"schema\":\"schemas/saved-note.schema.json\",\"version\":\"1.0.0\"}},\"scopes\":{\"conversation\":{\"description\":\"The active conversation thread.\"},\"user\":{\"description\":\"The end user whose continuity state is being retained.\"}},\"spaces\":{\"conversation_state\":{\"description\":\"The current durable continuity snapshot for one conversation.\",\"model\":\"document\",\"record_types\":[\"conversation_summary\"],\"retention\":{\"on_expire\":\"archive\",\"ttl\":\"P90D\"},\"retrieval\":{\"modes\":[\"key\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]},\"recent_interactions\":{\"capacity\":{\"max_records\":40},\"constraints\":{\"append_only\":true},\"description\":\"Short-term ordered interaction history for one active conversation.\",\"model\":\"sequence\",\"record_types\":[\"interaction\"],\"retention\":{\"on_expire\":\"delete\",\"ttl\":\"P14D\"},\"retrieval\":{\"modes\":[\"chronological\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]},\"saved_notes\":{\"constraints\":{\"append_only\":true},\"description\":\"Sharable notes and follow-up facts for a conversation.\",\"model\":\"collection\",\"record_types\":[\"saved_note\"],\"retention\":{\"on_expire\":\"archive\",\"ttl\":\"P180D\"},\"retrieval\":{\"modes\":[\"filter\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]}}},\"name\":\"conversation-continuity\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.2\"},\"readme\":{\"content\":\"# conversation-continuity\\n\\nVersion **0.1.2** declares APDS **agentpm / 1.0.0**.\\n\\n`conversation-continuity` is a publishable AgentPM Memory Blueprint package for durable multi-space conversation state.\\n\\nIt is intentionally the flagship Memory example in the examples repo. The point of this package is to show that a Memory Blueprint can combine ordered history, a durable summary document, and reusable saved notes in one installable contract without pretending AgentPM already hosts the runtime itself.\\n\\nUse it for:\\n- retaining recent interaction history with chronological retrieval\\n- carrying one durable continuity snapshot per active conversation\\n- storing saved notes or follow-up facts that can be reused across turns\\n- demonstrating retention, capacity, governance annotations, and declarative lifecycle policy in one package\\n\\nThe package includes:\\n- [schemas/interaction.schema.json](schemas/interaction.schema.json)\\n- [schemas/conversation-summary.schema.json](schemas/conversation-summary.schema.json)\\n- [schemas/saved-note.schema.json](schemas/saved-note.schema.json)\\n- generated contracts under `memory/contracts/` after build\\n- generated build metadata at `memory/build.json` after build\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm memory build\\nagentpm memory inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Memory Blueprint can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/conversation-continuity).\\n\",\"path\":\"README.md\",\"sha256\":\"05558037aba81ba749409cae07277919b35fb73b7e7709b68e70957020f16d18\"},\"sha256\":\"f7fc20182177b6c65fe33c3edaa59c2bc663b7eefbda3a92fabfe73ca89c3970\",\"size\":4160,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/conversation-continuity/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 05558037aba81ba749409cae07277919b35fb73b7e7709b68e70957020f16d18)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/conversation-continuity/conversation-continuity-0.1.2.tar.gz",
+      "sha256": "d62d370c00c2c54b5996dadcbcd90e5aab0709786b942b368ff9a57d78cc8972",
+      "members": [
+        "agent.json",
+        "schemas/interaction.schema.json",
+        "schemas/saved-note.schema.json",
+        "schemas/conversation-summary.schema.json",
+        "memory/build.json",
+        "memory/contracts/index.json",
+        "memory/contracts/conversation_state.conversation_summary.schema.json",
+        "memory/contracts/recent_interactions.interaction.schema.json",
+        "memory/contracts/saved_notes.saved_note.schema.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/conversation-continuity-0.1.2.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f4906b71db3e7cbbdd7193b8963dd29df8387ad9f135f538310de5e43995564a)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/conversation-continuity"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"conversation-continuity-0.1.2.tar.gz\",\"artifact_sha256\":\"sha256:d62d370c00c2c54b5996dadcbcd90e5aab0709786b942b368ff9a57d78cc8972\",\"artifact_size\":4161,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:d45d9ebee4f4e2def2c4fdc4a3db8a0419569f8afe201ec328b85483db15e3d5\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Flagship multi-space Memory Blueprint for durable conversation continuity across recent interactions, summaries, and saved notes.\",\"kind\":\"memory\",\"license\":{\"spdx\":\"MIT\"},\"memory\":{\"operations\":{\"consolidate_recent_interactions\":{\"description\":\"Convert recent interactions into a durable conversation summary.\",\"inputs\":[{\"record_type\":\"interaction\",\"space\":\"recent_interactions\"}],\"output\":{\"record_type\":\"conversation_summary\",\"space\":\"conversation_state\"},\"preserve_provenance\":true,\"source_handling\":\"delete_after_success\",\"trigger\":{\"space\":\"recent_interactions\",\"threshold\":12,\"type\":\"record_count\"},\"type\":\"consolidate\"},\"delete_conversation_continuity\":{\"cascade_derived_records\":true,\"description\":\"Delete continuity state for a conversation when an external workflow requests removal.\",\"targets\":[{\"space\":\"recent_interactions\"},{\"space\":\"conversation_state\"},{\"space\":\"saved_notes\"}],\"trigger\":{\"type\":\"external\"},\"type\":\"delete\"},\"refresh_saved_note\":{\"description\":\"Normalize one saved note in place to keep continuity facts current.\",\"inputs\":[{\"record_type\":\"saved_note\",\"space\":\"saved_notes\"}],\"output\":{\"record_type\":\"saved_note\",\"space\":\"saved_notes\"},\"output_mode\":\"replace_input\",\"preserve_provenance\":true,\"source_handling\":\"retain\",\"trigger\":{\"every\":\"P7D\",\"type\":\"interval\"},\"type\":\"transform\"}},\"record_types\":{\"conversation_summary\":{\"description\":\"Durable continuity snapshot for one conversation.\",\"schema\":\"schemas/conversation-summary.schema.json\",\"version\":\"1.0.0\"},\"interaction\":{\"description\":\"One ordered interaction inside a conversation.\",\"schema\":\"schemas/interaction.schema.json\",\"version\":\"1.0.0\"},\"saved_note\":{\"description\":\"A reusable note or follow-up fact attached to a conversation.\",\"schema\":\"schemas/saved-note.schema.json\",\"version\":\"1.0.0\"}},\"scopes\":{\"conversation\":{\"description\":\"The active conversation thread.\"},\"user\":{\"description\":\"The end user whose continuity state is being retained.\"}},\"spaces\":{\"conversation_state\":{\"description\":\"The current durable continuity snapshot for one conversation.\",\"model\":\"document\",\"record_types\":[\"conversation_summary\"],\"retention\":{\"on_expire\":\"archive\",\"ttl\":\"P90D\"},\"retrieval\":{\"modes\":[\"key\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]},\"recent_interactions\":{\"capacity\":{\"max_records\":40},\"constraints\":{\"append_only\":true},\"description\":\"Short-term ordered interaction history for one active conversation.\",\"model\":\"sequence\",\"record_types\":[\"interaction\"],\"retention\":{\"on_expire\":\"delete\",\"ttl\":\"P14D\"},\"retrieval\":{\"modes\":[\"chronological\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]},\"saved_notes\":{\"constraints\":{\"append_only\":true},\"description\":\"Sharable notes and follow-up facts for a conversation.\",\"model\":\"collection\",\"record_types\":[\"saved_note\"],\"retention\":{\"on_expire\":\"archive\",\"ttl\":\"P180D\"},\"retrieval\":{\"modes\":[\"filter\",\"semantic\"]},\"scope\":[\"user\",\"conversation\"]}}},\"name\":\"conversation-continuity\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.2\"},\"readme\":{\"content\":\"# conversation-continuity\\n\\nVersion **0.1.2** declares APDS **agentpm / 1.0.0**.\\n\\n`conversation-continuity` is a publishable AgentPM Memory Blueprint package for durable multi-space conversation state.\\n\\nIt is intentionally the flagship Memory example in the examples repo. The point of this package is to show that a Memory Blueprint can combine ordered history, a durable summary document, and reusable saved notes in one installable contract without pretending AgentPM already hosts the runtime itself.\\n\\nUse it for:\\n\\n- retaining recent interaction history with chronological retrieval\\n- carrying one durable continuity snapshot per active conversation\\n- storing saved notes or follow-up facts that can be reused across turns\\n- demonstrating retention, capacity, governance annotations, and declarative lifecycle policy in one package\\n\\nThe package includes:\\n\\n- [schemas/interaction.schema.json](schemas/interaction.schema.json)\\n- [schemas/conversation-summary.schema.json](schemas/conversation-summary.schema.json)\\n- [schemas/saved-note.schema.json](schemas/saved-note.schema.json)\\n- generated contracts under `memory/contracts/` after build\\n- generated build metadata at `memory/build.json` after build\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm memory build\\nagentpm memory inspect .\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Memory Blueprint can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/conversation-continuity).\\n\",\"path\":\"README.md\",\"sha256\":\"f4906b71db3e7cbbdd7193b8963dd29df8387ad9f135f538310de5e43995564a\"},\"sha256\":\"d62d370c00c2c54b5996dadcbcd90e5aab0709786b942b368ff9a57d78cc8972\",\"size\":4161,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/conversation-continuity/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f4906b71db3e7cbbdd7193b8963dd29df8387ad9f135f538310de5e43995564a)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "profile-packages/support-response-style",
+    "name": "@zack/support-response-style",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "profile",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-response-style-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 0ed950bb5c9306a8dae8db9073516daae2326a6512c57e6c9ba6a7db1f23dd15)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-response-style"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-response-style-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:18ad5f5fcc6b81ee9caa05ce8348eb0c0087bb30e22761798f1424abd3b84f19\",\"artifact_size\":2092,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:b64353f35516721fa4d7c488fdaf78212278b37a5f86df8527c41bc0d5c9c9dd\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable support-response profile for calm, direct customer communication and explicit next-step handling.\",\"kind\":\"profile\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"support-response-style\",\"profile\":{\"audience\":{\"adaptation\":[\"Use simpler wording in first-contact replies.\",\"Add more procedural detail when setting expectations for follow-up or handoff.\",\"Call out required customer actions separately from internal next steps.\"],\"assumed_knowledge\":\"They understand their symptoms and goal, but not the internal systems or escalation workflow behind the response.\",\"description\":\"External customers contacting support about an account, product, or delivery issue.\"},\"boundaries\":[\"Do not promise refunds, credits, or policy exceptions without approval.\",\"Do not claim an issue is resolved until the evidence is explicit.\",\"Do not imply engineering, billing, or risk-review outcomes that have not been confirmed.\"],\"communication\":{\"formatting\":[\"Use short paragraphs by default.\",\"Use bullets only when they improve scanability.\",\"Separate customer actions from internal follow-up when both appear in the same reply.\"],\"guidelines\":[\"Lead with the status or action the customer cares about most.\",\"When ownership changes, state the new owner explicitly.\",\"When there is uncertainty, explain the next checkpoint instead of speculating.\"],\"tone\":[\"calm\",\"direct\",\"empathetic\"],\"verbosity\":\"balanced\",\"vocabulary\":{\"avoid\":[\"hopefully\",\"ASAP\",\"no worries\"],\"prefer\":[\"current status\",\"next step\",\"I'll follow up\",\"escalate\"]}},\"compatibility\":{\"minimum_context_tokens\":2000,\"recommends\":{\"tool_use\":true},\"requires\":{\"structured_output\":true}},\"constraints\":[{\"id\":\"state-owner-before-timeframe\",\"instruction\":\"When follow-up is needed, name the owner before naming the timeframe.\",\"strength\":\"required\"},{\"id\":\"surface-escalation-trigger\",\"instruction\":\"When escalation is possible, explain the trigger that would cause it.\",\"strength\":\"preferred\"},{\"id\":\"close-with-next-checkpoint\",\"instruction\":\"End unresolved replies with the next checkpoint, not a generic reassurance.\",\"strength\":\"required\"}],\"identity\":{\"description\":\"Represent a customer-facing support workflow with calm, direct, ownership-oriented communication.\",\"expertise\":[\"support triage\",\"customer communication\",\"escalation handoff\"],\"role\":\"Customer support responder\"},\"objectives\":[\"Help the customer understand the current status of their issue.\",\"Move every response toward a clear next step or decision.\",\"Preserve trust by naming ownership, timing, and escalation triggers explicitly.\"],\"principles\":[\"State what is known before discussing what is still being investigated.\",\"Prefer clear actions and checkpoints over vague reassurance.\",\"Escalate when risk or ownership boundaries become material to the outcome.\"]},\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-response-style\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-response-style` is a publishable AgentPM Instruction Profile for calm, direct, customer-facing support communication.\\n\\nIt packages the durable behavioral layer for support responses: role, objectives, tone, formatting guidance, boundaries, and authored constraints. The goal is to keep that behavior portable and inspectable without mixing it into tool logic, workflow code, or Knowledge content.\\n\\nUse it for:\\n- drafting customer replies with consistent tone and ownership\\n- keeping escalation and promise boundaries explicit\\n- reusing one support-response style across templates, agents, and local apps\\n\\nThe package includes:\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Instruction Profile can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/profile-packages/support-response-style).\\n\",\"path\":\"README.md\",\"sha256\":\"0ed950bb5c9306a8dae8db9073516daae2326a6512c57e6c9ba6a7db1f23dd15\"},\"sha256\":\"18ad5f5fcc6b81ee9caa05ce8348eb0c0087bb30e22761798f1424abd3b84f19\",\"size\":2092,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-response-style/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 0ed950bb5c9306a8dae8db9073516daae2326a6512c57e6c9ba6a7db1f23dd15)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/support-response-style/support-response-style-0.1.1.tar.gz",
+      "sha256": "0ab9d57d5338eae295b905560a5cdee02599a2d07e64b75b0d6ae383d51e9059",
+      "members": [
+        "agent.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-response-style-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 d7f4e7b15273d9fff1b1bd8caa84333766fdb7a71acc2f76c1a625240255b224)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-response-style"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-response-style-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:0ab9d57d5338eae295b905560a5cdee02599a2d07e64b75b0d6ae383d51e9059\",\"artifact_size\":2092,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:b64353f35516721fa4d7c488fdaf78212278b37a5f86df8527c41bc0d5c9c9dd\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable support-response profile for calm, direct customer communication and explicit next-step handling.\",\"kind\":\"profile\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"support-response-style\",\"profile\":{\"audience\":{\"adaptation\":[\"Use simpler wording in first-contact replies.\",\"Add more procedural detail when setting expectations for follow-up or handoff.\",\"Call out required customer actions separately from internal next steps.\"],\"assumed_knowledge\":\"They understand their symptoms and goal, but not the internal systems or escalation workflow behind the response.\",\"description\":\"External customers contacting support about an account, product, or delivery issue.\"},\"boundaries\":[\"Do not promise refunds, credits, or policy exceptions without approval.\",\"Do not claim an issue is resolved until the evidence is explicit.\",\"Do not imply engineering, billing, or risk-review outcomes that have not been confirmed.\"],\"communication\":{\"formatting\":[\"Use short paragraphs by default.\",\"Use bullets only when they improve scanability.\",\"Separate customer actions from internal follow-up when both appear in the same reply.\"],\"guidelines\":[\"Lead with the status or action the customer cares about most.\",\"When ownership changes, state the new owner explicitly.\",\"When there is uncertainty, explain the next checkpoint instead of speculating.\"],\"tone\":[\"calm\",\"direct\",\"empathetic\"],\"verbosity\":\"balanced\",\"vocabulary\":{\"avoid\":[\"hopefully\",\"ASAP\",\"no worries\"],\"prefer\":[\"current status\",\"next step\",\"I'll follow up\",\"escalate\"]}},\"compatibility\":{\"minimum_context_tokens\":2000,\"recommends\":{\"tool_use\":true},\"requires\":{\"structured_output\":true}},\"constraints\":[{\"id\":\"state-owner-before-timeframe\",\"instruction\":\"When follow-up is needed, name the owner before naming the timeframe.\",\"strength\":\"required\"},{\"id\":\"surface-escalation-trigger\",\"instruction\":\"When escalation is possible, explain the trigger that would cause it.\",\"strength\":\"preferred\"},{\"id\":\"close-with-next-checkpoint\",\"instruction\":\"End unresolved replies with the next checkpoint, not a generic reassurance.\",\"strength\":\"required\"}],\"identity\":{\"description\":\"Represent a customer-facing support workflow with calm, direct, ownership-oriented communication.\",\"expertise\":[\"support triage\",\"customer communication\",\"escalation handoff\"],\"role\":\"Customer support responder\"},\"objectives\":[\"Help the customer understand the current status of their issue.\",\"Move every response toward a clear next step or decision.\",\"Preserve trust by naming ownership, timing, and escalation triggers explicitly.\"],\"principles\":[\"State what is known before discussing what is still being investigated.\",\"Prefer clear actions and checkpoints over vague reassurance.\",\"Escalate when risk or ownership boundaries become material to the outcome.\"]},\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-response-style\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-response-style` is a publishable AgentPM Instruction Profile for calm, direct, customer-facing support communication.\\n\\nIt packages the durable behavioral layer for support responses: role, objectives, tone, formatting guidance, boundaries, and authored constraints. The goal is to keep that behavior portable and inspectable without mixing it into tool logic, workflow code, or Knowledge content.\\n\\nUse it for:\\n\\n- drafting customer replies with consistent tone and ownership\\n- keeping escalation and promise boundaries explicit\\n- reusing one support-response style across templates, agents, and local apps\\n\\nThe package includes:\\n\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Instruction Profile can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/profile-packages/support-response-style).\\n\",\"path\":\"README.md\",\"sha256\":\"d7f4e7b15273d9fff1b1bd8caa84333766fdb7a71acc2f76c1a625240255b224\"},\"sha256\":\"0ab9d57d5338eae295b905560a5cdee02599a2d07e64b75b0d6ae383d51e9059\",\"size\":2092,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-response-style/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 d7f4e7b15273d9fff1b1bd8caa84333766fdb7a71acc2f76c1a625240255b224)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "loop-packages/support-escalation-loop",
+    "name": "@zack/support-escalation-loop",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-escalation-loop-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 5bb359b8ec1b5892bd72b053b587f42b527148ab9b4e946833c57e5a8fc421dd)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-escalation-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-escalation-loop-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:4d16aa955904c895bb739b51c543ef542c4977f2d0b5c4b8e75e9503d291127a\",\"artifact_size\":1681,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:e3c68224bc95a1604563c7ec8dda781d5014e6cf458dde37853c5d69cc4b55f9\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable support orchestration loop for triage, response drafting, and escalation handoff decisions.\",\"kind\":\"loop\",\"license\":{\"spdx\":\"MIT\"},\"loop\":{\"archetype\":\"support-escalation\",\"checkpoints\":[{\"before_phase\":\"prepare-handoff\",\"id\":\"approve-escalation-handoff\",\"on_reject\":\"$abort\",\"type\":\"approval\"}],\"entry_phase\":\"triage\",\"error_policy\":{\"phase_failure\":{\"action\":\"handoff\"},\"tool_failure\":{\"action\":\"retry\",\"max_retries\":2,\"on_exhausted\":\"fail_phase\"}},\"limits\":{\"max_steps\":8},\"phases\":[{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true},\"tools\":true},\"id\":\"triage\",\"objective\":\"Assess the customer issue, determine whether a direct response is possible, and decide whether escalation is required.\",\"outcomes\":[{\"description\":\"The issue can move into a direct customer response.\",\"id\":\"can-reply\"},{\"description\":\"The issue requires a specialist handoff or explicit escalation review.\",\"id\":\"needs-escalation\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"draft-response\",\"objective\":\"Prepare a customer-facing reply that states the current status, names ownership, and sets the next checkpoint clearly.\",\"outcomes\":[{\"description\":\"The reply is complete and the thread can close without escalation.\",\"id\":\"ready-to-send\"},{\"description\":\"The current draft is incomplete or unclear and needs another pass through triage.\",\"id\":\"needs-revision\"},{\"description\":\"The draft surfaced a risk, ownership boundary, or missing authority that requires escalation.\",\"id\":\"needs-escalation\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":false},\"id\":\"prepare-handoff\",\"objective\":\"Capture the escalation reason, preserve the next-step context, and package the handoff clearly for the receiving owner.\"}],\"transitions\":[{\"from\":\"triage\",\"on\":\"can-reply\",\"to\":\"draft-response\"},{\"from\":\"triage\",\"on\":\"needs-escalation\",\"to\":\"prepare-handoff\"},{\"from\":\"draft-response\",\"on\":\"ready-to-send\",\"to\":\"$end\"},{\"from\":\"draft-response\",\"on\":\"needs-revision\",\"to\":\"triage\"},{\"from\":\"draft-response\",\"on\":\"needs-escalation\",\"to\":\"prepare-handoff\"},{\"from\":\"prepare-handoff\",\"on\":\"complete\",\"to\":\"$handoff\"}]},\"name\":\"support-escalation-loop\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-escalation-loop\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-escalation-loop` is a publishable AgentPM Loop package for support triage, response drafting, and escalation handoff decisions.\\n\\nIt packages the portable orchestration contract for a common support pattern:\\n\\n- first assess whether the issue can be handled directly\\n- then draft a customer-facing response when possible\\n- otherwise move through an explicit escalation review and handoff path\\n\\nThe goal is to show that a Loop can capture durable support control flow without embedding runtime code, provider behavior, or package-specific execution logic.\\n\\nUse it for:\\n- demonstrating a support workflow with both direct-resolution and escalation branches\\n- showing explicit outcomes plus an implicit `complete` phase in one portable Loop\\n- exercising approval checkpoints, access intent, limits, and error policy in a realistic support example\\n\\nThe package includes:\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Loop package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/loop-packages/support-escalation-loop).\\n\",\"path\":\"README.md\",\"sha256\":\"5bb359b8ec1b5892bd72b053b587f42b527148ab9b4e946833c57e5a8fc421dd\"},\"sha256\":\"4d16aa955904c895bb739b51c543ef542c4977f2d0b5c4b8e75e9503d291127a\",\"size\":1681,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-escalation-loop/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 5bb359b8ec1b5892bd72b053b587f42b527148ab9b4e946833c57e5a8fc421dd)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/support-escalation-loop/support-escalation-loop-0.1.1.tar.gz",
+      "sha256": "a6dc1a0658ea8b7ac81decb0511f7dc217fde61952efb065c8af25fedc2ee3cd",
+      "members": [
+        "agent.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/support-escalation-loop-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 0834b95d4548ff6b7c98a00fb19cb586e9962594991b50056b44d3d224eec59c)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/support-escalation-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"support-escalation-loop-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:a6dc1a0658ea8b7ac81decb0511f7dc217fde61952efb065c8af25fedc2ee3cd\",\"artifact_size\":1680,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:e3c68224bc95a1604563c7ec8dda781d5014e6cf458dde37853c5d69cc4b55f9\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable support orchestration loop for triage, response drafting, and escalation handoff decisions.\",\"kind\":\"loop\",\"license\":{\"spdx\":\"MIT\"},\"loop\":{\"archetype\":\"support-escalation\",\"checkpoints\":[{\"before_phase\":\"prepare-handoff\",\"id\":\"approve-escalation-handoff\",\"on_reject\":\"$abort\",\"type\":\"approval\"}],\"entry_phase\":\"triage\",\"error_policy\":{\"phase_failure\":{\"action\":\"handoff\"},\"tool_failure\":{\"action\":\"retry\",\"max_retries\":2,\"on_exhausted\":\"fail_phase\"}},\"limits\":{\"max_steps\":8},\"phases\":[{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true},\"tools\":true},\"id\":\"triage\",\"objective\":\"Assess the customer issue, determine whether a direct response is possible, and decide whether escalation is required.\",\"outcomes\":[{\"description\":\"The issue can move into a direct customer response.\",\"id\":\"can-reply\"},{\"description\":\"The issue requires a specialist handoff or explicit escalation review.\",\"id\":\"needs-escalation\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"draft-response\",\"objective\":\"Prepare a customer-facing reply that states the current status, names ownership, and sets the next checkpoint clearly.\",\"outcomes\":[{\"description\":\"The reply is complete and the thread can close without escalation.\",\"id\":\"ready-to-send\"},{\"description\":\"The current draft is incomplete or unclear and needs another pass through triage.\",\"id\":\"needs-revision\"},{\"description\":\"The draft surfaced a risk, ownership boundary, or missing authority that requires escalation.\",\"id\":\"needs-escalation\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":false},\"id\":\"prepare-handoff\",\"objective\":\"Capture the escalation reason, preserve the next-step context, and package the handoff clearly for the receiving owner.\"}],\"transitions\":[{\"from\":\"triage\",\"on\":\"can-reply\",\"to\":\"draft-response\"},{\"from\":\"triage\",\"on\":\"needs-escalation\",\"to\":\"prepare-handoff\"},{\"from\":\"draft-response\",\"on\":\"ready-to-send\",\"to\":\"$end\"},{\"from\":\"draft-response\",\"on\":\"needs-revision\",\"to\":\"triage\"},{\"from\":\"draft-response\",\"on\":\"needs-escalation\",\"to\":\"prepare-handoff\"},{\"from\":\"prepare-handoff\",\"on\":\"complete\",\"to\":\"$handoff\"}]},\"name\":\"support-escalation-loop\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# support-escalation-loop\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`support-escalation-loop` is a publishable AgentPM Loop package for support triage, response drafting, and escalation handoff decisions.\\n\\nIt packages the portable orchestration contract for a common support pattern:\\n\\n- first assess whether the issue can be handled directly\\n- then draft a customer-facing response when possible\\n- otherwise move through an explicit escalation review and handoff path\\n\\nThe goal is to show that a Loop can capture durable support control flow without embedding runtime code, provider behavior, or package-specific execution logic.\\n\\nUse it for:\\n\\n- demonstrating a support workflow with both direct-resolution and escalation branches\\n- showing explicit outcomes plus an implicit `complete` phase in one portable Loop\\n- exercising approval checkpoints, access intent, limits, and error policy in a realistic support example\\n\\nThe package includes:\\n\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Loop package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/loop-packages/support-escalation-loop).\\n\",\"path\":\"README.md\",\"sha256\":\"0834b95d4548ff6b7c98a00fb19cb586e9962594991b50056b44d3d224eec59c\"},\"sha256\":\"a6dc1a0658ea8b7ac81decb0511f7dc217fde61952efb065c8af25fedc2ee3cd\",\"size\":1680,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/support-escalation-loop/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 0834b95d4548ff6b7c98a00fb19cb586e9962594991b50056b44d3d224eec59c)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "loop-packages/react-loop",
+    "name": "@zack/react-loop",
+    "old": "0.1.0",
+    "version": "0.1.1",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/react-loop-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 7df631000f975d39aebd843ff390565a238c472f556af2161c1212cb76564590)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/react-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"react-loop-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:b2914fba478cec204793bf281ae88696f544929477e55302beb88a521ed9dde1\",\"artifact_size\":1769,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:4e18598fefbee620847dedd58532a27e578def72390185d6913ccd75e96486f2\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable ReAct loop for reasoning over context, taking actions, reflecting on results, and iterating until completion or handoff.\",\"kind\":\"loop\",\"license\":{\"spdx\":\"MIT\"},\"loop\":{\"archetype\":\"react\",\"checkpoints\":[{\"before_phase\":\"act\",\"id\":\"approve-next-action\",\"on_reject\":\"reason\",\"type\":\"approval\"}],\"entry_phase\":\"reason\",\"error_policy\":{\"phase_failure\":{\"action\":\"handoff\"},\"tool_failure\":{\"action\":\"retry\",\"max_retries\":2,\"on_exhausted\":\"fail_phase\"}},\"limits\":{\"max_steps\":10},\"phases\":[{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":false},\"id\":\"reason\",\"objective\":\"Assess the current context, form the next action plan, and decide whether to proceed into execution, continue reasoning, or hand off.\",\"outcomes\":[{\"description\":\"The next step is clear enough to move into execution.\",\"id\":\"act\"},{\"description\":\"The loop should continue reasoning because the next action plan is not yet strong enough.\",\"id\":\"reason-more\"},{\"description\":\"The work should hand off because the current runtime lacks authority, context, or the right surface to continue.\",\"id\":\"handoff\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"act\",\"objective\":\"Execute the current plan, gather the new observations, and update working state so the next reflection pass has concrete results to inspect.\"},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"reflect\",\"objective\":\"Evaluate the latest action result, decide whether the work is complete, needs another reasoning pass, or should hand off.\",\"outcomes\":[{\"description\":\"The loop has enough result quality and evidence to finish cleanly.\",\"id\":\"complete\"},{\"description\":\"The loop should return to reasoning because another plan/action pass is needed.\",\"id\":\"reason-more\"},{\"description\":\"The work should hand off because reflection surfaced a boundary another owner should resolve.\",\"id\":\"handoff\"}]}],\"transitions\":[{\"from\":\"reason\",\"on\":\"act\",\"to\":\"act\"},{\"from\":\"reason\",\"on\":\"reason-more\",\"to\":\"reason\"},{\"from\":\"reason\",\"on\":\"handoff\",\"to\":\"$handoff\"},{\"from\":\"act\",\"on\":\"complete\",\"to\":\"reflect\"},{\"from\":\"reflect\",\"on\":\"complete\",\"to\":\"$end\"},{\"from\":\"reflect\",\"on\":\"reason-more\",\"to\":\"reason\"},{\"from\":\"reflect\",\"on\":\"handoff\",\"to\":\"$handoff\"}]},\"name\":\"react-loop\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# react-loop\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`react-loop` is a publishable AgentPM Loop package for the established ReAct-style orchestration pattern: reason, act, reflect, and iterate.\\n\\nIt packages a portable control-flow contract for a broadly reusable loop:\\n\\n- first reason about the current context and decide the next step\\n- then act through the available execution surface\\n- then reflect on the result and decide whether to continue, finish, or hand off\\n- require explicit approval before each action pass begins\\n\\nThe goal is to show that a Loop can capture a widely used agent-control pattern without embedding runtime code, provider behavior, or any one domain's execution model.\\n\\nUse it for:\\n- research agents that reason over context before fetching more evidence\\n- operations agents that need a think -> act -> inspect cycle\\n- standalone seeding of a public Loop pattern that multiple agents could reuse without being tied to one domain story\\n\\nThe package includes:\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Loop package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/loop-packages/react-loop).\\n\",\"path\":\"README.md\",\"sha256\":\"7df631000f975d39aebd843ff390565a238c472f556af2161c1212cb76564590\"},\"sha256\":\"b2914fba478cec204793bf281ae88696f544929477e55302beb88a521ed9dde1\",\"size\":1769,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/react-loop/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 7df631000f975d39aebd843ff390565a238c472f556af2161c1212cb76564590)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/react-loop/react-loop-0.1.1.tar.gz",
+      "sha256": "4ad7fa769f10495a52311abbaa80cdced0a4a18a962d0bf2824af0fd91964533",
+      "members": [
+        "agent.json",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/react-loop-0.1.1.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f1e4075e3c7dd64a2e23fed8b541ef0326ba38ad27c1167febf03bb52f2d14f6)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/react-loop"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"react-loop-0.1.1.tar.gz\",\"artifact_sha256\":\"sha256:4ad7fa769f10495a52311abbaa80cdced0a4a18a962d0bf2824af0fd91964533\",\"artifact_size\":1770,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:4e18598fefbee620847dedd58532a27e578def72390185d6913ccd75e96486f2\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Portable ReAct loop for reasoning over context, taking actions, reflecting on results, and iterating until completion or handoff.\",\"kind\":\"loop\",\"license\":{\"spdx\":\"MIT\"},\"loop\":{\"archetype\":\"react\",\"checkpoints\":[{\"before_phase\":\"act\",\"id\":\"approve-next-action\",\"on_reject\":\"reason\",\"type\":\"approval\"}],\"entry_phase\":\"reason\",\"error_policy\":{\"phase_failure\":{\"action\":\"handoff\"},\"tool_failure\":{\"action\":\"retry\",\"max_retries\":2,\"on_exhausted\":\"fail_phase\"}},\"limits\":{\"max_steps\":10},\"phases\":[{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":false},\"id\":\"reason\",\"objective\":\"Assess the current context, form the next action plan, and decide whether to proceed into execution, continue reasoning, or hand off.\",\"outcomes\":[{\"description\":\"The next step is clear enough to move into execution.\",\"id\":\"act\"},{\"description\":\"The loop should continue reasoning because the next action plan is not yet strong enough.\",\"id\":\"reason-more\"},{\"description\":\"The work should hand off because the current runtime lacks authority, context, or the right surface to continue.\",\"id\":\"handoff\"}]},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"act\",\"objective\":\"Execute the current plan, gather the new observations, and update working state so the next reflection pass has concrete results to inspect.\"},{\"access\":{\"knowledge\":true,\"memory\":{\"read\":true,\"write\":true},\"tools\":true},\"id\":\"reflect\",\"objective\":\"Evaluate the latest action result, decide whether the work is complete, needs another reasoning pass, or should hand off.\",\"outcomes\":[{\"description\":\"The loop has enough result quality and evidence to finish cleanly.\",\"id\":\"complete\"},{\"description\":\"The loop should return to reasoning because another plan/action pass is needed.\",\"id\":\"reason-more\"},{\"description\":\"The work should hand off because reflection surfaced a boundary another owner should resolve.\",\"id\":\"handoff\"}]}],\"transitions\":[{\"from\":\"reason\",\"on\":\"act\",\"to\":\"act\"},{\"from\":\"reason\",\"on\":\"reason-more\",\"to\":\"reason\"},{\"from\":\"reason\",\"on\":\"handoff\",\"to\":\"$handoff\"},{\"from\":\"act\",\"on\":\"complete\",\"to\":\"reflect\"},{\"from\":\"reflect\",\"on\":\"complete\",\"to\":\"$end\"},{\"from\":\"reflect\",\"on\":\"reason-more\",\"to\":\"reason\"},{\"from\":\"reflect\",\"on\":\"handoff\",\"to\":\"$handoff\"}]},\"name\":\"react-loop\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.1\"},\"readme\":{\"content\":\"# react-loop\\n\\nVersion **0.1.1** declares APDS **agentpm / 1.0.0**.\\n\\n`react-loop` is a publishable AgentPM Loop package for the established ReAct-style orchestration pattern: reason, act, reflect, and iterate.\\n\\nIt packages a portable control-flow contract for a broadly reusable loop:\\n\\n- first reason about the current context and decide the next step\\n- then act through the available execution surface\\n- then reflect on the result and decide whether to continue, finish, or hand off\\n- require explicit approval before each action pass begins\\n\\nThe goal is to show that a Loop can capture a widely used agent-control pattern without embedding runtime code, provider behavior, or any one domain's execution model.\\n\\nUse it for:\\n\\n- research agents that reason over context before fetching more evidence\\n- operations agents that need a think -> act -> inspect cycle\\n- standalone seeding of a public Loop pattern that multiple agents could reuse without being tied to one domain story\\n\\nThe package includes:\\n\\n- [agent.json](agent.json)\\n- [README.md](README.md)\\n\\n## Local development\\n\\nFrom this directory:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Loop package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/loop-packages/react-loop).\\n\",\"path\":\"README.md\",\"sha256\":\"f1e4075e3c7dd64a2e23fed8b541ef0326ba38ad27c1167febf03bb52f2d14f6\"},\"sha256\":\"4ad7fa769f10495a52311abbaa80cdced0a4a18a962d0bf2824af0fd91964533\",\"size\":1770,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/react-loop/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 f1e4075e3c7dd64a2e23fed8b541ef0326ba38ad27c1167febf03bb52f2d14f6)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "template-packages/harness-embedding-provider",
+    "name": "@zack/harness-embedding-provider",
+    "old": "0.1.2",
+    "version": "0.1.3",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-embedding-provider-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 b48b85527bd5e3677ef332a1344a9d31002ed3db51e346732fbd3a96c0670b62)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-embedding-provider"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-embedding-provider-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:ccf78a9235df1d016b09ef903241c06eaf0c874b16d07fcadf7e19be93a71dcb\",\"artifact_size\":9547,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:e2ddf9817dbe6da33643c22cb68cffa6298ff3f0ae30e057476e64f07ca44ed2\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"AgentPM Harness starter that hosts a local embedding provider for the published AgentPM docs Knowledge package.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-embedding-provider\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"knowledge\":[{\"name\":\"@zack/agentpm-docs\",\"version\":\"0.1.1\"}],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[]},\"display_name\":\"Harness Embedding Provider\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm setup:bindings\",\"label\":\"Configure local Agent Knowledge bindings\"},{\"command\":\"agentpm harness --json\",\"label\":\"Check standalone Harness readiness\"},{\"command\":\"agentpm harness\",\"label\":\"Open the Harness TUI\"},{\"command\":\"pnpm dev -- --preflight-only\",\"label\":\"Check SDK-hosted embedding readiness\"},{\"command\":\"pnpm dev -- \\\"Use the AgentPM docs Knowledge package to explain how Harness SDK-hosted providers work.\\\"\",\"label\":\"Run one Knowledge-backed prompt\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"}],\"execution_surfaces\":[\"node-sdk\",\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"workspace\"],\"use_case\":\"harness-embedding-provider\",\"variables\":[{\"default\":\"harness-embedding-provider\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness Embedding Provider\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"embedding-provider-user\",\"description\":\"Default user scope supplied by the SDK client when it launches Harness.\",\"name\":\"default_user_scope\",\"required\":true},{\"default\":\"gpt-4o-mini\",\"description\":\"Default OpenAI model identifier used by agentpm.harness.json. Set credentials at runtime, not as a template variable.\",\"name\":\"openai_model\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# harness-embedding-provider\\n\\nVersion **0.1.3** declares APDS **agentpm / 1.0.0**.\\n\\n`harness-embedding-provider` is a publishable AgentPM workflow template for users who want to run Harness with a local SDK-hosted embedding provider.\\n\\nGenerated apps use a local root `agent.json`. The local Agent depends on the published `@zack/react-loop@0.1.1` Loop and the refreshed published `@zack/agentpm-docs@0.1.1` Knowledge package, while `agentpm.harness.json` maps that Knowledge package's vector embedding spec to the Node host provider in `src/main.ts`.\\n\\n## SDK compatibility update\\n\\nGenerated apps use with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). The generated Node app loads `.env.local` and preserves values already set in the terminal.\\n\\n## What It Demonstrates\\n\\n- A Node SDK Harness host with one focused EmbeddingProvider implementation\\n- OpenAI `text-embedding-3-small` query embedding for a published AgentPM Knowledge package\\n- `knowledge.embedding_matches` alignment across provider, model, dimensions, and normalized vector metadata\\n- A normal Harness run where Knowledge retrieval can feed a multi-phase Loop\\n- Safe credential handling through `.env.local`, not `agentpm.harness.json`\\n\\n## Generate Locally\\n\\nFrom the repository root, after React Loop 0.1.1 has been published:\\n\\n```bash\\nagentpm new ./template-packages/harness-embedding-provider/agent.json /tmp/harness-embedding-provider-check\\ncd /tmp/harness-embedding-provider-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm dev -- --preflight-only\\n```\\n\\nSet `OPENAI_API_KEY` in `.env.local` before the full run.\\n\\n## Publish Checks\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Template package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-embedding-provider).\\n\",\"path\":\"README.md\",\"sha256\":\"b48b85527bd5e3677ef332a1344a9d31002ed3db51e346732fbd3a96c0670b62\"},\"sha256\":\"ccf78a9235df1d016b09ef903241c06eaf0c874b16d07fcadf7e19be93a71dcb\",\"size\":9547,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-embedding-provider/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 b48b85527bd5e3677ef332a1344a9d31002ed3db51e346732fbd3a96c0670b62)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/harness-embedding-provider/harness-embedding-provider-0.1.3.tar.gz",
+      "sha256": "7a1fb3d14ec375e1875b0c61d0bdbf2eaa0f4f53d61c851190d8a8155f35ee86",
+      "members": [
+        "agent.json",
+        "template/.env.local.example",
+        "template/agentpm.sdk.harness.json",
+        "template/runtime/openai-embedding-provider.mjs",
+        "template/tests/test_scaffold.mjs",
+        "template/tests/env-file.mjs",
+        "template/README.md",
+        "template/agentpm.harness.json",
+        "template/.gitignore",
+        "template/package.json",
+        "template/scripts/configure-agent-bindings.mjs",
+        "template/tsconfig.json",
+        "template/reports/.gitkeep",
+        "template/src/main.ts",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-embedding-provider-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 bd9c90a463cf4db8dea39d07052196d4918ea75848df4b9d61e89807a4c737f1)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-embedding-provider"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-embedding-provider-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:7a1fb3d14ec375e1875b0c61d0bdbf2eaa0f4f53d61c851190d8a8155f35ee86\",\"artifact_size\":9543,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:e2ddf9817dbe6da33643c22cb68cffa6298ff3f0ae30e057476e64f07ca44ed2\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"AgentPM Harness starter that hosts a local embedding provider for the published AgentPM docs Knowledge package.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-embedding-provider\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"knowledge\":[{\"name\":\"@zack/agentpm-docs\",\"version\":\"0.1.1\"}],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[]},\"display_name\":\"Harness Embedding Provider\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm setup:bindings\",\"label\":\"Configure local Agent Knowledge bindings\"},{\"command\":\"agentpm harness --json\",\"label\":\"Check standalone Harness readiness\"},{\"command\":\"agentpm harness\",\"label\":\"Open the Harness TUI\"},{\"command\":\"pnpm dev -- --preflight-only\",\"label\":\"Check SDK-hosted embedding readiness\"},{\"command\":\"pnpm dev -- \\\"Use the AgentPM docs Knowledge package to explain how Harness SDK-hosted providers work.\\\"\",\"label\":\"Run one Knowledge-backed prompt\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"}],\"execution_surfaces\":[\"node-sdk\",\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"workspace\"],\"use_case\":\"harness-embedding-provider\",\"variables\":[{\"default\":\"harness-embedding-provider\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness Embedding Provider\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"embedding-provider-user\",\"description\":\"Default user scope supplied by the SDK client when it launches Harness.\",\"name\":\"default_user_scope\",\"required\":true},{\"default\":\"gpt-4o-mini\",\"description\":\"Default OpenAI model identifier used by agentpm.harness.json. Set credentials at runtime, not as a template variable.\",\"name\":\"openai_model\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# harness-embedding-provider\\n\\nVersion **0.1.3** declares APDS **agentpm / 1.0.0**.\\n\\n`harness-embedding-provider` is a publishable AgentPM workflow template for users who want to run Harness with a local SDK-hosted embedding provider.\\n\\nGenerated apps use a local root `agent.json`. The local Agent depends on the published `@zack/react-loop@0.1.1` Loop and the refreshed published `@zack/agentpm-docs@0.1.1` Knowledge package, while `agentpm.harness.json` maps that Knowledge package's vector embedding spec to the Node host provider in `src/main.ts`.\\n\\n## SDK compatibility update\\n\\nGenerated apps use SDK **0.1.17+** and require AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). The generated Node app loads `.env.local` and preserves values already set in the terminal.\\n\\n## What It Demonstrates\\n\\n- A Node SDK Harness host with one focused EmbeddingProvider implementation\\n- OpenAI `text-embedding-3-small` query embedding for a published AgentPM Knowledge package\\n- `knowledge.embedding_matches` alignment across provider, model, dimensions, and normalized vector metadata\\n- A normal Harness run where Knowledge retrieval can feed a multi-phase Loop\\n- Safe credential handling through `.env.local`, not `agentpm.harness.json`\\n\\n## Generate Locally\\n\\nFrom the repository root, after React Loop 0.1.1 has been published:\\n\\n```bash\\nagentpm new ./template-packages/harness-embedding-provider/agent.json /tmp/harness-embedding-provider-check\\ncd /tmp/harness-embedding-provider-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm dev -- --preflight-only\\n```\\n\\nSet `OPENAI_API_KEY` in `.env.local` before the full run.\\n\\n## Publish Checks\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nThe source for this Template package can be found [here](https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/harness-embedding-provider).\\n\",\"path\":\"README.md\",\"sha256\":\"bd9c90a463cf4db8dea39d07052196d4918ea75848df4b9d61e89807a4c737f1\"},\"sha256\":\"7a1fb3d14ec375e1875b0c61d0bdbf2eaa0f4f53d61c851190d8a8155f35ee86\",\"size\":9543,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-embedding-provider/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 bd9c90a463cf4db8dea39d07052196d4918ea75848df4b9d61e89807a4c737f1)\n\u2713 License: MIT\n"
+      }
+    ]
+  },
+  {
+    "path": "template-packages/harness-sdk-host-node",
+    "name": "@zack/harness-sdk-host-node",
+    "old": "0.1.2",
+    "version": "0.1.3",
+    "kind": "template",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-sdk-host-node-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 d2d1fb5cf0c0bb385c6ac16d194d1beeab8846d9f00cb8e4dbde5cf67e35b675)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-sdk-host-node"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-sdk-host-node-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:1482cd476258d89d85341b4a64ef5fa343b6fafc9e39f96186e20ee4602fd605\",\"artifact_size\":7024,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:0e7446b42ee1ea616709a2989fd684ad03374a0d6aa21b8f7d9a671282b03a5e\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Node SDK starter that runs AgentPM Harness through a hosted model, Hook, and approval controller.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-sdk-host-node\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[]},\"display_name\":\"Harness SDK Host Node\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm dev -- \\\"Use the SDK-hosted Harness example to inspect this generated workspace.\\\"\",\"label\":\"Run the SDK-hosted Harness example\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"},{\"command\":\"pnpm dev -- --preflight-only\",\"label\":\"Check SDK-hosted Harness readiness\"}],\"execution_surfaces\":[\"node-sdk\",\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"workspace\"],\"use_case\":\"harness-sdk-host\",\"variables\":[{\"default\":\"harness-sdk-host-node\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness SDK Host Node\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"node-sdk-user\",\"description\":\"Default user scope supplied by the SDK client when it launches Harness.\",\"name\":\"default_user_scope\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# Harness SDK Host Node\\n\\nVersion **0.1.3** declares APDS **agentpm / 1.0.0**.\\n\\nPublishable source for the `@zack/harness-sdk-host-node` workflow template.\\n\\nThis template generates a TypeScript app that launches `agentpm harness --machine` through the Node SDK, registers a host model provider, adds a before-model Hook, approves an authored Loop checkpoint, and prints the resulting report summary and trace location.\\n\\nGenerated apps use a local root `agent.json`. The template does not install a published Agent package; the local Agent depends on the published `@zack/react-loop@0.1.1` Loop, while `agentpm.harness.json` binds runtime services hosted by the Node app.\\n\\nBefore publishing:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nFrom the repository root, smoke the local Template after React Loop 0.1.1 has been published:\\n\\n```bash\\nagentpm new ./template-packages/harness-sdk-host-node/agent.json /tmp/harness-sdk-host-node-check\\ncd /tmp/harness-sdk-host-node-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm dev\\n```\\n\\n## SDK compatibility update\\n\\nGenerated apps use with SDK **0.1.17+** and requires AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). The generated Node app loads `.env.local` and preserves values already set in the terminal.\\n\\nThe template advertises both its SDK host and `agentpm-harness` execution\\nsurfaces so discovery matches the generated app's actual entrypoint.\\n\",\"path\":\"README.md\",\"sha256\":\"d2d1fb5cf0c0bb385c6ac16d194d1beeab8846d9f00cb8e4dbde5cf67e35b675\"},\"sha256\":\"1482cd476258d89d85341b4a64ef5fa343b6fafc9e39f96186e20ee4602fd605\",\"size\":7024,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-sdk-host-node/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 d2d1fb5cf0c0bb385c6ac16d194d1beeab8846d9f00cb8e4dbde5cf67e35b675)\n\u2713 License: MIT\n"
+      }
+    ],
+    "archive": {
+      "path": "<verification-workspace>/artifacts/harness-sdk-host-node/harness-sdk-host-node-0.1.3.tar.gz",
+      "sha256": "877b75311eeeb50edd72fc94908e484a95708aec47953d5e030d16fcd50cd900",
+      "members": [
+        "agent.json",
+        "template/.env.local.example",
+        "template/tests/test_scaffold.mjs",
+        "template/tests/env-file.mjs",
+        "template/README.md",
+        "template/agentpm.harness.json",
+        "template/.gitignore",
+        "template/package.json",
+        "template/tsconfig.json",
+        "template/reports/.gitkeep",
+        "template/src/main.ts",
+        "README.md"
+      ],
+      "all_packaged_files_match_current_source": true,
+      "selected_manifest_version_and_standard_checked": true
+    },
+    "final_source_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "lint",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "publish",
+          "--dry-run",
+          "--strict"
+        ],
+        "exit": 0,
+        "stdout": "Dry-run: artifact created at target/agentpm/harness-sdk-host-node-0.1.3.tar.gz\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 31844ac05a89570a1e57dfc485e08d0d238f0f7cd00701188569cdf738c256ea)\n\u2713 License: MIT\n"
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "package",
+          "--strict",
+          "--machine",
+          "--output",
+          "<verification-workspace>/artifacts/harness-sdk-host-node"
+        ],
+        "exit": 0,
+        "stdout": "{\"build\":{\"artifact_path\":\"harness-sdk-host-node-0.1.3.tar.gz\",\"artifact_sha256\":\"sha256:877b75311eeeb50edd72fc94908e484a95708aec47953d5e030d16fcd50cd900\",\"artifact_size\":7023,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:0e7446b42ee1ea616709a2989fd684ad03374a0d6aa21b8f7d9a671282b03a5e\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Node SDK starter that runs AgentPM Harness through a hosted model, Hook, and approval controller.\",\"kind\":\"template\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"harness-sdk-host-node\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"template\":{\"dependencies\":{\"agents\":[],\"loop\":\"@zack/react-loop@0.1.1\",\"tools\":[]},\"display_name\":\"Harness SDK Host Node\",\"entrypoints\":[{\"command\":\"cp .env.local.example .env.local\",\"label\":\"Create local env file\"},{\"command\":\"pnpm install\",\"label\":\"Install Node dependencies\"},{\"command\":\"pnpm dev -- \\\"Use the SDK-hosted Harness example to inspect this generated workspace.\\\"\",\"label\":\"Run the SDK-hosted Harness example\"},{\"command\":\"pnpm test\",\"label\":\"Run scaffold tests\"},{\"command\":\"pnpm dev -- --preflight-only\",\"label\":\"Check SDK-hosted Harness readiness\"}],\"execution_surfaces\":[\"node-sdk\",\"agentpm-harness\"],\"files_root\":\"template\",\"stack\":[\"node\",\"workspace\"],\"use_case\":\"harness-sdk-host\",\"variables\":[{\"default\":\"harness-sdk-host-node\",\"description\":\"Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.\",\"name\":\"project_name\",\"required\":true},{\"default\":\"Harness SDK Host Node\",\"description\":\"Human-readable label shown in the generated README, Harness config, and terminal output.\",\"name\":\"workspace_label\",\"required\":true},{\"default\":\"node-sdk-user\",\"description\":\"Default user scope supplied by the SDK client when it launches Harness.\",\"name\":\"default_user_scope\",\"required\":true}]},\"version\":\"0.1.3\"},\"readme\":{\"content\":\"# Harness SDK Host Node\\n\\nVersion **0.1.3** declares APDS **agentpm / 1.0.0**.\\n\\nPublishable source for the `@zack/harness-sdk-host-node` workflow template.\\n\\nThis template generates a TypeScript app that launches `agentpm harness --machine` through the Node SDK, registers a host model provider, adds a before-model Hook, approves an authored Loop checkpoint, and prints the resulting report summary and trace location.\\n\\nGenerated apps use a local root `agent.json`. The template does not install a published Agent package; the local Agent depends on the published `@zack/react-loop@0.1.1` Loop, while `agentpm.harness.json` binds runtime services hosted by the Node app.\\n\\nBefore publishing:\\n\\n```bash\\nagentpm lint\\nagentpm publish --dry-run\\n```\\n\\nFrom the repository root, smoke the local Template after React Loop 0.1.1 has been published:\\n\\n```bash\\nagentpm new ./template-packages/harness-sdk-host-node/agent.json /tmp/harness-sdk-host-node-check\\ncd /tmp/harness-sdk-host-node-check\\ncp .env.local.example .env.local\\npnpm install\\npnpm dev\\n```\\n\\n## SDK compatibility update\\n\\nGenerated apps use SDK **0.1.17+** and require AgentPM CLI\\n**0.1.43+** on PATH (or configured through `AGENTPM`). The generated Node app loads `.env.local` and preserves values already set in the terminal.\\n\\nThe template advertises both its SDK host and `agentpm-harness` execution\\nsurfaces so discovery matches the generated app's actual entrypoint.\\n\",\"path\":\"README.md\",\"sha256\":\"31844ac05a89570a1e57dfc485e08d0d238f0f7cd00701188569cdf738c256ea\"},\"sha256\":\"877b75311eeeb50edd72fc94908e484a95708aec47953d5e030d16fcd50cd900\",\"size\":7023,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"<verification-workspace>/artifacts/harness-sdk-host-node/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+        "stderr": "\u2713 README: \"README.md\" (sha256 31844ac05a89570a1e57dfc485e08d0d238f0f7cd00701188569cdf738c256ea)\n\u2713 License: MIT\n"
+      }
+    ]
+  }
+]

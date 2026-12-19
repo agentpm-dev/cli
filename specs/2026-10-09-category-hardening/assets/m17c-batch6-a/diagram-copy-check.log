@@ -1,0 +1,12 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/docs/DocsPlatform.test.tsx (26 tests) 1409ms
+   ✓ Component and Template pages retain every authored code example in SSR and exported Markdown 304ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 550ms
+
+ Test Files  1 passed (1)
+      Tests  26 passed (26)
+   Start at  19:57:48
+   Duration  2.77s (transform 275ms, setup 40ms, collect 655ms, tests 1.41s, environment 275ms, prepare 40ms)
+

@@ -1,0 +1,79 @@
+{
+  "cli": "0.1.48",
+  "paths": {
+    "content_type": "documentation",
+    "corpus": {
+      "chunk_count": 2,
+      "chunks_path": "data/passages.ndjson",
+      "content_hash": "sha256:663808ea3ba672ce1656235cf9f5667ae99ca7bb6718c070879cfbfd1ba49087",
+      "source_count": 1,
+      "sources_path": "data/references.ndjson"
+    },
+    "embedding": {
+      "dimensions": 2,
+      "id": "default",
+      "metric": "cosine",
+      "model": "demo-unit-vectors",
+      "normalized": true,
+      "provider": "custom",
+      "vector_count": 2,
+      "vectors_hash": "sha256:a666c95f0822c64e01580063e9bb27c629d4d0534e3163a9611738599f97df2a",
+      "vectors_path": "data/vectors.bin"
+    },
+    "indexes": [
+      {
+        "embedding_id": "default",
+        "generated_by": "agentpm knowledge build",
+        "id": "default",
+        "path": "knowledge/indexes/default",
+        "type": "agentpm-local"
+      }
+    ],
+    "mode": "vector",
+    "provenance": {
+      "sources_manifest_path": "knowledge/provenance/sources-manifest.json"
+    },
+    "retrieval": {
+      "strategy": "vector"
+    }
+  },
+  "receipts": [
+    {
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-search@0.1.0\nMode: vector\nChunks: 2\nSources: 1\nVectors: 2\nDimensions: 2\nIndex: knowledge/indexes/default\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "agentpm",
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--top-k",
+        "1",
+        "--include-text",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"team-search\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": true,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"handoff\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"team-guide\",\n      \"source_metadata\": null,\n      \"source_title\": \"Illustrative team guide\",\n      \"source_uri\": \"https://example.org/team-guide\",\n      \"text\": \"A handoff names the issue and next action.\"\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    }
+  ]
+}
