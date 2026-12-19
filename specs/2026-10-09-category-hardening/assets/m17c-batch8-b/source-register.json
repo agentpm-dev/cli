@@ -1,0 +1,134 @@
+[
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/tools/application/namespace_auth.py",
+    "working_sha256": "cdb7d2c88211aa15c736f495dd018d8c4beadc40a3e4bbf8db74e977a99b7e7c"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/tools/application/namespaces.py",
+    "working_sha256": "90d05dbe078f5688ef7651a6ea63f87ca99e8437973c676328cd09bcfb1e1c96"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/auth.py",
+    "working_sha256": "f9e897eef860413061231484f859cab404ddab80f97550da44779231feb72c7d"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/users/application/cli.py",
+    "working_sha256": "063008bbfdac46c2f5d8c81dfeb5e96e88f137ccc108df154c9ca436a7ae9e64"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/users/application/users.py",
+    "working_sha256": "9b856dffe5395b1c663e5d2249b9db69a366f68ad0dd553b110519ac7134b215"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/analytics.py",
+    "working_sha256": "990e3b9f51123fa4d88b877a6b9bf98711f09011ddecfdada1c82b5a6aa32528"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "app/analytics_routes.py",
+    "working_sha256": "e9ef71ef201a7f3372307ba9e46f5664eb4d273869b3c2a4d4c9ff558431ddd7"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "tests/test_security_identity_docs.py",
+    "working_sha256": "e27fadb79f23aded5fe115157a6b241eea14445cf7d8ae32505f570b3b88e9ea"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "docs/v0.2/security/namespaces.mdx",
+    "working_sha256": "656917e9ec7cde051de6213eb1091be83b58d3377903b2a259f2bbc6eebcd932"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "docs/v0.2/security/pats.mdx",
+    "working_sha256": "de95d491778063355a455e7304df0523824ee2f332c5c6b7bec2b73d82f8a351"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "path": "docs/v0.2/security/telemetry.mdx",
+    "working_sha256": "6767ae39878bf5de82e63558496d179ecbda68f5a4c882ba149ef1e8789f157e"
+  },
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "path": "crates/agentpm-cli/src/commands/login.rs",
+    "working_sha256": "9f9c757397d007bf063877f548787c78ee065267537d785a0e46c0edd76c7029"
+  },
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "path": "crates/agentpm-cli/src/auth.rs",
+    "working_sha256": "b3df5661823d4c7849a6d4a52b044a32ce481466230b4b49d9a3641875113fc5"
+  },
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "path": "crates/agentpm-cli/src/telemetry.rs",
+    "working_sha256": "dcf8cc1531c63723ac2a3bc3df8dcd2a215c5296bd7b9e22f0a62f74289e0bf8"
+  },
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "path": "crates/agentpm-cli/src/telemetry/tests.rs",
+    "working_sha256": "793affba0286bbdeed7b8c3a6155dc2fab5726caafcedf4ef18dcf9bad0f2f9f"
+  },
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "path": "crates/agentpm-cli/tests/messaging.rs",
+    "working_sha256": "7b0534de14551be012c74786ed6a27b265a4998139b1ed0e8e345859351fc983"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "src/components/profile/PersonalAccessTokenPanel.tsx",
+    "working_sha256": "b6f34590d2c43e9ac138b14fb67dd9abea1348dd4f59f14d58bc7f306d41cbdf"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "src/components/profile/PersonalAccessTokenPanel.test.tsx",
+    "working_sha256": "9b7a6c0bb7656435b298be3f80f47ee92fb80d23ed779388983b1ed15d3081a4"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "src/lib/analytics.ts",
+    "working_sha256": "f926e805832fdbf42af3a0a49dbe0f0b1bbf7e1a3b5af71097fdb5fc3c54e151"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "src/lib/analytics-proxy.ts",
+    "working_sha256": "fccadcd947c8dcb0c40856690f7c55a751017d84bf16aeb1a7848914dcfd468a"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "src/components/Feedback.tsx",
+    "working_sha256": "17b0720e507dec2474e4d952ef6d698f7c7fca05bbad1fb5dcedee3d0f010d54"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "path": "scripts/check-docs-browser.mjs",
+    "working_sha256": "6b5021936cd55a9e3ad1d4b5e373ad810782daaffed70f59eeb68300c8350c7f"
+  }
+]

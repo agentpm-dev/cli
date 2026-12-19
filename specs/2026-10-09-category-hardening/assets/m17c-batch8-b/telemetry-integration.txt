@@ -1,0 +1,13 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.33s
+     Running tests/telemetry.rs (target/debug/deps/telemetry-5c00eedc80bea5ed)
+
+running 6 tests
+test help_discloses_default_collection_and_opt_out_without_creating_state ... ok
+test historical_manual_fixture_manifests_lint_read_only_with_explicit_legacy_mode ... ok
+test killed_run_has_no_completion_and_no_retry ... ok
+test telemetry_does_not_change_failed_harness_exit_or_error_output ... ok
+test opt_out_creates_no_identity_and_preserves_output_and_exit_during_outage ... ok
+test real_cli_first_use_is_once_stable_and_harness_events_exclude_credentials_and_input ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.46s
+

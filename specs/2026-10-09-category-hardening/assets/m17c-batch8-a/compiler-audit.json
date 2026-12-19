@@ -1,0 +1,39 @@
+{
+  "revision": "m17c-batch8-security-002",
+  "digest": "e5f28c2084a9d4f0070fa36dd74b0c0f431e470e8893106118f84bf408b92767",
+  "repeat_compile_equal": true,
+  "pages": 85,
+  "checkpoint_a_pages": [
+    "security",
+    "security/package-health",
+    "security/signing",
+    "security/malware-scanning"
+  ],
+  "all_58_archived_sources_unchanged": true,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "all_fragment_targets_valid": true,
+  "a_section_links": 32,
+  "historical_a_sections": 25,
+  "checkpoint_b_drafts_unchanged_since_pr": true,
+  "live_positive": {
+    "name": "@zack/devwork-copilot",
+    "version": "0.1.11",
+    "observed_at": "2026-12-19T17:35:35.047890Z",
+    "strict_install_cli": "0.1.48",
+    "local_install_succeeded": true
+  },
+  "incomplete_example": {
+    "scope": "isolated local publication with real DB/store/provenance",
+    "author": "not_evaluated/signature_absent",
+    "registry_attestation": "verified",
+    "scan": "incomplete/queued",
+    "strict_signature_install": "rejected before download/lock/finalize"
+  },
+  "limitations": [
+    "Fixtures do not run GuardDuty or publish anything to production.",
+    "Public Python Tool example has one any target; multi-target coverage is verified by the existing two/four-target fixtures.",
+    "Reference Batch 9 remains responsible for precise historical API and statement details.",
+    "Checkpoint B and final owner/Claude/hosted CI gates are not claimed."
+  ]
+}

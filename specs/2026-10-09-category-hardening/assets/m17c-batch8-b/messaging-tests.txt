@@ -1,0 +1,15 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running tests/messaging.rs (target/debug/deps/messaging-9fc1b7905ba6fcc6)
+
+running 8 tests
+test device_login_requests_scope_and_validates_the_returned_pat_without_saving ... ok
+test missing_mcp_is_clap_usage_error_and_unknown_key_is_concise_runtime_error ... ok
+test authenticated_identity_uses_flag_then_environment_then_saved_token ... ok
+test whoami_success_is_zero_and_auth_not_found_and_server_errors_stay_distinct ... ok
+test new_reports_created_project_and_readme_next_step_when_noninteractive ... ok
+test registry_command_routes_share_friendly_transport_errors_and_runtime_exit_one ... ok
+test new_uses_generic_next_step_without_readme_and_preserves_authored_entrypoints ... ok
+test sibling_inspect_headers_are_relative_and_json_retains_full_paths ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.83s
+

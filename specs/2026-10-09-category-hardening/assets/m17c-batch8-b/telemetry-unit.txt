@@ -1,0 +1,19 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 12 tests
+test telemetry::tests::telemetry_endpoint_preserves_registry_prefix_and_rejects_credentials_or_queries ... ok
+test telemetry::tests::first_use_is_attempted_once_per_installation_even_across_versions_and_processes ... ok
+test telemetry::tests::all_terminal_outcomes_are_typed_and_mid_session_opt_out_suppresses_events ... ok
+test telemetry::tests::install_id_is_random_stable_and_atomic_under_concurrent_initialization ... ok
+test telemetry::tests::disabled_invalid_or_unreadable_config_fails_closed_without_state_creation ... ok
+test telemetry::tests::panic_or_drop_leaves_a_start_without_completion_and_full_queue_never_blocks ... ok
+test telemetry::tests::closed_payload_and_per_run_events_are_identical_across_surfaces ... ok
+test harness_engine::tests::telemetry::handled_engine_error_emits_one_failed_completion_without_changing_error ... ok
+test harness_engine::tests::telemetry::interactive_approval_pause_is_not_completion_but_cancellation_is ... ok
+test harness_engine::tests::telemetry::panicking_engine_run_never_synthesizes_a_completion_during_unwind ... ok
+test harness_engine::tests::telemetry::telemetry_tracks_real_runs_not_sessions_and_never_projects_private_content ... ok
+test telemetry::tests::a_queued_event_is_not_sent_after_configuration_opts_out ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 1179 filtered out; finished in 1.54s
+

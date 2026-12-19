@@ -1,0 +1,17 @@
+{
+  "scope": "Real public release strict installation; no model execution or publication",
+  "cli": "agentpm 0.1.48",
+  "command": [
+    "agentpm",
+    "install",
+    "@zack/devwork-copilot@0.1.11",
+    "--require-signature",
+    "--require-attestation"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "lock_exists": true,
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch8-strict-_t3euvcb",
+  "lock_sha256": "8a27cf7197a4cacf234065fbfefcda0b63998851a9a969b2c06b08853c5a7731"
+}

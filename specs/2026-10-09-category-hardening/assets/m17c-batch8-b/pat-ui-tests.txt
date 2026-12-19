@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/profile/PersonalAccessTokenPanel.test.tsx (3 tests) 107ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  11:45:37
+   Duration  1.08s (transform 74ms, setup 79ms, collect 170ms, tests 107ms, environment 355ms, prepare 38ms)
+

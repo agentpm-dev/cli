@@ -1,0 +1,470 @@
+[
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Namespaces",
+    "fragment": "namespaces",
+    "text_sha256": "4c347c7cc5e6abbadf0fa79ca5f5de9bd69e7dac3a4589ac01937c4dcab09fe1",
+    "source_text": "# Namespaces\n\nNamespaces are the top-level access boundary in AgentPM.\n\nPackage visibility is inherited from the namespace that owns the package:\n\n- public namespace -> public packages\n- private namespace -> private packages\n\nAgentPM does not support package-level public/private overrides today.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#namespaces-and-access",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Reserved handles",
+    "fragment": "reserved-handles",
+    "text_sha256": "8d95e5b5198300bc21b7a5eaa8d596f17bfdae456e5ba845b3d2ea69892a6ca3",
+    "source_text": "## Reserved handles\n\n`agentpm` and `runtimes` cannot be claimed when creating a namespace. The check\nis case-insensitive and ignores surrounding whitespace. `runtimes` is reserved\nfor AgentPM-managed runtime storage. Other handles such as `runtimes-team` are\nnot reserved by this rule. Malformed path-style handles beginning with\n`runtimes/` are also rejected so they cannot use the reserved storage prefix.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Namespace kinds",
+    "fragment": "namespace-kinds",
+    "text_sha256": "fa21a5f4ea08c5633b231167d66107a478ed05a0aab7c86b051363a608db87c0",
+    "source_text": "## Namespace kinds\n\nAgentPM supports two namespace kinds:\n\n- `user`\n- `org`\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "User namespaces",
+    "fragment": "user-namespaces",
+    "text_sha256": "453db2de065ae50b5cb271011570d811c113b21769ff8c8a3b31aa8a2290102d",
+    "source_text": "### User namespaces\n\nUser namespaces are for solo ownership.\n\n- owned by one account\n- can be public or private\n- can have more than one user namespace per account\n- do not support additional members today\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Org namespaces",
+    "fragment": "org-namespaces",
+    "text_sha256": "0cc797b65e00455cd44725b166aae7eabbc3c320518c9be1f2671a3e149aef46",
+    "source_text": "### Org namespaces\n\nOrg namespaces are for shared ownership and collaboration.\n\n- owned by one account with org members and roles\n- can be public or private\n- support member management\n- use owner/admin/member permissions\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Public vs private namespaces",
+    "fragment": "public-vs-private-namespaces",
+    "text_sha256": "dac01cb5336485a5c7a8be0767b04efaad66ea15c7ec3e5e7346e1bb493cf168",
+    "source_text": "## Public vs private namespaces\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Public namespaces",
+    "fragment": "public-namespaces",
+    "text_sha256": "f5bd5dd69fc04601eb12d9d73490238a26c8be40b43dec08dd816a29c13a1765",
+    "source_text": "### Public namespaces\n\nPublic namespaces are visible across the AgentPM ecosystem.\n\n- namespace detail pages are public\n- package detail pages are public\n- public package install works without login\n- public ecosystem usage remains free\n\nPublishing and installing public Agent Packages, reusable Components and\nTemplates is free. Browsing and installing public packages does not require an\naccount. Use **Sign in** in the website header to manage a publisher account;\nthe sign-in form also links to account creation. Publishing and managing\nnamespaces require authentication. Pro adds private personal namespaces; Team\nsupports sharing private packages with authorized organization members, not a\nseparate dedicated Registry instance.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Private namespaces",
+    "fragment": "private-namespaces",
+    "text_sha256": "03e30233121d625c3e8d6783ce88b4e02580f26ce92c4de848369b13c64ee85a",
+    "source_text": "### Private namespaces\n\nPrivate namespaces are visible only to authorized users.\n\n- anonymous users do not see private namespaces in search\n- unauthorized authenticated users do not see private namespaces in search\n- unauthorized users cannot open private package detail pages\n- private package installs require valid AgentPM auth and namespace access\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Visibility is immutable after creation",
+    "fragment": "visibility-is-immutable-after-creation",
+    "text_sha256": "03eb46661f878a76e51ac57a82587db4b2b2ab2adcf575621d334cf5620b0439",
+    "source_text": "## Visibility is immutable after creation\n\nVisibility is chosen when the namespace is created.\n\nNamespace visibility cannot be changed later through the UI or API.\n\nIf you need a different visibility model, create a new namespace with the desired visibility and publish there.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Org roles and permissions",
+    "fragment": "org-roles-and-permissions",
+    "text_sha256": "ffcd3976d3a7ff14af084020ba91e0fb91f964287bbe8f464514fa873228e701",
+    "source_text": "## Org roles and permissions\n\nOrg namespaces support three roles:\n\n- `owner`\n- `admin`\n- `member`\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Permission summary",
+    "fragment": "permission-summary",
+    "text_sha256": "dfa839ba63eda2f87687deba8f457a2d4c148c0fd26a95604f7648a9117d3a19",
+    "source_text": "### Permission summary\n\n| Capability               | Owner | Admin | Member |\n| ------------------------ | ----: | ----: | -----: |\n| View private namespace   |   Yes |   Yes |    Yes |\n| Search private packages  |   Yes |   Yes |    Yes |\n| Install private packages |   Yes |   Yes |    Yes |\n| Publish package versions |   Yes |   Yes |    Yes |\n| Yank package versions    |   Yes |   Yes |     No |\n| Change display metadata  |   Yes |   Yes |     No |\n| Manage members           |   Yes |   Yes |     No |\n| Change billing / plan    |   Yes |    No |     No |\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Owner safeguards",
+    "fragment": "owner-safeguards",
+    "text_sha256": "eb15be1100717bbb60fa52d78dfbf2fba0b6162c1c42055892409a5c8692c8d9",
+    "source_text": "### Owner safeguards\n\nAgentPM prevents unsafe org-owner changes:\n\n- the last owner cannot be removed\n- the last owner cannot be demoted to a non-owner role\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Billing and plan behavior",
+    "fragment": "billing-and-plan-behavior",
+    "text_sha256": "319fb5c9fcc8cd2dd91bfd9f1882c565444b3cf1cacb3af07918b948fbc3bfb1",
+    "source_text": "## Billing and plan behavior\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Free",
+    "fragment": "free",
+    "text_sha256": "eb36174fd2d2ea187eb4686141e1af67a7a91587f585ced817ea17ce69bac2c6",
+    "source_text": "### Free\n\nPublic ecosystem usage remains free.\n\nThat includes:\n\n- public user namespaces\n- public org namespaces\n- public package publishing\n- public package discovery\n- public package install\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Private user namespaces",
+    "fragment": "private-user-namespaces",
+    "text_sha256": "77a018ed8efc521fc290da06cca0537b17cd1af859adc35f7d4bd603525ed69b",
+    "source_text": "### Private user namespaces\n\nPrivate user namespaces are covered by:\n\n- active trial\n- Pro\n- Team\n- manual grant\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Private org namespaces",
+    "fragment": "private-org-namespaces",
+    "text_sha256": "0f2f8a67c72c0145718b3107c5a13331fee16db2bb96b4b31f3fcb4ad28a7aa5",
+    "source_text": "### Private org namespaces\n\nPrivate org namespaces are covered by:\n\n- Team\n- qualifying manual grant\n\nPro does not unlock private org namespaces.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Trial behavior",
+    "fragment": "trial-behavior",
+    "text_sha256": "214c3fa60a56bd8978290fd3a95726705e44dcdb08cc808d38d970787d5100a6",
+    "source_text": "### Trial behavior\n\nYour first private user namespace can start a private trial.\n\nWhen the trial expires:\n\n- private publish is blocked\n- private install is blocked\n- private namespaces are not deleted or made public automatically\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Past-due behavior",
+    "fragment": "past-due-behavior",
+    "text_sha256": "aabee231b53e9ef386aadd7a6426b493ce26721351515f5c753d0b11b72805f5",
+    "source_text": "### Past-due behavior\n\nPast-due paid subscriptions are treated differently from expired trials.\n\n- private publish is blocked\n- new private namespace creation is blocked\n- private install is still allowed for now\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Canceled or paused behavior",
+    "fragment": "canceled-or-paused-behavior",
+    "text_sha256": "bbdadd01897bda26fa9ffb90b5234014f6e8f16bae83447544ace008d1c653e9",
+    "source_text": "### Canceled or paused behavior\n\nCanceled or paused subscriptions do not keep private access active.\n\n- private publish is blocked\n- private install is blocked\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Private install flow",
+    "fragment": "private-install-flow",
+    "text_sha256": "7359be539607a828a13d71757eddbdfdb243e10310a233cf56892541af83da56",
+    "source_text": "## Private install flow\n\nPrivate package installation is enforced server-side.\n\nTo install from a private namespace, you need:\n\n- valid AgentPM auth\n- access to the namespace\n- a namespace entitlement state that still allows the install\n\nFor invited members of a private org namespace, this billing check is not based on the member having their own paid plan.\nIt is based on whether the private namespace still has active backing entitlement, which is currently keyed to the\nnamespace owner's Team entitlement state.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#private-install-flow",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Interactive login",
+    "fragment": "interactive-login",
+    "text_sha256": "be5c07b5297480675090ef53c8da0f65282bc2ca429fcf342e251d5ce2148293",
+    "source_text": "### Interactive login\n\nFor local development, sign in once and let the CLI cache credentials:\n\n```bash\nagentpm login\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#private-install-flow",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Headless auth with a PAT",
+    "fragment": "headless-auth-with-a-pat",
+    "text_sha256": "b0ad0a84d8b187325235773581e98ebc3f4966ecdb8b6162ab8a09867546cbf4",
+    "source_text": "### Headless auth with a PAT\n\nFor CI or scripts, provide a PAT:\n\n```bash\nexport AGENTPM_TOKEN=\"...\"\nagentpm install @namespace/name@0.1.0\n```\n\nPATs are the recommended way to install from private namespaces in headless environments.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#private-install-flow",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Lockfiles do not grant access",
+    "fragment": "lockfiles-do-not-grant-access",
+    "text_sha256": "8193bed07128b0a87938a27e103d14584ac2f0edfd2d2318d7f34627795ef770",
+    "source_text": "### Lockfiles do not grant access\n\n`agent.lock` records reproducibility. It does not grant access.\n\nIf a lockfile references a private package, you still need valid AgentPM auth with namespace access before install can succeed.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#lockfiles-do-not-grant-access",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Search and detail-page behavior",
+    "fragment": "search-and-detail-page-behavior",
+    "text_sha256": "b95e322529d952551ba3baf89f355bb6001ca6a5553a5f0db1811db630159719",
+    "source_text": "## Search and detail-page behavior\n\nPrivate namespaces and packages do not appear in anonymous discovery.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Search engine visibility and shared links",
+    "fragment": "search-engine-visibility-and-shared-links",
+    "text_sha256": "04939e945a221022277eeb79e90e5fe75664d2d14dcdb7eedd4b1c114dfc385b",
+    "source_text": "### Search engine visibility and shared links\n\nPublic namespace pages and published package-version pages can be indexed by search engines.\nEach package version has its own canonical Overview URL; other tabs point to that same version,\nnot to the latest release. Private pages, account and sign-in pages, and unavailable pages are\nmarked `noindex`. Public metadata and sitemaps are generated without a viewer's credentials,\nso signing in does not expose private packages to search engines or link previews.\n\nArbitrary Explore search and filter URLs use `noindex,follow` and canonicalize to `/explore`.\nDocumentation aliases such as `/docs/latest/cli/harness` canonicalize to the resolved concrete\nversion, such as `/docs/v0.1/cli/harness`; older visible versions retain their own URLs.\nThe public sitemap index is available at `/sitemap.xml`. It includes public namespace and\npackage-version pages, visible documentation versions, and individual blog posts as well as\nthe blog index.\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Anonymous or unauthorized users",
+    "fragment": "anonymous-or-unauthorized-users",
+    "text_sha256": "89c0ee9b5337f7af122378b99bbd897cfdd0f9994d7f07ab3166be333c66d9d1",
+    "source_text": "### Anonymous or unauthorized users\n\n- private namespaces do not appear in search\n- private packages do not appear in search\n- private namespace pages are unavailable to users without access\n- private package pages are unavailable to users without access\n\n",
+    "mapped_destination": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "heading": "Authorized users",
+    "fragment": "authorized-users",
+    "text_sha256": "0cde9bcd32f06fe63925a0455d1abc4227fb2f0c0cf347d493143b1d1b0c1d12",
+    "source_text": "### Authorized users\n\nAuthorized users can:\n\n- search private namespaces and packages in the supported search modes\n- view private namespace detail pages\n- view private package detail, versions, readme, and security pages\n- install private packages through the CLI",
+    "mapped_destination": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "disposition": "Role/visibility/entitlement/private-read behavior retained in B; creation and private workflow stay canonical in Workflows. Reserved-handle normalization is source-verified but omitted from beginner prose at owner request; exact constraints remain Reference/CLI namespace."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Personal Access Tokens",
+    "fragment": "personal-access-tokens",
+    "text_sha256": "ea9846bb9157878ae3e1fdfee766a1f04b29a4538bd3a241a0fed12b1f949ec3",
+    "source_text": "# Personal Access Tokens\n\nPersonal Access Tokens (PATs) let you authenticate the CLI without an interactive browser flow.\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#personal-access-tokens",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "What PATs are for",
+    "fragment": "what-pats-are-for",
+    "text_sha256": "bdb05e0b80c2a70ca490647167e0d9551b04201da50a10aaaa013c39d3b1e75f",
+    "source_text": "## What PATs are for\n\nUse a PAT when you want to:\n\n- publish from CI\n- install from private namespaces in headless environments\n- authenticate local scripts without running `agentpm login`\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#personal-access-tokens",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Current publish scope",
+    "fragment": "current-publish-scope",
+    "text_sha256": "7e804383de94cbeedc48a4520fcf020a51b47b5456e2cda16717e5009f59e3b7",
+    "source_text": "## Current publish scope\n\nThe preferred publish scope is:\n\n- `packages:publish`\n\nThat scope can publish both:\n\n- tool packages\n- agent packages\n- template packages\n\nExisting PATs with:\n\n- `tools:publish`\n\nare still temporarily accepted for **tool packages only**.\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#current-publish-scope",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Using a PAT with the CLI",
+    "fragment": "using-a-pat-with-the-cli",
+    "text_sha256": "2d7188684c9e40d4d00d6e023edaade341b8fdb9eccf345f1fee6e1e022fd90a",
+    "source_text": "## Using a PAT with the CLI\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#using-a-pat-with-the-cli",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Per command",
+    "fragment": "per-command",
+    "text_sha256": "be575855f1e60ab17bee1eb8e56261fefc95f093e87b7afc2ecf0e2dc2ae23ad",
+    "source_text": "### Per command\n\n```bash\nagentpm publish --token \"$AGENTPM_TOKEN\"\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#per-command",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Environment variable",
+    "fragment": "environment-variable",
+    "text_sha256": "2dcbad4bf53231b852389f6031351b4716b06e2995c21f8d47816e17a571004c",
+    "source_text": "### Environment variable\n\n```bash\nexport AGENTPM_TOKEN=\"...\"\nagentpm publish\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#environment-variable",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Persist locally with login",
+    "fragment": "persist-locally-with-login",
+    "text_sha256": "aff8927a59c108d2141c21e747b70f59fef23b0a555530a6a150c28fddf8faa8",
+    "source_text": "### Persist locally with `login`\n\n```bash\nagentpm login --paste\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#using-a-pat-with-the-cli",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Scope examples",
+    "fragment": "scope-examples",
+    "text_sha256": "ec0562161125da3919272620e705474a8b13c783840d9787e0d15c0cf58fcb7b",
+    "source_text": "## Scope examples\n\nCurrent example:\n\n- `packages:publish`\n\nIf you use device flow and want to request scopes explicitly:\n\n```bash\nagentpm login --scope packages:publish\n```\n\n",
+    "mapped_destination": "/docs/v0.2/security/pats#current-publish-scope",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "heading": "Best practices",
+    "fragment": "best-practices",
+    "text_sha256": "7977aacbaaeaf01e9947bf1e10f9f3adf4a7af83a26e4d608410ade169978f7c",
+    "source_text": "## Best practices\n\n- use `packages:publish` for all new publish tokens\n- prefer env vars or command flags in CI\n- prefer `agentpm login` for local development\n- rotate or revoke PATs if they are ever exposed",
+    "mapped_destination": "/docs/v0.2/security/pats#best-practices",
+    "disposition": "One-time creation/reveal, scope and rotation/revocation retained in B; exact CLI input/cache/no-write options remain CLI login/whoami Reference."
+  },
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "heading": "Product Analytics and Feedback",
+    "fragment": "product-analytics-and-feedback",
+    "text_sha256": "9fcc120f151d97647987b47ba76dcef5cde7a9fe5d8ad06c45da54b9b97a06db",
+    "source_text": "# Product Analytics and Feedback\n\nAgentPM uses PostHog for deliberately selected website and Registry events.\nThere is no session replay, automatic click/input recording, or advertising\ntracking. Browser analytics respects Do Not Track and Global Privacy Control.\n\n",
+    "mapped_destination": "/docs/v0.2/security/telemetry#telemetry-and-privacy",
+    "disposition": "All product-data surfaces, opt-out, allowlists, per-Run/Session distinction and feedback/privacy boundaries retained. Exact event IDs, telemetry state names and endpoint/OS-path semantics captured in verified-contract-details.json; detailed CLI/config contracts remain Reference."
+  },
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "heading": "What Is Measured",
+    "fragment": "what-is-measured",
+    "text_sha256": "df07487bf3d446b2a938e8de67dc42bffd0a4c3c9850f4a8c269815b956ccb9d",
+    "source_text": "## What Is Measured\n\nWebsite events describe landing/docs/package/namespace/pricing views, search\nsubmissions, sign-up starts, and checkout handoffs. Only categories, bounded\ncounts and flags are included; raw search text and URLs are not sent.\nNonempty searches submitted from the desktop or mobile global header, or from\nExplore, emit the same search event once per submission. Opening or refreshing\nan Explore results URL does not count as another search submission.\n\nThe Registry records account creation, completed install/publish operations,\nactual star changes, and verified subscription webhooks after database commit.\nA successful install event means the Registry received install completion, not\nthat you ran the installed package. Starting checkout is not a paid conversion:\nLemon Squeezy remains the billing source of truth.\n\nEvents use a random browser-session identifier and a pseudonymous account\nidentifier for authenticated activity. Ordinary event properties never include\npackage or namespace identities (public or private), credentials, prompts, Tool\nI/O, Harness conversations, file contents, or filesystem paths. Delivery is\nbest-effort; analytics outages do not block product operations.\n\n",
+    "mapped_destination": "/docs/v0.2/security/telemetry#what-is-measured",
+    "disposition": "All product-data surfaces, opt-out, allowlists, per-Run/Session distinction and feedback/privacy boundaries retained. Exact event IDs, telemetry state names and endpoint/OS-path semantics captured in verified-contract-details.json; detailed CLI/config contracts remain Reference."
+  },
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "heading": "CLI and Harness Telemetry",
+    "fragment": "cli-and-harness-telemetry",
+    "text_sha256": "0f4900a2a42ed9951f54a532c80f5b1088e3710acfa721fcbc0db857210d1ae7",
+    "source_text": "## CLI and Harness Telemetry\n\nThe CLI sends minimal anonymous usage events **by default**. It attempts\n`cli_first_used` once per installation, not once per command or CLI upgrade.\nEach Harness **run** attempts one `harness_started` and at most one\n`harness_completed`, whether its surface is `tui`, `headless`, or `machine`.\nA TUI session containing several prompts therefore counts as several runs.\nCompletion includes handled failures and cancellations, with a closed outcome:\n`ended`, `handed_off`, `aborted`, `failed`, `cancelled`, `limit_reached`, or\n`approval_required`. Paused interactive approval is not a terminal completion.\n\nOnly the binary's CLI version, OS category, CPU architecture, a random stable\ninstallation ID, Harness surface and terminal outcome are sent. No command\narguments, run/session IDs, durations, prompts, conversations, Tool inputs,\noutputs or arguments, paths, environment values, credentials, package contents,\nor package/namespace identities are collected. The installation ID is not\nderived from your machine or account and is never joined to website identities.\nThe SDKs do not add separate instrumentation; an SDK-launched Harness uses the\nCLI's `machine` surface and inherits its opt-out.\n\nDisable collection before running commands:\n\n```bash\nexport AGENTPM_TELEMETRY=0\n```\n\nFor a persistent opt-out, merge this table into your existing CLI `config.toml`\n(do not replace existing settings):\n\n```toml\n[telemetry]\nenabled = false\n```\n\nThis is the CLI configuration file, not `agentpm.harness.json` or a project's\n`config.toml`. Its location is:\n\n| Platform | CLI Configuration |\n| --- | --- |\n| macOS | `~/Library/Application Support/com.agentpm.AgentPM/config.toml` |\n| Linux | `${XDG_CONFIG_HOME:-~/.config}/agentpm/config.toml` |\n| Windows | `%APPDATA%\\agentpm\\AgentPM\\config\\config.toml` |\n\n`AGENTPM_TELEMETRY=0` takes precedence over configuration. Opt-out is checked\nbefore creating telemetry state and before each enqueue/send, including later\nruns in an open TUI session. Invalid or unreadable telemetry config/state\ndisables capture without failing commands. Previously transmitted events cannot\nbe recalled. `telemetry-id` and `telemetry-first-used` live alongside this file;\ndeleting them resets installation/adoption state rather than opting out.\n\nEvents go anonymously to `/analytics/cli` at the selected Registry base URL,\nthen to that Registry's configured PostHog project. No PAT, account identity or\nPostHog key is sent by the CLI. Registry access/security logs are separate from\nthese analytics properties, as described in the Privacy Policy.\n\nDelivery is bounded, fire-and-forget, without retries or an exit-time flush.\nShort commands may exit before capture; a kill, panic, sleep, outage or opt-out\ncan leave a start without completion. Missing completions are an **upper bound\non failures, not a failure rate**, and missing telemetry is not zero usage.\nFirst-use counts also undercount when delivery is lost. Telemetry never changes\ncommand output or exit status. Registry-observed installs/publishes remain\ndifferent from local execution, and are not disabled by the CLI opt-out.\n\n",
+    "mapped_destination": "/docs/v0.2/security/telemetry#cli-and-harness-telemetry",
+    "disposition": "All product-data surfaces, opt-out, allowlists, per-Run/Session distinction and feedback/privacy boundaries retained. Exact event IDs, telemetry state names and endpoint/OS-path semantics captured in verified-contract-details.json; detailed CLI/config contracts remain Reference."
+  },
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "heading": "Send Feedback",
+    "fragment": "send-feedback",
+    "text_sha256": "32786aad458df842cdfed75a3d2fbcfb5ae19ae0bf9878bdf3b17bb560535544",
+    "source_text": "## Send Feedback\n\nUse **Feedback** in the site's shared footer, including on docs and Registry\npages. Describe what you were trying to do and what got in the way. Email is\noptional; follow-up consent is a separate, initially unchecked checkbox.\n\nSurvey answers go to PostHog's survey reporting and are not copied into ordinary\nanalytics events. Do not include credentials or private package contents. A\nfailed delivery stays an error rather than reporting successful submission.\n\nFor a reproducible bug, the form also links to\n[GitHub Issues](https://github.com/agentpm-dev/cli/issues/new). GitHub is an\nalternative, not a requirement for sending feedback. See the\n[Privacy Policy](https://www.agentpackagemanager.com/privacy) for disclosure and\ncontact details.",
+    "mapped_destination": "/docs/v0.2/security/telemetry#send-feedback",
+    "disposition": "All product-data surfaces, opt-out, allowlists, per-Run/Session distinction and feedback/privacy boundaries retained. Exact event IDs, telemetry state names and endpoint/OS-path semantics captured in verified-contract-details.json; detailed CLI/config contracts remain Reference."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "login",
+    "fragment": "login",
+    "text_sha256": "de168cfbb1788edd71341b709328b098f8a8fdedb6a03963662d2b3e065b64ff",
+    "source_text": "# login\n\nLog in and cache credentials for the CLI.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#login",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Overview",
+    "fragment": "overview",
+    "text_sha256": "c56962f0c719c9c7437c8bf750b54fc7e40e32a944e786bd7d1a234f58fb1b67",
+    "source_text": "## Overview\n\n`agentpm login` authenticates you and (by default) writes a token.json to your OS app-data directory so future commands can use it automatically.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#overview",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Command synopsis",
+    "fragment": "command-synopsis",
+    "text_sha256": "0d64da4bc0863765573e743590dd8a736439127252de95729e468cae2b022978",
+    "source_text": "### Command synopsis\n```bash\nagentpm login [--paste] [--stdin] [--no-write] [--device] [--no-open] \\\n              [--timeout <SECS>] [--interval <SECS>] [--scope <SCOPE> ...] [token|\"-\"]\n```\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#command-synopsis",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Arguments",
+    "fragment": "arguments",
+    "text_sha256": "bf374271a947c41a227ce8b76af35c123d368ab3eb7e13bd0b6ab227323d263c",
+    "source_text": "### Arguments\n- **`--paste`**. Prompt once to paste a Personal Access Token (PAT).\n- **`--stdin`**. Read a PAT from stdin (single line).\n- **`--no-write`**. Validate the token but **do not** write credentials to disk.\n- **`--device`**. Force browser-assisted device code flow explicitly.\n- **`--no-open`**. In device flow, **do not** auto-open the browser (print URL + code only).\n- **`--timeout <SECS>` (default: 600)**. Device-flow overall timeout.\n- **`--interval <SECS>` (default: 0)**. Starting poll interval; `0` uses server-provided cadence.\n- **`--scope <SCOPE>` (repeatable)**. Request explicit scopes during device flow.\n\n<Callout type=\"info\" title=\"Token validation\">\n    In paste/stdin and device modes, the CLI calls whoami to verify the token before writing it.\n</Callout>\n\nPAT validation failures, including rejected credentials and registry connection\nfailures, exit `1` and do not save the token. Transport errors use the shared\noperation/server/recovery format; enable `RUST_LOG=agentpm=debug` for underlying\ntransport causes. Successful validation exits `0`.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#arguments",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Three ways to authenticate",
+    "fragment": "three-ways-to-authenticate",
+    "text_sha256": "f95e4fa50f7b9629f68dc642a6d447f24518ff63521d6f36eafd06c384b7858c",
+    "source_text": "## Three ways to authenticate\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#three-ways-to-authenticate",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "1) Pass a token to the command you\u2019re running (no login needed)",
+    "fragment": "1-pass-a-token-to-the-command-you\u2019re-running-no-login-needed",
+    "text_sha256": "ad0a3460ac1d5ed6c29879eaffa013ca162cab9cb3a051b032960fdd587f0e9f",
+    "source_text": "### 1) Pass a token to the command you\u2019re running (no `login` needed)\n\nYou can authenticate per command using a flag or environment variable.\n\n**Flag (example: `publish`)**:\n```bash\nagentpm publish --token \"$AGENTPM_TOKEN\"\n```\n\n**Environment variable**:\n```bash\nexport AGENTPM_TOKEN=\"\u2026\"\nagentpm publish\n```\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#1-pass-a-token-to-the-command-youre-running-no-login-needed",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "2) Provide a PAT via login (paste or stdin)",
+    "fragment": "2-provide-a-pat-via-login-paste-or-stdin",
+    "text_sha256": "4ed730b24f47ba39e9c51bce3d4a0d3c7480da4c75d02bc998e0850f5bd41416",
+    "source_text": "### 2) Provide a PAT via `login` (paste or stdin)\n\n**Paste (interactive TTY)**:\n```bash\nagentpm login --paste\nPaste your AgentPM PAT (input hidden):\n\u2705  Logged in as you@example.com ([\"packages:publish\"])\nSaved credentials to: ~/Library/Application Support/com.agentpm.AgentPM/token.json\n```\n\n**stdin (non-TTY or scripting)**:\n```bash\nagentpm login --stdin < token.txt\n# or:\nprintf '%s\\n' \"$AGENTPM_TOKEN\" | agentpm login --stdin\n\u2705  Logged in as you@example.com ([\"packages:publish\"])\nSaved credentials to: ~/Library/Application Support/com.agentpm.AgentPM/token.json\n```\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#2-provide-a-pat-via-login-paste-or-stdin",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "3) Device code flow (default)",
+    "fragment": "3-device-code-flow-default",
+    "text_sha256": "7def53c399f038967f8bdbf448d19da0987fb1f3940cee343240b0c6ce700449",
+    "source_text": "### 3) Device code flow (default)\n\nIf you just run `agentpm login` in a TTY, the CLI starts device flow:\n```bash\nagentpm login\nTo continue, approve this device in your browser:\n  URL : https://agentpackagemanager.com/activate\n  CODE: ABCD-1234\n\n(We\u2019ll keep polling for up to 10 minutes. Press Ctrl+C to cancel.)\nStill waiting for approval\u2026 (code: ABCD-1234)\n\u2705  Logged in as you@example.com ([\"packages:publish\"])\nSaved credentials to: ~/Library/Application Support/com.agentpm.AgentPM/token.json\n```\n\nOptions you might use here:\n```bash\n# Do not auto-open the browser\nagentpm login --no-open\n\n# Shorter/longer window or custom poll cadence\nagentpm login --timeout 300 --interval 5\n\n# Ask for specific scopes\nagentpm login --scope packages:publish --scope org:read\n```\n\n<Callout type=\"info\" title=\"Publish scope compatibility\">\n  `packages:publish` is the preferred publish scope. Existing PATs with `tools:publish` are still temporarily accepted for tool packages only.\n</Callout>\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#3-device-code-flow-default",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Resolution order",
+    "fragment": "resolution-order",
+    "text_sha256": "727f3b9d0c9a415fd6b01969d7b0b9fce979a8b3b33dd15e51601a82935a8d99",
+    "source_text": "## Resolution order\n\nWhen a command needs auth (e.g., `publish`, `install` for private namespaces), tokens are resolved in this order:\n1. **Explicit flag** (e.g., `--token \u2026`) \u2014 highest priority\n2. **Environment variable** (`AGENTPM_TOKEN`)\n3. **Token file** (written by `agentpm login`) \u2014 fallback\n\n<Callout type=\"tip\" title=\"Best practice\">\n    For CI, use flags or env. For local development, use agentpm login once and rely on the token file.\n</Callout>\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#resolution-order",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Where credentials are stored",
+    "fragment": "where-credentials-are-stored",
+    "text_sha256": "1f63fc3eacdfb5c4da0d080871f383cd4177b510f7cd90971869ddebc41d08ea",
+    "source_text": "## Where credentials are stored\n\nOn success (unless `--no-write`), credentials are saved to your OS app-data directory, e.g.:\n- macOS: `~/Library/Application Support/com.agentpm.AgentPM/token.json`\n- Linux: `~/.config/com.agentpm.AgentPM/token.json` (varies by XDG)\n- Windows: `%APPDATA%\\com.agentpm.AgentPM\\token.json`\n\nThe CLI will print the exact path after login.\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#where-credentials-are-stored",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Examples",
+    "fragment": "examples",
+    "text_sha256": "ff7dc8bdec72519880c109bf9aefc95c0cacf0a1f789826f282ebcd3e82fdf0c",
+    "source_text": "## Examples\n\n**Login by pasting a PAT**\n```bash\nagentpm login --paste\n```\n\n**Login using stdin from a file**\n```bash\nagentpm login --stdin < token.txt\n```\n\n**Device flow without opening a browser**\n```bash\nagentpm login --no-open\n```\n\n**Validate only, don\u2019t write**\n```bash\nagentpm login --stdin --no-write < token.txt\n```\n\n",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#examples",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "heading": "Troubleshooting",
+    "fragment": "troubleshooting",
+    "text_sha256": "1f1ac3f111c1a8ea12d8205ee5823fdd34ccb0a7474ebbd7640c2818459efb5f",
+    "source_text": "## Troubleshooting\n\n- **Invalid token**. Paste/pipe again or reissue a PAT. `--no-write` is handy to test validity in CI.\n- **Device flow times out**. Increase `--timeout`, check network access to the site, or use `--paste/--stdin`.\n- **Multiple accounts/tokens**. Use flags/env per command to override the cached token for that run.\n- **Non-TTY shells**. The CLI defaults to `--stdin` when not a TTY (unless you force `--device`).",
+    "mapped_destination": "/docs/v0.2/reference/cli/login#troubleshooting",
+    "disposition": "Practical device and paste login/whoami covered in B; exact scopes/stdin/positional/cache/no-write and error/timeout contracts remain CLI login Reference, not a second authentication tutorial."
+  }
+]

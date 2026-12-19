@@ -1,0 +1,19 @@
+{
+  "revision": "m17c-batch8-security-004",
+  "digest": "42c53a2883c619cb6725e130778cb9068f8c3f7775c6b0ec7939c1d5441d2a74",
+  "repeat_compile_equal": true,
+  "pages": 85,
+  "checkpoint_b_pages": [
+    "security/namespaces",
+    "security/pats",
+    "security/telemetry"
+  ],
+  "approved_a_sources_unchanged": true,
+  "all_58_archived_sources_unchanged": true,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "all_fragment_targets_valid": true,
+  "b_section_links": 12,
+  "historical_b_sections": 52,
+  "scope": "Checkpoint B source/text/link checks; owner B/full-batch/Claude/hosted CI acceptance not inferred. v0.2 stays staged."
+}

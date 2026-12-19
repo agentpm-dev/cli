@@ -1,0 +1,16 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/analytics-proxy.test.ts (4 tests) 7ms
+ ✓ src/components/AnalyticsSession.test.tsx (2 tests) 8ms
+ ✓ src/lib/analytics.test.tsx (5 tests) 16ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 29ms
+ ✓ src/components/Feedback.test.tsx (3 tests) 94ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (7 tests) 406ms
+ ✓ src/lib/seo.test.ts (38 tests) 21ms
+
+ Test Files  7 passed (7)
+      Tests  60 passed (60)
+   Start at  11:26:13
+   Duration  2.16s (transform 658ms, setup 952ms, collect 2.00s, tests 580ms, environment 4.03s, prepare 277ms)
+
