@@ -1,0 +1,425 @@
+{
+  "edition_digest": "42e64108e4f2e4f7da94b223f33a75dc96c1832512a56142092890616a7be334",
+  "pins": [
+    {
+      "requested": "@zack/cli-automation-worker@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "pages": [
+        "examples",
+        "reference/cli/new",
+        "start/from-a-template"
+      ]
+    },
+    {
+      "requested": "@zack/conversation-continuity@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "31c63d45-866d-4e33-94ba-fff309fef7d3",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/csv-query@0.1.5",
+      "selected_version": "0.1.5",
+      "package_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-copilot@0.1.11",
+      "selected_version": "0.1.11",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "pages": [
+        "concepts/agent-packages",
+        "concepts/composition",
+        "examples",
+        "reference/cli/harness",
+        "reference/cli/install",
+        "reference/package-health-api",
+        "reference/release-integrity",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/harness",
+        "run/node",
+        "run/python",
+        "security/package-health",
+        "security/signing",
+        "start/try-an-agent-package",
+        "start/understand-your-first-run",
+        "workflows/discover-packages",
+        "workflows/install-and-update",
+        "workflows/share-an-agent-package"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-copilot@^0.1.11",
+      "selected_version": "0.1.11",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "pages": [
+        "workflows/install-and-update"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-maintainer-guide@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-maintainer-state@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-maintainer-style@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "pages": [
+        "examples",
+        "reference/cli/install",
+        "reference/sdk/discovery",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-maintainer-style@^0.1.0",
+      "selected_version": "0.1.1",
+      "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "pages": [
+        "reference/sdk/discovery"
+      ]
+    },
+    {
+      "requested": "@zack/devwork-triage-loop@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python",
+        "start/build-an-agent-package"
+      ]
+    },
+    {
+      "requested": "@zack/document-convert@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "pages": [
+        "examples",
+        "reference/cli/serve",
+        "templates/author"
+      ]
+    },
+    {
+      "requested": "@zack/github-issues@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "fd28a1ca-6bb4-4ef4-ab4d-f3678c535db5",
+      "pages": [
+        "examples",
+        "run/node",
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/harness-embedding-provider@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "5761e5e9-4238-4c4a-93c7-0b431df0d505",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/harness-mcp-bridge@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/harness-minimal-agent@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+      "pages": [
+        "examples",
+        "run/harness"
+      ]
+    },
+    {
+      "requested": "@zack/harness-provider-lab@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/harness-sdk-host-node@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "10a43786-3bf0-4d75-abcf-803cea6e7707",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/harness-sdk-host-python@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/http-fetch@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "af5f8bac-47b6-44f8-878e-171c6e842392",
+      "pages": [
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/incident-handoff-checklist@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "045c4e70-8773-403f-8b7c-d741a8f6fa5f",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/issue-triage-playbook@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "6fc3b173-8bea-4486-b2cb-0dbddc6945c9",
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ]
+    },
+    {
+      "requested": "@zack/json-transform@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+      "pages": [
+        "examples",
+        "reference/cli/export",
+        "reference/cli/lint",
+        "reference/cli/run",
+        "reference/cli/serve",
+        "reference/environment",
+        "reference/release-integrity",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/choose-integration",
+        "run/deploy",
+        "run/mcp",
+        "run/node",
+        "run/python",
+        "run/troubleshooting"
+      ]
+    },
+    {
+      "requested": "@zack/markdown-chunk@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/mcp-tool-server@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/ops-console@0.1.7",
+      "selected_version": "0.1.7",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/react-loop@0.1.0",
+      "selected_version": "0.1.0",
+      "package_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+      "pages": [
+        "run/node",
+        "run/providers",
+        "run/python",
+        "run/understand-runs"
+      ]
+    },
+    {
+      "requested": "@zack/react-loop@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/research-assistant-node@0.1.2",
+      "selected_version": "0.1.2",
+      "package_id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/research-brief-playbook@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/research-console@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/robots-aware-crawl@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/sentiment-analysis@0.1.6",
+      "selected_version": "0.1.6",
+      "package_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/slack-post-message@0.1.3",
+      "selected_version": "0.1.3",
+      "package_id": "3774e2c9-4d78-48e5-a05a-82f1e6584278",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/slack-status-update@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "39803431-7deb-46d2-9dd9-abcbb30147ff",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/summarize-text@0.1.11",
+      "selected_version": "0.1.11",
+      "package_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "pages": [
+        "examples",
+        "run/node",
+        "run/python",
+        "start/build-an-agent-package"
+      ]
+    },
+    {
+      "requested": "@zack/support-assistant-workspace@0.1.10",
+      "selected_version": "0.1.10",
+      "package_id": "5973a426-7300-481c-8f00-349587e410e1",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/support-customer-state@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/support-escalation-loop@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "043800f9-3af7-4325-a724-c8025ae357e5",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/support-response-handbook@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "2bae5ffb-cf25-4bdd-bc6f-e251f1b56751",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/support-response-style@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "d0dc08a6-a772-49a4-b357-24c7617fb93f",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/table-extract@0.1.1",
+      "selected_version": "0.1.1",
+      "package_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/translate-text@0.1.5",
+      "selected_version": "0.1.5",
+      "package_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/triage-worker-python@0.1.6",
+      "selected_version": "0.1.6",
+      "package_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+      "pages": [
+        "examples"
+      ]
+    },
+    {
+      "requested": "@zack/web-page-extract@0.1.4",
+      "selected_version": "0.1.4",
+      "package_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "pages": [
+        "examples"
+      ]
+    }
+  ]
+}

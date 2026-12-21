@@ -1,0 +1,423 @@
+{
+  "boundary": "Local temporary workspaces; Registry set to loopback closed port; no credentials, published changes, providers or real network service.",
+  "cases": [
+    {
+      "label": "init-agent",
+      "argv": [
+        "init",
+        "--kind",
+        "agent",
+        "--out-dir",
+        "<workspace>/agent"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/agent/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-agent",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-tool",
+      "argv": [
+        "init",
+        "--kind",
+        "tool",
+        "--out-dir",
+        "<workspace>/tool"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/tool/agent.json\nCreated <workspace>/tool/main.py\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-tool",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-skill",
+      "argv": [
+        "init",
+        "--kind",
+        "skill",
+        "--out-dir",
+        "<workspace>/skill"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/skill/agent.json\nCreated <workspace>/skill/SKILL.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-skill",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-knowledge",
+      "argv": [
+        "init",
+        "--kind",
+        "knowledge",
+        "--out-dir",
+        "<workspace>/knowledge"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/knowledge/agent.json\nCreated <workspace>/knowledge/README.md\nCreated <workspace>/knowledge/knowledge/docs/context.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-knowledge",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-memory",
+      "argv": [
+        "init",
+        "--kind",
+        "memory",
+        "--out-dir",
+        "<workspace>/memory"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/memory/agent.json\nCreated <workspace>/memory/README.md\nCreated <workspace>/memory/schemas/user-preference.schema.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-memory",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-profile",
+      "argv": [
+        "init",
+        "--kind",
+        "profile",
+        "--out-dir",
+        "<workspace>/profile"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/profile/agent.json\nCreated <workspace>/profile/README.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-profile",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-loop",
+      "argv": [
+        "init",
+        "--kind",
+        "loop",
+        "--out-dir",
+        "<workspace>/loop"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/loop/agent.json\nCreated <workspace>/loop/README.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-loop",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "init-template",
+      "argv": [
+        "init",
+        "--kind",
+        "template",
+        "--out-dir",
+        "<workspace>/template"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/template/agent.json\nCreated <workspace>/template/template/README.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "lint-template",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "memory-not-built",
+      "argv": [
+        "memory",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"build_metadata\": null,\n  \"contract_index\": null,\n  \"contracts\": [\n    {\n      \"available\": false,\n      \"model\": \"document\",\n      \"path\": \"memory/contracts/profile.user_preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:778dfe8d15e877384c13085f6386a94860c31fa43f46e90c2ad8bb8ebea7bd8b\",\n      \"source_schema\": \"schemas/user-preference.schema.json\",\n      \"space\": \"profile\"\n    }\n  ],\n  \"expected_build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-19T23:00:52Z\",\n    \"contract_count\": 1,\n    \"contracts_hash\": \"sha256:88a9ebd611bb4f2388b2185f87ddf2626321e908e417c7d58cb2f6cd38b1ec52\",\n    \"contracts_index_hash\": \"sha256:972843d57925be7a18f209cd24b7f7156fc2d26b48bfa605b8e7b306bb8e6433\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\",\n    \"source_manifest_hash\": \"sha256:ca180a187c19146daa87aacbec52d34dabd4abdd187ec44de85f02d21aacc673\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/user-preference.schema.json\",\n        \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"expected_contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/profile.user_preference.schema.json\",\n        \"record_type\": \"user_preference\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:778dfe8d15e877384c13085f6386a94860c31fa43f46e90c2ad8bb8ebea7bd8b\",\n        \"source_schema\": \"schemas/user-preference.schema.json\",\n        \"space\": \"profile\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"kind\": \"memory\",\n  \"memory\": {\n    \"operations\": {},\n    \"record_types\": {\n      \"user_preference\": {\n        \"description\": \"Durable structured preferences for one user.\",\n        \"schema\": \"schemas/user-preference.schema.json\",\n        \"version\": \"1.0.0\"\n      }\n    },\n    \"scopes\": {\n      \"user\": {\n        \"description\": \"The user whose memory is being retained.\"\n      }\n    },\n    \"spaces\": {\n      \"profile\": {\n        \"capacity\": null,\n        \"constraints\": null,\n        \"description\": \"The current durable profile for one user.\",\n        \"model\": \"document\",\n        \"record_types\": [\n          \"user_preference\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"key\"\n          ]\n        },\n        \"scope\": [\n          \"user\"\n        ]\n      }\n    }\n  },\n  \"mismatches\": [\n    {\n      \"detail\": \"build metadata file is missing or unsafe: reading <workspace>/memory/memory/build.json\",\n      \"kind\": \"missing_build\",\n      \"path\": \"memory/build.json\"\n    },\n    {\n      \"detail\": \"generated contracts directory is missing or unsafe: reading <workspace>/memory/memory/contracts\",\n      \"kind\": \"missing_output\",\n      \"path\": \"memory/contracts\"\n    }\n  ],\n  \"name\": \"my-memory\",\n  \"source_schemas\": [\n    {\n      \"exists\": true,\n      \"path\": \"schemas/user-preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n    }\n  ],\n  \"status\": \"not_built\",\n  \"target\": {\n    \"build_path\": \"<workspace>/memory/memory/build.json\",\n    \"contract_index_path\": \"<workspace>/memory/memory/contracts/index.json\",\n    \"input\": \".\",\n    \"manifest_path\": \"<workspace>/memory/./agent.json\",\n    \"package_root\": \"<workspace>/memory\"\n  },\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "memory-build",
+      "argv": [
+        "memory",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "Memory build complete: my-memory@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 1\nOperations: 0\nContracts: 1\nOutput: memory/contracts\n",
+      "stderr": ""
+    },
+    {
+      "label": "memory-fresh",
+      "argv": [
+        "memory",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-19T23:00:52Z\",\n    \"contract_count\": 1,\n    \"contracts_hash\": \"sha256:88a9ebd611bb4f2388b2185f87ddf2626321e908e417c7d58cb2f6cd38b1ec52\",\n    \"contracts_index_hash\": \"sha256:972843d57925be7a18f209cd24b7f7156fc2d26b48bfa605b8e7b306bb8e6433\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\",\n    \"source_manifest_hash\": \"sha256:ca180a187c19146daa87aacbec52d34dabd4abdd187ec44de85f02d21aacc673\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/user-preference.schema.json\",\n        \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/profile.user_preference.schema.json\",\n        \"record_type\": \"user_preference\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:778dfe8d15e877384c13085f6386a94860c31fa43f46e90c2ad8bb8ebea7bd8b\",\n        \"source_schema\": \"schemas/user-preference.schema.json\",\n        \"space\": \"profile\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"contracts\": [\n    {\n      \"available\": true,\n      \"model\": \"document\",\n      \"path\": \"memory/contracts/profile.user_preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:778dfe8d15e877384c13085f6386a94860c31fa43f46e90c2ad8bb8ebea7bd8b\",\n      \"source_schema\": \"schemas/user-preference.schema.json\",\n      \"space\": \"profile\"\n    }\n  ],\n  \"expected_build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-19T23:00:52Z\",\n    \"contract_count\": 1,\n    \"contracts_hash\": \"sha256:88a9ebd611bb4f2388b2185f87ddf2626321e908e417c7d58cb2f6cd38b1ec52\",\n    \"contracts_index_hash\": \"sha256:972843d57925be7a18f209cd24b7f7156fc2d26b48bfa605b8e7b306bb8e6433\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:eb7e19be3cdf3c7a131335260b1e22e8ee79732aa85158f0b9147c8d5cc55991\",\n    \"source_manifest_hash\": \"sha256:ca180a187c19146daa87aacbec52d34dabd4abdd187ec44de85f02d21aacc673\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/user-preference.schema.json\",\n        \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"expected_contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/profile.user_preference.schema.json\",\n        \"record_type\": \"user_preference\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:778dfe8d15e877384c13085f6386a94860c31fa43f46e90c2ad8bb8ebea7bd8b\",\n        \"source_schema\": \"schemas/user-preference.schema.json\",\n        \"space\": \"profile\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"kind\": \"memory\",\n  \"memory\": {\n    \"operations\": {},\n    \"record_types\": {\n      \"user_preference\": {\n        \"description\": \"Durable structured preferences for one user.\",\n        \"schema\": \"schemas/user-preference.schema.json\",\n        \"version\": \"1.0.0\"\n      }\n    },\n    \"scopes\": {\n      \"user\": {\n        \"description\": \"The user whose memory is being retained.\"\n      }\n    },\n    \"spaces\": {\n      \"profile\": {\n        \"capacity\": null,\n        \"constraints\": null,\n        \"description\": \"The current durable profile for one user.\",\n        \"model\": \"document\",\n        \"record_types\": [\n          \"user_preference\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"key\"\n          ]\n        },\n        \"scope\": [\n          \"user\"\n        ]\n      }\n    }\n  },\n  \"mismatches\": [],\n  \"name\": \"my-memory\",\n  \"source_schemas\": [\n    {\n      \"exists\": true,\n      \"path\": \"schemas/user-preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n    }\n  ],\n  \"status\": \"fresh\",\n  \"target\": {\n    \"build_path\": \"<workspace>/memory/memory/build.json\",\n    \"contract_index_path\": \"<workspace>/memory/memory/contracts/index.json\",\n    \"input\": \".\",\n    \"manifest_path\": \"<workspace>/memory/./agent.json\",\n    \"package_root\": \"<workspace>/memory\"\n  },\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "local-agent-install",
+      "argv": [
+        "install",
+        "--machine"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "local-agent-frozen",
+      "argv": [
+        "install",
+        "--frozen",
+        "--machine"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "dry-run-no-credentials",
+      "argv": [
+        "publish",
+        "--dry-run"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: No credentials. Provide a PAT via:\n  \u2022 --token <PAT>\n  \u2022 AGENTPM_TOKEN env var\nOr run `agentpm login --paste` to save one locally.\n"
+    },
+    {
+      "label": "agent-dry-run",
+      "argv": [
+        "publish",
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/my-agent-0.1.0.tar.gz\n",
+      "stderr": ""
+    },
+    {
+      "label": "fresh-agent-preflight",
+      "argv": [
+        "harness",
+        "--json"
+      ],
+      "exit_code": 1,
+      "stdout": "{\n  \"status\": \"failed\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"fatal\",\n      \"code\": \"agent_missing_loop\",\n      \"message\": \"This Agent Package has no resolved Loop. A Loop is required by Harness, not by APDS; use another compatible Runner or add a Loop and run agentpm install.\",\n      \"path\": \"agent.lock\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": []\n  },\n  \"mcp_imports\": {\n    \"enabled\": false,\n    \"servers\": []\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"conformant\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"not_runnable\",\n  \"local_readiness\": \"not_evaluated\"\n}\n",
+      "stderr": "Error: Harness preflight failed\n"
+    },
+    {
+      "label": "harness-json-headless-conflict",
+      "argv": [
+        "harness",
+        "--json",
+        "--headless"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: --json cannot be combined with --headless; headless stdout is reserved for final output\n"
+    },
+    {
+      "label": "harness-json-machine-conflict",
+      "argv": [
+        "harness",
+        "--json",
+        "--machine"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: --json cannot be combined with --machine; machine stdout is reserved for protocol frames\n"
+    },
+    {
+      "label": "local-template-new",
+      "argv": [
+        "new",
+        "<workspace>/template",
+        "<workspace>/generated"
+      ],
+      "exit_code": 0,
+      "stdout": "Created project: <workspace>/generated\nNext: run `agentpm lint` from <workspace>/generated, then review <workspace>/generated/README.md before running the generated entrypoints.\nReview generated scaffold: cat README.md\n",
+      "stderr": ""
+    },
+    {
+      "label": "generated-workspace-lint",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "generated-workspace-install",
+      "argv": [
+        "install",
+        "--machine"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "workspace-rejects-direct-spec",
+      "argv": [
+        "install",
+        "@fixture/tool@1.0.0",
+        "--machine"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"error\":{\"category\":\"install_failed\",\"details\":null,\"message\":\"`agentpm install <spec>` is not supported for workspace projects; update the workspace manifests or agentpm.workspace.json and run `agentpm install`\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "Error: `agentpm install <spec>` is not supported for workspace projects; update the workspace manifests or agentpm.workspace.json and run `agentpm install`\n"
+    },
+    {
+      "label": "run-missing-lock",
+      "argv": [
+        "run",
+        "@fixture/missing@1.0.0",
+        "--machine",
+        "--input",
+        "{}"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"error\":{\"category\":\"resolution\",\"message\":\"installed tool not found for @fixture/missing@1.0.0 at <workspace>/.agentpm/tools/fixture/missing/1.0.0\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "installed tool not found for @fixture/missing@1.0.0 at <workspace>/.agentpm/tools/fixture/missing/1.0.0\nError: agentpm run --machine failed with resolution error\n"
+    },
+    {
+      "label": "serve-missing-required-flag",
+      "argv": [
+        "serve"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "error: the following required arguments were not provided:\n  --mcp\n\nUsage: agentpm serve --mcp --base-url <BASE_URL>\n\nFor more information, try '--help'.\n"
+    },
+    {
+      "label": "namespace-no-token-add",
+      "argv": [
+        "namespace",
+        "add-signer",
+        "--namespace",
+        "fixture",
+        "--label",
+        "Fixture",
+        "--pubkey",
+        "absent.txt"
+      ],
+      "exit_code": 0,
+      "stdout": "Not authenticated. Set AGENTPM_TOKEN or pass --token, or run `agentpm login --paste`.\n",
+      "stderr": ""
+    },
+    {
+      "label": "namespace-no-token-revoke",
+      "argv": [
+        "namespace",
+        "revoke-signer",
+        "--namespace",
+        "fixture",
+        "--signer-id",
+        "00000000-0000-0000-0000-000000000000"
+      ],
+      "exit_code": 0,
+      "stdout": "Not authenticated. Set AGENTPM_TOKEN or pass --token, or run `agentpm login --paste`.\n",
+      "stderr": ""
+    },
+    {
+      "label": "keys-empty-list",
+      "argv": [
+        "keys",
+        "list"
+      ],
+      "exit_code": 0,
+      "stdout": "(no keys)\n",
+      "stderr": ""
+    },
+    {
+      "label": "keys-unknown-public-export",
+      "argv": [
+        "keys",
+        "export",
+        "--key-id",
+        "missing"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: No local key with id `missing` exists. Run `agentpm keys list` to find an available key.\n"
+    },
+    {
+      "label": "actual-zero-dependency-lock",
+      "value": {
+        "generated": "2026-12-19T23:00:52.878683Z",
+        "lockfile_version": 4,
+        "packages": {},
+        "roots": {
+          "local:agent": {
+            "name": "my-agent",
+            "standard": {
+              "id": "agentpm",
+              "version": "1.0.0"
+            },
+            "standard_origin": "declared",
+            "tools": [],
+            "version": "0.1.0"
+          }
+        }
+      }
+    }
+  ]
+}

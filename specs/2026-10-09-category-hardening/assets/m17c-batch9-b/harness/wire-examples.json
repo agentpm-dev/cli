@@ -1,0 +1,162 @@
+[
+  {
+    "protocol": "agentpm-harness-machine",
+    "version": 1,
+    "kind": "request",
+    "id": "close-1",
+    "method": "shutdown",
+    "payload": {}
+  },
+  {
+    "protocol": "agentpm-harness-machine",
+    "version": 1,
+    "kind": "response",
+    "id": "close-1",
+    "payload": {
+      "shutdown": true
+    }
+  },
+  {
+    "protocol": "agentpm-harness-machine",
+    "version": 1,
+    "kind": "request",
+    "id": "host-approval-controller-1",
+    "method": "host_service",
+    "payload": {
+      "role": "approval",
+      "registry_id": "controller",
+      "method": "request_approval",
+      "payload": {
+        "checkpoint": {
+          "id": "review",
+          "type": "approval",
+          "before_phase": "execute",
+          "on_reject": "$abort"
+        }
+      }
+    }
+  },
+  {
+    "protocol": "agentpm-harness-machine",
+    "version": 1,
+    "kind": "response",
+    "id": "host-approval-controller-1",
+    "payload": {
+      "decision": "approve"
+    }
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "kind": "initialize",
+    "id": "approval-controller-1",
+    "service": "approval",
+    "method": "initialize",
+    "payload": {
+      "role": "approval",
+      "registry_id": "controller",
+      "protocol_version": 1
+    }
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "kind": "initialized",
+    "id": "approval-controller-1",
+    "service": "approval",
+    "result": {
+      "ready": true,
+      "capabilities": {
+        "request_approval": true
+      }
+    }
+  },
+  {
+    "actions": [
+      {
+        "id": "finish",
+        "action": {
+          "type": "phase_completion",
+          "outcome": "complete",
+          "output": {
+            "message": "hello"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "kind": "request",
+    "id": "embedding-local-2",
+    "service": "embedding",
+    "method": "embed",
+    "payload": {
+      "provider": "custom",
+      "model": "two-d",
+      "dimensions": 2,
+      "normalized": true,
+      "text": "hello"
+    }
+  },
+  {
+    "protocol": "agentpm-service",
+    "version": 1,
+    "kind": "response",
+    "id": "embedding-local-2",
+    "service": "embedding",
+    "result": {
+      "vector": [
+        1,
+        0
+      ],
+      "provider": "custom",
+      "model": "two-d",
+      "dimensions": 2
+    }
+  },
+  {
+    "schema_version": 1,
+    "status": "success",
+    "tool": {
+      "package": "@fixture/echo",
+      "version": "1.0.0"
+    },
+    "output": {
+      "message": "hello"
+    }
+  },
+  {
+    "text": "hello",
+    "embedding": {
+      "provider": "custom",
+      "model": "two-d",
+      "dimensions": 2,
+      "metric": "cosine",
+      "normalized": true
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "initialize",
+    "params": {}
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2025-06-18",
+      "capabilities": {
+        "tools": {
+          "listChanged": false
+        }
+      },
+      "serverInfo": {
+        "name": "agentpm",
+        "version": "0.1.48"
+      }
+    }
+  }
+]

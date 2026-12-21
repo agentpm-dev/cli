@@ -1,0 +1,356 @@
+{
+  "cli_version": "agentpm 0.1.48",
+  "workspace": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod",
+  "authored_manifest": {
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "kind": "memory",
+    "name": "user-preferences",
+    "version": "0.1.0",
+    "description": "Remember a reader's preferred color.",
+    "memory": {
+      "scopes": {
+        "user": {
+          "description": "The reader whose preferences are retained."
+        }
+      },
+      "record_types": {
+        "user_preference": {
+          "version": "1.0.0",
+          "description": "A reader preference.",
+          "schema": "schemas/user-preference.schema.json"
+        }
+      },
+      "spaces": {
+        "preferences": {
+          "description": "The current preferences for one reader.",
+          "model": "document",
+          "record_types": [
+            "user_preference"
+          ],
+          "scope": [
+            "user"
+          ],
+          "retrieval": {
+            "modes": [
+              "key"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "authored_content_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "favorite_color": {
+        "type": "string",
+        "x-agentpm-data-class": "personal",
+        "x-agentpm-sensitivity": "low",
+        "x-agentpm-persist": true,
+        "x-agentpm-shareable": false
+      }
+    },
+    "required": [
+      "favorite_color"
+    ],
+    "additionalProperties": false
+  },
+  "index": {
+    "contracts": [
+      {
+        "model": "document",
+        "path": "memory/contracts/preferences.user_preference.schema.json",
+        "record_type": "user_preference",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25",
+        "source_schema": "schemas/user-preference.schema.json",
+        "space": "preferences"
+      }
+    ],
+    "format_version": 1,
+    "type": "agentpm-memory-contract-index"
+  },
+  "generated_contract": {
+    "$id": "agentpm://memory/user-preferences/0.1.0/preferences/user_preference/1.0.0",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "description": "Resolved Memory record contract for package `user-preferences` space `preferences` and record type `user_preference`.",
+    "properties": {
+      "content": {
+        "$id": "content",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false,
+        "properties": {
+          "favorite_color": {
+            "type": "string",
+            "x-agentpm-data-class": "personal",
+            "x-agentpm-persist": true,
+            "x-agentpm-sensitivity": "low",
+            "x-agentpm-shareable": false
+          }
+        },
+        "required": [
+          "favorite_color"
+        ],
+        "type": "object"
+      },
+      "created_at": {
+        "format": "date-time",
+        "type": "string"
+      },
+      "expires_at": {
+        "format": "date-time",
+        "type": "string"
+      },
+      "id": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "provenance": {
+        "additionalProperties": false,
+        "properties": {
+          "source_record_ids": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "type": "object"
+      },
+      "record_type": {
+        "const": "user_preference"
+      },
+      "schema_version": {
+        "const": "1.0.0"
+      },
+      "scope": {
+        "additionalProperties": false,
+        "properties": {
+          "user": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "user"
+        ],
+        "type": "object"
+      },
+      "space": {
+        "const": "preferences"
+      },
+      "updated_at": {
+        "format": "date-time",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "record_type",
+      "space",
+      "scope",
+      "schema_version",
+      "created_at",
+      "content"
+    ],
+    "title": "user-preferences preferences user_preference record contract",
+    "type": "object"
+  },
+  "build_metadata": {
+    "agentpm_version": "0.1.48",
+    "built_at": "2026-12-21T02:43:28Z",
+    "contract_count": 1,
+    "contracts_hash": "sha256:a500d789915bffc70297f12affb97fde7c55a75ec0fce70122713c048a16c9e0",
+    "contracts_index_hash": "sha256:87a8059afff270727cc7ddf1b903de8228255599783a9c46fd73a15ee4a6ee80",
+    "format_version": 1,
+    "manifest_path": "agent.json",
+    "source_contract_inputs_hash": "sha256:e5f21283bab20fd05e4734449ec2413e0822d491ccdc9458f20510d718e18daf",
+    "source_manifest_hash": "sha256:9fcf13f5914b10a3dae9fbe5a7333122c87637bd593ef0d1ae704405d194085f",
+    "source_schemas": [
+      {
+        "path": "schemas/user-preference.schema.json",
+        "sha256": "sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908"
+      }
+    ],
+    "source_schemas_hash": "sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+    "type": "agentpm-memory-contracts"
+  },
+  "inspection": {
+    "build_metadata": {
+      "agentpm_version": "0.1.48",
+      "built_at": "2026-12-21T02:43:28Z",
+      "contract_count": 1,
+      "contracts_hash": "sha256:a500d789915bffc70297f12affb97fde7c55a75ec0fce70122713c048a16c9e0",
+      "contracts_index_hash": "sha256:87a8059afff270727cc7ddf1b903de8228255599783a9c46fd73a15ee4a6ee80",
+      "format_version": 1,
+      "manifest_path": "agent.json",
+      "source_contract_inputs_hash": "sha256:e5f21283bab20fd05e4734449ec2413e0822d491ccdc9458f20510d718e18daf",
+      "source_manifest_hash": "sha256:9fcf13f5914b10a3dae9fbe5a7333122c87637bd593ef0d1ae704405d194085f",
+      "source_schemas": [
+        {
+          "path": "schemas/user-preference.schema.json",
+          "sha256": "sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908"
+        }
+      ],
+      "source_schemas_hash": "sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+      "type": "agentpm-memory-contracts"
+    },
+    "contract_index": {
+      "contracts": [
+        {
+          "model": "document",
+          "path": "memory/contracts/preferences.user_preference.schema.json",
+          "record_type": "user_preference",
+          "schema_version": "1.0.0",
+          "sha256": "sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25",
+          "source_schema": "schemas/user-preference.schema.json",
+          "space": "preferences"
+        }
+      ],
+      "format_version": 1,
+      "type": "agentpm-memory-contract-index"
+    },
+    "contracts": [
+      {
+        "available": true,
+        "model": "document",
+        "path": "memory/contracts/preferences.user_preference.schema.json",
+        "record_type": "user_preference",
+        "schema_version": "1.0.0",
+        "sha256": "sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25",
+        "source_schema": "schemas/user-preference.schema.json",
+        "space": "preferences"
+      }
+    ],
+    "expected_build_metadata": {
+      "agentpm_version": "0.1.48",
+      "built_at": "2026-12-21T02:43:28Z",
+      "contract_count": 1,
+      "contracts_hash": "sha256:a500d789915bffc70297f12affb97fde7c55a75ec0fce70122713c048a16c9e0",
+      "contracts_index_hash": "sha256:87a8059afff270727cc7ddf1b903de8228255599783a9c46fd73a15ee4a6ee80",
+      "format_version": 1,
+      "manifest_path": "agent.json",
+      "source_contract_inputs_hash": "sha256:e5f21283bab20fd05e4734449ec2413e0822d491ccdc9458f20510d718e18daf",
+      "source_manifest_hash": "sha256:9fcf13f5914b10a3dae9fbe5a7333122c87637bd593ef0d1ae704405d194085f",
+      "source_schemas": [
+        {
+          "path": "schemas/user-preference.schema.json",
+          "sha256": "sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908"
+        }
+      ],
+      "source_schemas_hash": "sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7",
+      "type": "agentpm-memory-contracts"
+    },
+    "expected_contract_index": {
+      "contracts": [
+        {
+          "model": "document",
+          "path": "memory/contracts/preferences.user_preference.schema.json",
+          "record_type": "user_preference",
+          "schema_version": "1.0.0",
+          "sha256": "sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25",
+          "source_schema": "schemas/user-preference.schema.json",
+          "space": "preferences"
+        }
+      ],
+      "format_version": 1,
+      "type": "agentpm-memory-contract-index"
+    },
+    "kind": "memory",
+    "memory": {
+      "operations": {},
+      "record_types": {
+        "user_preference": {
+          "description": "A reader preference.",
+          "schema": "schemas/user-preference.schema.json",
+          "version": "1.0.0"
+        }
+      },
+      "scopes": {
+        "user": {
+          "description": "The reader whose preferences are retained."
+        }
+      },
+      "spaces": {
+        "preferences": {
+          "capacity": null,
+          "constraints": null,
+          "description": "The current preferences for one reader.",
+          "model": "document",
+          "record_types": [
+            "user_preference"
+          ],
+          "retention": null,
+          "retrieval": {
+            "modes": [
+              "key"
+            ]
+          },
+          "scope": [
+            "user"
+          ]
+        }
+      }
+    },
+    "mismatches": [],
+    "name": "user-preferences",
+    "source_schemas": [
+      {
+        "exists": true,
+        "path": "schemas/user-preference.schema.json",
+        "record_type": "user_preference",
+        "sha256": "sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908"
+      }
+    ],
+    "status": "fresh",
+    "target": {
+      "build_path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/memory/build.json",
+      "contract_index_path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/memory/contracts/index.json",
+      "input": ".",
+      "manifest_path": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/./agent.json",
+      "package_root": "/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod"
+    },
+    "version": "0.1.0"
+  },
+  "commands": [
+    {
+      "argv": [
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "memory",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Memory build complete: user-preferences@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 1\nOperations: 0\nContracts: 1\nOutput: memory/contracts\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "memory",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-21T02:43:28Z\",\n    \"contract_count\": 1,\n    \"contracts_hash\": \"sha256:a500d789915bffc70297f12affb97fde7c55a75ec0fce70122713c048a16c9e0\",\n    \"contracts_index_hash\": \"sha256:87a8059afff270727cc7ddf1b903de8228255599783a9c46fd73a15ee4a6ee80\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:e5f21283bab20fd05e4734449ec2413e0822d491ccdc9458f20510d718e18daf\",\n    \"source_manifest_hash\": \"sha256:9fcf13f5914b10a3dae9fbe5a7333122c87637bd593ef0d1ae704405d194085f\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/user-preference.schema.json\",\n        \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/preferences.user_preference.schema.json\",\n        \"record_type\": \"user_preference\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25\",\n        \"source_schema\": \"schemas/user-preference.schema.json\",\n        \"space\": \"preferences\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"contracts\": [\n    {\n      \"available\": true,\n      \"model\": \"document\",\n      \"path\": \"memory/contracts/preferences.user_preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25\",\n      \"source_schema\": \"schemas/user-preference.schema.json\",\n      \"space\": \"preferences\"\n    }\n  ],\n  \"expected_build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-21T02:43:28Z\",\n    \"contract_count\": 1,\n    \"contracts_hash\": \"sha256:a500d789915bffc70297f12affb97fde7c55a75ec0fce70122713c048a16c9e0\",\n    \"contracts_index_hash\": \"sha256:87a8059afff270727cc7ddf1b903de8228255599783a9c46fd73a15ee4a6ee80\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:e5f21283bab20fd05e4734449ec2413e0822d491ccdc9458f20510d718e18daf\",\n    \"source_manifest_hash\": \"sha256:9fcf13f5914b10a3dae9fbe5a7333122c87637bd593ef0d1ae704405d194085f\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/user-preference.schema.json\",\n        \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:6e438af04596b9c9f4dcf45fbfa5c887cf7aa5ffe0c40b743c648482d33aa1f7\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"expected_contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/preferences.user_preference.schema.json\",\n        \"record_type\": \"user_preference\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:36c53f3c2410a604d4c06117b6a6cf9af6b6e577061d1145a2bc192102399a25\",\n        \"source_schema\": \"schemas/user-preference.schema.json\",\n        \"space\": \"preferences\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"kind\": \"memory\",\n  \"memory\": {\n    \"operations\": {},\n    \"record_types\": {\n      \"user_preference\": {\n        \"description\": \"A reader preference.\",\n        \"schema\": \"schemas/user-preference.schema.json\",\n        \"version\": \"1.0.0\"\n      }\n    },\n    \"scopes\": {\n      \"user\": {\n        \"description\": \"The reader whose preferences are retained.\"\n      }\n    },\n    \"spaces\": {\n      \"preferences\": {\n        \"capacity\": null,\n        \"constraints\": null,\n        \"description\": \"The current preferences for one reader.\",\n        \"model\": \"document\",\n        \"record_types\": [\n          \"user_preference\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"key\"\n          ]\n        },\n        \"scope\": [\n          \"user\"\n        ]\n      }\n    }\n  },\n  \"mismatches\": [],\n  \"name\": \"user-preferences\",\n  \"source_schemas\": [\n    {\n      \"exists\": true,\n      \"path\": \"schemas/user-preference.schema.json\",\n      \"record_type\": \"user_preference\",\n      \"sha256\": \"sha256:3b29d8e40b4a2d09c9f573bb9722c8e80772ffe0ff4db08eb505261309dba908\"\n    }\n  ],\n  \"status\": \"fresh\",\n  \"target\": {\n    \"build_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/memory/build.json\",\n    \"contract_index_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/memory/contracts/index.json\",\n    \"input\": \".\",\n    \"manifest_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod/./agent.json\",\n    \"package_root\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-memory-story-exact-l_lxtsod\"\n  },\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "source_sha256": "16633e23017ddccfa257abbba1ac464c57780e0bf47d2fb8a4392815e9bb1277",
+  "boundary": "Exactly the two authored files, no README prerequisite. Fictional local Blueprint and genuine CLI build/inspect output. No runtime store, provider, Registry write or publication."
+}

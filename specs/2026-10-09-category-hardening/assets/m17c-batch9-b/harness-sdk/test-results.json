@@ -1,0 +1,31 @@
+[
+  {
+    "name": "python-published-tests",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "test_harness.py",
+      "test_harness_standard.py",
+      "--import-mode=importlib"
+    ],
+    "cwd": "/tmp/agentpm-batch9-b-harness",
+    "exit": 0,
+    "seconds": 2.72
+  },
+  {
+    "name": "node-published-tests",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/vitest",
+      "run",
+      "--root",
+      "/tmp/agentpm-batch9-b-harness",
+      "harness.spec.ts",
+      "harness-standard.spec.ts"
+    ],
+    "cwd": "/tmp/agentpm-batch9-b-harness",
+    "exit": 0,
+    "seconds": 2.34
+  }
+]

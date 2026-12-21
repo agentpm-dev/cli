@@ -1,0 +1,49 @@
+[
+  {
+    "name": "strict-typescript-two-authored-consumers",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/tsc",
+      "--noEmit",
+      "--strict",
+      "--target",
+      "es2022",
+      "--module",
+      "esnext",
+      "--moduleResolution",
+      "bundler",
+      "--skipLibCheck",
+      "--types",
+      "node",
+      "--typeRoots",
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/@types",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/snippet-0.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/snippet-1.ts"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "node-draft-unready-real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/node/consumer.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/node",
+    "exit": 0,
+    "stdout": "failed\n",
+    "stderr": "preflight_not_ready\n"
+  },
+  {
+    "name": "python-draft-unready-real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/python/consumer.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-ae08rkh_/python",
+    "exit": 0,
+    "stdout": "failed\npreflight_not_ready\n",
+    "stderr": ""
+  }
+]

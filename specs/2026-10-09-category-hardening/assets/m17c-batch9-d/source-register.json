@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "note": "Uncommitted working-tree sources; repository HEADs are context, not claims that changes are committed.",
+  "repos": {
+    "agentpm": {
+      "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-api": {
+      "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-web": {
+      "head": "dd3a26433032429ee0bc7b75ffcb6bc8e8ab0c21",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-examples": {
+      "head": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-node": {
+      "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-python": {
+      "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "branch": "feature/category-hardening"
+    }
+  },
+  "files": {
+    "agentpm-api/docs/v0.2/docs.manifest.json": "971ce94e8cdaa9663de8af463a5c06660c01240f67a05cf45ca75deb6d604933",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json": "47895d84729c7fed082ec0dbd256b52f7c637453b8d53b38a85ddbfc64054ab3",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md": "470ff1c39496fdc7b822d931d97df368c924bb1d2385a66164e121c6a9cdec3c",
+    "agentpm-api/docs/v0.2/reference/package-health-api.mdx": "0c43ec8ed530afdf591f5bae5eeb7becab78d8cc0657fe475279d9e46dc65703",
+    "agentpm-api/docs/v0.2/reference/registry-discovery.mdx": "72ba2f656cb7e7b843df0e9ce282b5f5c10825511eb5a4138c518b088ced4882",
+    "agentpm-api/docs/v0.2/reference/environment.mdx": "02988564f1065614e4e1fa91d76db1959d7d97f664d6338078689eb679f8ee5d",
+    "agentpm-api/docs/v0.2/reference/python-dependencies.mdx": "72a7cf61b9d787e9fdb81ee8b246b488f052ef6237e36d90760b403a2b3b6b47",
+    "agentpm-api/docs/v0.2/reference/release-integrity.mdx": "47fe4beb7d396256f737c721d1828b8d6ce1bc8d0031e9fda274fe4a5296a443",
+    "agentpm-web/src/test-fixtures/m17b/edition.json": "7476c5bb00758ad6490d0f19458edbc28a12170c0a54e749ee7009cb2da044b9",
+    "agentpm-api/tests/test_docs_infrastructure_contracts.py": "6c3d592d8baec33acb0686609cf166d592054778d54c89253708b334ad9139fa",
+    "agentpm-api/tests/test_docs_editions_db.py": "9578375eaa33443feeade9ace2da0839fe39113e3ba8fa2ed29f6b92a473817e",
+    "agentpm-api/.github/workflows/release-contract.yml": "4b85eb1b47c0bbae16d2d304707704bcf7d18dd3d527209c076b9dfc590b7dd6",
+    "agentpm-api/tests/fixtures/docs-infrastructure/health-agent.json": "02d7b8aae76af9fe7cc6cc2d0495413dd6d1de42af3183b7423308c33c20e2bd",
+    "agentpm-api/tests/fixtures/docs-infrastructure/release-python.json": "d519349ad5da624b9f80f40314c2616695c55e0b5160406136c5ac15cd12d348",
+    "agentpm-api/tests/fixtures/docs-infrastructure/resolution-python.json": "71570c55e086e80bae89919bfd8fef8d97a999f644681ed8bd083d21a819f9a7",
+    "agentpm-web/scripts/check-docs-browser.mjs": "55048e2bf5e1bb878cfe713d2668493577428a8f09f085c0c1e70e10af128e9c",
+    "agentpm-web/src/lib/code-highlighting.ts": "1839c9ddbd34a13de3173f0ed68652f03948de43b1ef9969965839b7d623b4df",
+    "agentpm-web/src/components/docs/DocsKindText.tsx": "cad0bf5f063bd657bb1630e98a55e3400895569f2e07f2d140dd8e1ee5551fcf",
+    "agentpm-web/src/components/docs/DocsArticle.tsx": "cbbdfbb0ff797ef7253d8ec8b1c3442ed3030b2a6eb4d1146157895171d15d4b",
+    "agentpm-web/src/components/docs/DocsPlatform.test.tsx": "db804deda689b4fe6a4394cf0ae1467408f1cafde3255f29a3e6620dec632aad",
+    "agentpm-web/src/components/ui/CodeBox.test.tsx": "349dbd6b978b5530122375ba5f51fb10ef59639f003976417d20620232f0b44c"
+  }
+}

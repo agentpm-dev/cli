@@ -1,0 +1,73 @@
+[
+  {
+    "name": "registry-positive",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-api/.venv/bin/python",
+      "scripts/check_cli_reference.py",
+      "--cli-root",
+      "/Users/zackhine/projects/agentpm-project/agentpm"
+    ],
+    "exit": 0,
+    "expected_success": true,
+    "expected_diagnostic": null
+  },
+  {
+    "name": "cli-positive",
+    "argv": [
+      "cargo",
+      "test",
+      "-p",
+      "agentpm-cli",
+      "--bin",
+      "agentpm",
+      "public_cli_reference_contract_matches_checked_snapshot"
+    ],
+    "exit": 0,
+    "expected_success": true,
+    "expected_diagnostic": null
+  },
+  {
+    "name": "registry-rejects-authored-drift",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-api/.venv/bin/python",
+      "scripts/check_cli_reference.py",
+      "--cli-root",
+      "/Users/zackhine/projects/agentpm-project/agentpm",
+      "--edition",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-e-drift-2qiu07c9/v0.2"
+    ],
+    "exit": 1,
+    "expected_success": false,
+    "expected_diagnostic": "CLI Reference drift"
+  },
+  {
+    "name": "cli-rejects-stale-snapshot",
+    "argv": [
+      "cargo",
+      "test",
+      "-p",
+      "agentpm-cli",
+      "--bin",
+      "agentpm",
+      "public_cli_reference_contract_matches_checked_snapshot"
+    ],
+    "exit": 101,
+    "expected_success": false,
+    "expected_diagnostic": "CLI Reference contract drift"
+  },
+  {
+    "name": "cli-rejects-invalid-example",
+    "argv": [
+      "cargo",
+      "test",
+      "-p",
+      "agentpm-cli",
+      "--bin",
+      "agentpm",
+      "reference_examples_parse_with_the_actual_cli"
+    ],
+    "exit": 101,
+    "expected_success": false,
+    "expected_diagnostic": "failed parser validation"
+  }
+]

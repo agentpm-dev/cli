@@ -1,0 +1,45 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.40s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 38 tests
+test commands::knowledge::tests::build_rejects_non_knowledge_manifest ... ok
+test commands::knowledge::tests::build_context_mode_rejects_missing_document_path ... ok
+test commands::knowledge::tests::check_mode_does_not_rewrite_manifest_or_generate_index ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_chunk_source_missing_from_sources ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_duplicate_source_ids ... ok
+test commands::knowledge::tests::parse_adapter_command_line_preserves_empty_quoted_args ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_missing_vector_file ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_vector_count_mismatch ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_duplicate_chunk_ids ... ok
+test commands::knowledge::tests::build_vector_mode_rejects_vector_dimension_mismatch ... ok
+test commands::knowledge::tests::inspect_context_mode_local_package_outputs_metadata ... ok
+test commands::knowledge::tests::build_context_mode_updates_manifest_metadata ... ok
+test commands::knowledge::tests::inspect_installed_context_package_ref_resolves_via_lock_and_install_layout ... ok
+test commands::knowledge::tests::build_vector_mode_updates_manifest_and_generates_index ... ok
+test commands::knowledge::tests::inspect_installed_vector_package_ref_resolves_via_lock_and_install_layout ... ok
+test commands::knowledge::tests::inspect_vector_mode_local_package_includes_index_freshness ... ok
+test commands::knowledge::tests::query_rejects_context_mode_before_embedding_command_executes ... ok
+test commands::knowledge::tests::inspect_vector_mode_reports_stale_index_instead_of_failing ... ok
+test commands::knowledge::tests::query_embedding_command_requires_query_text ... ok
+test commands::knowledge::tests::query_embedding_command_dimensions_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_provider_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_model_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_rejects_context_mode_packages_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_non_zero_exit_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_invalid_json_stdout_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_returns_ranked_rows ... ok
+test commands::knowledge::tests::query_rejects_missing_index_metadata ... ok
+test commands::knowledge::tests::query_rejects_metric_mismatch ... ok
+test commands::knowledge::tests::query_rejects_stale_vector_hash ... ok
+test commands::knowledge::tests::query_rejects_normalized_flag_mismatch ... ok
+test commands::knowledge::tests::query_rejects_provider_metadata_mismatch ... ok
+test commands::knowledge::tests::query_rejects_stale_corpus_hash ... ok
+test commands::knowledge::tests::query_rejects_unsupported_index_format_version ... ok
+test commands::knowledge::tests::query_rejects_unsupported_index_algorithm ... ok
+test commands::knowledge::tests::query_vector_json_returns_ranked_rows_and_source_metadata ... ok
+test commands::knowledge::tests::query_text_without_vector_or_adapter_fails_clearly ... ok
+test commands::knowledge::tests::query_rejects_vector_length_mismatch_before_search ... ok
+test commands::knowledge::tests::query_embedding_command_timeout_fails_clearly ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 1157 filtered out; finished in 1.76s
+

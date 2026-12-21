@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "checkpoint": "M17C Batch 9 D",
+  "approval": "Owner visual/editorial approval of all five package-infrastructure and Registry references, including latest refinements",
+  "source": "My approval is pased for Checkpoint D",
+  "checkpoint_e": "unstarted; separate authorization required",
+  "independent_full_batch_review": "pending",
+  "hosted_ci": "pending",
+  "files": {
+    "agentpm-api/docs/v0.2/reference/environment.mdx": "02988564f1065614e4e1fa91d76db1959d7d97f664d6338078689eb679f8ee5d",
+    "agentpm-api/docs/v0.2/reference/python-dependencies.mdx": "72a7cf61b9d787e9fdb81ee8b246b488f052ef6237e36d90760b403a2b3b6b47",
+    "agentpm-api/docs/v0.2/reference/release-integrity.mdx": "47fe4beb7d396256f737c721d1828b8d6ce1bc8d0031e9fda274fe4a5296a443",
+    "agentpm-api/docs/v0.2/reference/package-health-api.mdx": "0c43ec8ed530afdf591f5bae5eeb7becab78d8cc0657fe475279d9e46dc65703",
+    "agentpm-api/docs/v0.2/reference/registry-discovery.mdx": "72ba2f656cb7e7b843df0e9ce282b5f5c10825511eb5a4138c518b088ced4882"
+  }
+}

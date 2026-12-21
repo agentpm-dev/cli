@@ -1,0 +1,436 @@
+
+> agentpm-web@0.1.0 test /Users/zackhine/projects/agentpm-project/agentpm-web
+> vitest run
+
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+stderr | src/app/sitemap.test.ts > an empty blog feed is valid and a failed blog feed retains static/docs routes
+[sitemap] content section unavailable { section: 'blog' }
+[sitemap] content section unavailable { section: 'blog' }
+
+stderr | src/app/sitemap.test.ts > registry failure remains explicit while docs-version failure retains static routes
+[sitemap] content section unavailable { section: 'docs-versions' }
+[sitemap] content section unavailable { section: 'blog' }
+
+ ✓ src/app/sitemap.test.ts (12 tests) 26ms
+ ✓ src/lib/package-presentation.test.ts (48 tests) 80ms
+ ✓ src/lib/navigation-scroll.test.ts (31 tests) 74ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/overview/page.test.tsx (13 tests) 647ms
+ ✓ src/components/packages/PackagePrimitives.test.tsx (40 tests) 867ms
+   ✓ 30 direct Tools render one Tool node and +29; expansion preserves the six-node graph 311ms
+ ✓ src/components/Shell.test.tsx (6 tests) 192ms
+ ✓ src/lib/seo.test.ts (38 tests) 26ms
+ ✓ src/app/namespaces/[namespaceId]/page.test.tsx (19 tests) 1127ms
+ ✓ src/app/explore/ExploreFiltersRail.test.tsx (22 tests) 1434ms
+ ✓ src/app/memory/[memoryId]/[version]/contracts/page.test.tsx (8 tests) 221ms
+ ✓ src/lib/history-positions.test.ts (13 tests) 32ms
+ ✓ src/components/tools/PackageDetailShell.test.tsx (36 tests) 1179ms
+ ✓ src/lib/get-agent-inspection.test.ts (13 tests) 219ms
+stderr | src/components/docs/DocsCatalog.test.tsx > ordered source goal labels, counts, reset and GET links match each selection without duplicate cards
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+
+stderr | src/components/docs/DocsCatalog.test.tsx > short cards retain full prerequisites, exact provenance, source and edition-aware guide links in native disclosures
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+
+stderr | src/components/docs/DocsCatalog.test.tsx > legacy navigation without rich catalog fields still parses and renders source-linked cards
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+
+stderr | src/components/docs/DocsCatalog.test.tsx > a card retains both package and Template references when the source supplies both
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DocsCatalogFragment (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsCatalogFragment.tsx:6:32)
+    at section
+    at DocsCatalog (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/docs/DocsDiscovery.tsx:486:3)
+
+ ✓ src/components/tools/PackageConformance.test.tsx (22 tests) 123ms
+ ✓ src/app/skills/[skillId]/[version]/overview/page.test.tsx (13 tests) 399ms
+ ✓ src/app/agent-package-management/page.test.tsx (9 tests) 753ms
+ ✓ src/components/packages/AgentActions.test.tsx (13 tests) 843ms
+   ✓ selected-version Install → Run → SDK order, truthful prerequisites and SDK copy bytes 384ms
+ ✓ src/components/profile/NamespacePanel.test.tsx (10 tests) 3159ms
+   ✓ keeps create namespace available and exposes org/private options plus CLI signer copy 343ms
+   ✓ copy feedback belongs to the clicked identifier button and resets 1890ms
+   ✓ sends add-member requests using identifier instead of user_sub 346ms
+ ✓ src/components/docs/DocsCatalog.test.tsx (10 tests) 2896ms
+   ✓ ordered source goal labels, counts, reset and GET links match each selection without duplicate cards 936ms
+   ✓ short cards retain full prerequisites, exact provenance, source and edition-aware guide links in native disclosures 347ms
+   ✓ cancelled, modified and new-context links preserve focus even when another filtered fragment is already revealed 962ms
+ ✓ src/app/agents/[agentId]/[version]/overview/page.test.tsx (8 tests) 862ms
+   ✓ real six-kind composition and exact inherited links lead; full unmodified selected manifest remains secondary 358ms
+ ✓ src/app/profiles/[profileId]/[version]/overview/page.test.tsx (10 tests) 428ms
+ ✓ src/components/packages/ToolActions.test.tsx (10 tests) 1294ms
+   ✓ 'tool' offers only its applicable selected-version actions and copyable commands 438ms
+ ✓ src/app/agents/[agentId]/[version]/bindings/page.test.tsx (7 tests) 306ms
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > one PNG URL is fixed-size/flat, conditional bytes only after anonymous eligibility
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 2
+}
+[package-image] {
+  variant: 'card',
+  status: 304,
+  cache: 'not-rendered',
+  reason: 'conditional',
+  bytes: 0,
+  duration_ms: 1
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > an unchanged model with a pre-contrast-fix ETag receives updated pixels
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 1
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a warm public cache/ETag cannot expose a now-private or missing subject, even with owner cookies
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 1
+}
+[package-image] {
+  variant: 'card',
+  status: 404,
+  cache: 'not-rendered',
+  reason: 'not-found',
+  bytes: 0,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > model changes invalidate cached image identity and render overload/errors are retryable, not private detail leaks
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 1
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'not-rendered',
+  reason: 'render-failed',
+  bytes: 0,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a live package-total change {"star_count":3} invalidates an otherwise unchanged preview
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > a live package-total change {"installs_all_time":13} invalidates an otherwise unchanged preview
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > thumbnail and social conditional identities are separate and both recheck public eligibility
+[package-image] {
+  variant: 'card',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 200,
+  cache: 'not-rendered',
+  reason: 'ok',
+  bytes: 4,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 304,
+  cache: 'not-rendered',
+  reason: 'conditional',
+  bytes: 0,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'thumbnail',
+  status: 404,
+  cache: 'not-rendered',
+  reason: 'not-found',
+  bytes: 0,
+  duration_ms: 0
+}
+
+stdout | src/app/packages/[packageId]/[version]/card.png/route.test.ts > upstream throttling and renderer saturation are separately observable and retryable
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'not-rendered',
+  reason: 'upstream-throttled',
+  bytes: 0,
+  duration_ms: 0
+}
+[package-image] {
+  variant: 'card',
+  status: 503,
+  cache: 'busy',
+  reason: 'render-busy',
+  bytes: 0,
+  duration_ms: 0
+}
+
+ ✓ src/app/packages/[packageId]/[version]/card.png/route.test.ts (10 tests) 34ms
+ ✓ src/app/tools/[toolId]/[version]/overview/page.test.tsx (10 tests) 445ms
+ ✓ src/components/ui/StarRail.test.tsx (8 tests) 459ms
+ ✓ src/components/profile/BillingPanel.test.tsx (9 tests) 400ms
+ ✓ src/components/landing/Trending.test.tsx (1 test) 231ms
+ ✓ src/lib/get-docs.test.ts (8 tests) 65ms
+ ✓ src/app/page.test.tsx (9 tests) 1206ms
+   ✓ approved category hero leads with CLI, full pinned Card and real destinations instead of placeholder tools or stats 566ms
+ ✓ src/components/packages/PackageExamples.test.tsx (1 test) 67ms
+ ✓ src/app/memory/[memoryId]/[version]/overview/page.test.tsx (8 tests) 543ms
+ ✓ src/components/packages/PackageHealthDetail.test.tsx (91 tests) 5191ms
+   ✓ agent shares scoped evidence, attribution, preserved records and applicable actions 429ms
+ ✓ src/components/packages/PhaseBindings.test.tsx (8 tests) 292ms
+ ✓ src/app/agents/[agentId]/[version]/layout.test.tsx (4 tests) 455ms
+ ✓ src/components/GlobalSearchClient.test.tsx (14 tests) 190ms
+stderr | src/app/signIn/page.test.tsx > sign-up retains password confirmation and email verification states using a mocked provider only
+Warning: A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://reactjs.org/link/controlled-components
+    at input
+    at /Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/Input.tsx:7:59
+    at div
+    at form
+    at div
+    at Panel (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/ui/Panel.tsx:14:3)
+    at SignUpForm (/Users/zackhine/projects/agentpm-project/agentpm-web/src/components/signIn/SignUpForm.tsx:18:23)
+    at div
+    at section
+
+ ✓ src/app/signIn/page.test.tsx (6 tests) 302ms
+ ✓ src/app/loops/[loopId]/[version]/overview/page.test.tsx (12 tests) 381ms
+ ✓ src/app/loops/[loopId]/[version]/layout.test.tsx (5 tests) 300ms
+ ✓ src/app/templates/[templateId]/[version]/overview/page.test.tsx (10 tests) 366ms
+ ✓ src/components/docs/LegacyDocsFragment.test.tsx (7 tests) 119ms
+ ✓ src/components/SearchAnalytics.test.tsx (19 tests) 1139ms
+ ✓ src/app/standards/[standardId]/[version]/page.test.tsx (9 tests) 937ms
+   ✓ reference renders frozen text, pinned resources and working chapter/rule anchors without any fetch 476ms
+   ✓ keyboard users can reach reference links and expand rule navigation 354ms
+ ✓ src/components/docs/LoopExample.test.tsx (3 tests) 507ms
+ ✓ src/components/packages/PackageRow.test.tsx (20 tests) 312ms
+ ✓ src/app/templates/[templateId]/[version]/layout.test.tsx (4 tests) 359ms
+ ✓ src/app/memory/[memoryId]/[version]/layout.test.tsx (4 tests) 391ms
+ ✓ src/app/landing-acceptance.test.tsx (4 tests) 730ms
+   ✓ homepage composition preserves public actions and shell for anonymous 369ms
+ ✓ src/components/ui/CodeBox.test.tsx (7 tests) 266ms
+ ✓ src/components/tools/PackageSecurity.test.tsx (17 tests) 896ms
+ ✓ src/components/profile/PersonalAccessTokenPanel.test.tsx (3 tests) 214ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/layout.test.tsx (4 tests) 259ms
+ ✓ src/lib/get-health-detail.test.ts (22 tests) 10ms
+ ✓ src/app/profiles/[profileId]/[version]/layout.test.tsx (4 tests) 249ms
+ ✓ src/components/packages/PackageTabLinks.test.tsx (14 tests) 382ms
+ ✓ src/app/skills/[skillId]/[version]/layout.test.tsx (3 tests) 311ms
+ ✓ src/app/explore/ExploreSearchClient.test.tsx (7 tests) 146ms
+ ✓ src/lib/get-first-run-template.test.ts (16 tests) 19ms
+ ✓ src/lib/get-first-run-agent.test.ts (26 tests) 32ms
+ ✓ src/components/packages/PackageCardFace.test.tsx (4 tests) 398ms
+ ✓ src/lib/flask.test.ts (6 tests) 8ms
+ ✓ src/lib/get-memory-inspection.test.ts (4 tests) 10ms
+ ✓ src/app/loops/[loopId]/[version]/phases/page.test.tsx (3 tests) 189ms
+ ✓ src/components/Feedback.test.tsx (3 tests) 178ms
+ ✓ src/lib/health-presentation.test.ts (7 tests) 21ms
+ ✓ src/components/docs/DocsNavigation.test.tsx (3 tests) 346ms
+ ✓ src/components/packages/MetadataList.test.tsx (5 tests) 158ms
+ ✓ src/lib/tool-starter.test.ts (25 tests) 316ms
+ ✓ src/components/tools/PackageDefinition.test.tsx (14 tests) 240ms
+ ✓ src/components/landing/CompositionReveal.test.tsx (3 tests) 129ms
+ ✓ src/components/docs/ManifestReference.test.tsx (6 tests) 3779ms
+   ✓ the authored reference retains all eight kinds, examples and headings in SSR and Markdown 796ms
+   ✓ kind selection filters only kind fields and keeps the shared reference visible 1671ms
+   ✓ initial anchors, external TOC clicks and back/forward hashes reveal the owning kind 640ms
+   ✓ kind switches and definition links clear all three sticky surfaces 460ms
+ ✓ src/app/memory/[memoryId]/[version]/lifecycle/page.test.tsx (3 tests) 108ms
+ ✓ src/components/docs/FirstRunAgentGuide.test.tsx (3 tests) 180ms
+ ✓ src/lib/get-public-card.test.ts (16 tests) 11ms
+ ✓ src/lib/analytics.test.tsx (5 tests) 23ms
+ ✓ src/components/tools/VersionToggle.test.tsx (17 tests) 153ms
+ ✓ src/lib/analytics-proxy.test.ts (4 tests) 9ms
+ ✓ src/lib/template-inspection.test.ts (5 tests) 16ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceSearchClient.test.tsx (4 tests) 117ms
+ ✓ src/components/docs/CodeCopyButtons.test.tsx (3 tests) 122ms
+ ✓ src/components/ui/Pagination.test.tsx (4 tests) 78ms
+ ✓ src/lib/get-profile-inspection.test.ts (3 tests) 8ms
+ ✓ src/lib/get-template-inspection.test.ts (3 tests) 5ms
+ ✓ src/components/packages/ClipboardAccessibility.test.tsx (6 tests) 157ms
+ ✓ src/app/explore/page.test.tsx (4 tests) 164ms
+ ✓ src/components/ui/NavigationLink.test.tsx (4 tests) 50ms
+ ✓ src/app/packages/[packageId]/[version]/agent.json/route.test.ts (18 tests) 31ms
+ ✓ src/components/docs/FirstRunTemplateGuide.test.tsx (3 tests) 182ms
+ ✓ src/lib/get-loop-inspection.test.ts (3 tests) 8ms
+ ✓ src/lib/get-featured-agent.test.ts (17 tests) 14ms
+ ✓ src/lib/get-knowledge-inspection.test.ts (3 tests) 7ms
+ ✓ src/components/docs/DocsDetailFrame.test.tsx (3 tests) 155ms
+ ✓ src/lib/skill-inspection.test.ts (5 tests) 14ms
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ src/lib/package-structured-data.test.tsx (10 tests) 30ms
+ ✓ src/components/ShellReadability.test.tsx (2 tests) 240ms
+ ✓ src/app/skills/[skillId]/[version]/readme/page.test.tsx (3 tests) 52ms
+ ✓ src/lib/get-namespace.test.ts (9 tests) 9ms
+ ✓ src/app/namespaces/[namespaceId]/NamespacePinControls.test.tsx (5 tests) 75ms
+ ✓ src/components/packages/MemoryGovernanceTable.test.tsx (2 tests) 87ms
+ ✓ src/app/explore/ExploreActiveFilters.test.tsx (3 tests) 71ms
+ ✓ src/app/agent-package-management/ReadingIndex.test.tsx (1 test) 75ms
+ ✓ src/app/pricing/page.test.tsx (3 tests) 95ms
+ ✓ src/components/profile/ProfileModal.test.tsx (7 tests) 131ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (41 tests) 12313ms
+   ✓ Component and Template pages retain every authored code example in SSR and exported Markdown 2516ms
+   ✓ recorded JavaScript source uses syntax highlighting without changing its text 1223ms
+   ✓ the node SDK guide renders every source artifact and kind badge with exact export parity 414ms
+   ✓ the python SDK guide renders every source artifact and kind badge with exact export parity 415ms
+   ✓ keyboard trace selection maps sequence gaps to actual file lines, preserves focus, announces and copies exact events 724ms
+   ✓ paired SDK examples retain both languages in SSR and switch/copy by keyboard 328ms
+   ✓ harness API has alphabetized local types linked from its tables 517ms
+   ✓ API type links reserve unbroken names for scrollable tables, allowing prose references to wrap 498ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 3088ms
+ ✓ src/components/docs/DocsExperience.test.tsx (11 tests) 12261ms
+   ✓ node SDK functions are grouped in the article and indented in the on-page navigation 358ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 8817ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 1845ms
+ ✓ src/app/metadata.test.ts (3 tests) 3ms
+ ✓ src/lib/package-latest.test.ts (3 tests) 5ms
+ ✓ src/app/namespaces/[namespaceId]/NamespaceFrame.test.tsx (1 test) 100ms
+ ✓ src/lib/observed-trace.test.ts (16 tests) 3ms
+ ✓ src/lib/explore-search.test.ts (4 tests) 2ms
+ ✓ src/lib/agent-inspection.test.ts (3 tests) 9ms
+ ✓ src/lib/get-search-results.test.ts (3 tests) 6ms
+ ✓ src/components/ui/TemplateCard.test.tsx (1 test) 60ms
+ ✓ src/components/search/SearchResultsMessage.test.tsx (3 tests) 48ms
+ ✓ src/components/packages/CopyableHash.test.tsx (2 tests) 57ms
+ ✓ src/lib/explore-discovery.test.ts (5 tests) 4ms
+ ✓ src/components/ui/AgentCard.test.tsx (2 tests) 73ms
+ ✓ src/lib/get-skill-inspection.test.ts (2 tests) 3ms
+ ✓ src/app/templates/[templateId]/[version]/readme/page.test.tsx (2 tests) 65ms
+ ✓ src/app/profiles/[profileId]/[version]/readme/page.test.tsx (2 tests) 66ms
+ ✓ src/app/explore/ResultsWhenReady.test.tsx (1 test) 49ms
+ ✓ src/app/explore/ExploreCategoryShortcuts.test.tsx (1 test) 89ms
+ ✓ src/app/memory/[memoryId]/[version]/readme/page.test.tsx (2 tests) 56ms
+ ✓ src/app/loops/[loopId]/[version]/readme/page.test.tsx (2 tests) 72ms
+ ✓ src/components/packages/SchemaInspection.test.tsx (4 tests) 61ms
+ ✓ src/lib/get-landing-packages.test.ts (5 tests) 31ms
+ ✓ src/app/agents/[agentId]/[version]/examples/page.test.tsx (2 tests) 71ms
+ ✓ src/components/packages/CompositionNavigation.test.tsx (1 test) 276ms
+ ✓ src/components/ui/KnowledgeCard.test.tsx (1 test) 74ms
+ ✓ src/components/AnalyticsSession.test.tsx (2 tests) 10ms
+ ✓ src/app/explore/CatalogResults.onboarding.test.tsx (2 tests) 76ms
+ ✓ src/lib/docs-preview-access.test.ts (6 tests) 3ms
+ ✓ src/components/ui/ProfileCard.test.tsx (1 test) 55ms
+ ✓ src/components/Header.test.tsx (3 tests) 60ms
+ ✓ src/lib/landing-composition.test.ts (2 tests) 17ms
+ ✓ src/lib/tool-python-resolution.test.ts (5 tests) 7ms
+ ✓ src/app/skills/[skillId]/[version]/manual/page.test.tsx (2 tests) 60ms
+ ✓ src/components/landing/AgentHarnessSection.test.tsx (2 tests) 159ms
+ ✓ src/components/ui/MemoryCard.test.tsx (1 test) 103ms
+ ✓ src/lib/docs-guide-integrity.test.ts (3 tests) 9ms
+ ✓ src/components/ui/SafeMarkdown.test.tsx (2 tests) 63ms
+ ✓ src/components/ui/LoopCard.test.tsx (1 test) 62ms
+ ✓ src/app/tools/[toolId]/[version]/readme/page.test.tsx (2 tests) 62ms
+ ✓ src/components/ui/SkillCard.test.tsx (1 test) 81ms
+ ✓ src/lib/get-knowledge.test.ts (2 tests) 3ms
+ ✓ src/components/ui/HeroBand.test.tsx (1 test) 41ms
+ ✓ src/app/knowledge/[knowledgeId]/[version]/readme/page.test.tsx (2 tests) 73ms
+ ✓ src/lib/date/ago.test.ts (9 tests) 2ms
+ ✓ src/seo-config.test.mjs (1 test) 1ms
+ ✓ src/lib/memory-interval.test.ts (2 tests) 2ms
+ ✓ src/app/namespaces/[namespaceId]/MembersList.test.tsx (2 tests) 20ms
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 11ms
+ ✓ src/components/packages/PublishedDate.test.tsx (2 tests) 51ms
+ ✓ src/components/tools/ToolDetailPanel.test.tsx (1 test) 93ms
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 32ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2443ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 363ms
+
+ Test Files  156 passed (156)
+      Tests  1283 passed (1283)
+   Start at  18:42:31
+   Duration  20.17s (transform 7.31s, setup 16.02s, collect 52.01s, tests 73.09s, environment 58.02s, prepare 9.65s)
+

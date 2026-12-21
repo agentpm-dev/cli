@@ -1,0 +1,2018 @@
+[
+  {
+    "slug": "reference/sdk/node",
+    "source_sha256": "ce9e2d6db7b0cae969b0e70dec4e025ae2ec5f3bf174e0df81847fd7cc2be0fd",
+    "headings": [
+      {
+        "id": "node-sdk-api",
+        "text": "Node SDK API",
+        "level": 1,
+        "source": "reference/sdk/node.mdx",
+        "line": 1
+      },
+      {
+        "id": "package-and-compatibility",
+        "text": "Package and compatibility",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 5
+      },
+      {
+        "id": "functions",
+        "text": "Functions",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 13
+      },
+      {
+        "id": "load",
+        "text": "load",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 15
+      },
+      {
+        "id": "parameters",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 31
+      },
+      {
+        "id": "returns",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 41
+      },
+      {
+        "id": "errors",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 52
+      },
+      {
+        "id": "example",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 56
+      },
+      {
+        "id": "loadagent",
+        "text": "loadAgent",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 69
+      },
+      {
+        "id": "parameters-1",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 80
+      },
+      {
+        "id": "returns-1",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 94
+      },
+      {
+        "id": "errors-1",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 110
+      },
+      {
+        "id": "example-1",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 114
+      },
+      {
+        "id": "loadskill",
+        "text": "loadSkill",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 124
+      },
+      {
+        "id": "parameters-2",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 135
+      },
+      {
+        "id": "returns-2",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 144
+      },
+      {
+        "id": "errors-2",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 157
+      },
+      {
+        "id": "example-2",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 161
+      },
+      {
+        "id": "loadknowledge",
+        "text": "loadKnowledge",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 171
+      },
+      {
+        "id": "parameters-3",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 182
+      },
+      {
+        "id": "returns-3",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 189
+      },
+      {
+        "id": "errors-3",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 204
+      },
+      {
+        "id": "example-3",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 208
+      },
+      {
+        "id": "loadmemory",
+        "text": "loadMemory",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 218
+      },
+      {
+        "id": "parameters-4",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 229
+      },
+      {
+        "id": "returns-4",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 236
+      },
+      {
+        "id": "errors-4",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 249
+      },
+      {
+        "id": "example-4",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 253
+      },
+      {
+        "id": "loadprofile",
+        "text": "loadProfile",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 263
+      },
+      {
+        "id": "parameters-5",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 274
+      },
+      {
+        "id": "returns-5",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 281
+      },
+      {
+        "id": "errors-5",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 291
+      },
+      {
+        "id": "example-5",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 295
+      },
+      {
+        "id": "loadloop",
+        "text": "loadLoop",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 305
+      },
+      {
+        "id": "parameters-6",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 313
+      },
+      {
+        "id": "returns-6",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 320
+      },
+      {
+        "id": "errors-6",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 330
+      },
+      {
+        "id": "example-6",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 334
+      },
+      {
+        "id": "loadmemorycontract",
+        "text": "loadMemoryContract",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 344
+      },
+      {
+        "id": "parameters-7",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 355
+      },
+      {
+        "id": "returns-7",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 363
+      },
+      {
+        "id": "errors-7",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 372
+      },
+      {
+        "id": "example-7",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 376
+      },
+      {
+        "id": "isinterpretermatch",
+        "text": "isInterpreterMatch",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 389
+      },
+      {
+        "id": "parameters-8",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 397
+      },
+      {
+        "id": "returns-8",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 404
+      },
+      {
+        "id": "example-8",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/node.mdx",
+        "line": 414
+      },
+      {
+        "id": "environment-and-invocation",
+        "text": "Environment and invocation",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 421
+      },
+      {
+        "id": "environment-precedence",
+        "text": "Environment precedence",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 423
+      },
+      {
+        "id": "tool-execution",
+        "text": "Tool execution",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 435
+      },
+      {
+        "id": "shared-errors",
+        "text": "Shared errors",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 443
+      },
+      {
+        "id": "types",
+        "text": "Types",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 449
+      },
+      {
+        "id": "agentbindings",
+        "text": "AgentBindings",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 455
+      },
+      {
+        "id": "agentbindingscope",
+        "text": "AgentBindingScope",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 466
+      },
+      {
+        "id": "agentconsumercontext",
+        "text": "AgentConsumerContext",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 478
+      },
+      {
+        "id": "agentmcpbinding",
+        "text": "AgentMcpBinding",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 486
+      },
+      {
+        "id": "agentmemorybinding",
+        "text": "AgentMemoryBinding",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 495
+      },
+      {
+        "id": "agentmeta",
+        "text": "AgentMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 505
+      },
+      {
+        "id": "dependencyreference",
+        "text": "DependencyReference",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 524
+      },
+      {
+        "id": "entrypoint",
+        "text": "Entrypoint",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 535
+      },
+      {
+        "id": "environment",
+        "text": "Environment",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 547
+      },
+      {
+        "id": "envvar",
+        "text": "EnvVar",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 553
+      },
+      {
+        "id": "jsonprimitive",
+        "text": "JsonPrimitive",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 563
+      },
+      {
+        "id": "jsonvalue",
+        "text": "JsonValue",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 569
+      },
+      {
+        "id": "knowledgebuilder",
+        "text": "KnowledgeBuilder",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 578
+      },
+      {
+        "id": "knowledgecontext",
+        "text": "KnowledgeContext",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 587
+      },
+      {
+        "id": "knowledgecorpus",
+        "text": "KnowledgeCorpus",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 597
+      },
+      {
+        "id": "knowledgedocument",
+        "text": "KnowledgeDocument",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 609
+      },
+      {
+        "id": "knowledgeembedding",
+        "text": "KnowledgeEmbedding",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 622
+      },
+      {
+        "id": "knowledgeindex",
+        "text": "KnowledgeIndex",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 638
+      },
+      {
+        "id": "knowledgemeta",
+        "text": "KnowledgeMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 650
+      },
+      {
+        "id": "knowledgemetadata",
+        "text": "KnowledgeMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 662
+      },
+      {
+        "id": "knowledgemode",
+        "text": "KnowledgeMode",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 679
+      },
+      {
+        "id": "knowledgeprovenance",
+        "text": "KnowledgeProvenance",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 685
+      },
+      {
+        "id": "knowledgeretrieval",
+        "text": "KnowledgeRetrieval",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 695
+      },
+      {
+        "id": "loadagentoptions",
+        "text": "LoadAgentOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 706
+      },
+      {
+        "id": "loadedagent",
+        "text": "LoadedAgent",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 721
+      },
+      {
+        "id": "loadedknowledge",
+        "text": "LoadedKnowledge",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 738
+      },
+      {
+        "id": "loadedloop",
+        "text": "LoadedLoop",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 759
+      },
+      {
+        "id": "loadedmemory",
+        "text": "LoadedMemory",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 774
+      },
+      {
+        "id": "loadedmemorycontractref",
+        "text": "LoadedMemoryContractRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 795
+      },
+      {
+        "id": "loadedprofile",
+        "text": "LoadedProfile",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 809
+      },
+      {
+        "id": "loadedskill",
+        "text": "LoadedSkill",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 824
+      },
+      {
+        "id": "loadknowledgeoptions",
+        "text": "LoadKnowledgeOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 844
+      },
+      {
+        "id": "loadloopoptions",
+        "text": "LoadLoopOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 852
+      },
+      {
+        "id": "loadmemoryoptions",
+        "text": "LoadMemoryOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 860
+      },
+      {
+        "id": "loadoptions",
+        "text": "LoadOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 868
+      },
+      {
+        "id": "loadprofileoptions",
+        "text": "LoadProfileOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 880
+      },
+      {
+        "id": "loadskilloptions",
+        "text": "LoadSkillOptions",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 888
+      },
+      {
+        "id": "loopcheckpoint",
+        "text": "LoopCheckpoint",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 898
+      },
+      {
+        "id": "looperrorpolicy",
+        "text": "LoopErrorPolicy",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 909
+      },
+      {
+        "id": "looplimits",
+        "text": "LoopLimits",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 918
+      },
+      {
+        "id": "loopmeta",
+        "text": "LoopMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 926
+      },
+      {
+        "id": "loopmetadata",
+        "text": "LoopMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 938
+      },
+      {
+        "id": "loopoutcome",
+        "text": "LoopOutcome",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 952
+      },
+      {
+        "id": "loopphase",
+        "text": "LoopPhase",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 961
+      },
+      {
+        "id": "loopphaseaccess",
+        "text": "LoopPhaseAccess",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 972
+      },
+      {
+        "id": "loopphaseaccessmemory",
+        "text": "LoopPhaseAccessMemory",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 982
+      },
+      {
+        "id": "loopphasefailurepolicy",
+        "text": "LoopPhaseFailurePolicy",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 991
+      },
+      {
+        "id": "looptoolfailurepolicy",
+        "text": "LoopToolFailurePolicy",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 999
+      },
+      {
+        "id": "looptransition",
+        "text": "LoopTransition",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1013
+      },
+      {
+        "id": "memorybuildmetadata",
+        "text": "MemoryBuildMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1023
+      },
+      {
+        "id": "memorybuildsourceschemaentry",
+        "text": "MemoryBuildSourceSchemaEntry",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1042
+      },
+      {
+        "id": "memorycapacity",
+        "text": "MemoryCapacity",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1051
+      },
+      {
+        "id": "memoryconstraints",
+        "text": "MemoryConstraints",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1059
+      },
+      {
+        "id": "memorycontractindex",
+        "text": "MemoryContractIndex",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1067
+      },
+      {
+        "id": "memorycontractindexentry",
+        "text": "MemoryContractIndexEntry",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1077
+      },
+      {
+        "id": "memorycontractschema",
+        "text": "MemoryContractSchema",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1091
+      },
+      {
+        "id": "memorymeta",
+        "text": "MemoryMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1097
+      },
+      {
+        "id": "memorymetadata",
+        "text": "MemoryMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1109
+      },
+      {
+        "id": "memoryoperation",
+        "text": "MemoryOperation",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1120
+      },
+      {
+        "id": "memoryoperationref",
+        "text": "MemoryOperationRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1137
+      },
+      {
+        "id": "memoryoperationtarget",
+        "text": "MemoryOperationTarget",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1146
+      },
+      {
+        "id": "memoryoperationtrigger",
+        "text": "MemoryOperationTrigger",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1155
+      },
+      {
+        "id": "memoryrecordtype",
+        "text": "MemoryRecordType",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1166
+      },
+      {
+        "id": "memoryretention",
+        "text": "MemoryRetention",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1176
+      },
+      {
+        "id": "memoryretrieval",
+        "text": "MemoryRetrieval",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1185
+      },
+      {
+        "id": "memoryscope",
+        "text": "MemoryScope",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1193
+      },
+      {
+        "id": "memoryspace",
+        "text": "MemorySpace",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1201
+      },
+      {
+        "id": "profileaudience",
+        "text": "ProfileAudience",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1216
+      },
+      {
+        "id": "profilecapabilityhints",
+        "text": "ProfileCapabilityHints",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1226
+      },
+      {
+        "id": "profilecommunication",
+        "text": "ProfileCommunication",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1236
+      },
+      {
+        "id": "profilecompatibility",
+        "text": "ProfileCompatibility",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1248
+      },
+      {
+        "id": "profileconstraint",
+        "text": "ProfileConstraint",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1258
+      },
+      {
+        "id": "profileidentity",
+        "text": "ProfileIdentity",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1268
+      },
+      {
+        "id": "profilemeta",
+        "text": "ProfileMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1278
+      },
+      {
+        "id": "profilemetadata",
+        "text": "ProfileMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1290
+      },
+      {
+        "id": "profilevocabulary",
+        "text": "ProfileVocabulary",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1305
+      },
+      {
+        "id": "reservedreferences",
+        "text": "ReservedReferences",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1314
+      },
+      {
+        "id": "resolvedagentknowledgeref",
+        "text": "ResolvedAgentKnowledgeRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1324
+      },
+      {
+        "id": "resolvedagentloopref",
+        "text": "ResolvedAgentLoopRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1339
+      },
+      {
+        "id": "resolvedagentmemoryref",
+        "text": "ResolvedAgentMemoryRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1353
+      },
+      {
+        "id": "resolvedagentprofileref",
+        "text": "ResolvedAgentProfileRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1367
+      },
+      {
+        "id": "resolvedagentskillref",
+        "text": "ResolvedAgentSkillRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1381
+      },
+      {
+        "id": "resolvedagenttoolref",
+        "text": "ResolvedAgentToolRef",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1395
+      },
+      {
+        "id": "runtime",
+        "text": "Runtime",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1409
+      },
+      {
+        "id": "skillcompatibility",
+        "text": "SkillCompatibility",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1418
+      },
+      {
+        "id": "skillmeta",
+        "text": "SkillMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1429
+      },
+      {
+        "id": "skillmetadata",
+        "text": "SkillMetadata",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1442
+      },
+      {
+        "id": "toolmeta",
+        "text": "ToolMeta",
+        "level": 3,
+        "source": "reference/sdk/node.mdx",
+        "line": 1453
+      },
+      {
+        "id": "source",
+        "text": "Source",
+        "level": 2,
+        "source": "reference/sdk/node.mdx",
+        "line": 1467
+      }
+    ],
+    "markdown_sha256": "7875b31d9d3945423ec1ccf241cb63d03862239b8b123d80d828491d05ca5907"
+  },
+  {
+    "slug": "reference/sdk/python",
+    "source_sha256": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df",
+    "headings": [
+      {
+        "id": "python-sdk-api",
+        "text": "Python SDK API",
+        "level": 1,
+        "source": "reference/sdk/python.mdx",
+        "line": 1
+      },
+      {
+        "id": "package-and-compatibility",
+        "text": "Package and compatibility",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 5
+      },
+      {
+        "id": "functions",
+        "text": "Functions",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 13
+      },
+      {
+        "id": "load",
+        "text": "load",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 15
+      },
+      {
+        "id": "parameters",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 31
+      },
+      {
+        "id": "returns",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 41
+      },
+      {
+        "id": "errors",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 52
+      },
+      {
+        "id": "example",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 56
+      },
+      {
+        "id": "load_agent",
+        "text": "load_agent",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 66
+      },
+      {
+        "id": "parameters-1",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 85
+      },
+      {
+        "id": "returns-1",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 99
+      },
+      {
+        "id": "errors-1",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 115
+      },
+      {
+        "id": "example-1",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 119
+      },
+      {
+        "id": "load_skill",
+        "text": "load_skill",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 129
+      },
+      {
+        "id": "parameters-2",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 143
+      },
+      {
+        "id": "returns-2",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 152
+      },
+      {
+        "id": "errors-2",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 165
+      },
+      {
+        "id": "example-2",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 169
+      },
+      {
+        "id": "load_knowledge",
+        "text": "load_knowledge",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 179
+      },
+      {
+        "id": "parameters-3",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 191
+      },
+      {
+        "id": "returns-3",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 198
+      },
+      {
+        "id": "errors-3",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 213
+      },
+      {
+        "id": "example-3",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 217
+      },
+      {
+        "id": "load_memory",
+        "text": "load_memory",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 227
+      },
+      {
+        "id": "parameters-4",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 239
+      },
+      {
+        "id": "returns-4",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 246
+      },
+      {
+        "id": "errors-4",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 259
+      },
+      {
+        "id": "example-4",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 263
+      },
+      {
+        "id": "load_profile",
+        "text": "load_profile",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 273
+      },
+      {
+        "id": "parameters-5",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 285
+      },
+      {
+        "id": "returns-5",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 292
+      },
+      {
+        "id": "errors-5",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 302
+      },
+      {
+        "id": "example-5",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 306
+      },
+      {
+        "id": "load_loop",
+        "text": "load_loop",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 316
+      },
+      {
+        "id": "parameters-6",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 328
+      },
+      {
+        "id": "returns-6",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 335
+      },
+      {
+        "id": "errors-6",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 345
+      },
+      {
+        "id": "example-6",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 349
+      },
+      {
+        "id": "load_memory_contract",
+        "text": "load_memory_contract",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 359
+      },
+      {
+        "id": "parameters-7",
+        "text": "Parameters",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 368
+      },
+      {
+        "id": "returns-7",
+        "text": "Returns",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 376
+      },
+      {
+        "id": "errors-7",
+        "text": "Errors",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 385
+      },
+      {
+        "id": "example-7",
+        "text": "Example",
+        "level": 4,
+        "source": "reference/sdk/python.mdx",
+        "line": 389
+      },
+      {
+        "id": "environment-and-invocation",
+        "text": "Environment and invocation",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 399
+      },
+      {
+        "id": "environment-precedence",
+        "text": "Environment precedence",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 401
+      },
+      {
+        "id": "tool-execution",
+        "text": "Tool execution",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 413
+      },
+      {
+        "id": "shared-errors",
+        "text": "Shared errors",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 421
+      },
+      {
+        "id": "types",
+        "text": "Types",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 434
+      },
+      {
+        "id": "agentbindings",
+        "text": "AgentBindings",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 440
+      },
+      {
+        "id": "agentbindingscope",
+        "text": "AgentBindingScope",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 455
+      },
+      {
+        "id": "agentconsumercontext",
+        "text": "AgentConsumerContext",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 466
+      },
+      {
+        "id": "agentmcpbinding",
+        "text": "AgentMcpBinding",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 473
+      },
+      {
+        "id": "agentmemorybinding",
+        "text": "AgentMemoryBinding",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 481
+      },
+      {
+        "id": "agentmeta",
+        "text": "AgentMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 490
+      },
+      {
+        "id": "dependencyreference",
+        "text": "DependencyReference",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 508
+      },
+      {
+        "id": "dependencyreferenceobject",
+        "text": "DependencyReferenceObject",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 514
+      },
+      {
+        "id": "entrypoint",
+        "text": "Entrypoint",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 522
+      },
+      {
+        "id": "environment",
+        "text": "Environment",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 533
+      },
+      {
+        "id": "envvar",
+        "text": "EnvVar",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 540
+      },
+      {
+        "id": "jsonprimitive",
+        "text": "JsonPrimitive",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 549
+      },
+      {
+        "id": "jsonvalue",
+        "text": "JsonValue",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 555
+      },
+      {
+        "id": "knowledgebuilder",
+        "text": "KnowledgeBuilder",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 561
+      },
+      {
+        "id": "knowledgecontext",
+        "text": "KnowledgeContext",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 569
+      },
+      {
+        "id": "knowledgecorpus",
+        "text": "KnowledgeCorpus",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 578
+      },
+      {
+        "id": "knowledgedocument",
+        "text": "KnowledgeDocument",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 589
+      },
+      {
+        "id": "knowledgeembedding",
+        "text": "KnowledgeEmbedding",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 601
+      },
+      {
+        "id": "knowledgeindex",
+        "text": "KnowledgeIndex",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 616
+      },
+      {
+        "id": "knowledgemeta",
+        "text": "KnowledgeMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 627
+      },
+      {
+        "id": "knowledgemetadata",
+        "text": "KnowledgeMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 638
+      },
+      {
+        "id": "knowledgeprovenance",
+        "text": "KnowledgeProvenance",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 654
+      },
+      {
+        "id": "knowledgeretrieval",
+        "text": "KnowledgeRetrieval",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 663
+      },
+      {
+        "id": "loadedagent",
+        "text": "LoadedAgent",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 673
+      },
+      {
+        "id": "loadedknowledge",
+        "text": "LoadedKnowledge",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 689
+      },
+      {
+        "id": "loadedloop",
+        "text": "LoadedLoop",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 709
+      },
+      {
+        "id": "loadedmemory",
+        "text": "LoadedMemory",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 723
+      },
+      {
+        "id": "loadedmemorycontractref",
+        "text": "LoadedMemoryContractRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 743
+      },
+      {
+        "id": "loadedprofile",
+        "text": "LoadedProfile",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 756
+      },
+      {
+        "id": "loadedskill",
+        "text": "LoadedSkill",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 770
+      },
+      {
+        "id": "loadedwithmeta",
+        "text": "LoadedWithMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 789
+      },
+      {
+        "id": "loopcheckpoint",
+        "text": "LoopCheckpoint",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 797
+      },
+      {
+        "id": "looperrorpolicy",
+        "text": "LoopErrorPolicy",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 807
+      },
+      {
+        "id": "looplimits",
+        "text": "LoopLimits",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 815
+      },
+      {
+        "id": "loopmeta",
+        "text": "LoopMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 822
+      },
+      {
+        "id": "loopmetadata",
+        "text": "LoopMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 833
+      },
+      {
+        "id": "loopoutcome",
+        "text": "LoopOutcome",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 846
+      },
+      {
+        "id": "loopphase",
+        "text": "LoopPhase",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 854
+      },
+      {
+        "id": "loopphaseaccess",
+        "text": "LoopPhaseAccess",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 864
+      },
+      {
+        "id": "loopphaseaccessmemory",
+        "text": "LoopPhaseAccessMemory",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 873
+      },
+      {
+        "id": "loopphasefailurepolicy",
+        "text": "LoopPhaseFailurePolicy",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 881
+      },
+      {
+        "id": "looptoolfailuredirectpolicy",
+        "text": "LoopToolFailureDirectPolicy",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 888
+      },
+      {
+        "id": "looptoolfailurepolicy",
+        "text": "LoopToolFailurePolicy",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 895
+      },
+      {
+        "id": "looptoolfailureretrypolicy",
+        "text": "LoopToolFailureRetryPolicy",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 901
+      },
+      {
+        "id": "looptransition",
+        "text": "LoopTransition",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 910
+      },
+      {
+        "id": "manifest",
+        "text": "Manifest",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 923
+      },
+      {
+        "id": "memorybuildmetadata",
+        "text": "MemoryBuildMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 930
+      },
+      {
+        "id": "memorybuildsourceschemaentry",
+        "text": "MemoryBuildSourceSchemaEntry",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 948
+      },
+      {
+        "id": "memorycapacity",
+        "text": "MemoryCapacity",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 956
+      },
+      {
+        "id": "memoryconstraints",
+        "text": "MemoryConstraints",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 963
+      },
+      {
+        "id": "memorycontractindex",
+        "text": "MemoryContractIndex",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 970
+      },
+      {
+        "id": "memorycontractindexentry",
+        "text": "MemoryContractIndexEntry",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 979
+      },
+      {
+        "id": "memorycontractschema",
+        "text": "MemoryContractSchema",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 992
+      },
+      {
+        "id": "memorymeta",
+        "text": "MemoryMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 998
+      },
+      {
+        "id": "memorymetadata",
+        "text": "MemoryMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1009
+      },
+      {
+        "id": "memoryoperation",
+        "text": "MemoryOperation",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1019
+      },
+      {
+        "id": "memoryoperationref",
+        "text": "MemoryOperationRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1035
+      },
+      {
+        "id": "memoryoperationtarget",
+        "text": "MemoryOperationTarget",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1043
+      },
+      {
+        "id": "memoryoperationtrigger",
+        "text": "MemoryOperationTrigger",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1051
+      },
+      {
+        "id": "memoryrecordtype",
+        "text": "MemoryRecordType",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1061
+      },
+      {
+        "id": "memoryretention",
+        "text": "MemoryRetention",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1070
+      },
+      {
+        "id": "memoryretrieval",
+        "text": "MemoryRetrieval",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1078
+      },
+      {
+        "id": "memoryscope",
+        "text": "MemoryScope",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1085
+      },
+      {
+        "id": "memoryspace",
+        "text": "MemorySpace",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1092
+      },
+      {
+        "id": "profileaudience",
+        "text": "ProfileAudience",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1106
+      },
+      {
+        "id": "profilecapabilityhints",
+        "text": "ProfileCapabilityHints",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1115
+      },
+      {
+        "id": "profilecommunication",
+        "text": "ProfileCommunication",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1124
+      },
+      {
+        "id": "profilecompatibility",
+        "text": "ProfileCompatibility",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1135
+      },
+      {
+        "id": "profileconstraint",
+        "text": "ProfileConstraint",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1144
+      },
+      {
+        "id": "profileidentity",
+        "text": "ProfileIdentity",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1153
+      },
+      {
+        "id": "profilemeta",
+        "text": "ProfileMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1162
+      },
+      {
+        "id": "profilemetadata",
+        "text": "ProfileMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1173
+      },
+      {
+        "id": "profilevocabulary",
+        "text": "ProfileVocabulary",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1187
+      },
+      {
+        "id": "reservedreferences",
+        "text": "ReservedReferences",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1195
+      },
+      {
+        "id": "resolvedagentknowledgeref",
+        "text": "ResolvedAgentKnowledgeRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1204
+      },
+      {
+        "id": "resolvedagentloopref",
+        "text": "ResolvedAgentLoopRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1218
+      },
+      {
+        "id": "resolvedagentmemoryref",
+        "text": "ResolvedAgentMemoryRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1231
+      },
+      {
+        "id": "resolvedagentprofileref",
+        "text": "ResolvedAgentProfileRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1244
+      },
+      {
+        "id": "resolvedagentskillref",
+        "text": "ResolvedAgentSkillRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1257
+      },
+      {
+        "id": "resolvedagenttoolref",
+        "text": "ResolvedAgentToolRef",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1270
+      },
+      {
+        "id": "runtime",
+        "text": "Runtime",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1283
+      },
+      {
+        "id": "skillcompatibility",
+        "text": "SkillCompatibility",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1291
+      },
+      {
+        "id": "skillmeta",
+        "text": "SkillMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1301
+      },
+      {
+        "id": "skillmetadata",
+        "text": "SkillMetadata",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1313
+      },
+      {
+        "id": "toolfunc",
+        "text": "ToolFunc",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1323
+      },
+      {
+        "id": "toolmeta",
+        "text": "ToolMeta",
+        "level": 3,
+        "source": "reference/sdk/python.mdx",
+        "line": 1329
+      },
+      {
+        "id": "source",
+        "text": "Source",
+        "level": 2,
+        "source": "reference/sdk/python.mdx",
+        "line": 1342
+      }
+    ],
+    "markdown_sha256": "e8268c20f9c789163486d5d333c39050e98d7f7db7d60e25cb045aafbdde8f3a"
+  },
+  {
+    "slug": "reference/sdk/discovery",
+    "source_sha256": "b5b743300174fb494cbe198c22375428930f31c2b2fe35bdcae24c2c7e547d98",
+    "headings": [
+      {
+        "id": "sdk-package-discovery",
+        "text": "SDK package discovery",
+        "level": 1,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 1
+      },
+      {
+        "id": "supported-loaders",
+        "text": "Supported loaders",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 5
+      },
+      {
+        "id": "workspace-root",
+        "text": "Workspace root",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 19
+      },
+      {
+        "id": "directory-overrides",
+        "text": "Directory overrides",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 31
+      },
+      {
+        "id": "directory-layout",
+        "text": "Directory layout",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 52
+      },
+      {
+        "id": "selectors",
+        "text": "Selectors",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 65
+      },
+      {
+        "id": "lock-resolution",
+        "text": "Lock resolution",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 83
+      },
+      {
+        "id": "errors-and-language-differences",
+        "text": "Errors and language differences",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 100
+      },
+      {
+        "id": "short-lookup-examples",
+        "text": "Short lookup examples",
+        "level": 2,
+        "source": "reference/sdk/discovery.mdx",
+        "line": 113
+      }
+    ],
+    "markdown_sha256": "71794d110b35793b1d25f8f70b95db117316f4a893dbfac2e802583b4e587d1d"
+  }
+]

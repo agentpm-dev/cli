@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "model": {
+    "provider": "session-model",
+    "model": "deterministic-session"
+  },
+  "providers": {
+    "models": {
+      "session-model": {
+        "implementation": {
+          "type": "host"
+        }
+      }
+    }
+  },
+  "approvals": {
+    "controller": {
+      "implementation": {
+        "type": "host"
+      }
+    }
+  },
+  "hooks": {
+    "implementations": {
+      "session-hook": {
+        "implementation": {
+          "type": "host"
+        }
+      }
+    },
+    "bindings": [
+      {
+        "hook": "before_model_request",
+        "implementation": "session-hook"
+      }
+    ]
+  },
+  "runtime": {
+    "limits": {
+      "max_steps": 6,
+      "max_model_calls_per_phase": 3
+    }
+  },
+  "trace": {
+    "level": "normal",
+    "content": "redacted"
+  }
+}

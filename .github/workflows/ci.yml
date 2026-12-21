@@ -55,6 +55,9 @@ jobs:
       - name: clippy
         run: cargo clippy --all-targets -- -D warnings
 
+      - name: Public CLI reference parser and example drift
+        run: cargo test -p agentpm-cli --bin agentpm reference_
+
       - name: test
         run: cargo test --all
 

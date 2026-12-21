@@ -1,0 +1,3872 @@
+[
+  {
+    "source": "getting-started/introduction",
+    "target": "/docs/v0.2/concepts/agent-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#what-is-agentpm™",
+    "target": "/docs/v0.2/concepts/agent-packages#agent-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#why-agentpm",
+    "target": "/docs/v0.2/concepts/agent-packages#why-package-the-complete-agent",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#key-features",
+    "target": "/docs/v0.2/concepts/lifecycle#lifecycle",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#artifact-kinds",
+    "target": "/docs/v0.2/concepts/artifact-types#artifact-types",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#package-pages-and-stars",
+    "target": "/docs/v0.2/security/package-health#package-health",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#install-the-cli",
+    "target": "/docs/v0.2/reference/cli/install-cli#install-the-cli",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#macos--linux",
+    "target": "/docs/v0.2/reference/cli/install-cli#macos-and-linux",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#windows",
+    "target": "/docs/v0.2/reference/cli/install-cli#windows",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#search-filters-and-namespace-discovery",
+    "target": "/docs/v0.2/workflows/discover-packages#1-start-with-explore",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#featured-and-trending",
+    "target": "/docs/v0.2/workflows/discover-packages#1-start-with-explore",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/introduction#introduction",
+    "target": "/docs/v0.2/concepts/agent-packages#agent-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart",
+    "target": "/docs/v0.2/start/try-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#quickstart",
+    "target": "/docs/v0.2/start/try-an-agent-package#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#initialize-an-agent-manifest",
+    "target": "/docs/v0.2/start/build-an-agent-package#1-start-a-definition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#add-a-tool-to-your-agent",
+    "target": "/docs/v0.2/start/build-an-agent-package#2-add-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#option-a---cli-adds-it-for-you",
+    "target": "/docs/v0.2/start/build-an-agent-package#2-add-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#option-b---edit-manifest-then-install",
+    "target": "/docs/v0.2/start/build-an-agent-package#2-add-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#what-gets-installed",
+    "target": "/docs/v0.2/workflows/install-and-update#where-did-agentpm-put-the-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#use-the-tool-from-node",
+    "target": "/docs/v0.2/run/node#1-invoke-a-python-tool-from-node",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/quickstart#use-the-tool-from-python",
+    "target": "/docs/v0.2/run/python#1-invoke-a-deterministic-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent",
+    "target": "/docs/v0.2/start/build-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#1-start-a-definition",
+    "target": "/docs/v0.2/start/build-an-agent-package#1-start-a-definition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#2-compose-the-agent-package",
+    "target": "/docs/v0.2/start/build-an-agent-package#6-review-the-complete-definition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#3-validate-and-install",
+    "target": "/docs/v0.2/start/build-an-agent-package#7-validate-and-install-dependencies",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#4-configure-and-test",
+    "target": "/docs/v0.2/start/build-an-agent-package#8-configure-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#5-optionally-publish-and-share",
+    "target": "/docs/v0.2/start/build-an-agent-package#11-publishing-is-optional",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#what-next",
+    "target": "/docs/v0.2/start/build-an-agent-package#10-what-can-you-change",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/build-an-agent#build-an-agent-package",
+    "target": "/docs/v0.2/start/build-an-agent-package#build-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent",
+    "target": "/docs/v0.2/start/try-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#try-an-agent-package",
+    "target": "/docs/v0.2/start/try-an-agent-package#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#what-next",
+    "target": "/docs/v0.2/start/try-an-agent-package#next-steps",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#first-run-title",
+    "target": "/docs/v0.2/start/try-an-agent-package#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#first-run-install",
+    "target": "/docs/v0.2/start/try-an-agent-package#install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#first-run-config",
+    "target": "/docs/v0.2/start/try-an-agent-package#configure",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#first-run-execute",
+    "target": "/docs/v0.2/start/try-an-agent-package#run",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/try-an-agent#first-run-expected",
+    "target": "/docs/v0.2/start/try-an-agent-package#expected",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template",
+    "target": "/docs/v0.2/start/from-a-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#start-from-a-template",
+    "target": "/docs/v0.2/start/from-a-template#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#what-next",
+    "target": "/docs/v0.2/start/from-a-template#next-steps",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-title",
+    "target": "/docs/v0.2/start/from-a-template#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-create",
+    "target": "/docs/v0.2/start/from-a-template#scaffold",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-step-0",
+    "target": "/docs/v0.2/start/from-a-template#prepare-1",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-step-1",
+    "target": "/docs/v0.2/start/from-a-template#prepare-2",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-key",
+    "target": "/docs/v0.2/start/from-a-template#credential-1",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-run",
+    "target": "/docs/v0.2/start/from-a-template#run",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/start-from-a-template#template-guide-expected",
+    "target": "/docs/v0.2/start/from-a-template#expected",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages",
+    "target": "/docs/v0.2/workflows/share-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#latest-or-one-release",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#2-choose-latest-stable-or-an-exact-release",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#what-the-card-means",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#4-what-the-card-does-and-doesnt-prove",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#public-images-and-caching",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#5-embedded-images-may-lag-behind",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#package-link-previews",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#package-link-previews",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#search-thumbnails",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#package-link-previews",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/sharing-agent-packages#sharing-agent-packages",
+    "target": "/docs/v0.2/workflows/share-an-agent-package#share-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry",
+    "target": "/docs/v0.2/workflows/discover-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry#browsing-and-searching",
+    "target": "/docs/v0.2/workflows/discover-packages#1-start-with-explore",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry#reading-results",
+    "target": "/docs/v0.2/workflows/discover-packages#2-open-a-package-and-select-a-release",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry#a-publisher’s-catalog",
+    "target": "/docs/v0.2/workflows/discover-packages#5-inspect-a-publishers-catalog",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry#keyboard-navigation",
+    "target": "/docs/v0.2/reference/registry-discovery#registry-discovery",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "getting-started/explore-the-registry#explore-the-registry",
+    "target": "/docs/v0.2/workflows/discover-packages#discover-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction",
+    "target": "/docs/v0.2/reference/manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#what-is-agentjson",
+    "target": "/docs/v0.2/reference/manifest#what-is-agentjson",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#why-it’s-important",
+    "target": "/docs/v0.2/reference/manifest#why-its-important",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#the-schema-high-level",
+    "target": "/docs/v0.2/reference/manifest#the-schema-high-level",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#declaring-the-standard",
+    "target": "/docs/v0.2/reference/manifest#declaring-the-standard",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#design-notes",
+    "target": "/docs/v0.2/reference/manifest#design-notes",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#versioning--stability",
+    "target": "/docs/v0.2/reference/manifest#versioning-stability",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/introduction#introduction",
+    "target": "/docs/v0.2/reference/manifest#manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents",
+    "target": "/docs/v0.2/concepts/composition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#what-is-an-“agent”",
+    "target": "/docs/v0.2/concepts/agent-packages#agent-packages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#inspect-a-selected-release-on-the-registry",
+    "target": "/docs/v0.2/concepts/agent-packages#inspect-a-published-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#use-an-authored-example",
+    "target": "/docs/v0.2/concepts/agent-packages#inspect-a-published-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#scaffold-an-agent",
+    "target": "/docs/v0.2/start/build-an-agent-package#build-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#field-reference-overview",
+    "target": "/docs/v0.2/reference/manifest#manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-tools",
+    "target": "/docs/v0.2/components/tools#tools",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#string-spec-concise",
+    "target": "/docs/v0.2/reference/manifest#manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#object-form-explicit",
+    "target": "/docs/v0.2/reference/manifest#manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-skills",
+    "target": "/docs/v0.2/components/skills#skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-knowledge",
+    "target": "/docs/v0.2/components/knowledge#knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-memory",
+    "target": "/docs/v0.2/components/memory#memory-blueprints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-profiles",
+    "target": "/docs/v0.2/components/profiles#instruction-profiles",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#declaring-a-loop",
+    "target": "/docs/v0.2/components/loops#loops",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#bindings",
+    "target": "/docs/v0.2/concepts/composition#bindings-where-the-parts-participate",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#memory-bindings",
+    "target": "/docs/v0.2/reference/memory-contracts#memory-contracts",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#mcp-bindings",
+    "target": "/docs/v0.2/run/mcp#4-expose-authored-agent-capabilities-through-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#consumer-context",
+    "target": "/docs/v0.2/reference/manifest#manifest",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#loop-access-versus-bindings",
+    "target": "/docs/v0.2/concepts/composition#a-loop-can-further-restrict-access",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#installing-tools-skills-knowledge-memory-profiles-and-loops-for-an-agent",
+    "target": "/docs/v0.2/workflows/install-and-update#install-and-update",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#direct-package-install-vs-manifest-driven-install",
+    "target": "/docs/v0.2/workflows/install-and-update#install-and-update",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#manifest-driven-install",
+    "target": "/docs/v0.2/workflows/install-and-update#install-and-update",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#direct-package-install",
+    "target": "/docs/v0.2/workflows/install-and-update#install-and-update",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#lockfile-high-level",
+    "target": "/docs/v0.2/workflows/install-and-update#install-and-update",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#example-two-agents-two-versions-of-the-same-tool",
+    "target": "/docs/v0.2/concepts/composition#keep-versions-and-execution-separate",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#how-agents-and-tools-work-together",
+    "target": "/docs/v0.2/concepts/choose-a-component#components-work-on-their-own",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#best-practices",
+    "target": "/docs/v0.2/concepts/composition#composition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/agents#agents",
+    "target": "/docs/v0.2/concepts/composition#composition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools",
+    "target": "/docs/v0.2/components/tools",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#tools",
+    "target": "/docs/v0.2/components/tools#tools",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#what-is-a-“tool”",
+    "target": "/docs/v0.2/components/tools#tools",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#inspect-and-run-a-selected-release",
+    "target": "/docs/v0.2/components/tools#inspect-a-selected-release",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#scaffold-a-tool",
+    "target": "/docs/v0.2/components/tools#continue",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#field-reference-overview",
+    "target": "/docs/v0.2/components/tools#a-tool-has-a-contract-and-an-implementation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#defining-the-entrypoint",
+    "target": "/docs/v0.2/components/tools#a-tool-has-a-contract-and-an-implementation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#defining-the-environment",
+    "target": "/docs/v0.2/reference/environment#tool-environment-precedence",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#defining-inputs-and-outputs-json-schema",
+    "target": "/docs/v0.2/reference/tool-execution#defining-inputs-and-outputs-json-schema",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#1-minimal-object-with-a-required-field",
+    "target": "/docs/v0.2/reference/tool-execution#1-minimal-object-with-a-required-field",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#2-optional-params-with-defaults-document-in-description",
+    "target": "/docs/v0.2/reference/tool-execution#2-optional-parameters-with-defaults",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#3-enums-unions-and-nullable",
+    "target": "/docs/v0.2/reference/tool-execution#3-enums-unions-and-nullable",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#4-arrays-and-item-schemas",
+    "target": "/docs/v0.2/reference/tool-execution#4-arrays-and-item-schemas",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#5-numbers-with-constraints-good-for-budgetslimits",
+    "target": "/docs/v0.2/reference/tool-execution#5-numbers-with-constraints-good-for-budgetslimits",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#6-nested-objects-and-patternproperties",
+    "target": "/docs/v0.2/reference/tool-execution#6-nested-objects-and-patternproperties",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#7-discriminated-unions-advanced",
+    "target": "/docs/v0.2/reference/tool-execution#7-discriminated-unions-advanced",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#packaging-files",
+    "target": "/docs/v0.2/components/tools#a-tool-has-a-contract-and-an-implementation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#best-practices",
+    "target": "/docs/v0.2/components/tools#authoring-and-safe-interfaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/tools#next-steps",
+    "target": "/docs/v0.2/components/tools#continue",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills",
+    "target": "/docs/v0.2/components/skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skills",
+    "target": "/docs/v0.2/components/skills#skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#what-is-a-skill",
+    "target": "/docs/v0.2/components/skills#skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#when-to-use-a-skill",
+    "target": "/docs/v0.2/concepts/choose-a-component#tool-or-skill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#inspect-a-selected-skill-release",
+    "target": "/docs/v0.2/components/skills#inspect-and-create-a-skill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#scaffold-a-skill",
+    "target": "/docs/v0.2/components/skills#inspect-and-create-a-skill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#tool-backed-example",
+    "target": "/docs/v0.2/components/skills#tools-declared-by-skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#field-reference",
+    "target": "/docs/v0.2/components/skills#inside-a-skill-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#top-level-tools",
+    "target": "/docs/v0.2/components/skills#tools-declared-by-skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skillentrypoint-references-scripts-and-compatibility",
+    "target": "/docs/v0.2/components/skills#references-scripts-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skillentrypoint",
+    "target": "/docs/v0.2/components/skills#minimal-authored-declaration",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skillreferences",
+    "target": "/docs/v0.2/components/skills#minimal-authored-declaration",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skillscripts",
+    "target": "/docs/v0.2/components/skills#references-scripts-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#skillcompatibility",
+    "target": "/docs/v0.2/components/skills#references-scripts-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#safe-path-rules",
+    "target": "/docs/v0.2/components/skills#inside-a-skill-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#packaging-rules",
+    "target": "/docs/v0.2/components/skills#inside-a-skill-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#dependency-rules",
+    "target": "/docs/v0.2/components/skills#tools-declared-by-skills",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/skills#typical-workflow",
+    "target": "/docs/v0.2/components/skills#inspect-and-create-a-skill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge",
+    "target": "/docs/v0.2/components/knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#knowledge",
+    "target": "/docs/v0.2/components/knowledge#knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#what-is-a-knowledge-package",
+    "target": "/docs/v0.2/components/knowledge#knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#inspect-a-selected-knowledge-release",
+    "target": "/docs/v0.2/components/knowledge#anatomy-and-usage",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#when-to-use-knowledge",
+    "target": "/docs/v0.2/concepts/choose-a-component#knowledge-or-memory-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#the-two-modes",
+    "target": "/docs/v0.2/components/knowledge#two-modes-two-consumption-paths",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#mode-context",
+    "target": "/docs/v0.2/components/knowledge/context#create-context-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#mode-vector",
+    "target": "/docs/v0.2/components/knowledge/vector#create-vector-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#scaffold-a-knowledge-package",
+    "target": "/docs/v0.2/components/knowledge/context#1-scaffold-a-context-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#context-starter",
+    "target": "/docs/v0.2/components/knowledge/context#1-scaffold-a-context-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#vector-starter",
+    "target": "/docs/v0.2/components/knowledge/vector#2-scaffold-the-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#field-reference",
+    "target": "/docs/v0.2/components/knowledge#anatomy-and-usage",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#context-mode-details",
+    "target": "/docs/v0.2/components/knowledge/context#create-context-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#vector-mode-details",
+    "target": "/docs/v0.2/components/knowledge/vector#create-vector-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#chunks-jsonl",
+    "target": "/docs/v0.2/components/knowledge/vector#2-scaffold-the-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#sources-jsonl",
+    "target": "/docs/v0.2/components/knowledge/vector#2-scaffold-the-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#raw-vector-file",
+    "target": "/docs/v0.2/components/knowledge/vector#2-scaffold-the-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#embedding-metadata",
+    "target": "/docs/v0.2/components/knowledge/vector#2-scaffold-the-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#index-metadata",
+    "target": "/docs/v0.2/components/knowledge/vector#3-build-and-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#typical-workflows",
+    "target": "/docs/v0.2/components/knowledge/context#4-build-and-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#context-mode",
+    "target": "/docs/v0.2/components/knowledge/context#create-context-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#vector-mode",
+    "target": "/docs/v0.2/components/knowledge/vector#create-vector-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#build-and-publish-rules",
+    "target": "/docs/v0.2/components/knowledge/context#4-build-and-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#query-vector-and-embedding-adapter-inputs",
+    "target": "/docs/v0.2/components/knowledge/vector#4-query-with-a-compatible-vector",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#harness-readiness",
+    "target": "/docs/v0.2/components/knowledge#build-success-is-not-retrieval-readiness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/knowledge#security-and-authorship-guidance",
+    "target": "/docs/v0.2/components/knowledge/vector#5-diagnose-mismatches-and-integrate",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory",
+    "target": "/docs/v0.2/components/memory",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#inspect-a-selected-memory-blueprint-release",
+    "target": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#what-is-a-memory-blueprint",
+    "target": "/docs/v0.2/components/memory#memory-blueprints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#when-to-use-memory",
+    "target": "/docs/v0.2/concepts/choose-a-component#knowledge-or-memory-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#scaffold-a-memory-blueprint",
+    "target": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#field-reference",
+    "target": "/docs/v0.2/components/memory#the-blueprints-layers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#scopes",
+    "target": "/docs/v0.2/components/memory#the-blueprints-layers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#record-types",
+    "target": "/docs/v0.2/components/memory#the-blueprints-layers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#spaces",
+    "target": "/docs/v0.2/components/memory#three-ways-to-organize-records",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#supported-models",
+    "target": "/docs/v0.2/components/memory#three-ways-to-organize-records",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#example",
+    "target": "/docs/v0.2/components/memory#three-ways-to-organize-records",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#retrieval-modes",
+    "target": "/docs/v0.2/components/memory#retrieval-retention-and-direct-access",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#retention-capacity-and-constraints",
+    "target": "/docs/v0.2/components/memory#retrieval-retention-and-direct-access",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#lifecycle-operations",
+    "target": "/docs/v0.2/components/memory/lifecycle#what-operations-do",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#triggers",
+    "target": "/docs/v0.2/components/memory/lifecycle#triggers-mean-eligible-not-scheduled",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#governance-annotations",
+    "target": "/docs/v0.2/components/memory#the-blueprints-layers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#canonical-logical-record-envelope",
+    "target": "/docs/v0.2/components/memory#the-blueprints-layers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#generated-outputs",
+    "target": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#publish-readiness",
+    "target": "/docs/v0.2/components/memory#author-and-build-a-blueprint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#agent-and-template-dependencies",
+    "target": "/docs/v0.2/concepts/composition#composition",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/memory#memory",
+    "target": "/docs/v0.2/components/memory#memory-blueprints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles",
+    "target": "/docs/v0.2/components/profiles",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#what-is-a-profile",
+    "target": "/docs/v0.2/components/profiles#instruction-profiles",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#scaffold-a-profile",
+    "target": "/docs/v0.2/components/profiles#an-authored-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#field-reference",
+    "target": "/docs/v0.2/components/profiles#what-a-profile-declares",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#required-core",
+    "target": "/docs/v0.2/components/profiles#what-a-profile-declares",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#full-example",
+    "target": "/docs/v0.2/components/profiles#an-authored-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#constraints",
+    "target": "/docs/v0.2/components/profiles#what-a-profile-declares",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#profile-vs-skill",
+    "target": "/docs/v0.2/components/profiles#profile-versus-skill-resources",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#dependencies-and-package-boundaries",
+    "target": "/docs/v0.2/components/profiles#participation-in-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#install-and-load-flows",
+    "target": "/docs/v0.2/components/profiles#participation-in-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#use-in-an-agent-package",
+    "target": "/docs/v0.2/components/profiles#participation-in-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#inspect-a-published-profile-on-the-website",
+    "target": "/docs/v0.2/components/profiles#profile-versus-skill-resources",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#readme-and-license-behavior",
+    "target": "/docs/v0.2/components/profiles#an-authored-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/profiles#profiles",
+    "target": "/docs/v0.2/components/profiles#instruction-profiles",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops",
+    "target": "/docs/v0.2/components/loops",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#loops",
+    "target": "/docs/v0.2/components/loops#loops",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#what-is-a-loop",
+    "target": "/docs/v0.2/components/loops#loops",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#when-to-use-a-loop",
+    "target": "/docs/v0.2/concepts/choose-a-component#skill-instruction-profile-or-loop",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#scaffold-a-loop",
+    "target": "/docs/v0.2/components/loops/author#1-scaffold",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#field-reference",
+    "target": "/docs/v0.2/components/loops#graph-validity-and-transitions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#stable-identifiers",
+    "target": "/docs/v0.2/components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#phases-and-outcomes",
+    "target": "/docs/v0.2/components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#scope-tools-deliberately",
+    "target": "/docs/v0.2/components/loops/author#4-extend-the-graph-deliberately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#implicit-complete",
+    "target": "/docs/v0.2/components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#transitions-and-terminal-targets",
+    "target": "/docs/v0.2/components/loops/author#4-extend-the-graph-deliberately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#checkpoints",
+    "target": "/docs/v0.2/components/loops/author#4-extend-the-graph-deliberately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#limits-and-error-policy",
+    "target": "/docs/v0.2/components/loops/author#4-extend-the-graph-deliberately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#full-example",
+    "target": "/docs/v0.2/components/loops/author#2-declare-phases-outcomes-and-transitions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#package-boundaries",
+    "target": "/docs/v0.2/components/loops#scope-and-access-are-different",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#runtime-concerns-deliberately-absent-here",
+    "target": "/docs/v0.2/components/loops#checkpoints-errors-and-runner-boundaries",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#use-in-an-agent-package",
+    "target": "/docs/v0.2/components/loops#scope-and-access-are-different",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/loops#inspect-a-published-loop-on-the-website",
+    "target": "/docs/v0.2/components/loops#inspect-and-author",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates",
+    "target": "/docs/v0.2/templates/author",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#what-is-a-template",
+    "target": "/docs/v0.2/templates/use#use-a-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#scaffold-a-template",
+    "target": "/docs/v0.2/templates/author#1-scaffold-the-template-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#minimal-example",
+    "target": "/docs/v0.2/templates/author#3-declare-the-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#key-fields",
+    "target": "/docs/v0.2/templates/author#3-declare-the-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatefiles_root",
+    "target": "/docs/v0.2/templates/workspace#the-template-package-is-not-your-generated-project",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatevariables",
+    "target": "/docs/v0.2/templates/author#generation-variables",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciestools",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesskills",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesknowledge",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesmemory",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesprofiles",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesloop",
+    "target": "/docs/v0.2/templates/author#dependency-groups",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templatedependenciesagents",
+    "target": "/docs/v0.2/templates/workspace#optional-what-if-a-template-creates-several-agents",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templateentrypoints",
+    "target": "/docs/v0.2/templates/author#suggested-commands",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#generated-project-layout",
+    "target": "/docs/v0.2/templates/workspace#a-typical-generated-project",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#the-agents-convention",
+    "target": "/docs/v0.2/templates/workspace#optional-what-if-a-template-creates-several-agents",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#editable-generated-manifests",
+    "target": "/docs/v0.2/templates/workspace#changing-dependencies-after-generation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#readme-split",
+    "target": "/docs/v0.2/templates/workspace#the-template-package-is-not-your-generated-project",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#typical-workflow",
+    "target": "/docs/v0.2/templates/author#4-validate-the-template-and-generate-a-local-consumer",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#harness-execution-surface",
+    "target": "/docs/v0.2/templates/use#two-very-different-kinds-of-starter",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#inspect-a-published-template-on-the-website",
+    "target": "/docs/v0.2/templates/use#how-do-i-choose-a-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/templates#templates",
+    "target": "/docs/v0.2/templates/author#author-a-template",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference",
+    "target": "/docs/v0.2/reference/apds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference#navigate-the-website",
+    "target": "/docs/v0.2/reference/apds#navigate-the-website",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference#from-a-package-page",
+    "target": "/docs/v0.2/reference/apds#from-a-package-page",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference#read-evaluation-evidence-separately",
+    "target": "/docs/v0.2/reference/apds#read-evaluation-evidence-separately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference#interpret-composition-separately",
+    "target": "/docs/v0.2/reference/apds#interpret-composition-separately",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "agent.json/apds-reference#reading-the-apds-reference",
+    "target": "/docs/v0.2/reference/apds#apds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export",
+    "target": "/docs/v0.2/reference/cli/export",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#overview",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/export#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#arguments",
+    "target": "/docs/v0.2/reference/cli/export#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#examples",
+    "target": "/docs/v0.2/reference/cli/export#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#generate-the-default-scaffold",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#write-the-scaffold-somewhere-else",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#generate-a-publishable-starter-manifest-too",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#overwrite-an-existing-scaffold",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#behavior",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/export#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/export#export",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness",
+    "target": "/docs/v0.2/reference/cli/harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#overview",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#execution-surfaces",
+    "target": "/docs/v0.2/reference/cli/harness#surfaces-and-constraints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#interactive-tui",
+    "target": "/docs/v0.2/reference/cli/harness#surfaces-and-constraints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#one-shot-headless",
+    "target": "/docs/v0.2/reference/cli/harness#surfaces-and-constraints",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#machinesdk",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#apds-support-and-readiness",
+    "target": "/docs/v0.2/reference/cli/harness#preflight-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#options",
+    "target": "/docs/v0.2/reference/cli/harness#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#config-precedence-and-sources",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#state-directory",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#limits",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#approvals-and-cancellation",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#terminal-statuses",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#reports-and-traces",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#runnable-templates",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#consumer-context",
+    "target": "/docs/v0.2/reference/cli/harness#runs-reports-and-cancellation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#related-pages",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/harness#harness",
+    "target": "/docs/v0.2/reference/cli/harness#agentpm-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init",
+    "target": "/docs/v0.2/reference/cli/init",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#overview",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/init#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#arguments",
+    "target": "/docs/v0.2/reference/cli/init#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#examples",
+    "target": "/docs/v0.2/reference/cli/init#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-an-agent",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-skill",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-tool",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-knowledge-package",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-memory-blueprint",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-loop",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-an-instruction-profile",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#create-a-workflow-template",
+    "target": "/docs/v0.2/reference/cli/init#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#whats-next",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#notes--gotchas",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/init#init",
+    "target": "/docs/v0.2/reference/cli/init#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd",
+    "target": "/docs/v0.2/reference/cli/install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#overview",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/install#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#arguments",
+    "target": "/docs/v0.2/reference/cli/install#arguments",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#target-aware-python-releases",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#examples",
+    "target": "/docs/v0.2/reference/cli/install#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-all-tools-declared-in-a-local-agent-manifest",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#add--install-a-specific-tool-by-spec",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-agent-package-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-skill-package-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-knowledge-package-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-memory-package-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-profile-package-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install-a-published-loop-directly",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#re-resolve-and-re-download-everything",
+    "target": "/docs/v0.2/reference/cli/install#installation-modes",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#prevent-any-changes-to-the-resolved-set",
+    "target": "/docs/v0.2/reference/cli/install#installation-modes",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#update-the-manifest’s-version-range-to-match-your-spec",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#what-install-does",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#lockfile-agentlock",
+    "target": "/docs/v0.2/reference/cli/install#agentlock",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#apds-metadata-and-cli-upgrades",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#manifest-driven-vs-direct-package-install",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#verify-registry-attestation-on-install",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#private-installs",
+    "target": "/docs/v0.2/reference/cli/install#verification-private-access-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#agentlock-does-not-grant-access",
+    "target": "/docs/v0.2/reference/cli/install#agentlock",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#common-flows",
+    "target": "/docs/v0.2/reference/cli/install#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#errors--troubleshooting",
+    "target": "/docs/v0.2/reference/cli/install#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#recommended-workflow",
+    "target": "/docs/v0.2/reference/cli/install#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install-cmd#install",
+    "target": "/docs/v0.2/reference/cli/install#agentpm-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install",
+    "target": "/docs/v0.2/reference/cli/install-cli",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#macos--linux",
+    "target": "/docs/v0.2/reference/cli/install-cli#macos-and-linux",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#upgrade",
+    "target": "/docs/v0.2/reference/cli/install-cli#upgrade",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#uninstall",
+    "target": "/docs/v0.2/reference/cli/install-cli#uninstall",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#verify",
+    "target": "/docs/v0.2/reference/cli/install-cli#verify",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#windows",
+    "target": "/docs/v0.2/reference/cli/install-cli#windows",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#upgrade-1",
+    "target": "/docs/v0.2/reference/cli/install-cli#upgrade",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#uninstall-1",
+    "target": "/docs/v0.2/reference/cli/install-cli#uninstall",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#verify-1",
+    "target": "/docs/v0.2/reference/cli/install-cli#verify",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#discover-commands",
+    "target": "/docs/v0.2/reference/cli/install-cli#discover-commands",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/install-cli#troubleshooting",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/install#install",
+    "target": "/docs/v0.2/reference/cli/install-cli#install-the-cli",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys",
+    "target": "/docs/v0.2/reference/cli/keys",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#overview",
+    "target": "/docs/v0.2/reference/cli/keys#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/keys#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#subcommands--arguments",
+    "target": "/docs/v0.2/reference/cli/keys#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#examples",
+    "target": "/docs/v0.2/reference/cli/keys#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#notes--best-practices",
+    "target": "/docs/v0.2/reference/cli/keys#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/keys#keys",
+    "target": "/docs/v0.2/reference/cli/keys#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge",
+    "target": "/docs/v0.2/reference/cli/knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#overview",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/knowledge#synopsis",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#subcommands",
+    "target": "/docs/v0.2/reference/cli/knowledge#subcommands",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#agentpm-knowledge-build",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#context-mode",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#vector-mode",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#arguments",
+    "target": "/docs/v0.2/reference/cli/knowledge#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#agentpm-knowledge-inspect",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#context-mode-1",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#vector-mode-1",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#arguments-1",
+    "target": "/docs/v0.2/reference/cli/knowledge#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#agentpm-knowledge-query",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-query",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#query-behavior",
+    "target": "/docs/v0.2/reference/cli/knowledge#behavior-and-output-2",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#arguments-2",
+    "target": "/docs/v0.2/reference/cli/knowledge#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#examples",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#build-the-knowledge-package-in-the-current-directory",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#build-from-an-explicit-manifest-path",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#inspect-a-local-knowledge-package",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples-1",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#inspect-an-installed-knowledge-package",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples-1",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#query-a-vector-mode-package-with-a-json-vector",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples-2",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#query-a-vector-mode-package-with-an-embedding-adapter-command",
+    "target": "/docs/v0.2/reference/cli/knowledge#examples-2",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#typical-local-workflow",
+    "target": "/docs/v0.2/reference/cli/knowledge#related-reference",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#failure-cases",
+    "target": "/docs/v0.2/reference/cli/knowledge#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#notes",
+    "target": "/docs/v0.2/reference/cli/knowledge#related-reference",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/knowledge#knowledge",
+    "target": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint",
+    "target": "/docs/v0.2/reference/cli/lint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#overview",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/lint#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#arguments",
+    "target": "/docs/v0.2/reference/cli/lint#arguments",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#explicit-apds-evaluation",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#examples",
+    "target": "/docs/v0.2/reference/cli/lint#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#lint-the-current-manifest",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#lint-multiple-paths-file--directory--glob",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#load-a-development-schema-override",
+    "target": "/docs/v0.2/reference/cli/lint#development-schema-and-fixes",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#strict-mode-warnings-become-errors",
+    "target": "/docs/v0.2/reference/cli/lint#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#machine-readable-output",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#auto-fix-safe-issues",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#how-lint-classifies-issues",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#exit-codes",
+    "target": "/docs/v0.2/reference/cli/lint#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#older-local-manifests",
+    "target": "/docs/v0.2/reference/cli/lint#older-local-manifests",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#recommended-workflow",
+    "target": "/docs/v0.2/reference/cli/lint#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#loop-and-binding-boundary",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#notes--gotchas",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/lint#lint",
+    "target": "/docs/v0.2/reference/cli/lint#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login",
+    "target": "/docs/v0.2/reference/cli/login",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#overview",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/login#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#arguments",
+    "target": "/docs/v0.2/reference/cli/login#arguments",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#three-ways-to-authenticate",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#1-pass-a-token-to-the-command-you’re-running-no-login-needed",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#2-provide-a-pat-via-login-paste-or-stdin",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#3-device-code-flow-default",
+    "target": "/docs/v0.2/reference/cli/login#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#resolution-order",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#where-credentials-are-stored",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#examples",
+    "target": "/docs/v0.2/reference/cli/login#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/login#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/login#login",
+    "target": "/docs/v0.2/reference/cli/login#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory",
+    "target": "/docs/v0.2/reference/cli/memory",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#overview",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#commands",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#build",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#inspect",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#build-outputs",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#memorycontractsindexjson",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#memorybuildjson",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#example-build-a-blueprint",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#example-inspect-a-local-package",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-inspect",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#publish-readiness",
+    "target": "/docs/v0.2/reference/cli/memory#agentpm-memory-build",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#common-failure-cases",
+    "target": "/docs/v0.2/reference/cli/memory#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#not-built-yet",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#authored-inputs-changed",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#modified-or-missing-generated-output",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#sdk-boundary",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/memory#memory",
+    "target": "/docs/v0.2/reference/cli/memory#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace",
+    "target": "/docs/v0.2/reference/cli/namespace",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#overview",
+    "target": "/docs/v0.2/reference/cli/namespace#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/namespace#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#subcommands--arguments",
+    "target": "/docs/v0.2/reference/cli/namespace#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#examples",
+    "target": "/docs/v0.2/reference/cli/namespace#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#workflow-sign--publish-quick-recap",
+    "target": "/docs/v0.2/reference/cli/namespace#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#notes--best-practices",
+    "target": "/docs/v0.2/reference/cli/namespace#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/namespace#namespace",
+    "target": "/docs/v0.2/reference/cli/namespace#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new",
+    "target": "/docs/v0.2/reference/cli/new",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#overview",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/new#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#arguments",
+    "target": "/docs/v0.2/reference/cli/new#arguments",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#discover-templates",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#published-template-flow",
+    "target": "/docs/v0.2/reference/cli/new#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#local-template-flow",
+    "target": "/docs/v0.2/reference/cli/new#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#variables-and-prompting",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#what-agentpm-new-writes",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#agentpmworkspacejson",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#agentpmtemplatejson",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#multi-agent-workspaces",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#post-generation-workflow",
+    "target": "/docs/v0.2/reference/cli/new#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#upgrading-generated-local-manifests",
+    "target": "/docs/v0.2/reference/cli/new#upgrading-generated-local-manifests",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#template-authoring-notes",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#errors-and-safety",
+    "target": "/docs/v0.2/reference/cli/new#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/new#new",
+    "target": "/docs/v0.2/reference/cli/new#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/package",
+    "target": "/docs/v0.2/reference/cli/package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/package#package",
+    "target": "/docs/v0.2/reference/cli/package#agentpm-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/package#build-result",
+    "target": "/docs/v0.2/reference/cli/package#synopsis",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/package#publish-saved-builds",
+    "target": "/docs/v0.2/reference/cli/package#publication-is-separate",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish",
+    "target": "/docs/v0.2/reference/cli/publish",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#overview",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#registry-validation",
+    "target": "/docs/v0.2/reference/cli/publish#registry-validation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#upgrade-an-older-publisher",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#what-the-registry-checks",
+    "target": "/docs/v0.2/reference/cli/publish#registry-validation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/publish#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#arguments",
+    "target": "/docs/v0.2/reference/cli/publish#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#authentication-required",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#namespace-required",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#signing-author--registry",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#requirements",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#helpful-commands",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#examples",
+    "target": "/docs/v0.2/reference/cli/publish#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#dry-run-no-upload",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#dry-run-with-strict-warnings-become-errors",
+    "target": "/docs/v0.2/reference/cli/publish#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#actual-publish",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#what-gets-packaged",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#shared-package-contents",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#skill-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#tool-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#agent-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#loop-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#template-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#knowledge-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#memory-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#profile-packages",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#typical-workflow",
+    "target": "/docs/v0.2/reference/cli/publish#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#exit-codes",
+    "target": "/docs/v0.2/reference/cli/publish#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/publish#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#notes--best-practices",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#automated-publication",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/publish#publish",
+    "target": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run",
+    "target": "/docs/v0.2/reference/cli/run",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#overview",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/run#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#arguments",
+    "target": "/docs/v0.2/reference/cli/run#arguments",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#examples",
+    "target": "/docs/v0.2/reference/cli/run#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#use-the-version-pinned-in-agentlock",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#execute-an-exact-installed-version",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#execute-the-highest-installed-prepared-version",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#execute-the-highest-installed-version-matching-a-semver-range",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#pipe-json-through-stdin",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#read-json-from-a-file",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#override-timeout-for-a-single-run",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#emit-a-machine-readable-envelope",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#resolution-behavior",
+    "target": "/docs/v0.2/reference/cli/run#resolution-and-input",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#output-behavior",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/run#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/run#run",
+    "target": "/docs/v0.2/reference/cli/run#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve",
+    "target": "/docs/v0.2/reference/cli/serve",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#overview",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/serve#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#arguments",
+    "target": "/docs/v0.2/reference/cli/serve#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#examples",
+    "target": "/docs/v0.2/reference/cli/serve#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#expose-all-locked-tools",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#bind-to-a-different-port",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#expose-only-one-locked-tool",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#expose-a-selected-set-of-locked-tools",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#emit-readiness-and-call-events-for-a-host-process",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#behavior",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#http-endpoints",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#example-initialize",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#example-list-tools",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#example-call-a-tool",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/serve#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/serve#serve",
+    "target": "/docs/v0.2/reference/cli/serve#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami",
+    "target": "/docs/v0.2/reference/cli/whoami",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#overview",
+    "target": "/docs/v0.2/reference/cli/whoami#agentpm-whoami",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#command-synopsis",
+    "target": "/docs/v0.2/reference/cli/whoami#synopsis",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#arguments",
+    "target": "/docs/v0.2/reference/cli/whoami#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#examples",
+    "target": "/docs/v0.2/reference/cli/whoami#examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#registry-connection-failures",
+    "target": "/docs/v0.2/reference/cli/whoami#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "cli/whoami#whoami",
+    "target": "/docs/v0.2/reference/cli/whoami#agentpm-whoami",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json",
+    "target": "/docs/v0.2/components/tools/author",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#goal",
+    "target": "/docs/v0.2/components/tools/author#author-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#starting-point-from-init",
+    "target": "/docs/v0.2/components/tools/author#1-scaffold-the-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#1-entrypoint-interpreter--script",
+    "target": "/docs/v0.2/components/tools/author#3-declare-the-interface-and-entrypoint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#2-files-everything-the-tool-needs-at-runtime",
+    "target": "/docs/v0.2/components/tools/author#3-declare-the-interface-and-entrypoint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#3-inputs--outputs-json-schema-draft-2020-12",
+    "target": "/docs/v0.2/components/tools/author#3-declare-the-interface-and-entrypoint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#4-minimal-publishable-manifest-complete-example",
+    "target": "/docs/v0.2/components/tools/author#3-declare-the-interface-and-entrypoint",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#quick-validation-before-publishing",
+    "target": "/docs/v0.2/components/tools/author#4-validate-before-execution",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/agent.json#agentjson",
+    "target": "/docs/v0.2/components/tools/author#author-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init",
+    "target": "/docs/v0.2/components/tools/author",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init#goal",
+    "target": "/docs/v0.2/components/tools/author#author-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init#1-scaffold-a-tool",
+    "target": "/docs/v0.2/components/tools/author#1-scaffold-the-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init#2-quick-sanity-checks-optional-now",
+    "target": "/docs/v0.2/components/tools/author#4-validate-before-execution",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init#what-you’ll-complete-on-the-next-page-agentjson",
+    "target": "/docs/v0.2/components/tools/author#1-scaffold-the-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/init#init",
+    "target": "/docs/v0.2/components/tools/author#author-a-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh",
+    "target": "/docs/v0.2/workflows/publish",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#goal",
+    "target": "/docs/v0.2/workflows/publish#publish-your-first-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#0-namespace-required",
+    "target": "/docs/v0.2/workflows/publish#before-publishing-understand-namespaces-and-versions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#1-sanity-check-optional-but-recommended",
+    "target": "/docs/v0.2/workflows/publish#1-validate-your-package-before-uploading",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#2-publish-for-real",
+    "target": "/docs/v0.2/workflows/publish#2-publish-the-selected-version",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#3-versioning--immutability",
+    "target": "/docs/v0.2/workflows/publish#4-publish-changes-as-a-new-version",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#common-options",
+    "target": "/docs/v0.2/reference/cli/publish#options",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#tool-execution-contract",
+    "target": "/docs/v0.2/components/tools#a-tool-has-a-contract-and-an-implementation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#troubleshooting",
+    "target": "/docs/v0.2/reference/cli/publish#errors-and-exit-status",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#after-publishing",
+    "target": "/docs/v0.2/workflows/publish#3-inspect-the-published-result",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#python-release-and-ci-workflows",
+    "target": "/docs/v0.2/workflows/publish-from-ci#the-release-pipeline",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/pubilsh#publish",
+    "target": "/docs/v0.2/workflows/publish#publish-your-first-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing",
+    "target": "/docs/v0.2/security/signing",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#signing",
+    "target": "/docs/v0.2/security/signing#signing-and-verification",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#goal",
+    "target": "/docs/v0.2/security/signing#key-concepts",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#key-concepts",
+    "target": "/docs/v0.2/security/signing#key-concepts",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#cli-workflows",
+    "target": "/docs/v0.2/security/signing#cli-workflows",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#1-local-key-management-agentpm-keys",
+    "target": "/docs/v0.2/security/signing#local-key-management",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#2-namespace-signer-management-agentpm-namespace",
+    "target": "/docs/v0.2/security/signing#namespace-signer-management",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#end-to-end-author-sign-flow-example",
+    "target": "/docs/v0.2/security/signing#end-to-end-author-sign-flow-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#what-gets-signed",
+    "target": "/docs/v0.2/security/signing#what-gets-signed",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#best-practices",
+    "target": "/docs/v0.2/security/signing#best-practices",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#release-format-statements",
+    "target": "/docs/v0.2/security/signing#what-gets-signed",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/signing#verify-during-installation",
+    "target": "/docs/v0.2/security/signing#verify-during-installation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning",
+    "target": "/docs/v0.2/security/malware-scanning",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#overview",
+    "target": "/docs/v0.2/security/malware-scanning#malware-scanning",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#what-happens-after-publish",
+    "target": "/docs/v0.2/security/malware-scanning#what-happens-after-publish",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#scan-outcome-→-status-mapping",
+    "target": "/docs/v0.2/security/malware-scanning#interpret-scan-results",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#additional-publish-time-hardening",
+    "target": "/docs/v0.2/security/malware-scanning#additional-publish-time-hardening",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#developer-impact",
+    "target": "/docs/v0.2/security/malware-scanning#developer-impact",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#best-practices",
+    "target": "/docs/v0.2/security/malware-scanning#developer-impact",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#multi-artifact-releases-and-dependency-scope",
+    "target": "/docs/v0.2/security/malware-scanning#multi-artifact-releases-and-dependency-scope",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "publish-a-tool/vulnerability-scanning#malware-scanning",
+    "target": "/docs/v0.2/security/malware-scanning#malware-scanning",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness",
+    "target": "/docs/v0.2/reference/sdk/harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#node",
+    "target": "/docs/v0.2/reference/sdk/harness#harnessclient-constructor",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#python",
+    "target": "/docs/v0.2/reference/sdk/harness#harnessclient-constructor",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#host-providers",
+    "target": "/docs/v0.2/reference/sdk/harness#providers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#hook-decisions",
+    "target": "/docs/v0.2/reference/sdk/harness#hookdecision",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#provider-processes",
+    "target": "/docs/v0.2/reference/sdk/harness#process-helpers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#runnable-templates",
+    "target": "/docs/v0.2/reference/sdk/harness#runnable-templates",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/harness#harness-sdk-apis",
+    "target": "/docs/v0.2/reference/sdk/harness#harness-sdk-api",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node",
+    "target": "/docs/v0.2/reference/sdk/node",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#cli-and-lock-compatibility",
+    "target": "/docs/v0.2/reference/sdk/node#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#goal",
+    "target": "/docs/v0.2/reference/sdk/node#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#1-install-a-tool",
+    "target": "/docs/v0.2/reference/sdk/node#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#2-install-the-node-sdk",
+    "target": "/docs/v0.2/reference/sdk/node#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#3-the-load-function-core-api",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#basic-usage",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#type-signature-simplified",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#options",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#example-with-environment-and-timeout",
+    "target": "/docs/v0.2/reference/sdk/node#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#4-loading-with-metadata",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#using-meta-to-configure-an-agent-tool-example",
+    "target": "/docs/v0.2/reference/sdk/node#toolmeta",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#5-loading-an-installed-agent-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadagent",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#6-loading-an-installed-skill-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadskill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#7-loading-an-installed-knowledge-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadknowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#8-loading-an-installed-memory-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadmemory",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#9-loading-an-installed-profile-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadprofile",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#10-loading-an-installed-loop-package",
+    "target": "/docs/v0.2/reference/sdk/node#loadloop",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#load-stays-tool-only",
+    "target": "/docs/v0.2/reference/sdk/node#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#11-execution-contract-how-tools-must-behave",
+    "target": "/docs/v0.2/reference/sdk/node#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#12-loading-and-invocation-checks",
+    "target": "/docs/v0.2/reference/sdk/node#shared-errors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#13-cli-owned-execution",
+    "target": "/docs/v0.2/reference/sdk/node#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#14-troubleshooting",
+    "target": "/docs/v0.2/reference/sdk/node#shared-errors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#15-best-practices",
+    "target": "/docs/v0.2/reference/sdk/node#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#release-and-migration-reference",
+    "target": "/docs/v0.2/reference/sdk/node#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/node#node-sdk",
+    "target": "/docs/v0.2/reference/sdk/node#node-sdk-api",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python",
+    "target": "/docs/v0.2/reference/sdk/python",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#cli-and-lock-compatibility",
+    "target": "/docs/v0.2/reference/sdk/python#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#goal",
+    "target": "/docs/v0.2/reference/sdk/python#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#1-install-a-tool",
+    "target": "/docs/v0.2/reference/sdk/python#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#2-install-the-python-sdk",
+    "target": "/docs/v0.2/reference/sdk/python#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#3-the-load-function-core-api",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#basic-usage",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#type-signature-overloads",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#arguments",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#example-with-environment-and-timeout",
+    "target": "/docs/v0.2/reference/sdk/python#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#4-loading-with-metadata",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#using-meta-to-configure-an-agent-tool-example",
+    "target": "/docs/v0.2/reference/sdk/python#toolmeta",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#5-loading-an-installed-agent-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_agent",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#6-loading-an-installed-skill-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_skill",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#7-loading-an-installed-knowledge-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_knowledge",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#8-loading-an-installed-memory-blueprint-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_memory",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#9-loading-an-installed-instruction-profile-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_profile",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#10-loading-an-installed-loop-package",
+    "target": "/docs/v0.2/reference/sdk/python#load_loop",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#load-stays-tool-only",
+    "target": "/docs/v0.2/reference/sdk/python#load",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#11-execution-contract-how-tools-must-behave",
+    "target": "/docs/v0.2/reference/sdk/python#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#12-loading-and-invocation-checks",
+    "target": "/docs/v0.2/reference/sdk/python#shared-errors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#13-cli-owned-execution",
+    "target": "/docs/v0.2/reference/sdk/python#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#14-troubleshooting",
+    "target": "/docs/v0.2/reference/sdk/python#shared-errors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#15-best-practices",
+    "target": "/docs/v0.2/reference/sdk/python#environment-and-invocation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#release-and-migration-reference",
+    "target": "/docs/v0.2/reference/sdk/python#package-and-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/python#python-sdk",
+    "target": "/docs/v0.2/reference/sdk/python#python-sdk-api",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery",
+    "target": "/docs/v0.2/reference/sdk/discovery",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery#goal",
+    "target": "/docs/v0.2/reference/sdk/discovery#supported-loaders",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery#resolution-order",
+    "target": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery#directory-layout",
+    "target": "/docs/v0.2/reference/sdk/discovery#directory-layout",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery#not-included-here",
+    "target": "/docs/v0.2/reference/sdk/discovery#errors-and-language-differences",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "sdks/tool-discovery#package-discovery",
+    "target": "/docs/v0.2/reference/sdk/discovery#sdk-package-discovery",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project",
+    "target": "/docs/v0.2/examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#goal",
+    "target": "/docs/v0.2/examples#find-a-working-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#repository",
+    "target": "/docs/v0.2/examples#find-a-working-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#what’s-inside",
+    "target": "/docs/v0.2/examples#browse-examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#current-recommended-example-paths",
+    "target": "/docs/v0.2/examples#browse-examples",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#harness-template-family",
+    "target": "/docs/v0.2/examples#create-a-minimal-harness-workspace",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#how-to-read-the-repo",
+    "target": "/docs/v0.2/examples#find-a-working-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#contributing",
+    "target": "/docs/v0.2/examples#find-a-working-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#sdk-smoke-without-a-model-request",
+    "target": "/docs/v0.2/examples#consume-devwork-with-langgraph",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#python-published-devwork-agent",
+    "target": "/docs/v0.2/examples#consume-devwork-with-langgraph",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#node-published-research-skill",
+    "target": "/docs/v0.2/examples#generate-a-node-research-assistant",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/example-project#example-project",
+    "target": "/docs/v0.2/examples#find-a-working-example",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow",
+    "target": "/docs/v0.2/run/mcp",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#goal",
+    "target": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#prerequisites",
+    "target": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#step-1-install-the-tool",
+    "target": "/docs/v0.2/workflows/install-and-update#two-ways-to-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#step-2-run-the-tool-directly",
+    "target": "/docs/v0.2/run/choose-integration#call-one-tool-without-harness",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#step-3-expose-the-same-tool-through-mcp",
+    "target": "/docs/v0.2/run/mcp#2-serve-installed-agentpm-tools-to-another-host",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#step-4-export-a-starter-skill-scaffold",
+    "target": "/docs/v0.2/reference/cli/export#behavior-and-output",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#end-to-end-summary",
+    "target": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "examples/interoperability-flow#interoperability-flow",
+    "target": "/docs/v0.2/run/mcp#integrate-with-mcp",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/mfa",
+    "target": "/docs/v0.2/security",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/mfa#mfa",
+    "target": "/docs/v0.2/security#security-trust",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces",
+    "target": "/docs/v0.2/security/namespaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#namespaces",
+    "target": "/docs/v0.2/security/namespaces#namespaces-and-access",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#reserved-handles",
+    "target": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#namespace-kinds",
+    "target": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#user-namespaces",
+    "target": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#org-namespaces",
+    "target": "/docs/v0.2/security/namespaces#namespace-kinds",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#public-vs-private-namespaces",
+    "target": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#public-namespaces",
+    "target": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#private-namespaces",
+    "target": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#visibility-is-immutable-after-creation",
+    "target": "/docs/v0.2/security/namespaces#public-vs-private-namespaces",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#org-roles-and-permissions",
+    "target": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#permission-summary",
+    "target": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#owner-safeguards",
+    "target": "/docs/v0.2/security/namespaces#org-roles-and-permissions",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#billing-and-plan-behavior",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#free",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#private-user-namespaces",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#private-org-namespaces",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#trial-behavior",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#past-due-behavior",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#canceled-or-paused-behavior",
+    "target": "/docs/v0.2/security/namespaces#billing-and-plan-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#private-install-flow",
+    "target": "/docs/v0.2/security/namespaces#private-install-flow",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#interactive-login",
+    "target": "/docs/v0.2/security/namespaces#private-install-flow",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#headless-auth-with-a-pat",
+    "target": "/docs/v0.2/security/namespaces#private-install-flow",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#lockfiles-do-not-grant-access",
+    "target": "/docs/v0.2/security/namespaces#lockfiles-do-not-grant-access",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#search-and-detail-page-behavior",
+    "target": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#search-engine-visibility-and-shared-links",
+    "target": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#anonymous-or-unauthorized-users",
+    "target": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/namespaces#authorized-users",
+    "target": "/docs/v0.2/security/namespaces#explore-and-detail-pages",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats",
+    "target": "/docs/v0.2/security/pats",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#what-pats-are-for",
+    "target": "/docs/v0.2/security/pats#personal-access-tokens",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#current-publish-scope",
+    "target": "/docs/v0.2/security/pats#current-publish-scope",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#using-a-pat-with-the-cli",
+    "target": "/docs/v0.2/security/pats#using-a-pat-with-the-cli",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#per-command",
+    "target": "/docs/v0.2/security/pats#per-command",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#environment-variable",
+    "target": "/docs/v0.2/security/pats#environment-variable",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#persist-locally-with-login",
+    "target": "/docs/v0.2/security/pats#using-a-pat-with-the-cli",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#scope-examples",
+    "target": "/docs/v0.2/security/pats#current-publish-scope",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#best-practices",
+    "target": "/docs/v0.2/security/pats#best-practices",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/pats#personal-access-tokens",
+    "target": "/docs/v0.2/security/pats#personal-access-tokens",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health",
+    "target": "/docs/v0.2/reference/package-health-api",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health#response",
+    "target": "/docs/v0.2/reference/package-health-api#response",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health#what-the-evidence-establishes",
+    "target": "/docs/v0.2/reference/package-health-api#what-the-evidence-establishes",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health#inspect-health--security-on-the-website",
+    "target": "/docs/v0.2/reference/package-health-api#inspect-health-security-on-the-website",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health#supported-evidence-versus-unavailable-evidence",
+    "target": "/docs/v0.2/reference/package-health-api#supported-evidence-versus-unavailable-evidence",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "security/package-health#package-health-evidence-api",
+    "target": "/docs/v0.2/reference/package-health-api#package-health-api",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/analytics-and-feedback",
+    "target": "/docs/v0.2/security/telemetry",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/analytics-and-feedback#what-is-measured",
+    "target": "/docs/v0.2/security/telemetry#what-is-measured",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/analytics-and-feedback#cli-and-harness-telemetry",
+    "target": "/docs/v0.2/security/telemetry#cli-and-harness-telemetry",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/analytics-and-feedback#send-feedback",
+    "target": "/docs/v0.2/security/telemetry#send-feedback",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/analytics-and-feedback#product-analytics-and-feedback",
+    "target": "/docs/v0.2/security/telemetry#telemetry-and-privacy",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing",
+    "target": "/docs/v0.2/workflows/publish-from-ci",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing#signing-credentials",
+    "target": "/docs/v0.2/workflows/publish-from-ci#credentials-and-signing",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing#build-first-publish-once",
+    "target": "/docs/v0.2/workflows/publish-from-ci#the-release-pipeline",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing#maintained-examples",
+    "target": "/docs/v0.2/workflows/publish-from-ci#use-the-maintained-github-actions-workflows",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing#github-actions-fan-in-wiring",
+    "target": "/docs/v0.2/workflows/publish-from-ci#use-the-maintained-github-actions-workflows",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/ci-publishing#publishing-from-ci",
+    "target": "/docs/v0.2/workflows/publish-from-ci#publish-from-ci",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables",
+    "target": "/docs/v0.2/reference/environment",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables#tool-environment-precedence",
+    "target": "/docs/v0.2/reference/environment#tool-environment-precedence",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables#pass-caller-overrides",
+    "target": "/docs/v0.2/reference/environment#pass-caller-overrides",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables#host-settings",
+    "target": "/docs/v0.2/reference/environment#host-settings",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables#migrating-older-sdk-configuration",
+    "target": "/docs/v0.2/reference/environment#host-settings",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/environment-variables#environment-variables",
+    "target": "/docs/v0.2/reference/environment#environment",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config",
+    "target": "/docs/v0.2/reference/harness-config",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#minimal-config",
+    "target": "/docs/v0.2/reference/harness-config#minimal-config",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#complete-version-1-reference",
+    "target": "/docs/v0.2/reference/harness-config#complete-version-1-reference",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#runtime-limits",
+    "target": "/docs/v0.2/reference/harness-config#runtime-limits",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#implementation-descriptors",
+    "target": "/docs/v0.2/reference/harness-config#implementation-descriptors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#model-and-provider-config",
+    "target": "/docs/v0.2/reference/harness-config#model-and-provider-config",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#hooks",
+    "target": "/docs/v0.2/reference/harness-config#hooks",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#mcp",
+    "target": "/docs/v0.2/reference/harness-config#mcp",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#trace-and-branding",
+    "target": "/docs/v0.2/reference/harness-config#trace-and-branding",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-config#harness-config",
+    "target": "/docs/v0.2/reference/harness-config#harness-configuration",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols",
+    "target": "/docs/v0.2/reference/harness-protocols",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#harness-machine-protocol",
+    "target": "/docs/v0.2/reference/harness-protocols#harness-machine-protocol",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#common-process-service-protocol",
+    "target": "/docs/v0.2/reference/harness-protocols#common-process-service-protocol",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#agentpm-run---machine",
+    "target": "/docs/v0.2/reference/harness-protocols#agentpm-run---machine",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#knowledge-query-machine-behavior",
+    "target": "/docs/v0.2/reference/harness-protocols#knowledge-query-machine-behavior",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#agentpm-serve---mcp---machine",
+    "target": "/docs/v0.2/reference/harness-protocols#agentpm-serve---mcp---machine",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#protocol-stability-rules",
+    "target": "/docs/v0.2/reference/harness-protocols#protocol-stability-rules",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-protocols#harness-protocols",
+    "target": "/docs/v0.2/reference/harness-protocols#harness-protocols",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers",
+    "target": "/docs/v0.2/run/providers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#external-knowledge-providers",
+    "target": "/docs/v0.2/run/providers#knowledge-connect-an-existing-retrieval-backend",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#external-memory-providers",
+    "target": "/docs/v0.2/run/providers#memory-bring-your-own-durable-storage",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#local-sqlite-memory",
+    "target": "/docs/v0.2/reference/harness-config#local-memory",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#shareable-export-semantics",
+    "target": "/docs/v0.2/reference/harness-config#mcp-exports",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#capability-scope",
+    "target": "/docs/v0.2/run/providers#secrets-and-operational-scope",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/harness-providers#harness-providers-and-state",
+    "target": "/docs/v0.2/run/providers#bring-your-own-runtime-providers",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker",
+    "target": "/docs/v0.2/run/deploy",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker#build-a-supported-runtime-image",
+    "target": "/docs/v0.2/run/deploy#3-build-the-runtime-image",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker#apple-silicon-and-amd64-emulation",
+    "target": "/docs/v0.2/run/deploy#1-choose-a-supported-runtime-target",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker#first-use-networking-and-execution",
+    "target": "/docs/v0.2/run/deploy#4-verify-before-starting-the-service",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker#troubleshooting",
+    "target": "/docs/v0.2/run/deploy#6-diagnose-platform-and-initialization-errors",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/mixed-runtimes-with-docker#mixed-runtimes-with-docker",
+    "target": "/docs/v0.2/run/deploy#deploy-an-agentpm-application",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies",
+    "target": "/docs/v0.2/reference/python-dependencies",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#prepare-and-publish",
+    "target": "/docs/v0.2/reference/python-dependencies#prepare-and-publish",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#tool-payload-compatibility",
+    "target": "/docs/v0.2/reference/python-dependencies#tool-payload-compatibility",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#directory-collection-and-explicit-inclusion",
+    "target": "/docs/v0.2/reference/python-dependencies#directory-collection-and-explicit-inclusion",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#binary-recognition-and-diagnostics",
+    "target": "/docs/v0.2/reference/python-dependencies#binary-recognition-and-diagnostics",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#install-and-run-a-dependency-bearing-tool",
+    "target": "/docs/v0.2/reference/python-dependencies#install-and-run-a-dependency-bearing-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#what-agentpm-resolves",
+    "target": "/docs/v0.2/reference/python-dependencies#what-agentpm-resolves",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#managed-resolver",
+    "target": "/docs/v0.2/reference/python-dependencies#managed-resolver",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#portable-resolution-shape",
+    "target": "/docs/v0.2/reference/python-dependencies#portable-resolution-shape",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#migrate-a-vendored-python-tool",
+    "target": "/docs/v0.2/reference/python-dependencies#migrate-a-vendored-python-tool",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#networks-proxies-and-preprovisioned-hosts",
+    "target": "/docs/v0.2/reference/python-dependencies#networks-proxies-and-preprovisioned-hosts",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/python-dependencies#python-dependency-resolution",
+    "target": "/docs/v0.2/reference/python-dependencies#python-dependencies",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity",
+    "target": "/docs/v0.2/reference/release-integrity",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#one-version-multiple-artifacts",
+    "target": "/docs/v0.2/reference/release-integrity#one-version-multiple-artifacts",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#the-canonical-release-document",
+    "target": "/docs/v0.2/reference/release-integrity#the-canonical-release-document",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#digests-and-signatures",
+    "target": "/docs/v0.2/reference/release-integrity#digests-and-signatures",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#what-install-verifies",
+    "target": "/docs/v0.2/reference/release-integrity#what-install-verifies",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#trust-and-key-rotation",
+    "target": "/docs/v0.2/reference/release-integrity#trust-and-key-rotation",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#portable-and-local-state",
+    "target": "/docs/v0.2/reference/release-integrity#portable-and-local-state",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#advanced-publishing-and-storage",
+    "target": "/docs/v0.2/reference/release-integrity#advanced-publishing-and-storage",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "advanced/release-integrity#releases-and-integrity",
+    "target": "/docs/v0.2/reference/release-integrity#release-integrity",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart",
+    "target": "/docs/v0.2/start/try-an-agent-package",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#quickstart",
+    "target": "/docs/v0.2/start/try-an-agent-package#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#guide-title",
+    "target": "/docs/v0.2/start/try-an-agent-package#guide-title",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#cli-install",
+    "target": "/docs/v0.2/start/try-an-agent-package#cli-install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#install",
+    "target": "/docs/v0.2/start/try-an-agent-package#install",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#configure",
+    "target": "/docs/v0.2/start/try-an-agent-package#configure",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#credential",
+    "target": "/docs/v0.2/start/try-an-agent-package#credential",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#preflight",
+    "target": "/docs/v0.2/start/try-an-agent-package#preflight",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#run",
+    "target": "/docs/v0.2/start/try-an-agent-package#run",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#expected",
+    "target": "/docs/v0.2/start/try-an-agent-package#expected",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#report",
+    "target": "/docs/v0.2/start/try-an-agent-package#report",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#tui",
+    "target": "/docs/v0.2/start/try-an-agent-package#tui",
+    "content_coverage_inferred_from_redirect": false
+  },
+  {
+    "source": "start/quickstart#next-steps",
+    "target": "/docs/v0.2/start/try-an-agent-package#next-steps",
+    "content_coverage_inferred_from_redirect": false
+  }
+]

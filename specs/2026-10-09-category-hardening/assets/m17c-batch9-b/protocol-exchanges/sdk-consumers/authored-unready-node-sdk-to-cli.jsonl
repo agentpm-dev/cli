@@ -1,0 +1,7 @@
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-1","method":"initialize","payload":{}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-2","method":"register_host_service","payload":{"role":"model","registry_id":"session-model","capabilities":{"provider":"session-model","semantic_actions":true,"structured_output":true,"multimodal_input":false,"usage_reporting":true,"model":"deterministic-session","context_window_tokens":8000},"hooks":[],"request_timeout_ms":120000}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-3","method":"register_host_service","payload":{"role":"hook","registry_id":"session-hook","capabilities":{"hooks":["before_model_request"]},"hooks":["before_model_request"],"request_timeout_ms":120000}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-4","method":"register_host_service","payload":{"role":"approval","registry_id":"controller","capabilities":{"approval":true,"cancellation":false},"hooks":[],"request_timeout_ms":120000}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-5","method":"preflight","payload":{}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-6","method":"start_run","payload":{"input":"Check this local SDK host."}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"sdk-7","method":"shutdown","payload":{}}

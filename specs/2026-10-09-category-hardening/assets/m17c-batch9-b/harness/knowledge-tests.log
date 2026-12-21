@@ -1,0 +1,28 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 21 tests
+test commands::knowledge::tests::query_rejects_context_mode_before_embedding_command_executes ... ok
+test commands::knowledge::tests::query_rejects_context_mode_packages_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_requires_query_text ... ok
+test commands::knowledge::tests::query_rejects_missing_index_metadata ... ok
+test commands::knowledge::tests::query_embedding_command_invalid_json_stdout_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_non_zero_exit_fails_clearly ... ok
+test commands::knowledge::tests::query_rejects_provider_metadata_mismatch ... ok
+test commands::knowledge::tests::query_rejects_metric_mismatch ... ok
+test commands::knowledge::tests::query_embedding_command_model_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_rejects_normalized_flag_mismatch ... ok
+test commands::knowledge::tests::query_embedding_command_provider_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_dimensions_mismatch_fails_clearly ... ok
+test commands::knowledge::tests::query_embedding_command_returns_ranked_rows ... ok
+test commands::knowledge::tests::query_rejects_stale_vector_hash ... ok
+test commands::knowledge::tests::query_rejects_stale_corpus_hash ... ok
+test commands::knowledge::tests::query_rejects_unsupported_index_format_version ... ok
+test commands::knowledge::tests::query_rejects_vector_length_mismatch_before_search ... ok
+test commands::knowledge::tests::query_text_without_vector_or_adapter_fails_clearly ... ok
+test commands::knowledge::tests::query_rejects_unsupported_index_algorithm ... ok
+test commands::knowledge::tests::query_vector_json_returns_ranked_rows_and_source_metadata ... ok
+test commands::knowledge::tests::query_embedding_command_timeout_fails_clearly ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 1174 filtered out; finished in 1.27s
+

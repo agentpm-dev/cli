@@ -1,0 +1,12 @@
+Browserslist: browsers data (caniuse-lite) is 15 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Checked firefox 1440px JS=false
+Checked firefox 1440px JS=true
+Checked firefox 768px JS=false
+Checked firefox 768px JS=true
+Checked firefox 390px JS=false
+Checked firefox 390px JS=true
+Checked firefox 320px JS=false
+Checked firefox 320px JS=true
+Passed 8 viewport/engine/no-JS combinations (48 page visits). Evidence: /tmp/agentpm-batch9-b-browser-signatures-firefox

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "model": {
+    "provider": "local-model",
+    "model": "deterministic-local"
+  },
+  "providers": {
+    "models": {
+      "local-model": {
+        "implementation": {
+          "type": "process",
+          "command": "node",
+          "args": ["model-provider.mjs"],
+          "cwd": "."
+        }
+      }
+    }
+  },
+  "approvals": {
+    "controller": {
+      "implementation": {
+        "type": "host"
+      }
+    }
+  },
+  "runtime": {
+    "limits": {
+      "max_steps": 6,
+      "max_model_calls_per_phase": 3
+    }
+  },
+  "trace": {
+    "level": "normal",
+    "content": "full"
+  }
+}

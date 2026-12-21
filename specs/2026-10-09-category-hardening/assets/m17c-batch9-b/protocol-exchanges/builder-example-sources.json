@@ -1,0 +1,1024 @@
+[
+  {
+    "title": "Application (SDK) \u2192 Harness: start_run request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-6",
+        "method": "start_run",
+        "payload": {
+          "input": "Check this local SDK host."
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): start_run response, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-6",
+        "payload": {
+          "status": "ended",
+          "output": "[redacted]"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: rejected start_run request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-unready-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-6",
+        "method": "start_run",
+        "payload": {
+          "input": "Check this local SDK host."
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): start_run error response",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-unready-node.frames.jsonl",
+    "values": [
+      {
+        "error": {
+          "code": "preflight_not_ready",
+          "message": "preflight is not ready"
+        },
+        "id": "sdk-6",
+        "kind": "error",
+        "payload": null,
+        "protocol": "agentpm-harness-machine",
+        "version": 1
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: shutdown request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-7",
+        "method": "shutdown",
+        "payload": {}
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): shutdown response",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "id": "sdk-7",
+        "kind": "response",
+        "payload": {
+          "shutdown": true
+        },
+        "protocol": "agentpm-harness-machine",
+        "version": 1
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): approval callback request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node-approval-exchange.jsonl",
+    "values": [
+      {
+        "id": "host-approval-controller-3",
+        "kind": "request",
+        "method": "host_service",
+        "payload": {
+          "method": "request_approval",
+          "payload": {
+            "checkpoint": {
+              "before_phase": "act",
+              "id": "approve-next-action",
+              "on_reject": "reason",
+              "type": "approval"
+            }
+          },
+          "registry_id": "controller",
+          "role": "approval"
+        },
+        "protocol": "agentpm-harness-machine",
+        "version": 1
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: approval callback response",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node-approval-exchange.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "host-approval-controller-3",
+        "payload": {
+          "decision": "approve"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: initialize request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-1",
+        "method": "initialize",
+        "payload": {}
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "initialize.request",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 1,
+      "capture_sequence": 1,
+      "raw_file": "authored-node-sdk-to-cli.jsonl",
+      "raw_line": 1,
+      "raw_line_sha256": "024d5d80f4155abf7507074766b3371107c7717b1cb10edf6f536c9f1dfcfd1a"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): initialize response, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-1",
+        "payload": {
+          "session": {
+            "protocol": "agentpm-harness-machine",
+            "version": 1
+          },
+          "preflight": {
+            "status": "ready"
+          },
+          "required_host_services": [
+            {
+              "registry_id": "session-model",
+              "role": "model"
+            },
+            {
+              "registry_id": "session-hook",
+              "role": "hook"
+            },
+            {
+              "registry_id": "controller",
+              "role": "approval"
+            }
+          ]
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "initialize.response",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 3,
+      "capture_sequence": 3,
+      "raw_file": "authored-node-cli-to-sdk.jsonl",
+      "raw_line": 2,
+      "raw_line_sha256": "666baea0115d3c4b0d1ac58e10a82772b0055ebae48fc6deb915391eba330ca1"
+    },
+    "projection": "selected fields",
+    "omitted_json_pointers": [
+      "/payload/mcp_exports",
+      "/payload/preflight/apds",
+      "/payload/preflight/diagnostics",
+      "/payload/preflight/harness_support",
+      "/payload/preflight/local_readiness",
+      "/payload/preflight/mcp_exports",
+      "/payload/preflight/mcp_imports",
+      "/payload/preflight/supported_standards"
+    ]
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: register_host_service request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-2",
+        "method": "register_host_service",
+        "payload": {
+          "role": "model",
+          "registry_id": "session-model",
+          "capabilities": {
+            "provider": "session-model",
+            "semantic_actions": true,
+            "structured_output": true,
+            "multimodal_input": false,
+            "usage_reporting": true,
+            "model": "deterministic-session",
+            "context_window_tokens": 8000
+          },
+          "hooks": [],
+          "request_timeout_ms": 120000
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): host registration acknowledgment",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "id": "sdk-2",
+        "kind": "response",
+        "payload": {
+          "active": true,
+          "reason": null,
+          "registered": true,
+          "service": {
+            "registry_id": "session-model",
+            "role": "model"
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: preflight request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-5",
+        "method": "preflight",
+        "payload": {}
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "preflight.request",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 10,
+      "capture_sequence": 10,
+      "raw_file": "authored-node-sdk-to-cli.jsonl",
+      "raw_line": 5,
+      "raw_line_sha256": "7df99fc361b0388ee64b4be3d4ef12792d5b8f12daa3ff99d9b77e434515f79a"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): preflight response, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-5",
+        "payload": {
+          "report": {
+            "status": "ready",
+            "supported_standards": [
+              {
+                "id": "agentpm",
+                "version": "1.0.0"
+              }
+            ],
+            "harness_support": "supported",
+            "local_readiness": "ready"
+          }
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "preflight.response",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 11,
+      "capture_sequence": 11,
+      "raw_file": "authored-node-cli-to-sdk.jsonl",
+      "raw_line": 6,
+      "raw_line_sha256": "8a15a63bb62b4321618fe7c241fa2909fae62f4c7ebbdf96691bddc8f0c90941"
+    },
+    "projection": "selected fields",
+    "omitted_json_pointers": [
+      "/payload/mcp_exports",
+      "/payload/report/apds",
+      "/payload/report/diagnostics",
+      "/payload/report/mcp_exports",
+      "/payload/report/mcp_imports"
+    ]
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: SDK run request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-6",
+        "method": "start_run",
+        "payload": {
+          "input": "Check this local SDK host."
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "start_run.request",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 12,
+      "capture_sequence": 12,
+      "raw_file": "authored-node-sdk-to-cli.jsonl",
+      "raw_line": 6,
+      "raw_line_sha256": "680cd1ae0c3dbfe15411356705afb3bc6e49396001a4ad76f6a68187bedd7c50"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): SDK Run result, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-6",
+        "payload": {
+          "status": "ended",
+          "output": "[redacted]",
+          "report": {
+            "session_id": "sess-18f30de7926c37a0-2",
+            "run_id": "run-18f30de792908880-3",
+            "terminal_status": "ended"
+          }
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "start_run.response",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 70,
+      "capture_sequence": 70,
+      "raw_file": "authored-node-cli-to-sdk.jsonl",
+      "raw_line": 57,
+      "raw_line_sha256": "c99cc03a5b90cbd1890c93a122c3cf9ae3485b4ff95c11dbf0b880f006e25500"
+    },
+    "projection": "selected fields",
+    "omitted_json_pointers": [
+      "/payload/report/action_summaries",
+      "/payload/report/agent",
+      "/payload/report/approval_summary",
+      "/payload/report/cancellation_summary",
+      "/payload/report/checkpoint_summaries",
+      "/payload/report/consumer_context",
+      "/payload/report/diagnostics",
+      "/payload/report/duration_ms",
+      "/payload/report/ended_at",
+      "/payload/report/error_count",
+      "/payload/report/knowledge_summaries",
+      "/payload/report/loop_package",
+      "/payload/report/mcp_summaries",
+      "/payload/report/memory_summaries",
+      "/payload/report/phase_summaries",
+      "/payload/report/preflight_status",
+      "/payload/report/repair_count",
+      "/payload/report/report_version",
+      "/payload/report/retry_count",
+      "/payload/report/runtime",
+      "/payload/report/runtime_sources",
+      "/payload/report/scope_summaries",
+      "/payload/report/started_at",
+      "/payload/report/terminal_output",
+      "/payload/report/tool_summaries",
+      "/payload/report/trace_path",
+      "/payload/report/usage"
+    ]
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): event received during SDK run",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "event",
+        "method": "harness_event",
+        "payload": {
+          "event_id": "evt-sess-18f30de7926c37a0-2-42",
+          "event_type": "run_completed",
+          "payload": {
+            "output": "[redacted]",
+            "payload_type": "terminal",
+            "status": "ended"
+          },
+          "run_id": "run-18f30de792908880-3",
+          "run_sequence": 42,
+          "schema_version": 1,
+          "session_id": "sess-18f30de7926c37a0-2",
+          "session_sequence": 42,
+          "timestamp": "2026-12-20T19:46:04.504684Z"
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "run_completed.event",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 68,
+      "capture_sequence": 68,
+      "raw_file": "authored-node-cli-to-sdk.jsonl",
+      "raw_line": 55,
+      "raw_line_sha256": "3fbd481b1b65e21b182b5f9068ab67e492545949a106bfbdc6903682311609f0"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: SDK shutdown request",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-7",
+        "method": "shutdown",
+        "payload": {}
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "shutdown.request",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 71,
+      "capture_sequence": 71,
+      "raw_file": "authored-node-sdk-to-cli.jsonl",
+      "raw_line": 14,
+      "raw_line_sha256": "770fbd495745336c740490a3dfc7785459363c8900f01cfb49b1c033d92e6d24"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): SDK shutdown acknowledgment",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-7",
+        "payload": {
+          "shutdown": true
+        }
+      }
+    ],
+    "language": "json",
+    "source_message_map_key": "shutdown.response",
+    "source_record": {
+      "capture_file": "authored-node.frames.jsonl",
+      "capture_record_line": 72,
+      "capture_sequence": 72,
+      "raw_file": "authored-node-cli-to-sdk.jsonl",
+      "raw_line": 58,
+      "raw_line_sha256": "f8006e3c8cbe471ccf0e1ebf78e9ff415d195d982ebfa227ec54da4421114ffe"
+    },
+    "projection": "complete frame",
+    "omitted_json_pointers": []
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): run_completed event",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "kind": "event",
+        "method": "harness_event",
+        "payload": {
+          "event_id": "evt-sess-18f30d36d92cf870-2-42",
+          "event_type": "run_completed",
+          "payload": {
+            "output": "[redacted]",
+            "payload_type": "terminal",
+            "status": "ended"
+          },
+          "run_id": "run-18f30d36d9497180-3",
+          "run_sequence": 42,
+          "schema_version": 1,
+          "session_id": "sess-18f30d36d92cf870-2",
+          "session_sequence": 42,
+          "timestamp": "2026-12-20T19:33:25.480162Z"
+        },
+        "protocol": "agentpm-harness-machine",
+        "version": 1
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 model provider process: initialize request",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "values": [
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "kind": "initialize",
+        "id": "model-fixture-1",
+        "service": "model",
+        "method": "initialize",
+        "payload": {
+          "model": "local",
+          "protocol_version": 1,
+          "registry_id": "fixture",
+          "role": "model"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Model provider process \u2192 Harness: initialized response",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "values": [
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "kind": "initialized",
+        "id": "model-fixture-1",
+        "service": "model",
+        "result": {
+          "ready": true,
+          "capabilities": {
+            "semantic_actions": true,
+            "structured_output": true,
+            "usage_reporting": true
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 model provider process: generate request, selected fields",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "values": [
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "kind": "request",
+        "id": "model-fixture-2",
+        "service": "model",
+        "method": "generate",
+        "payload": {
+          "selection": {
+            "model": "local",
+            "options": null,
+            "provider": "fixture"
+          },
+          "request": {
+            "phase_id": "execute",
+            "run_input": "hello"
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Model provider process \u2192 Harness: generate response",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "values": [
+      {
+        "protocol": "agentpm-service",
+        "version": 1,
+        "kind": "response",
+        "id": "model-fixture-2",
+        "service": "model",
+        "result": {
+          "actions": [
+            {
+              "id": "finish",
+              "action": {
+                "type": "phase_completion",
+                "outcome": "complete",
+                "output": {
+                  "message": "hello"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): Hook input payload, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "hook": "before_model_request",
+        "input": {
+          "phase": {
+            "completion": {
+              "authored_outcomes": [
+                {
+                  "description": "The next step is clear enough to move into execution.",
+                  "id": "act"
+                },
+                {
+                  "description": "The loop should continue reasoning because the next action plan is not yet strong enough.",
+                  "id": "reason-more"
+                },
+                {
+                  "description": "The work should hand off because the current runtime lacks authority, context, or the right surface to continue.",
+                  "id": "handoff"
+                }
+              ],
+              "explicit_outcomes": [
+                "act",
+                "reason-more",
+                "handoff"
+              ],
+              "implicit_complete": false,
+              "phase_id": "reason"
+            },
+            "phase_id": "reason",
+            "phase_objective": "Assess the current context, form the next action plan, and decide whether to proceed into execution, continue reasoning, or hand off."
+          },
+          "model": {
+            "model": "deterministic-session",
+            "options": null,
+            "provider": "session-model"
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): Hook request, selected fields",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "host-hook-session-hook-1",
+        "method": "host_service",
+        "payload": {
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "payload": {
+            "hook": "before_model_request"
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: Hook response",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "values": [
+      {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "host-hook-session-hook-1",
+        "payload": {
+          "decision": "continue"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): approval callback input payload",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "checkpoint": {
+          "before_phase": "act",
+          "id": "approve-next-action",
+          "on_reject": "reason",
+          "type": "approval"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: approval response payload",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "values": [
+      {
+        "decision": "approve"
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 Knowledge runtime: request payload fixture",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_request.json",
+    "values": [
+      {
+        "package": "@zack/docs",
+        "version": "1.2.3",
+        "mode": "vector_query",
+        "query": "How does Harness route Knowledge?",
+        "top_k": 3,
+        "score_threshold": 0.72,
+        "return_citations": true
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Knowledge runtime \u2192 Harness: selected result payload fixture",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_result.json",
+    "values": [
+      {
+        "ok": true,
+        "package": "@zack/docs",
+        "version": "1.2.3",
+        "mode": "vector_query",
+        "results": [
+          {
+            "rank": 1,
+            "score": 0.93125,
+            "chunk_id": "chunk_001",
+            "source_id": "source_guide",
+            "text": "Harness routes Knowledge through KnowledgeRuntime."
+          }
+        ]
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Harness \u2192 embedding runtime: request payload fixture",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_request.json",
+    "values": [
+      {
+        "provider": "bring-your-own",
+        "model": "docs-embedding-v1",
+        "dimensions": 3,
+        "normalized": true,
+        "text": "How does Harness route Knowledge?"
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Embedding runtime \u2192 Harness: result payload fixture",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_result.json",
+    "values": [
+      {
+        "vector": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "CLI \u2192 caller: successful Tool stdout result",
+    "origin": "builder-tool-receipts.json[0]",
+    "values": [
+      {
+        "output": {
+          "message": "hello"
+        },
+        "schema_version": 1,
+        "status": "success",
+        "tool": {
+          "package": "@fixture/echo",
+          "version": "1.0.0"
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "CLI \u2192 caller: Tool schema-error stdout result",
+    "origin": "builder-tool-receipts.json[1]",
+    "values": [
+      {
+        "error": {
+          "category": "schema",
+          "message": "tool input failed schema validation for @fixture/echo:\n- \"message\" is a required property at instance  vs schema /required"
+        },
+        "schema_version": 1,
+        "status": "error"
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Caller (SDK) \u2192 CLI: exact Tool stdin request",
+    "origin": "builder-tool-receipts.json[2]",
+    "values": [
+      {
+        "schema_version": 1,
+        "input": {
+          "message": "hello"
+        },
+        "environment": {},
+        "tool_directory": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/protocol-tool-w3l_7zb6/.agentpm/tools/fixture/echo/1.0.0"
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Knowledge query CLI \u2192 embedding adapter: request payload shape",
+    "origin": "builder-retained-adapter-shape.json",
+    "values": [
+      {
+        "text": "hello",
+        "embedding": {
+          "provider": "custom",
+          "model": "two-d",
+          "dimensions": 2,
+          "metric": "cosine",
+          "normalized": true
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "Knowledge query CLI \u2192 caller: selected stdout result",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-a-pilot/release-runtime-receipts.json cases.query-adapter",
+    "values": [
+      {
+        "target": ".",
+        "name": "pilot-vector",
+        "version": "0.1.0",
+        "mode": "vector",
+        "query": {
+          "algorithm": "exact",
+          "include_metadata": false,
+          "include_text": false,
+          "metric": "cosine",
+          "normalized": true
+        },
+        "results": [
+          {
+            "chunk_id": "alpha",
+            "chunk_metadata": null,
+            "row": 0,
+            "score": 1.0,
+            "source_id": "source",
+            "source_metadata": null,
+            "source_title": "Fixture source",
+            "source_uri": "https://example.test/source",
+            "text": null
+          }
+        ]
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "MCP client \u2192 AgentPM MCP server: HTTP initialize request",
+    "origin": "mcp-capture.json http_exchanges[0]",
+    "values": [
+      {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-06-18",
+          "clientInfo": {
+            "name": "docs-capture",
+            "version": "1"
+          },
+          "capabilities": {}
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "AgentPM MCP server \u2192 MCP client: HTTP initialize response",
+    "origin": "mcp-capture.json http_exchanges[0]",
+    "values": [
+      {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "result": {
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "protocolVersion": "2025-03-26",
+          "serverInfo": {
+            "name": "agentpm",
+            "version": "0.1.48"
+          }
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "AgentPM CLI \u2192 launcher: MCP ready stdout event",
+    "origin": "mcp-capture.json machine_stdout_events",
+    "values": [
+      {
+        "event": "ready",
+        "fields": {
+          "endpoint": "http://127.0.0.1:59867/mcp",
+          "host": "127.0.0.1",
+          "port": 59867,
+          "tools": [
+            {
+              "identity": "@zack/github-issues",
+              "mcp_name": "zack__github_issues",
+              "version": "0.1.2"
+            }
+          ]
+        },
+        "protocol": "agentpm-mcp-machine",
+        "schema_version": 1,
+        "timestamp": "2026-12-20T19:39:13.214345Z",
+        "version": 1
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "MCP client \u2192 AgentPM MCP server: HTTP tools/call request",
+    "origin": "mcp-capture.json http_exchanges",
+    "values": [
+      {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+          "name": "missing-tool",
+          "arguments": {}
+        }
+      }
+    ],
+    "language": "json"
+  },
+  {
+    "title": "AgentPM MCP server \u2192 MCP client: HTTP error response",
+    "origin": "mcp-capture.json http_exchanges",
+    "values": [
+      {
+        "error": {
+          "code": -32602,
+          "message": "unknown MCP tool: missing-tool"
+        },
+        "id": 3,
+        "jsonrpc": "2.0"
+      }
+    ],
+    "language": "json"
+  }
+]

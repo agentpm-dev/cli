@@ -1,0 +1,1589 @@
+{
+  "source": "agentpm-api/docs/v0.2/reference/harness-config.mdx",
+  "source_sha256": "1eab48f4ac7baadf9cd996283a9104e614562d5f405c823e566a2f3cae6355a5",
+  "pinned_schema_ref": "v0.1.48",
+  "pinned_schema_sha256": "b4e4e166a80f8e8b2075b2b02b0085486563d01661e284f39456929913b4c10d",
+  "positive": [
+    {
+      "version": 1
+    },
+    {
+      "version": 1,
+      "scopes": {
+        "user": "user-42",
+        "conversation": "incident-abc"
+      }
+    },
+    {
+      "version": 1,
+      "model": {
+        "provider": "ollama",
+        "model": "example-local",
+        "options": {
+          "temperature": 0.2
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "models": {
+          "company-model": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        },
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "model": {
+        "provider": "local-model",
+        "model": "example"
+      },
+      "providers": {
+        "models": {
+          "local-model": {
+            "implementation": {
+              "type": "process",
+              "command": "python3",
+              "args": [
+                "runtime/model.py"
+              ],
+              "cwd": ".",
+              "env": [],
+              "startup_timeout_ms": 15000,
+              "request_timeout_ms": 120000,
+              "restart": {
+                "max_attempts": 1,
+                "backoff_ms": 250
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "hooks": {
+        "implementations": {
+          "policy": {
+            "implementation": {
+              "type": "host",
+              "request_timeout_ms": 30000
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "runtime": {
+        "state_dir": ".agentpm-state",
+        "limits": {
+          "max_steps": 20,
+          "max_model_calls_per_phase": 8,
+          "max_tool_calls_per_phase": 6,
+          "max_actions_per_phase": 24,
+          "max_tool_call_repairs": 1,
+          "max_structured_output_repairs": 1,
+          "max_memory_operation_repairs": 0
+        }
+      }
+    },
+    {
+      "version": 1,
+      "hooks": {
+        "implementations": {
+          "policy": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        },
+        "bindings": [
+          {
+            "hook": "before_tool_call",
+            "implementation": "policy",
+            "failure_policy": "closed"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "knowledge": {
+        "runtimes": {
+          "search-store": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        },
+        "packages": {
+          "@example/docs": {
+            "runtime": "search-store"
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        }
+      },
+      "knowledge": {
+        "embedding_matches": [
+          {
+            "match": {
+              "provider": "custom",
+              "model": "example-4d",
+              "dimensions": 4,
+              "normalized": true
+            },
+            "embedding_provider": "embedder"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "memory": {
+        "runtimes": {
+          "memory-store": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        },
+        "packages": {
+          "@example/conversation": {
+            "runtime": "memory-store"
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        }
+      },
+      "memory": {
+        "local": {
+          "semantic": {
+            "embedding_provider": "embedder",
+            "model": "example-4d",
+            "dimensions": 4
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "memory": {
+        "write_review": {
+          "points": [
+            "phase_end",
+            "run_end"
+          ]
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "imports": {
+          "search": {
+            "transport": "stdio",
+            "command": "python3",
+            "args": [
+              "runtime/search_mcp.py"
+            ],
+            "scope": {
+              "mode": "phases",
+              "phases": [
+                "execute"
+              ]
+            },
+            "tools": [
+              "search"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "imports": {
+          "search": {
+            "transport": "http",
+            "url": "http://127.0.0.1:8080/mcp",
+            "headers": {
+              "Authorization": {
+                "env": "SEARCH_AUTH"
+              },
+              "X-Workspace": {
+                "value": "support"
+              }
+            },
+            "scope": {
+              "mode": "global"
+            },
+            "tools": [
+              "search"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "exports": {
+          "enabled": true,
+          "host": "127.0.0.1",
+          "restart": {
+            "max_attempts": 1,
+            "backoff_ms": 250
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "approvals": {
+        "controller": {
+          "implementation": {
+            "type": "host"
+          }
+        },
+        "timeout_ms": 300000
+      }
+    },
+    {
+      "version": 1,
+      "trace": {
+        "enabled": true,
+        "level": "normal",
+        "content": "redacted"
+      }
+    },
+    {
+      "version": 1,
+      "ui": {
+        "branding": {
+          "name": "Support workspace",
+          "subtitle": "Incident review",
+          "accent": "#2563EB"
+        }
+      }
+    }
+  ],
+  "negative": [
+    {},
+    {
+      "version": 2
+    },
+    {
+      "version": 1,
+      "extra": true
+    },
+    {
+      "version": 1,
+      "runtime": {
+        "limits": {
+          "max_steps": 0
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "models": {
+          "bad": {
+            "implementation": {
+              "type": "host",
+              "command": "python3"
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "imports": {
+          "bad": {
+            "transport": "stdio",
+            "command": "python3"
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "memory": {
+        "write_review": {
+          "points": [
+            "run_end",
+            "run_end"
+          ]
+        }
+      }
+    },
+    {
+      "version": {
+        "invalid_type": true
+      }
+    },
+    {
+      "version": 1,
+      "scopes": {
+        "user": {
+          "invalid_type": true
+        },
+        "conversation": "incident-abc"
+      }
+    },
+    {
+      "version": 1,
+      "model": {
+        "provider": {
+          "invalid_type": true
+        },
+        "model": "example-local",
+        "options": {
+          "temperature": 0.2
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "models": {
+          "company-model": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        },
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": "host"
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "model": {
+        "provider": "local-model",
+        "model": "example"
+      },
+      "providers": {
+        "models": {
+          "local-model": {
+            "implementation": {
+              "type": "process",
+              "command": "python3",
+              "args": [
+                {
+                  "invalid_type": true
+                }
+              ],
+              "cwd": ".",
+              "env": [],
+              "startup_timeout_ms": 15000,
+              "request_timeout_ms": 120000,
+              "restart": {
+                "max_attempts": 1,
+                "backoff_ms": 250
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "hooks": {
+        "implementations": {
+          "policy": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              },
+              "request_timeout_ms": 30000
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "runtime": {
+        "state_dir": ".agentpm-state",
+        "limits": {
+          "max_steps": {
+            "invalid_type": true
+          },
+          "max_model_calls_per_phase": 8,
+          "max_tool_calls_per_phase": 6,
+          "max_actions_per_phase": 24,
+          "max_tool_call_repairs": 1,
+          "max_structured_output_repairs": 1,
+          "max_memory_operation_repairs": 0
+        }
+      }
+    },
+    {
+      "version": 1,
+      "hooks": {
+        "implementations": {
+          "policy": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        },
+        "bindings": [
+          {
+            "hook": "before_tool_call",
+            "implementation": "policy",
+            "failure_policy": "closed"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "knowledge": {
+        "runtimes": {
+          "search-store": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        },
+        "packages": {
+          "@example/docs": {
+            "runtime": "search-store"
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        }
+      },
+      "knowledge": {
+        "embedding_matches": [
+          {
+            "match": {
+              "provider": "custom",
+              "model": "example-4d",
+              "dimensions": 4,
+              "normalized": true
+            },
+            "embedding_provider": "embedder"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "memory": {
+        "runtimes": {
+          "memory-store": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        },
+        "packages": {
+          "@example/conversation": {
+            "runtime": "memory-store"
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "providers": {
+        "embeddings": {
+          "embedder": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          }
+        }
+      },
+      "memory": {
+        "local": {
+          "semantic": {
+            "embedding_provider": "embedder",
+            "model": "example-4d",
+            "dimensions": 4
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "memory": {
+        "write_review": {
+          "points": [
+            {
+              "invalid_type": true
+            },
+            "run_end"
+          ]
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "imports": {
+          "search": {
+            "transport": "stdio",
+            "command": "python3",
+            "args": [
+              "runtime/search_mcp.py"
+            ],
+            "scope": {
+              "mode": "phases",
+              "phases": [
+                {
+                  "invalid_type": true
+                }
+              ]
+            },
+            "tools": [
+              "search"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "imports": {
+          "search": {
+            "transport": "http",
+            "url": "http://127.0.0.1:8080/mcp",
+            "headers": {
+              "Authorization": {
+                "env": {
+                  "invalid_type": true
+                }
+              },
+              "X-Workspace": {
+                "value": "support"
+              }
+            },
+            "scope": {
+              "mode": "global"
+            },
+            "tools": [
+              "search"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mcp": {
+        "exports": {
+          "enabled": true,
+          "host": "127.0.0.1",
+          "restart": {
+            "max_attempts": {
+              "invalid_type": true
+            },
+            "backoff_ms": 250
+          }
+        }
+      }
+    },
+    {
+      "version": 1,
+      "approvals": {
+        "controller": {
+          "implementation": {
+            "type": {
+              "invalid_type": true
+            }
+          }
+        },
+        "timeout_ms": 300000
+      }
+    },
+    {
+      "version": 1,
+      "trace": {
+        "enabled": {
+          "invalid_type": true
+        },
+        "level": "normal",
+        "content": "redacted"
+      }
+    },
+    {
+      "version": 1,
+      "ui": {
+        "branding": {
+          "name": {
+            "invalid_type": true
+          },
+          "subtitle": "Incident review",
+          "accent": "#2563EB"
+        }
+      }
+    }
+  ],
+  "source_excerpts": [
+    {
+      "section": "Minimal Config",
+      "line": 13,
+      "code_sha256": "ccf09d78163ff5dbe1efb47ac1de94696c4e96e2a9979ac74ddcc3a69325aefd",
+      "value": {
+        "version": 1
+      }
+    },
+    {
+      "section": "Complete Version-1 Reference",
+      "line": 67,
+      "code_sha256": "47779c0404cad4f9886d8435ad0099a78f45ac25ec84ebef5d25f730ab2bb78e",
+      "value": {
+        "version": 1,
+        "scopes": {
+          "user": "user-42",
+          "conversation": "incident-abc"
+        }
+      }
+    },
+    {
+      "section": "Model And Provider Config",
+      "line": 89,
+      "code_sha256": "bf5dde2f8daec90cbc448eee7f4fa96de99eef47151a02e9b649c1092de636cf",
+      "value": {
+        "version": 1,
+        "model": {
+          "provider": "ollama",
+          "model": "example-local",
+          "options": {
+            "temperature": 0.2
+          }
+        }
+      }
+    },
+    {
+      "section": "Provider registries",
+      "line": 113,
+      "code_sha256": "83920451414927274abed536b64ad96982eac0b92ca24264a9e564d9235be484",
+      "value": {
+        "version": 1,
+        "providers": {
+          "models": {
+            "company-model": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          },
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Process implementation",
+      "line": 160,
+      "code_sha256": "a2c4ad4bf32c86f508ce17e29eaa81b29cfcbab2b65db831bb325c3a5a643883",
+      "value": {
+        "version": 1,
+        "model": {
+          "provider": "local-model",
+          "model": "example"
+        },
+        "providers": {
+          "models": {
+            "local-model": {
+              "implementation": {
+                "type": "process",
+                "command": "python3",
+                "args": [
+                  "runtime/model.py"
+                ],
+                "cwd": ".",
+                "env": [],
+                "startup_timeout_ms": 15000,
+                "request_timeout_ms": 120000,
+                "restart": {
+                  "max_attempts": 1,
+                  "backoff_ms": 250
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Host implementation",
+      "line": 200,
+      "code_sha256": "d5411cfcff8c31132b61984f83b43582bf7bc279658a5c5bd310453a136eb2a8",
+      "value": {
+        "version": 1,
+        "hooks": {
+          "implementations": {
+            "policy": {
+              "implementation": {
+                "type": "host",
+                "request_timeout_ms": 30000
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Limit fields",
+      "line": 254,
+      "code_sha256": "4b074d78bb6db7a5dda76aac0b68a0145bb8047d72c7cbda9f6d3a4cefba33e1",
+      "value": {
+        "version": 1,
+        "runtime": {
+          "state_dir": ".agentpm-state",
+          "limits": {
+            "max_steps": 20,
+            "max_model_calls_per_phase": 8,
+            "max_tool_calls_per_phase": 6,
+            "max_actions_per_phase": 24,
+            "max_tool_call_repairs": 1,
+            "max_structured_output_repairs": 1,
+            "max_memory_operation_repairs": 0
+          }
+        }
+      }
+    },
+    {
+      "section": "Hook binding",
+      "line": 293,
+      "code_sha256": "4ced1d8d8b22daac9367313fd9ac81aa180902b48006ba893b76691afe205666",
+      "value": {
+        "version": 1,
+        "hooks": {
+          "implementations": {
+            "policy": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          },
+          "bindings": [
+            {
+              "hook": "before_tool_call",
+              "implementation": "policy",
+              "failure_policy": "closed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": "Package runtime mapping",
+      "line": 337,
+      "code_sha256": "48ae9fe109aa1166b24d926bdfbc7a5dbdbc8621bac3afc4dab4cbac77d9a36d",
+      "value": {
+        "version": 1,
+        "knowledge": {
+          "runtimes": {
+            "search-store": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          },
+          "packages": {
+            "@example/docs": {
+              "runtime": "search-store"
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Embedding identity",
+      "line": 379,
+      "code_sha256": "247a7f4c711176a9d61712f337757a891b596c328c35980704b51779cd71d46c",
+      "value": {
+        "version": 1,
+        "providers": {
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          }
+        },
+        "knowledge": {
+          "embedding_matches": [
+            {
+              "match": {
+                "provider": "custom",
+                "model": "example-4d",
+                "dimensions": 4,
+                "normalized": true
+              },
+              "embedding_provider": "embedder"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": "Memory",
+      "line": 420,
+      "code_sha256": "3ed5b392b56d45bd73fe5b5143e874a985916f684b3c11b14eaa84f540844f84",
+      "value": {
+        "version": 1,
+        "memory": {
+          "runtimes": {
+            "memory-store": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          },
+          "packages": {
+            "@example/conversation": {
+              "runtime": "memory-store"
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Semantic Memory",
+      "line": 462,
+      "code_sha256": "e5da12c30064e0938907227f4b1ca2a97a562ac1ff7ab64dec9aaae68b966f45",
+      "value": {
+        "version": 1,
+        "providers": {
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          }
+        },
+        "memory": {
+          "local": {
+            "semantic": {
+              "embedding_provider": "embedder",
+              "model": "example-4d",
+              "dimensions": 4
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Write review",
+      "line": 496,
+      "code_sha256": "72bf2d5a9a1384d82f767c1d657e08d2446e8bb900c9d47865cb0161c0ae6f9b",
+      "value": {
+        "version": 1,
+        "memory": {
+          "write_review": {
+            "points": [
+              "phase_end",
+              "run_end"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "section": "Stdio import",
+      "line": 537,
+      "code_sha256": "12317cd1984d0feb441d636a7c8a1b282e243e0a87fca2da1a6d06d57599a3cd",
+      "value": {
+        "version": 1,
+        "mcp": {
+          "imports": {
+            "search": {
+              "transport": "stdio",
+              "command": "python3",
+              "args": [
+                "runtime/search_mcp.py"
+              ],
+              "scope": {
+                "mode": "phases",
+                "phases": [
+                  "execute"
+                ]
+              },
+              "tools": [
+                "search"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "HTTP import",
+      "line": 571,
+      "code_sha256": "c1b2a9813a703b2b9df3b9428afd5ff293046a7437b0e1d31c48fcc171ed820b",
+      "value": {
+        "version": 1,
+        "mcp": {
+          "imports": {
+            "search": {
+              "transport": "http",
+              "url": "http://127.0.0.1:8080/mcp",
+              "headers": {
+                "Authorization": {
+                  "env": "SEARCH_AUTH"
+                },
+                "X-Workspace": {
+                  "value": "support"
+                }
+              },
+              "scope": {
+                "mode": "global"
+              },
+              "tools": [
+                "search"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "MCP exports",
+      "line": 646,
+      "code_sha256": "8c9e1a1bb9b2dc7ab27cc2c4cff552ebf73d5a9e086afb6038c3374c298db5dd",
+      "value": {
+        "version": 1,
+        "mcp": {
+          "exports": {
+            "enabled": true,
+            "host": "127.0.0.1",
+            "restart": {
+              "max_attempts": 1,
+              "backoff_ms": 250
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Approval controller",
+      "line": 681,
+      "code_sha256": "6af877ca59b4c98c7e45334916243654a2fbb75b97fe11daaf8f274171b73867",
+      "value": {
+        "version": 1,
+        "approvals": {
+          "controller": {
+            "implementation": {
+              "type": "host"
+            }
+          },
+          "timeout_ms": 300000
+        }
+      }
+    },
+    {
+      "section": "Trace And Branding",
+      "line": 707,
+      "code_sha256": "10851921cfc8c4720c647f0e7afd72ccf76b86b8c0e1f37b3bd41a75aed35d1e",
+      "value": {
+        "version": 1,
+        "trace": {
+          "enabled": true,
+          "level": "normal",
+          "content": "redacted"
+        }
+      }
+    },
+    {
+      "section": "Branding",
+      "line": 740,
+      "code_sha256": "7feb9bad6bed336d84b20ac4434a1895f41a6b5f38efc82b55e4d84e05331900",
+      "value": {
+        "version": 1,
+        "ui": {
+          "branding": {
+            "name": "Support workspace",
+            "subtitle": "Incident review",
+            "accent": "#2563EB"
+          }
+        }
+      }
+    }
+  ],
+  "source_derived_negatives": [
+    {
+      "section": "Minimal Config",
+      "mutated_path": [
+        "version"
+      ],
+      "value": {
+        "version": {
+          "invalid_type": true
+        }
+      }
+    },
+    {
+      "section": "Complete Version-1 Reference",
+      "mutated_path": [
+        "scopes",
+        "user"
+      ],
+      "value": {
+        "version": 1,
+        "scopes": {
+          "user": {
+            "invalid_type": true
+          },
+          "conversation": "incident-abc"
+        }
+      }
+    },
+    {
+      "section": "Model And Provider Config",
+      "mutated_path": [
+        "model",
+        "provider"
+      ],
+      "value": {
+        "version": 1,
+        "model": {
+          "provider": {
+            "invalid_type": true
+          },
+          "model": "example-local",
+          "options": {
+            "temperature": 0.2
+          }
+        }
+      }
+    },
+    {
+      "section": "Provider registries",
+      "mutated_path": [
+        "providers",
+        "models",
+        "company-model",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "providers": {
+          "models": {
+            "company-model": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          },
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": "host"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Process implementation",
+      "mutated_path": [
+        "providers",
+        "models",
+        "local-model",
+        "implementation",
+        "args",
+        0
+      ],
+      "value": {
+        "version": 1,
+        "model": {
+          "provider": "local-model",
+          "model": "example"
+        },
+        "providers": {
+          "models": {
+            "local-model": {
+              "implementation": {
+                "type": "process",
+                "command": "python3",
+                "args": [
+                  {
+                    "invalid_type": true
+                  }
+                ],
+                "cwd": ".",
+                "env": [],
+                "startup_timeout_ms": 15000,
+                "request_timeout_ms": 120000,
+                "restart": {
+                  "max_attempts": 1,
+                  "backoff_ms": 250
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Host implementation",
+      "mutated_path": [
+        "hooks",
+        "implementations",
+        "policy",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "hooks": {
+          "implementations": {
+            "policy": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                },
+                "request_timeout_ms": 30000
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Limit fields",
+      "mutated_path": [
+        "runtime",
+        "limits",
+        "max_steps"
+      ],
+      "value": {
+        "version": 1,
+        "runtime": {
+          "state_dir": ".agentpm-state",
+          "limits": {
+            "max_steps": {
+              "invalid_type": true
+            },
+            "max_model_calls_per_phase": 8,
+            "max_tool_calls_per_phase": 6,
+            "max_actions_per_phase": 24,
+            "max_tool_call_repairs": 1,
+            "max_structured_output_repairs": 1,
+            "max_memory_operation_repairs": 0
+          }
+        }
+      }
+    },
+    {
+      "section": "Hook binding",
+      "mutated_path": [
+        "hooks",
+        "implementations",
+        "policy",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "hooks": {
+          "implementations": {
+            "policy": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          },
+          "bindings": [
+            {
+              "hook": "before_tool_call",
+              "implementation": "policy",
+              "failure_policy": "closed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": "Package runtime mapping",
+      "mutated_path": [
+        "knowledge",
+        "runtimes",
+        "search-store",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "knowledge": {
+          "runtimes": {
+            "search-store": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          },
+          "packages": {
+            "@example/docs": {
+              "runtime": "search-store"
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Embedding identity",
+      "mutated_path": [
+        "providers",
+        "embeddings",
+        "embedder",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "providers": {
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          }
+        },
+        "knowledge": {
+          "embedding_matches": [
+            {
+              "match": {
+                "provider": "custom",
+                "model": "example-4d",
+                "dimensions": 4,
+                "normalized": true
+              },
+              "embedding_provider": "embedder"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": "Memory",
+      "mutated_path": [
+        "memory",
+        "runtimes",
+        "memory-store",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "memory": {
+          "runtimes": {
+            "memory-store": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          },
+          "packages": {
+            "@example/conversation": {
+              "runtime": "memory-store"
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Semantic Memory",
+      "mutated_path": [
+        "providers",
+        "embeddings",
+        "embedder",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "providers": {
+          "embeddings": {
+            "embedder": {
+              "implementation": {
+                "type": {
+                  "invalid_type": true
+                }
+              }
+            }
+          }
+        },
+        "memory": {
+          "local": {
+            "semantic": {
+              "embedding_provider": "embedder",
+              "model": "example-4d",
+              "dimensions": 4
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Write review",
+      "mutated_path": [
+        "memory",
+        "write_review",
+        "points",
+        0
+      ],
+      "value": {
+        "version": 1,
+        "memory": {
+          "write_review": {
+            "points": [
+              {
+                "invalid_type": true
+              },
+              "run_end"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "section": "Stdio import",
+      "mutated_path": [
+        "mcp",
+        "imports",
+        "search",
+        "scope",
+        "phases",
+        0
+      ],
+      "value": {
+        "version": 1,
+        "mcp": {
+          "imports": {
+            "search": {
+              "transport": "stdio",
+              "command": "python3",
+              "args": [
+                "runtime/search_mcp.py"
+              ],
+              "scope": {
+                "mode": "phases",
+                "phases": [
+                  {
+                    "invalid_type": true
+                  }
+                ]
+              },
+              "tools": [
+                "search"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "HTTP import",
+      "mutated_path": [
+        "mcp",
+        "imports",
+        "search",
+        "headers",
+        "Authorization",
+        "env"
+      ],
+      "value": {
+        "version": 1,
+        "mcp": {
+          "imports": {
+            "search": {
+              "transport": "http",
+              "url": "http://127.0.0.1:8080/mcp",
+              "headers": {
+                "Authorization": {
+                  "env": {
+                    "invalid_type": true
+                  }
+                },
+                "X-Workspace": {
+                  "value": "support"
+                }
+              },
+              "scope": {
+                "mode": "global"
+              },
+              "tools": [
+                "search"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "MCP exports",
+      "mutated_path": [
+        "mcp",
+        "exports",
+        "restart",
+        "max_attempts"
+      ],
+      "value": {
+        "version": 1,
+        "mcp": {
+          "exports": {
+            "enabled": true,
+            "host": "127.0.0.1",
+            "restart": {
+              "max_attempts": {
+                "invalid_type": true
+              },
+              "backoff_ms": 250
+            }
+          }
+        }
+      }
+    },
+    {
+      "section": "Approval controller",
+      "mutated_path": [
+        "approvals",
+        "controller",
+        "implementation",
+        "type"
+      ],
+      "value": {
+        "version": 1,
+        "approvals": {
+          "controller": {
+            "implementation": {
+              "type": {
+                "invalid_type": true
+              }
+            }
+          },
+          "timeout_ms": 300000
+        }
+      }
+    },
+    {
+      "section": "Trace And Branding",
+      "mutated_path": [
+        "trace",
+        "enabled"
+      ],
+      "value": {
+        "version": 1,
+        "trace": {
+          "enabled": {
+            "invalid_type": true
+          },
+          "level": "normal",
+          "content": "redacted"
+        }
+      }
+    },
+    {
+      "section": "Branding",
+      "mutated_path": [
+        "ui",
+        "branding",
+        "name"
+      ],
+      "value": {
+        "version": 1,
+        "ui": {
+          "branding": {
+            "name": {
+              "invalid_type": true
+            },
+            "subtitle": "Incident review",
+            "accent": "#2563EB"
+          }
+        }
+      }
+    }
+  ]
+}

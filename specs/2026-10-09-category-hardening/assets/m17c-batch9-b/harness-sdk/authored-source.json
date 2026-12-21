@@ -1,0 +1,11 @@
+{
+  "page_sha256": "5a8ab97e9491e120c1f6cc1bc53c1b4e4f589a811c7c0374f179931e35f7e653",
+  "snippet_titles": [
+    "Inspect readiness",
+    "Run a configured local host",
+    "Register a hook"
+  ],
+  "node_typecheck": "exact published declarations, strict TypeScript",
+  "host_fixture": "unchanged Batch6 sdk-integration source + fresh isolated workspace",
+  "candidate_qualification": "fresh deterministic host lifecycle passed against both pinned released and candidate CLI binaries; historical Batch6 limitation is not reproduced"
+}

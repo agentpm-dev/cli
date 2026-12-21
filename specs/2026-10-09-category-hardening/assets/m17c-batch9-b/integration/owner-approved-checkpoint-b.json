@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-20",
+  "checkpoint": "M17C Batch 9 B",
+  "approval": "Owner visual/editorial approval of all six pages",
+  "source": "Checkpoint B has my approval",
+  "checkpoint_c": "unstarted; separate authorization required",
+  "independent_full_batch_review": "pending",
+  "hosted_ci": "pending",
+  "files": {
+    "agentpm-api/docs/v0.2/reference/harness-config.mdx": "9b18d6bf0c0eff3ff5c30c1b8d0f190d365d8e674a54a5ec638f4b11b0b80028",
+    "agentpm-api/docs/v0.2/reference/harness-protocols.mdx": "77dcb6b669928808738abaac677c0d074c4f5c06a70a4ecdb3509e32d1083132",
+    "agentpm-api/docs/v0.2/reference/sdk/discovery.mdx": "b5b743300174fb494cbe198c22375428930f31c2b2fe35bdcae24c2c7e547d98",
+    "agentpm-api/docs/v0.2/reference/sdk/harness.mdx": "d45f3914f35b7ce24805cd8fcebd7948d9e0b1b298cd60549e25de38218ef18d",
+    "agentpm-api/docs/v0.2/reference/sdk/node.mdx": "ce9e2d6db7b0cae969b0e70dec4e025ae2ec5f3bf174e0df81847fd7cc2be0fd",
+    "agentpm-api/docs/v0.2/reference/sdk/python.mdx": "3668591668286e63973f118b984befd56002b7e8b33965cbc51bb45f457dd02a"
+  },
+  "originally_approved_files": {
+    "agentpm-api/docs/v0.2/reference/harness-config.mdx": "9b18d6bf0c0eff3ff5c30c1b8d0f190d365d8e674a54a5ec638f4b11b0b80028",
+    "agentpm-api/docs/v0.2/reference/harness-protocols.mdx": "77dcb6b669928808738abaac677c0d074c4f5c06a70a4ecdb3509e32d1083132",
+    "agentpm-api/docs/v0.2/reference/sdk/discovery.mdx": "b5b743300174fb494cbe198c22375428930f31c2b2fe35bdcae24c2c7e547d98",
+    "agentpm-api/docs/v0.2/reference/sdk/harness.mdx": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+    "agentpm-api/docs/v0.2/reference/sdk/node.mdx": "ce9e2d6db7b0cae969b0e70dec4e025ae2ec5f3bf174e0df81847fd7cc2be0fd",
+    "agentpm-api/docs/v0.2/reference/sdk/python.mdx": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df"
+  },
+  "authorized_followup": {
+    "date": "2026-12-20",
+    "reason": "Owner reported literal pipe entities in Python and Harness SDK API type unions; replace with Markdown-escaped pipes. Only union spelling and formatter whitespace/table alignment changed.",
+    "new_visual_acceptance_claimed": false,
+    "changes": {
+      "agentpm-api/docs/v0.2/reference/sdk/python.mdx": {
+        "before": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df",
+        "after": "3668591668286e63973f118b984befd56002b7e8b33965cbc51bb45f457dd02a",
+        "occurrences": 18
+      },
+      "agentpm-api/docs/v0.2/reference/sdk/harness.mdx": {
+        "before": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+        "after": "d45f3914f35b7ce24805cd8fcebd7948d9e0b1b298cd60549e25de38218ef18d",
+        "occurrences": 2
+      }
+    }
+  }
+}

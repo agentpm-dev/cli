@@ -1,0 +1,21 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.44s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 14 tests
+test commands::harness::tests::machine_protocol_rejects_wrong_version_and_non_request_input ... ok
+test commands::harness::tests::machine_json_flag_is_rejected_because_stdout_is_protocol_only ... ok
+test commands::harness::tests::machine_bridge_accepts_shutdown_control_request ... ok
+test commands::harness::tests::machine_bridge_cancel_run_interrupts_active_host_service_wait ... ok
+test commands::harness::tests::machine_bridge_emits_host_service_failure_events ... ok
+test commands::harness::tests::machine_bridge_cancel_run_flushes_pending_memory_operation_control ... ok
+test commands::harness::tests::machine_bridge_rejects_start_run_while_active_without_blocking_host_service_response ... ok
+test commands::harness::tests::machine_bridge_queues_memory_operation_while_active_without_blocking_host_service_response ... ok
+test commands::harness::tests::machine_registration_rejects_unconfigured_host_provider ... ok
+test commands::harness::tests::machine_registration_accepts_unconfigured_sdk_hooks_and_approval ... ok
+test commands::harness::tests::machine_run_report_preserves_mcp_export_surface_and_activity_summaries ... ok
+test commands::harness::tests::machine_repeated_runs_reuse_session_and_reset_run_state ... ok
+test commands::harness::tests::machine_memory_operation_control_returns_engine_scope_mismatch_error ... ok
+test commands::harness::tests::machine_memory_operation_control_runs_through_engine_yield_point ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 1181 filtered out; finished in 0.16s
+

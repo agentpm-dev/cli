@@ -1,0 +1,2232 @@
+[
+  {
+    "source": "reference/harness-config",
+    "href": "../run/configure-harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "harness-protocols",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#model-and-provider-config",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#provider-registries",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#runtime-limits",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#hooks",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#knowledge",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#memory",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#mcp",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#approvals",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#trace-and-branding",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#ui",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#restart-policy",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#process-implementation",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#limit-fields",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#limit-fields",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#hook-binding",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#package-runtime-mapping",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#embedding-match",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#package-runtime-mapping",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#embedding-identity",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#embedding-identity",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#write-review",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#local-memory",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#package-runtime-mapping",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#semantic-memory",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#semantic-memory",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#mcp",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#mcp-exports",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#stdio-import",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#http-import",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#mcp-exports",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#import-scope",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#restart-policy",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#http-header-value",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#import-scope",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#stdio-import",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#http-import",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#shared-scalar-types",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#http-import",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#restart-policy",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#approval-controller",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#implementation-descriptors",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#branding",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "#branding",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "../run/configure-harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "../run/providers",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "memory-contracts",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "cli/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-config",
+    "href": "sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#harness-machine-protocol",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#common-process-service-protocol",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#agentpm-run---machine",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#knowledge-query-machine-behavior",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#agentpm-serve---mcp---machine",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "harness-config",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "../run/choose-integration",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "../run/providers",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "/docs/v0.2/run/node",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "/docs/v0.2/run/python",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#host-service-exchange",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "../run/understand-runs",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#semantic-action-proposals",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#model-generation",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "harness-config#approvals",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "memory-contracts",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "#knowledge-query-machine-behavior",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "cli/run",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "tool-execution",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "cli/knowledge",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "knowledge-formats",
+    "valid": true
+  },
+  {
+    "source": "reference/harness-protocols",
+    "href": "../run/mcp",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/registry-discovery",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/cli/new",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/sdk/node#types",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/sdk/python#types",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/discovery",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/run/node",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/run/python",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/harness-config",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesssessioninfo",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesspreflightresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistration",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#preflight",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesspreflightresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesspreflightreport",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesssupportedstandard",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesssupportedstandard",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesssupportedstandard",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesssupportedstandard",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#preflight",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessrunresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessjsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#onevent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessevent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#onevent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessevent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#waitforevent-wait_for_event",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostservicerequest",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostservicerequest",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registermodelprovider-register_model_provider",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerembeddingprovider-register_embedding_provider",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerknowledgeruntime-register_knowledge_runtime",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registermemoryruntime-register_memory_runtime",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessservicerole",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistrationresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistration",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistrationresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistrationresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistration-host_service_registration",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostserviceregistration-host_service_registration",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#modelproviderhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#modelprovidercapabilityoverrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/run/node",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#embeddingproviderhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#embeddingprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimehandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimeresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgerequestmode",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeretrievalresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgecitation",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimefailure",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimerequest",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeretrievalresult",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgecitation",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimefailure",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#types",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#memoryruntimehandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#memoryprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostservicehandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostservicehandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#modelprovidercapabilityoverrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#modelprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#embeddingprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#memoryprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hostservicerequest",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnesshookid",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#generichookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookdecision",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookcontinuedecision",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookrejectdecision",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#types",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/loop-contract",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#onbeforemodelrequest-on_before_model_request",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#onbeforetoolcall-on_before_tool_call",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforemodelrequesthookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforemodelrequestinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforetoolselectionhookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforetoolselectioninput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforetoolcallhookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforetoolcallinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforeknowledgerequesthookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforeknowledgerequestinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#afterknowledgeretrievalhookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#afterknowledgeretrievalinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememoryreadhookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememoryreadinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememorywritehookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememorywriteinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememoryoperationhookhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforememoryoperationinput",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerhook-register_hook",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#hookphasesnapshot",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#beforemodelrequestphase",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#types",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#approvalhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#approvalcapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#approvalhandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#approvalcapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessjsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessjsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#preflight",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registerknowledgeruntime-register_knowledge_runtime",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#knowledgeruntimeprocessoptions",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#serveknowledgeruntimeprocess-serve_knowledge_runtime_process",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#memoryruntimehandler",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#memoryprovidercapabilities",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#registermemoryruntime-register_memory_runtime",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#serveknowledgeruntimeprocess-serve_knowledge_runtime_process",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessmachineerror",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/run/node",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/run/python",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/examples",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/sdk/node",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/sdk/python",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessclient-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/harness",
+    "href": "#harnessprotocolerror-constructor",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/run/node",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#selectors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#environment-and-invocation",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#toolmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#toolmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedagent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#agentmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagentskillref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagentknowledgeref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagentmemoryref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagentprofileref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagentloopref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#reservedreferences",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedskill",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedknowledge",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#knowledgemetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedmemory",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#memorymetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#memorybuildmetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#memorycontractindex",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedmemorycontractref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedmemorycontractref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedprofile",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#profilemeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#profilemetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedloop",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loopmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loopmetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#loadedmemory",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#memorycontractschema",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/harness-protocols#agentpm-run---machine",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "/docs/v0.2/reference/cli/run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/node",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/run/python",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/harness",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#selectors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#environment-and-invocation",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#toolfunc",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#jsonvalue",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedwithmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#toolfunc",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#toolmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedagent",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#agentmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagentskillref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagentknowledgeref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagentmemoryref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagentprofileref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagentloopref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#reservedreferences",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedskill",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedknowledge",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#knowledgemetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedmemory",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#memorymetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#memorybuildmetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#memorycontractindex",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedmemorycontractref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedmemorycontractref",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedprofile",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#profilemeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#profilemetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/sdk/discovery#directory-overrides",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedloop",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loopmeta",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loopmetadata",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#shared-errors",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#loadedmemory",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#memorycontractschema",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/harness-protocols#agentpm-run---machine",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "/docs/v0.2/reference/cli/run",
+    "valid": true
+  },
+  {
+    "source": "reference/sdk/python",
+    "href": "#resolvedagenttoolref",
+    "valid": true
+  }
+]

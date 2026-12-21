@@ -1,0 +1,12 @@
+{
+  "url": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/health",
+  "observed_at": "2026-12-21T16:37:28.006606+00:00",
+  "status": 200,
+  "cache_control": "private, no-store",
+  "body_sha256": "537ebc9ce0d1f2672740f9fd9dae33a80f1e88f44e14c4cccbfa450fbefa642e",
+  "body_file": "public-agent-health.json",
+  "authenticated": false,
+  "method": "GET",
+  "saved_json_sha256": "02d7b8aae76af9fe7cc6cc2d0495413dd6d1de42af3183b7423308c33c20e2bd",
+  "raw_body_not_saved": true
+}

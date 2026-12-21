@@ -1,0 +1,36 @@
+   Building agentpm @ file:///Users/zackhine/projects/agentpm-project/agentpm-sdk-python
+      Built agentpm @ file:///Users/zackhine/projects/agentpm-project/agentpm-sdk-python
+Uninstalled 1 package in 0.64ms
+Installed 1 package in 1ms
+..........................................................s......ssssss. [ 59%]
+.................................................s                       [100%]
+=============================== warnings summary ===============================
+tests/test_cli_bridge.py::test_public_callable_sends_exact_context_and_unwraps
+tests/test_cli_bridge.py::test_public_callable_sends_exact_context_and_unwraps
+tests/test_cli_bridge.py::test_rejects_changed_selected_manifest_version
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+tests/test_load_agent.py::test_load_agent_resolves_latest_and_ranges
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:212: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    return all(semver_match(ver, tok) for tok in tokens)
+
+tests/test_load_memory.py::test_load_memory_fails_clearly_for_invalid_version_selector
+  /Users/zackhine/projects/agentpm-project/agentpm-sdk-python/src/agentpm/core.py:504: DeprecationWarning: Function 'semver.match' is deprecated. Deprecated since version 2.10.0.  This function will be removed in semver 3. Use the respective 'semver.Version.match' instead.
+    _ = all(semver_match("0.0.0", token) for token in normalized.split() if token)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.15-final-0 _______________
+
+Name                                Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------
+src/agentpm/__init__.py                15      3    80%   172-173, 186
+src/agentpm/_cli.py                   115     12    90%   24, 47, 55-57, 110-111, 141-142, 152, 158, 189
+src/agentpm/adapters/__init__.py        0      0   100%
+src/agentpm/adapters/langchain.py      91     29    68%   25, 27, 53, 69, 72, 98, 125-157
+src/agentpm/core.py                   978    214    78%   60, 64-70, 84, 90-91, 120, 151, 153, 155, 157, 159, 172, 188, 190, 194-196, 208, 213-214, 221, 238, 264, 267-271, 285-286, 294, 307, 328, 335, 344-345, 353, 380-404, 412, 441-465, 473, 511-533, 541, 570-601, 609, 638-669, 678, 685, 692, 694, 741-742, 767, 769, 773, 783, 794, 801, 821, 839, 858, 869, 871, 883, 888, 891, 893, 910, 916, 929, 951, 960, 1018, 1040, 1049, 1062, 1084, 1106, 1128, 1180, 1184-1185, 1190, 1194-1195, 1200, 1204-1205, 1210, 1214-1215, 1329, 1357, 1378, 1399, 1426, 1447, 1505, 1528, 1531-1537, 1554-1564, 1569, 1604, 1609
+src/agentpm/harness.py                788     57    93%   536, 541, 544, 546, 548, 566, 568, 624, 629, 632, 634, 636, 654, 657, 757, 766, 796, 800, 812, 820, 853, 897, 915, 933, 949-954, 1027, 1168, 1172, 1188, 1190, 1192, 1203, 1221, 1224, 1252, 1272-1273, 1285, 1289, 1308-1309, 1318-1323, 1326-1331, 1356, 1412, 1475, 1497, 1512-1513, 1522, 1539
+src/agentpm/types.py                  459      0   100%
+-----------------------------------------------------------------
+TOTAL                                2446    315    87%

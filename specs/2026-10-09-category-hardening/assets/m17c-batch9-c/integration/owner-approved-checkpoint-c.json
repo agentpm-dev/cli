@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-20",
+  "checkpoint": "M17C Batch 9 C",
+  "approval": "Owner visual/editorial approval of all six references and the manifest explorer",
+  "source": "Checkpoint C passes my review. You can mark that, and I'll let you know when I'm ready to move on to D",
+  "checkpoint_d": "unstarted; separate authorization required",
+  "independent_full_batch_review": "pending",
+  "hosted_ci": "pending",
+  "files": {
+    "agentpm-api/docs/v0.2/reference/manifest.mdx": "7d1c1e357873c5be88626ac06a2e58257ea33dd4e864667b78c4320f3dee8098",
+    "agentpm-api/docs/v0.2/reference/apds.mdx": "a5d701df84d8ba378109af505835c3823e1be196bfdd79df3eba392f7ae3413f",
+    "agentpm-api/docs/v0.2/reference/tool-execution.mdx": "c27de92989c2b16b884746e3eb40f86669974438a6da5e494b60209795589a19",
+    "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx": "ef754bd7ac1625c0b16958682a0fd9d4dd2e308be40077f897b5f0ab95678fc0",
+    "agentpm-api/docs/v0.2/reference/memory-contracts.mdx": "a4e7798a4bcd9ad74a2284ce7fd0ba8e67e39040b7cf77532ea1c6b4821bfada",
+    "agentpm-api/docs/v0.2/reference/loop-contract.mdx": "36ae8177580bceee217583b8067068700c2fabb728e9bad58ae83439dbf42820"
+  }
+}

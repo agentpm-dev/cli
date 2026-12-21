@@ -1,0 +1,59 @@
+{
+  "canonical_protocol_consumers_verified": true,
+  "page_sha256_at_runtime": "1494e653359a23115eb9537c2695ab902faa46d5c153aed38513da54662a9df3",
+  "current_protocol_page_sha256": "d35d157153594ba024e74bff9e8fb31f4ea7ebebed7ec23d5d10f9db487e7182",
+  "authored_pairs": 2,
+  "executed_fences": 4,
+  "strict_node_fragments": 2,
+  "typescript_compiler_invocations": 2,
+  "canonical_real_cli_runs": 4,
+  "positive_runs": 2,
+  "typed_error_runs": 2,
+  "positive_control_correlations": 14,
+  "positive_host_callback_correlations": 14,
+  "negative_control_correlations": 14,
+  "error_code": "preflight_not_ready",
+  "positive_terminal_status": "ended",
+  "sdk_version": "0.1.18",
+  "cli": {
+    "path": "/opt/homebrew/bin/agentpm",
+    "version": "agentpm 0.1.48",
+    "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+  },
+  "per_fence_sha256": {
+    "Control a Harness Session": {
+      "typescript": "f2d3659b7ddc07af2d02106fa4deae5578d83076cb7cfe24edbe95211dd6bd54",
+      "python": "cb3877c9001e08266c98fbded0aaab70c2b418821ff43e7012742da986ea2b5f"
+    },
+    "Handle an approval request": {
+      "typescript": "0e36475facffae7f779840ff9112fa7e9e2fa734f72d210749a447f3ee610463",
+      "python": "a969719eda17a4cab237be53157036fbc0a225f363d984f578d1c199ce6021e7"
+    }
+  },
+  "runtime_vs_prose_boundary": "later prose changes require only --check-fences if all four hashes match",
+  "source_scope": "only sdk-consumers artifacts; no approved docs or protocols writes",
+  "quality": "Black/Ruff helpers and Prettier draft/report",
+  "limitations": [
+    "Local deterministic fixture supplies application callbacks/Agent/Loop, not an external model deployment",
+    "Raw captures are real local SDK/CLI protocol traffic, not mocked or synthetic responses",
+    "Parent owns final protocol content, compiler, browser, approvals"
+  ],
+  "final_handoff": {
+    "frozen": true,
+    "final_fence_check": "authored-current-fence-check.json",
+    "all_four_executed_fences_unchanged": true,
+    "runtime_repeated": false,
+    "source_edits": false
+  },
+  "sdk_message_projection": {
+    "messages": 11,
+    "source_values_unmodified": true,
+    "protocol_version_first": true,
+    "all_directions_and_kinds_labeled": true,
+    "wire_frames_and_sdk_values_distinguished": true,
+    "registry": "sdk-message-map.json",
+    "readable_copy": "sdk-message-map.md",
+    "audit": "sdk-message-map-audit.json",
+    "runtime_repeated": false
+  }
+}

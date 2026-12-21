@@ -1,0 +1,20 @@
+{
+  "algo": "ed25519",
+  "rootKeyId": "agentpm-root-1",
+  "signatureB64": "4MucW1zxdq/rzPloRwUQ2kg8uS1xPx/G1bJTVWuXrA1Y4wg+h93xtZu/fS4xeNB0aRC1vmIrOmZiO7wtazF0DQ==",
+  "statement": {
+    "expiresAt": "2027-02-20T19:41:17Z",
+    "issuedAt": "2026-11-22T19:41:17Z",
+    "keys": [
+      {
+        "activatedAt": "2026-11-07T22:27:35.58226Z",
+        "algo": "ed25519",
+        "createdAt": "2026-11-07T22:27:35.58226Z",
+        "keyId": "apm-prod-1",
+        "publicKeyB64": "WgpzQiRqXBnmStQDoqkZunoyTzMVWDXKXnsW8SdGAvs="
+      }
+    ],
+    "registry": "https://api.agentpackagemanager.com",
+    "type": "agentpm.registry.keyset.v1"
+  }
+}

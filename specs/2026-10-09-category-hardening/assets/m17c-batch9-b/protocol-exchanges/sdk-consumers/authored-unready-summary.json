@@ -1,0 +1,136 @@
+{
+  "mode": "authored-unready",
+  "page_sha256": "1494e653359a23115eb9537c2695ab902faa46d5c153aed38513da54662a9df3",
+  "page_path": "/Users/zackhine/projects/agentpm-project/agentpm-api/docs/v0.2/reference/harness-protocols.mdx",
+  "sdk_version": "0.1.18",
+  "cli": {
+    "path": "/opt/homebrew/bin/agentpm",
+    "version": "agentpm 0.1.48",
+    "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+  },
+  "temporary_root": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-n6_s9813",
+  "correlation": [
+    {
+      "language": "node",
+      "control_requests": [
+        {
+          "method": "initialize",
+          "id": "sdk-1",
+          "request_sequence": 1,
+          "response_sequence": 3
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-2",
+          "request_sequence": 4,
+          "response_sequence": 5
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-3",
+          "request_sequence": 6,
+          "response_sequence": 7
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-4",
+          "request_sequence": 8,
+          "response_sequence": 9
+        },
+        {
+          "method": "preflight",
+          "id": "sdk-5",
+          "request_sequence": 10,
+          "response_sequence": 11
+        },
+        {
+          "method": "start_run",
+          "id": "sdk-6",
+          "request_sequence": 12,
+          "response_sequence": 13
+        },
+        {
+          "method": "shutdown",
+          "id": "sdk-7",
+          "request_sequence": 14,
+          "response_sequence": 15
+        }
+      ],
+      "host_requests": [],
+      "observed_typed_error": {
+        "code": "preflight_not_ready",
+        "message": "preflight is not ready"
+      },
+      "cleanup_shutdown_correlated": true,
+      "source_boundaries": "real CLI, only disposable Loop manifest removed; authored HarnessProtocolError branch executes and reports actual error code"
+    },
+    {
+      "language": "python",
+      "control_requests": [
+        {
+          "method": "initialize",
+          "id": "py-sdk-1",
+          "request_sequence": 1,
+          "response_sequence": 3
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-2",
+          "request_sequence": 4,
+          "response_sequence": 5
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-3",
+          "request_sequence": 6,
+          "response_sequence": 7
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-4",
+          "request_sequence": 8,
+          "response_sequence": 9
+        },
+        {
+          "method": "preflight",
+          "id": "py-sdk-5",
+          "request_sequence": 10,
+          "response_sequence": 11
+        },
+        {
+          "method": "start_run",
+          "id": "py-sdk-6",
+          "request_sequence": 12,
+          "response_sequence": 13
+        },
+        {
+          "method": "shutdown",
+          "id": "py-sdk-7",
+          "request_sequence": 14,
+          "response_sequence": 15
+        }
+      ],
+      "host_requests": [],
+      "observed_typed_error": {
+        "code": "preflight_not_ready",
+        "message": "preflight is not ready"
+      },
+      "cleanup_shutdown_correlated": true,
+      "source_boundaries": "real CLI, only disposable Loop manifest removed; authored HarnessProtocolError branch executes and reports actual error code"
+    }
+  ],
+  "authored_titles": [
+    "Control a Harness Session",
+    "Handle an approval request"
+  ],
+  "authored_snippet_sha256": {
+    "Control a Harness Session": {
+      "typescript": "f2d3659b7ddc07af2d02106fa4deae5578d83076cb7cfe24edbe95211dd6bd54",
+      "python": "cb3877c9001e08266c98fbded0aaab70c2b418821ff43e7012742da986ea2b5f"
+    },
+    "Handle an approval request": {
+      "typescript": "0e36475facffae7f779840ff9112fa7e9e2fa734f72d210749a447f3ee610463",
+      "python": "a969719eda17a4cab237be53157036fbc0a225f363d984f578d1c199ce6021e7"
+    }
+  }
+}

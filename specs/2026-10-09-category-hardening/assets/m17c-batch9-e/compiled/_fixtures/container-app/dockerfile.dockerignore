@@ -1,0 +1,8 @@
+*
+!dockerfile
+!package.json
+!package-lock.json
+!agent.json
+!agent.lock
+!readme.md
+!app.mjs

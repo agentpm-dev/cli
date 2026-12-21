@@ -1,0 +1,350 @@
+---
+title: "Harness protocols"
+description: "Harness machine, process-service, Tool, Knowledge, embedding and MCP wire contracts."
+scaffold: false
+---
+
+# Harness protocols
+
+Harness machine and process-service versions are **1**; Tool result `schema_version` is **1**. IDs are opaque: preserve them exactly and correlate by ID, not line order. See [Harness configuration](harness-config) for descriptors and [Harness SDK](sdk/harness) for client APIs. Practical integrations belong in [Run](../run/choose-integration) and [Custom providers](../run/providers).
+
+## Harness Machine Protocol
+
+`agentpm harness --machine` uses persistent stdin/stdout, one UTF-8 JSON object per newline. Flush each frame. Stdout carries protocol frames only; diagnostics belong on stderr. `--json` conflicts with `--machine`. There is no length-prefixed or HTTP framing on this channel.
+
+| Envelope field | Type / requirement            | Meaning                                                                               |
+| -------------- | ----------------------------- | ------------------------------------------------------------------------------------- |
+| `protocol`     | required string               | `agentpm-harness-machine`                                                             |
+| `version`      | required integer              | Exactly `1`; other versions fail validation.                                          |
+| `kind`         | required string               | `request`, `response`, `event`, `error`                                               |
+| `id`           | optional string               | Correlation ID; use a unique ID for requests requiring a response.                    |
+| `method`       | string, required for requests | Control method, `host_service`, or event label. Responses omit it.                    |
+| `payload`      | JSON, defaults null           | Method-specific request/result/event data. Machine responses use payload, not result. |
+| `error`        | object on error frames        | Required string `code` and `message`; payload is null.                                |
+
+### Control operations
+
+All operations below are client → Harness `kind: request`. Unused payloads may be `{}`. Harness emits an initial `method: preflight` event with `{status, report}` before initialization. A Session supports successive Runs, with at most one active Run.
+
+| Method                  | Request payload                                                                                                  | Terminal response / error                                                                                                                                                                                                                                                                                               |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `initialize`            | No required fields                                                                                               | `{session:{protocol,version},preflight,mcp_exports,required_host_services}`. Sets initialized state. Required services are `{role,registry_id}` entries.                                                                                                                                                                |
+| `register_host_service` | `role` and `registry_id` strings (`id` accepted as registry alias); live `capabilities` object, optional `ready` | `{registered:true,service:{role,registry_id},active,reason}`; invalid/unconfigured/insufficient advertisements return `host_registration_failed`. SDK-supplied Hooks and approval can be registered when not configured in the file.                                                                                    |
+| `preflight`             | No required fields                                                                                               | `{report,mcp_exports}`; active Run returns `run_active`. Report is the Session plan, with refreshed export state, not a new Run.                                                                                                                                                                                        |
+| `start_run`             | `input` string; CLI `--input` is fallback                                                                        | `{status,output,report}` after the Run finishes. Requires initialize, ready preflight and all required host services. Errors: `not_initialized`, `preflight_not_ready`, `host_service_not_registered`, `session_busy`, `run_failed`. Missing input is a command error; do not rely on a typed per-request error for it. |
+| `cancel_run`            | No required fields                                                                                               | `{accepted:true,status:"cancelled"}` acknowledges cancellation; the Run's separate terminal response still completes. Cancellation interrupts host-service waits and is observed at engine boundaries.                                                                                                                  |
+| `memory_operation`      | Required `package`, `operation` strings; optional `current_resolved_scope` map of strings, defaults `{}`         | Active Run only. Queued until an engine yield point; uses trusted resolved scope and returns the operation result. Only one operation control may be pending/in flight.                                                                                                                                                 |
+| `shutdown`              | No required fields                                                                                               | `{shutdown:true}`; stops Session exports and closes the Session. While a Run is active, generic control handling returns `run_active`; cancel and await terminal completion first.                                                                                                                                      |
+
+Idle `memory_operation` returns `memory_operation_no_active_run`. Active operation errors include `memory_operation_invalid_request`, `memory_operation_busy`, `memory_operation_cancelled`, `memory_operation_failed` and engine-specific control errors such as scope mismatch. Queuing does not bypass phase access, approval or operation eligibility.
+
+Malformed JSON produces `malformed_json`; wrong protocol/version/kind or missing method produces `protocol_error`; unknown idle method produces `unknown_method`. Host stdin closure and host timeout fail outstanding service work. There is no whole-Run timeout property in this protocol; configured action/service timeouts and runtime ceilings bound execution.
+
+Compact validated control exchange (one frame per line):
+
+```jsonl
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"close-1","method":"shutdown","payload":{}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"response","id":"close-1","payload":{"shutdown":true}}
+```
+
+### Host-service exchange
+
+Harness → client requests use `method: host_service`; their payload is `{role,registry_id,method,payload}`. The inner payload is the role request documented below. Answer with a machine `response` carrying the result in outer `payload`, or `error` carrying `{code,message}`, preserving the outer ID. These executable requests bypass trace content redaction. Registered capabilities are validated separately from ordinary response data.
+
+```jsonl
+{"protocol":"agentpm-harness-machine","version":1,"kind":"request","id":"host-approval-controller-1","method":"host_service","payload":{"role":"approval","registry_id":"controller","method":"request_approval","payload":{"checkpoint":{"id":"review","type":"approval","before_phase":"execute","on_reject":"$abort"}}}}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"response","id":"host-approval-controller-1","payload":{"decision":"approve"}}
+```
+
+Host requests use implementation `request_timeout_ms` (default 120000 ms); approval can override it. Unrelated frames can interleave while waiting. A concurrent `start_run` receives `session_busy` without blocking the current host response. Cancellation does not promise remote rollback of already-issued work.
+
+### Events and terminal results
+
+`method: harness_event` wraps the event in machine `payload`. Event schema version is 1. Events are observational; no event substitutes for a correlated control response. The channel streams lifecycle/action events, not model token deltas.
+
+| Event field                                                         | Type / requirement                                        |
+| ------------------------------------------------------------------- | --------------------------------------------------------- |
+| `schema_version`                                                    | Required integer, `1`                                     |
+| `event_id`, `session_id`                                            | Required opaque strings                                   |
+| `session_sequence`                                                  | Required unsigned integer; orders events within a Session |
+| `timestamp`                                                         | Required RFC3339 UTC timestamp                            |
+| `event_type`                                                        | Required stable snake_case event name                     |
+| `run_id`, `phase_execution_id`, `correlation_id`, `parent_event_id` | Optional strings                                          |
+| `run_sequence`                                                      | Optional unsigned integer; per-Run ordering               |
+| `payload`                                                           | Required tagged object, discriminated by `payload_type`   |
+
+| `payload_type`          | Fields besides the discriminator                                                      |
+| ----------------------- | ------------------------------------------------------------------------------------- |
+| `empty`                 | None                                                                                  |
+| `lifecycle`             | `message` string; optional `fields` JSON map                                          |
+| `service`               | `service`, `status` strings; optional `fields` map                                    |
+| `preflight`             | `status`; integer `fatal_count`, `warning_count`, `suppressed_count`, `pending_count` |
+| `phase`                 | `phase_id` string; optional `outcome`, `transition_to` strings and JSON `output`      |
+| `phase_output_fallback` | `phase_id`, `phase_execution_id`, `status`, `source` strings                          |
+| `action`                | `action_kind`, `identity`, `status` strings; optional `fields` map                    |
+| `content`               | `label` string and JSON `content`                                                     |
+| `usage`                 | `run_usage`, `session_usage` objects                                                  |
+| `terminal`              | `status`; optional JSON `output`                                                      |
+
+Terminal status is `ended`, `handed_off`, `aborted`, `failed`, `cancelled`, `limit_reached` or `approval_required`. Output is JSON or null; it is distinct from assistant transcript content. The terminal report includes schema version, Session/Run IDs, package identities, runtime selection/source, phase/action summaries, scopes, usage, diagnostics and persistence/MCP state. See [Understand Runs](../run/understand-runs) for reports and [Harness SDK](sdk/harness) for result types.
+
+Usage includes model/action/Tool/retry/Knowledge/Memory/embedding counts, optional duration, token counts and cost. Unknown token/cost observations remain null; they are not zero-cost promises. Content is subject to configured `none`, `redacted` or `full` policy even when persisted tracing is disabled.
+
+### Event names
+
+The version-1 event vocabulary is listed below. Emission depends on work performed; clients should not require every event on every Run.
+
+| Family       | Event types                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| session      | `session_starting`, `session_started`, `session_usage_updated`, `session_stopping`, `session_stopped`                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| service      | `service_starting`, `service_handshaking`, `service_ready`, `service_unhealthy`, `service_restarting`, `service_failed`, `service_stopped`                                                                                                                                                                                                                                                                                                                                                                                           |
+| preflight    | `preflight_completed`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| run          | `run_started`, `run_completed`, `run_failed`, `run_cancelled`, `run_limit_reached`, `run_approval_required`                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| consumer     | `consumer_context_loaded`, `consumer_context_unavailable`                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| phase        | `phase_enter_requested`, `phase_started`, `phase_result_ready`, `phase_output_fallback`, `phase_failed`                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| effective    | `effective_phase_computed`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| prompt       | `prompt_prepared`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| model        | `model_runtime_request_prepared`, `model_request_started`, `model_request_completed`, `model_request_failed`, `model_repair_requested`                                                                                                                                                                                                                                                                                                                                                                                               |
+| semantic     | `semantic_action_proposed`, `semantic_action_rejected`, `semantic_action_completed`                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| outcome      | `outcome_proposed`, `outcome_selected`, `outcome_invalid`                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| transition   | `transition_selected`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| loop         | `loop_limit_reached`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| tool         | `tool_candidates_computed`, `tool_invoked`, `tool_retrying`, `tool_completed`, `tool_failed`                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| skill        | `skill_activated`, `skill_resource_requested`, `skill_resource_loaded`, `skill_resource_failed`                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| knowledge    | `knowledge_surface_ready`, `knowledge_surface_unavailable`, `knowledge_request_started`, `knowledge_retrieved`, `knowledge_failed`                                                                                                                                                                                                                                                                                                                                                                                                   |
+| embedding    | `embedding_request_started`, `embedding_request_completed`, `embedding_request_failed`                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| memory       | `memory_surface_ready`, `memory_surface_unavailable`, `memory_read_started`, `memory_read_completed`, `memory_read_failed`, `memory_write_started`, `memory_write_completed`, `memory_write_failed`, `memory_write_review_started`, `memory_write_review_completed`, `memory_write_review_skipped`, `memory_write_review_failed`, `memory_trigger_evaluated`, `memory_operation_eligible`, `memory_operation_started`, `memory_operation_source`, `memory_operation_output`, `memory_operation_completed`, `memory_operation_failed` |
+| hook         | `hook_started`, `hook_completed`, `hook_rejected`, `hook_failed`                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| approval     | `approval_requested`, `approval_approved`, `approval_denied`, `approval_failed`                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| mcp          | `mcp_surface_starting`, `mcp_surface_ready`, `mcp_surface_failed`, `mcp_surface_stopped`, `mcp_import_connected`, `mcp_import_failed`, `mcp_tool_invoked`, `mcp_tool_completed`, `mcp_tool_failed`                                                                                                                                                                                                                                                                                                                                   |
+| cancellation | `cancellation_requested`, `cancellation_completed`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+
+## Common Process-Service Protocol
+
+A configured process is persistent, using newline-delimited UTF-8 JSON over stdin/stdout. Its human diagnostics go to stderr. This channel uses `agentpm-service`, version `1`; it is distinct from both machine control and MCP. The engine calls one role-specific method and expects a complete result, not token streaming.
+
+| Envelope field        | Type / requirement                                | Meaning                                                                      |
+| --------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `protocol`, `version` | Required string/integer                           | `agentpm-service`, `1`                                                       |
+| `kind`                | Required string                                   | `initialize`, `initialized`, `request`, `response`, `event`, `error`         |
+| `id`                  | Optional string in type; required for correlation | Echo the request ID on its response.                                         |
+| `service`             | Required string                                   | `model`, `embedding`, `hook`, `knowledge`, `memory`, `approval`              |
+| `method`              | String on requests                                | `initialize` or role method                                                  |
+| `payload`             | JSON, defaults null                               | Request data; also accepted as fallback response data when result is absent. |
+| `result`              | JSON on success                                   | Typed role result.                                                           |
+| `error`               | Object on `kind: error`                           | `code`, `message` strings; `retryable` boolean defaults false.               |
+
+Harness first sends `kind: initialize`, `method: initialize`, payload `{role,registry_id,protocol_version:1,...roleData}`. Success is `kind: initialized` (the reader also accepts `response`). Model roleData includes model ID; Hook data includes requested Hook names; Knowledge/Memory data includes installed package realization requirements. Consumers check live readiness and role-specific capabilities. These checks are role-specific, not a universal requirement that every response echo a role field.
+
+```jsonl
+{"protocol":"agentpm-service","version":1,"kind":"initialize","id":"approval-controller-1","service":"approval","method":"initialize","payload":{"role":"approval","registry_id":"controller","protocol_version":1}}
+{"protocol":"agentpm-service","version":1,"kind":"initialized","id":"approval-controller-1","service":"approval","result":{"ready":true,"capabilities":{"request_approval":true}}}
+```
+
+The reader validates protocol/version before correlation, skips unrelated IDs, and accepts a matching `initialized`/`response` or typed `error`. Although the envelope permits `event`, the current synchronous reader does not consume a matching-ID event as progress: it fails that request. Avoid emitting service progress frames on the response ID; there is no streaming service-result contract. An event never replaces a required response.
+
+Startup timeout defaults to 15000 ms and request timeout to 120000 ms. Failed requests mark service unhealthy and may restart it within the cumulative restart budget (default one attempt, 250 ms backoff). Restart reinitializes the child; it does not replay the failed request. Dropping the service kills and waits for its child. No `shutdown` service method is required.
+
+### Model generation
+
+`model.generate` request payload is `{selection,request}`. Selection has `provider`, `model` strings and provider JSON `options`. The canonical request has required `runtime`, `prompt`, `run_id`, `phase_execution_id`, `phase_id`, `phase_objective`, `run_input`, `prior_phase_results`, `transcript`, `effective_phase`; nullable `model` and `repair_feedback`; `ordered_turns` defaults to `[]`. Runtime and effective phase encode the resolved authorized package context; preserve their canonical action identities instead of inventing provider tool names.
+
+The result is `ModelTurn`: required `actions` array and optional `assistant_content` (string or null); optional/default `usage`, `finish_reason` (string/null), `provider_metadata` map. Each action is a typed semantic proposal, not arbitrary executable code. Initialization advertises boolean `semantic_actions`, `structured_output`, `multimodal_input`, `usage_reporting`, and optional positive `context_window_tokens`; identity mismatches and inadequate model capabilities fail readiness. See [semantic action proposals](#semantic-action-proposals) for action fields, the pinned [model request types](https://github.com/agentpm-dev/cli/blob/v0.1.48/crates/agentpm-cli/src/harness_runtime/model.rs) for nested runtime/prompt/turn shapes, and [Harness SDK](sdk/harness) for callbacks.
+
+### Semantic action proposals
+
+Each `actions` element requires `id` (opaque string) and `action` (discriminated object). Optional `provider_call_id` and `provider_alias` are strings; optional `provider_arguments` is JSON. These correlate provider-native calls with canonical identities. Missing action/id or unknown action type fails ModelTurn decoding.
+
+| `action.type`                 | Required fields                                                                            | Optional/default fields                                                                                                                   |
+| ----------------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `agent_pm_tool`               | `tool` string, JSON `arguments`                                                            | None                                                                                                                                      |
+| `external_mcp_tool`           | `server`, `tool` strings, JSON `arguments`                                                 | None                                                                                                                                      |
+| `skill_resource_read`         | `skill`, `resource` strings                                                                | None                                                                                                                                      |
+| `knowledge_request`           | `package` string                                                                           | `mode` context_document/vector_query; `document`, `query` strings; integer `top_k`; numeric `score_threshold`; boolean `return_citations` |
+| `memory_read`                 | `package`, `space` strings; `mode` key/filter/chronological/full_text/semantic             | `record_id`, `record_type`, `query` strings; integer `limit`; JSON map `filter` defaults `{}`                                             |
+| `memory_write`                | `package`, `space`, `record_type` strings; `operation` create/upsert/update/delete/archive | `record_id` string; JSON `content`                                                                                                        |
+| `phase_completion`            | Type discriminator only                                                                    | `outcome` string/null and JSON `output` are optional                                                                                      |
+| `persistence_review_complete` | Type discriminator only                                                                    | None                                                                                                                                      |
+
+The literal Tool discriminator is `agent_pm_tool`, derived from Rust's snake_case serialization. Proposals are checked against the current EffectivePhase: serialization alone grants no access.
+
+Compact service result, including an omitted optional assistant_content:
+
+```json
+{
+  "actions": [
+    {
+      "id": "finish",
+      "action": {
+        "type": "phase_completion",
+        "outcome": "complete",
+        "output": { "message": "hello" }
+      }
+    }
+  ]
+}
+```
+
+### Hooks
+
+The service method is the Hook name, not a generic `invoke`. Payload is `{hook:<name>,input:<typed input>}`. Result requires `decision: "continue"` with optional typed `patch` (defaults `{}`), or `decision: "reject"` with optional string `reason`. Unknown decisions and patch fields fail decoding. A policy rejection is distinct from an implementation failure governed by `failure_policy`.
+
+| Method                      | Input fields                                                                                                                                                                       | Allowed patch fields                                                                                |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `before_model_request`      | `run_id`, `phase_execution_id`, `phase`, `sections`; optional `model`, `repair_feedback`                                                                                           | `context_sections` array of `{title,content}` strings; `provider_options` JSON map                  |
+| `before_tool_selection`     | `phase`, `candidates` array of `{canonical_id,description,source}` strings                                                                                                         | `candidate_ids` string array; may reorder/remove existing candidates only                           |
+| `before_tool_call`          | `phase_id`, `tool` strings; JSON `arguments`                                                                                                                                       | JSON `arguments`                                                                                    |
+| `before_knowledge_request`  | `phase_id` string, `request` Knowledge request                                                                                                                                     | `document`, `query` strings; integer `top_k`; number `score_threshold`; boolean `return_citations`  |
+| `after_knowledge_retrieval` | `phase_id`, Knowledge `result`                                                                                                                                                     | string `content`; `results` array of `{chunk_id,source_id,text?}`; identity/score cannot be changed |
+| `before_memory_read`        | `phase_id`, `package`, `space` strings; JSON `scope`; `retrieval_modes` string array; optional `record_id`, `record_type`, `query`, `mode` strings, JSON `filter`, integer `limit` | `query`, `mode` strings, JSON `filter`, integer `limit` within authorization                        |
+| `before_memory_write`       | `phase_id`, `package`, `space`, `operation`, `record_type` strings; optional `record_id`; JSON `scope`, `content`                                                                  | JSON `content`                                                                                      |
+| `before_memory_operation`   | `phase_id`, `package`, `operation` strings; JSON `scope`, `source_summary`                                                                                                         | string `model_guidance`                                                                             |
+
+Hook `phase` is `{phase_id,phase_objective,completion}`; model sections are `{number,title,content,mutable}`. Patches add bounded context/options or narrow existing capabilities; they cannot mutate immutable system/package instructions or trusted scope identity.
+
+### Approval
+
+`approval.request_approval` receives `{checkpoint}` with installed Loop checkpoint fields (`id`, `type`, `before_phase`, `on_reject` strings). Initialization accepts `request_approval` or its alias `approval` (canonical key wins); an omitted or null capability advertisement defaults to approval enabled and cancellation disabled. Explicit false approval support fails validation. Optional cancellation capability does not imply rollback. Result `decision` accepts `approve`/`approved`, `deny`/`denied`, or `pending` (also the default when absent). Unknown decision values fail decoding; failures arise from transport or decoding rather than a `failure` wire decision. The controller timeout is selected by [approval configuration](harness-config#approvals).
+
+### Memory runtime
+
+Memory methods use installed package and Blueprint identities, trusted resolved scopes and RFC3339 `now`. They are not SQL/database provisioning APIs. The common payload is `{request:<typed request>}` except the additional state in `store_operation_state`.
+
+| Method                  | Request fields                                                                                                                                                          | Result fields                                                                                                  |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `read`                  | `package`, `package_version`, `space`, `scope`, retrieval `mode`, `now`; optional `record_id`, `record_type`, `query`, integer `limit`; JSON-map `filter` defaults `{}` | `ok`, package/version/space/mode; `records` defaults `[]`; optional `count`, embedding/vector metrics, `error` |
+| `write`                 | package/version/space, `space_model`, `record_type`, `schema_version`, `scope`, `operation`, `provenance`, `now`; optional `record_id`, JSON `content`                  | `ok`, package/version/space/operation; optional `record_id`, `record`, `error`                                 |
+| `count`                 | package/version/space/scope/now; optional record_type                                                                                                                   | `ok`, package/version/space, integer `count`, optional error                                                   |
+| `load_operation_state`  | package/version/operation/scope/now                                                                                                                                     | `ok`, package/version/operation; optional `state`, error                                                       |
+| `store_operation_state` | `{request:{package,package_version,operation,scope,now},state:<operation-state>}`                                                                                       | `ok`, package/version/operation; optional error                                                                |
+| `commit_lifecycle`      | package/version/operation/now; optional `trigger_precondition`; `expected_sources`, `output_writes`, `source_mutations` arrays; `operation_state`                       | `ok`, package/version/operation; `output_record_ids`, `source_record_ids` default `[]`; optional error         |
+
+Package/version fields are strings, `scope` is a map of strings, and write `operation` is `create`, `upsert`, `update`, `delete` or `archive`. Result errors have string `code`/`message`; mismatched identity, mode/operation or malformed records are rejected. Initialization advertises support for the requested Blueprint space models, retrieval modes and lifecycle capabilities. Atomic lifecycle commit is a capability requirement, not inferred from supporting individual writes. Nested stored record/state/batch semantics belong to [Memory contracts](memory-contracts).
+
+## Knowledge runtime and embedding services
+
+`knowledge.retrieve` takes the following request directly as payload (no `request` wrapper). An explicit external mapping must attest exact installed package/version/corpus. A provider that cannot realize it remains unavailable; Harness does not silently switch to local retrieval.
+
+| Request field        | Type / requirement                                 |
+| -------------------- | -------------------------------------------------- |
+| `package`, `version` | Required strings                                   |
+| `mode`               | Required `context_document` or `vector_query`      |
+| `document`           | Optional string; selects document for context mode |
+| `query`              | Optional string; query text for vector mode        |
+| `top_k`              | Optional positive integer                          |
+| `score_threshold`    | Optional number                                    |
+| `return_citations`   | Optional boolean                                   |
+
+Result requires `ok` boolean and matching `package`, `version`, `mode`. Optional `document`, `query`, `content` are strings. `results` and `citations` default to empty arrays. `error`, when present, has `code`, `message`, optional/default-false `retryable`.
+
+Retrieval results contain required integer `rank`, numeric `score`, string `chunk_id`/`source_id`; optional strings `source_title`, `source_uri`, `text` and JSON `chunk_metadata`/`source_metadata`. Citations contain required string `chunk_id`, `source_id`; optional string `title`, `uri`.
+
+`embedding.embed` receives required strings `provider`, `model`, `text`, positive integer `dimensions`, boolean `normalized`. Result is a finite numeric vector array or object with `vector`/`values`; length must match dimensions and normalized spaces require valid normalization. The embedding service parser validates vector values, length and unit norm (tolerance 0.01); response identity metadata is not checked here. Identity matching occurs against the initialization advertisement. Initialization advertises `embedding_spaces` (also accepts `spaces`, or nested capabilities.embedding_spaces) with matching provider/model/dimensions/normalized identities. A registered embedder does not automatically match every model.
+
+```jsonl
+{"protocol":"agentpm-service","version":1,"kind":"request","id":"embedding-local-2","service":"embedding","method":"embed","payload":{"provider":"custom","model":"two-d","dimensions":2,"normalized":true,"text":"hello"}}
+{"protocol":"agentpm-service","version":1,"kind":"response","id":"embedding-local-2","service":"embedding","result":{"vector":[1,0],"provider":"custom","model":"two-d","dimensions":2}}
+```
+
+## agentpm run --machine
+
+Tool machine mode emits one JSON result and exits. It is not a persistent service protocol. Input is normal JSON through `--input`, `--input-file` or stdin; the installed Tool's declared runner, input/output schemas, timeout, environment projection and process lifecycle still apply.
+
+| Result  | Required fields                                                                                              |
+| ------- | ------------------------------------------------------------------------------------------------------------ |
+| Success | `schema_version:1`, `status:"success"`, `tool:{package,version}` strings, JSON `output`                      |
+| Error   | `schema_version:1`, `status:"error"`, `error:{category,message}` strings; nonzero exit and stderr diagnostic |
+
+Runner categories include `resolution`, `runtime`, `schema`, `timeout`, `output_limit`, `malformed_output`, `subprocess_failure`, `other`. Parser failures before entering command execution use the CLI's usage error path rather than this envelope. See [Run CLI](cli/run) for exact invocation and [Tool execution](tool-execution) for process constraints.
+
+```json
+{
+  "schema_version": 1,
+  "status": "success",
+  "tool": { "package": "@fixture/echo", "version": "1.0.0" },
+  "output": { "message": "hello" }
+}
+```
+
+### SDK Tool requests
+
+The SDKs use the internal `--sdk-request` transport with `--machine` and the selected invocation timeout. Stdin contains one JSON document with these fields; stdout uses the same result envelope shown above.
+
+| Field            | Type           | Contract                                                           |
+| ---------------- | -------------- | ------------------------------------------------------------------ |
+| `schema_version` | integer        | Required; exactly `1`.                                             |
+| `input`          | JSON           | Required; the Tool's input value.                                  |
+| `environment`    | map of strings | Required; environment values prepared by the SDK.                  |
+| `tool_directory` | string         | Required; absolute directory of the exact selected installed Tool. |
+
+Unknown fields, unsupported request versions and non-absolute Tool directories are rejected. This transport conflicts with `--input` and `--input-file`; installed-target, runtime and schema checks still apply. It is SDK transport, not a separate public Tool execution command.
+
+## Knowledge Query Machine Behavior
+
+`agentpm knowledge query ... --json` is a one-shot query command, not `agentpm-service`. It validates the built vector artifact and default `agentpm-local` exact index, including embedding metadata, paths and corpus/chunks/sources/vectors hashes. Stale or unsupported metadata fails with rebuild guidance. No automatic provider embedding occurs merely because query text was supplied.
+
+The query vector comes from `--vector-json <file|->` or an explicit `--embedding-command` plus query text. The adapter is a one-shot executable, parsed into literal arguments (not a shell pipeline), run from the package directory. Stdin is one JSON document followed by EOF:
+
+```json
+{
+  "text": "hello",
+  "embedding": {
+    "provider": "custom",
+    "model": "two-d",
+    "dimensions": 2,
+    "metric": "cosine",
+    "normalized": true
+  }
+}
+```
+
+Stdout must be one complete JSON vector array or object with `vector`/`values`; optional `provider`, `model`, `dimensions` may be top-level or nested under `embedding`. Top-level metadata wins. Numeric finite values, length and provided identity metadata are validated. Nonzero exit, malformed JSON, mismatch, output overflow and timeout fail; stderr is diagnostic, not a response.
+
+Production adapter timeout is 10000 ms (native tests shorten it to 1000 ms); stdout limit is 1 MiB and stderr limit 64 KiB. Timeout/overflow terminates the child process group on Unix. This adapter has no service initialization, registry ID, event stream or restart contract.
+
+JSON query results include `target`, `name`, `version`, `mode`, `query` metadata (`algorithm`, `metric`, `normalized`, `include_text`, `include_metadata`), and `results`. Rows contain zero-based corpus `row`, `score`, `chunk_id`, `source_id`, nullable `source_title`, `source_uri`, `text`, `chunk_metadata`, `source_metadata`. Top-k and threshold control selection rather than appearing as response fields. Text and metadata are opt-in with `--include-text` / `--include-metadata`. Ranking and result count follow top-k/threshold settings. See [Knowledge CLI](cli/knowledge) and [Knowledge formats](knowledge-formats).
+
+## agentpm serve --mcp --machine
+
+There are two channels: stdout emits lifecycle JSONL; HTTP serves MCP JSON-RPC. Machine stdout is not an MCP request endpoint. The server supports POST `/mcp` and POST `/`; GET `/` returns a human label. HTTP JSON responses use JSON-RPC 2.0 with the original request ID; the supported MCP version is `2025-06-18`.
+
+| MCP method                  | Request params                                         | Response                                                                                                           |
+| --------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `initialize`                | Object                                                 | `protocolVersion`, `capabilities:{tools:{listChanged:false}}`, `serverInfo:{name:"agentpm",version:<CLI version>}` |
+| `notifications/initialized` | Object or omitted                                      | HTTP 204, no response body                                                                                         |
+| `tools/list`                | Object or omitted                                      | `{tools:[{name,description,inputSchema,...}]}`; names come from discovery, not assumed package basenames           |
+| `tools/call`                | Required string `name`; JSON `arguments` defaults `{}` | `content:[{type:"text",text:<serialized Tool output>}]`, `isError:false`                                           |
+
+```jsonl
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{"listChanged":false}},"serverInfo":{"name":"agentpm","version":"0.1.48"}}}
+```
+
+JSON-RPC errors include `-32600` invalid request/version, `-32601` unsupported method, `-32602` invalid params/unknown tool, and runner-derived/internal failures. JSON-RPC application errors are returned in HTTP 200 bodies; malformed HTTP JSON can fail at HTTP extraction. This implementation does not expose resources/prompts, subscriptions, token streaming or SSE responses.
+
+### MCP machine events
+
+Each stdout frame has required `schema_version:1`, `protocol:"agentpm-mcp-machine"`, `version:1`, `event` string, RFC3339 `timestamp`, and `fields` object.
+
+| Event                                      | Fields                                           |
+| ------------------------------------------ | ------------------------------------------------ |
+| `starting`                                 | `host`, `port`, `tools`                          |
+| `ready`                                    | Bound `host`, `port`, `endpoint`, `tools`        |
+| `tool_call_started`, `tool_call_completed` | `call_id`, `mcp_name`, `identity`                |
+| `tool_call_failed`                         | Same identity fields plus `error:{code,message}` |
+| `stopped`                                  | `reason:"server_stopped"`                        |
+| `error`                                    | `stage`, `message` for startup/server failures   |
+
+`tools` entries are `{mcp_name,identity,version}` strings. Wait for `ready` before using the endpoint; startup can fail after `starting`. `call_id` correlates machine call events independently of HTTP request IDs.
+
+### Harness MCP imports and exports
+
+Imports call `initialize`, `tools/list`, `tools/call` directly over MCP HTTP JSON or stdio JSON lines. HTTP request timeout is 120000 ms; stdio uses configured startup/request timeouts and restart policy. Current import initialization sends empty params. Do not assume a full general-purpose MCP session negotiation, notification multiplexing or SSE consumer. A failed stdio call may restart/reinitialize the child for subsequent work, but does not replay the failed call.
+
+Import scope and Tool allowlists restrict phase-visible actions. Agent-authored exports are Session-owned: TUI/machine Sessions keep them while open; headless keeps them only for one invocation. Calls overlapping a Run are separate Session activity, and final reports retain export state/activity. This lifecycle does not turn every exported call into an action in the active Run. See [MCP guide](../run/mcp).
+
+## Protocol Stability Rules
+
+Use version gates, opaque IDs, explicit capabilities and typed failures. Keep secrets in projected environment/header sources rather than initialization metadata. Preserve the distinction between schema/transport success, provider readiness and successful execution. A process/host mapping never silently falls back to another backend. For compatibility, follow [version-pinned CLI sources](https://github.com/agentpm-dev/cli/tree/v0.1.48/crates/agentpm-cli/src) and validate both the enclosing protocol and the role payload.
+
+**Tested with:** CLI **0.1.48**.

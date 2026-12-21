@@ -1,0 +1,29 @@
+{
+  "before_sha256": "97da903870d9a7396977a5530430a035d08e8e83944a8b4bdea7cac90dab3c96",
+  "final_mdx_sha256": "8b6544d66baaa5b26eb7bf015da5de54d79d907e3e0dccc6ed10520bbdb56737",
+  "nested_sections": [
+    "Provider registries",
+    "Process implementation",
+    "Host implementation",
+    "Restart policy",
+    "Limit fields",
+    "Hook binding",
+    "Package runtime mapping",
+    "Embedding match",
+    "Embedding identity",
+    "Local Memory",
+    "Semantic Memory",
+    "Write review",
+    "Stdio import",
+    "HTTP import",
+    "Import scope",
+    "HTTP header value",
+    "MCP exports",
+    "Approval controller",
+    "Branding"
+  ],
+  "all_code_fences_byte_identical": true,
+  "all_tables_byte_identical": true,
+  "heading_names_and_ids_unchanged": true,
+  "change": "Use H3 for child definitions beneath their existing H2 section; shared implementation descriptors remain their own parent."
+}

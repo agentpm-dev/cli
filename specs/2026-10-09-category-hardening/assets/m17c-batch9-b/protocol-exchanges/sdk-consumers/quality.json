@@ -1,0 +1,38 @@
+[
+  {
+    "argv": [
+      "agentpm-sdk-python/.venv/bin/ruff",
+      "check",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/relay.py",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/verify_consumers.py"
+    ],
+    "exit": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17c-batch5-quality/bin/python",
+      "-m",
+      "black",
+      "--check",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/relay.py",
+      "/Users/zackhine/projects/agentpm-project/agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/verify_consumers.py"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "All done! \u2728 \ud83c\udf70 \u2728\n2 files would be left unchanged.\n"
+  },
+  {
+    "argv": [
+      "node",
+      "agentpm-web/node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/sdk-examples.md",
+      "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/VERIFICATION.md"
+    ],
+    "exit": 0,
+    "stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+    "stderr": ""
+  }
+]

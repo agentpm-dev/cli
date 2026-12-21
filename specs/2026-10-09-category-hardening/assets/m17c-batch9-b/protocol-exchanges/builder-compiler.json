@@ -1,0 +1,204 @@
+{
+  "id": "reference.harness-protocols",
+  "slug": "reference/harness-protocols",
+  "title": "Harness protocols",
+  "scaffold": false,
+  "headings": [
+    {
+      "id": "harness-protocols",
+      "text": "Harness protocols",
+      "level": 1,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1
+    },
+    {
+      "id": "choose-the-boundary",
+      "text": "Choose the boundary",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 9
+    },
+    {
+      "id": "harness-machine-protocol",
+      "text": "Harness Machine Protocol",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 22
+    },
+    {
+      "id": "control-operations",
+      "text": "Control operations",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 45
+    },
+    {
+      "id": "host-service-exchange",
+      "text": "Host-service exchange",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 153
+    },
+    {
+      "id": "consumer-sdk-handling",
+      "text": "Consumer SDK handling",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 198
+    },
+    {
+      "id": "initialize-open-the-session",
+      "text": "initialize: open the Session",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 247
+    },
+    {
+      "id": "preflight-read-the-nested-report",
+      "text": "preflight: read the nested report",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 339
+    },
+    {
+      "id": "run-await-the-terminal-result",
+      "text": "run: await the terminal result",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 376
+    },
+    {
+      "id": "waitforevent-receive-the-buffered-event",
+      "text": "waitForEvent: receive the buffered event",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 411
+    },
+    {
+      "id": "shutdown-acknowledge-then-release-the-process",
+      "text": "shutdown: acknowledge, then release the process",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 441
+    },
+    {
+      "id": "approval-callback-in-the-application",
+      "text": "Approval callback in the application",
+      "level": 4,
+      "source": "reference/harness-protocols.mdx",
+      "line": 470
+    },
+    {
+      "id": "events-and-terminal-results",
+      "text": "Events and terminal results",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 497
+    },
+    {
+      "id": "event-names",
+      "text": "Event names",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 557
+    },
+    {
+      "id": "common-process-service-protocol",
+      "text": "Common Process-Service Protocol",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 590
+    },
+    {
+      "id": "model-generation",
+      "text": "Model generation",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 654
+    },
+    {
+      "id": "semantic-action-proposals",
+      "text": "Semantic action proposals",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 712
+    },
+    {
+      "id": "hooks",
+      "text": "Hooks",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 737
+    },
+    {
+      "id": "approval",
+      "text": "Approval",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 832
+    },
+    {
+      "id": "memory-runtime",
+      "text": "Memory runtime",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 857
+    },
+    {
+      "id": "knowledge-runtime-and-embedding-services",
+      "text": "Knowledge runtime and embedding services",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 878
+    },
+    {
+      "id": "agentpm-run---machine",
+      "text": "agentpm run --machine",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 952
+    },
+    {
+      "id": "sdk-tool-requests",
+      "text": "SDK Tool requests",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 979
+    },
+    {
+      "id": "knowledge-query-machine-behavior",
+      "text": "Knowledge Query Machine Behavior",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1018
+    },
+    {
+      "id": "agentpm-serve---mcp---machine",
+      "text": "agentpm serve --mcp --machine",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1074
+    },
+    {
+      "id": "mcp-machine-events",
+      "text": "MCP machine events",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1126
+    },
+    {
+      "id": "harness-mcp-imports-and-exports",
+      "text": "Harness MCP imports and exports",
+      "level": 3,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1165
+    },
+    {
+      "id": "protocol-stability-rules",
+      "text": "Protocol Stability Rules",
+      "level": 2,
+      "source": "reference/harness-protocols.mdx",
+      "line": 1198
+    }
+  ]
+}

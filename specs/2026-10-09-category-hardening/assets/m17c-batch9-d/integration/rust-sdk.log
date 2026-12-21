@@ -1,0 +1,48 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running unittests src/lib.rs (target/debug/deps/agentpm_sdk-eef82644b0bd34bc)
+
+running 41 tests
+test models::install::tests::install_dto_supports_explicit_agent_kind ... ok
+test models::install::tests::install_dto_supports_explicit_loop_kind ... ok
+test models::install::tests::install_dto_defaults_missing_kind_to_tool ... ok
+test models::install::tests::install_dto_supports_explicit_profile_kind ... ok
+test models::install::tests::install_dto_supports_explicit_knowledge_kind ... ok
+test models::install::tests::install_dto_supports_explicit_skill_kind ... ok
+test models::install::tests::install_dto_supports_explicit_template_kind ... ok
+test canonical::tests::shared_contract_number_domain_and_timestamp_normalization ... ok
+test artifact::tests::descriptor_uses_canonical_targets_and_explicit_format ... ok
+test provenance::tests::persisted_legacy_v2_attestation_verifies_through_the_consumer_path ... ignored, requires the public proof exported by the disposable PostgreSQL backfill test
+test canonical::tests::shared_rfc8785_vectors_cover_unicode_utf16_sorting_numbers_and_whitespace ... ok
+test artifact::policy::tests::independent_binary_signatures_require_all_checks ... ok
+test artifact::policy::tests::collection_and_classification_share_environment_vocabulary_and_kind_rules ... ok
+test artifact::policy::tests::embedded_inventory_is_valid_and_exhaustively_matchable ... ok
+test provenance::tests::keyset_root_origin_signature_and_validity_are_required ... ok
+test python::tests::fingerprint_records_every_resolution_input ... ok
+test artifact::policy::tests::native_filename_matching_uses_the_shared_suffix_and_literal_fragment_modes ... ok
+test provenance::tests::policy_requires_crypto_instead_of_counts_or_booleans ... ok
+test python::tests::canonical_contract_fixture_matches_cross_language_vector ... ok
+test python::tests::portable_marker_branches_and_all_hashes_are_preserved ... ok
+test models::install::tests::selected_payload_is_exact_first_and_bound_to_complete_inventory ... ok
+test release::tests::manifest_integer_domain_matches_the_registry_jcs_library ... ok
+test release::tests::invalid_release_metadata_and_duplicate_targets_are_rejected ... ok
+test release::tests::schema_target_inventory_matches_the_canonical_target_table ... ok
+test signing::tests::release_author_rejects_invalid_wire_before_signing ... ok
+test python::tests::resolution_rejects_missing_digests_and_overlapping_branches ... ok
+test python::tests::root_coverage_cannot_infer_missing_transitives_without_dependency_edges ... ok
+test signing::tests::typed_author_v1_is_byte_identical_to_original_inline_statement ... ok
+test python::tests::requirements_use_pep508_and_reject_duplicates_conflicts_and_paths ... ok
+test target::tests::target_vocabulary_and_build_mapping ... ok
+test python::tests::recorded_set_is_selected_by_consumer_markers_without_solving ... ok
+test canonical::tests::shared_python_resolution_arrays_normalize_before_jcs ... ok
+test release::tests::shared_release_vectors_have_identical_canonical_bytes_and_digests ... ok
+test signing::tests::release_statements_match_shared_jcs_and_bind_one_logical_release ... ok
+test python::tests::resolution_is_normalized_and_canonical ... ok
+test provenance::tests::original_tool_v1_authors_verify_without_weakening_identity_or_format_checks ... ok
+test provenance::tests::authenticated_provenance_verifies_new_and_existing_legacy_releases ... ok
+test provenance::tests::original_v1_registry_types_verify_without_rewriting_signed_bytes ... ok
+test release::tests::release_digest_binds_every_identity_and_inventory_field ... ok
+test artifact::policy::tests::invalid_inventory_fails_closed ... ok
+test provenance::tests::mutations_of_every_release_binding_fail_verification ... ok
+
+test result: ok. 40 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

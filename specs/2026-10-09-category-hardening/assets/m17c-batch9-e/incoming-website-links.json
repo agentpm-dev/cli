@@ -1,0 +1,272 @@
+[
+  {
+    "file": "src/app/status/page.tsx",
+    "line": 147,
+    "href": "/docs/latest/cli/install#doc-article",
+    "previous_href": "/docs/latest/cli/install#doc-article",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/install-cli",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/explore/CatalogResults.tsx",
+    "line": 153,
+    "href": "/docs/latest/getting-started/build-an-agent",
+    "previous_href": "/docs/latest/getting-started/build-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/build-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/explore/CatalogResults.tsx",
+    "line": 160,
+    "href": "/docs/latest/getting-started/start-from-a-template",
+    "previous_href": "/docs/latest/getting-started/start-from-a-template",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/from-a-template",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/explore/page.tsx",
+    "line": 60,
+    "href": "/docs/latest/getting-started/build-an-agent",
+    "previous_href": "/docs/latest/getting-started/build-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/build-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/explore/page.tsx",
+    "line": 66,
+    "href": "/docs/latest/getting-started/start-from-a-template",
+    "previous_href": "/docs/latest/getting-started/start-from-a-template",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/from-a-template",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/agent-package-management/page.tsx",
+    "line": 555,
+    "href": "/docs/latest/cli/harness",
+    "previous_href": "/docs/latest/cli/harness",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/harness",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/agent-package-management/page.tsx",
+    "line": 573,
+    "href": "/docs/latest/cli/init",
+    "previous_href": "/docs/latest/cli/init",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/init",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/app/agent-package-management/page.tsx",
+    "line": 626,
+    "href": "/docs/latest/getting-started/try-an-agent",
+    "previous_href": "/docs/latest/getting-started/try-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/try-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/HeaderFrame.tsx",
+    "line": 77,
+    "href": "/docs/latest#dt",
+    "previous_href": "/docs/latest/getting-started/introduction#dt",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/Footer.tsx",
+    "line": 84,
+    "href": "/docs/latest#dt",
+    "previous_href": "/docs/latest/getting-started/introduction#dt",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/Footer.tsx",
+    "line": 94,
+    "href": "/docs/latest/sdks/harness#dt",
+    "previous_href": "/docs/latest/sdks/harness#dt",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/sdk/harness",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/ManagementRoles.tsx",
+    "line": 28,
+    "href": "/docs/latest/getting-started/try-an-agent",
+    "previous_href": "/docs/latest/getting-started/try-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/try-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/ManagementRoles.tsx",
+    "line": 38,
+    "href": "/docs/latest/cli/harness",
+    "previous_href": "/docs/latest/cli/harness",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/harness",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/Hero.tsx",
+    "line": 47,
+    "href": "/docs/latest",
+    "previous_href": "/docs/latest/getting-started/introduction",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/StarterPaths.tsx",
+    "line": 57,
+    "href": "/docs/latest/getting-started/try-an-agent",
+    "previous_href": "/docs/latest/getting-started/try-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/try-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/StarterPaths.tsx",
+    "line": 97,
+    "href": "/docs/latest/getting-started/build-an-agent",
+    "previous_href": "/docs/latest/getting-started/build-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/build-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/landing/StarterPaths.tsx",
+    "line": 135,
+    "href": "/docs/latest/getting-started/start-from-a-template",
+    "previous_href": "/docs/latest/getting-started/start-from-a-template",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/from-a-template",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/PackageCliGuidance.tsx",
+    "line": 20,
+    "href": "/docs/latest/cli/install",
+    "previous_href": "/docs/v0.1/cli/install",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/install-cli",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/PackageCliGuidance.tsx",
+    "line": 28,
+    "href": "/docs/latest/cli/publish#upgrade-an-older-publisher",
+    "previous_href": "/docs/v0.1/cli/publish#upgrade-an-older-publisher",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/publish#validation-and-packaged-content",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentRunSetup.tsx",
+    "line": 59,
+    "href": "/docs/latest/advanced/harness-config",
+    "previous_href": "/docs/v0.1/advanced/harness-config",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/harness-config",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentRunSetup.tsx",
+    "line": 67,
+    "href": "/docs/latest/cli/harness#apds-support-and-readiness",
+    "previous_href": "/docs/v0.1/cli/harness#apds-support-and-readiness",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/cli/harness#preflight-output",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/ComponentGetStarted.tsx",
+    "line": 189,
+    "href": "/docs/latest/agent.json/skills",
+    "previous_href": "/docs/v0.1/agent.json/skills",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/components/skills",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/ComponentGetStarted.tsx",
+    "line": 304,
+    "href": "/docs/latest/agent.json/loops#use-in-an-agent-package",
+    "previous_href": "/docs/v0.1/agent.json/loops#use-in-an-agent-package",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/components/loops#scope-and-access-are-different",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/ComponentGetStarted.tsx",
+    "line": 305,
+    "href": "/docs/latest/agent.json/profiles#use-in-an-agent-package",
+    "previous_href": "/docs/v0.1/agent.json/profiles#use-in-an-agent-package",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/components/profiles#participation-in-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/ComponentGetStarted.tsx",
+    "line": 316,
+    "href": "/docs/latest/getting-started/start-from-a-template",
+    "previous_href": "/docs/latest/getting-started/start-from-a-template",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/from-a-template",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentGetStarted.tsx",
+    "line": 112,
+    "href": "/docs/latest/sdks/node",
+    "previous_href": "/docs/v0.1/sdks/node",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/sdk/node",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentGetStarted.tsx",
+    "line": 120,
+    "href": "/docs/latest/sdks/python",
+    "previous_href": "/docs/v0.1/sdks/python",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/sdk/python",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentGetStarted.tsx",
+    "line": 128,
+    "href": "/docs/latest/sdks/harness",
+    "previous_href": "/docs/v0.1/sdks/harness",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/reference/sdk/harness",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/AgentGetStarted.tsx",
+    "line": 147,
+    "href": "/docs/latest/getting-started/try-an-agent",
+    "previous_href": "/docs/latest/getting-started/try-an-agent",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/start/try-an-agent-package",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  },
+  {
+    "file": "src/components/packages/HealthKindDetails.tsx",
+    "line": 134,
+    "href": "/docs/latest/security/package-health",
+    "previous_href": "/docs/v0.1/security/package-health",
+    "current_v0_1_valid": true,
+    "after_promotion": "/docs/v0.2/security/package-health",
+    "policy": "Active product link follows published latest; archived concrete pages and normative links are untouched. Deployed cutover remains a release-band check."
+  }
+]

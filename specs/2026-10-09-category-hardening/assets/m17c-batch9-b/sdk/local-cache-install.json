@@ -1,0 +1,128 @@
+{
+  "exit": 0,
+  "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+  "stderr": "",
+  "requests": [
+    {
+      "path": "/v1/tools/install/resolve",
+      "body": {
+        "items": [
+          {
+            "kind": "tool",
+            "name": "@zack/devwork-copilot",
+            "range": "0.1.11"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "path": "/v1/tools/install/init",
+      "body": {
+        "consumer": {
+          "target": "aarch64-apple-darwin"
+        },
+        "items": [
+          {
+            "integrity": "2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0",
+            "kind": "knowledge",
+            "name": "@zack/devwork-maintainer-guide",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959",
+            "kind": "skill",
+            "name": "@zack/issue-triage-playbook",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9",
+            "kind": "memory",
+            "name": "@zack/devwork-maintainer-state",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b",
+            "kind": "loop",
+            "name": "@zack/devwork-triage-loop",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+            "kind": "tool",
+            "name": "@zack/json-transform",
+            "version": "0.1.2"
+          },
+          {
+            "integrity": "149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5",
+            "kind": "tool",
+            "name": "@zack/summarize-text",
+            "version": "0.1.11"
+          },
+          {
+            "integrity": "cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082",
+            "kind": "agent",
+            "name": "@zack/devwork-copilot",
+            "version": "0.1.11"
+          },
+          {
+            "integrity": "869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7",
+            "kind": "tool",
+            "name": "@zack/github-issues",
+            "version": "0.1.2"
+          },
+          {
+            "integrity": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+            "kind": "profile",
+            "name": "@zack/devwork-maintainer-style",
+            "version": "0.1.1"
+          },
+          {
+            "integrity": "f4e1ea753d75eb3f8c3ff19daab81cda8b9d75e126759d3b6932913a714e003a",
+            "kind": "tool",
+            "name": "@fixture/sdk-echo",
+            "version": "1.0.0"
+          }
+        ],
+        "release_format": "agentpm.package.release.v1"
+      }
+    },
+    {
+      "path": "/149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5"
+    },
+    {
+      "path": "/f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f"
+    },
+    {
+      "path": "/271217f9768735bbd8b0071daeb54bf97a4fe01b2e08c9bcb232e7b5a128cbe9"
+    },
+    {
+      "path": "/0e9b9665182101f6f96ffdd03c7c7977725f3cab31acd3815668832bdef66959"
+    },
+    {
+      "path": "/cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082"
+    },
+    {
+      "path": "/2b44da130675ae34cbf49032c1145e4d2631989cfdff6dd7ad078d4ae1daeef0"
+    },
+    {
+      "path": "/f4e1ea753d75eb3f8c3ff19daab81cda8b9d75e126759d3b6932913a714e003a"
+    },
+    {
+      "path": "/95e6b0cd1bbdc3ed3315d171dee1bddaf3452b83c2b1a9ea6d7c654e92653b5b"
+    },
+    {
+      "path": "/7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031"
+    },
+    {
+      "path": "/869a3e025c943f64a098885d01dad8daa57006935cd543018fb4c5afe84b29b7"
+    },
+    {
+      "path": "/v1/tools/install/finalize",
+      "body": {
+        "session_id": "sdk-local-cache"
+      }
+    }
+  ],
+  "qualification": "Local fixture registry serves unchanged cached published archive bytes with archive digests as legacy fixture integrity; not production release/provenance verification."
+}

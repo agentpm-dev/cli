@@ -1,0 +1,8 @@
+{
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/build_config_tables.py": "ad69cde70aceacd3bd187391a4f02fcff5954038a5f3899eeacb21484d803819",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/check_docs.py": "41830baeaf647908008be90d8a36c4e68dfafa0d637def0d5f6871f31d1cc02a",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/model_service.py": "ad5bd2b2ddd98695c04a3e96e82e267df5fa68ea10d30e7d9dcf415a205eb118",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/verify.py": "3aaa3b056e7e68e1accb6538330c1663c524a4781c8356cafc6d7b0c8c0722c7",
+  "agentpm-api/docs/v0.2/reference/harness-config.mdx": "1eab48f4ac7baadf9cd996283a9104e614562d5f405c823e566a2f3cae6355a5",
+  "agentpm-api/docs/v0.2/reference/harness-protocols.mdx": "87f442a3c01b5a9aa483c60bb29ac83286f1047c719ae8e804420c0d83120164"
+}

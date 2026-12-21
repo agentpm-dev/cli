@@ -1,0 +1,12 @@
+{
+  "url": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/security",
+  "status": 200,
+  "observed_at": "2026-12-21T17:09:31.446305+00:00",
+  "method": "GET",
+  "authenticated": false,
+  "raw_body_sha256": "1cc5a83c1d1f2b14f6d5cba5517f15e6e2ebb6357274c4a5ac86d913e88b9758",
+  "raw_body_not_saved": true,
+  "body_file": "public-agent-security.json",
+  "saved_fields": "Selected format, artifact and public author-signature fields only; account IDs, scanner notes and unrelated fields omitted.",
+  "saved_json_sha256": "d685d1c13391b0c690225c2a110ed0ff25f8ab9c3e8407b6a90d030b7365f4f6"
+}

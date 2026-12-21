@@ -1,0 +1,280 @@
+{
+  "page_sha256": "13238e8268666088c43de4b09f4f9940b9e4bffb64bdfc361502087fab5b7070",
+  "original_fences_preserved": 12,
+  "original_paired_example_sha256": {
+    "typescript title=\"Inspect readiness\"": "f991ef33f6f027a237147f2be103fcace90b3afb9027e12452f2b89ba28c662f",
+    "python title=\"Inspect readiness\"": "dfcd5c51ecf1b3e63b517e96579b9cb0d4c020f9f20ef77720639cac120f1504",
+    "typescript title=\"Run a configured local host\"": "dd1381d4a375f407bd50534dd2b3434e162bfbff81d513eb88625ce5e529aa11",
+    "python title=\"Run a configured local host\"": "9a5013d9781ba92ac9b200ab2b6e722467024a6cb256c68775405183f583b83f",
+    "typescript title=\"Register a hook\"": "42fdaa444e97b4f8e90a05a28d2f2b9db2d44e71974eb9bda55ab146efe21e5a",
+    "python title=\"Register a hook\"": "01dfc54a6e767af51fb00d1592cb25c5f9c57996d40cf18d6042f3387c46377b"
+  },
+  "new_fences_declarations_only": 96,
+  "source_ast_equivalent_node_type_declarations": 95,
+  "local_type_entries": 98,
+  "callable_headings": [
+    {
+      "id": "harnessclient-constructor",
+      "text": "HarnessClient constructor",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 15
+    },
+    {
+      "id": "harnessclientcreate",
+      "text": "HarnessClient.create",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 58
+    },
+    {
+      "id": "start",
+      "text": "start",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 72
+    },
+    {
+      "id": "initialize",
+      "text": "initialize",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 84
+    },
+    {
+      "id": "preflight",
+      "text": "preflight",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 110
+    },
+    {
+      "id": "supportedstandards-supported_standards",
+      "text": "supportedStandards / supported_standards",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 180
+    },
+    {
+      "id": "run",
+      "text": "run",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 212
+    },
+    {
+      "id": "startrun-start_run",
+      "text": "startRun / start_run",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 285
+    },
+    {
+      "id": "invokememoryoperation-invoke_memory_operation",
+      "text": "invokeMemoryOperation / invoke_memory_operation",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 305
+    },
+    {
+      "id": "onevent",
+      "text": "onEvent",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 333
+    },
+    {
+      "id": "onstderr",
+      "text": "onStderr",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 351
+    },
+    {
+      "id": "waitforevent-wait_for_event",
+      "text": "waitForEvent / wait_for_event",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 369
+    },
+    {
+      "id": "eventsiterator-events",
+      "text": "eventsIterator / events",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 402
+    },
+    {
+      "id": "registerhostservice-register_host_service",
+      "text": "registerHostService / register_host_service",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 422
+    },
+    {
+      "id": "hostserviceregistration-host_service_registration",
+      "text": "hostServiceRegistration / host_service_registration",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 475
+    },
+    {
+      "id": "hostserviceregistrations-host_service_registrations",
+      "text": "hostServiceRegistrations / host_service_registrations",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 507
+    },
+    {
+      "id": "registermodelprovider-register_model_provider",
+      "text": "registerModelProvider / register_model_provider",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 523
+    },
+    {
+      "id": "registerembeddingprovider-register_embedding_provider",
+      "text": "registerEmbeddingProvider / register_embedding_provider",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 549
+    },
+    {
+      "id": "registerknowledgeruntime-register_knowledge_runtime",
+      "text": "registerKnowledgeRuntime / register_knowledge_runtime",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 573
+    },
+    {
+      "id": "registermemoryruntime-register_memory_runtime",
+      "text": "registerMemoryRuntime / register_memory_runtime",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 620
+    },
+    {
+      "id": "registerhostprovider-register_host_provider",
+      "text": "registerHostProvider / register_host_provider",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 644
+    },
+    {
+      "id": "registerhook-register_hook",
+      "text": "registerHook / register_hook",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 669
+    },
+    {
+      "id": "onbeforemodelrequest-on_before_model_request",
+      "text": "onBeforeModelRequest / on_before_model_request",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 702
+    },
+    {
+      "id": "onbeforetoolselection-on_before_tool_selection",
+      "text": "onBeforeToolSelection / on_before_tool_selection",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 746
+    },
+    {
+      "id": "onbeforetoolcall-on_before_tool_call",
+      "text": "onBeforeToolCall / on_before_tool_call",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 770
+    },
+    {
+      "id": "onbeforeknowledgerequest-on_before_knowledge_request",
+      "text": "onBeforeKnowledgeRequest / on_before_knowledge_request",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 794
+    },
+    {
+      "id": "onafterknowledgeretrieval-on_after_knowledge_retrieval",
+      "text": "onAfterKnowledgeRetrieval / on_after_knowledge_retrieval",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 818
+    },
+    {
+      "id": "onbeforememoryread-on_before_memory_read",
+      "text": "onBeforeMemoryRead / on_before_memory_read",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 842
+    },
+    {
+      "id": "onbeforememorywrite-on_before_memory_write",
+      "text": "onBeforeMemoryWrite / on_before_memory_write",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 866
+    },
+    {
+      "id": "onbeforememoryoperation-on_before_memory_operation",
+      "text": "onBeforeMemoryOperation / on_before_memory_operation",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 890
+    },
+    {
+      "id": "onapproval-on_approval",
+      "text": "onApproval / on_approval",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 918
+    },
+    {
+      "id": "cancelrun-cancel_run",
+      "text": "cancelRun / cancel_run",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 952
+    },
+    {
+      "id": "shutdown",
+      "text": "shutdown",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 974
+    },
+    {
+      "id": "stop",
+      "text": "stop",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 998
+    },
+    {
+      "id": "serveknowledgeruntimeprocess-serve_knowledge_runtime_process",
+      "text": "serveKnowledgeRuntimeProcess / serve_knowledge_runtime_process",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 1010
+    },
+    {
+      "id": "servememoryruntimeprocess-serve_memory_runtime_process",
+      "text": "serveMemoryRuntimeProcess / serve_memory_runtime_process",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 1067
+    },
+    {
+      "id": "harnessprotocolerror-constructor",
+      "text": "HarnessProtocolError constructor",
+      "level": 3,
+      "source": "reference/sdk/harness.mdx",
+      "line": 1091
+    }
+  ],
+  "internal_links_valid": true,
+  "runtime": "not repeated; unchanged original executable samples",
+  "formatter": "Prettier passes",
+  "version_copy": "single compact Tested with baseline; pinned source URLs retained"
+}

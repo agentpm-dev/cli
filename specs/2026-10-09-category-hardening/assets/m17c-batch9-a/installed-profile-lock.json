@@ -1,0 +1,89 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "init"
+      ],
+      "exit_code": 0,
+      "stdout": "Created <workspace>/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "install",
+        "@zack/devwork-maintainer-style@0.1.1"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "install",
+        "--frozen"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "description": "A reusable Agent Package defining an agent's capabilities and behavior.",
+    "examples": [
+      {
+        "prompt": "Describe the user request this agent should handle.",
+        "title": "Example prompt"
+      }
+    ],
+    "kind": "agent",
+    "knowledge": [],
+    "memory": [],
+    "name": "my-agent",
+    "profiles": [
+      {
+        "name": "@zack/devwork-maintainer-style",
+        "version": "0.1.1"
+      }
+    ],
+    "skills": [],
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    },
+    "tools": [],
+    "version": "0.1.0"
+  },
+  "lock": {
+    "generated": "2026-12-20T00:28:11.235336Z",
+    "lockfile_version": 4,
+    "packages": {
+      "profile:@zack/devwork-maintainer-style@0.1.1": {
+        "integrity": "7446f3adc3ec54301e2624982c4f3df725b07d847844faeba02cf816ce23a031",
+        "kind": "profile",
+        "name": "@zack/devwork-maintainer-style",
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "version": "0.1.1"
+      }
+    },
+    "roots": {
+      "local:agent": {
+        "name": "my-agent",
+        "profiles": [
+          "profile:@zack/devwork-maintainer-style@0.1.1"
+        ],
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "standard_origin": "declared",
+        "tools": [],
+        "version": "0.1.0"
+      }
+    }
+  }
+}

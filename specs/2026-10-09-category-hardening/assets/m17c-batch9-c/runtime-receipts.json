@@ -1,0 +1,631 @@
+[
+  {
+    "label": "agent: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "agent",
+      "--name",
+      "reference-agent",
+      "--description",
+      "A small agent reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/agent/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+    "stderr": ""
+  },
+  {
+    "label": "agent: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "agent: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/agent"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "agent: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "tool: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "tool",
+      "--name",
+      "reference-tool",
+      "--description",
+      "Echo a JSON value."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/tool/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/tool/main.py\n",
+    "stderr": ""
+  },
+  {
+    "label": "tool: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "tool: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/tool"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "tool: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "skill: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "skill",
+      "--name",
+      "reference-skill",
+      "--description",
+      "A small skill reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/skill/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/skill/SKILL.md\n",
+    "stderr": ""
+  },
+  {
+    "label": "skill: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "skill: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/skill"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "skill: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "knowledge: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "knowledge",
+      "--name",
+      "reference-knowledge",
+      "--description",
+      "A small knowledge reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge/README.md\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge/knowledge/docs/context.md\n",
+    "stderr": ""
+  },
+  {
+    "label": "knowledge: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "knowledge: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "knowledge: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "memory: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "memory",
+      "--name",
+      "reference-memory",
+      "--description",
+      "A small memory reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/memory/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/memory/README.md\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/memory/schemas/user-preference.schema.json\n",
+    "stderr": ""
+  },
+  {
+    "label": "memory: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "memory: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/memory"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "memory: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "profile: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "profile",
+      "--name",
+      "reference-profile",
+      "--description",
+      "A small profile reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/profile/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/profile/README.md\n",
+    "stderr": ""
+  },
+  {
+    "label": "profile: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "profile: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/profile"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "profile: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "loop: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "loop",
+      "--name",
+      "reference-loop",
+      "--description",
+      "A small loop reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/loop/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/loop/README.md\n",
+    "stderr": ""
+  },
+  {
+    "label": "loop: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "loop: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/loop"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "loop: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "template: CLI scaffold supporting files",
+    "argv": [
+      "init",
+      "--kind",
+      "template",
+      "--name",
+      "reference-template",
+      "--description",
+      "A small template reference example."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/template/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/template/template/README.md\n",
+    "stderr": ""
+  },
+  {
+    "label": "template: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "template: packaged supplied content",
+    "argv": [
+      "lint",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/template"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "template: nonblank description negative",
+    "argv": [
+      "lint",
+      "invalid.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 invalid.json\n  [ERROR] [APDS-ID-002] Value must match pattern [^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000].\n        at instance /description\n        vs schema  /properties/description/pattern\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "Context build",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 0,
+    "stdout": "Knowledge build complete: reference-knowledge@0.1.0\nMode: context\nDocuments: 1\nTotal bytes: 107\nContent hash: sha256:965adea604493f6fb086a20b7f99dd063a21a6227c1f4f825c9dd6fd793707a7\n",
+    "stderr": ""
+  },
+  {
+    "label": "Context inspect",
+    "argv": [
+      "knowledge",
+      "inspect",
+      ".",
+      "--json"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"build\": {\n    \"content_hash\": \"sha256:965adea604493f6fb086a20b7f99dd063a21a6227c1f4f825c9dd6fd793707a7\",\n    \"document_count\": 1,\n    \"total_bytes\": 107\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge/./agent.json\",\n  \"mode\": \"context\",\n  \"name\": \"reference-knowledge\",\n  \"package_root\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "Context missing document negative",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: declared path does not exist: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/knowledge/knowledge/docs/reference.md\n\nCaused by:\n    No such file or directory (os error 2)\n"
+  },
+  {
+    "label": "Vector CLI scaffold",
+    "argv": [
+      "init",
+      "--kind",
+      "knowledge",
+      "--mode",
+      "vector",
+      "--name",
+      "reference-vectors",
+      "--description",
+      "Synthetic format fixture."
+    ],
+    "exit": 0,
+    "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/README.md\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/knowledge/chunks.jsonl\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/knowledge/sources.jsonl\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/knowledge/embeddings\n",
+    "stderr": ""
+  },
+  {
+    "label": "Vector build from exact JSONL and Python snippet",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 0,
+    "stdout": "Knowledge build complete: reference-vectors@0.1.0\nMode: vector\nChunks: 2\nSources: 1\nVectors: 2\nDimensions: 2\nIndex: knowledge/indexes/default\n",
+    "stderr": ""
+  },
+  {
+    "label": "Vector fresh inspect",
+    "argv": [
+      "knowledge",
+      "inspect",
+      ".",
+      "--json"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"build\": {\n    \"chunk_count\": 2,\n    \"corpus_hash\": \"sha256:eaaa788bd8afa6bdba6a2b7e6ede3894e31384af4deccc3f8fdaa76a36a972e2\",\n    \"dimensions\": 2,\n    \"source_count\": 1,\n    \"vector_count\": 2,\n    \"vectors_hash\": \"sha256:a666c95f0822c64e01580063e9bb27c629d4d0534e3163a9611738599f97df2a\"\n  },\n  \"index\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"algorithm\": \"exact\",\n    \"built_at\": \"2026-12-21T02:44:31Z\",\n    \"format_version\": 1,\n    \"fresh\": true,\n    \"metadata_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/knowledge/indexes/default/metadata.json\",\n    \"mismatches\": [],\n    \"path\": \"knowledge/indexes/default\",\n    \"type\": \"agentpm-local\"\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/./agent.json\",\n  \"mode\": \"vector\",\n  \"name\": \"reference-vectors\",\n  \"package_root\": \"/private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "Vector actual exact query",
+    "argv": [
+      "knowledge",
+      "query",
+      ".",
+      "--vector-json",
+      "query.json",
+      "--json"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"reference-vectors\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": false,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"setup\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"guide\",\n      \"source_metadata\": null,\n      \"source_title\": \"Illustrative team guide\",\n      \"source_uri\": \"https://example.org/guide\",\n      \"text\": null\n    },\n    {\n      \"chunk_id\": \"review\",\n      \"chunk_metadata\": null,\n      \"row\": 1,\n      \"score\": 0.0,\n      \"source_id\": \"guide\",\n      \"source_metadata\": null,\n      \"source_title\": \"Illustrative team guide\",\n      \"source_uri\": \"https://example.org/guide\",\n      \"text\": null\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "Vector negative: duplicate chunk",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: knowledge/chunks.jsonl line 3 has a duplicate chunk id `setup`\n"
+  },
+  {
+    "label": "Vector negative: unknown source",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: chunk `setup` references unknown source_id `missing`\n"
+  },
+  {
+    "label": "Vector negative: metadata not object",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: knowledge/chunks.jsonl line 1 has metadata that is not an object\n"
+  },
+  {
+    "label": "Vector negative: invalid JSONL",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: invalid JSON at knowledge/chunks.jsonl line 1\n\nCaused by:\n    expected ident at line 1 column 2\n"
+  },
+  {
+    "label": "Vector negative: byte length",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: vector file byte length must be divisible by 4: /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-reference-c-0uc6npp1/vector/knowledge/embeddings/default.f32\n"
+  },
+  {
+    "label": "Vector negative: row count",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: vector count 1 does not match chunk count 2\n"
+  },
+  {
+    "label": "Vector restored build",
+    "argv": [
+      "knowledge",
+      "build"
+    ],
+    "exit": 0,
+    "stdout": "Knowledge build complete: reference-vectors@0.1.0\nMode: vector\nChunks: 2\nSources: 1\nVectors: 2\nDimensions: 2\nIndex: knowledge/indexes/default\n",
+    "stderr": ""
+  },
+  {
+    "label": "Memory story: exact authored strict lint",
+    "argv": [
+      "lint",
+      "--strict"
+    ],
+    "exit": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "Memory build from authored content schema",
+    "argv": [
+      "memory",
+      "build"
+    ],
+    "exit": 0,
+    "stdout": "Memory build complete: user-preferences@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 1\nOperations: 0\nContracts: 1\nOutput: memory/contracts\n",
+    "stderr": ""
+  },
+  {
+    "label": "Memory negative: unknown governance annotation",
+    "argv": [
+      "memory",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: manifest validation failed for agent.json:\n- [error] unsupported AgentPM governance keyword `x-agentpm-unknown` (instance /properties/favorite_color/x-agentpm-unknown)\n"
+  },
+  {
+    "label": "Memory negative: required nonpersistable content",
+    "argv": [
+      "memory",
+      "build"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: manifest validation failed for agent.json:\n- [error] required Memory property `favorite_color` must not declare `x-agentpm-persist: false` because its durable projection could not satisfy the canonical record contract (instance /properties/favorite_color/x-agentpm-persist)\n"
+  },
+  {
+    "label": "Memory restored build",
+    "argv": [
+      "memory",
+      "build"
+    ],
+    "exit": 0,
+    "stdout": "Memory build complete: user-preferences@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 1\nOperations: 0\nContracts: 1\nOutput: memory/contracts\n",
+    "stderr": ""
+  },
+  {
+    "label": "Loop negative: unknown destination",
+    "argv": [
+      "lint",
+      "negative.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 negative.json\n  [ERROR] [APDS-LOOP-002] loop must be able to reach at least one terminal outcome\n        at instance /loop/transitions\n  [ERROR] [APDS-LOOP-002] transition destination `missing` must be a declared phase or supported terminal\n        at instance /loop/transitions/0/to\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "Loop negative: duplicate transition",
+    "argv": [
+      "lint",
+      "negative.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 negative.json\n  [ERROR] [APDS-LOOP-002] phase `review` outcome `complete` must have exactly one transition (found 2)\n        at instance /loop/transitions\n  [ERROR] [APDS-LOOP-002] Duplicate phase/outcome transition.\n        at instance /loop/transitions/1\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "Loop negative: implicit outcome replaced",
+    "argv": [
+      "lint",
+      "negative.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 negative.json\n  [ERROR] [APDS-LOOP-002] phase `review` outcome `ready` must declare exactly one transition\n        at instance /loop/transitions\n  [ERROR] [APDS-LOOP-002] transition outcome `complete` is not valid for phase `review`\n        at instance /loop/transitions/0/on\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "Loop negative: retry without phase policy",
+    "argv": [
+      "lint",
+      "negative.json"
+    ],
+    "exit": 1,
+    "stdout": "\u2717 negative.json\n  [ERROR] [APDS-LOOP-006] phase_failure is required when tool_failure can fail the current phase\n        at instance /loop/error_policy/phase_failure\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  }
+]

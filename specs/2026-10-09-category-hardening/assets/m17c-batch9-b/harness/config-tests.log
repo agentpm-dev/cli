@@ -1,0 +1,18 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 11 tests
+test harness_config::tests::missing_harness_config_uses_version_one_defaults ... ok
+test harness_config::tests::harness_config_rejects_unknown_fields_and_missing_version ... ok
+test harness_config::tests::harness_config_rejects_invalid_shared_implementation_descriptors ... ok
+test harness_config::tests::minimal_harness_config_loads_with_defaults ... ok
+test harness_config::tests::harness_config_rejects_unsafe_paths_and_invalid_limits_or_branding ... ok
+test harness_config::tests::harness_config_rejects_malformed_mcp_imports_and_invalid_approval_controller ... ok
+test harness_config::tests::harness_config_rejects_reserved_provider_ids_and_duplicate_embedding_matches ... ok
+test harness_config::tests::complete_harness_config_validates_and_deserializes ... ok
+test harness_config::tests::harness_config_rejects_undefined_registry_references ... ok
+test harness_config::tests::harness_config_accepts_schema_uri_metadata ... ok
+test harness_config::tests::memory_write_review_points_validate_shape_and_uniqueness ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 1184 filtered out; finished in 0.07s
+

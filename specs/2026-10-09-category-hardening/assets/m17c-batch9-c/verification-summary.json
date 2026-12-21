@@ -1,0 +1,259 @@
+{
+  "checkpoint": "M17C Batch 9 C",
+  "date": "2026-12-20",
+  "status": "owner_approved_checkpoint_d_awaiting_authorization",
+  "compiler": {
+    "revision": "m17c-batch9-reference-005",
+    "digest": "f749b531b39937f29b2667095721b327322d1fbf90a050508068475b094b669c",
+    "edition_pages": 85,
+    "c_pages": [
+      "apds",
+      "knowledge-formats",
+      "loop-contract",
+      "manifest",
+      "memory-contracts",
+      "tool-execution"
+    ],
+    "remaining_scaffolds": 5,
+    "tables": 105,
+    "archived_sources_unchanged": 58,
+    "historical_routes": 59,
+    "historical_fragment_aliases": 715,
+    "all_compiler_links_valid": true,
+    "all_eight_kinds_and_examples_in_complete_markdown": true,
+    "approved_b_sources_unchanged": false,
+    "approved_b_authorized_source_amendments": {
+      "agentpm-api/docs/v0.2/reference/sdk/python.mdx": {
+        "before": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df",
+        "after": "3668591668286e63973f118b984befd56002b7e8b33965cbc51bb45f457dd02a",
+        "occurrences": 18
+      },
+      "agentpm-api/docs/v0.2/reference/sdk/harness.mdx": {
+        "before": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+        "after": "d45f3914f35b7ce24805cd8fcebd7948d9e0b1b298cd60549e25de38218ef18d",
+        "occurrences": 2
+      }
+    },
+    "changed_docs_sources": [
+      "agentpm-api/docs/v0.2/docs.manifest.json",
+      "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+      "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "agentpm-api/docs/v0.2/reference/memory-contracts.mdx",
+      "agentpm-api/docs/v0.2/reference/manifest.mdx",
+      "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx",
+      "agentpm-api/docs/v0.2/reference/apds.mdx",
+      "agentpm-api/docs/v0.2/reference/tool-execution.mdx",
+      "agentpm-api/docs/v0.2/reference/loop-contract.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/python.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/harness.mdx"
+    ],
+    "source_hashes": {
+      "agentpm-api/docs/v0.2/reference/tool-execution.mdx": "c27de92989c2b16b884746e3eb40f86669974438a6da5e494b60209795589a19",
+      "agentpm-api/docs/v0.2/reference/loop-contract.mdx": "36ae8177580bceee217583b8067068700c2fabb728e9bad58ae83439dbf42820",
+      "agentpm-api/docs/v0.2/reference/memory-contracts.mdx": "a4e7798a4bcd9ad74a2284ce7fd0ba8e67e39040b7cf77532ea1c6b4821bfada",
+      "agentpm-api/docs/v0.2/reference/manifest.mdx": "7d1c1e357873c5be88626ac06a2e58257ea33dd4e864667b78c4320f3dee8098",
+      "agentpm-api/docs/v0.2/reference/apds.mdx": "a5d701df84d8ba378109af505835c3823e1be196bfdd79df3eba392f7ae3413f",
+      "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx": "ef754bd7ac1625c0b16958682a0fd9d4dd2e308be40077f897b5f0ab95678fc0"
+    }
+  },
+  "released_cli": {
+    "cli": "/opt/homebrew/Cellar/agentpm/0.1.48/bin/agentpm",
+    "version": "agentpm 0.1.48",
+    "cli_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+    "commands": 55,
+    "negative_commands": 21,
+    "manifest_kinds": [
+      "agent",
+      "knowledge",
+      "loop",
+      "memory",
+      "profile",
+      "skill",
+      "template",
+      "tool"
+    ],
+    "memory_record_positive": 1,
+    "memory_record_negatives": [
+      "extra scope",
+      "missing scope",
+      "wrong record version",
+      "ordinal on document",
+      "content schema mismatch",
+      "missing required timestamp"
+    ],
+    "actual_vector_result": {
+      "mode": "vector",
+      "name": "reference-vectors",
+      "query": {
+        "algorithm": "exact",
+        "include_metadata": false,
+        "include_text": false,
+        "metric": "cosine",
+        "normalized": true
+      },
+      "results": [
+        {
+          "chunk_id": "setup",
+          "chunk_metadata": null,
+          "row": 0,
+          "score": 1.0,
+          "source_id": "guide",
+          "source_metadata": null,
+          "source_title": "Illustrative team guide",
+          "source_uri": "https://example.org/guide",
+          "text": null
+        },
+        {
+          "chunk_id": "review",
+          "chunk_metadata": null,
+          "row": 1,
+          "score": 0.0,
+          "source_id": "guide",
+          "source_metadata": null,
+          "source_title": "Illustrative team guide",
+          "source_uri": "https://example.org/guide",
+          "text": null
+        }
+      ],
+      "target": ".",
+      "version": "0.1.0"
+    },
+    "boundary": "CLI scaffolds and source-extracted authored fixtures, local build/lint/query only. No installed release, Registry write, provider request or publication claimed."
+  },
+  "checks": {
+    "registry": {
+      "passed": 82,
+      "subtests": 592,
+      "scope": "eight docs/compiler/DB/integration test modules including new manifest tests; final prose-only source followup rechecks the ten source tests and compiler"
+    },
+    "web": {
+      "passed": 1283,
+      "files": 156
+    },
+    "final_docs": 58,
+    "native_runner": 24,
+    "native_knowledge": 38,
+    "native_memory": 36,
+    "typecheck": "passed",
+    "lint": "passed; five existing unrelated warnings",
+    "isolated_production_build": "passed; preview build cache undisturbed",
+    "python_quality": "Black/isort/flake8/mypy/pylint/bandit/pyupgrade passed for new API test; Black/Ruff passed for evidence helpers",
+    "ci": "new manifest contract tests included in existing Registry release-contract job; hosted CI pending",
+    "text_only_followup": "10 source contract tests and complete compiler/link/export audit pass after lint-link, vector requirements and JSON-shape wording refinements.",
+    "tool_env_followup": "tool-env-followup.json",
+    "tool_default_followup": "tool-default-followup.json",
+    "knowledge_layout_followup": {
+      "source_contract_tests": 11,
+      "web_docs_platform_tests": 41,
+      "released_cli_commands": 54,
+      "negative_cli_cases": 21,
+      "context_and_vector_excerpts_used_for_actual_builds": true,
+      "generated_index_matches_excerpt": true,
+      "actual_vector_query": "setup is first result",
+      "quality": "API hooks and evidence helper Black/Ruff pass"
+    },
+    "memory_loop_followup": {
+      "source_contract_tests": 13,
+      "docs_ssr_tests": 52,
+      "released_cli_commands": 55,
+      "negative_cli_cases": 21,
+      "memory_capture": "memory-walkthrough-capture.json",
+      "exact_authored_files_and_generated_outputs_verified": true,
+      "browser_combinations": 4,
+      "browser_page_visits": 8,
+      "browser_engines": [
+        "chromium"
+      ],
+      "widths": [
+        1440,
+        390
+      ],
+      "javascript": [
+        false,
+        true
+      ],
+      "python_quality": "API hook equivalents and helper Black/Ruff passed",
+      "preview": "staged v0.2 refreshed; public latest remains v0.1"
+    },
+    "sdk_union_display_followup": {
+      "rendering_tests": 43,
+      "python_occurrences": 18,
+      "harness_occurrences": 2,
+      "formatter": "passed",
+      "modified_test_eslint": "passed",
+      "preview": "refreshed",
+      "runtime_behavior_changes": false
+    }
+  },
+  "browser": {
+    "six_pages": {
+      "combinations": 24,
+      "visits": 144,
+      "engines": [
+        "chromium",
+        "webkit",
+        "firefox"
+      ],
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "javascript": [
+        false,
+        true
+      ]
+    },
+    "final_manifest": {
+      "combinations": 24,
+      "visits": 24,
+      "same_engines_widths_and_js": true,
+      "kind_copy": "all eight exact JSON examples",
+      "anchors": "initial/deep and desktop TOC, kind/disclosure reveal and clearance below all sticky surfaces",
+      "axe": "Chromium; zero violations after unique field-table names"
+    },
+    "evidence": "integration/"
+  },
+  "boundaries": {
+    "approved_b_sources": "Original approval hashes retained; two owner-directed pipe-display amendments recorded with exact before/after hashes.",
+    "archived_v0_1_mdx": 58,
+    "legacy_routes": 59,
+    "legacy_fragments": 715,
+    "remaining_d_scaffolds": 5,
+    "public_latest": "v0.1",
+    "v0_2": "staged protected preview",
+    "checkpoint_d": "unstarted",
+    "standard_schema_changes": false,
+    "sdk_or_runtime_contract_changes": false,
+    "paid_model_requests": false,
+    "publication": false,
+    "commits_or_pushes": false
+  },
+  "pending": [
+    "Separate owner authorization for D",
+    "Independent full-batch Claude review",
+    "Hosted CI and owner merge"
+  ],
+  "limitations": [
+    "Native execution on macOS; no native Windows/Linux verification or manual assistive-technology acceptance claimed",
+    "Synthetic local data establishes format/validation, not semantic retrieval quality or external provider readiness",
+    "Initial production build lacked network for existing Google font; successful isolated build used permitted network access"
+  ],
+  "owner_requests": [
+    "Normative APDS schema link near top",
+    "Environment grouped under Tools with schema validity elsewhere qualified",
+    "Sticky distinctive kind chooser and heading clearance",
+    "Linked types and nested definitions; disclosure opens before navigation",
+    "Kind introduction duplication and all schema-description filler removed",
+    "Release Band 6 full-doc clarity/relevance/message-direction audits plus kind-badge audit planned",
+    "Memory example follows authored Blueprint and schema through actual build outputs to matching record",
+    "Explicit Loop outcomes; array-of-phase-objects description; access nested under phases; agentpm lint link label"
+  ],
+  "final_fixture_digest_matches": true,
+  "owner_acceptance": {
+    "date": "2026-12-20",
+    "scope": "all six C references and manifest explorer",
+    "receipt": "integration/owner-approved-checkpoint-c.json"
+  }
+}

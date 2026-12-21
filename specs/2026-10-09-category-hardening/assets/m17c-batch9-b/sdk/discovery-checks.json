@@ -1,0 +1,14 @@
+[
+  {
+    "language": "node",
+    "exit": 0,
+    "stdout": "{\"latest\":\"1.1.0-beta.1\",\"1.0.0\":\"1.0.0\",\"2.0.0\":\"2.0.0\",\">=1.0.0 <2.0.0\":\"1.0.0\",\"^1.0.0\":\"1.0.0\",\"1.x\":\"1.0.0\",\" \":\"1.0.0\"}\n",
+    "stderr": "tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\nError: agentpm run --machine failed with schema error\n"
+  },
+  {
+    "language": "python",
+    "exit": 0,
+    "stdout": "{\"latest\": \"1.1.0-beta.1\", \"1.0.0\": \"1.0.0\", \"2.0.0\": \"2.0.0\", \">=1.0.0 <2.0.0\": \"1.1.0-beta.1\", \"^1.0.0\": \"1.1.0-beta.1\", \"1.x\": \"ValueError\", \" \": \"1.1.0-beta.1\"}\n",
+    "stderr": "tool input failed schema validation for @zack/json-transform:\n- \"input\" is a required property at instance  vs schema /required\n- \"operations\" is a required property at instance  vs schema /required\nError: agentpm run --machine failed with schema error\n"
+  }
+]

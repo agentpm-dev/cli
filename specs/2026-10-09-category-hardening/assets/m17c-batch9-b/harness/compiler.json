@@ -1,0 +1,417 @@
+[
+  {
+    "id": "reference.harness-config",
+    "slug": "reference/harness-config",
+    "title": "Harness configuration",
+    "scaffold": false,
+    "headings": [
+      {
+        "id": "harness-configuration",
+        "text": "Harness configuration",
+        "level": 1,
+        "source": "reference/harness-config.mdx",
+        "line": 1
+      },
+      {
+        "id": "minimal-config",
+        "text": "Minimal Config",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 5
+      },
+      {
+        "id": "resolution-and-precedence",
+        "text": "Resolution and precedence",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 15
+      },
+      {
+        "id": "shared-scalar-types",
+        "text": "Shared scalar types",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 28
+      },
+      {
+        "id": "complete-version-1-reference",
+        "text": "Complete Version-1 Reference",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 39
+      },
+      {
+        "id": "model-and-provider-config",
+        "text": "Model And Provider Config",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 71
+      },
+      {
+        "id": "provider-registries",
+        "text": "Provider registries",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 96
+      },
+      {
+        "id": "implementation-descriptors",
+        "text": "Implementation Descriptors",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 129
+      },
+      {
+        "id": "process-implementation",
+        "text": "Process implementation",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 137
+      },
+      {
+        "id": "host-implementation",
+        "text": "Host implementation",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 183
+      },
+      {
+        "id": "restart-policy",
+        "text": "Restart policy",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 210
+      },
+      {
+        "id": "runtime-limits",
+        "text": "Runtime Limits",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 221
+      },
+      {
+        "id": "limit-fields",
+        "text": "Limit fields",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 232
+      },
+      {
+        "id": "hooks",
+        "text": "Hooks",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 266
+      },
+      {
+        "id": "hook-binding",
+        "text": "Hook binding",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 275
+      },
+      {
+        "id": "knowledge",
+        "text": "Knowledge",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 309
+      },
+      {
+        "id": "package-runtime-mapping",
+        "text": "Package runtime mapping",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 321
+      },
+      {
+        "id": "embedding-match",
+        "text": "Embedding match",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 351
+      },
+      {
+        "id": "embedding-identity",
+        "text": "Embedding identity",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 360
+      },
+      {
+        "id": "memory",
+        "text": "Memory",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 401
+      },
+      {
+        "id": "local-memory",
+        "text": "Local Memory",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 434
+      },
+      {
+        "id": "semantic-memory",
+        "text": "Semantic Memory",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 444
+      },
+      {
+        "id": "write-review",
+        "text": "Write review",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 480
+      },
+      {
+        "id": "mcp",
+        "text": "MCP",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 501
+      },
+      {
+        "id": "stdio-import",
+        "text": "Stdio import",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 512
+      },
+      {
+        "id": "http-import",
+        "text": "HTTP import",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 551
+      },
+      {
+        "id": "import-scope",
+        "text": "Import scope",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 591
+      },
+      {
+        "id": "http-header-value",
+        "text": "HTTP header value",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 610
+      },
+      {
+        "id": "mcp-exports",
+        "text": "MCP exports",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 628
+      },
+      {
+        "id": "approvals",
+        "text": "Approvals",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 656
+      },
+      {
+        "id": "approval-controller",
+        "text": "Approval controller",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 665
+      },
+      {
+        "id": "trace-and-branding",
+        "text": "Trace And Branding",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 689
+      },
+      {
+        "id": "ui",
+        "text": "UI",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 712
+      },
+      {
+        "id": "branding",
+        "text": "Branding",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 722
+      },
+      {
+        "id": "compact-configuration-shapes",
+        "text": "Compact configuration shapes",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 747
+      },
+      {
+        "id": "validation-and-availability",
+        "text": "Validation and availability",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 751
+      },
+      {
+        "id": "source-contract",
+        "text": "Source contract",
+        "level": 2,
+        "source": "reference/harness-config.mdx",
+        "line": 757
+      }
+    ]
+  },
+  {
+    "id": "reference.harness-protocols",
+    "slug": "reference/harness-protocols",
+    "title": "Harness protocols",
+    "scaffold": false,
+    "headings": [
+      {
+        "id": "harness-protocols",
+        "text": "Harness protocols",
+        "level": 1,
+        "source": "reference/harness-protocols.mdx",
+        "line": 1
+      },
+      {
+        "id": "harness-machine-protocol",
+        "text": "Harness Machine Protocol",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 5
+      },
+      {
+        "id": "control-operations",
+        "text": "Control operations",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 19
+      },
+      {
+        "id": "host-service-exchange",
+        "text": "Host-service exchange",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 44
+      },
+      {
+        "id": "events-and-terminal-results",
+        "text": "Events and terminal results",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 55
+      },
+      {
+        "id": "event-names",
+        "text": "Event names",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 87
+      },
+      {
+        "id": "common-process-service-protocol",
+        "text": "Common Process-Service Protocol",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 116
+      },
+      {
+        "id": "model-generation",
+        "text": "Model generation",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 142
+      },
+      {
+        "id": "semantic-action-proposals",
+        "text": "Semantic action proposals",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 148
+      },
+      {
+        "id": "hooks",
+        "text": "Hooks",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 182
+      },
+      {
+        "id": "approval",
+        "text": "Approval",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 199
+      },
+      {
+        "id": "memory-runtime",
+        "text": "Memory runtime",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 203
+      },
+      {
+        "id": "knowledge-runtime-and-embedding-services",
+        "text": "Knowledge runtime and embedding services",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 218
+      },
+      {
+        "id": "agentpm-run---machine",
+        "text": "agentpm run --machine",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 243
+      },
+      {
+        "id": "sdk-tool-requests",
+        "text": "SDK Tool requests",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 263
+      },
+      {
+        "id": "knowledge-query-machine-behavior",
+        "text": "Knowledge Query Machine Behavior",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 276
+      },
+      {
+        "id": "agentpm-serve---mcp---machine",
+        "text": "agentpm serve --mcp --machine",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 301
+      },
+      {
+        "id": "mcp-machine-events",
+        "text": "MCP machine events",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 319
+      },
+      {
+        "id": "harness-mcp-imports-and-exports",
+        "text": "Harness MCP imports and exports",
+        "level": 3,
+        "source": "reference/harness-protocols.mdx",
+        "line": 334
+      },
+      {
+        "id": "protocol-stability-rules",
+        "text": "Protocol Stability Rules",
+        "level": 2,
+        "source": "reference/harness-protocols.mdx",
+        "line": 340
+      }
+    ]
+  }
+]

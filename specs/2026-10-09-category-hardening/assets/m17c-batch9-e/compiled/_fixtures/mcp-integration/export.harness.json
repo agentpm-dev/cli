@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "mcp": {
+    "exports": {
+      "enabled": true,
+      "host": "127.0.0.1"
+    }
+  },
+  "model": {
+    "provider": "bridge-model",
+    "model": "deterministic-bridge"
+  },
+  "providers": {
+    "models": {
+      "bridge-model": {
+        "implementation": {
+          "type": "host"
+        }
+      }
+    }
+  },
+  "approvals": {
+    "controller": {
+      "implementation": {
+        "type": "host"
+      }
+    }
+  }
+}

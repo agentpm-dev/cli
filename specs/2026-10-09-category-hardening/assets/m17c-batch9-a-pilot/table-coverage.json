@@ -1,0 +1,103 @@
+[
+  {
+    "path": [
+      "agentpm",
+      "whoami"
+    ],
+    "parser_entries": [
+      "--token"
+    ],
+    "authored_table_entries": [
+      "--token"
+    ],
+    "match": true
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge"
+    ],
+    "parser_entries": [],
+    "authored_table_entries": [],
+    "match": true
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "build"
+    ],
+    "parser_entries": [
+      "--manifest"
+    ],
+    "authored_table_entries": [
+      "--manifest"
+    ],
+    "match": true
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "inspect"
+    ],
+    "parser_entries": [
+      "--json",
+      "PATH_OR_PACKAGE"
+    ],
+    "authored_table_entries": [
+      "--json",
+      "PATH_OR_PACKAGE"
+    ],
+    "match": true
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "query"
+    ],
+    "parser_entries": [
+      "--embedding-command",
+      "--include-metadata",
+      "--include-text",
+      "--json",
+      "--score-threshold",
+      "--top-k",
+      "--vector-json",
+      "PATH_OR_PACKAGE",
+      "QUERY_TEXT"
+    ],
+    "authored_table_entries": [
+      "--embedding-command",
+      "--include-metadata",
+      "--include-text",
+      "--json",
+      "--score-threshold",
+      "--top-k",
+      "--vector-json",
+      "PATH_OR_PACKAGE",
+      "QUERY_TEXT"
+    ],
+    "match": true
+  },
+  {
+    "path": [
+      "agentpm",
+      "package"
+    ],
+    "parser_entries": [
+      "--machine",
+      "--manifest",
+      "--output",
+      "--strict"
+    ],
+    "authored_table_entries": [
+      "--machine",
+      "--manifest",
+      "--output",
+      "--strict"
+    ],
+    "match": true
+  }
+]

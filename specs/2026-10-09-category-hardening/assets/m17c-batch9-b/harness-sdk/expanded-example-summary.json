@@ -1,0 +1,98 @@
+{
+  "page_sha256": "5a8ab97e9491e120c1f6cc1bc53c1b4e4f589a811c7c0374f179931e35f7e653",
+  "extracted_pairs": 16,
+  "strict_typescript_examples": 16,
+  "runtime_checks": 32,
+  "cases": {
+    "Create a configured client": "construction",
+    "Start another Run": "real-cli",
+    "Handle an idle Memory operation": "real-cli",
+    "Observe Run events": "real-cli",
+    "Read buffered events": "real-cli",
+    "Register a model host": "real-cli",
+    "Register an embedding host": "transport:embedding",
+    "Register a Knowledge host": "transport:knowledge",
+    "Register a Memory host": "transport:memory",
+    "Inspect host registrations": "real-cli",
+    "Reject a Tool call": "transport:hook",
+    "Register an approval policy": "transport:approval",
+    "Cancel an active Run": "real-cli",
+    "Close a Session": "real-cli",
+    "Serve a Knowledge process": "process:knowledge",
+    "Serve a Memory process": "process:memory"
+  },
+  "assertions": "constructor no spawn/options; real CLI outcomes/events/registration/cancellation; exact transport callback results/capabilities; process framing and results",
+  "cli": {
+    "path": "/opt/homebrew/bin/agentpm",
+    "version": "agentpm 0.1.48",
+    "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+  },
+  "sdk_version": "0.1.18",
+  "snippet_sha256": {
+    "Create a configured client": {
+      "typescript": "b388a0b0b1f8003348fb6a3662a2631a16284e452e764be0523b9a262cc862e3",
+      "python": "e50375af18a4eabe4fbd83730d066b2218837487faa454310c777a6f78232c7f"
+    },
+    "Start another Run": {
+      "typescript": "19bc664521ee6890cc68a4e9ed2d84c7f78220e869d6ddea187bd77707ac6862",
+      "python": "2bedc674d92624ef4398732fef245f66dd0e3d5cc31b74d2a2e48c00ec0d9342"
+    },
+    "Handle an idle Memory operation": {
+      "typescript": "2d1eae9b18504bb925366d0297659690d881d1abbd4dc7bff15489a68c2542c0",
+      "python": "5ea3e2d6bfcfc23520355136cb20bb5d43b525e682c5622d4d4341f3589bfd3a"
+    },
+    "Observe Run events": {
+      "typescript": "f54fc995504f3bc5fec5ddabcfa309f262b8b4a2cf9ad1a32536583a02ac24b3",
+      "python": "dcd71b509e268c0909b73bc6355b13570955ace7c302bc15096c0d5bcfc082df"
+    },
+    "Read buffered events": {
+      "typescript": "70524386fd38549c0c864d2c3e7e1ed84589dd1de8697014acc6980440c33260",
+      "python": "217157fcf7b761d7e235740b56765f361b35bde378b512053a2f6564644d65c3"
+    },
+    "Register a model host": {
+      "typescript": "62346a1a174fc17dc39e792f0dcd84200241ab693d7e8db3bb5e3108fa53f2a7",
+      "python": "6cf5620871dc6ac6775a5e004284ee95419d9667f48ced9afc4c3d0e64da4270"
+    },
+    "Register an embedding host": {
+      "typescript": "62e3e12f76afbc7aca757edde6410defed4a13db167a81c753b4ca8c00e9ebf4",
+      "python": "cf885e9498384643eb164ddbfc5b92bca40b599c9c59b53f24f5c21e11978400"
+    },
+    "Register a Knowledge host": {
+      "typescript": "5b0bfdc2ff2a089017a5f812298ea0856a8d834c86cbb2996f4d68b4eb640646",
+      "python": "17767cf763889be76aa81ae929c9be9ced10b4ee64d7b06fc44288764ffc2628"
+    },
+    "Register a Memory host": {
+      "typescript": "262096e90dd9b07856f370a0c468fc9e4c5c7810cc6b856e5fa34f63d6c62587",
+      "python": "06905c55c26d98de3913964146e7465f7fb214b8c0ee37f39a5ff61e36de7015"
+    },
+    "Inspect host registrations": {
+      "typescript": "b6021439c943d94e421b94f660b96d91bb34bb1c40918af90f6da3fd883510ff",
+      "python": "96b63f392d238f66e69cb204a2ffebd8271538824bf3d0171f6bed029746181e"
+    },
+    "Reject a Tool call": {
+      "typescript": "692660112d1013ca5e9f63bfa0276efeb7f628afe5cf39857ebbeb56ee08df31",
+      "python": "3bc2267e210120d4ef071c785a30342e34b8be4b4767c18cf6c43a0c7012e1fd"
+    },
+    "Register an approval policy": {
+      "typescript": "961824fff936802c9c4b77f43e839bf5f92e5202544ffdc370db76bd413ebbea",
+      "python": "70a39122e241109d6d806e9dbbf8e3e991d5134afcbbd6c9fbb84c793116d82c"
+    },
+    "Cancel an active Run": {
+      "typescript": "ed27a0b23853b64d5d253daaf3a09e1d3c26bbf22384384a8de61bf3f833e582",
+      "python": "b8564663b1f6d76e16ea42d3049683a66c9ec64d4262fabd64d8ef1e6fa598a8"
+    },
+    "Close a Session": {
+      "typescript": "86e08b49b46d4e2bbd8d88a3fb0f84fd5de713668e7b0a0a87ed7d1bfd3b13ef",
+      "python": "0477dee5cc8d093d644eeee5f6b29cfabe966fa418e0c8242f515adaf3ac29c9"
+    },
+    "Serve a Knowledge process": {
+      "typescript": "84e645e372fe378bb559c1ce2e0514c59a0e2dc25d1f9b9a1c4107363825b92d",
+      "python": "1e2dd9f55b9b8f24ea37e1d743924e095c861948950db2af8077e592c6826eb2"
+    },
+    "Serve a Memory process": {
+      "typescript": "547598151a94dcdb68498d36c0d95b43a20761b20f1c147f07f0e5069e7c7376",
+      "python": "88a1191b64f2e65228762b656cc60e7e2030935d8485ae64ac823cd5338d4ce2"
+    }
+  },
+  "temporary_root": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_"
+}

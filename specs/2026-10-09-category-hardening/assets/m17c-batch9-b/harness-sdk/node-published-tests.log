@@ -1,0 +1,12 @@
+
+ RUN  v3.2.4 /tmp/agentpm-batch9-b-harness
+
+ ✓ harness.spec.ts (20 tests | 1 skipped) 635ms
+ ✓ harness-standard.spec.ts (12 tests) 1853ms
+   ✓ executes each Agent’s exact direct and Skill-inherited version and honors Loop denial  1108ms
+
+ Test Files  2 passed (2)
+      Tests  31 passed | 1 skipped (32)
+   Start at  10:45:41
+   Duration  2.06s (transform 120ms, setup 0ms, collect 148ms, tests 2.49s, environment 0ms, prepare 71ms)
+

@@ -1,0 +1,2 @@
+CLI Reference drift:
+- agentpm whoami: option/argument coverage missing=['--token'], unsupported/duplicate=['--unsupported-checkpoint-e']; documented=['--unsupported-checkpoint-e']

@@ -1,0 +1,254 @@
+[
+  {
+    "path": [
+      "agentpm"
+    ],
+    "exit_code": 0,
+    "stdout": "AgentPM\u2122 \u2014 Agent Package Manager\n\nAgent Package Management: create, validate, publish, install and reuse Agent Packages, Components and Templates.\n\nUsage: agentpm [OPTIONS] <COMMAND>\n\nCommands:\n  whoami     Show current identity\n  login      Log in and cache credentials\n  init       Create an Agent Package definition (or an explicit Component/Template)\n  lint       Validate package definitions against APDS\n  knowledge  Build or inspect a Knowledge package\n  memory     Build or inspect a Memory Blueprint\n  publish    Publish a versioned package to the Registry\n  package    Build a package archive and portable CI descriptor without publishing\n  install    Resolve dependencies, record agent.lock and install packages locally\n  new        Scaffold a workspace from a published or local Template\n  run        Execute an individual installed Tool with JSON input\n  serve      Expose installed Tools through a local MCP server\n  harness    Run a compatible Agent Package with the built-in reference Runner\n  export     Generate a starter Skill scaffold from an installed or published Tool\n  keys       Manage local signing keys\n  namespace  Manage namespace signers (server-side)\n  help       Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n  -V, --version              Print version\n\nGet started (in a new workspace):\n  agentpm init\n  agentpm lint\n  agentpm init --kind tool --out-dir my-tool\n  agentpm init --kind template --out-dir my-template\n  agentpm new ./my-template my-project\n\nRegistry examples (replace the placeholder identities with published packages):\n  # Agent Package\n  agentpm install @namespace/agent-name@1.0.0\n  agentpm harness @namespace/agent-name@1.0.0\n\n  # Tool (install this Tool first)\n  agentpm run @namespace/tool-name@1.0.0 --input-file input.json\n\nHarness requires an installed compatible Agent Package, a Loop and configured model.\nTool input.json must contain input for the installed Tool.\nSDKs load installed definitions and agent.lock; loading alone does not start a Run.\nUse agentpm <command> --help for command details.\n\nAgentPM sends minimal anonymous CLI/Harness usage events by default. No prompts, Tool I/O, paths, credentials, or package identities. Disable with AGENTPM_TELEMETRY=0 or [telemetry] enabled = false in config.toml. Privacy: https://www.agentpackagemanager.com/privacy\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "whoami"
+    ],
+    "exit_code": 0,
+    "stdout": "Show current identity\n\nUsage: agentpm whoami [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --token <PAT>          Personal Access Token for headless auth (overrides env/file) [env: AGENTPM_TOKEN=]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "login"
+    ],
+    "exit_code": 0,
+    "stdout": "Log in and cache credentials\n\nUsage: agentpm login [OPTIONS] [TOKEN_OPT]\n\nArguments:\n  [TOKEN_OPT]  Optional positional token; \"-\" means stdin\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --paste                Prompt once to paste a PAT (input hidden). Default if TTY and no --stdin\n      --stdin                Read a PAT from stdin (single line, trimmed). Default if not a TTY\n      --no-write             Validate the token but do not write credentials to disk\n      --device               Force browser-assisted device flow\n      --no-open              Do not auto-open the browser in device flow\n      --timeout <SECS>       Override device-flow timeout (seconds) [default: 600]\n      --interval <SECS>      Optional starting poll interval (seconds). If 0, use server-provided [default: 0]\n      --scope <SCOPE>        Optional scopes to request (repeat flag)\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "init"
+    ],
+    "exit_code": 0,
+    "stdout": "Create agent.json for an Agent Package by default. Use --kind tool, skill, knowledge, memory, profile or loop for a Component, or --kind template for a project Template.\n\nThe default Agent Package is valid without a Loop. Before using Harness, add a compatible Loop dependency, install dependencies and configure a model.\n\nUsage: agentpm init [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --kind <KIND>\n          Package kind (defaults to an Agent Package)\n          \n          [default: agent]\n          [possible values: tool, agent, template, skill, knowledge, memory, profile, loop]\n\n      --mode <MODE>\n          Knowledge mode when --kind knowledge: direct context documents or prepared vector corpus\n          \n          [default: context]\n          [possible values: context, vector]\n\n      --name <NAME>\n          Local package name; defaults to my-agent, or my-<kind> for an explicit Component/Template\n\n      --description <DESCRIPTION>\n          Package purpose; the default describes the selected scaffold\n\n      --out-dir <OUT_DIR>\n          Output directory (defaults to current dir)\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "lint"
+    ],
+    "exit_code": 0,
+    "stdout": "Validate agent.json against its declared Agent Package Definition Standard (APDS). The manifest's standard field selects the standard; --apds selects the validation scope. Standalone validation is the default; resolved and packaged scopes require their corresponding local inputs.\n\nDefinition conformance does not establish Runner compatibility or local execution readiness.\n\nUsage: agentpm lint [OPTIONS] [PATHS]...\n\nArguments:\n  [PATHS]...\n          Files/dirs/globs to lint. Defaults to ./agent.json\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --schema <PATH>\n          Local schema for non-authoritative development lint (not APDS conformance)\n\n      --strict\n          Treat warnings as errors\n\n      --format <FORMAT>\n          Output format: pretty | JSON | ndjson\n          \n          [default: pretty]\n\n      --fix\n          Attempt automatic fixes (non-invasive)\n\n      --legacy\n          Read-only compatibility check for undeclared historical manifests\n\n      --apds <SCOPE>\n          Validation scope for the manifest's declared standard (defaults to standalone)\n          \n          [possible values: standalone, resolved, packaged]\n\n      --graph <FILE>\n          Local selected-dependency graph JSON for --apds resolved\n\n      --package-root <DIR>\n          Complete supplied package directory for --apds packaged\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge"
+    ],
+    "exit_code": 0,
+    "stdout": "Build or inspect a Knowledge package\n\nUsage: agentpm knowledge [OPTIONS] <COMMAND>\n\nCommands:\n  build    Validate and derive Knowledge metadata for publishing and local use\n  inspect  Inspect a local or installed Knowledge package\n  query    Query a vector-mode Knowledge package\n  help     Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "build"
+    ],
+    "exit_code": 0,
+    "stdout": "Validate and derive Knowledge metadata for publishing and local use\n\nUsage: agentpm knowledge build [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --manifest <MANIFEST>  Path to the Knowledge manifest to build [default: agent.json]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "inspect"
+    ],
+    "exit_code": 0,
+    "stdout": "Inspect a local or installed Knowledge package\n\nUsage: agentpm knowledge inspect [OPTIONS] <PATH_OR_PACKAGE>\n\nArguments:\n  <PATH_OR_PACKAGE>  \n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --json                 \n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "knowledge",
+      "query"
+    ],
+    "exit_code": 0,
+    "stdout": "Query a vector-mode Knowledge package\n\nUsage: agentpm knowledge query [OPTIONS] <PATH_OR_PACKAGE> [QUERY_TEXT]\n\nArguments:\n  <PATH_OR_PACKAGE>  \n  [QUERY_TEXT]       \n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --top-k <TOP_K>\n          \n      --score-threshold <SCORE_THRESHOLD>\n          \n      --json\n          \n      --include-text\n          \n      --include-metadata\n          \n      --vector-json <FILE|->\n          \n      --embedding-command <CMD>\n          \n  -h, --help\n          Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "memory"
+    ],
+    "exit_code": 0,
+    "stdout": "Build or inspect a Memory Blueprint\n\nUsage: agentpm memory [OPTIONS] <COMMAND>\n\nCommands:\n  build    Validate and generate resolved contracts for a Memory Blueprint\n  inspect  Inspect a local or installed Memory Blueprint\n  help     Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "memory",
+      "build"
+    ],
+    "exit_code": 0,
+    "stdout": "Validate and generate resolved contracts for a Memory Blueprint\n\nUsage: agentpm memory build [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --manifest <MANIFEST>  Path to the Memory manifest to build [default: agent.json]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "memory",
+      "inspect"
+    ],
+    "exit_code": 0,
+    "stdout": "Inspect a local or installed Memory Blueprint\n\nUsage: agentpm memory inspect [OPTIONS] <PATH_OR_PACKAGE>\n\nArguments:\n  <PATH_OR_PACKAGE>  \n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --json                 \n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "publish"
+    ],
+    "exit_code": 0,
+    "stdout": "Validate, package and publish an Agent Package, Component or Template to the Registry. Publishing requires authentication and namespace authorization.\n\nA successful publication prints the Registry URL for inspecting and sharing the published version. --dry-run validates and prepares a local artifact without uploading, and may prepare missing or stale Python dependency resolution in agent.lock. Use agentpm package to produce an archive and portable CI descriptor for later publication with --build.\n\nUsage: agentpm publish [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --manifest <MANIFEST>\n          Path to the manifest (agent.json)\n          \n          [default: agent.json]\n\n      --strict\n          Treat manifest-lint warnings as errors; payload narrowing warnings remain diagnostic\n\n      --dry-run\n          Validate/package without upload; prepare missing or stale Python resolution in agent.lock\n\n      --quiet\n          Suppress progress output (also auto-enabled when not a TTY)\n\n      --sign\n          Sign with an encrypted author key; unlock with AGENTPM_KEY_PASSPHRASE or a prompt\n\n      --key-id <KEY_ID>\n          Key id to use when --sign (from `agentpm keys list`)\n\n      --key-file <FILE>\n          Encrypted StoredKeyV1 JSON file for signing on an ephemeral runner\n\n      --build <DESCRIPTOR>\n          Publish saved package-build descriptors instead of rebuilding source\n\n      --expect-build-target <EXPECTED_BUILD_TARGETS>\n          Require these matrix build hosts before publishing (repeat per host)\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n      --namespace <HANDLE>\n          Namespace to publish into (required for Python releases)\n\n      --refresh-python\n          Refresh Python dependency resolution and its local Tool entry in agent.lock (requires --dry-run)\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "package"
+    ],
+    "exit_code": 0,
+    "stdout": "Build an archive and package-build.json descriptor for an Agent Package, Component or Template without authenticating or publishing. Keep the archive and descriptor together for later publication with agentpm publish --build.\n\nPython dependencies require a prepared agent.lock. Unlike package, agentpm publish --dry-run can prepare missing or stale Python dependency resolution while validating and preparing a local artifact.\n\nUsage: agentpm package [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --manifest <MANIFEST>\n          Manifest to package; Python dependencies require a prepared agent.lock\n          \n          [default: agent.json]\n\n      --strict\n          Treat manifest-lint warnings as errors\n\n      --output <OUTPUT>\n          Bundle directory containing package-build.json and its archive\n          \n          [default: target/agentpm/build]\n\n      --machine\n          Emit one JSON result on stdout; progress and warnings stay on stderr\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "install"
+    ],
+    "exit_code": 0,
+    "stdout": "Resolve a package or the dependencies in agent.json, record selected versions in agent.lock and install them locally. Use --frozen to replay the existing lock without changing it.\n\nInstallation does not establish execution readiness. SDKs load installed definitions and resolved references from this workspace; loading alone does not start a Run.\n\nUsage: agentpm install [OPTIONS] [SPEC]\n\nArguments:\n  [SPEC]\n          Optional spec like @owner/name@^1.2\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --manifest <MANIFEST>\n          Path to the consumer manifest (agent.json)\n          \n          [default: agent.json]\n\n      --frozen\n          Replay the portable lock without changing it; never substitute a locked version\n\n      --refresh\n          Refresh AgentPM packages and repair local runtimes; Python dependencies replay the recorded resolution\n\n      --update-range\n          Update range in agent.json if spec conflicts\n\n      --quiet\n          Reduce output\n\n      --require-attestation\n          Require a cryptographically verified Registry attestation for every package\n\n      --require-signature\n          Require at least one valid trusted author signature for every package\n\n      --machine\n          Emit a structured JSON result; never prompt for compatibility recovery\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "new"
+    ],
+    "exit_code": 0,
+    "stdout": "Create a project from a published Template or a local Template directory/agent.json, resolving and installing its declared workspace dependencies. Optional --var KEY=VALUE arguments customize generation.\n\nScaffolding does not execute authored entrypoints. Review the generated project and its suggested commands before running them.\n\nUsage: agentpm new [OPTIONS] <TEMPLATE_REF> [TARGET_DIR]\n\nArguments:\n  <TEMPLATE_REF>\n          Template source: @namespace/name[@version], a local template directory, or a local agent.json path\n\n  [TARGET_DIR]\n          Optional target directory for the generated project\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --var <KEY=VALUE>\n          Generation-time variable overrides (repeatable, KEY=VALUE)\n\n      --quiet\n          Reduce output\n\n      --token <PAT>\n          Personal Access Token for registry-backed templates (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "run"
+    ],
+    "exit_code": 0,
+    "stdout": "Execute one installed Tool with JSON input from stdin, --input or --input-file. SDK Tool execution uses this same CLI execution surface.\n\nThis command does not run an Agent Package. Use agentpm harness for compatible Agent Packages.\n\nUsage: agentpm run [OPTIONS] <SPEC>\n\nArguments:\n  <SPEC>\n          Tool spec to execute, e.g. @namespace/name, @namespace/name@0.1.0, @namespace/name@latest\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --input <INPUT>\n          Inline JSON input payload\n\n      --input-file <PATH>\n          Path to a JSON input payload file\n\n      --timeout-ms <TIMEOUT_MS>\n          Override the manifest/default timeout for this invocation\n\n      --machine\n          Emit a stable machine-readable JSON result envelope on stdout\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "serve"
+    ],
+    "exit_code": 0,
+    "stdout": "Expose installed Tools through a local MCP server\n\nUsage: agentpm serve [OPTIONS] --mcp\n\nOptions:\n      --base-url <BASE_URL>   API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --mcp                   Start the built-in local MCP server\n      --host <HOST>           Host address for the MCP server [default: 127.0.0.1]\n      --port <PORT>           Port for the MCP server [default: 7331]\n      --tool <PACKAGE_REF>    Restrict exposure to a specific package ref; repeatable\n      --tools <PACKAGE_REFS>  Restrict exposure to a comma-separated list of package refs\n      --machine               Emit machine-readable JSONL lifecycle and call events on stdout\n  -h, --help                  Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "harness"
+    ],
+    "exit_code": 0,
+    "stdout": "Preflight and run an installed Agent Package with AgentPM Harness, the built-in reference Runner. Requires a compatible Loop and configured provider/model; an APDS-valid definition alone is not sufficient.\n\nThe default surface is an interactive terminal UI. Use --headless with --input or --input-file for a one-shot Run, or --machine for the SDK protocol. --json emits the preflight report without starting a Run.\n\nUsage: agentpm harness [OPTIONS] [AGENT]\n\nArguments:\n  [AGENT]\n          Agent package identity to run, for example @owner/name or @owner/name@version\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: https://api.agentpackagemanager.com]\n\n      --config <FILE>\n          Path to agentpm.harness.json\n\n      --state-dir <DIR>\n          Override runtime.state_dir for this Harness session\n\n      --scope <KEY=VALUE>\n          Resolve a runtime scope value, for example --scope user=user_123\n\n      --machine\n          Use the machine-readable protocol for SDK and host integrations\n\n      --headless\n          Execute one Run without the interactive terminal UI\n\n      --json\n          Emit the preflight report as JSON\n\n      --verbose\n          Include detailed human-readable preflight sections\n\n      --input <TEXT>\n          Run input text for one-shot --headless execution\n\n      --input-file <FILE>\n          File containing Run input for one-shot --headless execution\n\n      --report <FILE>\n          Override the generated run report path for one-shot --headless execution\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "export"
+    ],
+    "exit_code": 0,
+    "stdout": "Generate a starter Skill scaffold from an installed or published Tool\n\nUsage: agentpm export [OPTIONS] --skill <PACKAGE_REF>\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --skill <PACKAGE_REF>  Generate a starter Skill scaffold from an installed or published Tool\n      --output <PATH>        Override the output directory (default: skills/<tool-name>)\n      --manifest             Also generate a starter kind=\"skill\" agent.json\n      --force                Overwrite an existing output directory\n      --token <PAT>          Personal Access Token for private remote export fallback [env: AGENTPM_TOKEN=]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "keys"
+    ],
+    "exit_code": 0,
+    "stdout": "Manage local signing keys\n\nUsage: agentpm keys [OPTIONS] <COMMAND>\n\nCommands:\n  generate  Create a new ed25519 keypair locally\n  list      List local keys\n  export    Export the public key (base64 raw 32 bytes) for registration\n  help      Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "keys",
+      "generate"
+    ],
+    "exit_code": 0,
+    "stdout": "Create a new ed25519 keypair locally\n\nUsage: agentpm keys generate [OPTIONS] --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --label <LABEL>        \n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "keys",
+      "list"
+    ],
+    "exit_code": 0,
+    "stdout": "List local keys\n\nUsage: agentpm keys list [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "keys",
+      "export"
+    ],
+    "exit_code": 0,
+    "stdout": "Export the public key (base64 raw 32 bytes) for registration\n\nUsage: agentpm keys export [OPTIONS] --key-id <KEY_ID>\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --key-id <KEY_ID>      Key id (fingerprint prefix) to export\n      --out <OUT>            Output file (defaults to stdout if omitted)\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "namespace"
+    ],
+    "exit_code": 0,
+    "stdout": "Manage namespace signers (server-side)\n\nUsage: agentpm namespace [OPTIONS] <COMMAND>\n\nCommands:\n  add-signer     Add a signer (public key) to a namespace\n  revoke-signer  Revoke/deactivate a signer by id\n  help           Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>  API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n  -h, --help                 Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "namespace",
+      "add-signer"
+    ],
+    "exit_code": 0,
+    "stdout": "Add a signer (public key) to a namespace\n\nUsage: agentpm namespace add-signer [OPTIONS] --namespace <NAMESPACE> --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>    API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --namespace <NAMESPACE>  \n      --label <LABEL>          \n      --pubkey <PUBKEY>        Path to a file containing the public key (SSH, PEM, or raw base64). If omitted, read from stdin\n      --token <PAT>            Personal Access Token (overrides env/file) [env: AGENTPM_TOKEN=]\n  -h, --help                   Print help\n",
+    "stderr": ""
+  },
+  {
+    "path": [
+      "agentpm",
+      "namespace",
+      "revoke-signer"
+    ],
+    "exit_code": 0,
+    "stdout": "Revoke/deactivate a signer by id\n\nUsage: agentpm namespace revoke-signer [OPTIONS] --namespace <NAMESPACE> --signer-id <UUID>\n\nOptions:\n      --base-url <BASE_URL>    API base URL (env: AGENTPM_BASE_URL) [env: AGENTPM_BASE_URL=https://registry.example.invalid] [default: https://api.agentpackagemanager.com]\n      --namespace <NAMESPACE>  \n      --signer-id <UUID>       \n      --token <PAT>            Personal Access Token (overrides env/file) [env: AGENTPM_TOKEN=]\n  -h, --help                   Print help\n",
+    "stderr": ""
+  }
+]

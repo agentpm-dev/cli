@@ -1,0 +1,2354 @@
+[
+  {
+    "route": "getting-started/introduction",
+    "alias": "install-the-cli",
+    "previous": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "install-cli"
+    },
+    "target": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "install-the-cli"
+    }
+  },
+  {
+    "route": "getting-started/introduction",
+    "alias": "macos--linux",
+    "previous": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "macos-linux"
+    },
+    "target": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "macos-and-linux"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "arguments",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "generate-the-default-scaffold",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "generate-the-default-scaffold"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "write-the-scaffold-somewhere-else",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "write-the-scaffold-somewhere-else"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "generate-a-publishable-starter-manifest-too",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "generate-a-publishable-starter-manifest-too"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "overwrite-an-existing-scaffold",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "overwrite-an-existing-scaffold"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "behavior",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/export",
+    "alias": "export",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "export"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "execution-surfaces",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "execution-surfaces"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "surfaces-and-constraints"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "interactive-tui",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "interactive-tui"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "surfaces-and-constraints"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "one-shot-headless",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "one-shot-headless"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "surfaces-and-constraints"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "machinesdk",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "machinesdk"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "apds-support-and-readiness",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "apds-support-and-readiness"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "preflight-output"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "config-precedence-and-sources",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "config-precedence-and-sources"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "state-directory",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "state-directory"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "limits",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "limits"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "approvals-and-cancellation",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "approvals-and-cancellation"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "terminal-statuses",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "terminal-statuses"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "reports-and-traces",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "reports-and-traces"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "runnable-templates",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runnable-templates"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "consumer-context",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "consumer-context"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "runs-reports-and-cancellation"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "related-pages",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "related-pages"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/harness",
+    "alias": "harness",
+    "previous": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "harness"
+    },
+    "target": {
+      "page_id": "reference.cli.harness",
+      "heading_id": "agentpm-harness"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "arguments",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-an-agent",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-an-agent"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-skill",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-skill"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-tool",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-tool"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-knowledge-package",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-knowledge-package"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-memory-blueprint",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-memory-blueprint"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-loop",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-loop"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-an-instruction-profile",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-an-instruction-profile"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "create-a-workflow-template",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "create-a-workflow-template"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "whats-next",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "whats-next"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "notes--gotchas",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "notes-gotchas"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/init",
+    "alias": "init",
+    "previous": {
+      "page_id": "reference.cli.init",
+      "heading_id": "init"
+    },
+    "target": {
+      "page_id": "reference.cli.init",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "target-aware-python-releases",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "target-aware-python-releases"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-all-tools-declared-in-a-local-agent-manifest",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-all-tools-declared-in-a-local-agent-manifest"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "add--install-a-specific-tool-by-spec",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "add-install-a-specific-tool-by-spec"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-agent-package-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-agent-package-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-skill-package-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-skill-package-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-knowledge-package-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-knowledge-package-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-memory-package-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-memory-package-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-profile-package-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-profile-package-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install-a-published-loop-directly",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install-a-published-loop-directly"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "re-resolve-and-re-download-everything",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "re-resolve-and-re-download-everything"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "installation-modes"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "prevent-any-changes-to-the-resolved-set",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "prevent-any-changes-to-the-resolved-set"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "installation-modes"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "update-the-manifest\u2019s-version-range-to-match-your-spec",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "update-the-manifests-version-range-to-match-your-spec"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "what-install-does",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "what-install-does"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "lockfile-agentlock",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "lockfile-agentlock"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentlock"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "apds-metadata-and-cli-upgrades",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "apds-metadata-and-cli-upgrades"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "manifest-driven-vs-direct-package-install",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "manifest-driven-vs-direct-package-install"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "verify-registry-attestation-on-install",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "verify-registry-attestation-on-install"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "private-installs",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "private-installs"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "verification-private-access-and-output"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "agentlock-does-not-grant-access",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentlock-does-not-grant-access"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentlock"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "common-flows",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "common-flows"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "errors--troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "errors-troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "recommended-workflow",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "recommended-workflow"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/install-cmd",
+    "alias": "install",
+    "previous": {
+      "page_id": "reference.cli.install",
+      "heading_id": "install"
+    },
+    "target": {
+      "page_id": "reference.cli.install",
+      "heading_id": "agentpm-install"
+    }
+  },
+  {
+    "route": "cli/install",
+    "alias": "macos--linux",
+    "previous": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "macos-linux"
+    },
+    "target": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "macos-and-linux"
+    }
+  },
+  {
+    "route": "cli/install",
+    "alias": "install",
+    "previous": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "install-cli"
+    },
+    "target": {
+      "page_id": "reference.cli.install-cli",
+      "heading_id": "install-the-cli"
+    }
+  },
+  {
+    "route": "cli/keys",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/keys",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/keys",
+    "alias": "subcommands--arguments",
+    "previous": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "subcommands-arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/keys",
+    "alias": "notes--best-practices",
+    "previous": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "notes-best-practices"
+    },
+    "target": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/keys",
+    "alias": "keys",
+    "previous": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "keys"
+    },
+    "target": {
+      "page_id": "reference.cli.keys",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "explicit-apds-evaluation",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "explicit-apds-evaluation"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "lint-the-current-manifest",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "lint-the-current-manifest"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "lint-multiple-paths-file--directory--glob",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "lint-multiple-paths-file-directory-glob"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "load-a-development-schema-override",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "load-a-development-schema-override"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "development-schema-and-fixes"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "strict-mode-warnings-become-errors",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "strict-mode-warnings-become-errors"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "machine-readable-output",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "machine-readable-output"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "auto-fix-safe-issues",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "auto-fix-safe-issues"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "how-lint-classifies-issues",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "how-lint-classifies-issues"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "exit-codes",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "exit-codes"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "recommended-workflow",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "recommended-workflow"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "loop-and-binding-boundary",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "loop-and-binding-boundary"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "notes--gotchas",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "notes-gotchas"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/lint",
+    "alias": "lint",
+    "previous": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "lint"
+    },
+    "target": {
+      "page_id": "reference.cli.lint",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "three-ways-to-authenticate",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "three-ways-to-authenticate"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "1-pass-a-token-to-the-command-you\u2019re-running-no-login-needed",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "1-pass-a-token-to-the-command-youre-running-no-login-needed"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "2-provide-a-pat-via-login-paste-or-stdin",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "2-provide-a-pat-via-login-paste-or-stdin"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "3-device-code-flow-default",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "3-device-code-flow-default"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "resolution-order",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "resolution-order"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "where-credentials-are-stored",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "where-credentials-are-stored"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/login",
+    "alias": "login",
+    "previous": {
+      "page_id": "reference.cli.login",
+      "heading_id": "login"
+    },
+    "target": {
+      "page_id": "reference.cli.login",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "commands",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "commands"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "build",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "build"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "inspect",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "inspect"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-inspect"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "build-outputs",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "build-outputs"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "memorycontractsindexjson",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "memorycontractsindexjson"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "memorybuildjson",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "memorybuildjson"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "example-build-a-blueprint",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "example-build-a-blueprint"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "example-inspect-a-local-package",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "example-inspect-a-local-package"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-inspect"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "publish-readiness",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "publish-readiness"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "agentpm-memory-build"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "common-failure-cases",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "common-failure-cases"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "not-built-yet",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "not-built-yet"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "authored-inputs-changed",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "authored-inputs-changed"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "modified-or-missing-generated-output",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "modified-or-missing-generated-output"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "sdk-boundary",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "sdk-boundary"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/memory",
+    "alias": "memory",
+    "previous": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "memory-blueprints"
+    },
+    "target": {
+      "page_id": "reference.cli.memory",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "subcommands--arguments",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "subcommands-arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "workflow-sign--publish-quick-recap",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "workflow-sign-publish-quick-recap"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "notes--best-practices",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "notes-best-practices"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/namespace",
+    "alias": "namespace",
+    "previous": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "namespace"
+    },
+    "target": {
+      "page_id": "reference.cli.namespace",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "discover-templates",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "discover-templates"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "published-template-flow",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "published-template-flow"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "local-template-flow",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "local-template-flow"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "variables-and-prompting",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "variables-and-prompting"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "what-agentpm-new-writes",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "what-agentpm-new-writes"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "agentpmworkspacejson",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "agentpmworkspacejson"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "agentpmtemplatejson",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "agentpmtemplatejson"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "multi-agent-workspaces",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "multi-agent-workspaces"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "post-generation-workflow",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "post-generation-workflow"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "template-authoring-notes",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "template-authoring-notes"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "errors-and-safety",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "errors-and-safety"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/new",
+    "alias": "new",
+    "previous": {
+      "page_id": "reference.cli.new",
+      "heading_id": "new"
+    },
+    "target": {
+      "page_id": "reference.cli.new",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "upgrade-an-older-publisher",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "upgrade-an-older-publisher"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "what-the-registry-checks",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "what-the-registry-checks"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "registry-validation"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "arguments",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "authentication-required",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "authentication-required"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "namespace-required",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "namespace-required"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "signing-author--registry",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "signing-author-registry"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "requirements",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "requirements"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "helpful-commands",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "helpful-commands"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "dry-run-no-upload",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "dry-run-no-upload"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "dry-run-with-strict-warnings-become-errors",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "dry-run-with-strict-warnings-become-errors"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "actual-publish",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "actual-publish"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "what-gets-packaged",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "what-gets-packaged"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "shared-package-contents",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "shared-package-contents"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "skill-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "skill-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "tool-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "tool-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "agent-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "agent-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "loop-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "loop-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "template-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "template-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "knowledge-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "knowledge-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "memory-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "memory-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "profile-packages",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "profile-packages"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "typical-workflow",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "typical-workflow"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "examples"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "exit-codes",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "exit-codes"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "notes--best-practices",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "notes-best-practices"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "automated-publication",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "automated-publication"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/publish",
+    "alias": "publish",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "publish"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "validation-and-packaged-content"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "use-the-version-pinned-in-agentlock",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "use-the-version-pinned-in-agentlock"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "execute-an-exact-installed-version",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "execute-an-exact-installed-version"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "execute-the-highest-installed-prepared-version",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "execute-the-highest-installed-prepared-version"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "execute-the-highest-installed-version-matching-a-semver-range",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "execute-the-highest-installed-version-matching-a-semver-range"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "pipe-json-through-stdin",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "pipe-json-through-stdin"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "read-json-from-a-file",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "read-json-from-a-file"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "override-timeout-for-a-single-run",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "override-timeout-for-a-single-run"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "emit-a-machine-readable-envelope",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "emit-a-machine-readable-envelope"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "resolution-behavior",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "resolution-behavior"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "resolution-and-input"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "output-behavior",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "output-behavior"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/run",
+    "alias": "run",
+    "previous": {
+      "page_id": "reference.cli.run",
+      "heading_id": "run"
+    },
+    "target": {
+      "page_id": "reference.cli.run",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "overview",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "overview"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "command-synopsis",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "command-synopsis"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "arguments",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "expose-all-locked-tools",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "expose-all-locked-tools"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "bind-to-a-different-port",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "bind-to-a-different-port"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "expose-only-one-locked-tool",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "expose-only-one-locked-tool"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "expose-a-selected-set-of-locked-tools",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "expose-a-selected-set-of-locked-tools"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "emit-readiness-and-call-events-for-a-host-process",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "emit-readiness-and-call-events-for-a-host-process"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "behavior",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "http-endpoints",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "http-endpoints"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "example-initialize",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "example-initialize"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "example-list-tools",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "example-list-tools"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "example-call-a-tool",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "example-call-a-tool"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "cli/serve",
+    "alias": "serve",
+    "previous": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "serve"
+    },
+    "target": {
+      "page_id": "reference.cli.serve",
+      "heading_id": "behavior-and-output"
+    }
+  },
+  {
+    "route": "publish-a-tool/pubilsh",
+    "alias": "common-options",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "arguments"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "options"
+    }
+  },
+  {
+    "route": "publish-a-tool/pubilsh",
+    "alias": "troubleshooting",
+    "previous": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "troubleshooting"
+    },
+    "target": {
+      "page_id": "reference.cli.publish",
+      "heading_id": "errors-and-exit-status"
+    }
+  },
+  {
+    "route": "examples/interoperability-flow",
+    "alias": "step-4-export-a-starter-skill-scaffold",
+    "previous": {
+      "page_id": "reference.cli.export",
+      "heading_id": "generate-the-default-scaffold"
+    },
+    "target": {
+      "page_id": "reference.cli.export",
+      "heading_id": "behavior-and-output"
+    }
+  }
+]

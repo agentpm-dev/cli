@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "/Users/zackhine/projects/agentpm-project/agentpm-sdk-python/.venv/bin/mypy",
+    "--strict",
+    "--follow-imports=silent",
+    "--python-version",
+    "3.11",
+    "--python-executable",
+    "/tmp/m17c-batch6-python-sdk/bin/python",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_1.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_3.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_5.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_7.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_9.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_11.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_13.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/python_example_15.py",
+    "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-b-sdk-s6fujao4/discovery_example_0.py"
+  ],
+  "exit": 0,
+  "stdout": "Success: no issues found in 9 source files\n",
+  "stderr": ""
+}

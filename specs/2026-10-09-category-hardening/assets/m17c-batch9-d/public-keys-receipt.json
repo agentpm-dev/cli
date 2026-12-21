@@ -1,0 +1,12 @@
+{
+  "url": "https://api.agentpackagemanager.com/v1/registry/signing-keys",
+  "observed_at": "2026-12-21T16:37:28.600849+00:00",
+  "status": 200,
+  "cache_control": "no-store",
+  "body_sha256": "f7d1a801cb22e811908576cfa3f10a981cc65baae4b4d9f70011f49cc210ab6e",
+  "body_file": "public-keys.json",
+  "authenticated": false,
+  "method": "GET",
+  "saved_json_sha256": "ca15d6e27c62d945d383676ce81195dba9daa48b7d1583bf1dee043ee64cac82",
+  "raw_body_not_saved": true
+}

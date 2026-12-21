@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-21",
+  "checkpoint": "M17C Batch 9 E",
+  "status": "owner_and_claude_approved_hosted_ci_pending",
+  "compiler": {
+    "edition_pages": 85,
+    "complete_references": 35,
+    "scaffolds": 0,
+    "digest": "42e64108e4f2e4f7da94b223f33a75dc96c1832512a56142092890616a7be334",
+    "repeat_compile_equal": true,
+    "archived_sources_unchanged": 58,
+    "routes": 59,
+    "fragments": 715,
+    "historical_sections": 691,
+    "compiled_snippets": 851,
+    "parser_argv": 194,
+    "incoming_non_docs_website_links": 30,
+    "changed_captured_sources": [
+      "agentpm-api/docs/v0.2/docs.manifest.json",
+      "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "agentpm-web/src/components/docs/DocsPlatform.test.tsx",
+      "agentpm-web/src/test-fixtures/m17b/edition.json"
+    ],
+    "approved_reference_mdx_unchanged": true,
+    "boundaries": "Protected staged v0.2; no publication; full factual/newcomer audits, Knowledge rebuild and deployed cutover remain later gates."
+  },
+  "checks": {
+    "registry_full_before_new_pin_module": {
+      "passed": 1475,
+      "subtests": 952,
+      "skipped": 4
+    },
+    "registry_final_targeted": {
+      "passed": 48,
+      "subtests": 10,
+      "includes_new_pin_unit_cases": 19,
+      "optional_actual_cli_apds": "enabled and passed separately"
+    },
+    "web": {
+      "passed": 1287,
+      "files": 156,
+      "final_docs_ssr": 55
+    },
+    "cli_workspace": {
+      "passed": 1379,
+      "ignored": 7,
+      "targets": 22
+    },
+    "sdk_node": {
+      "passed": 113,
+      "skipped": 8
+    },
+    "sdk_python": {
+      "passed": 114,
+      "skipped": 8
+    },
+    "compiled_docs_argv_accepted": 194,
+    "ci_live_public_pins": 44,
+    "quality": "Native API hooks, Rust format/Clippy, web format/typecheck/lint and isolated production build passed; five preexisting unrelated web warnings.",
+    "drift_gates": "Both actual CI entrypoints pass; all three disposable negative deviations fail for expected diagnostics."
+  },
+  "browser": {
+    "reference_and_home": {
+      "pages": 36,
+      "combinations": 12,
+      "visits": 432
+    },
+    "final_home_followup": {
+      "pages": 2,
+      "combinations": 12,
+      "visits": 24
+    },
+    "engines": ["chromium", "webkit", "firefox"],
+    "widths": [1440, 390],
+    "javascript": [false, true],
+    "manual_assistive_technology": "not claimed"
+  },
+  "incoming_website_links": {
+    "inventoried": 30,
+    "changed": 14,
+    "home_precision_cli_row": "restored",
+    "post_cutover_deployed_check": "Release Band 6 pending"
+  },
+  "ci_wiring": "Existing Registry release-contract job now invokes tests/test_docs_package_pins.py and scripts/check_docs_package_pins.py; public Registry reachability required.",
+  "boundaries": {
+    "public_latest": "v0.1",
+    "v0_2": "staged",
+    "approved_reference_mdx_unchanged": true,
+    "historical_source_bytes_unchanged": 58,
+    "schema_runtime_sdk_changes": false,
+    "public_mutations": false,
+    "publication_or_promotion": false,
+    "commits_or_pushes": false
+  },
+  "pending": ["Hosted CI", "Owner merge and then local branch synchronization"],
+  "limitations": [
+    "Native execution on Apple Silicon macOS; native Windows/Linux hosted results not inferred",
+    "Three setgid-inheritance checks unavailable on this filesystem; seven Rust and eight cases in each SDK suite excluded",
+    "Full-text factual/newcomer audits, owned README rewrite, Knowledge rebuild and public cutover remain later work",
+    "CI public-pin checks fail on Registry/network unavailability rather than skipping verification"
+  ],
+  "owner_acceptance": {
+    "date": "2026-12-21",
+    "scope": "E and full Batch 9 final owner approval",
+    "receipt": "owner-approved-final-batch9.json"
+  },
+  "independent_review": {
+    "reviewer": "Claude",
+    "result": "passed",
+    "findings": [],
+    "date": "2026-12-21",
+    "confirmation": "owner reported",
+    "receipt": "claude-review-passed.json"
+  }
+}

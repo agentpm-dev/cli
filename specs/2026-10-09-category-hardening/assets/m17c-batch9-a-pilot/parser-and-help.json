@@ -1,0 +1,4237 @@
+{
+  "cli_version": "0.1.48",
+  "commands": [
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        },
+        {
+          "action": "Version",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "version",
+          "index": null,
+          "long": "version",
+          "possible_values": null,
+          "required": false,
+          "short": "V",
+          "value_names": null
+        }
+      ],
+      "help": "AgentPM™ — Agent Package Manager\n\nAgent Package Management: create, validate, publish, install and reuse Agent Packages, Components and Templates.\n\nUsage: agentpm [OPTIONS] <COMMAND>\n\nCommands:\n  whoami     Show current identity\n  login      Log in and cache credentials\n  init       Create an Agent Package definition (or an explicit Component/Template)\n  lint       Validate package definitions against APDS\n  knowledge  Build or inspect a Knowledge package\n  memory     Build or inspect a Memory Blueprint\n  publish    Publish a versioned package to the Registry\n  package    Build a package archive and portable CI descriptor without publishing\n  install    Resolve dependencies, record agent.lock and install packages locally\n  new        Scaffold a workspace from a published or local Template\n  run        Execute an individual installed Tool with JSON input\n  serve      Expose installed Tools through a local MCP server\n  harness    Run a compatible Agent Package with the built-in reference Runner\n  export     Generate a starter Skill scaffold from an installed or published Tool\n  keys       Manage local signing keys\n  namespace  Manage namespace signers (server-side)\n  help       Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n\n  -V, --version\n          Print version\n\nGet started (in a new workspace):\n  agentpm init\n  agentpm lint\n  agentpm init --kind tool --out-dir my-tool\n  agentpm init --kind template --out-dir my-template\n  agentpm new ./my-template my-project\n\nRegistry examples (replace the placeholder identities with published packages):\n  # Agent Package\n  agentpm install @namespace/agent-name@1.0.0\n  agentpm harness @namespace/agent-name@1.0.0\n\n  # Tool (install this Tool first)\n  agentpm run @namespace/tool-name@1.0.0 --input-file input.json\n\nHarness requires an installed compatible Agent Package, a Loop and configured model.\nTool input.json must contain input for the installed Tool.\nSDKs load installed definitions and agent.lock; loading alone does not start a Run.\nUse agentpm <command> --help for command details.\n\nAgentPM sends minimal anonymous CLI/Harness usage events by default. No prompts, Tool I/O, paths, credentials, or package identities. Disable with AGENTPM_TELEMETRY=0 or [telemetry] enabled = false in config.toml. Privacy: https://www.agentpackagemanager.com/privacy\n",
+      "hidden": false,
+      "path": [
+        "agentpm"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Show current identity\n\nUsage: agentpm whoami [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "whoami"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "paste",
+          "index": null,
+          "long": "paste",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PASTE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "stdin",
+          "index": null,
+          "long": "stdin",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "STDIN"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "no_write",
+          "index": null,
+          "long": "no-write",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "NO_WRITE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "device",
+          "index": null,
+          "long": "device",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DEVICE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "no_open",
+          "index": null,
+          "long": "no-open",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "NO_OPEN"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "600"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "timeout",
+          "index": null,
+          "long": "timeout",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SECS"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "0"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "interval",
+          "index": null,
+          "long": "interval",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SECS"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "scopes",
+          "index": null,
+          "long": "scope",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SCOPE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "token_opt",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "TOKEN_OPT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Log in and cache credentials\n\nUsage: agentpm login [OPTIONS] [TOKEN_OPT]\n\nArguments:\n  [TOKEN_OPT]\n          Optional positional token; \"-\" means stdin\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --paste\n          Prompt once to paste a PAT (input hidden). Default if TTY and no --stdin\n\n      --stdin\n          Read a PAT from stdin (single line, trimmed). Default if not a TTY\n\n      --no-write\n          Validate the token but do not write credentials to disk\n\n      --device\n          Force browser-assisted device flow\n\n      --no-open\n          Do not auto-open the browser in device flow\n\n      --timeout <SECS>\n          Override device-flow timeout (seconds)\n          \n          [default: 600]\n\n      --interval <SECS>\n          Optional starting poll interval (seconds). If 0, use server-provided\n          \n          [default: 0]\n\n      --scope <SCOPE>\n          Optional scopes to request (repeat flag)\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "login"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "kind",
+          "index": null,
+          "long": "kind",
+          "possible_values": [
+            "tool",
+            "agent",
+            "template",
+            "skill",
+            "knowledge",
+            "memory",
+            "profile",
+            "loop"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "KIND"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "context"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "mode",
+          "index": null,
+          "long": "mode",
+          "possible_values": [
+            "context",
+            "vector"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MODE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "my-agent"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "name",
+          "index": null,
+          "long": "name",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "NAME"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "A reusable Agent Package defining an agent's capabilities and behavior."
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "description",
+          "index": null,
+          "long": "description",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "out_dir",
+          "index": null,
+          "long": "out-dir",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "OUT_DIR"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Create agent.json for an Agent Package by default. Use --kind tool, skill, knowledge, memory, profile or loop for a Component, or --kind template for a project Template.\n\nThe default Agent Package is valid without a Loop. Before using Harness, add a compatible Loop dependency, install dependencies and configure a model.\n\nUsage: agentpm init [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --kind <KIND>\n          Package kind (defaults to an Agent Package)\n          \n          [default: agent]\n          [possible values: tool, agent, template, skill, knowledge, memory, profile, loop]\n\n      --mode <MODE>\n          Knowledge mode when --kind knowledge: direct context documents or prepared vector corpus\n          \n          [default: context]\n          [possible values: context, vector]\n\n      --name <NAME>\n          Local package name; defaults to my-agent, or my-<kind> for an explicit Component/Template\n\n      --description <DESCRIPTION>\n          Package purpose; the default describes the selected scaffold\n\n      --out-dir <OUT_DIR>\n          Output directory (defaults to current dir)\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "init"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1..",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "paths",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PATHS"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PATH"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "STRICT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "pretty"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "format",
+          "index": null,
+          "long": "format",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FORMAT"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "fix",
+          "index": null,
+          "long": "fix",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FIX"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "apds",
+            "fix",
+            "schema"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "legacy",
+          "index": null,
+          "long": "legacy",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "LEGACY"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "schema",
+            "fix"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "apds",
+          "index": null,
+          "long": "apds",
+          "possible_values": [
+            "standalone",
+            "resolved",
+            "packaged"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SCOPE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "graph",
+          "index": null,
+          "long": "graph",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "package_root",
+          "index": null,
+          "long": "package-root",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DIR"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Validate agent.json against its declared Agent Package Definition Standard (APDS). The manifest's standard field selects the standard; --apds selects the validation scope. Standalone validation is the default; resolved and packaged scopes require their corresponding local inputs.\n\nDefinition conformance does not establish Runner compatibility or local execution readiness.\n\nUsage: agentpm lint [OPTIONS] [PATHS]...\n\nArguments:\n  [PATHS]...\n          Files/dirs/globs to lint. Defaults to ./agent.json\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --schema <PATH>\n          Local schema for non-authoritative development lint (not APDS conformance)\n\n      --strict\n          Treat warnings as errors\n\n      --format <FORMAT>\n          Output format: pretty | JSON | ndjson\n          \n          [default: pretty]\n\n      --fix\n          Attempt automatic fixes (non-invasive)\n\n      --legacy\n          Read-only compatibility check for undeclared historical manifests\n\n      --apds <SCOPE>\n          Validation scope for the manifest's declared standard (defaults to standalone)\n          \n          [possible values: standalone, resolved, packaged]\n\n      --graph <FILE>\n          Local selected-dependency graph JSON for --apds resolved\n\n      --package-root <DIR>\n          Complete supplied package directory for --apds packaged\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "lint"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Build or inspect a Knowledge package\n\nUsage: agentpm knowledge [OPTIONS] <COMMAND>\n\nCommands:\n  build    Validate and derive Knowledge metadata for publishing and local use\n  inspect  Inspect a local or installed Knowledge package\n  query    Query a vector-mode Knowledge package\n  help     Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Validate and derive Knowledge metadata for publishing and local use\n\nUsage: agentpm knowledge build [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --manifest <MANIFEST>\n          Path to the Knowledge manifest to build\n          \n          [default: agent.json]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "JSON"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Inspect a local or installed Knowledge package\n\nUsage: agentpm knowledge inspect [OPTIONS] <PATH_OR_PACKAGE>\n\nArguments:\n  <PATH_OR_PACKAGE>\n          \n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --json\n          \n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "query_text",
+          "index": 2,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "QUERY_TEXT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "top_k",
+          "index": null,
+          "long": "top-k",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "TOP_K"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "score_threshold",
+          "index": null,
+          "long": "score-threshold",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SCORE_THRESHOLD"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "JSON"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "include_text",
+          "index": null,
+          "long": "include-text",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "INCLUDE_TEXT"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "include_metadata",
+          "index": null,
+          "long": "include-metadata",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "INCLUDE_METADATA"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "vector_json",
+          "index": null,
+          "long": "vector-json",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE|-"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "embedding_command",
+          "index": null,
+          "long": "embedding-command",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "CMD"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Query a vector-mode Knowledge package\n\nUsage: agentpm knowledge query [OPTIONS] <PATH_OR_PACKAGE> [QUERY_TEXT]\n\nArguments:\n  <PATH_OR_PACKAGE>\n          \n\n  [QUERY_TEXT]\n          \n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --top-k <TOP_K>\n          \n\n      --score-threshold <SCORE_THRESHOLD>\n          \n\n      --json\n          \n\n      --include-text\n          \n\n      --include-metadata\n          \n\n      --vector-json <FILE|->\n          \n\n      --embedding-command <CMD>\n          \n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "query"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm knowledge help [COMMAND]\n\nCommands:\n  build    Validate and derive Knowledge metadata for publishing and local use\n  inspect  Inspect a local or installed Knowledge package\n  query    Query a vector-mode Knowledge package\n  help     Print this message or the help of the given subcommand(s)\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Validate and derive Knowledge metadata for publishing and local use\n\nUsage: agentpm knowledge help build\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "help",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Inspect a local or installed Knowledge package\n\nUsage: agentpm knowledge help inspect\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "help",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Query a vector-mode Knowledge package\n\nUsage: agentpm knowledge help query\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "help",
+        "query"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm knowledge help help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "knowledge",
+        "help",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Build or inspect a Memory Blueprint\n\nUsage: agentpm memory [OPTIONS] <COMMAND>\n\nCommands:\n  build    Validate and generate resolved contracts for a Memory Blueprint\n  inspect  Inspect a local or installed Memory Blueprint\n  help     Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Validate and generate resolved contracts for a Memory Blueprint\n\nUsage: agentpm memory build [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --manifest <MANIFEST>\n          Path to the Memory manifest to build\n          \n          [default: agent.json]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "JSON"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Inspect a local or installed Memory Blueprint\n\nUsage: agentpm memory inspect [OPTIONS] <PATH_OR_PACKAGE>\n\nArguments:\n  <PATH_OR_PACKAGE>\n          \n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --json\n          \n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm memory help [COMMAND]\n\nCommands:\n  build    Validate and generate resolved contracts for a Memory Blueprint\n  inspect  Inspect a local or installed Memory Blueprint\n  help     Print this message or the help of the given subcommand(s)\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Validate and generate resolved contracts for a Memory Blueprint\n\nUsage: agentpm memory help build\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "help",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Inspect a local or installed Memory Blueprint\n\nUsage: agentpm memory help inspect\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "help",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm memory help help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "memory",
+        "help",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": true,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "URL|PATH"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "STRICT"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "dry_run",
+          "index": null,
+          "long": "dry-run",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DRY_RUN"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "QUIET"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "sign",
+          "index": null,
+          "long": "sign",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SIGN"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "key_id",
+          "index": null,
+          "long": "key-id",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "KEY_ID"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "key_id"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "key_file",
+          "index": null,
+          "long": "key-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "dry_run",
+            "refresh_python"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "builds",
+          "index": null,
+          "long": "build",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DESCRIPTOR"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "expected_build_targets",
+          "index": null,
+          "long": "expect-build-target",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "EXPECTED_BUILD_TARGETS"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "HANDLE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "refresh_python",
+          "index": null,
+          "long": "refresh-python",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "REFRESH_PYTHON"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Validate, package and publish an Agent Package, Component or Template to the Registry. Publishing requires authentication and namespace authorization.\n\nA successful publication prints the Registry URL for inspecting and sharing the published version. --dry-run validates and prepares a local artifact without uploading, and may prepare missing or stale Python dependency resolution in agent.lock. Use agentpm package to produce an archive and portable CI descriptor for later publication with --build.\n\nUsage: agentpm publish [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --manifest <MANIFEST>\n          Path to the manifest (agent.json)\n          \n          [default: agent.json]\n\n      --strict\n          Treat manifest-lint warnings as errors; payload narrowing warnings remain diagnostic\n\n      --dry-run\n          Validate/package without upload; prepare missing or stale Python resolution in agent.lock\n\n      --quiet\n          Suppress progress output (also auto-enabled when not a TTY)\n\n      --sign\n          Sign with an encrypted author key; unlock with AGENTPM_KEY_PASSPHRASE or a prompt\n\n      --key-id <KEY_ID>\n          Key id to use when --sign (from `agentpm keys list`)\n\n      --key-file <FILE>\n          Encrypted StoredKeyV1 JSON file for signing on an ephemeral runner\n\n      --build <DESCRIPTOR>\n          Publish saved package-build descriptors instead of rebuilding source\n\n      --expect-build-target <EXPECTED_BUILD_TARGETS>\n          Require these matrix build hosts before publishing (repeat per host)\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n      --namespace <HANDLE>\n          Namespace to publish into (required for Python releases)\n\n      --refresh-python\n          Refresh Python dependency resolution and its local Tool entry in agent.lock (requires --dry-run)\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "publish"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": true,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SCHEMA"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "STRICT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "target/agentpm/build"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "output",
+          "index": null,
+          "long": "output",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "OUTPUT"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MACHINE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Build an archive and package-build.json descriptor for an Agent Package, Component or Template without authenticating or publishing. Keep the archive and descriptor together for later publication with agentpm publish --build.\n\nPython dependencies require a prepared agent.lock. Unlike package, agentpm publish --dry-run can prepare missing or stale Python dependency resolution while validating and preparing a local artifact.\n\nUsage: agentpm package [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --manifest <MANIFEST>\n          Manifest to package; Python dependencies require a prepared agent.lock\n          \n          [default: agent.json]\n\n      --strict\n          Treat manifest-lint warnings as errors\n\n      --output <OUTPUT>\n          Bundle directory containing package-build.json and its archive\n          \n          [default: target/agentpm/build]\n\n      --machine\n          Emit one JSON result on stdout; progress and warnings stay on stderr\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "package"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "spec",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SPEC"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "frozen",
+          "index": null,
+          "long": "frozen",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FROZEN"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "refresh",
+          "index": null,
+          "long": "refresh",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "REFRESH"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "update_range",
+          "index": null,
+          "long": "update-range",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "UPDATE_RANGE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "QUIET"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "require_attestation",
+          "index": null,
+          "long": "require-attestation",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "REQUIRE_ATTESTATION"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "require_signature",
+          "index": null,
+          "long": "require-signature",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "REQUIRE_SIGNATURE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MACHINE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Resolve a package or the dependencies in agent.json, record selected versions in agent.lock and install them locally. Use --frozen to replay the existing lock without changing it.\n\nInstallation does not establish execution readiness. SDKs load installed definitions and resolved references from this workspace; loading alone does not start a Run.\n\nUsage: agentpm install [OPTIONS] [SPEC]\n\nArguments:\n  [SPEC]\n          Optional spec like @owner/name@^1.2\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --manifest <MANIFEST>\n          Path to the consumer manifest (agent.json)\n          \n          [default: agent.json]\n\n      --frozen\n          Replay the portable lock without changing it; never substitute a locked version\n\n      --refresh\n          Refresh AgentPM packages and repair local runtimes; Python dependencies replay the recorded resolution\n\n      --update-range\n          Update range in agent.json if spec conflicts\n\n      --quiet\n          Reduce output\n\n      --require-attestation\n          Require a cryptographically verified Registry attestation for every package\n\n      --require-signature\n          Require at least one valid trusted author signature for every package\n\n      --machine\n          Emit a structured JSON result; never prompt for compatibility recovery\n\n      --token <PAT>\n          Personal Access Token for headless auth (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "install"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "template_ref",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "TEMPLATE_REF"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "target_dir",
+          "index": 2,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "TARGET_DIR"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "vars",
+          "index": null,
+          "long": "var",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "KEY=VALUE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "QUIET"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Create a project from a published Template or a local Template directory/agent.json, resolving and installing its declared workspace dependencies. Optional --var KEY=VALUE arguments customize generation.\n\nScaffolding does not execute authored entrypoints. Review the generated project and its suggested commands before running them.\n\nUsage: agentpm new [OPTIONS] <TEMPLATE_REF> [TARGET_DIR]\n\nArguments:\n  <TEMPLATE_REF>\n          Template source: @namespace/name[@version], a local template directory, or a local agent.json path\n\n  [TARGET_DIR]\n          Optional target directory for the generated project\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --var <KEY=VALUE>\n          Generation-time variable overrides (repeatable, KEY=VALUE)\n\n      --quiet\n          Reduce output\n\n      --token <PAT>\n          Personal Access Token for registry-backed templates (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "new"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "spec",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "SPEC"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input_file"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "input",
+          "index": null,
+          "long": "input",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "INPUT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "input_file",
+          "index": null,
+          "long": "input-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PATH"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "timeout_ms",
+          "index": null,
+          "long": "timeout-ms",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "TIMEOUT_MS"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MACHINE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "input",
+            "input_file"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": true,
+          "id": "sdk_request",
+          "index": null,
+          "long": "sdk-request",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "SDK_REQUEST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Execute one installed Tool with JSON input from stdin, --input or --input-file. SDK Tool execution uses this same CLI execution surface.\n\nThis command does not run an Agent Package. Use agentpm harness for compatible Agent Packages.\n\nUsage: agentpm run [OPTIONS] <SPEC>\n\nArguments:\n  <SPEC>\n          Tool spec to execute, e.g. @namespace/name, @namespace/name@0.1.0, @namespace/name@latest\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --input <INPUT>\n          Inline JSON input payload\n\n      --input-file <PATH>\n          Path to a JSON input payload file\n\n      --timeout-ms <TIMEOUT_MS>\n          Override the manifest/default timeout for this invocation\n\n      --machine\n          Emit a stable machine-readable JSON result envelope on stdout\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "run"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "mcp",
+          "index": null,
+          "long": "mcp",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": true,
+          "short": null,
+          "value_names": [
+            "MCP"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "127.0.0.1"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "host",
+          "index": null,
+          "long": "host",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "HOST"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "7331"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "port",
+          "index": null,
+          "long": "port",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PORT"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "tool",
+          "index": null,
+          "long": "tool",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PACKAGE_REF"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "tools",
+          "index": null,
+          "long": "tools",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PACKAGE_REFS"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MACHINE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Expose installed Tools through a local MCP server\n\nUsage: agentpm serve [OPTIONS] --mcp\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --mcp\n          Start the built-in local MCP server\n\n      --host <HOST>\n          Host address for the MCP server\n          \n          [default: 127.0.0.1]\n\n      --port <PORT>\n          Port for the MCP server\n          \n          [default: 7331]\n\n      --tool <PACKAGE_REF>\n          Restrict exposure to a specific package ref; repeatable\n\n      --tools <PACKAGE_REFS>\n          Restrict exposure to a comma-separated list of package refs\n\n      --machine\n          Emit machine-readable JSONL lifecycle and call events on stdout\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "serve"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "agent",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "AGENT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "config",
+          "index": null,
+          "long": "config",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "state_dir",
+          "index": null,
+          "long": "state-dir",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "DIR"
+          ]
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "scopes",
+          "index": null,
+          "long": "scope",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "KEY=VALUE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "headless"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MACHINE"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "machine"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "headless",
+          "index": null,
+          "long": "headless",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "HEADLESS"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "JSON"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "verbose",
+          "index": null,
+          "long": "verbose",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "VERBOSE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input_file"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "input",
+          "index": null,
+          "long": "input",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "TEXT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "input_file",
+          "index": null,
+          "long": "input-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "report",
+          "index": null,
+          "long": "report",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FILE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Preflight and run an installed Agent Package with AgentPM Harness, the built-in reference Runner. Requires a compatible Loop and configured provider/model; an APDS-valid definition alone is not sufficient.\n\nThe default surface is an interactive terminal UI. Use --headless with --input or --input-file for a one-shot Run, or --machine for the SDK protocol. --json emits the preflight report without starting a Run.\n\nUsage: agentpm harness [OPTIONS] [AGENT]\n\nArguments:\n  [AGENT]\n          Agent package identity to run, for example @owner/name or @owner/name@version\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --config <FILE>\n          Path to agentpm.harness.json\n\n      --state-dir <DIR>\n          Override runtime.state_dir for this Harness session\n\n      --scope <KEY=VALUE>\n          Resolve a runtime scope value, for example --scope user=user_123\n\n      --machine\n          Use the machine-readable protocol for SDK and host integrations\n\n      --headless\n          Execute one Run without the interactive terminal UI\n\n      --json\n          Emit the preflight report as JSON\n\n      --verbose\n          Include detailed human-readable preflight sections\n\n      --input <TEXT>\n          Run input text for one-shot --headless execution\n\n      --input-file <FILE>\n          File containing Run input for one-shot --headless execution\n\n      --report <FILE>\n          Override the generated run report path for one-shot --headless execution\n\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "harness"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "skill",
+          "index": null,
+          "long": "skill",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "PACKAGE_REF"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "output",
+          "index": null,
+          "long": "output",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PATH"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "MANIFEST"
+          ]
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "force",
+          "index": null,
+          "long": "force",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "value_names": [
+            "FORCE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Generate a starter Skill scaffold from an installed or published Tool\n\nUsage: agentpm export [OPTIONS] --skill <PACKAGE_REF>\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --skill <PACKAGE_REF>\n          Generate a starter Skill scaffold from an installed or published Tool\n\n      --output <PATH>\n          Override the output directory (default: skills/<tool-name>)\n\n      --manifest\n          Also generate a starter kind=\"skill\" agent.json\n\n      --force\n          Overwrite an existing output directory\n\n      --token <PAT>\n          Personal Access Token for private remote export fallback\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Manage local signing keys\n\nUsage: agentpm keys [OPTIONS] <COMMAND>\n\nCommands:\n  generate  Create a new ed25519 keypair locally\n  list      List local keys\n  export    Export the public key (base64 raw 32 bytes) for registration\n  help      Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "label",
+          "index": null,
+          "long": "label",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "LABEL"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Create a new ed25519 keypair locally\n\nUsage: agentpm keys generate [OPTIONS] --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --label <LABEL>\n          \n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "generate"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "List local keys\n\nUsage: agentpm keys list [OPTIONS]\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "list"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "key_id",
+          "index": null,
+          "long": "key-id",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "KEY_ID"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "out",
+          "index": null,
+          "long": "out",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "OUT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Export the public key (base64 raw 32 bytes) for registration\n\nUsage: agentpm keys export [OPTIONS] --key-id <KEY_ID>\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --key-id <KEY_ID>\n          Key id (fingerprint prefix) to export\n\n      --out <OUT>\n          Output file (defaults to stdout if omitted)\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm keys help [COMMAND]\n\nCommands:\n  generate  Create a new ed25519 keypair locally\n  list      List local keys\n  export    Export the public key (base64 raw 32 bytes) for registration\n  help      Print this message or the help of the given subcommand(s)\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Create a new ed25519 keypair locally\n\nUsage: agentpm keys help generate\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "help",
+        "generate"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "List local keys\n\nUsage: agentpm keys help list\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "help",
+        "list"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Export the public key (base64 raw 32 bytes) for registration\n\nUsage: agentpm keys help export\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "help",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm keys help help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "keys",
+        "help",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Manage namespace signers (server-side)\n\nUsage: agentpm namespace [OPTIONS] <COMMAND>\n\nCommands:\n  add-signer     Add a signer (public key) to a namespace\n  revoke-signer  Revoke/deactivate a signer by id\n  help           Print this message or the help of the given subcommand(s)\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "NAMESPACE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "label",
+          "index": null,
+          "long": "label",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "LABEL"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "pubkey",
+          "index": null,
+          "long": "pubkey",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PUBKEY"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Add a signer (public key) to a namespace\n\nUsage: agentpm namespace add-signer [OPTIONS] --namespace <NAMESPACE> --label <LABEL>\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --namespace <NAMESPACE>\n          \n\n      --label <LABEL>\n          \n\n      --pubkey <PUBKEY>\n          Path to a file containing the public key (SSH, PEM, or raw base64). If omitted, read from stdin\n\n      --token <PAT>\n          Personal Access Token (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "add-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "NAMESPACE"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "signer_id",
+          "index": null,
+          "long": "signer-id",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "value_names": [
+            "UUID"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "PAT"
+          ]
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "http://api.agentpackagemanager.local"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "value_names": [
+            "BASE_URL"
+          ]
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "value_names": null
+        }
+      ],
+      "help": "Revoke/deactivate a signer by id\n\nUsage: agentpm namespace revoke-signer [OPTIONS] --namespace <NAMESPACE> --signer-id <UUID>\n\nOptions:\n      --base-url <BASE_URL>\n          API base URL (env: AGENTPM_BASE_URL)\n          \n          [env: AGENTPM_BASE_URL=https://registry.example.invalid]\n          [default: http://api.agentpackagemanager.local]\n\n      --namespace <NAMESPACE>\n          \n\n      --signer-id <UUID>\n          \n\n      --token <PAT>\n          Personal Access Token (overrides env/file)\n          \n          [env: AGENTPM_TOKEN=]\n\n  -h, --help\n          Print help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "revoke-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm namespace help [COMMAND]\n\nCommands:\n  add-signer     Add a signer (public key) to a namespace\n  revoke-signer  Revoke/deactivate a signer by id\n  help           Print this message or the help of the given subcommand(s)\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Add a signer (public key) to a namespace\n\nUsage: agentpm namespace help add-signer\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "help",
+        "add-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Revoke/deactivate a signer by id\n\nUsage: agentpm namespace help revoke-signer\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "help",
+        "revoke-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm namespace help help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "namespace",
+        "help",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm help [COMMAND]\n\nCommands:\n  whoami     Show current identity\n  login      Log in and cache credentials\n  init       Create an Agent Package definition (or an explicit Component/Template)\n  lint       Validate package definitions against APDS\n  knowledge  Build or inspect a Knowledge package\n  memory     Build or inspect a Memory Blueprint\n  publish    Publish a versioned package to the Registry\n  package    Build a package archive and portable CI descriptor without publishing\n  install    Resolve dependencies, record agent.lock and install packages locally\n  new        Scaffold a workspace from a published or local Template\n  run        Execute an individual installed Tool with JSON input\n  serve      Expose installed Tools through a local MCP server\n  harness    Run a compatible Agent Package with the built-in reference Runner\n  export     Generate a starter Skill scaffold from an installed or published Tool\n  keys       Manage local signing keys\n  namespace  Manage namespace signers (server-side)\n  help       Print this message or the help of the given subcommand(s)\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Show current identity\n\nUsage: agentpm help whoami\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "whoami"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Log in and cache credentials\n\nUsage: agentpm help login\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "login"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Create an Agent Package definition (or an explicit Component/Template)\n\nUsage: agentpm help init\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "init"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Validate package definitions against APDS\n\nUsage: agentpm help lint\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "lint"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Build or inspect a Knowledge package\n\nUsage: agentpm help knowledge [COMMAND]\n\nCommands:\n  build    Validate and derive Knowledge metadata for publishing and local use\n  inspect  Inspect a local or installed Knowledge package\n  query    Query a vector-mode Knowledge package\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "knowledge"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Validate and derive Knowledge metadata for publishing and local use\n\nUsage: agentpm help knowledge build\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "knowledge",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Inspect a local or installed Knowledge package\n\nUsage: agentpm help knowledge inspect\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "knowledge",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Query a vector-mode Knowledge package\n\nUsage: agentpm help knowledge query\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "knowledge",
+        "query"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Build or inspect a Memory Blueprint\n\nUsage: agentpm help memory [COMMAND]\n\nCommands:\n  build    Validate and generate resolved contracts for a Memory Blueprint\n  inspect  Inspect a local or installed Memory Blueprint\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "memory"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Validate and generate resolved contracts for a Memory Blueprint\n\nUsage: agentpm help memory build\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "memory",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Inspect a local or installed Memory Blueprint\n\nUsage: agentpm help memory inspect\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "memory",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Publish a versioned package to the Registry\n\nUsage: agentpm help publish\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "publish"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Build a package archive and portable CI descriptor without publishing\n\nUsage: agentpm help package\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "package"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Resolve dependencies, record agent.lock and install packages locally\n\nUsage: agentpm help install\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "install"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Scaffold a workspace from a published or local Template\n\nUsage: agentpm help new\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "new"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Execute an individual installed Tool with JSON input\n\nUsage: agentpm help run\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "run"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Expose installed Tools through a local MCP server\n\nUsage: agentpm help serve\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "serve"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Run a compatible Agent Package with the built-in reference Runner\n\nUsage: agentpm help harness\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "harness"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Generate a starter Skill scaffold from an installed or published Tool\n\nUsage: agentpm help export\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Manage local signing keys\n\nUsage: agentpm help keys [COMMAND]\n\nCommands:\n  generate  Create a new ed25519 keypair locally\n  list      List local keys\n  export    Export the public key (base64 raw 32 bytes) for registration\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "keys"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Create a new ed25519 keypair locally\n\nUsage: agentpm help keys generate\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "keys",
+        "generate"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "List local keys\n\nUsage: agentpm help keys list\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "keys",
+        "list"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Export the public key (base64 raw 32 bytes) for registration\n\nUsage: agentpm help keys export\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "keys",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Manage namespace signers (server-side)\n\nUsage: agentpm help namespace [COMMAND]\n\nCommands:\n  add-signer     Add a signer (public key) to a namespace\n  revoke-signer  Revoke/deactivate a signer by id\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "namespace"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Add a signer (public key) to a namespace\n\nUsage: agentpm help namespace add-signer\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "namespace",
+        "add-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Revoke/deactivate a signer by id\n\nUsage: agentpm help namespace revoke-signer\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "namespace",
+        "revoke-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [],
+      "help": "Print this message or the help of the given subcommand(s)\n\nUsage: agentpm help help\n",
+      "hidden": false,
+      "path": [
+        "agentpm",
+        "help",
+        "help"
+      ]
+    }
+  ],
+  "debug_build": true
+}

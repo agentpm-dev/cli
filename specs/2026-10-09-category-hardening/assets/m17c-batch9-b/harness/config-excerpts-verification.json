@@ -1,0 +1,10 @@
+{
+  "schema_positive": 19,
+  "schema_negative": 26,
+  "wire_examples": 13,
+  "binary_config_cases_each": 45,
+  "machine_requests_each": 7,
+  "source_owners": 31,
+  "source_derived_negative_cases": 19,
+  "config_source_sha256": "1eab48f4ac7baadf9cd996283a9104e614562d5f405c823e566a2f3cae6355a5"
+}

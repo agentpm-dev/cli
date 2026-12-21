@@ -1,0 +1,10 @@
+{
+  "applied_operations": [
+    "pluck"
+  ],
+  "ok": true,
+  "result": {
+    "name": "Ada"
+  },
+  "validation_errors": []
+}

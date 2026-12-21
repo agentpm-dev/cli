@@ -1,0 +1,38 @@
+{
+  "boundary": "Isolated source-backed SSR with real CodeBox hydration; API authorization and D22 routing separately tested in Vitest. Table focus in all engines; native horizontal keys in Chrome/Firefox and wheel in WebKit (its minimal native control also ignores ArrowRight).",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "pages": 18
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 18
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "pages": 18
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "keyboardStops": 80,
+      "pages": 18
+    }
+  ],
+  "traceAccessibility": [],
+  "diagramAccessibility": [],
+  "loopAccessibility": [],
+  "cardAccessibility": [],
+  "workflowAccessibility": [],
+  "integrationAccessibility": [],
+  "catalogChecks": []
+}

@@ -1,0 +1,44 @@
+    Blocking waiting for file lock on build directory
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 36 tests
+test commands::memory::tests::inspect_non_memory_package_fails_clearly ... ok
+test commands::memory::tests::inspect_reports_not_built_for_valid_authored_blueprint ... ok
+test commands::memory::tests::memory_build_check_mode_performs_no_writes ... ok
+test commands::memory::tests::inspect_local_directory_returns_fresh_memory_metadata ... ok
+test commands::memory::tests::inspect_reports_stale_source_input_as_stale ... ok
+test commands::memory::tests::inspect_explicit_manifest_path_returns_fresh_memory_metadata ... ok
+test commands::memory::tests::inspect_reports_unsupported_build_metadata ... ok
+test commands::memory::tests::memory_build_check_mode_ignores_informational_metadata_changes ... ok
+test commands::memory::tests::inspect_reports_missing_contract_as_invalid ... ok
+test commands::memory::tests::inspect_reports_modified_contract_as_invalid_without_writing ... ok
+test commands::memory::tests::inspect_performs_no_writes_and_preserves_mtimes ... ok
+test commands::memory::tests::inspect_installed_package_does_not_follow_index_paths_outside_root ... ok
+test commands::memory::tests::inspect_installed_package_does_not_follow_contract_symlink_outside_root ... ok
+test commands::memory::tests::inspect_installed_memory_package_ref_resolves_via_lock_and_layout ... ok
+test commands::memory::tests::memory_build_check_mode_reports_fresh_after_successful_build ... ok
+test commands::memory::tests::memory_build_check_mode_reports_incomplete_build_metadata_json ... ok
+test commands::memory::tests::memory_build_check_mode_reports_inconsistent_contract_count_metadata ... ok
+test commands::memory::tests::memory_build_check_mode_reports_missing_build_metadata_file ... ok
+test commands::memory::tests::memory_build_check_mode_reports_missing_and_unexpected_outputs ... ok
+test commands::memory::tests::memory_build_generates_sequence_and_collection_model_specific_fields ... ok
+test commands::memory::tests::memory_build_check_mode_reports_modified_contract ... ok
+test commands::memory::tests::memory_build_generates_sorted_multi_space_multi_record_type_index ... ok
+test commands::memory::tests::memory_build_check_mode_reports_tampered_per_contract_hash_in_index ... ok
+test commands::memory::tests::memory_build_check_mode_reports_stale_source_schema ... ok
+test commands::memory::tests::memory_build_check_mode_reports_stale_manifest_bytes ... ok
+test commands::memory::tests::memory_build_check_mode_reports_tampered_index_identity_fields ... ok
+test commands::memory::tests::memory_build_contracts_are_self_contained_after_source_schemas_are_removed ... ok
+test commands::memory::tests::memory_build_check_mode_reports_tampered_aggregate_contract_hash ... ok
+test commands::memory::tests::memory_build_failed_generation_preserves_previous_successful_output ... ok
+test commands::memory::tests::memory_build_check_mode_reports_unsupported_build_metadata_and_index_formats ... ok
+test commands::memory::tests::memory_build_write_writes_build_metadata_and_contract_hashes ... ok
+test commands::memory::tests::memory_build_writes_simple_document_contract_and_index ... ok
+test commands::memory::tests::memory_build_write_removes_stale_generated_contracts ... ok
+test commands::memory::tests::inspect_installed_memory_package_ref_accepts_prefix_and_version_range ... ok
+test commands::memory::tests::memory_build_unchanged_rebuild_produces_identical_bytes ... ok
+test commands::memory::tests::inspect_installed_memory_package_ref_uses_lockfile_for_version_range_resolution ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 1159 filtered out; finished in 1.32s
+

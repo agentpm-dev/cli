@@ -1,0 +1,9 @@
+{
+  "before_markdown_sha256": "318ece3a837dc64c28f4f3a2040cb625ac593d779d70767068b9175d0eaefa79",
+  "final_mdx_sha256": "97da903870d9a7396977a5530430a035d08e8e83944a8b4bdea7cac90dab3c96",
+  "all_json_examples_byte_identical": 19,
+  "all_tables_byte_identical": true,
+  "schema_checks_passed": 19,
+  "runtime_evidence": "harness/config-excerpts-verification.json; unchanged exact configuration values from the tested release/candidate cases",
+  "change": "Move the scopes excerpt into its own Scopes section; no configuration value changes."
+}
