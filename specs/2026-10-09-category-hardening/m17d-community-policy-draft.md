@@ -6,9 +6,9 @@ Owner-approved direction, 2026-12-21. This is the proposed copy for a shared pub
 
 - Create or reuse the public organization default community-health repository. Use the same policies for the four public AgentPM repositories, with no need for duplicate local copies unless required by a tested integration. Verify inheritance and direct README links before the release.
 - Enable GitHub private vulnerability reporting on each of CLI, Node SDK, Python SDK and Examples if available. Confirm that the reporting entry point is actually offered to reporters and the maintainer can receive reports. If administrative access is unavailable, request the owner's action; do not claim that the setting is enabled.
-- The owner confirmed `support@agentpackagemanager.com` is the existing working address and approved using it for direct support and private security reports. A potential `security@` alias must not be advertised unless the owner sets it up, tests inbound delivery from an external address and explicitly confirms using it. Keep support as a fallback. Do not change email/DNS configuration on the owner's behalf.
+- The owner created and approved `security@agentpackagemanager.com` on 2026-12-21 as an alias delivering to the existing monitored `support@agentpackagemanager.com` mailbox. Use the security alias as the primary private security email and the support address as the fallback and ordinary support contact. Before publication, obtain owner confirmation of a benign external inbound delivery test; if not yet verified, keep the working support address in the published security copy until delivery is confirmed. Alias setup is confirmed, but external delivery is not yet evidenced. Do not change email/DNS configuration on the owner's behalf.
 - No response SLA, paid support tier, bounty, fixed disclosure timeline, broad safe-harbor authorization, CLA, DCO, formal governance or new approval requirement is introduced here. No separate code of conduct or CODEOWNERS policy is required at this stage; keep a concise conduct expectation in contributing guidance.
-- The owner raised branch protection as a separate administrative decision. Read-only inspection found `main` unprotected on all six existing repos; no repository rulesets were returned for the four public repos, and GitHub denied the ruleset reads for both private repos on the current plan. Do not change protection/approval rules until the owner agrees on the exact settings and release sequencing. Never make a private repository public to obtain branch protection.
+- The owner approved the solo-maintainer branch-protection baseline for public repositories only on 2026-12-21: PR required, validated PR CI where available, resolved conversations, no force pushes or deletion of `main`, and zero required approving reviews. Codex owns administrative configuration and evidence as scoped in `tasks.md`, after verifying the release merge path. Leave the private Registry and website unchanged; never make them public or purchase a plan to obtain branch protection.
 
 ## README.md (organization community-policy repository)
 
@@ -60,7 +60,7 @@ For ordinary reproducible bugs, use the appropriate repository's issue tracker. 
 
 ## SECURITY.md
 
-Publish the GitHub private-report instructions only when verified for the affected repositories; the email path must remain usable for all AgentPM security reports.
+Publish the GitHub private-report instructions only when verified for the affected repositories; publish the security alias below after the inbound delivery check. Until then, use the existing support address as the working email path.
 
 ```markdown
 # Security reporting
@@ -69,8 +69,10 @@ If you discover a suspected vulnerability in AgentPM or a suspicious package on 
 
 ## Where to report
 
-- **CLI, Harness, SDKs and maintained examples:** use the affected public GitHub repository's Security / Advisories area and its private vulnerability reporting form if available. If the form is unavailable, email support@agentpackagemanager.com with the subject `[Security]`.
-- **Hosted Registry, website, account access, private namespaces or suspicious Registry packages:** email support@agentpackagemanager.com with the subject `[Security]`.
+- **CLI, Harness, SDKs and maintained examples:** use the affected public GitHub repository's Security / Advisories area and its private vulnerability reporting form if available. If the form is unavailable, email [security@agentpackagemanager.com](mailto:security@agentpackagemanager.com) with the subject `[Security]`.
+- **Hosted Registry, website, account access, private namespaces or suspicious Registry packages:** email [security@agentpackagemanager.com](mailto:security@agentpackagemanager.com) with the subject `[Security]`.
+
+If you cannot reach the security address, email [support@agentpackagemanager.com](mailto:support@agentpackagemanager.com) with the same subject.
 
 Do not disclose vulnerability details in public issues, pull requests or the website Feedback form. Those are not private security-reporting channels.
 
@@ -225,8 +227,8 @@ contact_links:
 
 ## Website and documentation follow-through
 
-- Add a short "Report a security issue" section to the v0.2 Security & Trust landing page. Direct public SDK/CLI/example vulnerabilities to private GitHub reporting where verified; provide the approved working email for service, account, suspicious package, or fallback reports. Link to the shared security policy. Never invite confidential details through the public Feedback survey or issues.
+- Add a short "Report a security issue" section to the v0.2 Security & Trust landing page. Direct public SDK/CLI/example vulnerabilities to private GitHub reporting where verified; provide the approved security alias after inbound delivery is verified, with the support address as the alternative for service, account, suspicious package, or fallback reports. Link to the shared security policy. Never invite confidential details through the public Feedback survey or issues.
 - Keep the website Feedback form for product feedback; clarify its GitHub link as a CLI/Harness bug route and direct SDK/example issues through the shared support guide where helpful. Preserve the actual optional email and separate follow-up consent behavior and existing privacy/terms obligations.
 - Add concise links to the common Contributor, Security and Support policies in all four public root READMEs, not in immutable published package or Template READMEs. Do not duplicate the policies in the private repos; keep their maintainer setup docs private.
-- Verify default community-health files are actually inherited and usable, the issue forms render correctly, private reporting works and notifications are configured, and the approved email works. No public vulnerability test, real customer data, paid model request or package publication is needed to check these surfaces.
+- Verify default community-health files are actually inherited and usable, the issue forms render correctly, private reporting works and notifications are configured, and the approved security alias delivers to the monitored support mailbox (owner-confirmed external inbound test). No public vulnerability test, real customer data, paid model request or package publication is needed to check these surfaces.
 - Confirm links before inclusion in the final release and Knowledge source freeze. Do not claim settings are active without evidence.
