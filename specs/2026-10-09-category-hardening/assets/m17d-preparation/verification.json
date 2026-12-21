@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-21",
+  "checks": {
+    "all_tracked_readme_template_license_paths_inventoried": true,
+    "inventory_paths_unique": true,
+    "inventory_hashes_match_current_source": true,
+    "all_starting_protected_surface_hashes_unchanged": true,
+    "starting_heads_and_branches_unchanged": true,
+    "preexisting_tasks_edit_preserved": true,
+    "no_other_task_milestone_edited": true,
+    "only_first_m17d_item_checked": true,
+    "all_example_package_boundary_readmes_excluded": true,
+    "new_report_local_links_resolve": true,
+    "python_sdk_handoff_matches_tested_source_ast": true,
+    "node_sdk_handoff_matches_tested_source": true,
+    "batch7_all_46_entries_reconciled": true,
+    "batch9_all_20_source_hashes_match": true,
+    "only_existing_tracked_edit_is_cli_tasks": true
+  },
+  "surface_counts": {
+    "license/notice": 10,
+    "readme": 139,
+    "readme-template": 6,
+    "historical-evidence": 15,
+    "policy/evidence": 2
+  },
+  "inventoried_surfaces": 172,
+  "actual_readme_template_license_paths": 155,
+  "protected_example_readme_surfaces": 63,
+  "new_report_local_links_checked": 28,
+  "missing_report_links": [],
+  "missing_inventory_paths": [],
+  "tests_not_rerun": "Runtime suites, paid flows, native installations and clean-checkout setup; audit-only changes reuse scoped M17C evidence.",
+  "formatting": "New Markdown/JSON formatted with installed workspace Prettier and the website native configuration; CLI repo defines no Markdown formatter hook. Tasks diff kept localized, preserving owner edit.",
+  "existing_tracked_edits": {
+    "agentpm": ["specs/2026-10-09-category-hardening/tasks.md"],
+    "agentpm-api": [],
+    "agentpm-web": [],
+    "agentpm-examples": [],
+    "agentpm-sdk-node": [],
+    "agentpm-sdk-python": []
+  },
+  "new_artifacts": "Preparation report and assets are the only new files; no commit or push."
+}

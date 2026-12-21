@@ -3157,20 +3157,20 @@ The clean source Ops adapter check found an existing eager-loading failure when 
 
 ## Milestone 17D: Rewrite AgentPM-owned READMEs and Improve Public OSS Entry Points
 
-> **Scope note:** Professionally rewrite public project READMEs, maintained nested example/Template READMEs and private maintainer README guidance to match the approved terminology and tested docs; do not edit hosted user-authored Registry READMEs or historical published artifacts.
+> **Scope note:** Professionally rewrite public CLI/SDK project READMEs and update private maintainer guidance to match the approved terminology and tested docs. Per owner direction, exclude every examples-repository README inside a published package, including checked-in package sources and embedded Template READMEs. Other examples READMEs, including the root, receive only strictly necessary corrections. Do not edit hosted author-controlled Registry READMEs or historical published artifacts; the published-package README exclusion also overrides any generic new-version language below.
 > - **Dependencies:** M17A IA/terminology; coordinate content and snippet source with M17C; M17B components as needed for linked paths.
 > - **Decisions:** D24. **Acceptance:** S2-AC-22c.
 
 **Implementation checklist**
 
-- [ ] Complete a tracked inventory of all AgentPM-owned root/nested README and contributor/support/security surfaces; confirm public/private visibility before choosing style and destination; explicitly exclude hosted author-controlled Registry READMEs.
-- [ ] Rewrite **public** CLI, Node SDK, Python SDK and Examples root READMEs with professional concise purpose, accurate Agent Package/Component/Template framing, one minimal validated first-use example, prerequisites, links to canonical docs/APDS/SDK and example reference, and no decorative emoji-led feature catalogs.
+- [x] Complete a tracked inventory of all AgentPM-owned root/nested README and contributor/support/security surfaces; confirm public/private visibility before choosing style and destination; explicitly exclude hosted author-controlled Registry READMEs. [M17D preparation report](m17d-preparation-report.md) inventories all six repositories, records preliminary findings/dispositions and M17C evidence reuse, and stops for owner review before editorial work. Published example-package READMEs are excluded; all other examples README proposals identify a concrete necessity. Owner handoff approval and the remaining milestone work are still open.
+- [ ] Rewrite **public** CLI, Node SDK and Python SDK root READMEs with professional concise purpose, accurate Agent Package/Component/Template framing, one minimal validated first-use example, prerequisites, links to canonical docs/APDS/SDK and example reference, and no decorative emoji-led feature catalogs. Apply only strictly necessary, owner-reviewed corrections to the Examples root README.
 - [ ] Retain/focus **private** Registry/API and website READMEs on reproducible local setup, content ingest/promotion, architecture, testing, migrations, operational caveats and appropriate contributor instructions without publishing private configuration or secrets.
-- [ ] Improve representative maintained nested examples (Try/Build/Template, SDK consumer, Harness minimal/host/provider/MCP, Knowledge corpus) so each clearly states its intended user, package/template identity, prerequisites, exact source/pin, expected outcome, tested commands and limitations; do not bulk-rewrite every historical example without a reason.
+- [ ] Review the preparation report's necessary corrections to maintained non-package example READMEs (currently seven CLI prerequisite statements and the publishing guide's current-version statement); preserve working content and scoped Batch 7 evidence. Exclude all READMEs within published example packages and Templates, retain historical examples, and do not perform a general nested-README polish pass.
 - [ ] Create or consolidate relevant `CONTRIBUTING.md`, issue/PR templates and a responsible security-reporting path when missing, grounded in actual team contacts/processes; provide a useful community entry point without inventing support commitments or policy badges.
 - [ ] Reuse canonical, tested snippet/test fixtures where feasible rather than maintaining divergent standalone examples; verify README installation, sample commands, license/support links, version references, contribution steps and clean checkout flows.
 - [ ] Align Examples README and website goal-based catalog metadata, preserving actual source ownership and author/package README boundaries; review all public facing copy for non-inflated portability/security claims.
-- [ ] Record a repo-by-repo before/after and link/command verification report; obtain Claude OSS/editorial review. Change source-owned published example artifacts only via new version as applicable.
+- [ ] Record a repo-by-repo before/after and link/command verification report; obtain Claude OSS/editorial review. Change source-owned published example artifacts only via ne-w version as applicable.
 
 **Binding requirements** — from `spec.md`.
 

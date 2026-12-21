@@ -1,0 +1,126 @@
+{
+  "basis": "assets/m17c-batch9-e/source-register.json",
+  "checks": [
+    {
+      "path": "agentpm-api/scripts/check_docs_package_pins.py",
+      "expected_sha256": "b8d50bb25e86020c69ec2596f1432b5cb89ab8d682100824b629ee2743570cc5",
+      "current_sha256": "b8d50bb25e86020c69ec2596f1432b5cb89ab8d682100824b629ee2743570cc5",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/tests/test_docs_package_pins.py",
+      "expected_sha256": "fe95d005715df2194cd5557a2543100da3c3bafd78df707a914a5872a12ff4c3",
+      "current_sha256": "fe95d005715df2194cd5557a2543100da3c3bafd78df707a914a5872a12ff4c3",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/tests/test_docs_batch3.py",
+      "expected_sha256": "b2886f5f548330c86df0cc5763e9d5c2f6abd2574b1a3e2f2c7f2265fb55c404",
+      "current_sha256": "b2886f5f548330c86df0cc5763e9d5c2f6abd2574b1a3e2f2c7f2265fb55c404",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/.github/workflows/release-contract.yml",
+      "expected_sha256": "a2eb4488008fab2a523912b880cef8fed41bb52f0312276ef00981eadd03f4db",
+      "current_sha256": "a2eb4488008fab2a523912b880cef8fed41bb52f0312276ef00981eadd03f4db",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/scripts/cli-reference.md",
+      "expected_sha256": "d2657b28a67890d60eacb4c6af37214b082feef232750841ab77101b8984fcc0",
+      "current_sha256": "d2657b28a67890d60eacb4c6af37214b082feef232750841ab77101b8984fcc0",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/docs.manifest.json",
+      "expected_sha256": "91e2864cce53769dbb574a89e83ecdf00b74561689f727b3f313e34de044e751",
+      "current_sha256": "91e2864cce53769dbb574a89e83ecdf00b74561689f727b3f313e34de044e751",
+      "matches": true
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "expected_sha256": "304bf5f251b70456253b85d402a476ad75b6de89994b7da96725333e6bc5361a",
+      "current_sha256": "304bf5f251b70456253b85d402a476ad75b6de89994b7da96725333e6bc5361a",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/test-fixtures/m17b/edition.json",
+      "expected_sha256": "24d2686d4a0a2ddfa7aae04873b451c8cbdb659e83206be772ef4058d68bc33a",
+      "current_sha256": "24d2686d4a0a2ddfa7aae04873b451c8cbdb659e83206be772ef4058d68bc33a",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/docs/DocsPlatform.test.tsx",
+      "expected_sha256": "add56389eed3a4152714e689043dcfb9d55728e527e5a640d553b9129a68ae47",
+      "current_sha256": "add56389eed3a4152714e689043dcfb9d55728e527e5a640d553b9129a68ae47",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/HeaderFrame.tsx",
+      "expected_sha256": "b56e2de559135974327f2a0d268124ac76543850dbe27a747a4f55300ab336d7",
+      "current_sha256": "b56e2de559135974327f2a0d268124ac76543850dbe27a747a4f55300ab336d7",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/Footer.tsx",
+      "expected_sha256": "aba3aab43dce5126607921e52d558f964563e33e2732372f900c92e60d610314",
+      "current_sha256": "aba3aab43dce5126607921e52d558f964563e33e2732372f900c92e60d610314",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/landing/Hero.tsx",
+      "expected_sha256": "81c1930a303c03f0e0de0bedbbaeafe50ef0227c0c0d773787bbbba1ab9e567e",
+      "current_sha256": "81c1930a303c03f0e0de0bedbbaeafe50ef0227c0c0d773787bbbba1ab9e567e",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/PackageCliGuidance.tsx",
+      "expected_sha256": "883c687b793a8282a93e2a27f2849b9f0b537ce08f082991a62a260b0a423aa0",
+      "current_sha256": "883c687b793a8282a93e2a27f2849b9f0b537ce08f082991a62a260b0a423aa0",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/AgentRunSetup.tsx",
+      "expected_sha256": "d2713708636cd708bbd359c87e5dbfd7589ab20c2562d4247b4dc03115cfba6e",
+      "current_sha256": "d2713708636cd708bbd359c87e5dbfd7589ab20c2562d4247b4dc03115cfba6e",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/ComponentGetStarted.tsx",
+      "expected_sha256": "955e2cb033f2d284359f83eb404c317c3ad9d80b6ef0a6fd15feedfe42a01b36",
+      "current_sha256": "955e2cb033f2d284359f83eb404c317c3ad9d80b6ef0a6fd15feedfe42a01b36",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/AgentGetStarted.tsx",
+      "expected_sha256": "874eaf3f27a44feebe63ca59d35133fd629b1f31fec8d531fb031f1fa084c35f",
+      "current_sha256": "874eaf3f27a44feebe63ca59d35133fd629b1f31fec8d531fb031f1fa084c35f",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/HealthKindDetails.tsx",
+      "expected_sha256": "923955a45fa8204a9d06a4e1e39805fd02a0147cf869a197bdf495eafe162951",
+      "current_sha256": "923955a45fa8204a9d06a4e1e39805fd02a0147cf869a197bdf495eafe162951",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/components/packages/AgentActions.test.tsx",
+      "expected_sha256": "a535ac4c6960bda5b943f9e1343f5c06113cf08637e878b511038a94c443b1b6",
+      "current_sha256": "a535ac4c6960bda5b943f9e1343f5c06113cf08637e878b511038a94c443b1b6",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/app/loops/[loopId]/[version]/layout.test.tsx",
+      "expected_sha256": "c97b803accdd2b71b577d508e0aefebddcb90edb676932883520b5735da9ff2f",
+      "current_sha256": "c97b803accdd2b71b577d508e0aefebddcb90edb676932883520b5735da9ff2f",
+      "matches": true
+    },
+    {
+      "path": "agentpm-web/src/app/profiles/[profileId]/[version]/layout.test.tsx",
+      "expected_sha256": "7e6258326850065edda8e010952b8cb3b32cf73ce614daded223d6635a00455d",
+      "current_sha256": "7e6258326850065edda8e010952b8cb3b32cf73ce614daded223d6635a00455d",
+      "matches": true
+    }
+  ],
+  "note": "Exact source equality supports reuse of scoped prior results; this is not a new execution of their test suites."
+}

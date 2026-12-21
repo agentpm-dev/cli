@@ -1,0 +1,81 @@
+{
+  "note": "Historical terminology/prerequisite candidates only; findings do not reopen owner-excluded published package READMEs. Not every historical statement is an error.",
+  "observations": [
+    {
+      "source_path": "template-packages/harness-embedding-provider/template/README.md",
+      "line": 14,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/harness-embedding-provider",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-embedding-provider@0.1.3"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "template-packages/harness-sdk-host-node/template/README.md",
+      "line": 9,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/harness-sdk-host-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-node@0.1.3"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "template-packages/harness-sdk-host-python/template/README.md",
+      "line": 9,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/harness-sdk-host-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-python@0.1.3"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "template-packages/research-assistant-node/template/README.md",
+      "line": 7,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/research-assistant-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/research-assistant-node@0.1.2"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "template-packages/support-assistant-workspace/template/README.md",
+      "line": 9,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/support-assistant-workspace",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-assistant-workspace@0.1.10"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "template-packages/triage-worker-python/template/README.md",
+      "line": 12,
+      "text": "Use AgentPM SDK **0.1.17 or newer** and install AgentPM CLI **0.1.43 or newer**",
+      "boundary": {
+        "source_directory": "template-packages/triage-worker-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/triage-worker-python@0.1.6"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    },
+    {
+      "source_path": "tools-python/validate-order/README.md",
+      "line": 8,
+      "text": "The source declares APDS **agentpm / 1.0.0**. Use AgentPM CLI **0.1.43+** for managed consumer environments. It is source code for a publishable Tool, not a claim",
+      "boundary": {
+        "manifest_path": "tools-python/validate-order/agent.json",
+        "status": "conservative-package-boundary"
+      },
+      "action": "Awareness only. Excluded from all M17D README changes; no republish proposed."
+    }
+  ]
+}
