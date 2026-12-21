@@ -8,7 +8,7 @@ An Agent Package is a versioned software artifact describing one complete author
 
 The AgentPM CLI lets you build, validate, publish and install Agent Packages, reusable Components and project Templates. It also includes AgentPM Harness, a Runner for supported Agent Packages.
 
-[Website](https://agentpackagemanager.com) · [Documentation](https://agentpackagemanager.com/docs/latest) · [Explore packages](https://agentpackagemanager.com/explore) · [Examples](https://github.com/agentpm-dev/agentpm-examples)
+[Website](https://agentpackagemanager.com) · [Documentation](https://agentpackagemanager.com/docs/latest) · [Explore packages](https://agentpackagemanager.com/explore) · [Examples](https://github.com/agentpm-dev/agentpm-examples) · [APDS 1.0.0](https://agentpackagemanager.com/standards/agentpm/1.0.0)
 
 ## Install the CLI
 
