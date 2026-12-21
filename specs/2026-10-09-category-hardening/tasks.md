@@ -3143,7 +3143,7 @@ The clean source Ops adapter check found an existing eager-loading failure when 
 - [x] **Owner E/full Batch 9 acceptance.** Owner explicitly approved the final batch on 2026-12-21, following the recorded A pilot and A/B/C/D approvals. [Source-pinned final approval](assets/m17c-batch9-e/owner-approved-final-batch9.json). Independent Claude review passed with no findings, owner-reported on 2026-12-21; hosted CI passed, owner-confirmed on 2026-12-21.
 - [x] **Independent Claude full-batch review.** Passed with no findings, owner-reported on 2026-12-21. [Review receipt](assets/m17c-batch9-e/claude-review-passed.json). Hosted CI passed, owner-confirmed on 2026-12-21.
 - [x] **Hosted CI.** All CI passed, owner-confirmed on 2026-12-21 after the CLI merge-conflict resolution. [CI receipt](assets/m17c-batch9-e/hosted-ci-passed.json). Final owner approval and independent Claude review have also passed; await owner merge confirmation before restoring local branches.
-- [ ] **Owner merge and local restoration.** After the owner confirms the paired PRs merged, synchronize local checkouts with `feature/category-hardening`, preserving notes.
+- [x] **Owner merge and local restoration.** Owner confirmed CLI #149 and Registry #158 merged on 2026-12-21. CLI `ca2a999`, Registry `990ad78` and web `4622e1e` are on `feature/category-hardening` and synchronized with origin. All three were clean before the local tracking update; restored trees match the reviewed source trees. [Restoration receipt](assets/m17c-batch9-e/merged-and-restored.json). Batch 9 acceptance and merge closeout are complete; later README/release-band/publication work remains separate.
 
 
 **Binding requirements** — from `spec.md`.

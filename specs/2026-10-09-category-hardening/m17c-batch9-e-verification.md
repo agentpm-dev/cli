@@ -4,8 +4,10 @@ Date: 2026-12-21. Builder integration is complete. A pilot and A/B/C/D owner
 approvals are recorded; final E/full-batch owner acceptance passed on 2026-12-21.
 Independent Claude review passed with no findings, owner-reported on 2026-12-21.
 All hosted CI passed, owner-confirmed on 2026-12-21 after the CLI merge-conflict
-resolution. Owner merge and subsequent local branch restoration remain open. Public latest remains v0.1 and
-v0.2 stays staged. No publication, promotion, commit or push was performed.
+resolution. CLI #149 and Registry #158 are merged, owner-confirmed on 2026-12-21.
+All three locals are restored and synchronized with `feature/category-hardening`.
+Public latest remains v0.1 and v0.2 stays staged. Restoration performed no
+publication, promotion, commit or push.
 
 ## Changes
 
@@ -103,8 +105,11 @@ Independent Claude review passed with no findings, owner-reported on 2026-12-21;
 see the [review receipt](assets/m17c-batch9-e/claude-review-passed.json).
 All hosted CI passed, owner-confirmed on 2026-12-21; see the
 [CI receipt](assets/m17c-batch9-e/hosted-ci-passed.json).
-Owner merge and subsequent local branch restoration remain pending. After confirmed merge, restore the relevant local
-branches as requested. M17D READMEs, Release Band 6 full-corpus audits and Knowledge
+Owner confirmed CLI #149 and Registry #158 merged on 2026-12-21.
+CLI, Registry and web locals are restored and synchronized with
+`feature/category-hardening`; see the
+[restoration receipt](assets/m17c-batch9-e/merged-and-restored.json).
+M17D READMEs, Release Band 6 full-corpus audits and Knowledge
 regeneration, corrected CLI release and M17F promotion remain separate work.
 
 The pin gate deliberately requires public Registry availability: HTTP/network

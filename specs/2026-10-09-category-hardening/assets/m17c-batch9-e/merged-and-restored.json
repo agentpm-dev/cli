@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-21",
+  "scope": "Batch 9 owner-confirmed merge and local restoration",
+  "owner_confirmation": "PRs are merged",
+  "merged_prs": {
+    "cli": 149,
+    "registry": 158
+  },
+  "repositories": {
+    "agentpm": {
+      "branch": "feature/category-hardening",
+      "head": "ca2a9994b999cef1332ecb3367ba572fe8a74974",
+      "matches_origin": true,
+      "clean_before_tracking_updates": true,
+      "tree_matches_reviewed_branch": true,
+      "subject": "Merge pull request #149 from agentpm-dev/docs/m17c-batch9-reference"
+    },
+    "agentpm-api": {
+      "branch": "feature/category-hardening",
+      "head": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "matches_origin": true,
+      "clean_before_tracking_updates": true,
+      "tree_matches_reviewed_branch": true,
+      "subject": "Merge pull request #158 from agentpm-dev/docs/m17c-batch9-reference"
+    },
+    "agentpm-web": {
+      "branch": "feature/category-hardening",
+      "head": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "matches_origin": true,
+      "clean_before_tracking_updates": true,
+      "tree_matches_reviewed_branch": true,
+      "subject": "Milestone 17C Batch 9"
+    }
+  },
+  "test_rerun": "Not required: restored source trees match the reviewed/CI-passed branch trees byte-for-byte.",
+  "public_promotion": false,
+  "new_commits_or_pushes": false,
+  "tracking_updates": "Only local CLI closeout records changed after synchronization."
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "checkpoint": "M17C Batch 9 E",
-  "status": "accepted_awaiting_owner_merge",
+  "status": "accepted_merged_and_locals_restored",
   "compiler": {
     "edition_pages": 85,
     "complete_references": 35,
@@ -92,7 +92,7 @@
     "publication_or_promotion": false,
     "commits_or_pushes": false
   },
-  "pending": ["Owner merge and then local branch synchronization"],
+  "pending": [],
   "limitations": [
     "Native execution on Apple Silicon macOS; native Windows/Linux hosted results not inferred",
     "Three setgid-inheritance checks unavailable on this filesystem; seven Rust and eight cases in each SDK suite excluded",
@@ -118,5 +118,40 @@
     "confirmation": "owner reported",
     "receipt": "hosted-ci-passed.json",
     "run_independently_fetched": false
-  }
+  },
+  "merge_and_restoration": {
+    "date": "2026-12-21",
+    "receipt": "merged-and-restored.json",
+    "repositories": {
+      "agentpm": {
+        "branch": "feature/category-hardening",
+        "head": "ca2a9994b999cef1332ecb3367ba572fe8a74974",
+        "matches_origin": true,
+        "clean_before_tracking_updates": true,
+        "tree_matches_reviewed_branch": true,
+        "subject": "Merge pull request #149 from agentpm-dev/docs/m17c-batch9-reference"
+      },
+      "agentpm-api": {
+        "branch": "feature/category-hardening",
+        "head": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+        "matches_origin": true,
+        "clean_before_tracking_updates": true,
+        "tree_matches_reviewed_branch": true,
+        "subject": "Merge pull request #158 from agentpm-dev/docs/m17c-batch9-reference"
+      },
+      "agentpm-web": {
+        "branch": "feature/category-hardening",
+        "head": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+        "matches_origin": true,
+        "clean_before_tracking_updates": true,
+        "tree_matches_reviewed_branch": true,
+        "subject": "Milestone 17C Batch 9"
+      }
+    }
+  },
+  "remaining_later_work": [
+    "M17D owned README work",
+    "Release Band 6 audits, deployed link verification and Knowledge rebuild",
+    "M17F explicit public promotion and final signoff"
+  ]
 }

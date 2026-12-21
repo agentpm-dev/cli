@@ -43,5 +43,6 @@ or unsupported platform cases are explicitly reported rather than counted as pas
 `owner-approved-final-batch9.json` records final owner approval. Independent
 Claude review passed with no findings, owner-reported on 2026-12-21;
 `claude-review-passed.json` records that confirmation. All hosted CI also passed, owner-confirmed on 2026-12-21;
-`hosted-ci-passed.json` records that result. Owner merge, subsequent local branch
-restoration and later release-band work remain open.
+`hosted-ci-passed.json` records that result. CLI #149 and Registry #158 are merged, and all three locals are restored to
+`feature/category-hardening`; `merged-and-restored.json` records exact commits.
+Later release-band work remains open.
