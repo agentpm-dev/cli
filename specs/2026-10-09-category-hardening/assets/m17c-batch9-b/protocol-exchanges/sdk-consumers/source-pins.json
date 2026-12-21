@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/relay.py": "8bf023c056407851c27e3ab3345981c7da1de1632d7c687b9ab3977d5696e981",
+    "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/verify_consumers.py": "428ff23049f34fa948706fcfc52bab5197543bb3d09909a97ce906f2f1d2b15d",
+    "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/sdk-examples.md": "d080fda7fb823aa3c7b52eeecbcee7fb77e0a68224f9d264e608b74e4dc0a11b",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/host.mjs": "85bcf5004c12dfdd269ee68fbce37be297b776d288b61ae956a14381d428ad5b",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/host.py": "709a0a3b898879b4ec456af09263565dda91a3a7d56bd502f96cf068ff796d47",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/agent.json": "52d1836258f03cce494f993370e060c7f609c69bf7bcaea1b90498a783867f0e",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/agentpm.sdk.harness.json": "749ea2ff7b85050168793a2992359965e3de994fea91773c0bedf9d60acffc70",
+    "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness-sdk/fixture-agent.lock": "9b50b49ddb6bf9bcbf1d8a07ca3e99314f6f24f6bdfdbde28b33d2b651500486",
+    "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness-sdk/fixture-loop-agent.json": "e44edfde6d2beb3b9c343dfdbf5d6bc0c66b1054f7e5a5563364ec706fb98156"
+  },
+  "sdk": "reused published Node/Python0.1.18; see sibling harness-sdk/source-pins.json for distribution/source matching and original pins",
+  "cli": "/opt/homebrew/bin/agentpm0.1.48",
+  "scope": "SDK consumers and raw exchange proof only; no reader-doc writes",
+  "current_status": "final protocol prose frozen; all four canonical fences match actual executed receipts; no repeat runtime",
+  "canonical_snippet_sha256": {
+    "Control a Harness Session": {
+      "typescript": "f2d3659b7ddc07af2d02106fa4deae5578d83076cb7cfe24edbe95211dd6bd54",
+      "python": "cb3877c9001e08266c98fbded0aaab70c2b418821ff43e7012742da986ea2b5f"
+    },
+    "Handle an approval request": {
+      "typescript": "0e36475facffae7f779840ff9112fa7e9e2fa734f72d210749a447f3ee610463",
+      "python": "a969719eda17a4cab237be53157036fbc0a225f363d984f578d1c199ce6021e7"
+    }
+  },
+  "current_protocol_page_sha256": "d35d157153594ba024e74bff9e8fb31f4ea7ebebed7ec23d5d10f9db487e7182",
+  "sdk_message_projection": {
+    "builder": "build_message_map.py",
+    "builder_sha256": "2e2476556eccf39f4690d79d01b38edfa591b06cf82340f556502c448765ca35",
+    "capture": "authored-node.frames.jsonl",
+    "capture_sha256": "e2340d28be3d2c040859fda25676b5bba3fc0f8794609894b4c3c01dd0b2bed3",
+    "registry": "sdk-message-map.json",
+    "registry_sha256": "600be1fd224a95ebca0d5cbab292116b94b5c9585c8414ceb273cb34f08fc43c",
+    "audit": "sdk-message-map-audit.json",
+    "messages": 11
+  }
+}

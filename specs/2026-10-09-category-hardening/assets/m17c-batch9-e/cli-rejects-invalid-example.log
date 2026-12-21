@@ -1,0 +1,26 @@
+
+running 1 test
+test help_tests::reference_examples_parse_with_the_actual_cli ... FAILED
+
+failures:
+
+---- help_tests::reference_examples_parse_with_the_actual_cli stdout ----
+
+thread 'help_tests::reference_examples_parse_with_the_actual_cli' (43488556) panicked at crates/agentpm-cli/src/help_tests.rs:329:17:
+Documented CLI example ["agentpm", "whoami", "--unsupported-checkpoint-e"] failed parser validation: error: unexpected argument '--unsupported-checkpoint-e' found
+
+Usage: agentpm whoami [OPTIONS]
+
+For more information, try '--help'.
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    help_tests::reference_examples_parse_with_the_actual_cli
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1194 filtered out; finished in 0.00s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+error: test failed, to rerun pass `-p agentpm-cli --bin agentpm`

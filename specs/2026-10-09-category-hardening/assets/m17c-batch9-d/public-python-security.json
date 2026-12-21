@@ -1,0 +1,28 @@
+{
+  "tool_version_id": 157,
+  "release_format": "agentpm.package.release.v1",
+  "release_digest": "sha256:d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b",
+  "sha_256": "",
+  "artifacts": [
+    {
+      "target": "any",
+      "sha256": "f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "size_bytes": 3521,
+      "format": "tar.gz"
+    }
+  ],
+  "author_signatures": [
+    {
+      "public_key_b64": "1osVSP3nzNJyLhy6SwxgCYEv0SjtuWL8rBWYnzUUDb8=",
+      "signature_b64": "shQLTOeYXPWQepbcPCDuyXewh9Vqsmd05gMkt6R/3VgY0+pNgmCHD9ewYmWfGfkQAnpOPy2+0ktsHrgeHmRMDg==",
+      "statement_json": {
+        "kind": "tool",
+        "name": "@zack/json-transform",
+        "type": "agentpm.package.signature.v2",
+        "version": "0.1.2",
+        "createdAt": "2026-12-10T02:51:05.958228Z",
+        "releaseDigest": "sha256:d0fa4259e030a80f55a2a560c8eef7feb9c35fa51669996c6d67cb5560e3447b"
+      }
+    }
+  ]
+}

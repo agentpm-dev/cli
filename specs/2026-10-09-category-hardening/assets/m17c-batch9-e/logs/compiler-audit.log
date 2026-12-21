@@ -1,0 +1,22 @@
+{
+  "edition_pages": 85,
+  "complete_references": 35,
+  "scaffolds": 0,
+  "digest": "42e64108e4f2e4f7da94b223f33a75dc96c1832512a56142092890616a7be334",
+  "repeat_compile_equal": true,
+  "archived_sources_unchanged": 58,
+  "routes": 59,
+  "fragments": 715,
+  "historical_sections": 691,
+  "compiled_snippets": 851,
+  "parser_argv": 194,
+  "incoming_non_docs_website_links": 30,
+  "changed_captured_sources": [
+    "agentpm-api/docs/v0.2/docs.manifest.json",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+    "agentpm-web/src/components/docs/DocsPlatform.test.tsx",
+    "agentpm-web/src/test-fixtures/m17b/edition.json"
+  ],
+  "approved_reference_mdx_unchanged": true,
+  "boundaries": "Protected staged v0.2; no publication; full factual/newcomer audits, Knowledge rebuild and deployed cutover remain later gates."
+}

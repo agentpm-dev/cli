@@ -82,14 +82,16 @@ attached console. The test now detaches its Windows child using
 `DETACHED_PROCESS`, so the existing visible-stdin fallback receives the fixture
 passphrases. A 30-second deadline kills/reaps a stalled child and includes its
 captured output in the failure. No product or cryptographic settings changed.
-Native Windows verification of this amendment remains pending CI; the previously
-recorded CI acceptance describes the pre-amendment state.
+On 2026-12-19, the owner reported that this amendment appears to have fixed the
+Windows hang. This records the reported Windows outcome; it does not imply a
+separate all-jobs CI result.
 
 Local verification after the amendment: all nine `ci_publishing` integration
 tests pass, including the real key-generation/list/export round trip; workspace
 all-target Clippy and native formatting checks pass. The first sandboxed suite
 run passed the amended test but blocked two loopback-server tests; the authorized
-rerun passed all nine. Windows execution is still pending hosted CI.
+rerun passed all nine. The owner subsequently reported the Windows hang appears
+resolved after the amendment.
 
 Microsoft documents the test’s console-detachment flag in
 [Process Creation Flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags#flags).

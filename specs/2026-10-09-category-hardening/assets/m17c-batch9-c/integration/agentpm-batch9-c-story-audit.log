@@ -1,0 +1,40 @@
+{
+  "revision": "m17c-batch9-reference-005",
+  "digest": "16266a6488e36ad491f49d2968b7e0d736318d1b4b61115bd5e8f8081d395103",
+  "edition_pages": 85,
+  "c_pages": [
+    "apds",
+    "knowledge-formats",
+    "loop-contract",
+    "manifest",
+    "memory-contracts",
+    "tool-execution"
+  ],
+  "remaining_scaffolds": 5,
+  "tables": 105,
+  "archived_sources_unchanged": 58,
+  "historical_routes": 59,
+  "historical_fragment_aliases": 715,
+  "all_compiler_links_valid": true,
+  "all_eight_kinds_and_examples_in_complete_markdown": true,
+  "approved_b_sources_unchanged": true,
+  "changed_docs_sources": [
+    "agentpm-api/docs/v0.2/docs.manifest.json",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+    "agentpm-api/docs/v0.2/reference/memory-contracts.mdx",
+    "agentpm-api/docs/v0.2/reference/manifest.mdx",
+    "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx",
+    "agentpm-api/docs/v0.2/reference/apds.mdx",
+    "agentpm-api/docs/v0.2/reference/tool-execution.mdx",
+    "agentpm-api/docs/v0.2/reference/loop-contract.mdx"
+  ],
+  "source_hashes": {
+    "agentpm-api/docs/v0.2/reference/apds.mdx": "a5d701df84d8ba378109af505835c3823e1be196bfdd79df3eba392f7ae3413f",
+    "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx": "ef754bd7ac1625c0b16958682a0fd9d4dd2e308be40077f897b5f0ab95678fc0",
+    "agentpm-api/docs/v0.2/reference/memory-contracts.mdx": "a4e7798a4bcd9ad74a2284ce7fd0ba8e67e39040b7cf77532ea1c6b4821bfada",
+    "agentpm-api/docs/v0.2/reference/tool-execution.mdx": "c27de92989c2b16b884746e3eb40f86669974438a6da5e494b60209795589a19",
+    "agentpm-api/docs/v0.2/reference/manifest.mdx": "7d1c1e357873c5be88626ac06a2e58257ea33dd4e864667b78c4320f3dee8098",
+    "agentpm-api/docs/v0.2/reference/loop-contract.mdx": "36ae8177580bceee217583b8067068700c2fabb728e9bad58ae83439dbf42820"
+  }
+}

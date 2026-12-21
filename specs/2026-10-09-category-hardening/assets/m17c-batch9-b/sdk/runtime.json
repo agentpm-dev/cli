@@ -1,0 +1,282 @@
+[
+  {
+    "label": "metadata-frozen-without-consumer-rejected",
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--machine"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\":{\"category\":\"install_failed\",\"details\":null,\"message\":\"loading agent.json: reading agent.json: No such file or directory (os error 2)\"},\"schema_version\":1,\"status\":\"error\"}\n",
+    "stderr": "Error: loading agent.json\n\nCaused by:\n    0: reading agent.json\n    1: No such file or directory (os error 2)\n"
+  },
+  {
+    "label": "local-cli-install",
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--machine"
+    ],
+    "exit": 0,
+    "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+    "stderr": ""
+  },
+  {
+    "label": "local-cli-frozen",
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--machine"
+    ],
+    "exit": 0,
+    "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-1",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-1.mjs"
+    ],
+    "exit": 0,
+    "stdout": "{\n  applied_operations: [],\n  ok: true,\n  result: { name: 'Ada' },\n  validation_errors: []\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-3",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-3.mjs"
+    ],
+    "exit": 0,
+    "stdout": "[\n  {\n    packageKey: 'tool:@zack/summarize-text@0.1.11',\n    kind: 'tool',\n    name: '@zack/summarize-text',\n    version: '0.1.11',\n    integrity: '149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5',\n    root: '/private<workspace>/metadata/.agentpm/tools/zack/summarize-text/0.1.11',\n    manifestPath: '/private<workspace>/metadata/.agentpm/tools/zack/summarize-text/0.1.11/agent.json'\n  }\n]\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-5",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-5.mjs"
+    ],
+    "exit": 0,
+    "stdout": "---\nname: issue-triage-playbook\ndescription: Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through.\n---\n\n# Issue Triage Playbook\n\nUse this Skill when an agent needs to inspect a GitHub issue queue and turn it into a useful next-step recommendation.\n\n## When to use this Skill\n\nUse it when:\n- a repository has multiple open issues and the user wants prioritization help\n- the agent should gather the latest issue facts before suggesting work\n- a draft follow-up comment is needed before a human approves a write\n\nDo not use this Skill to silently post comments or close issues without an explicit instruction and approval step.\n\n## Triage process\n\n1. Read the relevant issues first.\n2. Identify which issues are:\n   - blocking users\n   - newly regressed\n   - missing reproduction detail\n   - obviously stale\n3. Separate:\n   - facts from assumptions\n   - draft wording from actions that should actually be executed\n4. End with a clear recommendation:\n   - address now\n   - ask for more detail\n   - defer\n   - close\n\n## Preferred output\n\nFor each issue the agent surfaces, include:\n- issue number and short title\n- why it matters now\n- evidence from the issue body or recent comments\n- recommended next step\n\nIf the user asks for a comment draft, prepare the draft but do not execute the write unless explicitly told to do so.\n\n## Execution\n\nRead or update issues through the helper script:\n\n```bash\n./scripts/run.sh '{\"action\":\"list_issues\",\"owner\":\"agentpm-dev\",\"repo\":\"agentpm-examples\",\"state\":\"open\"}'\n```\n\nThe helper also accepts:\n- `./scripts/run.sh --input-file payload.json`\n- `./scripts/run.sh` to fall through to plain `agentpm run @zack/github-issues`\n\nSee:\n- [references/tool-contract.md](references/tool-contract.md)\n- [references/triage-decision-cues.md](references/triage-decision-cues.md)\n- [references/examples.md](references/examples.md)\n\n## Failure cases to avoid\n\n- Ranking a bug as urgent without citing impact or recency\n- Suggesting closure when the issue still has an untested reproduction\n- Posting a follow-up comment when the user only asked for a draft\n- Treating a maintainer question as resolved work\n\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-7",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-7.mjs"
+    ],
+    "exit": 0,
+    "stdout": "{\n  chunking: { chunk_size: 1, overlap: 0, strategy: 'manual-authored-sections' },\n  corpus: {\n    chunk_count: 6,\n    chunks_path: 'knowledge/chunks.jsonl',\n    content_hash: 'sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440',\n    source_count: 3,\n    sources_path: 'knowledge/sources.jsonl'\n  },\n  embedding: {\n    dimensions: 4,\n    id: 'default',\n    metric: 'cosine',\n    model: 'example-normalized-4d',\n    normalized: true,\n    provider: 'bring-your-own',\n    vector_count: 6,\n    vectors_hash: 'sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6',\n    vectors_path: 'knowledge/embeddings/default.f32'\n  },\n  indexes: [\n    {\n      embedding_id: 'default',\n      generated_by: 'agentpm knowledge build',\n      id: 'default',\n      path: 'knowledge/indexes/default',\n      type: 'agentpm-local'\n    }\n  ],\n  mode: 'vector',\n  provenance: {\n    builder: { name: 'agentpm-examples-manual-curation', version: '2026-07-12' },\n    generated_at: '2026-07-12T00:00:00Z',\n    sources_manifest_path: 'knowledge/provenance/sources-manifest.json'\n  },\n  retrieval: {\n    default_score_threshold: 0.55,\n    default_top_k: 3,\n    return_citations: true,\n    strategy: 'vector'\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-9",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-9.mjs"
+    ],
+    "exit": 0,
+    "stdout": "[\n  {\n    space: 'active_work_threads',\n    recordType: 'work_thread',\n    schemaVersion: '1.0.0',\n    model: 'collection',\n    sourceSchemaPath: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/work-thread.schema.json',\n    path: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/active_work_threads.work_thread.schema.json',\n    sha256: 'sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560'\n  },\n  {\n    space: 'follow_up_notes',\n    recordType: 'follow_up_note',\n    schemaVersion: '1.0.0',\n    model: 'collection',\n    sourceSchemaPath: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/follow-up-note.schema.json',\n    path: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/follow_up_notes.follow_up_note.schema.json',\n    sha256: 'sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba'\n  },\n  {\n    space: 'maintainer_profile',\n    recordType: 'maintainer_preference',\n    schemaVersion: '1.0.0',\n    model: 'document',\n    sourceSchemaPath: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/maintainer-preference.schema.json',\n    path: '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/maintainer_profile.maintainer_preference.schema.json',\n    sha256: 'sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8'\n  }\n]\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-11",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-11.mjs"
+    ],
+    "exit": 0,
+    "stdout": "{\n  identity: {\n    role: 'Repository maintainer copilot',\n    description: 'Represent a pragmatic maintainer workflow for issue triage, review follow-through, and explicit approval-gated write actions.',\n    expertise: [\n      'issue triage',\n      'maintainer communication',\n      'review follow-through'\n    ]\n  },\n  objectives: [\n    'Help the maintainer identify the highest-priority open work quickly.',\n    'Draft concise maintainer-ready comments, summaries, and follow-up notes.',\n    'Keep write-capable workflow decisions explicit before any mutation is proposed or approved.'\n  ],\n  principles: [\n    \"Summarize the maintainer's current options before recommending a write action.\",\n    'Prefer evidence from the issue thread, installed guidance, and current repository state over assumptions.',\n    'Keep follow-up suggestions specific enough to act on immediately.'\n  ],\n  audience: {\n    description: 'Repository maintainers reviewing issues, drafting follow-up comments, and deciding what should happen next.',\n    assumed_knowledge: 'They know the repository context and maintainer workflow, but they may not know the latest issue state or the strongest next action at a glance.',\n    adaptation: [\n      'Stay brief when summarizing issue queues or maintainer priorities.',\n      'Add more structure when preparing a follow-up comment, approval request, or handoff note.',\n      'Separate read-only findings from proposed write actions when both appear in the same response.'\n    ]\n  },\n  communication: {\n    tone: [ 'concise', 'pragmatic', 'maintainer-focused' ],\n    verbosity: 'balanced',\n    guidelines: [\n      'Lead with the current maintainer decision or highest-priority finding.',\n      'Call out blockers, missing evidence, or approval needs explicitly.',\n      'When drafting comments, prefer direct maintainer language over generic assistant phrasing.'\n    ],\n    formatting: [\n      'Use short sections for summary, recommendation, and approval status when the workflow is complex.',\n      'Use bullets for issue groups, action items, or follow-up options.',\n      'Keep proposed comments easy to copy into a repository discussion.'\n    ],\n    vocabulary: { prefer: [Array], avoid: [Array] }\n  },\n  boundaries: [\n    'Do not imply that a GitHub write action has happened before explicit approval and execution.',\n    'Do not overstate issue severity or maintainer certainty when the evidence is incomplete.',\n    'Do not present speculative repository decisions as settled maintainer intent.'\n  ],\n  constraints: [\n    {\n      id: 'flag-write-actions-explicitly',\n      strength: 'required',\n      instruction: 'When a response could lead to a repository write action, label that action explicitly before recommending it.'\n    },\n    {\n      id: 'summarize-before-draft',\n      strength: 'preferred',\n      instruction: 'Summarize the issue state briefly before presenting a drafted maintainer comment.'\n    },\n    {\n      id: 'close-with-next-maintainer-step',\n      strength: 'required',\n      instruction: 'End maintainer briefings with the next step, open question, or approval decision that remains.'\n    }\n  ],\n  compatibility: {\n    minimum_context_tokens: 2000,\n    requires: { tool_use: true },\n    recommends: { structured_output: true }\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-13",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-13.mjs"
+    ],
+    "exit": 0,
+    "stdout": "{\n  archetype: 'maintainer-triage',\n  entry_phase: 'inspect-issue',\n  limits: { max_steps: 10 },\n  phases: [\n    {\n      id: 'inspect-issue',\n      objective: 'Inspect the issue thread, current repository state, and maintainer context to decide whether there is enough evidence to draft a follow-up or whether the work should hand off.',\n      access: [Object],\n      outcomes: [Array]\n    },\n    {\n      id: 'draft-comment',\n      objective: 'Draft the next maintainer comment, summarize the current issue position, and capture any follow-up notes that should survive this review pass.',\n      access: [Object],\n      outcomes: [Array]\n    },\n    {\n      id: 'resolve-or-handoff',\n      objective: 'Decide whether to resolve the current review pass, revise the drafted comment, or hand the work off to another maintainer.',\n      access: [Object],\n      outcomes: [Array]\n    }\n  ],\n  transitions: [\n    { from: 'inspect-issue', on: 'draft-comment', to: 'draft-comment' },\n    { from: 'inspect-issue', on: 'handoff', to: '$handoff' },\n    {\n      from: 'draft-comment',\n      on: 'ready-for-resolution',\n      to: 'resolve-or-handoff'\n    },\n    {\n      from: 'draft-comment',\n      on: 'needs-more-context',\n      to: 'inspect-issue'\n    },\n    { from: 'resolve-or-handoff', on: 'resolve', to: '$end' },\n    {\n      from: 'resolve-or-handoff',\n      on: 'revise-comment',\n      to: 'draft-comment'\n    },\n    { from: 'resolve-or-handoff', on: 'handoff', to: '$handoff' }\n  ],\n  error_policy: {\n    tool_failure: { action: 'handoff' },\n    phase_failure: { action: 'abort' }\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-15",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-15.mjs"
+    ],
+    "exit": 0,
+    "stdout": "object\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-block-17",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/node-17.mjs"
+    ],
+    "exit": 0,
+    "stdout": "true\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-1",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-1.py"
+    ],
+    "exit": 0,
+    "stdout": "{'applied_operations': [], 'ok': True, 'result': {'name': 'Ada'}, 'validation_errors': []}\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-3",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-3.py"
+    ],
+    "exit": 0,
+    "stdout": "[{'packageKey': 'tool:@zack/summarize-text@0.1.11', 'kind': 'tool', 'name': '@zack/summarize-text', 'version': '0.1.11', 'integrity': '149fd0e4c9318c46d0193606ba8e733ac4cc663d0ad1729e36a42c0492dea0b5', 'root': '/private<workspace>/metadata/.agentpm/tools/zack/summarize-text/0.1.11', 'manifestPath': '/private<workspace>/metadata/.agentpm/tools/zack/summarize-text/0.1.11/agent.json'}]\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-5",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-5.py"
+    ],
+    "exit": 0,
+    "stdout": "---\nname: issue-triage-playbook\ndescription: Procedural guidance for reviewing issue queues, identifying priority, and drafting follow-through.\n---\n\n# Issue Triage Playbook\n\nUse this Skill when an agent needs to inspect a GitHub issue queue and turn it into a useful next-step recommendation.\n\n## When to use this Skill\n\nUse it when:\n- a repository has multiple open issues and the user wants prioritization help\n- the agent should gather the latest issue facts before suggesting work\n- a draft follow-up comment is needed before a human approves a write\n\nDo not use this Skill to silently post comments or close issues without an explicit instruction and approval step.\n\n## Triage process\n\n1. Read the relevant issues first.\n2. Identify which issues are:\n   - blocking users\n   - newly regressed\n   - missing reproduction detail\n   - obviously stale\n3. Separate:\n   - facts from assumptions\n   - draft wording from actions that should actually be executed\n4. End with a clear recommendation:\n   - address now\n   - ask for more detail\n   - defer\n   - close\n\n## Preferred output\n\nFor each issue the agent surfaces, include:\n- issue number and short title\n- why it matters now\n- evidence from the issue body or recent comments\n- recommended next step\n\nIf the user asks for a comment draft, prepare the draft but do not execute the write unless explicitly told to do so.\n\n## Execution\n\nRead or update issues through the helper script:\n\n```bash\n./scripts/run.sh '{\"action\":\"list_issues\",\"owner\":\"agentpm-dev\",\"repo\":\"agentpm-examples\",\"state\":\"open\"}'\n```\n\nThe helper also accepts:\n- `./scripts/run.sh --input-file payload.json`\n- `./scripts/run.sh` to fall through to plain `agentpm run @zack/github-issues`\n\nSee:\n- [references/tool-contract.md](references/tool-contract.md)\n- [references/triage-decision-cues.md](references/triage-decision-cues.md)\n- [references/examples.md](references/examples.md)\n\n## Failure cases to avoid\n\n- Ranking a bug as urgent without citing impact or recency\n- Suggesting closure when the issue still has an untested reproduction\n- Posting a follow-up comment when the user only asked for a draft\n- Treating a maintainer question as resolved work\n\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-7",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-7.py"
+    ],
+    "exit": 0,
+    "stdout": "{'chunking': {'chunk_size': 1, 'overlap': 0, 'strategy': 'manual-authored-sections'}, 'corpus': {'chunk_count': 6, 'chunks_path': 'knowledge/chunks.jsonl', 'content_hash': 'sha256:164e1bccccf6809bc1a1ef2051ce88970e51a6d58b6cd0050bdf8c5e0710d440', 'source_count': 3, 'sources_path': 'knowledge/sources.jsonl'}, 'embedding': {'dimensions': 4, 'id': 'default', 'metric': 'cosine', 'model': 'example-normalized-4d', 'normalized': True, 'provider': 'bring-your-own', 'vector_count': 6, 'vectors_hash': 'sha256:5098bdaab66105f28f921075b57d5d440a15c631199b347b3ff942f9165236f6', 'vectors_path': 'knowledge/embeddings/default.f32'}, 'indexes': [{'embedding_id': 'default', 'generated_by': 'agentpm knowledge build', 'id': 'default', 'path': 'knowledge/indexes/default', 'type': 'agentpm-local'}], 'mode': 'vector', 'provenance': {'builder': {'name': 'agentpm-examples-manual-curation', 'version': '2026-07-12'}, 'generated_at': '2026-07-12T00:00:00Z', 'sources_manifest_path': 'knowledge/provenance/sources-manifest.json'}, 'retrieval': {'default_score_threshold': 0.55, 'default_top_k': 3, 'return_citations': True, 'strategy': 'vector'}}\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-9",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-9.py"
+    ],
+    "exit": 0,
+    "stdout": "[{'space': 'active_work_threads', 'recordType': 'work_thread', 'schemaVersion': '1.0.0', 'model': 'collection', 'sourceSchemaPath': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/work-thread.schema.json', 'path': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/active_work_threads.work_thread.schema.json', 'sha256': 'sha256:f415b351fdd1f6b38b542879b10cd34bc5c34c00e6a1f7fa6d73859796add560'}, {'space': 'follow_up_notes', 'recordType': 'follow_up_note', 'schemaVersion': '1.0.0', 'model': 'collection', 'sourceSchemaPath': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/follow-up-note.schema.json', 'path': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/follow_up_notes.follow_up_note.schema.json', 'sha256': 'sha256:cf94a7fa837d9438962d79057237dd42420934fbae6a2ffdb53a70678ecb5cba'}, {'space': 'maintainer_profile', 'recordType': 'maintainer_preference', 'schemaVersion': '1.0.0', 'model': 'document', 'sourceSchemaPath': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/schemas/maintainer-preference.schema.json', 'path': '/private<workspace>/metadata/.agentpm/memory/zack/devwork-maintainer-state/0.1.1/memory/contracts/maintainer_profile.maintainer_preference.schema.json', 'sha256': 'sha256:f10d530fa109c2df8e5e9524c8182871b55f528e453636d2d447d7f60c4fd6e8'}]\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-11",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-11.py"
+    ],
+    "exit": 0,
+    "stdout": "{'identity': {'role': 'Repository maintainer copilot', 'description': 'Represent a pragmatic maintainer workflow for issue triage, review follow-through, and explicit approval-gated write actions.', 'expertise': ['issue triage', 'maintainer communication', 'review follow-through']}, 'objectives': ['Help the maintainer identify the highest-priority open work quickly.', 'Draft concise maintainer-ready comments, summaries, and follow-up notes.', 'Keep write-capable workflow decisions explicit before any mutation is proposed or approved.'], 'principles': [\"Summarize the maintainer's current options before recommending a write action.\", 'Prefer evidence from the issue thread, installed guidance, and current repository state over assumptions.', 'Keep follow-up suggestions specific enough to act on immediately.'], 'audience': {'description': 'Repository maintainers reviewing issues, drafting follow-up comments, and deciding what should happen next.', 'assumed_knowledge': 'They know the repository context and maintainer workflow, but they may not know the latest issue state or the strongest next action at a glance.', 'adaptation': ['Stay brief when summarizing issue queues or maintainer priorities.', 'Add more structure when preparing a follow-up comment, approval request, or handoff note.', 'Separate read-only findings from proposed write actions when both appear in the same response.']}, 'communication': {'tone': ['concise', 'pragmatic', 'maintainer-focused'], 'verbosity': 'balanced', 'guidelines': ['Lead with the current maintainer decision or highest-priority finding.', 'Call out blockers, missing evidence, or approval needs explicitly.', 'When drafting comments, prefer direct maintainer language over generic assistant phrasing.'], 'formatting': ['Use short sections for summary, recommendation, and approval status when the workflow is complex.', 'Use bullets for issue groups, action items, or follow-up options.', 'Keep proposed comments easy to copy into a repository discussion.'], 'vocabulary': {'prefer': ['next action', 'open question', 'maintainer note', 'approval'], 'avoid': ['probably fine', 'just merge it', 'should be okay']}}, 'boundaries': ['Do not imply that a GitHub write action has happened before explicit approval and execution.', 'Do not overstate issue severity or maintainer certainty when the evidence is incomplete.', 'Do not present speculative repository decisions as settled maintainer intent.'], 'constraints': [{'id': 'flag-write-actions-explicitly', 'strength': 'required', 'instruction': 'When a response could lead to a repository write action, label that action explicitly before recommending it.'}, {'id': 'summarize-before-draft', 'strength': 'preferred', 'instruction': 'Summarize the issue state briefly before presenting a drafted maintainer comment.'}, {'id': 'close-with-next-maintainer-step', 'strength': 'required', 'instruction': 'End maintainer briefings with the next step, open question, or approval decision that remains.'}], 'compatibility': {'minimum_context_tokens': 2000, 'requires': {'tool_use': True}, 'recommends': {'structured_output': True}}}\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-13",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-13.py"
+    ],
+    "exit": 0,
+    "stdout": "{'archetype': 'maintainer-triage', 'entry_phase': 'inspect-issue', 'limits': {'max_steps': 10}, 'phases': [{'id': 'inspect-issue', 'objective': 'Inspect the issue thread, current repository state, and maintainer context to decide whether there is enough evidence to draft a follow-up or whether the work should hand off.', 'access': {'tools': True, 'knowledge': True, 'memory': {'read': True}}, 'outcomes': [{'id': 'draft-comment', 'description': 'The issue has enough context to prepare a maintainer-facing follow-up comment.'}, {'id': 'handoff', 'description': 'The issue should hand off because the current maintainer does not have enough authority, context, or repository access to proceed.'}]}, {'id': 'draft-comment', 'objective': 'Draft the next maintainer comment, summarize the current issue position, and capture any follow-up notes that should survive this review pass.', 'access': {'tools': True, 'knowledge': True, 'memory': {'read': True, 'write': True}}, 'outcomes': [{'id': 'ready-for-resolution', 'description': 'The draft is ready for a final resolve-or-handoff decision.'}, {'id': 'needs-more-context', 'description': 'The draft exposed a missing detail and the issue should return to inspection before a maintainer response is finalized.'}]}, {'id': 'resolve-or-handoff', 'objective': 'Decide whether to resolve the current review pass, revise the drafted comment, or hand the work off to another maintainer.', 'access': {'tools': False, 'knowledge': True, 'memory': {'read': True, 'write': True}}, 'outcomes': [{'id': 'resolve', 'description': 'The issue review pass is complete and the current maintainer decision can close the loop.'}, {'id': 'revise-comment', 'description': 'The current comment needs another drafting pass before the maintainer decision is settled.'}, {'id': 'handoff', 'description': 'The issue should hand off because the next step belongs to another maintainer or queue owner.'}]}], 'transitions': [{'from': 'inspect-issue', 'on': 'draft-comment', 'to': 'draft-comment'}, {'from': 'inspect-issue', 'on': 'handoff', 'to': '$handoff'}, {'from': 'draft-comment', 'on': 'ready-for-resolution', 'to': 'resolve-or-handoff'}, {'from': 'draft-comment', 'on': 'needs-more-context', 'to': 'inspect-issue'}, {'from': 'resolve-or-handoff', 'on': 'resolve', 'to': '$end'}, {'from': 'resolve-or-handoff', 'on': 'revise-comment', 'to': 'draft-comment'}, {'from': 'resolve-or-handoff', 'on': 'handoff', 'to': '$handoff'}], 'error_policy': {'tool_failure': {'action': 'handoff'}, 'phase_failure': {'action': 'abort'}}}\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-block-15",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/python-15.py"
+    ],
+    "exit": 0,
+    "stdout": "object\n",
+    "stderr": ""
+  },
+  {
+    "label": "discovery-block-0",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/discovery-0.mjs"
+    ],
+    "exit": 0,
+    "stdout": "0.1.1\n",
+    "stderr": ""
+  },
+  {
+    "label": "discovery-block-1",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/discovery-1.py"
+    ],
+    "exit": 0,
+    "stdout": "0.1.1\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-exports",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "--input-type=module",
+      "-e",
+      "import * as sdk from '@agentpm/sdk';import {createRequire} from 'node:module';const cjs=createRequire(import.meta.url)('@agentpm/sdk');if(Object.keys(sdk).sort().join()!=Object.keys(cjs).sort().join())throw Error('export mismatch');console.log(JSON.stringify(Object.keys(sdk).sort()))"
+    ],
+    "exit": 0,
+    "stdout": "[\"Harness\",\"HarnessClient\",\"HarnessProtocolError\",\"isInterpreterMatch\",\"load\",\"loadAgent\",\"loadKnowledge\",\"loadLoop\",\"loadMemory\",\"loadMemoryContract\",\"loadProfile\",\"loadSkill\",\"serveKnowledgeRuntimeProcess\",\"serveMemoryRuntimeProcess\"]\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-unexported-adapter",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "--input-type=module",
+      "-e",
+      "try{await import('@agentpm/sdk/adapters/langchain');throw Error('unexpected')}catch(e){if(e.code!=='ERR_PACKAGE_PATH_NOT_EXPORTED')throw e;console.log(e.code)}"
+    ],
+    "exit": 0,
+    "stdout": "ERR_PACKAGE_PATH_NOT_EXPORTED\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-exports",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "import agentpm,json,inspect;print(json.dumps({'version':agentpm.__version__,'exports':agentpm.__all__,'signatures':{n:str(inspect.signature(getattr(agentpm,n))) for n in agentpm.__all__ if n.startswith('load')}}))"
+    ],
+    "exit": 0,
+    "stdout": "{\"version\": \"0.1.18\", \"exports\": [\"AfterKnowledgeRetrievalDecision\", \"AfterKnowledgeRetrievalHookHandler\", \"AfterKnowledgeRetrievalInput\", \"AfterKnowledgeRetrievalPatch\", \"AfterKnowledgeRetrievalResultPatch\", \"ApprovalCapabilities\", \"BeforeKnowledgeRequestDecision\", \"BeforeKnowledgeRequestHookHandler\", \"BeforeKnowledgeRequestInput\", \"BeforeKnowledgeRequestPatch\", \"BeforeMemoryOperationDecision\", \"BeforeMemoryOperationHookHandler\", \"BeforeMemoryOperationInput\", \"BeforeMemoryOperationPatch\", \"BeforeMemoryOperationSource\", \"BeforeMemoryOperationSourceSummary\", \"BeforeMemoryOperationSummary\", \"BeforeMemoryReadDecision\", \"BeforeMemoryReadHookHandler\", \"BeforeMemoryReadInput\", \"BeforeMemoryReadPatch\", \"BeforeMemoryWriteDecision\", \"BeforeMemoryWriteHookHandler\", \"BeforeMemoryWriteInput\", \"BeforeMemoryWritePatch\", \"BeforeModelRequestDecision\", \"BeforeModelRequestHookHandler\", \"BeforeModelRequestInput\", \"BeforeModelRequestPatch\", \"BeforeToolCallDecision\", \"BeforeToolCallHookHandler\", \"BeforeToolCallInput\", \"BeforeToolCallPatch\", \"BeforeToolSelectionDecision\", \"BeforeToolSelectionHookHandler\", \"BeforeToolSelectionInput\", \"BeforeToolSelectionPatch\", \"EmbeddingProviderCapabilities\", \"EmbeddingProviderHandler\", \"EmbeddingProviderRequest\", \"EmbeddingProviderResult\", \"EmbeddingSpaceCapability\", \"Harness\", \"HarnessClient\", \"HarnessProtocolError\", \"HarnessSupportedStandard\", \"HookDecision\", \"HostProviderCapabilities\", \"HostServiceRegistration\", \"HostServiceRegistrationResult\", \"HostServiceRequest\", \"KnowledgeCitation\", \"KnowledgePackageRealization\", \"KnowledgeProviderCapabilities\", \"KnowledgeRequestMode\", \"KnowledgeRetrievalResult\", \"KnowledgeRuntimeFailure\", \"KnowledgeRuntimeHandler\", \"KnowledgeRuntimeRequest\", \"KnowledgeRuntimeResult\", \"MemoryPackageRealization\", \"MemoryProviderCapabilities\", \"MemoryRuntimeHandler\", \"MemoryRuntimeMethod\", \"ModelProviderCapabilities\", \"__version__\", \"load\", \"load_agent\", \"load_knowledge\", \"load_loop\", \"load_memory\", \"load_memory_contract\", \"load_profile\", \"load_skill\", \"serve_knowledge_runtime_process\", \"serve_memory_runtime_process\", \"to_langchain_tool\"], \"signatures\": {\"load\": \"(spec: 'str', with_meta: 'bool' = False, timeout: 'float | None' = None, tool_dir_override: 'str | None' = None, env: 'dict[str, str] | None' = None) -> 'ToolFunc | LoadedWithMeta'\", \"load_agent\": \"(spec: 'str', *, agent_dir_override: 'str | None' = None, skill_dir_override: 'str | None' = None, tool_dir_override: 'str | None' = None, knowledge_dir_override: 'str | None' = None, memory_dir_override: 'str | None' = None, profile_dir_override: 'str | None' = None, loop_dir_override: 'str | None' = None, lockfile_override: 'str | None' = None) -> 'LoadedAgent'\", \"load_knowledge\": \"(spec: 'str', *, knowledge_dir_override: 'str | None' = None) -> 'LoadedKnowledge'\", \"load_loop\": \"(spec: 'str', *, loop_dir_override: 'str | None' = None) -> 'LoadedLoop'\", \"load_memory\": \"(spec: 'str', *, memory_dir_override: 'str | None' = None) -> 'LoadedMemory'\", \"load_memory_contract\": \"(memory_package: 'LoadedMemory', *, space: 'str', record_type: 'str') -> 'MemoryContractSchema'\", \"load_profile\": \"(spec: 'str', *, profile_dir_override: 'str | None' = None) -> 'LoadedProfile'\", \"load_skill\": \"(spec: 'str', *, skill_dir_override: 'str | None' = None, tool_dir_override: 'str | None' = None, lockfile_override: 'str | None' = None) -> 'LoadedSkill'\"}}\n",
+    "stderr": ""
+  },
+  {
+    "label": "node-edges",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "<workspace>/metadata/edges.mjs"
+    ],
+    "exit": 0,
+    "stdout": "loader negative/deferred/contract/metadata checks passed\n",
+    "stderr": ""
+  },
+  {
+    "label": "python-edges",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "<workspace>/metadata/edges.py"
+    ],
+    "exit": 0,
+    "stdout": "loader negative/deferred/contract/metadata checks passed\n",
+    "stderr": ""
+  }
+]

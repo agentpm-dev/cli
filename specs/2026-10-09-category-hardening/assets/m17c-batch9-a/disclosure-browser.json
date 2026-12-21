@@ -1,0 +1,44 @@
+[
+  {
+    "engine": "chromium",
+    "javaScriptEnabled": false,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  },
+  {
+    "engine": "chromium",
+    "javaScriptEnabled": true,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  },
+  {
+    "engine": "webkit",
+    "javaScriptEnabled": false,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  },
+  {
+    "engine": "webkit",
+    "javaScriptEnabled": true,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  },
+  {
+    "engine": "firefox",
+    "javaScriptEnabled": false,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  },
+  {
+    "engine": "firefox",
+    "javaScriptEnabled": true,
+    "collapsedByDefault": true,
+    "keyboardOpenClose": true,
+    "directFragmentReveals": true
+  }
+]

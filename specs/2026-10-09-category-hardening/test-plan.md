@@ -1173,3 +1173,85 @@ full-batch owner/Claude/hosted CI gates are open; public v0.1 remains latest.
 **Batch 8 independent review (2026-12-19):** Owner confirms Claude full-batch review passed with no findings. A/B owner approvals are recorded. Hosted CI remains open; no additional test execution, merge or publication is inferred.
 
 **Batch 8 hosted CI acceptance (2026-12-19):** The owner confirms all CI passed. Owner A/B approvals and independent Claude review without findings are passed. The owner will merge CLI #148 and Registry #157; local checkout restoration waits for merge confirmation. No additional local test execution or public promotion is inferred.
+
+
+### M17C Batch 9 Reference — planned verification (not executed)
+
+| Gate | Evidence required |
+| --- | --- |
+| A pilot | Actual built CLI revision/version, recursively captured help, parsed invocations and actual isolated whoami/Knowledge/package positive and failure receipts. Index navigation, source/Markdown option table coverage, scoped owner pilot approval. |
+| A CLI drift | Generated deterministic parser snapshot CI and Registry snapshot-doc contract check in relevant CI. Intentional missing/extra/renamed flag, wrong subcommand path, stale parser snapshot, missing positional and valid nested/global/hidden exception cases. Exact source-pin and paired sync check. Neither check compares two independent authored lists; no private Registry access from public CLI CI. |
+| A full | All 16 commands and index/installation; current release/candidate qualifiers; help vs runtime behavior, defaults/constraints/exits/structured output incl frozen/install and package/publish, parser-check samples; valid and negative local fixtures; no real publishes. Owner A. |
+| B SDK/Harness | Actual released SDK import/export/type/syntax checks in both languages, exact signatures/capability/return/error scope and discovery overrides, deterministic provider/Harness lifecycle and cancellation/hook/approval events, config and wire format checks. Toggle both languages SSR/no-JS/Markdown/keyboard/copy/deep link/viewports. Owner B. |
+| C manifest/contracts | Canonical schema and rule coverage all eight kinds, minimal valid examples plus invalid cases, conditional fields, selector/default/shared content/anchors/search/no-JS/full text export and copy/keyboard/responsive/accessible controls; valid data formats and negative Tool/Knowledge/Memory/Loop checks, APDS vs runtime distinction. Owner C visual acceptance. |
+| D infrastructure | Supported env precedence, Python targets/distributions/lock/frozen/legacy behavior, release/signature/keyset and health fields, statuses/reasons/bounds/access/sec no-store, discovery facets/sorts/pins/version/private boundaries verified from actual fixtures and nonmutating exact public reads, no fabricated security evidence. Owner D. |
+| E | Actual compiler/DB/platform tests, all 58 source rows / 59 routes / 715 fragments, no Reference scaffolds, staged Markdown+search+SSR/no-JS/browser and public v0.1 unchanged; native applicable CI; owner final, independent Claude review and hosted CI. |
+
+Record exact source versions, inputs/source pins, commands/action, expected and observed contract, successful and negative receipt, and fixture/illustrative vs executed status in per-checkpoint reports. Never assert parser metadata proves runtime behavior or present unreleased behavior as shipped. Full acceptance pending.
+
+### Batch 9 A pilot builder checks — 2026-12-19
+
+[Verification](m17c-batch9-a-pilot-verification.md) records real parser/help/table coverage and 39 isolated runtime cases on each of the released and candidate CLI binaries. Registry docs 54 tests / 582 subtests; web docs 42; selected Rust 62; native formatting, Clippy, typecheck and modified-test lint pass. Four pilot pages pass 24 browser combinations / 96 visits; final index/sidebar order additionally passes four desktop/mobile JS/no-JS cases. All historical sources/routes/fragments remain. Owner pilot approval and actual A CI drift implementation remain pending; no later checkpoint or hosted acceptance inferred.
+
+### Batch 9 A full builder verification — 2026-12-19
+
+[Full A report](m17c-batch9-a-verification.md) records the completed 18-page CLI reference, paired parser/compiled-table/example CI checks, source pin and actual positive/negative entrypoint receipts. All 63 documented argv parse with the CLI. Registry 63 tests / 592 subtests pass, including local PostgreSQL; final new checker tests also pass independently. Web full suite: 1,265 tests / 155 files; final docs SSR/Markdown/navigation/disclosure checks: 43. Required native formatting, Clippy, Python quality, typecheck and modified-source lint pass. Browser matrix: 432 visits, structural follow-up 72, native disclosure keyboard and direct-fragment behavior in six engine/JS combinations. Eight real scope-example CLI calls and five format/scaffold calls supplement the earlier runtime evidence. Historical source/route/alias integrity and concrete B/C/D retention responsibilities are recorded. Owner full A acceptance passed on 2026-12-19; later checkpoint/full-batch review/hosted CI gates remain open. B remains unstarted pending explicit owner authorization.
+
+Owner-requested signer-control follow-up: final web suite **1,268 tests / 155 files** passes, including UUID/fingerprint copy, repeat announcements, clipboard failure/retry and button reset. Typecheck, modified-source ESLint/Prettier and nine isolated real-browser/viewport checks pass; Chrome axe has no WCAG A/AA findings. Synthetic account data and intercepted clipboard only, with account mutations denied. Namespace reference now links to the exact profile controls. [Evidence](m17c-batch9-a-verification.md#owner-follow-up-namespace-signer-controls). Full A owner acceptance passed on 2026-12-19; B remains unstarted pending explicit authorization.
+
+### Batch 9 B builder verification — 2026-12-20
+
+[Verification](m17c-batch9-b-verification.md) and its [summary](assets/m17c-batch9-b/verification-summary.json) record the six completed SDK/Harness reference pages. Published SDK exports, signatures, overloads, 95 exact Harness type aliases, environment/discovery errors and typed callbacks are source-verified. The 19 Harness example pairs include actual released-CLI lifecycle/events/cancellation, explicitly identified callback-transport fixtures and real process-helper frames; declaration fences remain reference syntax. Nineteen root-context configuration examples pass schema checks; each released/candidate CLI passes 19 positive and 26 negative configuration cases. All 181 original configuration table lines are unchanged.
+
+Registry docs/temporary PostgreSQL: **72 tests / 592 subtests**. Web full suite: **1,277 tests / 155 files**; final SSR/Markdown/navigation checks: **52**. Full SDK suites: Node **113 passed / 8 skipped**, Python **114 / 8**. The separately retained runtime baseline is **243 native tests**; published Harness SDK verification is **62 passed / 2 optional skips**. New Harness examples pass 16 strict TypeScript checks and 32 execution checks with exact source hashes; the original three example pairs are also reverified. Build, typecheck, modified-source lint and native formatting pass; no skipped case is counted as passed.
+
+Browser coverage: all six pages, Chrome/WebKit/Firefox, 1440/768/390/320 pixels and JavaScript on/off (**24 combinations / 144 visits**). Final description-first entries and configuration excerpts additionally pass **18 combinations / 36 visits**; moving the unchanged scopes block into its own section passes four further desktop/mobile/no-JS checks. Language selection, exact copying, keyboard focus, syntax, local type links, nested accessible TOC labels, bounded tables, no-JS fallback and Chromium switcher axe checks pass. A real three-pixel WebKit/320 overflow led to restricting compact-type no-wrap to table cells; prose links can wrap, with unit and computed-style checks retaining both requirements.
+
+The compiler is deterministic, all six B pages are complete, 58 archived sources and 59 routes/715 fragment keys are preserved, A/non-B sources are unchanged and eleven C/D scaffolds remain. Public latest is v0.1 and v0.2 stays staged. Owner B visual/editorial approval, C/D/E, independent full-batch review and hosted CI remain open; native Windows/Linux, real VoiceOver and paid-model runs are not claimed.
+
+**Owner partial acceptance (2026-12-20):** Node SDK API, Python SDK API, Harness SDK API, SDK package discovery and Harness configuration are approved. The owner requests a clearer Harness protocols page with retained contract detail, concrete messages/exchanges beside the tables and verified consumer SDK handling. The five approved sources are pinned in `integration/owner-approved-five-pages.json`; protocols refinement and full B acceptance remain open. Baseline checks above do not stand in for verification of the new protocol examples.
+
+**Protocols refinement verification (2026-12-20):** The revised reference passes final source/heading/Markdown compilation, **52 docs checks**, **72 Registry tests / 592 subtests**, **1,277 web tests** and **24 browser combinations / 24 protocol-page visits**. All 121 original field/header rows and 20 original headings remain; 43 titled JSON examples are matched to captures/contract fixtures. Two Node/Python consumer pairs pass strict TypeScript and four actual CLI cases (success and typed readiness failure in both languages), with 14 positive control and 14 host callback correlations. Six disclosures are keyboard-tested, including table focus/horizontal access after expansion, selected-language copying and no-JS content. Actual MCP HTTP output corrects the advertised version to 2025-03-26; client-requested 2025-06-18 is not mistaken for the server's response. Latest emphasis/partial-message wording leaves all executable fences unchanged and passes source/compiler checks. The other five approved pages remain byte-identical. Protocols/full B owner acceptance and full-batch Claude/CI remain open.
+
+**Release Band 6 full-documentation editorial verification (owner request, 2026-12-20):** Cover every final v0.2 page and compiled guide Markdown, including newcomer purpose/context/terms, unnecessary or premature teaching content, and concrete structured examples with sender/recipient, message role, action/result mapping and complete-versus-selected-field labels. Preserve technical facts and useful catalogs; compare examples with actual sources, keep protocol/version first where present, and verify SSR/no-JS/text parity. Present source-linked recommendations for owner decisions before broad edits and M17E Knowledge source freeze. The authorized protocols pass is recorded separately; this planning addition does not claim the full-doc audits are completed.
+
+**Checkpoint B owner acceptance (2026-12-20):** Owner explicitly approved all six B pages, including final Harness protocols refinements. [Source-pinned acceptance](assets/m17c-batch9-b/integration/owner-approved-checkpoint-b.json). This closes owner B visual/editorial acceptance only; C remains unstarted until separately authorized, and independent full-batch Claude review and hosted CI remain pending.
+
+### Batch 9 C builder verification — 2026-12-20
+
+[Verification](m17c-batch9-c-verification.md) records all-eight schema-backed
+manifest examples, released-CLI standalone/packaged evaluation and positive/negative
+Knowledge/Memory/Loop fixtures. Review the scope/source/export audit, retained
+Tool schemas, actual vector bytes/query and generated Memory envelope. The manifest
+explorer uses complete authored MDX, native no-JS content, a sticky chooser and
+linked definitions/TOC targets that open the owning kind/disclosure and clear all
+sticky surfaces. Shared identity stays visible; environment is grouped under Tool
+behavior, with schema validity elsewhere qualified. Tables have distinct accessible
+names and the descriptions contain no schema-projection filler. The final browser
+follow-up checks every kind's exact copied manifest and fragment placement in three
+engines; Chromium additionally runs axe. Other B sources remain byte-identical,
+58 archived MDX pages and 59 routes/715 fragment aliases remain, and D is unstarted.
+C owner approval and full-batch Claude/hosted CI remain pending; automation is not
+manual assistive-technology or owner visual/editorial acceptance.
+
+**Checkpoint C owner acceptance (2026-12-20):** Owner approved all six references
+and the manifest explorer. [Source-pinned acceptance](assets/m17c-batch9-c/integration/owner-approved-checkpoint-c.json).
+D remains unstarted pending separate owner authorization. Independent full-batch
+Claude review and hosted CI remain pending; this records approval only, with no
+additional test execution or public promotion.
+
+### Batch 9 D builder verification — 2026-12-21
+
+[Verification](m17c-batch9-d-verification.md) records all five package-infrastructure references, real published release/Health examples, exact source-backed field/status catalogs and actual CLI/SDK checks. API baseline **424 / 672 subtests**, web baseline **1,287**, native scoped checks, typecheck/lint/build and source/export audits pass. Final Python disclosure refinements pass **24 API source checks**, **63 docs/SSR/CodeBox checks** and **24 browser combinations / 24 visits**, including all nine disclosure controls, expanded table access and nested shell selection with JS on/off. Keep baseline and follow-up scopes distinct. Owner D acceptance, full-batch independent review, hosted CI and E remain pending. Public latest v0.1 and staged v0.2 are unchanged.
+
+**Checkpoint D owner acceptance (2026-12-21):** Owner approved all five references and current refinements. [Source-pinned acceptance](assets/m17c-batch9-d/integration/owner-approved-checkpoint-d.json). E remains unstarted until separately authorized. Independent full-batch Claude review and hosted CI remain pending. This records acceptance only; no additional tests or public promotion are claimed.
+
+### Batch 9 E builder integration — 2026-12-21
+
+[Verification](m17c-batch9-e-verification.md) and [summary](assets/m17c-batch9-e/verification-summary.json) record 85 complete pages/35 references, 58 unchanged historical sources/691 source headings and all 59 routes/715 fragments. All 194 compiled-doc CLI invocations parse; both actual CI drift entrypoints pass and reject three temporary negative deviations. All 44 real publisher pins/ranges pass the new CI-blocking exact-manifest check; 19 new unit cases hold missing/yanked/range/identity/error behavior. Registry full baseline **1,475 / 952 subtests** (4 skips) plus final **48 / 10** targeted checks; web **1,287**, Rust **1,379** (7 ignored), Node SDK **113 / 8 skipped**, Python SDK **114 / 8 skipped**, native quality and isolated build pass. The optional actual-CLI APDS check also passes separately; three filesystem-specific cases remain unexecuted. Browser: **432 visits** across all references/Home plus **24** final Home follow-up visits, three engines, desktop/mobile, JS on/off. Source-linked inventory validates 30 incoming non-doc website links with 14 corrections; Home CLI row restored. Owner E/final approval, independent Claude review, hosted CI and merge remain open. Public latest v0.1 and staged v0.2 are preserved. Full release-band factual/editorial audits and deployed cutover remain separate.
+
+**Final Batch 9 owner acceptance (2026-12-21):** Owner explicitly approved E and the final batch. [Source-pinned receipt](assets/m17c-batch9-e/owner-approved-final-batch9.json). Independent Claude review, hosted CI and owner merge remain pending; no release, public promotion or branch restoration is inferred.
+
+**Batch 9 independent review (2026-12-21):** Owner confirms Claude review passed with no findings. [Review receipt](assets/m17c-batch9-e/claude-review-passed.json). Final owner approval is already recorded. Hosted CI and owner merge remain pending; this status update does not claim additional test execution or public promotion.
+
+**Batch 9 hosted CI acceptance (2026-12-21):** Owner confirms all CI passed after CLI conflict resolution. [CI receipt](assets/m17c-batch9-e/hosted-ci-passed.json). Final owner approval and independent Claude review are passed. Await owner confirmation of PR merges before restoring/synchronizing local `feature/category-hardening` branches. No independent run/SHA lookup, new test execution, merge, branch switch or public promotion is claimed by this status update.

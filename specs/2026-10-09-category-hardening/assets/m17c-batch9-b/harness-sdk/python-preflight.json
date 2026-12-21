@@ -1,0 +1,84 @@
+{
+  "mcp_exports": [],
+  "report": {
+    "apds": {
+      "artifacts": [
+        {
+          "artifact_id": "loop:@zack/react-loop@0.1.0",
+          "evaluated_rules": [],
+          "file": ".agentpm/loops/zack/react-loop/0.1.0/agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "legacy_inferred",
+          "status": "legacy_inferred",
+          "unevaluated": [
+            "APDS-ID-001"
+          ]
+        },
+        {
+          "artifact_id": "local:agent",
+          "evaluated_rules": [
+            "APDS-BIND-001",
+            "APDS-BIND-002",
+            "APDS-BIND-005",
+            "APDS-GRAPH-001",
+            "APDS-GRAPH-002",
+            "APDS-GRAPH-003",
+            "APDS-ID-001",
+            "APDS-ID-002",
+            "APDS-ID-003",
+            "APDS-LOOP-001",
+            "APDS-LOOP-002",
+            "APDS-LOOP-005",
+            "APDS-LOOP-006"
+          ],
+          "file": "agent.json",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "declared",
+          "status": "conformant",
+          "unevaluated": []
+        }
+      ],
+      "checked_levels": [
+        "standalone",
+        "resolved"
+      ],
+      "runner_evaluated": false,
+      "status": "legacy_inferred"
+    },
+    "diagnostics": [
+      {
+        "code": "legacy_standard_inferred",
+        "message": "Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.",
+        "severity": "info"
+      }
+    ],
+    "harness_support": "supported",
+    "local_readiness": "ready",
+    "mcp_exports": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "restart": {
+        "backoff_ms": 250,
+        "max_attempts": 1
+      },
+      "surfaces": []
+    },
+    "mcp_imports": {
+      "enabled": false,
+      "servers": []
+    },
+    "status": "ready",
+    "supported_standards": [
+      {
+        "id": "agentpm",
+        "version": "1.0.0"
+      }
+    ]
+  }
+}

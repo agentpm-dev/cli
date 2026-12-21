@@ -1,0 +1,309 @@
+{
+  "current_page": 1,
+  "results": [
+    {
+      "itemType": "tool",
+      "rank": 0.6666666716337204,
+      "tool": {
+        "description": "Apply deterministic transformation operations to JSON objects and arrays.",
+        "installs_all_time": 145,
+        "installs_last_7d": 54,
+        "latest_description": "Apply deterministic transformation operations to JSON objects and arrays.",
+        "latest_published_ts": "2026-12-10T02:51:07.403868Z",
+        "latest_version": "0.1.2",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Apply deterministic transformation operations to JSON objects and arrays.",
+          "entrypoint": {
+            "args": [
+              "-u",
+              "-m",
+              "json_transform"
+            ],
+            "command": "python",
+            "timeout_ms": 30000
+          },
+          "files": [
+            "json_transform/",
+            "README.md"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "properties": {
+              "input": {
+                "description": "Input JSON value to transform. Can be an object, array, or primitive."
+              },
+              "operations": {
+                "description": "Ordered list of transformation operations to apply to the input value.",
+                "items": {
+                  "description": "An operation object such as pick, rename, set, delete, flatten, pluck, or filter_array.",
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "input",
+              "operations"
+            ],
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "spdx": "MIT"
+          },
+          "name": "json-transform",
+          "outputs": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "applied_operations": {
+                    "description": "Names of transformation operations that were applied successfully.",
+                    "items": {
+                      "description": "Name of an applied operation.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "ok": {
+                    "const": true,
+                    "description": "True when all requested transformations were processed."
+                  },
+                  "result": {
+                    "description": "Final transformed JSON value."
+                  },
+                  "validation_errors": {
+                    "description": "Validation or application errors collected while processing operations.",
+                    "items": {
+                      "description": "One validation or processing error message.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "ok",
+                  "result",
+                  "applied_operations",
+                  "validation_errors"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "error": {
+                    "additionalProperties": true,
+                    "description": "Structured error returned by the tool.",
+                    "properties": {
+                      "code": {
+                        "description": "Stable machine-readable error code.",
+                        "type": "string"
+                      },
+                      "message": {
+                        "description": "Human-readable explanation of the failure.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "code",
+                      "message"
+                    ],
+                    "type": "object"
+                  },
+                  "ok": {
+                    "const": false,
+                    "description": "False when the tool could not process the transformation request."
+                  }
+                },
+                "required": [
+                  "ok",
+                  "error"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "python",
+            "version": "3.11"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.2"
+        },
+        "name": "json-transform",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "python",
+          "version": "3.11"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+        "tool_slug": "@zack/json-transform",
+        "tool_version_id": 157,
+        "trending_score": 54,
+        "version": "0.1.2",
+        "visibility": "public"
+      }
+    },
+    {
+      "itemType": "tool",
+      "rank": 0.06578947603702545,
+      "tool": {
+        "description": "Translate text into a target language using LLM.",
+        "installs_all_time": 151,
+        "installs_last_7d": 17,
+        "latest_description": "Translate text into a target language using LLM.",
+        "latest_published_ts": "2026-12-10T02:52:38.809673Z",
+        "latest_version": "0.1.5",
+        "license_spdx": "MIT",
+        "manifest": {
+          "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+          "description": "Translate text into a target language using LLM.",
+          "entrypoint": {
+            "args": [
+              "dist/index.js"
+            ],
+            "command": "node",
+            "timeout_ms": 120000
+          },
+          "environment": {
+            "vars": {
+              "OPENAI_API_KEY": {
+                "description": "API key for OpenAI",
+                "required": true
+              }
+            }
+          },
+          "files": [
+            "dist/",
+            "README.md",
+            "LICENSE"
+          ],
+          "inputs": {
+            "additionalProperties": false,
+            "properties": {
+              "target_language": {
+                "description": "The language to translate the text into",
+                "type": "string"
+              },
+              "text": {
+                "description": "The text to be translated",
+                "type": "string"
+              }
+            },
+            "required": [
+              "text",
+              "target_language"
+            ],
+            "type": "object"
+          },
+          "kind": "tool",
+          "license": {
+            "file": "LICENSE",
+            "spdx": "MIT"
+          },
+          "name": "translate-text",
+          "outputs": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "ok": {
+                    "const": true
+                  },
+                  "translated": {
+                    "description": "The translated text",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "ok",
+                  "translated"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "error": {
+                    "additionalProperties": true,
+                    "properties": {
+                      "code": {
+                        "description": "Stable machine-readable error code (e.g. INPUT_INVALID, FETCH_FAILED)",
+                        "type": "string"
+                      },
+                      "details": {
+                        "description": "Optional structured context",
+                        "type": "object"
+                      },
+                      "message": {
+                        "description": "Human-readable error message",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "message"
+                    ],
+                    "type": "object"
+                  },
+                  "ok": {
+                    "const": false
+                  }
+                },
+                "required": [
+                  "ok",
+                  "error"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "readme": "README.md",
+          "runtime": {
+            "type": "node",
+            "version": "20"
+          },
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "version": "0.1.5"
+        },
+        "name": "translate-text",
+        "namespace_id": "e6363bd8-e70c-4c11-928b-ebee22de7ede",
+        "runtime": {
+          "type": "node",
+          "version": "20"
+        },
+        "signed": true,
+        "star_count": 0,
+        "tool_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+        "tool_slug": "@zack/translate-text",
+        "tool_version_id": 159,
+        "trending_score": 17,
+        "version": "0.1.5",
+        "visibility": "public"
+      }
+    }
+  ],
+  "total": 2,
+  "totals_by_type": {
+    "agents": 0,
+    "knowledge": 0,
+    "loops": 0,
+    "memory": 0,
+    "namespaces": 0,
+    "profiles": 0,
+    "skills": 0,
+    "templates": 0,
+    "tools": 2
+  }
+}

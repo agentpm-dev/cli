@@ -1,0 +1,20 @@
+{
+  "page_sha256": "2c15e201cd96bf11d4e639fc36c57fe3c62d1ebb1ede31291efcf8440914df29",
+  "executed_page_sha256": "1494e653359a23115eb9537c2695ab902faa46d5c153aed38513da54662a9df3",
+  "all_four_canonical_sdk_fences_byte_identical": true,
+  "authored_snippet_sha256": {
+    "Control a Harness Session": {
+      "typescript": "f2d3659b7ddc07af2d02106fa4deae5578d83076cb7cfe24edbe95211dd6bd54",
+      "python": "cb3877c9001e08266c98fbded0aaab70c2b418821ff43e7012742da986ea2b5f"
+    },
+    "Handle an approval request": {
+      "typescript": "0e36475facffae7f779840ff9112fa7e9e2fa734f72d210749a447f3ee610463",
+      "python": "a969719eda17a4cab237be53157036fbc0a225f363d984f578d1c199ce6021e7"
+    }
+  },
+  "runtime_repeated_for_mapping_refinement": false,
+  "executed_evidence": [
+    "sdk-consumers/authored-summary.json",
+    "sdk-consumers/authored-unready-summary.json"
+  ]
+}

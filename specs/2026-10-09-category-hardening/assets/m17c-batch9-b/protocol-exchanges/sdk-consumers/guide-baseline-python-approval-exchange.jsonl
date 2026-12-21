@@ -1,0 +1,2 @@
+{"id":"host-approval-controller-3","kind":"request","method":"host_service","payload":{"method":"request_approval","payload":{"checkpoint":{"before_phase":"act","id":"approve-next-action","on_reject":"reason","type":"approval"}},"registry_id":"controller","role":"approval"},"protocol":"agentpm-harness-machine","version":1}
+{"protocol":"agentpm-harness-machine","version":1,"kind":"response","id":"host-approval-controller-3","payload":{"decision":"approve"}}

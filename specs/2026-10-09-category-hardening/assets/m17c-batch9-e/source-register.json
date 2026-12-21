@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-21",
+  "note": "Uncommitted working-tree sources; repository HEADs do not imply changes are committed.",
+  "repos": {
+    "agentpm": {
+      "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-api": {
+      "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-web": {
+      "head": "dd3a26433032429ee0bc7b75ffcb6bc8e8ab0c21",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-node": {
+      "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-python": {
+      "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "branch": "feature/category-hardening"
+    }
+  },
+  "files": {
+    "agentpm-api/scripts/check_docs_package_pins.py": "b8d50bb25e86020c69ec2596f1432b5cb89ab8d682100824b629ee2743570cc5",
+    "agentpm-api/tests/test_docs_package_pins.py": "fe95d005715df2194cd5557a2543100da3c3bafd78df707a914a5872a12ff4c3",
+    "agentpm-api/tests/test_docs_batch3.py": "b2886f5f548330c86df0cc5763e9d5c2f6abd2574b1a3e2f2c7f2265fb55c404",
+    "agentpm-api/.github/workflows/release-contract.yml": "a2eb4488008fab2a523912b880cef8fed41bb52f0312276ef00981eadd03f4db",
+    "agentpm-api/scripts/cli-reference.md": "d2657b28a67890d60eacb4c6af37214b082feef232750841ab77101b8984fcc0",
+    "agentpm-api/docs/v0.2/docs.manifest.json": "91e2864cce53769dbb574a89e83ecdf00b74561689f727b3f313e34de044e751",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md": "304bf5f251b70456253b85d402a476ad75b6de89994b7da96725333e6bc5361a",
+    "agentpm-web/src/test-fixtures/m17b/edition.json": "24d2686d4a0a2ddfa7aae04873b451c8cbdb659e83206be772ef4058d68bc33a",
+    "agentpm-web/src/components/docs/DocsPlatform.test.tsx": "add56389eed3a4152714e689043dcfb9d55728e527e5a640d553b9129a68ae47",
+    "agentpm-web/src/components/HeaderFrame.tsx": "b56e2de559135974327f2a0d268124ac76543850dbe27a747a4f55300ab336d7",
+    "agentpm-web/src/components/Footer.tsx": "aba3aab43dce5126607921e52d558f964563e33e2732372f900c92e60d610314",
+    "agentpm-web/src/components/landing/Hero.tsx": "81c1930a303c03f0e0de0bedbbaeafe50ef0227c0c0d773787bbbba1ab9e567e",
+    "agentpm-web/src/components/packages/PackageCliGuidance.tsx": "883c687b793a8282a93e2a27f2849b9f0b537ce08f082991a62a260b0a423aa0",
+    "agentpm-web/src/components/packages/AgentRunSetup.tsx": "d2713708636cd708bbd359c87e5dbfd7589ab20c2562d4247b4dc03115cfba6e",
+    "agentpm-web/src/components/packages/ComponentGetStarted.tsx": "955e2cb033f2d284359f83eb404c317c3ad9d80b6ef0a6fd15feedfe42a01b36",
+    "agentpm-web/src/components/packages/AgentGetStarted.tsx": "874eaf3f27a44feebe63ca59d35133fd629b1f31fec8d531fb031f1fa084c35f",
+    "agentpm-web/src/components/packages/HealthKindDetails.tsx": "923955a45fa8204a9d06a4e1e39805fd02a0147cf869a197bdf495eafe162951",
+    "agentpm-web/src/components/packages/AgentActions.test.tsx": "a535ac4c6960bda5b943f9e1343f5c06113cf08637e878b511038a94c443b1b6",
+    "agentpm-web/src/app/loops/[loopId]/[version]/layout.test.tsx": "c97b803accdd2b71b577d508e0aefebddcb90edb676932883520b5735da9ff2f",
+    "agentpm-web/src/app/profiles/[profileId]/[version]/layout.test.tsx": "7e6258326850065edda8e010952b8cb3b32cf73ce614daded223d6635a00455d"
+  }
+}

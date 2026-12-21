@@ -1,0 +1,61 @@
+{
+  "tools": [
+    {
+      "ref": "@zack/summarize-text@0.1.11",
+      "inputs": [
+        "text",
+        "max_words"
+      ],
+      "loadError": "Missing environment variable: OPENAI_API_KEY. OPENAI_API_KEY is required and has no default value."
+    }
+  ],
+  "skills": [
+    {
+      "ref": "@zack/issue-triage-playbook@0.1.1",
+      "instructions": "# Issue Triage Playbook",
+      "references": [
+        "references/tool-contract.md",
+        "references/triage-decision-cues.md",
+        "references/examples.md"
+      ],
+      "inheritedTools": [
+        "@zack/github-issues@0.1.2"
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "ref": "@zack/devwork-maintainer-guide@0.1.1",
+      "mode": "vector",
+      "chunks": "knowledge/chunks.jsonl",
+      "contextDocuments": 0
+    }
+  ],
+  "memory": [
+    {
+      "ref": "@zack/devwork-maintainer-state@0.1.1",
+      "spaces": [
+        "maintainer_profile",
+        "active_work_threads",
+        "follow_up_notes"
+      ],
+      "contracts": 3,
+      "schemaType": "object"
+    }
+  ],
+  "profiles": [
+    {
+      "ref": "@zack/devwork-maintainer-style@0.1.1",
+      "role": "Repository maintainer copilot"
+    }
+  ],
+  "loop": {
+    "ref": "@zack/devwork-triage-loop@0.1.1",
+    "entryPhase": "inspect-issue",
+    "phases": [
+      "inspect-issue",
+      "draft-comment",
+      "resolve-or-handoff"
+    ]
+  }
+}

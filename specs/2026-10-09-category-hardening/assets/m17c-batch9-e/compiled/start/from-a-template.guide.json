@@ -1,0 +1,346 @@
+{
+  "ir": {
+    "cost_note": "The local document conversion stage does not itself require a model; the summarization Tool makes a paid request. For the short supplied sample, the previous recipe estimated under US$0.01, but usage, provider pricing and input length can change the actual cost.",
+    "description": "Scaffold a project you own from a published Template, then run its shell workflow using two individual Tools. This is not a Harness Agent Run.",
+    "edition": "v0.2",
+    "expected_outcome": "The generated Bash workflow invokes the installed document-convert and summarize-text Tools on the supplied local notes and writes outputs/daily-brief.md. Confirm that the report contains a Daily Brief heading, source path and summary. This is a Tool-driven project workflow, not a Harness Agent Run.",
+    "headings": [
+      {
+        "id": "guide-title",
+        "level": 1,
+        "source": "template-daily-brief@revision-002",
+        "text": "Start a daily-brief project from a Template"
+      },
+      {
+        "id": "cli-install",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Install the CLI in your shell"
+      },
+      {
+        "id": "scaffold",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Create your project"
+      },
+      {
+        "id": "prepare-1",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Inspect and test the generated project"
+      },
+      {
+        "id": "prepare-2",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Customize the input"
+      },
+      {
+        "id": "credential-1",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Set OPENAI_API_KEY"
+      },
+      {
+        "id": "run",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Run the generated workflow"
+      },
+      {
+        "id": "expected",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "What to expect"
+      },
+      {
+        "id": "inspect",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Inspect the generated output"
+      },
+      {
+        "id": "next-steps",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Next steps"
+      }
+    ],
+    "next_links": {
+      "templates.author": "/docs/v0.2/templates/author",
+      "templates.workspace": "/docs/v0.2/templates/workspace"
+    },
+    "next_pages": [
+      "templates.workspace",
+      "templates.author"
+    ],
+    "objective": "The generated Bash workflow invokes the installed document-convert and summarize-text Tools on the supplied local notes and writes outputs/daily-brief.md. Confirm that the report contains a Daily Brief heading, source path and summary. This is a Tool-driven project workflow, not a Harness Agent Run.",
+    "package": {
+      "kind": "template",
+      "name": "@zack/cli-automation-worker",
+      "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "version": "0.1.1"
+    },
+    "page_id": "start.from-a-template",
+    "prerequisites": [
+      "A Bash-compatible terminal on macOS/Linux or WSL, and a current AgentPM CLI (0.1.47 or later). Run the entire example in the same environment; the CLI installation and version check are included below.",
+      "A compatible Python 3.11+ interpreter available as python3, plus the runtime requirements of the two installed Tools. The generated project uses a Bash script, not a Harness Agent Package.",
+      "An OpenAI API key for the summarization Tool, set in your terminal before execution. Public Template scaffolding does not require an AgentPM account.",
+      "Use the supplied sample notes for the first run. Inspect generated files and never place a credential in Template variables, generated source or a committed file."
+    ],
+    "recipe_ref": "template-daily-brief@revision-002",
+    "schema_version": 1,
+    "slug": "start/from-a-template",
+    "status": "compiled",
+    "steps": [
+      {
+        "check": "`agentpm --version` shows CLI 0.1.47 or later.",
+        "explanation": "Use Homebrew in the same macOS/Linux/WSL Bash environment where you'll scaffold and run this shell-first Template. If you use WSL, install and execute everything inside WSL. Do not use a native Windows Scoop installation for commands you intend to execute in WSL.",
+        "id": "cli-install",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "template-cli-install",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "brew tap agentpm-dev/tap\nbrew install agentpm\nagentpm --version",
+            "working_directory": "."
+          }
+        ],
+        "title": "Install the CLI in your shell"
+      },
+      {
+        "check": "Enter the generated directory before running later commands.",
+        "explanation": "Choose the pinned public Template and create an owned workspace with `agentpm new`. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.",
+        "id": "scaffold",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "scaffold.1",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "agentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project",
+            "working_directory": "."
+          }
+        ],
+        "title": "Create your project"
+      },
+      {
+        "check": "Review the output before continuing.",
+        "explanation": "Review `agent.json`, the generated README and the declared shell script. `agentpm new` installs the declared dependencies and prepares the Python Tool environments. Lint the generated project and run its tests before continuing; these checks do not make a model request.",
+        "id": "prepare-1",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "template.prepare-1",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "agentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'",
+            "working_directory": "."
+          }
+        ],
+        "title": "Inspect and test the generated project"
+      },
+      {
+        "check": "Review the output before continuing.",
+        "explanation": "Read sample-inputs/daily-notes.md. You may edit it to try other non-sensitive notes, but keep the same path for the first walkthrough so the generated workflow can find it.",
+        "id": "prepare-2",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "template.prepare-2",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "cat sample-inputs/daily-notes.md",
+            "working_directory": "."
+          }
+        ],
+        "title": "Customize the input"
+      },
+      {
+        "check": "The variable is available to the generated workflow.",
+        "explanation": "Used by the summarization Tool. Set it in this Bash/WSL terminal and keep it outside generated files.",
+        "id": "credential-1",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "credential-1.1.bash",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "export OPENAI_API_KEY=your-key",
+            "working_directory": "."
+          }
+        ],
+        "title": "Set OPENAI_API_KEY"
+      },
+      {
+        "check": "The workflow finishes and writes the declared report.",
+        "explanation": "Run the exact shell entrypoint declared by this selected Template release. The project calls Tools using their installed runtime. No Harness command is involved. Scaffolding did not automatically grant permission to execute external actions.",
+        "id": "run",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "run.1",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "bash scripts/run-daily-brief.sh",
+            "working_directory": "."
+          }
+        ],
+        "title": "Run the generated workflow"
+      },
+      {
+        "check": "The generated output uses your own input and may vary.",
+        "explanation": "The workflow converts the local notes, summarizes them, and writes outputs/daily-brief.md. Look for a Daily Brief heading, the sample source path and a concise summary. This is a generated shell workflow that calls two Tools; it is not an Agent Package Run.",
+        "id": "expected",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "template.example",
+            "language": "text",
+            "role": "expected-output",
+            "shell": "none",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "# Daily Brief\n\nSource: sample-inputs/daily-notes.md\n\nA concise summary of the notes you supplied.",
+            "working_directory": "."
+          }
+        ],
+        "title": "What to expect"
+      },
+      {
+        "check": "Confirm the result before customizing or sharing the project.",
+        "explanation": "Inspect the generated Markdown report in the owned project directory. Check its content and source path; do not interpret the existence of a file alone as a guarantee of useful results. Fix any missing provider credentials and rerun the documented workflow as needed.",
+        "id": "inspect",
+        "optional": false,
+        "snippets": [
+          {
+            "evidence": null,
+            "id": "template.inspect",
+            "language": "bash",
+            "role": "command",
+            "shell": "bash",
+            "source": "template-daily-brief@revision-002",
+            "status": "compiled",
+            "text": "cat outputs/daily-brief.md",
+            "working_directory": "."
+          }
+        ],
+        "title": "Inspect the generated output"
+      }
+    ],
+    "title": "Start a daily-brief project from a Template"
+  },
+  "markdown": "<a id=\"guide-title\"></a>\n# Start a daily-brief project from a Template\n\nScaffold a project you own from a published Template, then run its shell workflow using two individual Tools. This is not a Harness Agent Run.\n\nThe generated Bash workflow invokes the installed document-convert and summarize-text Tools on the supplied local notes and writes outputs/daily-brief.md. Confirm that the report contains a Daily Brief heading, source path and summary. This is a Tool-driven project workflow, not a Harness Agent Run.\n\nPackage: @zack/cli-automation-worker@0.1.1\n\nRecipe: template-daily-brief@revision-002\n\n**Prerequisites**\n\n- A Bash-compatible terminal on macOS/Linux or WSL, and a current AgentPM CLI (0.1.47 or later). Run the entire example in the same environment; the CLI installation and version check are included below.\n- A compatible Python 3.11+ interpreter available as python3, plus the runtime requirements of the two installed Tools. The generated project uses a Bash script, not a Harness Agent Package.\n- An OpenAI API key for the summarization Tool, set in your terminal before execution. Public Template scaffolding does not require an AgentPM account.\n- Use the supplied sample notes for the first run. Inspect generated files and never place a credential in Template variables, generated source or a committed file.\n\nThe local document conversion stage does not itself require a model; the summarization Tool makes a paid request. For the short supplied sample, the previous recipe estimated under US$0.01, but usage, provider pricing and input length can change the actual cost.\n\n<a id=\"cli-install\"></a>\n## Install the CLI in your shell\n\nRequired step.\n\nUse Homebrew in the same macOS/Linux/WSL Bash environment where you'll scaffold and run this shell-first Template. If you use WSL, install and execute everything inside WSL. Do not use a native Windows Scoop installation for commands you intend to execute in WSL.\n\n**Command** · bash · template-cli-install · compiled\n\n```bash\nbrew tap agentpm-dev/tap\nbrew install agentpm\nagentpm --version\n```\n\nCheck: `agentpm --version` shows CLI 0.1.47 or later.\n\n<a id=\"scaffold\"></a>\n## Create your project\n\nRequired step.\n\nChoose the pinned public Template and create an owned workspace with `agentpm new`. This generates files and installs the declared dependencies; it doesn't start the workflow. Read the generated project before executing its entrypoint.\n\n**Command** · bash · scaffold.1 · compiled\n\n```bash\nagentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project\n```\n\nCheck: Enter the generated directory before running later commands.\n\n<a id=\"prepare-1\"></a>\n## Inspect and test the generated project\n\nRequired step.\n\nReview `agent.json`, the generated README and the declared shell script. `agentpm new` installs the declared dependencies and prepares the Python Tool environments. Lint the generated project and run its tests before continuing; these checks do not make a model request.\n\n**Command** · bash · template.prepare-1 · compiled\n\n```bash\nagentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'\n```\n\nCheck: Review the output before continuing.\n\n<a id=\"prepare-2\"></a>\n## Customize the input\n\nRequired step.\n\nRead sample-inputs/daily-notes.md. You may edit it to try other non-sensitive notes, but keep the same path for the first walkthrough so the generated workflow can find it.\n\n**Command** · bash · template.prepare-2 · compiled\n\n```bash\ncat sample-inputs/daily-notes.md\n```\n\nCheck: Review the output before continuing.\n\n<a id=\"credential-1\"></a>\n## Set OPENAI_API_KEY\n\nRequired step.\n\nUsed by the summarization Tool. Set it in this Bash/WSL terminal and keep it outside generated files.\n\n**Command** · bash · credential-1.1.bash · compiled\n\n```bash\nexport OPENAI_API_KEY=your-key\n```\n\nCheck: The variable is available to the generated workflow.\n\n<a id=\"run\"></a>\n## Run the generated workflow\n\nRequired step.\n\nRun the exact shell entrypoint declared by this selected Template release. The project calls Tools using their installed runtime. No Harness command is involved. Scaffolding did not automatically grant permission to execute external actions.\n\n**Command** · bash · run.1 · compiled\n\n```bash\nbash scripts/run-daily-brief.sh\n```\n\nCheck: The workflow finishes and writes the declared report.\n\n<a id=\"expected\"></a>\n## What to expect\n\nRequired step.\n\nThe workflow converts the local notes, summarizes them, and writes outputs/daily-brief.md. Look for a Daily Brief heading, the sample source path and a concise summary. This is a generated shell workflow that calls two Tools; it is not an Agent Package Run.\n\n**Expected Output** · none · template.example · compiled\n\n```text\n# Daily Brief\n\nSource: sample-inputs/daily-notes.md\n\nA concise summary of the notes you supplied.\n```\n\nCheck: The generated output uses your own input and may vary.\n\n<a id=\"inspect\"></a>\n## Inspect the generated output\n\nRequired step.\n\nInspect the generated Markdown report in the owned project directory. Check its content and source path; do not interpret the existence of a file alone as a guarantee of useful results. Fix any missing provider credentials and rerun the documented workflow as needed.\n\n**Command** · bash · template.inspect · compiled\n\n```bash\ncat outputs/daily-brief.md\n```\n\nCheck: Confirm the result before customizing or sharing the project.\n\n**Expected outcome**\n\nThe generated Bash workflow invokes the installed document-convert and summarize-text Tools on the supplied local notes and writes outputs/daily-brief.md. Confirm that the report contains a Daily Brief heading, source path and summary. This is a Tool-driven project workflow, not a Harness Agent Run.\n\n<a id=\"next-steps\"></a>\n## Next steps\n\n[templates.workspace](/docs/v0.2/templates/workspace)\n\n[templates.author](/docs/v0.2/templates/author)\n",
+  "provenance": {
+    "canonical_uri": "https://agentpackagemanager.com/docs/v0.2/start/from-a-template",
+    "compiler": "agentpm-docs-1",
+    "edition": "v0.2",
+    "headings": [
+      {
+        "id": "guide-title",
+        "level": 1,
+        "source": "template-daily-brief@revision-002",
+        "text": "Start a daily-brief project from a Template"
+      },
+      {
+        "id": "cli-install",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Install the CLI in your shell"
+      },
+      {
+        "id": "scaffold",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Create your project"
+      },
+      {
+        "id": "prepare-1",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Inspect and test the generated project"
+      },
+      {
+        "id": "prepare-2",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Customize the input"
+      },
+      {
+        "id": "credential-1",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Set OPENAI_API_KEY"
+      },
+      {
+        "id": "run",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Run the generated workflow"
+      },
+      {
+        "id": "expected",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "What to expect"
+      },
+      {
+        "id": "inspect",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Inspect the generated output"
+      },
+      {
+        "id": "next-steps",
+        "level": 2,
+        "source": "template-daily-brief@revision-002",
+        "text": "Next steps"
+      }
+    ],
+    "ir_sha256": "7e724fbd0e5c9613a010445a46f5055ee57eb444f9fac9b13665e275aca03b1e",
+    "license": "MIT",
+    "manifest_origin": "https://api.agentpackagemanager.com/tools/8b738be0-596e-404f-b053-086ff4d7cfea/0.1.1",
+    "manifest_sha256": "a7b1c8560727effb200dd3a962203ebe40485c0995385fd540ac73d43136e4a3",
+    "markdown_sha256": "dc46cea9c9916afbeb87bddf0e41887d86433b948c2dddc324eb3e773d665356",
+    "package": {
+      "kind": "template",
+      "name": "@zack/cli-automation-worker",
+      "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "version": "0.1.1"
+    },
+    "page_id": "start.from-a-template",
+    "recipe_ref": "template-daily-brief@revision-002",
+    "recipe_sha256": "cc4bc413ca488db5f41ed9c0169b0eddcc9f0b7ece72c8b06592c5f8f014e988",
+    "release_source_sha256": "3e38c597b27b9b0427825c09200322077417f38661f41f5836a129861289bd07",
+    "source_revision": "public-release-0.1.1",
+    "status": "compiled",
+    "tested_versions": {}
+  },
+  "recipe_sha256": "cc4bc413ca488db5f41ed9c0169b0eddcc9f0b7ece72c8b06592c5f8f014e988"
+}

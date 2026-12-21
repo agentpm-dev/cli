@@ -1,0 +1,16 @@
+{
+  "type": "agentpm.package.release.v1",
+  "kind": "tool",
+  "name": "@zack/json-transform",
+  "version": "0.1.2",
+  "manifestDigest": "sha256:341366fca18bfc89cff7e45422a75f8ca34973c07dcece8410f3c3934dacfafc",
+  "artifacts": [
+    {
+      "target": "any",
+      "format": "tar.gz",
+      "digest": "sha256:f9988f1c7a7d1b7f55843b6f95a459877baca250a0fb9b6c04f65f3b8e0e6c5f",
+      "size": 3521,
+      "contentType": "application/gzip"
+    }
+  ]
+}

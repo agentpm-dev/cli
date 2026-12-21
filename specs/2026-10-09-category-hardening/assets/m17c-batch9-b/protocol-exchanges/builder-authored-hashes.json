@@ -1,0 +1,8 @@
+{
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-audit.py": "42f05a7e4db482513778a24c512bfb0afe02d75f24a254f7a818242637a13939",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-rewrite.py": "b81d22357bd7c5ebd4f8e4f6878a2585d2db4def96e7fb32da785eb05111ff4b",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-finalize.py": "a8907af428009086c6a7fcd1a5aea3f51d67b93b3f1016b9ffd02f40bcac87d5",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-sdk-mapping.py": "e9d68ade7747b219311bf147ed9728ca7f163d5f24bb07f58b89ded758b5629c",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-capture-tool.py": "bafe313d4e23ed79600277898a0a514a423d4871ce76e269c464f60e73c0aedc",
+  "agentpm-api/docs/v0.2/reference/harness-protocols.mdx": "2c15e201cd96bf11d4e639fc36c57fe3c62d1ebb1ede31291efcf8440914df29"
+}

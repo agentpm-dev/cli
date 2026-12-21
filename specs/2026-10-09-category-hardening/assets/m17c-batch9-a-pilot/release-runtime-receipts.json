@@ -1,0 +1,472 @@
+{
+  "binary": "/opt/homebrew/Cellar/agentpm/0.1.48/bin/agentpm",
+  "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "version": "agentpm 0.1.48",
+  "boundary": "Isolated local files and loopback identity fixture; no live credentials, publication, network provider or model calls.",
+  "cases": [
+    {
+      "label": "version",
+      "argv": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    },
+    {
+      "label": "whoami-no-token",
+      "argv": [
+        "whoami"
+      ],
+      "exit_code": 0,
+      "stdout": "Not authenticated. Set AGENTPM_TOKEN or pass --token, or run `agentpm login --paste`.\n",
+      "stderr": ""
+    },
+    {
+      "label": "whoami-valid-fixture-token",
+      "argv": [
+        "--base-url",
+        "<loopback-registry>",
+        "whoami",
+        "--token",
+        "apm_fixture.valid"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2705  Logged in as reader@example.test ([\"packages:publish\"])\n",
+      "stderr": ""
+    },
+    {
+      "label": "whoami-rejected-fixture-token",
+      "argv": [
+        "--base-url",
+        "<loopback-registry>",
+        "whoami",
+        "--token",
+        "apm_fixture.invalid"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: Credentials rejected while trying to check authentication. Check that your PAT is valid and unrevoked; update AGENTPM_TOKEN, pass --token, or run `agentpm login --paste`.\n"
+    },
+    {
+      "label": "whoami-invalid-flag",
+      "argv": [
+        "whoami",
+        "--json"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "error: unexpected argument '--json' found\n\nUsage: agentpm whoami [OPTIONS]\n\nFor more information, try '--help'.\n"
+    },
+    {
+      "label": "context-lint",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "context-build",
+      "argv": [
+        "knowledge",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge build complete: pilot-context@0.1.0\nMode: context\nDocuments: 1\nTotal bytes: 47\nContent hash: sha256:bb1e6cb582cad4ef8e456cb94091e163bc6a632005378b293f1c6c073a012da1\n",
+      "stderr": ""
+    },
+    {
+      "label": "context-build-explicit-manifest",
+      "argv": [
+        "knowledge",
+        "build",
+        "--manifest",
+        "./agent.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge build complete: pilot-context@0.1.0\nMode: context\nDocuments: 1\nTotal bytes: 47\nContent hash: sha256:bb1e6cb582cad4ef8e456cb94091e163bc6a632005378b293f1c6c073a012da1\n",
+      "stderr": ""
+    },
+    {
+      "label": "context-inspect-json",
+      "argv": [
+        "knowledge",
+        "inspect",
+        "./agent.json",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"build\": {\n    \"content_hash\": \"sha256:bb1e6cb582cad4ef8e456cb94091e163bc6a632005378b293f1c6c073a012da1\",\n    \"document_count\": 1,\n    \"total_bytes\": 47\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private<workspace>/context/./agent.json\",\n  \"mode\": \"context\",\n  \"name\": \"pilot-context\",\n  \"package_root\": \"/private<workspace>/context\",\n  \"target\": \"./agent.json\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "context-inspect-human",
+      "argv": [
+        "knowledge",
+        "inspect",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge: pilot-context@0.1.0\nTarget: .\nStatus: fresh\nManifest: agent.json\nMode: context\nManifest status: fresh\nDocuments: 1\nTotal bytes: 47\nContent hash: sha256:bb1e6cb582cad4ef8e456cb94091e163bc6a632005378b293f1c6c073a012da1\nDocument: context.md\n  Content type: text/markdown\n  Role: context\n  Bytes: 47\n  SHA256: sha256:4a1a1e73cf0c0089a4a386a227d293bea6685c7a2f850f61bf29ee62449dbfe3\n",
+      "stderr": ""
+    },
+    {
+      "label": "context-query-rejected",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "-"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: Knowledge package `pilot-context` is mode=\"context\" and has no vector index; it is intended for direct context loading\n"
+    },
+    {
+      "label": "context-missing-document",
+      "argv": [
+        "knowledge",
+        "build"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: declared path does not exist: /private<workspace>/context/context.md\n\nCaused by:\n    No such file or directory (os error 2)\n"
+    },
+    {
+      "label": "vector-lint",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-build",
+      "argv": [
+        "knowledge",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge build complete: pilot-vector@0.1.0\nMode: vector\nChunks: 3\nSources: 1\nVectors: 3\nDimensions: 3\nIndex: knowledge/indexes/default\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-inspect",
+      "argv": [
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"build\": {\n    \"chunk_count\": 3,\n    \"corpus_hash\": \"sha256:d5884b832af08acc97f146ab09d63933189923d14b4c11df519ed4211e358d23\",\n    \"dimensions\": 3,\n    \"source_count\": 1,\n    \"vector_count\": 3,\n    \"vectors_hash\": \"sha256:26ea6e33f21c525923047de0d184f3e2562e038e0173a73cd13b3a11ad162c88\"\n  },\n  \"index\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"algorithm\": \"exact\",\n    \"built_at\": \"2026-12-19T22:22:43Z\",\n    \"format_version\": 1,\n    \"fresh\": true,\n    \"metadata_path\": \"/private<workspace>/vector/knowledge/indexes/default/metadata.json\",\n    \"mismatches\": [],\n    \"path\": \"knowledge/indexes/default\",\n    \"type\": \"agentpm-local\"\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private<workspace>/vector/./agent.json\",\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"package_root\": \"/private<workspace>/vector\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-query-file",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--top-k",
+        "3",
+        "--include-text",
+        "--include-metadata",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": true,\n    \"include_text\": true,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"alpha\",\n      \"chunk_metadata\": {},\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": {\n        \"id\": \"source\",\n        \"title\": \"Fixture source\",\n        \"uri\": \"https://example.test/source\"\n      },\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": \"Alpha text\"\n    },\n    {\n      \"chunk_id\": \"gamma\",\n      \"chunk_metadata\": {},\n      \"row\": 2,\n      \"score\": 0.6000000238418579,\n      \"source_id\": \"source\",\n      \"source_metadata\": {\n        \"id\": \"source\",\n        \"title\": \"Fixture source\",\n        \"uri\": \"https://example.test/source\"\n      },\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": \"Gamma text\"\n    },\n    {\n      \"chunk_id\": \"beta\",\n      \"chunk_metadata\": {\n        \"topic\": \"beta\"\n      },\n      \"row\": 1,\n      \"score\": 0.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": {\n        \"id\": \"source\",\n        \"title\": \"Fixture source\",\n        \"uri\": \"https://example.test/source\"\n      },\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": \"Beta text\"\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-query-stdin",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "-",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": false,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"alpha\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    },\n    {\n      \"chunk_id\": \"gamma\",\n      \"chunk_metadata\": null,\n      \"row\": 2,\n      \"score\": 0.6000000238418579,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-query-human",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--top-k",
+        "3",
+        "--include-text"
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge query: pilot-vector@0.1.0\nTarget: .\nSearch: agentpm-local local exact search (metric=cosine, normalized=true)\nResults: 3\n1. score=1.000000 row=0 chunk=alpha source=source\n   title: Fixture source\n   uri: https://example.test/source\n   text: Alpha text\n2. score=0.600000 row=2 chunk=gamma source=source\n   title: Fixture source\n   uri: https://example.test/source\n   text: Gamma text\n3. score=0.000000 row=1 chunk=beta source=source\n   title: Fixture source\n   uri: https://example.test/source\n   text: Beta text\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-query-default-top-k",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": false,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"alpha\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    },\n    {\n      \"chunk_id\": \"gamma\",\n      \"chunk_metadata\": null,\n      \"row\": 2,\n      \"score\": 0.6000000238418579,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "vector-input-wins-over-adapter",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--embedding-command",
+        "nonexistent-fixture-adapter",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": false,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"alpha\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    },\n    {\n      \"chunk_id\": \"gamma\",\n      \"chunk_metadata\": null,\n      \"row\": 2,\n      \"score\": 0.6000000238418579,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "query-top-k-zero",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--top-k",
+        "0"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: --top-k must be greater than 0\n"
+    },
+    {
+      "label": "query-top-k-invalid",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--top-k",
+        "invalid"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "error: invalid value 'invalid' for '--top-k <TOP_K>': invalid digit found in string\n\nFor more information, try '--help'.\n"
+    },
+    {
+      "label": "query-missing-vector",
+      "argv": [
+        "knowledge",
+        "query",
+        "."
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: `agentpm knowledge query` requires `--vector-json <file|->`\n"
+    },
+    {
+      "label": "query-adapter-without-text",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--embedding-command",
+        "nonexistent-fixture-adapter"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: `--embedding-command` requires query text input\n"
+    },
+    {
+      "label": "query-wrong-dimensions",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "-"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: query vector length 2 does not match knowledge.embedding.dimensions 3\n"
+    },
+    {
+      "label": "query-provider-mismatch",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "-"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: query vector metadata provider `other` does not match knowledge.embedding.provider `fixture`\n"
+    },
+    {
+      "label": "query-adapter",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "How does authentication work?",
+        "--embedding-command",
+        "\"/opt/homebrew/opt/python@3.13/bin/python3.13\" \"<workspace>/vector/embed-query.py\"",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": false,\n    \"include_text\": false,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"alpha\",\n      \"chunk_metadata\": null,\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    },\n    {\n      \"chunk_id\": \"gamma\",\n      \"chunk_metadata\": null,\n      \"row\": 2,\n      \"score\": 0.6000000238418579,\n      \"source_id\": \"source\",\n      \"source_metadata\": null,\n      \"source_title\": \"Fixture source\",\n      \"source_uri\": \"https://example.test/source\",\n      \"text\": null\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "inspect-stale-is-success",
+      "argv": [
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"build\": {\n    \"chunk_count\": 3,\n    \"corpus_hash\": \"sha256:b3600344947bb2d423c66338ffc0c50846818622a24500dc18b9b3621846250a\",\n    \"dimensions\": 3,\n    \"source_count\": 1,\n    \"vector_count\": 3,\n    \"vectors_hash\": \"sha256:26ea6e33f21c525923047de0d184f3e2562e038e0173a73cd13b3a11ad162c88\"\n  },\n  \"index\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"algorithm\": \"exact\",\n    \"built_at\": \"2026-12-19T22:22:43Z\",\n    \"format_version\": 1,\n    \"fresh\": false,\n    \"metadata_path\": \"/private<workspace>/vector/knowledge/indexes/default/metadata.json\",\n    \"mismatches\": [\n      \"source_corpus_hash\",\n      \"source_chunks_hash\"\n    ],\n    \"path\": \"knowledge/indexes/default\",\n    \"type\": \"agentpm-local\"\n  },\n  \"manifest_metadata_fresh\": false,\n  \"manifest_metadata_mismatches\": [\n    \"knowledge.corpus.content_hash\"\n  ],\n  \"manifest_path\": \"/private<workspace>/vector/./agent.json\",\n  \"mode\": \"vector\",\n  \"name\": \"pilot-vector\",\n  \"package_root\": \"/private<workspace>/vector\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "query-stale-fails",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: Knowledge manifest build metadata is stale for /private<workspace>/vector/./agent.json:\n- knowledge.corpus.content_hash\nRun `agentpm knowledge build` to refresh it.\n"
+    },
+    {
+      "label": "vector-rebuild",
+      "argv": [
+        "knowledge",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "Knowledge build complete: pilot-vector@0.1.0\nMode: vector\nChunks: 3\nSources: 1\nVectors: 3\nDimensions: 3\nIndex: knowledge/indexes/default\n",
+      "stderr": ""
+    },
+    {
+      "label": "query-index-missing",
+      "argv": [
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error: index metadata is missing: /private<workspace>/vector/knowledge/indexes/default/metadata.json\n"
+    },
+    {
+      "label": "package-lint",
+      "argv": [
+        "lint"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "label": "package-structured-success",
+      "argv": [
+        "package",
+        "--strict",
+        "--machine",
+        "--output",
+        "target/agentpm/build"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"build\":{\"artifact_path\":\"pilot-package-0.1.0.tar.gz\",\"artifact_sha256\":\"sha256:c46e14341bfdb35976f38fd184e514b36883aa5ae42abcad82e29c1ab916ee65\",\"artifact_size\":366,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:3bb3de3c1d0d03cfe419eaf9d653214c4fc15900895d2037f0801f21011c9401\",\"metadata\":{\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":null,\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"Isolated reference verification.\",\"kind\":\"agent\",\"name\":\"pilot-package\",\"readme\":\"README.md\",\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"tools\":[],\"version\":\"0.1.0\"},\"readme\":{\"content\":\"# Reference fixture\\n\\nAn isolated Agent Package definition.\\n\",\"path\":\"README.md\",\"sha256\":\"7e45d01f19a4a81c9f23eaffe812e359613a8bf33dd283fbdf88d59b73daa80f\"},\"sha256\":\"c46e14341bfdb35976f38fd184e514b36883aa5ae42abcad82e29c1ab916ee65\",\"size\":366,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":null,\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"target/agentpm/build/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 7e45d01f19a4a81c9f23eaffe812e359613a8bf33dd283fbdf88d59b73daa80f)\n"
+    },
+    {
+      "label": "package-human-success",
+      "argv": [
+        "package"
+      ],
+      "exit_code": 0,
+      "stdout": "Package built: target/agentpm/build/package-build.json\n",
+      "stderr": "\u2022 Validating manifest\u2026\n\u2713 Validating manifest (1ms) \u2014 schema + semantics\n\u2022 Packaging files\u2026\n\u2713 Packaging files (0ms) \u2014 366 bytes, sha256: c46e14341bfd\n\u2713 README: \"README.md\" (sha256 7e45d01f19a4a81c9f23eaffe812e359613a8bf33dd283fbdf88d59b73daa80f)\n"
+    },
+    {
+      "label": "package-hidden-schema-rejected",
+      "argv": [
+        "package",
+        "--machine",
+        "--schema",
+        "anything.json"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"error\":{\"diagnostics\":[],\"message\":\"Schema overrides cannot be used for publish/package preflight. Remove --schema to validate with the bundled APDS contract; use agentpm lint --schema FILE only for non-authoritative development checks.\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "Error: Schema overrides cannot be used for publish/package preflight. Remove --schema to validate with the bundled APDS contract; use agentpm lint --schema FILE only for non-authoritative development checks.\n"
+    },
+    {
+      "label": "package-legacy-flag-rejected",
+      "argv": [
+        "package",
+        "--legacy"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "error: unexpected argument '--legacy' found\n\nUsage: agentpm package [OPTIONS]\n\nFor more information, try '--help'.\n"
+    },
+    {
+      "label": "package-missing-standard",
+      "argv": [
+        "package",
+        "--machine"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"error\":{\"diagnostics\":[],\"message\":\"Manifest validation failed (strict=false)\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "\u2717 agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\nError: Manifest validation failed (strict=false)\n"
+    },
+    {
+      "label": "package-missing-file",
+      "argv": [
+        "package",
+        "--machine"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"error\":{\"diagnostics\":[],\"message\":\"packaging agent into tar.gz\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "Error: packaging agent into tar.gz\n\nCaused by:\n    0: APDS-ID-004 /readme: required packaged file README.md\n    1: declared path does not exist: ./README.md\n    2: No such file or directory (os error 2)\n"
+    },
+    {
+      "label": "inspect-missing-argument",
+      "argv": [
+        "knowledge",
+        "inspect"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "error: the following required arguments were not provided:\n  <PATH_OR_PACKAGE>\n\nUsage: agentpm knowledge inspect --base-url <BASE_URL> <PATH_OR_PACKAGE>\n\nFor more information, try '--help'.\n"
+    }
+  ]
+}

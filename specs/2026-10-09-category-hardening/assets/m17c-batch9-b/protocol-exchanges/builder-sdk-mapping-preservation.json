@@ -1,0 +1,10 @@
+{
+  "before_sha256": "5f29ce780d0557e1605e7fd9e1fdfc1c84a34c900e94621229acc407f38a0f3f",
+  "after_sha256": "2c15e201cd96bf11d4e639fc36c57fe3c62d1ebb1ede31291efcf8440914df29",
+  "existing_json_objects_preserved_in_order": 29,
+  "json_boxes_after": 43,
+  "all_message_titles_have_sender_recipient_direction": true,
+  "sdk_fences_byte_identical": true,
+  "native_disclosures": 5,
+  "all_original_lookup_rows_same_heading": 121
+}

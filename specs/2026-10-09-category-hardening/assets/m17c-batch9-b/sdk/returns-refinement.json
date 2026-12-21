@@ -1,0 +1,24 @@
+[
+  {
+    "page": "node.mdx",
+    "returns_tables": 9,
+    "headings_unchanged": true,
+    "code_fences_unchanged": true,
+    "compatibility_types_source_unchanged": true,
+    "before_sha256": "04f13d8a5de4ff2ae45b9d53d4e823aa867865aea661053c9c529a2a044e5f12",
+    "after_sha256": "5d86b5659a1f073bfceabc328dac86dd9fc28508d6413040c6f0c5f80bcd4fee",
+    "prettier": "pass",
+    "compile_links_python_syntax_tables": "pass"
+  },
+  {
+    "page": "python.mdx",
+    "returns_tables": 8,
+    "headings_unchanged": true,
+    "code_fences_unchanged": true,
+    "compatibility_types_source_unchanged": true,
+    "before_sha256": "50849ba77f5dd586d05ba893a7fb6dfc8c669166988f969ed2753b96c3f9706c",
+    "after_sha256": "5717d456db7633ddad0fd6503efb24a8794fcbc75a5c246c5dce594e9e82d96e",
+    "prettier": "pass",
+    "compile_links_python_syntax_tables": "pass"
+  }
+]

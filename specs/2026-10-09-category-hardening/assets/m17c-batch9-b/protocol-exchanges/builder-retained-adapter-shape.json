@@ -1,0 +1,15 @@
+{
+  "source": "builder-sdk-mapping-before.mdx",
+  "source_sha256": "5f29ce780d0557e1605e7fd9e1fdfc1c84a34c900e94621229acc407f38a0f3f",
+  "value": {
+    "text": "hello",
+    "embedding": {
+      "provider": "custom",
+      "model": "two-d",
+      "dimensions": 2,
+      "metric": "cosine",
+      "normalized": true
+    }
+  },
+  "kind": "unchanged contract shape; original native adapter execution baseline"
+}

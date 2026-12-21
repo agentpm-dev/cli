@@ -1,0 +1,244 @@
+[
+  {
+    "repo": "agentpm",
+    "path": "schemas/agentpm.harness.schema.json",
+    "sha256": "b4e4e166a80f8e8b2075b2b02b0085486563d01661e284f39456929913b4c10d",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "b4e4e166a80f8e8b2075b2b02b0085486563d01661e284f39456929913b4c10d",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_config.rs",
+    "sha256": "1dfdb31b460c7d21c77e88f3bf8d97e1ce90b04d8faa2f06ac1ba1c17478a75c",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "1dfdb31b460c7d21c77e88f3bf8d97e1ce90b04d8faa2f06ac1ba1c17478a75c",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_observability.rs",
+    "sha256": "5f896c7be92bb0766cf64ed26df04c0d2d86434b2f231a5dc1432ae2b6be0579",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "5f896c7be92bb0766cf64ed26df04c0d2d86434b2f231a5dc1432ae2b6be0579",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/action.rs",
+    "sha256": "8e2c250e2da614d5be2ebed576b31609dffb5cdeb0e2daa2ec380a8c004082c7",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "8e2c250e2da614d5be2ebed576b31609dffb5cdeb0e2daa2ec380a8c004082c7",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/approval.rs",
+    "sha256": "411c2274bd55005770673af8d70416081e608a31745ae5102a6bb59b460d5b7c",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "411c2274bd55005770673af8d70416081e608a31745ae5102a6bb59b460d5b7c",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/hook.rs",
+    "sha256": "2a85c4e8f17063d7a39e0e110f5a47fec1bb6b42699d840e23845a86beda9de0",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "2a85c4e8f17063d7a39e0e110f5a47fec1bb6b42699d840e23845a86beda9de0",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/knowledge.rs",
+    "sha256": "715f3cc416b9c086b13f3aa734b28aab2f4eac4fd5850ffbb52b41f0a3e65865",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "715f3cc416b9c086b13f3aa734b28aab2f4eac4fd5850ffbb52b41f0a3e65865",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/mcp.rs",
+    "sha256": "9a0bdb6c28f980822b16a1b69e1312c1d36a4db6c5adcf6e2b887a03a4a77c15",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "9a0bdb6c28f980822b16a1b69e1312c1d36a4db6c5adcf6e2b887a03a4a77c15",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/memory/custom.rs",
+    "sha256": "1acea14bf3722f19e4b0fb20e1c0325b8ac7b27aed205024d5c11f034ce35b4c",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "1acea14bf3722f19e4b0fb20e1c0325b8ac7b27aed205024d5c11f034ce35b4c",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/memory/semantic.rs",
+    "sha256": "7e2c4b6325cd6a44cbd2eafd617beb188545203f6ce16b2700554cfa67023c2a",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "7e2c4b6325cd6a44cbd2eafd617beb188545203f6ce16b2700554cfa67023c2a",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/memory/tests.rs",
+    "sha256": "0cc3489fb43491a7d486388514c0662fe08719d75ca7daa54fc61f241155caf1",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "0cc3489fb43491a7d486388514c0662fe08719d75ca7daa54fc61f241155caf1",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/memory.rs",
+    "sha256": "d340d1bd122d88fc83374ea7192f8fcc0a327ff21fcf46f00cb1c153f7535865",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "d340d1bd122d88fc83374ea7192f8fcc0a327ff21fcf46f00cb1c153f7535865",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/mod.rs",
+    "sha256": "e4906baa663d606fa02fbd6bc4bb51244998fd09a9804421f1b8e2bc53ef34c3",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "e4906baa663d606fa02fbd6bc4bb51244998fd09a9804421f1b8e2bc53ef34c3",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/model.rs",
+    "sha256": "11931b4b3923fc0e6d9046312237fd0d71ea4e713337a85b00498ee16eb9af96",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "11931b4b3923fc0e6d9046312237fd0d71ea4e713337a85b00498ee16eb9af96",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/provider.rs",
+    "sha256": "ee2b000a5da1a486744c1acb487f318826a68e4eea5b708f48fa014077fbc855",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "ee2b000a5da1a486744c1acb487f318826a68e4eea5b708f48fa014077fbc855",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/service.rs",
+    "sha256": "5b7949c6bd38552bae34ba8db9911b2bb671d305ad5acda2c254fbb546d60e29",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "5b7949c6bd38552bae34ba8db9911b2bb671d305ad5acda2c254fbb546d60e29",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/tool.rs",
+    "sha256": "aa0f9852e95be8485d2f34bc3aba2e56c0fe4b941dd03eb78db473ba28e27884",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "d94292046b181637215e435caad39515a883b4836adddd12d18578fe40cf4ab2",
+    "release_equal_candidate": false
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/harness.rs",
+    "sha256": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/run.rs",
+    "sha256": "b4f586a1a945b389b609450190bc8174fba6b9957bb888c103d2b92084ee2e94",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "b4f586a1a945b389b609450190bc8174fba6b9957bb888c103d2b92084ee2e94",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/knowledge.rs",
+    "sha256": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/serve.rs",
+    "sha256": "7f1710ce9685b0ee20e5bd97eb0212c0c68c5ba7e63648e92caa644393988794",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "7f1710ce9685b0ee20e5bd97eb0212c0c68c5ba7e63648e92caa644393988794",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/harness/host_services.rs",
+    "sha256": "f4a81e1f4d134cb819c94e63c2825dec9a33854a036ab178d877d92e6670756d",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "f4a81e1f4d134cb819c94e63c2825dec9a33854a036ab178d877d92e6670756d",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/commands/harness/tests.rs",
+    "sha256": "f642242f880dd07eee6051be287895c5c413b39dc516a7528e2f0bf667b6361a",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "2705bc98b87d4eca22ce2b92756b939a926ff808c8148d4362e43e308a7ef338",
+    "release_equal_candidate": false
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/tests/run_machine.rs",
+    "sha256": "7ad14a840b59a6448314a99fe0c3e9bc9190b13753f9d14c20bb880845620fd8",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "7ad14a840b59a6448314a99fe0c3e9bc9190b13753f9d14c20bb880845620fd8",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_plan.rs",
+    "sha256": "8ab7a5be65f01348db751a558f675741bec945636797b1978be8a30d643fdaf8",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "8ab7a5be65f01348db751a558f675741bec945636797b1978be8a30d643fdaf8",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_engine.rs",
+    "sha256": "01ec4910cc67173f89f40a15bb24b4ba27923541da51b1fd89e0102021ca0a8a",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "01ec4910cc67173f89f40a15bb24b4ba27923541da51b1fd89e0102021ca0a8a",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_engine/persistence_review.rs",
+    "sha256": "dab31fdfbf2559db41e6e014d239259e06f665719e19929689d1e2386d745496",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "dab31fdfbf2559db41e6e014d239259e06f665719e19929689d1e2386d745496",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm",
+    "path": "crates/agentpm-cli/src/harness_runtime/action.rs",
+    "sha256": "8e2c250e2da614d5be2ebed576b31609dffb5cdeb0e2daa2ec380a8c004082c7",
+    "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "release_sha256": "8e2c250e2da614d5be2ebed576b31609dffb5cdeb0e2daa2ec380a8c004082c7",
+    "release_equal_candidate": true
+  },
+  {
+    "repo": "agentpm-api",
+    "path": "docs/v0.1/advanced/harness-config.mdx",
+    "sha256": "36ac24c531ea0fdcacf0290e635de9210c2777924a2ccd1f28ad18051f3ecfd6",
+    "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3"
+  },
+  {
+    "repo": "agentpm-api",
+    "path": "docs/v0.1/advanced/harness-protocols.mdx",
+    "sha256": "827ec858b23a249254ce6938d87f426e4af987d413bdfa59fa4fe2e50eacf27f",
+    "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3"
+  },
+  {
+    "repo": "agentpm-api",
+    "path": "docs/v0.1/advanced/harness-providers.mdx",
+    "sha256": "205278790f8e7bf6cc58a58d0b661a3506a4ecc68b144f77f46ddeb280ba5358",
+    "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3"
+  }
+]

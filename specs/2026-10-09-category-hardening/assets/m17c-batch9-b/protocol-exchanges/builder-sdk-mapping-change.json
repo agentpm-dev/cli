@@ -1,0 +1,13 @@
+{
+  "removed_table": "Only the new five-row SDK mapping table; original lookup rows retained",
+  "new_mapping_facts": [
+    "initialize flushes queued registrations; acknowledgment cache",
+    "preflight returns payload with nested report",
+    "run returns status/output/report; Node Promise and Python blocking",
+    "event wait sends no request; buffered outer payload with nested tagged data",
+    "shutdown acknowledgment before stdin closes; stop releases child"
+  ],
+  "sdk_executable_fences_byte_identical": true,
+  "disclosures": 5,
+  "message_boxes": 43
+}

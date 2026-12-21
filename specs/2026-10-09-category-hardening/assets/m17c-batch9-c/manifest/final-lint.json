@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "agent",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "tool",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "skill",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "knowledge",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "memory",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "profile",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "loop",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "kind": "template",
+    "exit": 0,
+    "stdout": "\u2713 reference.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  }
+]

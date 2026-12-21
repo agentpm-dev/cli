@@ -1,0 +1,269 @@
+[
+  {
+    "name": "typecheck-Inspect readiness",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/tsc",
+      "--noEmit",
+      "--strict",
+      "--target",
+      "es2022",
+      "--module",
+      "esnext",
+      "--moduleResolution",
+      "bundler",
+      "--skipLibCheck",
+      "--types",
+      "node",
+      "--typeRoots",
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/@types",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-4.ts"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "syntax-Inspect readiness",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "import ast,sys; ast.parse(open(sys.argv[1]).read())",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-5.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "typecheck-Run a configured local host",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/tsc",
+      "--noEmit",
+      "--strict",
+      "--target",
+      "es2022",
+      "--module",
+      "esnext",
+      "--moduleResolution",
+      "bundler",
+      "--skipLibCheck",
+      "--types",
+      "node",
+      "--typeRoots",
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/@types",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-6.ts"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "syntax-Run a configured local host",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "import ast,sys; ast.parse(open(sys.argv[1]).read())",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-7.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "typecheck-Register a hook",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/tsc",
+      "--noEmit",
+      "--strict",
+      "--target",
+      "es2022",
+      "--module",
+      "esnext",
+      "--moduleResolution",
+      "bundler",
+      "--skipLibCheck",
+      "--types",
+      "node",
+      "--typeRoots",
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/@types",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-30.ts"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "syntax-Register a hook",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "-c",
+      "import ast,sys; ast.parse(open(sys.argv[1]).read())",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/authored-31.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-fresh-guide-host",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "host.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-node",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"terminal\":\"ended\",\"phases\":[\"reason\",\"act\",\"reflect\"]}\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-authored-real-CLI-lifecycle",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "authored.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-node",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-authored-hook-real-CLI",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "hook-authored.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-node",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-prepare-ready",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-sdk/contracts/sdk-v1/harness_fixture.py",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/ready-node",
+      "/opt/homebrew/bin/agentpm",
+      "ready"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-authored-released-CLI-readiness",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "readiness.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/ready-node",
+    "exit": 0,
+    "stdout": "ready\n[ { id: 'agentpm', version: '1.0.0' } ]\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "node-released-CLI-deterministic-lifecycle",
+    "argv": [
+      "/opt/homebrew/bin/node",
+      "authored.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-node",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-fresh-guide-host",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "host.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-python",
+    "exit": 0,
+    "stdout": "{\"status\": \"ended\", \"terminal\": \"ended\", \"phases\": [\"reason\", \"act\", \"reflect\"]}\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-authored-real-CLI-lifecycle",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "authored.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-python",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-authored-hook-real-CLI",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "hook-authored.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-python",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-prepare-ready",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/Users/zackhine/projects/agentpm-project/agentpm/crates/agentpm-sdk/contracts/sdk-v1/harness_fixture.py",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/ready-python",
+      "/opt/homebrew/bin/agentpm",
+      "ready"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-authored-released-CLI-readiness",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "readiness.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/ready-python",
+    "exit": 0,
+    "stdout": "ready\n[{'id': 'agentpm', 'version': '1.0.0'}]\n",
+    "stderr": "",
+    "expected_exit": 0
+  },
+  {
+    "name": "python-released-CLI-deterministic-lifecycle",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "authored.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-harness-authored-j6s9yyw1/host-python",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": "",
+    "expected_exit": 0
+  }
+]

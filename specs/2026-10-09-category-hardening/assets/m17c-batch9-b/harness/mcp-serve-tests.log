@@ -1,0 +1,16 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 9 tests
+test commands::serve::tests::rejects_normalized_mcp_tool_name_collisions ... ok
+test commands::serve::tests::selected_tools_filter_mcp_surface ... ok
+test commands::serve::tests::initialized_notification_returns_204_without_body ... ok
+test commands::serve::tests::lists_locked_tools_over_http_mcp ... ok
+test commands::serve::tests::returns_invalid_params_for_unknown_tool_name ... ok
+test commands::serve::tests::returns_runtime_error_for_missing_required_env ... ok
+test commands::serve::tests::calls_locked_tool_over_http_mcp ... ok
+test commands::serve::tests::machine_mode_emits_ready_and_tool_call_events ... ok
+test commands::serve::tests::returns_timeout_error_for_slow_tool ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 1186 filtered out; finished in 0.09s
+

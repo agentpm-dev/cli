@@ -1,0 +1,42 @@
+[
+  {
+    "language": "typescript",
+    "command": [
+      "node",
+      "example.mjs"
+    ],
+    "exit_code": 0,
+    "output": {
+      "applied_operations": [
+        "pluck"
+      ],
+      "ok": true,
+      "result": {
+        "name": "Ada"
+      },
+      "validation_errors": []
+    },
+    "source_file": "agentpm-api/docs/v0.2/reference/environment.mdx",
+    "paid_model_request": false
+  },
+  {
+    "language": "python",
+    "command": [
+      "/tmp/agentpm-batch9-d/python-sdk/bin/python",
+      "example.py"
+    ],
+    "exit_code": 0,
+    "output": {
+      "applied_operations": [
+        "pluck"
+      ],
+      "ok": true,
+      "result": {
+        "name": "Ada"
+      },
+      "validation_errors": []
+    },
+    "source_file": "agentpm-api/docs/v0.2/reference/environment.mdx",
+    "paid_model_request": false
+  }
+]

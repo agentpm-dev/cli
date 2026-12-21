@@ -1,0 +1,24 @@
+{
+  "boundary": "Builder working-copy sources; owner C visual/editorial acceptance passed on 2026-12-20. D awaits separate authorization. No commit, push, package publication or docs promotion.",
+  "files": {
+    "agentpm/standards/agentpm/1.0.0/manifest.schema.json": "f123150ff42cea4b29edb5076d7d70697269d20ad85118b4a07fe5af5cf2ab04",
+    "agentpm/standards/agentpm/1.0.0/semantics.md": "c81daa2e5194e98d964e046dac872227ad7c34b191bba30cad79df365f48c4cc",
+    "agentpm/standards/agentpm/1.0.0/conformance/fixture-index.json": "de9f6d2ee2b324194b19c6910094a654d6070d7db1abcab069ef717e95d30469",
+    "agentpm/crates/agentpm-cli/src/runner.rs": "3899910bb109d5fc1425918c291f7d50f38fe7c9222af9f4fa074fb929c6599a",
+    "agentpm/crates/agentpm-cli/src/commands/knowledge.rs": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+    "agentpm/crates/agentpm-cli/src/commands/memory.rs": "f39637b80784aebd29adc86434baa4614ecc7009f0f525af7d99407f2a38e071",
+    "agentpm-web/src/components/docs/ManifestReference.tsx": "4ae21c8a786bff3c4396db9b460c4fcad4323d12d363c69efbdc3799b0fdf25d",
+    "agentpm-web/src/components/docs/DocsArticle.tsx": "5c90491704a79dc5680ef69cab214195a5a6deafe904781253f0e405f9332e49",
+    "agentpm-web/src/styles/globals.css": "6d0cb22c48ce85a99a0901989630f17e4d6422aaf4def3b216393887bcae1a13",
+    "agentpm-api/tests/test_docs_manifest_contracts.py": "109a9675cc6899404f37c31a0bb856fa827bf8d4651d0039242e7ae2b5e87e09",
+    "agentpm-api/docs/v0.2/reference/manifest.mdx": "7d1c1e357873c5be88626ac06a2e58257ea33dd4e864667b78c4320f3dee8098",
+    "agentpm-api/docs/v0.2/reference/apds.mdx": "a5d701df84d8ba378109af505835c3823e1be196bfdd79df3eba392f7ae3413f",
+    "agentpm-api/docs/v0.2/reference/tool-execution.mdx": "c27de92989c2b16b884746e3eb40f86669974438a6da5e494b60209795589a19",
+    "agentpm-api/docs/v0.2/reference/knowledge-formats.mdx": "ef754bd7ac1625c0b16958682a0fd9d4dd2e308be40077f897b5f0ab95678fc0",
+    "agentpm-api/docs/v0.2/reference/memory-contracts.mdx": "a4e7798a4bcd9ad74a2284ce7fd0ba8e67e39040b7cf77532ea1c6b4821bfada",
+    "agentpm-api/docs/v0.2/reference/loop-contract.mdx": "36ae8177580bceee217583b8067068700c2fabb728e9bad58ae83439dbf42820",
+    "agentpm-api/.github/workflows/release-contract.yml": "b28338f0fbb7d0c9dc3ada5a57bc5d103141350d9be3ce837f330b7d7d1334b8",
+    "agentpm-web/src/test-fixtures/m17b/edition.json": "e88745eb0e238a95fa567b5084c6a0689a58c49d34ba0f7a0fbac677b2806420",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json": "d52d0b67fea22055d81243c4122e03d76f7fcca65897aa81ee5c3145664b17ac"
+  }
+}

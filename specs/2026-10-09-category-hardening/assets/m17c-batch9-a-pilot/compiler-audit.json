@@ -1,0 +1,118 @@
+{
+  "revision": "m17c-batch9-reference-002",
+  "digest": "08105654664b94939390baf5009377c4dbc44add5be5cb6a2dc25020b1321d79",
+  "pages": 85,
+  "pilot_pages": 4,
+  "recursive_metadata_paths": 73,
+  "public_help_invocations": 27,
+  "top_level_commands": 16,
+  "argument_tables_match": [
+    {
+      "path": [
+        "agentpm",
+        "whoami"
+      ],
+      "parser_entries": [
+        "--token"
+      ],
+      "authored_table_entries": [
+        "--token"
+      ],
+      "match": true
+    },
+    {
+      "path": [
+        "agentpm",
+        "knowledge"
+      ],
+      "parser_entries": [],
+      "authored_table_entries": [],
+      "match": true
+    },
+    {
+      "path": [
+        "agentpm",
+        "knowledge",
+        "build"
+      ],
+      "parser_entries": [
+        "--manifest"
+      ],
+      "authored_table_entries": [
+        "--manifest"
+      ],
+      "match": true
+    },
+    {
+      "path": [
+        "agentpm",
+        "knowledge",
+        "inspect"
+      ],
+      "parser_entries": [
+        "--json",
+        "PATH_OR_PACKAGE"
+      ],
+      "authored_table_entries": [
+        "--json",
+        "PATH_OR_PACKAGE"
+      ],
+      "match": true
+    },
+    {
+      "path": [
+        "agentpm",
+        "knowledge",
+        "query"
+      ],
+      "parser_entries": [
+        "--embedding-command",
+        "--include-metadata",
+        "--include-text",
+        "--json",
+        "--score-threshold",
+        "--top-k",
+        "--vector-json",
+        "PATH_OR_PACKAGE",
+        "QUERY_TEXT"
+      ],
+      "authored_table_entries": [
+        "--embedding-command",
+        "--include-metadata",
+        "--include-text",
+        "--json",
+        "--score-threshold",
+        "--top-k",
+        "--vector-json",
+        "PATH_OR_PACKAGE",
+        "QUERY_TEXT"
+      ],
+      "match": true
+    },
+    {
+      "path": [
+        "agentpm",
+        "package"
+      ],
+      "parser_entries": [
+        "--machine",
+        "--manifest",
+        "--output",
+        "--strict"
+      ],
+      "authored_table_entries": [
+        "--machine",
+        "--manifest",
+        "--output",
+        "--strict"
+      ],
+      "match": true
+    }
+  ],
+  "archived_pages_unchanged": 58,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "nonpilot_sources_unchanged": true,
+  "owner_pilot_acceptance": "pending",
+  "ci_drift_gate": "not implemented; follows owner pilot pattern review"
+}

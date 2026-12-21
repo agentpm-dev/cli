@@ -1,0 +1,50 @@
+[
+  {
+    "argv": [
+      "init"
+    ],
+    "exit_code": 0,
+    "stdout": "Created /private<workspace>/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "lint",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout": "[\n  {\n    \"file\": \"agent.json\",\n    \"ok\": true,\n    \"issues\": [],\n    \"apds\": {\n      \"standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"level\": \"standalone\",\n      \"status\": \"conformant\",\n      \"evaluated_rules\": [\n        \"APDS-BIND-001\",\n        \"APDS-BIND-002\",\n        \"APDS-BIND-005\",\n        \"APDS-GRAPH-001\",\n        \"APDS-GRAPH-003\",\n        \"APDS-ID-001\",\n        \"APDS-ID-002\",\n        \"APDS-ID-003\"\n      ],\n      \"unevaluated\": [],\n      \"supported_standard\": {\n        \"id\": \"agentpm\",\n        \"version\": \"1.0.0\"\n      },\n      \"runner_evaluated\": false,\n      \"notes\": []\n    }\n  }\n]\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "lint",
+      "--format",
+      "ndjson"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"file\":\"agent.json\",\"ok\":true,\"issues\":[],\"apds\":{\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"level\":\"standalone\",\"status\":\"conformant\",\"evaluated_rules\":[\"APDS-BIND-001\",\"APDS-BIND-002\",\"APDS-BIND-005\",\"APDS-GRAPH-001\",\"APDS-GRAPH-003\",\"APDS-ID-001\",\"APDS-ID-002\",\"APDS-ID-003\"],\"unevaluated\":[],\"supported_standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"runner_evaluated\":false,\"notes\":[]}}\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "lint",
+      "--format",
+      "JSON"
+    ],
+    "exit_code": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "lint",
+      "--format",
+      "unknown-format"
+    ],
+    "exit_code": 0,
+    "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  }
+]

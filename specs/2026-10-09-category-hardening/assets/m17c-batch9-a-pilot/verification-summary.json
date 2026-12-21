@@ -1,0 +1,55 @@
+{
+  "registry": {
+    "command": "REGISTRY_PRIVATE_KEY_B64=<test-only seed> AGENTPM_DOCS_TEST_DATABASE_URI=<local test database> .venv/bin/python -m pytest tests/test_docs_platform.py tests/test_docs_content.py tests/test_docs_editions_db.py -q",
+    "tests": 54,
+    "subtests": 582,
+    "result": "passed"
+  },
+  "web": {
+    "tests": 42,
+    "typecheck": "passed",
+    "modified_test_eslint": "passed",
+    "result": "passed"
+  },
+  "rust": {
+    "knowledge": 38,
+    "package": 2,
+    "pilot_parser": 1,
+    "help": 4,
+    "messaging": 8,
+    "ci_publishing": 9,
+    "total_selected": 62,
+    "clippy": "workspace/all-targets passed",
+    "format": "passed"
+  },
+  "runtime": {
+    "released_binary_cases": 39,
+    "candidate_binary_cases": 39,
+    "help_invocations_per_binary": 27
+  },
+  "browser": {
+    "combinations": 24,
+    "page_visits": 96,
+    "scope": "Real source-backed SSR plus isolated interactions; not live account or full Next router proof",
+    "final_order_followup": {
+      "cases": 4,
+      "result": "passed",
+      "engine": "chromium",
+      "widths": [
+        1440,
+        390
+      ],
+      "javascript": [
+        true,
+        false
+      ]
+    }
+  },
+  "open": [
+    "A remaining command population and actual paired CI drift gates",
+    "A full owner acceptance; B/C/D/E; full-batch Claude and hosted CI"
+  ],
+  "source_revision": "m17c-batch9-reference-002",
+  "source_digest": "08105654664b94939390baf5009377c4dbc44add5be5cb6a2dc25020b1321d79",
+  "owner_pilot_acceptance": "passed, owner-confirmed 2026-12-19"
+}

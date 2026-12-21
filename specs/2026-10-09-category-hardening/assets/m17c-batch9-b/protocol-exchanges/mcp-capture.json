@@ -1,0 +1,233 @@
+{
+  "cli": {
+    "path": "/opt/homebrew/bin/agentpm",
+    "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+  },
+  "fixture_boundary": "Cached locked SDK installation; real local CLI/MCP metadata and error handling. No Tool execution, production reads/writes or model requests. Does not prove release provenance.",
+  "http_exchanges": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-06-18",
+          "clientInfo": {
+            "name": "docs-capture",
+            "version": "1"
+          },
+          "capabilities": {}
+        }
+      },
+      "http_status": 200,
+      "response": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "result": {
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "protocolVersion": "2025-03-26",
+          "serverInfo": {
+            "name": "agentpm",
+            "version": "0.1.48"
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+      },
+      "http_status": 204,
+      "response": null
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "tools/list",
+        "params": {}
+      },
+      "http_status": 200,
+      "response": {
+        "id": 2,
+        "jsonrpc": "2.0",
+        "result": {
+          "tools": [
+            {
+              "description": "Read and update GitHub issues using a compact, agent-friendly action surface.",
+              "inputSchema": {
+                "additionalProperties": false,
+                "properties": {
+                  "action": {
+                    "description": "GitHub issue action to perform.",
+                    "enum": [
+                      "list_issues",
+                      "get_issue",
+                      "create_issue",
+                      "comment_issue",
+                      "update_issue_state"
+                    ],
+                    "type": "string"
+                  },
+                  "body": {
+                    "description": "Issue body or comment body, depending on the action.",
+                    "type": "string"
+                  },
+                  "issue_number": {
+                    "description": "Issue number for get, comment, or update actions.",
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "labels": {
+                    "description": "Issue labels for create actions.",
+                    "items": {
+                      "description": "One GitHub issue label.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "owner": {
+                    "description": "GitHub repository owner or organization.",
+                    "type": "string"
+                  },
+                  "per_page": {
+                    "default": 20,
+                    "description": "Maximum number of issues to return for list actions.",
+                    "maximum": 100,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "repo": {
+                    "description": "GitHub repository name.",
+                    "type": "string"
+                  },
+                  "state": {
+                    "description": "Issue state for list or update actions.",
+                    "enum": [
+                      "open",
+                      "closed"
+                    ],
+                    "type": "string"
+                  },
+                  "title": {
+                    "description": "Issue title for create actions.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "action",
+                  "owner",
+                  "repo"
+                ],
+                "type": "object"
+              },
+              "name": "zack__github_issues"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+          "name": "missing-tool",
+          "arguments": {}
+        }
+      },
+      "http_status": 200,
+      "response": {
+        "error": {
+          "code": -32602,
+          "message": "unknown MCP tool: missing-tool"
+        },
+        "id": 3,
+        "jsonrpc": "2.0"
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "missing",
+        "params": {}
+      },
+      "http_status": 200,
+      "response": {
+        "error": {
+          "code": -32601,
+          "message": "unsupported MCP method: missing"
+        },
+        "id": 4,
+        "jsonrpc": "2.0"
+      }
+    }
+  ],
+  "machine_stdout_events": [
+    {
+      "event": "starting",
+      "fields": {
+        "host": "127.0.0.1",
+        "port": 0,
+        "tools": [
+          {
+            "identity": "@zack/github-issues",
+            "mcp_name": "zack__github_issues",
+            "version": "0.1.2"
+          }
+        ]
+      },
+      "protocol": "agentpm-mcp-machine",
+      "schema_version": 1,
+      "timestamp": "2026-12-20T19:39:13.214292Z",
+      "version": 1
+    },
+    {
+      "event": "ready",
+      "fields": {
+        "endpoint": "http://127.0.0.1:59867/mcp",
+        "host": "127.0.0.1",
+        "port": 59867,
+        "tools": [
+          {
+            "identity": "@zack/github-issues",
+            "mcp_name": "zack__github_issues",
+            "version": "0.1.2"
+          }
+        ]
+      },
+      "protocol": "agentpm-mcp-machine",
+      "schema_version": 1,
+      "timestamp": "2026-12-20T19:39:13.214345Z",
+      "version": 1
+    },
+    {
+      "event": "stopping",
+      "fields": {
+        "reason": "shutdown_signal"
+      },
+      "protocol": "agentpm-mcp-machine",
+      "schema_version": 1,
+      "timestamp": "2026-12-20T19:39:13.231166Z",
+      "version": 1
+    },
+    {
+      "event": "stopped",
+      "fields": {
+        "reason": "server_stopped"
+      },
+      "protocol": "agentpm-mcp-machine",
+      "schema_version": 1,
+      "timestamp": "2026-12-20T19:39:13.231207Z",
+      "version": 1
+    }
+  ],
+  "stderr": []
+}

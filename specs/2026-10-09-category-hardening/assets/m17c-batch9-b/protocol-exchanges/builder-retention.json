@@ -1,0 +1,192 @@
+{
+  "before_sha256": "87f442a3c01b5a9aa483c60bb29ac83286f1047c719ae8e804420c0d83120164",
+  "after_sha256": "77dcb6b669928808738abaac677c0d074c4f5c06a70a4ecdb3509e32d1083132",
+  "original_table_rows": 121,
+  "all_original_headings_retained": true,
+  "sections": [
+    {
+      "heading": "Harness protocols",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Harness machine and process-service versions are **1**; Tool result `schema_version` is **1**. IDs are opaque: preserve them exactly and correlate by ID, not line order. See [Harness configuration](harness-config) for descriptors and [Harness SDK](sdk/harness) for client APIs. Practical integrations belong in [Run](../run/choose-integration) and [Custom providers](../run/providers)."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Harness Machine Protocol",
+      "heading_retained": true,
+      "table_rows_retained": 8,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Control operations",
+      "heading_retained": true,
+      "table_rows_retained": 8,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Compact validated control exchange (one frame per line):"
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Host-service exchange",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Harness \u2192 client requests use `method: host_service`; their payload is `{role,registry_id,method,payload}`. The inner payload is the role request documented below. Answer with a machine `response` carrying the result in outer `payload`, or `error` carrying `{code,message}`, preserving the outer ID. These executable requests bypass trace content redaction. Registered capabilities are validated separately from ordinary response data."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Events and terminal results",
+      "heading_retained": true,
+      "table_rows_retained": 20,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Usage includes model/action/Tool/retry/Knowledge/Memory/embedding counts, optional duration, token counts and cost. Unknown token/cost observations remain null; they are not zero-cost promises. Content is subject to configured `none`, `redacted` or `full` policy even when persisted tracing is disabled."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Event names",
+      "heading_retained": true,
+      "table_rows_retained": 23,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Common Process-Service Protocol",
+      "heading_retained": true,
+      "table_rows_retained": 9,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "The reader validates protocol/version before correlation, skips unrelated IDs, and accepts a matching `initialized`/`response` or typed `error`. Although the envelope permits `event`, the current synchronous reader does not consume a matching-ID event as progress: it fails that request. Avoid emitting service progress frames on the response ID; there is no streaming service-result contract. An event never replaces a required response."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Model generation",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Semantic action proposals",
+      "heading_retained": true,
+      "table_rows_retained": 9,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Each `actions` element requires `id` (opaque string) and `action` (discriminated object). Optional `provider_call_id` and `provider_alias` are strings; optional `provider_arguments` is JSON. These correlate provider-native calls with canonical identities. Missing action/id or unknown action type fails ModelTurn decoding.",
+        "The literal Tool discriminator is `agent_pm_tool`, derived from Rust's snake_case serialization. Proposals are checked against the current EffectivePhase: serialization alone grants no access.",
+        "Compact service result, including an omitted optional assistant_content:"
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Hooks",
+      "heading_retained": true,
+      "table_rows_retained": 9,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Approval",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Memory runtime",
+      "heading_retained": true,
+      "table_rows_retained": 7,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Package/version fields are strings, `scope` is a map of strings, and write `operation` is `create`, `upsert`, `update`, `delete` or `archive`. Result errors have string `code`/`message`; mismatched identity, mode/operation or malformed records are rejected. Initialization advertises support for the requested Blueprint space models, retrieval modes and lifecycle capabilities. Atomic lifecycle commit is a capability requirement, not inferred from supporting individual writes. Nested stored record/state/batch semantics belong to [Memory contracts](memory-contracts)."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Knowledge runtime and embedding services",
+      "heading_retained": true,
+      "table_rows_retained": 8,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "`knowledge.retrieve` takes the following request directly as payload (no `request` wrapper). An explicit external mapping must attest exact installed package/version/corpus. A provider that cannot realize it remains unavailable; Harness does not silently switch to local retrieval."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "agentpm run --machine",
+      "heading_retained": true,
+      "table_rows_retained": 3,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "SDK Tool requests",
+      "heading_retained": true,
+      "table_rows_retained": 5,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Knowledge Query Machine Behavior",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Production adapter timeout is 10000 ms (native tests shorten it to 1000 ms); stdout limit is 1 MiB and stderr limit 64 KiB. Timeout/overflow terminates the child process group on Unix. This adapter has no service initialization, registry ID, event stream or restart contract."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "agentpm serve --mcp --machine",
+      "heading_retained": true,
+      "table_rows_retained": 5,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "There are two channels: stdout emits lifecycle JSONL; HTTP serves MCP JSON-RPC. Machine stdout is not an MCP request endpoint. The server supports POST `/mcp` and POST `/`; GET `/` returns a human label. HTTP JSON responses use JSON-RPC 2.0 with the original request ID; the supported MCP version is `2025-06-18`."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "MCP machine events",
+      "heading_retained": true,
+      "table_rows_retained": 7,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Harness MCP imports and exports",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    },
+    {
+      "heading": "Protocol Stability Rules",
+      "heading_retained": true,
+      "table_rows_retained": 0,
+      "table_rows_retained_in_original_heading": true,
+      "prose_reworded_or_relocated": [
+        "Use version gates, opaque IDs, explicit capabilities and typed failures. Keep secrets in projected environment/header sources rather than initialization metadata. Preserve the distinction between schema/transport success, provider readiness and successful execution. A process/host mapping never silently falls back to another backend. For compatibility, follow [version-pinned CLI sources](https://github.com/agentpm-dev/cli/tree/v0.1.48/crates/agentpm-cli/src) and validate both the enclosing protocol and the role payload."
+      ],
+      "disposition": "All field rows retained. Explanations remain, with captured examples alongside; long lookup tables use native details. Code examples are replaced/expanded by source-tracked exchanges. MCP advertised version corrected against pinned source and actual released CLI."
+    }
+  ]
+}

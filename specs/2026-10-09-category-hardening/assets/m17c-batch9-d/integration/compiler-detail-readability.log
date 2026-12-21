@@ -1,0 +1,33 @@
+{
+  "checkpoint": "M17C Batch 9 D",
+  "date": "2026-12-21",
+  "digest": "2a2db8e5c7d3540eda49da39e9239a8393399147b6281575fa0e8f7bf12ea90a",
+  "revision": "m17c-batch9-reference-006",
+  "pages": 85,
+  "remaining_scaffolds": 0,
+  "approved_non_d_docs_and_normative_sources_unchanged": true,
+  "archived_v0_1_mdx_unchanged": 58,
+  "legacy_routes": 59,
+  "legacy_fragments": 715,
+  "d_exported_code_fences": 27,
+  "compiler_links_valid": true,
+  "fixture_digest_matches": true,
+  "changed_sources": [
+    "agentpm-api/docs/v0.2/docs.manifest.json",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+    "agentpm-api/docs/v0.2/reference/package-health-api.mdx",
+    "agentpm-api/docs/v0.2/reference/registry-discovery.mdx",
+    "agentpm-api/docs/v0.2/reference/environment.mdx",
+    "agentpm-api/docs/v0.2/reference/python-dependencies.mdx",
+    "agentpm-api/docs/v0.2/reference/release-integrity.mdx",
+    "agentpm-web/src/test-fixtures/m17b/edition.json"
+  ],
+  "boundaries": {
+    "public_latest": "v0.1",
+    "v0_2": "staged",
+    "publication": false,
+    "checkpoint_e": "unstarted",
+    "owner_d_approval": "pending"
+  }
+}

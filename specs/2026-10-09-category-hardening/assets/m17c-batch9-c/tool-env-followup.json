@@ -1,0 +1,29 @@
+{
+  "source": "agentpm-api/docs/v0.2/reference/tool-execution.mdx",
+  "source_sha256": "59010c50eda3c5c4c5dbe44033cfb89ca3d52866b3d1e9880358f87605aa4969",
+  "excerpt": {
+    "runtime": {
+      "type": "python",
+      "version": "3.11"
+    },
+    "entrypoint": {
+      "command": "python3",
+      "args": [
+        "-u",
+        "-m",
+        "example_tool"
+      ],
+      "cwd": ".",
+      "timeout_ms": 10000,
+      "env": {
+        "OUTPUT_STYLE": "detailed"
+      }
+    },
+    "files": [
+      "example_tool"
+    ]
+  },
+  "json_parse": "passed",
+  "standalone_apds_evaluation": "conformant; evaluated with the minimal Tool identity from the same manifest reference",
+  "runtime_execution": "not claimed for this illustrative excerpt"
+}

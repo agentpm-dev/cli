@@ -1,0 +1,18 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/docs/ManifestReference.test.tsx (6 tests) 1620ms
+   ✓ kind selection filters only kind fields and keeps the shared reference visible 728ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (41 tests) 5517ms
+   ✓ Component and Template pages retain every authored code example in SSR and exported Markdown 972ms
+   ✓ recorded JavaScript source uses syntax highlighting without changing its text 487ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 1763ms
+ ✓ src/components/docs/DocsExperience.test.tsx (11 tests) 6227ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 4309ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 1146ms
+
+ Test Files  3 passed (3)
+      Tests  58 passed (58)
+   Start at  18:38:29
+   Duration  7.80s (transform 789ms, setup 195ms, collect 2.79s, tests 13.36s, environment 872ms, prepare 94ms)
+

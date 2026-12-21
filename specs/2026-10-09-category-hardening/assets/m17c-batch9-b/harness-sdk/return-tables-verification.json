@@ -1,0 +1,20 @@
+{
+  "change": "return shape presentation only",
+  "before_sha256": "066226881cbb721db14909167654089bf71f09755d0aea8480de04633829e692",
+  "page_sha256": "e815dccf42066146badd2577fca3945bde2f8c1f875c2317150d32fcd2d09199",
+  "code_fences_byte_identical": 12,
+  "headings_identical": 16,
+  "export_index_byte_identical": true,
+  "inline_signatures_preserved": 41,
+  "runtime_execution": "not repeated; user requested format/compiler/invariance only, unchanged source fences retain prior runtime receipts",
+  "fences_sha256_before": "bcf25de7c12455f522f447d474493452b4f7eae2fdd3874dd760c91e154ab821",
+  "fences_sha256_after": "bcf25de7c12455f522f447d474493452b4f7eae2fdd3874dd760c91e154ab821",
+  "full_compile": {
+    "edition": "v0.2",
+    "pages": 85,
+    "scaffolds": 11,
+    "digest": "0e110648ac41523909f2f00c03c13ce646633aec412af01a73f58d17d6edc290",
+    "links_validated": true,
+    "markdown_source_parity": true
+  }
+}

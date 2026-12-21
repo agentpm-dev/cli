@@ -1,0 +1,185 @@
+{
+  "before_sha256": "558b7d521e610082b7f47c15fc27cd091cfdb1c53a30f0cca0753ff222f810da",
+  "page_sha256": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+  "callable_sections": 37,
+  "first_text_is_description": true,
+  "all_fences_byte_identical": 205,
+  "signature_and_executable_example_bytes_preserved": true,
+  "all_heading_ids_preserved": true,
+  "all_subsection_contents_preserved": true,
+  "constructor_unchanged": true,
+  "types_byte_identical": true,
+  "internal_links_valid": true,
+  "runtime_repeat": "not repeated; text ordering and source-backed purpose sentences only",
+  "changes": [
+    {
+      "callable": "HarnessClient.create",
+      "action": "moved existing paragraph",
+      "purpose": "**Node only.** This factory is equivalent to `new HarnessClient(options)`. In Python, use the [constructor](#harnessclient-constructor) directly; there is no `create` factory."
+    },
+    {
+      "callable": "start",
+      "action": "moved existing paragraph",
+      "purpose": "Spawn the CLI once without initializing a Session. Takes no parameters."
+    },
+    {
+      "callable": "initialize",
+      "action": "moved existing paragraph",
+      "purpose": "Send `initialize`, then flush queued host registrations. Each explicit call sends a request; this is not a local getter. Takes no parameters."
+    },
+    {
+      "callable": "preflight",
+      "action": "moved existing paragraph",
+      "purpose": "Initialize if necessary, then request readiness; Node waits for queued registrations. Takes no parameters."
+    },
+    {
+      "callable": "supportedStandards / supported_standards",
+      "action": "moved existing paragraph",
+      "purpose": "Calls preflight and reads `report.supported_standards`, or the top-level field for older response shapes. Takes no parameters."
+    },
+    {
+      "callable": "run",
+      "action": "moved existing paragraph",
+      "purpose": "Send `start_run` and await the completed response; Python blocks until it arrives."
+    },
+    {
+      "callable": "startRun / start_run",
+      "action": "moved existing paragraph",
+      "purpose": "Alias of [run](#run); same completion/blocking behavior."
+    },
+    {
+      "callable": "invokeMemoryOperation / invoke_memory_operation",
+      "action": "moved existing paragraph",
+      "purpose": "Send `memory_operation` within the active Run."
+    },
+    {
+      "callable": "onEvent",
+      "action": "moved existing paragraph",
+      "purpose": "Subscribe to future events; does not start the process or replay buffered events. Node listeners run synchronously through `EventEmitter`; do not throw from a listener."
+    },
+    {
+      "callable": "onStderr",
+      "action": "moved existing paragraph",
+      "purpose": "Subscribe to future CLI stderr chunks; chunks are not line-framed. Python pipes stderr but has no public drain/listener API."
+    },
+    {
+      "callable": "waitForEvent / wait_for_event",
+      "action": "moved existing paragraph",
+      "purpose": "Starts the process, searches buffered events, then waits for a match; matching does not consume/remove the event."
+    },
+    {
+      "callable": "eventsIterator / events",
+      "action": "moved existing paragraph",
+      "purpose": "Starts the process; each iterator replays buffered events from the beginning, then waits for future events until process closure. Takes no parameters."
+    },
+    {
+      "callable": "hostServiceRegistration / host_service_registration",
+      "action": "moved existing paragraph",
+      "purpose": "Inspect a cached registration acknowledgment without contacting the CLI."
+    },
+    {
+      "callable": "hostServiceRegistrations / host_service_registrations",
+      "action": "moved existing paragraph",
+      "purpose": "List cached acknowledgments; takes no parameters and does not contact the CLI."
+    },
+    {
+      "callable": "registerModelProvider / register_model_provider",
+      "action": "added concise purpose",
+      "purpose": "Register a host callback for model generation with its capability advertisement."
+    },
+    {
+      "callable": "registerEmbeddingProvider / register_embedding_provider",
+      "action": "added concise purpose",
+      "purpose": "Register a host callback for embedding requests with its supported embedding spaces."
+    },
+    {
+      "callable": "registerKnowledgeRuntime / register_knowledge_runtime",
+      "action": "added concise purpose",
+      "purpose": "Register a host Knowledge retrieval callback with its capability advertisement."
+    },
+    {
+      "callable": "registerMemoryRuntime / register_memory_runtime",
+      "action": "added concise purpose",
+      "purpose": "Register a host Memory runtime callback with its capability advertisement."
+    },
+    {
+      "callable": "registerHook / register_hook",
+      "action": "moved existing paragraph",
+      "purpose": "Register a single hook. `hook` and `handler` are required; callbacks receive inner `payload.input` when present, otherwise payload."
+    },
+    {
+      "callable": "onBeforeModelRequest / on_before_model_request",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_model_request` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeToolSelection / on_before_tool_selection",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_tool_selection` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeToolCall / on_before_tool_call",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_tool_call` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeKnowledgeRequest / on_before_knowledge_request",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_knowledge_request` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onAfterKnowledgeRetrieval / on_after_knowledge_retrieval",
+      "action": "moved existing paragraph",
+      "purpose": "Register `after_knowledge_retrieval` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeMemoryRead / on_before_memory_read",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_memory_read` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeMemoryWrite / on_before_memory_write",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_memory_write` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onBeforeMemoryOperation / on_before_memory_operation",
+      "action": "moved existing paragraph",
+      "purpose": "Register `before_memory_operation` using [registerHook](#registerhook-register_hook)."
+    },
+    {
+      "callable": "onApproval / on_approval",
+      "action": "moved existing paragraph",
+      "purpose": "Register `approval:controller`; only `request_approval` is dispatched."
+    },
+    {
+      "callable": "cancelRun / cancel_run",
+      "action": "moved existing paragraph",
+      "purpose": "Send `cancel_run` to the current Session without initializing or terminating the process. Takes no parameters."
+    },
+    {
+      "callable": "shutdown",
+      "action": "moved existing paragraph",
+      "purpose": "Ask the CLI to shut down, then close stdin. Takes no parameters."
+    },
+    {
+      "callable": "stop",
+      "action": "moved existing paragraph",
+      "purpose": "Terminate the child (SIGTERM / `Popen.terminate`) and release its reference. Takes no parameters; does not wait for exit or acknowledge shutdown. Create a fresh client for a new Session."
+    },
+    {
+      "callable": "serveKnowledgeRuntimeProcess / serve_knowledge_runtime_process",
+      "action": "added purpose before retained declaration context"
+    },
+    {
+      "callable": "serveMemoryRuntimeProcess / serve_memory_runtime_process",
+      "action": "added concise purpose",
+      "purpose": "Serve Memory runtime requests over the process-service protocol until input EOF."
+    },
+    {
+      "callable": "HarnessProtocolError constructor",
+      "action": "moved existing paragraph",
+      "purpose": "Represents a CLI error frame; Python subclasses `RuntimeError`."
+    }
+  ]
+}

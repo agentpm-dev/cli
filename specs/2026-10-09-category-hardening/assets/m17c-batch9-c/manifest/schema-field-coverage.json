@@ -1,0 +1,155 @@
+{
+  "agent": {
+    "root_fields": [
+      "tools",
+      "skills",
+      "knowledge",
+      "memory",
+      "profiles",
+      "loop",
+      "bindings",
+      "examples"
+    ],
+    "definitions": [
+      "packageRef",
+      "agentBindings",
+      "promptExample",
+      "agentBindingScope",
+      "stableKebabId",
+      "agentMcpBinding",
+      "agentConsumerContext",
+      "agentBindingPackageIdentities",
+      "agentMemoryBinding",
+      "safeRelativePath",
+      "packageIdentity",
+      "memoryKey"
+    ]
+  },
+  "tool": {
+    "root_fields": [
+      "entrypoint",
+      "inputs",
+      "outputs",
+      "files",
+      "runtime",
+      "environment"
+    ],
+    "definitions": [
+      "runtime",
+      "envVar"
+    ]
+  },
+  "skill": {
+    "root_fields": [
+      "skill",
+      "tools"
+    ],
+    "definitions": [
+      "skillMetadata",
+      "packageRef",
+      "safeRelativePath",
+      "skillCompatibility"
+    ]
+  },
+  "knowledge": {
+    "root_fields": [
+      "knowledge"
+    ],
+    "definitions": [
+      "knowledgeMetadata",
+      "knowledgeDocument",
+      "knowledgeContext",
+      "knowledgeCorpus",
+      "knowledgeChunking",
+      "knowledgeEmbedding",
+      "knowledgeIndex",
+      "knowledgeRetrieval",
+      "knowledgeProvenance",
+      "safeRelativePath",
+      "knowledgeBuilder"
+    ]
+  },
+  "memory": {
+    "root_fields": [
+      "memory"
+    ],
+    "definitions": [
+      "memoryMetadata",
+      "memoryScopes",
+      "memoryRecordTypes",
+      "memorySpaces",
+      "memoryOperations",
+      "memoryKey",
+      "memoryScope",
+      "memoryRecordType",
+      "memorySpace",
+      "memoryOperation",
+      "safeRelativePath",
+      "memoryRetrieval",
+      "memoryCapacity",
+      "memoryRetention",
+      "memoryConstraints",
+      "memoryConsolidateOperation",
+      "memoryTransformOperation",
+      "memoryDeleteOperation",
+      "memoryRetrievalMode",
+      "memoryTrigger",
+      "memoryOperationRef",
+      "memorySourceHandling",
+      "memoryOperationTarget"
+    ]
+  },
+  "profile": {
+    "root_fields": [
+      "profile"
+    ],
+    "definitions": [
+      "profileMetadata",
+      "profileIdentity",
+      "profileAudience",
+      "profileCommunication",
+      "profileConstraint",
+      "profileCompatibility",
+      "profileVocabulary",
+      "profileConstraintId",
+      "profileCapabilityHints",
+      "stableKebabId"
+    ]
+  },
+  "loop": {
+    "root_fields": [
+      "loop"
+    ],
+    "definitions": [
+      "loopMetadata",
+      "stableKebabId",
+      "loopLimits",
+      "loopPhase",
+      "loopTransition",
+      "loopCheckpoint",
+      "loopErrorPolicy",
+      "loopPhaseAccess",
+      "loopOutcome",
+      "loopTransitionTarget",
+      "loopToolFailurePolicy",
+      "loopPhaseFailurePolicy",
+      "loopAccessMemory",
+      "loopTerminalTarget",
+      "loopToolFailureRetryPolicy",
+      "loopToolFailureDirectPolicy"
+    ]
+  },
+  "template": {
+    "root_fields": [
+      "template"
+    ],
+    "definitions": [
+      "templateMetadata",
+      "safeRelativePath",
+      "templateVariable",
+      "templateDependencyGroup",
+      "templateEntrypoint",
+      "packageRef"
+    ]
+  }
+}

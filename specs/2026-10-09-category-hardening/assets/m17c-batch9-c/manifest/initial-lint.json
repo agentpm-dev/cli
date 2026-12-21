@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "agent",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "tool",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "skill",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "knowledge",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "memory",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "profile",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "loop",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "kind": "template",
+    "exit": 1,
+    "stdout": "\u2717 reference.json\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n"
+  }
+]

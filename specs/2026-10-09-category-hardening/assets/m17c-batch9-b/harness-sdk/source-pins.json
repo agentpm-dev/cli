@@ -1,0 +1,48 @@
+{
+  "node_version": "0.1.18",
+  "python_version": "0.1.18",
+  "reused_node": "/tmp/m17c-batch6-runtime/node_modules/@agentpm/sdk",
+  "reused_python": "/tmp/m17c-batch6-python-sdk/lib/python3.11/site-packages/agentpm/harness.py",
+  "source_matches_published": true,
+  "source_revisions": {
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+    "agentpm": "6b7308c9043c8a7cf8d258a4c87787fb303a775b"
+  },
+  "files": {
+    "published-node.d.ts": "5245b9df9ad14eb97df593e29ae4853e9a1dc684302a644793959c177224dd78",
+    "published-node-package.json": "91098dc04ad670737c3cda8aea48174a8bb19bf3ad330cfcf1df4f069fa8d280",
+    "published-python-harness.txt": "77ff596580c69942c6c5974c42ac8aac6280bb06da33269e1a66a6d358c7cc30",
+    "source-node-harness.txt": "636db7cd3a99ea3a4e7747313db54456d1d6ddd0f4605027e9ea99d24c38c619",
+    "published-python-root-exports.txt": "7971b32d0f14e397bf60282ec3e513ba3ecbfff6785ffc17a0a48310fcb245bc"
+  },
+  "cli": [
+    {
+      "path": "/opt/homebrew/bin/agentpm",
+      "version": "agentpm 0.1.48",
+      "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+    },
+    {
+      "path": "/Users/zackhine/projects/agentpm-project/agentpm/target/debug/agentpm",
+      "version": "agentpm 0.1.48",
+      "sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31"
+    }
+  ],
+  "verification_sources": {
+    "agentpm-sdk-node/test/harness.spec.ts": "9e8f116e360d1f2a2fc1752062ad1b7c6a16e02ba5521016dec6c2c2531e9786",
+    "agentpm-sdk-node/test/harness-standard.spec.ts": "ada660c972b25430a1adafec2c30dc044270ebbaf38bad692e5d863461e1f8a3",
+    "agentpm-sdk-python/tests/test_harness.py": "3a049d3030526b3e026ca47927d0a17a63863eef108bb37dc0e3716b104770a0",
+    "agentpm-sdk-python/tests/test_harness_standard.py": "85a8b21f28a0dd9742b1e77defbcf19b9f26942380050cc28840f9313c4bd2fe",
+    "agentpm/crates/agentpm-sdk/contracts/sdk-v1/harness_fixture.py": "710186861a80e944d2a1793721548fc815e96c4a1efc8ae88f57512fc3b5fcf8",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/host.mjs": "85bcf5004c12dfdd269ee68fbce37be297b776d288b61ae956a14381d428ad5b",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/host.py": "709a0a3b898879b4ec456af09263565dda91a3a7d56bd502f96cf068ff796d47",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/agent.json": "52d1836258f03cce494f993370e060c7f609c69bf7bcaea1b90498a783867f0e",
+    "agentpm-api/docs/v0.2/_fixtures/sdk-integration/agentpm.sdk.harness.json": "749ea2ff7b85050168793a2992359965e3de994fea91773c0bedf9d60acffc70"
+  },
+  "verification_helpers": {
+    "verify_authored.py": "a6b2a93ada8bc021196bdaff2a0d781d27c80230ff702ed8459e4e08b8e77ced",
+    "verify_examples.py": "869b98935d547a40851f1c5b14a777d9aff1ca6b4e0938fbc14f9eaf63762a7d",
+    "example_machine_fixture.py": "42e950002492354080d93ac702dfc29312783d25277ec6570f4f4c66cddeb9a3"
+  },
+  "final_page_sha256": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240"
+}

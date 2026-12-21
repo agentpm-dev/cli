@@ -1,0 +1,18 @@
+[
+  {
+    "page": "node",
+    "parameter_return_tables": 18,
+    "cells_with_linked_custom_types": 16,
+    "direct_source_compilation": "pass",
+    "local_type_coverage": "pass",
+    "source_sha256": "ce9e2d6db7b0cae969b0e70dec4e025ae2ec5f3bf174e0df81847fd7cc2be0fd"
+  },
+  {
+    "page": "python",
+    "parameter_return_tables": 16,
+    "cells_with_linked_custom_types": 24,
+    "direct_source_compilation": "pass",
+    "local_type_coverage": "pass",
+    "source_sha256": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df"
+  }
+]

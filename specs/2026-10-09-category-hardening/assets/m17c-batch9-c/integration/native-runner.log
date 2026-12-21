@@ -1,0 +1,32 @@
+    Blocking waiting for file lock on build directory
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 24 tests
+test runner::tests::parses_tool_specs ... ok
+test runner::tests::interpreter_resolution_uses_run_options_env_overrides ... ok
+test runner::tests::exact_version_requires_installed_prepared_tool ... ok
+test runner::tests::rejects_non_tool_manifests ... ok
+test runner::tests::rejects_runtime_interpreter_mismatch ... ok
+test runner::tests::rejects_input_schema_before_launching_tool ... ok
+test runner::tests::sdk_stdout_parser_preserves_quoted_braces_and_normal_run_strictness ... ok
+test runner::tests::executes_simple_node_tool ... ok
+test runner::tests::applies_environment_defaults ... ok
+test runner::tests::fails_when_required_env_is_missing ... ok
+test runner::tests::signal_cleanup_tracks_multiple_active_process_groups ... ok
+test runner::tests::executes_simple_python_tool ... ok
+test runner::tests::cancellation_kills_nested_child_process_group ... ok
+test runner::tests::rejects_runtime_minimum_version_mismatch ... ok
+test runner::tests::malformed_output_schema_is_classified_as_schema_error ... ok
+test runner::tests::rejects_output_schema_after_parsing_successful_tool_json ... ok
+test runner::tests::rejects_malformed_json_output ... ok
+test runner::tests::rejects_output_limit_overrun ... ok
+test runner::tests::legacy_python_tool_keeps_declared_pythonpath ... ok
+test runner::tests::unversioned_spec_requires_lockfile ... ok
+test runner::tests::resolves_locked_latest_and_range_versions ... ok
+test runner::tests::rejects_subprocess_failure ... ok
+test runner::tests::treats_schema_valid_domain_failure_payload_as_success ... ok
+test runner::tests::timeout_kills_nested_child_process_group ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 1171 filtered out; finished in 1.50s
+

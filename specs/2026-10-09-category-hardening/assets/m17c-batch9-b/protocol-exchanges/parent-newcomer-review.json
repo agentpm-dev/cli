@@ -1,0 +1,193 @@
+{
+  "before_sha256": "2c15e201cd96bf11d4e639fc36c57fe3c62d1ebb1ede31291efcf8440914df29",
+  "after_sha256": "d1b4dc161b413d5949a5759c6138603e6664d6ec1b80e889eb53b363fe17e866",
+  "changes": [
+    {
+      "category": "clarify",
+      "before": "The Node and Python SDKs handle Harness message framing and correlation. Use this reference when implementing an integration or provider, or inspecting how a request becomes a result.",
+      "after": "The Node and Python SDKs send, receive and match Harness messages for your application. Use this reference when building an integration or provider, or inspecting what happens behind an SDK call."
+    },
+    {
+      "category": "define",
+      "before": "## Choose the boundary",
+      "after": "A **Run** is one execution of an Agent Package. A **Session** keeps Harness open for successive Runs.\n\n## Choose the boundary"
+    },
+    {
+      "category": "clarify",
+      "before": "A host application uses **machine control** to open a Session and start Runs. During a Run, Harness can call back into that host or send work to a configured **process service**.",
+      "after": "Your application uses **machine control** to open a Session and start Runs. During a Run, Harness can ask that application for provider work or send it to a separate **process service**."
+    },
+    {
+      "category": "trim",
+      "before": "The exchanges below come from credential-free local CLI/SDK captures or explicitly labeled contract fixtures. **Selected fields** means the example shows only part of a message. The tables describe its full structure; expand the longer lookup lists when you need them. For readability, separate JSON boxes show individual requests and responses. On a JSONL channel, serialize each box as one JSON line; for MCP HTTP, send each request as one HTTP body.",
+      "after": "Examples use captured messages or test data labeled **fixture**. **Selected fields** means the example shows only part of a message; the tables describe the full structure. JSON boxes are expanded for readability. For newline-delimited JSON (JSONL), send each box as one JSON line. For MCP over HTTP, send each request as one HTTP body."
+    },
+    {
+      "category": "clarify",
+      "before": "Harness machine and process-service versions are **1**; Tool result `schema_version` is **1**. IDs are opaque: preserve them exactly and correlate by ID, not line order.",
+      "after": "Harness machine and process-service messages use `version: 1`; Tool results use `schema_version: 1`. Return request IDs unchanged and use them to match requests with responses, even when other messages arrive between the pair."
+    },
+    {
+      "category": "trim",
+      "before": "Use these when your application wants Harness to manage a Session or Run. For example, starting a Run is a control operation.",
+      "after": "Your application sends control requests to initialize a Session, start or cancel a Run, or close the Session."
+    },
+    {
+      "category": "clarify",
+      "before": "In the captured Node host, `client.run(...)` sends this request. Keep its ID until the terminal response arrives.",
+      "after": "In Node, `client.run(...)` sends this request. The SDK uses its ID to match the final response."
+    },
+    {
+      "category": "remove-testing-process",
+      "before": "A second local fixture removes its Loop manifest. The same `start_run` operation gets an error instead of a Run result. The SDK turns this correlated frame into `HarnessProtocolError`.",
+      "after": "If the selected Loop is missing, `start_run` can return this error instead of a Run result. The SDK raises `HarnessProtocolError` for the error response."
+    },
+    {
+      "category": "trim",
+      "before": "After the Run result, close the Session with its own request ID (one frame per line).",
+      "after": "After the Run completes, `shutdown` closes the Session."
+    },
+    {
+      "category": "clarify",
+      "before": "Harness \u2192 client requests use `method: host_service`; their payload is `{role,registry_id,method,payload}`. The inner payload is the role request documented below. Answer with a machine `response` carrying the result in outer `payload`, or `error` carrying `{code,message}`, preserving the outer ID. These executable requests bypass trace content redaction. Registered capabilities are validated separately from ordinary response data.",
+      "after": "These requests use `method: host_service`. Their `payload` identifies the service role, registry ID, operation and input. Reply with a `response` carrying the result in `payload`, or an `error` carrying `code` and `message`, using the original request ID. Callback requests include the input needed for execution even when trace content is redacted. What a service says it supports is checked separately from the data it returns."
+    },
+    {
+      "category": "clarify",
+      "before": "Actual CLI \u2192 SDK request, followed by SDK \u2192 CLI response. Here the outer ID belongs to the approval callback, not to the application's outstanding Run request.",
+      "after": "This approval request has its own ID. The application replies using that ID while its original Run request continues waiting."
+    },
+    {
+      "category": "trim",
+      "before": "Use a configured `client` from the [Node host guide](/docs/v0.2/run/node) or [Python host guide](/docs/v0.2/run/python); import `HarnessProtocolError` from the same SDK. The fixture uses deterministic local callbacks without a model API request. These snippets run in the application process; the SDK owns its CLI subprocess's protocol pipes.",
+      "after": "Use the configured `client` from the [Node host guide](/docs/v0.2/run/node) or [Python host guide](/docs/v0.2/run/python), and import `HarnessProtocolError` from the same SDK. These examples use local test callbacks. The code runs in your application; the SDK handles the CLI connection."
+    },
+    {
+      "category": "clarify",
+      "before": "The following exchanges show what each SDK call sends and receives in one recorded local Session. Python uses the same operations with its own generated request IDs. Each SDK return value comes from a response's `payload`; it is not the outer wire envelope.",
+      "after": "The JSON below shows the messages behind each SDK call. For request/response calls, the SDK returns the response's `payload`. Python uses the same operations and creates its own request IDs."
+    },
+    {
+      "category": "trim",
+      "before": "Initialization then flushes queued `register_host_service` requests. The SDK caches their acknowledgments. This captured pair registers the local model callback:",
+      "after": "The SDK then sends any service registrations queued before initialization. This pair registers the local model callback:"
+    },
+    {
+      "category": "clarify",
+      "before": "`client.waitForEvent(...)` / `client.wait_for_event(...)` sends **no outgoing request**. It searches buffered events and waits if necessary. In this capture, the terminal event arrived before the Run response:",
+      "after": "`client.waitForEvent(...)` / `client.wait_for_event(...)` waits for an event the SDK has already received or one that arrives later. It sends **no outgoing request**. In this capture, the completion event arrived before the Run response:"
+    },
+    {
+      "category": "clarify",
+      "before": "The SDK returns the outer frame's complete `payload` as the event value. Its own nested `payload` remains tagged event data; it is not flattened or replaced by the Run result.",
+      "after": "The SDK returns the message's full `payload` object. Its `event_type` identifies the event; its nested `payload` holds the event-specific data."
+    },
+    {
+      "category": "deduplicate",
+      "before": "The SDK creates each outer request ID and matches its response by ID, even when events or host requests interleave. A correlated error frame becomes `HarnessProtocolError` with its machine `code`. The event wait here can match the terminal notification already buffered during `run`; it does not replace the correlated Run result. Node additionally supports future-event subscriptions through `onEvent`; Python uses its blocking wait/iterator APIs.",
+      "after": "The SDK pairs each response with its request ID and raises `HarnessProtocolError` for an error response. Events and callbacks can arrive between them. Node also offers `onEvent` subscriptions; Python provides blocking event waits and iterators."
+    },
+    {
+      "category": "clarify",
+      "before": "The CLI sends `method: host_service` with inner `role: approval`, `registry_id: controller`, and `method: request_approval`. The SDK routes the inner approval payload to this handler, wraps the returned string as `{decision: \"approve\"}`, and sends a response carrying the **same outer ID** as the CLI request. The handler does not receive or reconstruct that correlation ID. The callback sees the inner payload; the SDK preserves the outer ID.",
+      "after": "The SDK routes the approval payload to this handler. Returning `\"approve\"` produces `{decision: \"approve\"}` in the response. The SDK supplies the same message ID as the request, so your handler works with the approval data rather than constructing protocol messages."
+    },
+    {
+      "category": "deduplicate",
+      "before": "The [captured approval exchange](#host-service-exchange) and [application callback](#consumer-sdk-handling) show the two sides of this operation. Approving a checkpoint allows the pending phase to start; it does not complete the Run or grant new package permissions.",
+      "after": "The [approval exchange](#host-service-exchange) lets the pending phase start. Package and phase permissions still apply; the Run completes later with its own result."
+    },
+    {
+      "category": "clarify",
+      "before": "Unknown token/cost observations remain null; they are not zero-cost promises. Content is subject to configured `none`, `redacted` or `full` policy even when persisted tracing is disabled.",
+      "after": "Unknown token/cost observations remain `null`. The configured content policy (`none`, `redacted` or `full`) also applies to machine results and events when saving trace files is disabled."
+    },
+    {
+      "category": "define",
+      "before": "## Common Process-Service Protocol",
+      "after": "## Common Process-Service Protocol\n\nA process service supplies provider work from a separate program. Harness starts that program and exchanges provider requests and results through its stdin/stdout."
+    },
+    {
+      "category": "clarify",
+      "before": "The reader validates protocol/version before correlation, skips unrelated IDs, and accepts a matching `initialized`/`response` or typed `error`. Although the envelope permits `event`, the current synchronous reader does not consume a matching-ID event as progress: it fails that request. Avoid emitting service progress frames on the response ID; there is no streaming service-result contract. An event never replaces a required response.",
+      "after": "Harness validates `protocol` and `version`, then looks for the request's ID, skipping messages with other IDs. The reply must be `initialized`, `response` or a typed `error`. A matching-ID `event` fails the request instead of reporting progress; this service protocol requires a complete reply rather than streamed results."
+    },
+    {
+      "category": "define",
+      "before": "### Model generation",
+      "after": "### Model generation\n\nThe request describes the current phase and the work the model should perform. `effective_phase` contains the resolved capabilities and rules for that phase."
+    },
+    {
+      "category": "trim-implementation-detail",
+      "before": "The literal Tool discriminator is `agent_pm_tool`, derived from Rust's snake_case serialization. Proposals are checked against the current EffectivePhase: serialization alone grants no access.",
+      "after": "Use `agent_pm_tool` as the Tool action's `type`. Harness checks every proposed action against the capabilities and rules of the current phase."
+    },
+    {
+      "category": "clarify",
+      "before": "Nested stored record/state/batch semantics belong to [Memory contracts](memory-contracts).",
+      "after": "See [Memory contracts](memory-contracts) for stored record, operation-state and batch formats."
+    },
+    {
+      "category": "clarify",
+      "before": "An explicit external mapping must attest exact installed package/version/corpus. A provider that cannot realize it remains unavailable; Harness does not silently switch to local retrieval.",
+      "after": "For an external mapping, the provider must report support for the exact installed package, version and corpus. If it cannot, that mapping stays unavailable; Harness does not switch it to local retrieval."
+    },
+    {
+      "category": "trim",
+      "before": "A fixture example of the Knowledge provider request payload. It illustrates the contract; it does not claim this package or a remote backend was queried.",
+      "after": "Example Knowledge request payload (fixture):"
+    },
+    {
+      "category": "trim",
+      "before": "The separate `embedding.embed` contract receives text plus a complete embedding identity. This is a checked-in fixture, not the one-shot Knowledge CLI adapter.",
+      "after": "The `embedding.embed` provider receives text and its embedding identity (fixture). The [Knowledge CLI adapter](#knowledge-query-machine-behavior) uses a separate format."
+    },
+    {
+      "category": "remove-testing-process",
+      "before": "Production adapter timeout is 10000 ms (native tests shorten it to 1000 ms); stdout limit is 1 MiB and stderr limit 64 KiB.",
+      "after": "The adapter timeout is 10000 ms; stdout limit is 1 MiB and stderr limit 64 KiB."
+    },
+    {
+      "category": "trim",
+      "before": "Selected output from a released-CLI local vector query using an explicit embedding adapter. The first returned row is shown; another lower-scoring row is omitted.",
+      "after": "Selected output from a local vector query using an explicit embedding adapter. Only the first returned row is shown."
+    },
+    {
+      "category": "define",
+      "before": "### Semantic action proposals",
+      "after": "### Semantic action proposals\n\nAction proposals tell Harness what the model wants to do next, such as calling a Tool or completing a phase."
+    },
+    {
+      "category": "define",
+      "before": "### Hooks",
+      "after": "### Hooks\n\nA Hook lets your application inspect an operation at a defined point in a Run. It returns `continue` (optionally with a permitted patch) or `reject`."
+    },
+    {
+      "category": "clarify",
+      "before": "Selected fields from an actual `generate` request. The complete request also carries the resolved runtime, prompt and authorized EffectivePhase listed above.",
+      "after": "Selected fields from a `generate` request. The complete request also includes `runtime`, `prompt` and `effective_phase`, described above."
+    },
+    {
+      "category": "clarify",
+      "before": "Practical integrations belong in [Run](../run/choose-integration) and [Custom providers](../run/providers).",
+      "after": "For complete integration examples, see [Run](../run/choose-integration) and [Custom providers](../run/providers)."
+    },
+    {
+      "category": "clarify",
+      "before": "Each `actions` element requires `id` (opaque string) and `action` (discriminated object). Optional `provider_call_id` and `provider_alias` are strings; optional `provider_arguments` is JSON. These correlate provider-native calls with canonical identities. Missing action/id or unknown action type fails ModelTurn decoding.",
+      "after": "Each `actions` element requires a string `id` and an `action` object whose `type` selects one of the formats below. Optional `provider_call_id` and `provider_alias` are strings; optional `provider_arguments` is JSON. These link a provider's calls to Harness action identities. Missing `action` or `id`, or an unknown action type, makes the model response invalid."
+    },
+    {
+      "category": "clarify",
+      "before": "Use version gates, opaque IDs, explicit capabilities and typed failures. Keep secrets in projected environment/header sources rather than initialization metadata.",
+      "after": "Check protocol versions, preserve request IDs, advertise supported capabilities and return structured errors. Read secrets from configured environment/header sources rather than including them in initialization metadata."
+    }
+  ],
+  "relocations": [
+    "Control errors now inside All control operations and errors",
+    "Process-service validation/timeouts/restarts now in native disclosure"
+  ],
+  "all_code_fences_byte_identical": true,
+  "all_tables_byte_identical": true,
+  "technical_detail_policy": "Clarified or relocated; no contract field, value, error, timeout or executable example removed. Removed internal test timing note is not a production constraint."
+}

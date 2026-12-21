@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-19",
+  "scope": "M17C Batch 9 Checkpoint A only",
+  "builder": "complete",
+  "owner_pilot": "passed",
+  "owner_full_a": "passed",
+  "claude_full_batch": "pending",
+  "hosted_ci": "pending",
+  "compiler": {
+    "revision": "m17c-batch9-reference-003",
+    "digest": "7349da9a2a5b85346f0103825f819e1f85ffa7b39063200f9289aef97a5f3a2f",
+    "edition_pages": 85,
+    "a_pages": 18,
+    "command_exit_tables": 16,
+    "non_a_mdx_unchanged": true,
+    "archived_sources_unchanged": 58,
+    "ledger_sources": 58,
+    "historical_routes": 59,
+    "historical_fragments": 715,
+    "reconciled_fragment_targets": 196,
+    "legacy_cli_sections": 253,
+    "source_links": 137,
+    "cli_snapshot_exact_copy": true,
+    "cli_examples_exact_copy": true,
+    "example_argv": 63,
+    "minimal_lock_matches_actual_cli_output": true,
+    "reference_scaffolds_remaining": 17,
+    "public_state": "v0.1 public/latest; v0.2 staged; no promotion"
+  },
+  "tests": {
+    "registry": {
+      "tests": 63,
+      "subtests": 592,
+      "postgres": true
+    },
+    "final_registry_non_db": {
+      "tests": 41,
+      "subtests": 337
+    },
+    "web": {
+      "tests": 1268,
+      "files": 155
+    },
+    "final_docs": 43,
+    "cli_help_reference": 6,
+    "documented_argv": 63,
+    "python_quality": "Black/isort/flake8/Pylint10/mypy/Bandit/pyupgrade passed",
+    "rust_quality": "rustfmt/workspace all-target Clippy passed",
+    "web_quality": "typecheck/modified-source ESLint/Prettier passed"
+  },
+  "browser": {
+    "initial_visits": 432,
+    "followup_visits": 72,
+    "native_disclosure_engine_js_combinations": 6
+  },
+  "runtime": {
+    "pilot_release": 39,
+    "pilot_candidate": 39,
+    "additional_cli": 36,
+    "actual_empty_lock": 1,
+    "scope_cli": 8,
+    "graph": 1,
+    "format_and_scaffold": 5,
+    "nonempty_lock_example_cli": 3
+  },
+  "risks": [
+    "Cross-repository parser changes require paired snapshot/provenance/example synchronization.",
+    "Existing candidate new/install/Run identity fixes must ship in Release Band 6; version string 0.1.48 does not prove release parity.",
+    "Seventeen Reference scaffolds and final factual-retention audit belong to later checkpoints/gates."
+  ],
+  "public_latest": "v0.1",
+  "v02": "staged",
+  "next_action": "Wait for explicit owner authorization to start Checkpoint B; B remains unstarted",
+  "followup_lock_example_checks": {
+    "registry_tests": 14,
+    "registry_subtests": 226,
+    "web_docs_tests": 34,
+    "preview_refreshed": true
+  },
+  "followup_publish_copy_checks": {
+    "registry_tests": 14,
+    "registry_subtests": 226,
+    "web_docs_tests": 34,
+    "preview_refreshed": true
+  },
+  "followup_package_preparation_checks": {
+    "cli_reference_tests": 6,
+    "registry_tests": 14,
+    "registry_subtests": 226,
+    "web_docs_tests": 34
+  },
+  "followup_signer_controls": {
+    "web_tests": 1268,
+    "web_files": 155,
+    "focused_tests": 12,
+    "browser_engine_viewport_checks": 9,
+    "chromium_axe_violations": 0,
+    "typecheck": true,
+    "modified_source_lint": true,
+    "formatter": true,
+    "visible_feedback_and_reset": true,
+    "clipboard_failure_and_retry": true,
+    "account_mutations": 0,
+    "fixture_boundary": "Real profile components; synthetic account data; intercepted clipboard; API writes denied."
+  },
+  "owner_full_a_confirmed": "2026-12-19"
+}
