@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "checkpoint": "M17C Batch 9 E",
-  "status": "owner_and_claude_approved_hosted_ci_pending",
+  "status": "accepted_awaiting_owner_merge",
   "compiler": {
     "edition_pages": 85,
     "complete_references": 35,
@@ -92,7 +92,7 @@
     "publication_or_promotion": false,
     "commits_or_pushes": false
   },
-  "pending": ["Hosted CI", "Owner merge and then local branch synchronization"],
+  "pending": ["Owner merge and then local branch synchronization"],
   "limitations": [
     "Native execution on Apple Silicon macOS; native Windows/Linux hosted results not inferred",
     "Three setgid-inheritance checks unavailable on this filesystem; seven Rust and eight cases in each SDK suite excluded",
@@ -111,5 +111,12 @@
     "date": "2026-12-21",
     "confirmation": "owner reported",
     "receipt": "claude-review-passed.json"
+  },
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-21",
+    "confirmation": "owner reported",
+    "receipt": "hosted-ci-passed.json",
+    "run_independently_fetched": false
   }
 }
