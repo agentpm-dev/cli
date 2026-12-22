@@ -393,6 +393,41 @@ public docs refresh belongs to the later docs work, not this handoff.
 
 **Implementation boundary:** M17E compiles/publishes the general Knowledge snapshot; later AgentPM Developer planning separately chooses its Knowledge/Tool/Skill/Profile/Loop graph, retrieval hierarchy, evaluation questions, explicit permissions and schedule for maintenance. The M17A source policy does not initiate Developer implementation or imply ongoing background monitoring.
 
+### General-purpose corpus preparation handoff (December 22, 2026)
+
+The `agentpm-docs` 0.1.2 candidate freezes 85 complete canonical v0.2 pages,
+the static category explainer, pinned APDS 1.0.0 and its curated conformance
+representation, and the five approved example guides. Its source plan,
+collectors, chunker, embedding adapter, tests and retrieval evidence all live in
+`agentpm-examples/knowledge-packages/agentpm-docs`. Publication and verification
+through a clean Registry installation remain owner-gated; a local candidate is
+not a published dependency for Developer.
+
+Keep these requirements in the future Developer plan:
+
+- Preserve per-source owner, access/redistribution basis, immutable revision,
+  content hashes, public citation targets and applicable product versions.
+  Separate general public content from private/internal material and specialized
+  authoring sources. Obtaining a source does not authorize redistribution.
+- Apply authority within its scope: APDS defines portable contracts; versioned
+  product docs and supported implementation define product usage; an edition's
+  compiled recipe defines its tutorial steps. Examples and category copy are
+  explanatory. A high retrieval score cannot resolve a conflict or grant access.
+- Freeze and verify sources before building; source or transformation changes
+  require fresh content hashes and embeddings for changed text. Retain original
+  normative files and complete JSON-guide exports. Do not replace immutable
+  published Knowledge bytes or let live homepage selections mutate a corpus.
+- Evaluate the future assistant with realistic multi-part questions, exact CLI
+  commands, source conflict/version cases, missing credentials, inherited Skill
+  Tools, optional/no-Loop definitions, and loader inspection versus execution.
+  The current top-five suite records two broad-question misses and successful
+  focused follow-ups. Nonempty results or keyword matches alone do not establish
+  a correct complete answer; preserve failed probes and inspect citations.
+- Decide source federation, refresh ownership, permissions, evaluation thresholds
+  and whether query decomposition/reranking is useful in that separate stage.
+  Stage 2 introduces no assistant, background reindexer, authoring UI or new
+  retrieval infrastructure.
+
 ## Inputs a future implementer must obtain
 
 | Input                                                               | Why it is needed                                                                                       | Starting source                                                                                                                                                                                                                   |

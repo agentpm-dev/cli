@@ -365,3 +365,13 @@ platform. Integration caught a concrete text-export gap: diagram element labels
 were visual-only; they now survive accessible SSR, Markdown and search text.
 This could support later source-parity content, after owner editorial acceptance.
 It is not a public docs launch, completed M17C or new runtime verification claim.
+
+## Release Band 6 Knowledge preparation lead
+
+Potential later engineering angle: the same complete compiled guide text can
+serve the website and a source-attributed, independently versioned Knowledge
+artifact. The candidate includes scoped authority, pinned normative originals,
+redistribution boundaries and actual source/archive retrieval checks. Two broad
+query misses remain visible alongside successful focused follow-ups. This is a
+prepared candidate, not a published release, universal retrieval benchmark,
+assistant implementation or evidence of reader adoption. No blog drafted.

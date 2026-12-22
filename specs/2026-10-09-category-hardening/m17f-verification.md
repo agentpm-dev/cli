@@ -239,3 +239,75 @@ and publication gates; none has started. Hosted CI, actual CLI/SDK releases and
 status dates, new Knowledge publication/clean retrieval, explicit v0.2 promotion,
 production acceptance and final Stage 2 signoff remain open. This records
 acceptance of the current work, not authorization for a release/promotion action.
+
+## Hosted CI passed; Knowledge paused (2026-12-22)
+
+The owner reports all CI passed. This completes the reviewed implementation's
+hosted CI gate without implying actual new release/download or deployed success.
+The owner will say when ready to start Knowledge; no source freeze, new corpus
+or embedding generation, Knowledge testing or publication will begin meanwhile.
+The refresh retains the complete M17A-approved general-purpose source list:
+canonical v0.2/compiled guides, category explainer, pinned normative APDS and its
+curated conformance representation, plus the five conditional verified/licensed
+example READMEs. Deferred Developer-specific sources retain their separate scope.
+
+## Knowledge candidate prepared after owner resume (2026-12-22)
+
+The owner explicitly resumed the work through ready-to-publish and requested
+actual query probes plus the package README update. The Examples package now
+contains the complete source plan, permission notices, frozen texts, collectors,
+chunker, embedding adapter, contract tests, CI workflow and verification tools.
+Candidate `@zack/agentpm-docs@0.1.2` includes 98 sources, all 85 canonical compiled
+v0.2 pages, 2,222 chunks and matching 1,536-dimensional OpenAI embeddings.
+
+The [tracked Knowledge report](../../../agentpm-examples/knowledge-packages/agentpm-docs/verification/README.md)
+and its machine receipts hold the source register, actual archive digest, CLI
+build/lint/inspect/packaged-validation/dry-run checks, query results and immutable
+old-release evidence. Fifteen hermetic contracts pass. Nineteen real CLI queries
+produce identical source/archive results; 17 meet the expected source/term checks,
+with broad first-run and loader/execution questions retained as limitations.
+Focused follow-ups and the live embedding adapter work. No synthetic installed
+state, Registry publication or new clean installed consumer is claimed.
+
+Retrieval exposed one stale current guide command. Registry commit
+`370e52149e722864cecf1eca4ad4b183c3e19979` changes the Harness Template scaffold
+pin from 0.1.2 to the already linked/verified 0.1.3. Two API and 62 Web docs checks
+pass, and the website fixture is refreshed. The resulting frozen edition digest
+is `b0992a2103aa0afb1071dc356aeef5120741bf6f69f129083550e97e1585be3e`.
+The original accepted digest remains recorded separately; the amendment and new
+Knowledge work still require their own review/new hosted CI.
+
+The owner must publish the fresh Knowledge version after review. Then repeat
+inspection, source/provenance/hash and retrieval checks in a clean Registry
+consumer. Released CLI/SDK checks, actual status dates, docs deployment/promotion,
+production verification and final Stage 2 signoff remain open.
+
+## Owner publication and clean Knowledge consumer (2026-12-22)
+
+The owner published `@zack/agentpm-docs@0.1.2`. Actual CLI installation in a new
+workspace requires and verifies author signature and Registry attestation;
+frozen replay passes. Published archive integrity is
+`e905a4cfd369804b7a75d38b3fb3da875c077c070c85dafd37f7be768677feeb`, exactly
+matching the tested candidate. All eight installed files, 98 complete source
+records/bundled texts, 2,222 chunks/vectors, edition digest and fresh index/build
+metadata agree with the candidate. Installed-spec inspection/query and packaged
+APDS lint pass. All 19 query results reproduce the tested passages, scores and
+citations; the same two broad-query limitations remain (17/19 source/term checks).
+
+Post-publication historical 0.1.1 frozen replay preserves all six original file
+hashes and its archive integrity. Tracked evidence is Examples
+`knowledge-packages/agentpm-docs/verification/published-release.json`; the
+CLI-driven `scripts/verify_published.py` repeats the new-consumer checks.
+Publication and clean-consumer tasks are checked off. Knowledge-specific
+owner/Claude review, new hosted CI, the source amendment review, actual CLI/SDK
+release/status/deployment checks and final promotion/Stage 2 signoff remain open.
+
+
+## Knowledge review passed (2026-12-22)
+
+The owner reports "Review is passed" for the current Knowledge preparation and
+published clean-consumer verification. Examples `verification/review.json`
+records the exact release/archive and frozen edition digest. The Knowledge
+review/handoff checklist is checked off; publication and clean-consumer evidence
+were already verified. New hosted CI remains pending. This report does not
+assert final owner release approval, public docs promotion or Stage 2 signoff.
