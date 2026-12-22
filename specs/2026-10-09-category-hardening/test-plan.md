@@ -393,6 +393,12 @@ exit successfully with findings. Follow the [maintenance procedure](manual-tests
 
 #### Release Band 6 documentation verification contracts — D24 §§14–15
 
+**Owner sequencing clarification (2026-12-22):** require passed owner and Claude
+documentation/audit reviews before T-DOCS-11 source freeze, corpus generation,
+Knowledge testing or publication. Local CLI/SDK candidate and documentation
+verification may precede those reviews. Actual distributed versions, Knowledge
+consumer evidence and deployed cutover remain later acceptance checks.
+
 These test IDs are *planned acceptance checks*, not claims that a test fixture or CI command already exists. Codex chooses the exact scripts, records paths/commands/versions and produces evidence in M17B–F. Verify the owner-selected project artifacts by **exact filenames**:
 `M17A_documentation_content_audit_2026-12-12.md`, `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` (canonical page map §§9–11, platform §14, JSON guide compiler §15), `M17A_v0.2_docs_high_level_mock.html` (high-level structural/UI reference for M17B/C, not verified copy), and `M17A_release_band6_review_brief_2026-12-12.md`.
 

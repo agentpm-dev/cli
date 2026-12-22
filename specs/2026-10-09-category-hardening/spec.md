@@ -2646,6 +2646,12 @@ checks; they do not reopen the approved homepage design.
 
 #### 18.5 Knowledge corpus and future AgentPM Developer handoff (M17E)
 
+**Owner sequencing clarification (2026-12-22):** both owner and independent Claude
+review of the completed documentation/audit changes must pass before Knowledge
+source freeze, regeneration, testing or publication. Candidate preparation and
+documentation verification may proceed before those reviews. Knowledge-specific
+review and final deployed acceptance follow the refresh.
+
 - After v0.2 editorial content is frozen and verified, regenerate **a new, immutable `agentpm-docs` Knowledge package version**, using the existing examples repo source-copy → chunk/source manifest → embedding → build/index/provenance pipeline, extended to v0.2 and approved **non-docs** authoritative sources. **Do not** merely substitute `v0.2` for `v0.1` in the script without fixing dynamic component content and source provenance. Do not modify or republish the existing published version.
 - **Required additional-source candidates for a curated general-purpose corpus:** the public `/agent-package-management` explainer; the immutable APDS 1.0.0 README/schema/semantics/conformance and fixtures (or a structured, faithful text representation of structured source); and a deliberately selected set of tested published/owned examples and companion technical material. Decide per source whether it belongs to general `agentpm-docs` or a later **AgentPM Developer-specific** corpus. Never silently ingest arbitrary private repo operations, secrets, third-party material or multiple contradictory README copies as equal authority.
 - Define **source owners, source roles/authority (`normative`, `official-product-guide`, `tested-example`, `reference`, `historical`), revision/pin, public URI, content hash, generated representation, deduplication/precedence and redistribution/license status**. Consume the **frozen §15 compiler-generated Try/Template Markdown export** with complete prereqs/commands/configurations/optional steps/outcomes, not raw JSX tags or a parallel recipe renderer; include diagram/recording semantics as text. Preserve exact edition/page/recipe/package-manifest/heading provenance and map citations to correct public source/version/anchors, not to non-existent file links.

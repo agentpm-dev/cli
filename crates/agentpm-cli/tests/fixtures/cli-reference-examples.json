@@ -154,7 +154,7 @@
   [
     "agentpm",
     "install",
-    "@zack/devwork-copilot@0.1.11"
+    "@zack/devwork-copilot@0.1.12"
   ],
   [
     "agentpm",
@@ -174,7 +174,7 @@
   [
     "agentpm",
     "new",
-    "@zack/cli-automation-worker@0.1.1",
+    "@zack/cli-automation-worker@0.1.2",
     "my-project"
   ],
   [
@@ -262,18 +262,18 @@
   [
     "agentpm",
     "harness",
-    "@zack/devwork-copilot@0.1.11"
+    "@zack/devwork-copilot@0.1.12"
   ],
   [
     "agentpm",
     "harness",
-    "@zack/devwork-copilot@0.1.11",
+    "@zack/devwork-copilot@0.1.12",
     "--json"
   ],
   [
     "agentpm",
     "harness",
-    "@zack/devwork-copilot@0.1.11",
+    "@zack/devwork-copilot@0.1.12",
     "--headless",
     "--input-file",
     "task.txt",

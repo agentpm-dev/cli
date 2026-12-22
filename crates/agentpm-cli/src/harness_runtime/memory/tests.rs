@@ -10,6 +10,59 @@ use serde_json::json;
 use std::sync::{Arc, Mutex};
 use std::time::{SystemTime, UNIX_EPOCH};
 
+#[test]
+fn documented_memory_service_payloads_match_current_runtime_contracts() {
+    use super::custom::{
+        CustomMemoryLifecycleCommitResult, CustomMemoryLoadOperationStateResult,
+        CustomMemoryStoreOperationStateResult,
+    };
+
+    let examples: Value = serde_json::from_str(include_str!(
+        "../../../tests/fixtures/memory-runtime-protocol.json"
+    ))
+    .unwrap();
+    let load: CustomMemoryOperationStateRequest =
+        serde_json::from_value(examples["load_operation_state"]["request"].clone()).unwrap();
+    let stored: LocalMemoryOperationStateRow =
+        serde_json::from_value(examples["store_operation_state"]["state"].clone()).unwrap();
+    assert_eq!(load.package, stored.package);
+    assert_eq!(load.scope, stored.scope);
+    assert!(!stored.armed);
+    assert_eq!(
+        serde_json::to_value(&stored).unwrap(),
+        examples["store_operation_state"]["state"]
+    );
+    let empty: CustomMemoryLoadOperationStateResult =
+        serde_json::from_value(examples["load_result"].clone()).unwrap();
+    assert!(empty.ok && empty.state.is_none());
+    let acknowledgment: CustomMemoryStoreOperationStateResult =
+        serde_json::from_value(examples["store_result"].clone()).unwrap();
+    assert!(acknowledgment.ok);
+
+    let commit: CustomMemoryLifecycleCommitRequest =
+        serde_json::from_value(examples["commit_lifecycle"]["request"].clone()).unwrap();
+    assert_eq!(commit.operation_state, stored);
+    assert_eq!(commit.expected_sources.len(), 1);
+    assert_eq!(commit.output_writes[0].space, "summaries");
+    assert_eq!(
+        commit.source_mutations[0].operation,
+        CustomMemoryWriteOperation::Delete
+    );
+    assert_eq!(
+        commit.expected_sources[0].content_hash,
+        durable_memory_content_hash(&examples["source_content"]).unwrap()
+    );
+    assert_eq!(
+        serde_json::to_value(&commit).unwrap(),
+        examples["commit_lifecycle"]["request"]
+    );
+    let result: CustomMemoryLifecycleCommitResult =
+        serde_json::from_value(examples["commit_result"].clone()).unwrap();
+    assert!(result.ok);
+    assert_eq!(result.output_record_ids, ["summary-1"]);
+    assert_eq!(result.source_record_ids, ["note-1"]);
+}
+
 #[derive(Debug, Clone, PartialEq, Eq)]
 struct TreeEntrySnapshot {
     is_dir: bool,
