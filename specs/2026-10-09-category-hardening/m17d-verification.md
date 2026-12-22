@@ -3,7 +3,7 @@
 Builder handoff, 2026-12-21. The approved editorial work and delegated maintainer
 documentation are implemented and locally verified. Owner final visual/editorial
 acceptance and independent Claude re-review passed on 2026-12-21, with no
-additional findings after the recorded corrections. Fresh hosted CI remains open. No release, package
+additional findings after the recorded corrections. All hosted CI passed on 2026-12-21. No release, package
 publication, private-service visibility change or public v0.2 promotion occurred.
 
 ## Source and review branches
@@ -17,9 +17,9 @@ publication, private-service visibility change or public v0.2 promotion occurred
 
 The private Registry and website stay on their existing release integration
 branches. Their operational commands, settings and receipts are recorded only in
-their private `operations/m17d-verification.md` reports. The original six
-repositories' implementation edits remain local for the owner to commit/push;
-none of their existing PRs was merged by the builder.
+their private `operations/m17d-verification.md` reports. The owner merged CLI and Examples into `feature/category-hardening`; private
+service checkouts remain on that branch. Both SDKs stay on
+`docs/m17d-sdk-readme` per owner direction. No SDK main merge was performed.
 
 Public source inventory: [branches](assets/m17d-integration/branches.json),
 [editorial scope](assets/m17d-integration/editorial-scope.json), and
@@ -135,7 +135,7 @@ commit. The local Examples checkout is synchronized to that branch. See
 and [merged-source proof](assets/m17d-integration/examples-source-integrated.json).
 The updated catalog compiles to 85 complete pages; five catalog tests / 24
 subtests and 21 website SSR/catalog checks pass. The generated website fixture
-was refreshed to the same compiler snapshot. Other hosted CI remains open.
+was refreshed to the same compiler snapshot. All hosted CI passed on 2026-12-21.
 
 Public README relative targets resolve, and canonical `latest` destinations have
 corresponding staged pages. They must be checked live after edition cutover;
@@ -200,22 +200,30 @@ The cosmetic Security Privacy Policy link now uses the canonical non-www host.
 The source-owned website fixture was re-exported; **21 docs SSR/catalog checks**
 pass. Native formatting/pre-commit and final diff checks pass. Earlier full-suite
 and browser results remain baseline evidence. Independent Claude re-review passed
-with no additional findings, owner-confirmed on 2026-12-21; fresh hosted CI remains
-open.
+with no additional findings, owner-confirmed on 2026-12-21. All hosted CI
+subsequently passed, including all five Python matrix jobs.
 
 Receipts: [review follow-up](assets/m17d-integration/review-followup.json) and
 [config mutation checks](assets/m17d-integration/mypy-config-regressions.json).
 
-## Acceptance still open
+## M17D acceptance complete
 
-- Fresh hosted CI for the final changes. Owner final visual/editorial approval
-  and independent Claude re-review passed on 2026-12-21. The earlier editorial PR runs do not validate
-  these uncommitted additions; the earlier Python macOS ARM run was cancelled.
+Owner visual/editorial approval, independent Claude re-review and all hosted CI
+passed on 2026-12-21. Python's initially queued macOS job completed successfully;
+all five matrix jobs passed at source `164652f7e862b8d0e4a40939fa6118b59352ad7f`.
+This supersedes the earlier editorial head's cancelled run. CLI and Examples are
+merged/restored on `feature/category-hardening`; private services remain there.
+Node and Python SDKs stay on `docs/m17d-sdk-readme` per owner direction.
+
+See [CI receipt](assets/m17d-integration/hosted-ci-passed.json) and
+[checkout restoration](assets/m17d-integration/merged-and-restored.json).
+
+## Release work outside M17D
+
 - Release Band 6: next unique CLI/SDK versions, published distribution/native
   platform checks (including the Windows license archive), real auth/OAuth,
   deployed support/feedback checks, live canonical/deep links, Knowledge source
   freeze and explicit v0.2 promotion. Existing published artifacts stay immutable.
 
-These gates remain distinct from completed builder verification and owner approval.
-Independent Claude re-review passed without additional findings; final
-acceptance/release closure awaits hosted CI and the remaining integration gates.
+M17D is complete. These release gates remain separate; no package publication,
+production promotion or Stage 2 release signoff occurred in this milestone.

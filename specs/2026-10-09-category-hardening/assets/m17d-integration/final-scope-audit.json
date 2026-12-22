@@ -127,7 +127,7 @@
     ],
     "unaffected_entries": 38,
     "package_versions_and_statuses_unchanged": true,
-    "release_gate": "Source integration complete: all 14 selected/paired Template subtree hashes match the tested source; other hosted CI and final cutover remain separate.",
+    "release_gate": "Source integration and all M17D reviews/CI complete. Public cutover remains Release Band 6/M17F.",
     "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31"
   },
   "public_readme_links": [
@@ -726,7 +726,7 @@
   "remaining_reviews": {
     "owner_final": true,
     "claude": true,
-    "fresh_hosted_ci": false
+    "fresh_hosted_ci": true
   },
   "owner_final_approval": {
     "passed": true,
@@ -753,5 +753,7 @@
     "complete": true,
     "merge_commit": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "receipt": "examples-source-integrated.json"
-  }
+  },
+  "milestone_status": "complete",
+  "checkout_closeout_receipt": "merged-and-restored.json"
 }

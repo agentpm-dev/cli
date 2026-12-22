@@ -39,7 +39,9 @@
   },
   "website_fixture_digest": "fd833f73af8d814540fdadea56cc019aa623aa5b1f73511b720f7c1a7db1fdac",
   "independent_rereview": "passed",
-  "hosted_ci": "pending",
+  "hosted_ci": "passed",
   "rereview_confirmed_on": "2026-12-21",
-  "additional_findings": []
+  "additional_findings": [],
+  "ci_confirmed_on": "2026-12-21",
+  "milestone_status": "complete"
 }

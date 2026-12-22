@@ -1,0 +1,30 @@
+{
+  "confirmed_on": "2026-12-21",
+  "scope": "Owner merged CLI and Examples into category-hardening; private service repos already on release branches. SDK docs branches retained per owner direction. No new branch, SDK main merge, publication or promotion.",
+  "public_checkouts": {
+    "agentpm": {
+      "branch": "feature/category-hardening",
+      "head": "d8dca4b9fabf9b070795b4d6b508bd47dbd4e461",
+      "clean_before_closeout": false
+    },
+    "agentpm-sdk-node": {
+      "branch": "docs/m17d-sdk-readme",
+      "head": "0a25525691955c089f276007f79bfdff0e5fc82e",
+      "clean_before_closeout": true
+    },
+    "agentpm-sdk-python": {
+      "branch": "docs/m17d-sdk-readme",
+      "head": "164652f7e862b8d0e4a40939fa6118b59352ad7f",
+      "clean_before_closeout": true
+    },
+    "agentpm-examples": {
+      "branch": "feature/category-hardening",
+      "head": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+      "clean_before_closeout": true
+    }
+  },
+  "cli_restored_from_reviewed_source": "56ddc554e06040b68d5e43f16e0a7612bacdbdfb",
+  "cli_merged_tree_identical": true,
+  "all_ci_passed": true,
+  "ci_receipt": "hosted-ci-passed.json"
+}

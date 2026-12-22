@@ -1,0 +1,46 @@
+{
+  "milestone": "M17D",
+  "confirmed_on": "2026-12-21",
+  "status": "passed",
+  "basis": "Owner confirmed CLI, Registry, website, Node SDK and Examples CI passed; Python run and all five jobs independently read as success, then owner confirmed.",
+  "python": {
+    "run_id": 50956817996,
+    "url": "https://github.com/agentpm-dev/sdk-python/actions/runs/50956817996",
+    "head_sha": "164652f7e862b8d0e4a40939fa6118b59352ad7f",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 157309450547,
+        "name": "test-lint-build (macos-latest, 3.11)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157309450963,
+        "name": "test-lint-build (ubuntu-latest, 3.12)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157309451001,
+        "name": "test-lint-build (macos-15-intel, 3.11)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157309451057,
+        "name": "test-lint-build (ubuntu-latest, 3.11)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157309451133,
+        "name": "test-lint-build (windows-latest, 3.11)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "sdk_checkout_policy": "Keep Node and Python SDKs on docs/m17d-sdk-readme; no category-hardening branch creation or main merge."
+}
