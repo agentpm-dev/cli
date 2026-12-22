@@ -1,0 +1,283 @@
+{
+  "heads": {
+    "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
+    "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
+    "agentpm-web": "a16ee4acb059af26fe89ed1d98db7da45591e9c7",
+    "agentpm-examples": "d536a73426f3083c097ad3ae42daf608e49ba258",
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437"
+  },
+  "source_identity": "Head commits plus uncommitted integration; exact compiled page hashes and recording file digests identify tested content.",
+  "revision": "m17c-batch6-run-integrate-001",
+  "edition_digest": "e1ae4ee996d0ad93fdfefeb5af1efa58aae12af0b99ea3a16cf5389b6c9a0312",
+  "page_count": 85,
+  "remaining_scaffolds": 42,
+  "checkpoint_a": {
+    "run.choose-integration": {
+      "slug": "run/choose-integration",
+      "type": "guide",
+      "sha256": "8f36d8e4d8d202aed06f45fe21a86820f983d5395454ad9c4b31750d4efa8d4a",
+      "headings": [
+        {
+          "id": "choose-an-integration-approach",
+          "text": "Choose an integration approach",
+          "level": 1,
+          "source": "run/choose-integration.mdx",
+          "line": 1
+        },
+        {
+          "id": "start-with-the-goal",
+          "text": "Start with the goal",
+          "level": 2,
+          "source": "run/choose-integration.mdx",
+          "line": 7
+        },
+        {
+          "id": "call-one-tool-without-harness",
+          "text": "Call one Tool without Harness",
+          "level": 2,
+          "source": "run/choose-integration.mdx",
+          "line": 23
+        },
+        {
+          "id": "call-the-same-tool-from-application-code",
+          "text": "Call the same Tool from application code",
+          "level": 2,
+          "source": "run/choose-integration.mdx",
+          "line": 66
+        },
+        {
+          "id": "run-an-agent-packages-loop",
+          "text": "Run an Agent Package's Loop",
+          "level": 2,
+          "source": "run/choose-integration.mdx",
+          "line": 72
+        },
+        {
+          "id": "what-to-explore-next",
+          "text": "What to explore next",
+          "level": 2,
+          "source": "run/choose-integration.mdx",
+          "line": 76
+        }
+      ]
+    },
+    "run.harness": {
+      "slug": "run/harness",
+      "type": "guide",
+      "sha256": "b316b432cdd5d1b788a504809b2cc6e5a954ae0ae1770f6ede62fc1256f17239",
+      "headings": [
+        {
+          "id": "run-with-harness",
+          "text": "Run with Harness",
+          "level": 1,
+          "source": "run/harness.mdx",
+          "line": 1
+        },
+        {
+          "id": "choose-how-to-run",
+          "text": "Choose how to run",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 7
+        },
+        {
+          "id": "create-a-workspace-for-an-agent-package",
+          "text": "Create a workspace for an Agent Package",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 17
+        },
+        {
+          "id": "1-check-readiness-before-any-execution",
+          "text": "1. Check readiness before any execution",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 40
+        },
+        {
+          "id": "2-run-interactively",
+          "text": "2. Run interactively",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 52
+        },
+        {
+          "id": "3-run-one-headless-task",
+          "text": "3. Run one headless task",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 62
+        },
+        {
+          "id": "4-let-an-application-host-harness",
+          "text": "4. Let an application host Harness",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 73
+        },
+        {
+          "id": "learn-to-interpret-the-run",
+          "text": "Learn to interpret the Run",
+          "level": 2,
+          "source": "run/harness.mdx",
+          "line": 79
+        }
+      ]
+    },
+    "run.understand-runs": {
+      "slug": "run/understand-runs",
+      "type": "concept",
+      "sha256": "f7bc45a3d7eff83b43170ce7e9c34c1bedb06c95a20be25ed9bb3c8b6433ffdc",
+      "headings": [
+        {
+          "id": "understand-runs",
+          "text": "Understand Runs",
+          "level": 1,
+          "source": "run/understand-runs.mdx",
+          "line": 1
+        },
+        {
+          "id": "one-session-can-contain-multiple-runs",
+          "text": "One Session can contain multiple Runs",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 7
+        },
+        {
+          "id": "what-does-a-real-run-produce",
+          "text": "What does a real Run produce?",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 32
+        },
+        {
+          "id": "capture-a-real-multi-run-session",
+          "text": "Capture a real multi-Run Session",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 45
+        },
+        {
+          "id": "the-observed-session",
+          "text": "The observed Session",
+          "level": 3,
+          "source": "run/understand-runs.mdx",
+          "line": 62
+        },
+        {
+          "id": "full-session-event-trace",
+          "text": "Full Session event trace",
+          "level": 3,
+          "source": "run/understand-runs.mdx",
+          "line": 75
+        },
+        {
+          "id": "compare-the-reports",
+          "text": "Compare the reports",
+          "level": 3,
+          "source": "run/understand-runs.mdx",
+          "line": 158
+        },
+        {
+          "id": "reproduce-the-capture",
+          "text": "Reproduce the capture",
+          "level": 3,
+          "source": "run/understand-runs.mdx",
+          "line": 356
+        },
+        {
+          "id": "what-state-continues-between-runs",
+          "text": "What state continues between Runs?",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 651
+        },
+        {
+          "id": "approvals-limits-and-terminal-states",
+          "text": "Approvals, limits and terminal states",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 659
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "run/understand-runs.mdx",
+          "line": 665
+        }
+      ]
+    },
+    "run.configure-harness": {
+      "slug": "run/configure-harness",
+      "type": "guide",
+      "sha256": "b67157af4eeb30b72f207b75a1b381bfb171e35a2d7039c1c1006bb101e9c5f6",
+      "headings": [
+        {
+          "id": "configure-harness",
+          "text": "Configure Harness",
+          "level": 1,
+          "source": "run/configure-harness.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-start-with-the-smallest-valid-configuration",
+          "text": "1. Start with the smallest valid configuration",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 7
+        },
+        {
+          "id": "2-read-preflight-not-just-an-error-banner",
+          "text": "2. Read preflight, not just an error banner",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 45
+        },
+        {
+          "id": "3-know-which-setting-belongs-where",
+          "text": "3. Know which setting belongs where",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 64
+        },
+        {
+          "id": "4-try-a-provider-that-needs-no-api-key",
+          "text": "4. Try a provider that needs no API key",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 75
+        },
+        {
+          "id": "5-add-advanced-features-when-required",
+          "text": "5. Add advanced features when required",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 81
+        },
+        {
+          "id": "if-preflight-fails",
+          "text": "If preflight fails",
+          "level": 2,
+          "source": "run/configure-harness.mdx",
+          "line": 90
+        }
+      ]
+    }
+  },
+  "legacy_routes": 59,
+  "legacy_fragments": 715,
+  "ledger_source_rows": 58,
+  "retention_sources": 3,
+  "retention_sections": 36,
+  "all_approved_batches_1_to_5_v01_recipes_recordings_unchanged": true,
+  "scope": "Checkpoint A only; B/C/D remain drafts. Preview repairs removed one unregistered C diagram marker and repaired draft/current/historical links to allow whole-edition compilation; their full retention review remains later.",
+  "runtime": "Published CLI 0.1.48 for public Tool install/run. Local candidate CLI containing already-authorized Batch 2 identity/Template fixes for Session and Harness surfaces, npm Node SDK 0.1.18; exact build hash in recording provenance. Release Band 6 still owns shipping those existing fixes.",
+  "publication": "No paid or external model/provider calls, package publication, billing changes, external writes or docs promotion. Real public Registry installs/reads and local deterministic provider callbacks were exercised.",
+  "owner_visual_editorial_approval": {
+    "date": "2026-12-17",
+    "status": "passed",
+    "scope": "All four A pages after final owner refinements. These page hashes are the accepted baseline for later checkpoints."
+  }
+}

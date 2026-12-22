@@ -1,0 +1,42 @@
+[
+  {
+    "check": "black",
+    "exit_code": 0
+  },
+  {
+    "check": "isort",
+    "exit_code": 0
+  },
+  {
+    "check": "flake8",
+    "exit_code": 0
+  },
+  {
+    "check": "pylint",
+    "exit_code": 0
+  },
+  {
+    "check": "mypy",
+    "exit_code": 0
+  },
+  {
+    "check": "bandit",
+    "exit_code": 0
+  },
+  {
+    "check": "pyupgrade",
+    "exit_code": 0
+  },
+  {
+    "check": "trailing_whitespace_fixer",
+    "exit_code": 0
+  },
+  {
+    "check": "end_of_file_fixer",
+    "exit_code": 0
+  },
+  {
+    "check": "check_merge_conflict",
+    "exit_code": 0
+  }
+]

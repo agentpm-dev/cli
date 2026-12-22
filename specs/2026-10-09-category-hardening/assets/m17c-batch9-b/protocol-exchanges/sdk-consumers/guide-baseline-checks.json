@@ -1,0 +1,24 @@
+[
+  {
+    "name": "node-guide-baseline-real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-1bvtmtfl/node/consumer.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-1bvtmtfl/node",
+    "exit": 0,
+    "stdout": "{\"status\":\"ended\",\"terminal\":\"ended\",\"phases\":[\"reason\",\"act\",\"reflect\"]}\n",
+    "stderr": ""
+  },
+  {
+    "name": "python-guide-baseline-real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-1bvtmtfl/python/consumer.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-1bvtmtfl/python",
+    "exit": 0,
+    "stdout": "{\"status\": \"ended\", \"terminal\": \"ended\", \"phases\": [\"reason\", \"act\", \"reflect\"]}\n",
+    "stderr": ""
+  }
+]

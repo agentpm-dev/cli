@@ -1,0 +1,85 @@
+{
+  "milestone": "M17B Part 2",
+  "date": "2026-12-13",
+  "scope": "Renderer/platform only; no public v0.2 promotion or full content rewrite.",
+  "baseline_commits": {
+    "agentpm-web": "5112c04255110fc2991844c94434cc8617ba3181",
+    "agentpm-api": "5c54dd149d415d18dec09d3877f4ba4e72974d68",
+    "agentpm": "a38c8a0ac09abc94ba455cc430a223eafa6df970"
+  },
+  "edition": {
+    "version": "v0.2",
+    "source_digest": "809730d50546a90f3fc88523c46d19b52bb02150bf78efb27b7481db07a5a536",
+    "pages": 86,
+    "root_groups": 9,
+    "unfinished_scaffolds": 80,
+    "public_latest": "v0.1",
+    "publication_state": "staged"
+  },
+  "checks": {
+    "web_tests": {
+      "passed": 1196,
+      "files": 151
+    },
+    "api_full": {
+      "passed": 1106,
+      "skipped": 235,
+      "subtests": 623
+    },
+    "docs_postgresql_psycopg": {
+      "passed": 50,
+      "subtests": 401
+    },
+    "web_typecheck": "passed",
+    "web_lint": "passed with five existing warnings",
+    "production_build": "passed in isolated copy using CI placeholder configuration",
+    "prettier": "passed on all changed web source/fixtures",
+    "python_hooks": "Black/isort/flake8/pylint/Bandit/pyupgrade and narrow mypy passed; full import-following mypy not clean (see report)",
+    "browser": {
+      "combinations": 24,
+      "page_visits": 144,
+      "engines": ["Chromium (Chrome channel)", "WebKit", "Firefox"],
+      "widths": [1440, 768, 390, 320],
+      "javascript": [true, false],
+      "boundary": "Isolated real SSR/interactive components, not authenticated production browser routing."
+    },
+    "docs_postgresql_psycopg2": {
+      "passed": 50,
+      "subtests": 401
+    },
+    "broad_import_following_mypy": {
+      "errors": 38,
+      "files": 19,
+      "scope": "unmodified imported modules/type stubs; not a passing whole-repo check"
+    }
+  },
+  "pending": [
+    "Real deployment checks and explicit publication in later gate",
+    "80 unfinished scaffold pages authored in M17C"
+  ],
+  "secrets": "No credentials or authenticated browser state included.",
+  "owner_visual_acceptance": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "scope": "Visual inspection; unfinished catalog content remains M17C."
+  },
+  "claude_review": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "remaining_findings": 0
+  },
+  "owner_assistive_technology_acceptance": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation"
+  },
+  "status": "complete",
+  "hosted_ci": {
+    "status": "passed",
+    "date": "2026-12-13",
+    "source": "Owner statement in conversation",
+    "run_or_sha_independently_fetched": false
+  }
+}

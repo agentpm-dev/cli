@@ -1,0 +1,47 @@
+{
+  "checked_via": "GitHub connector repository metadata and default-branch commit reads",
+  "repositories": [
+    {
+      "repo": "agentpm-dev/cli",
+      "visibility": "public",
+      "default_branch": "main",
+      "default_head": "b34628912ab5ce4a5777aa9fa8d276ef680e7250",
+      "default_subject": "Merge pull request #139 from agentpm-dev/feature/category-hardening"
+    },
+    {
+      "repo": "agentpm-dev/registry",
+      "visibility": "private",
+      "default_branch": "main",
+      "default_head": "e74f5e4d300acef82f8dbbc57565e2296bfaa4a2",
+      "default_subject": "Merge pull request #148 from agentpm-dev/feature/category-hardening"
+    },
+    {
+      "repo": "agentpm-dev/website",
+      "visibility": "private",
+      "default_branch": "main",
+      "default_head": "44566820488bfebdb4f715ccc7a14e66866687a6",
+      "default_subject": "Merge pull request #166 from agentpm-dev/feature/category-hardening"
+    },
+    {
+      "repo": "agentpm-dev/agentpm-examples",
+      "visibility": "public",
+      "default_branch": "main",
+      "default_head": "6777a1d903e3c1d4ccfb1b6f3534527943ca31db",
+      "default_subject": "Merge pull request #44 from agentpm-dev/feature/category-hardening"
+    },
+    {
+      "repo": "agentpm-dev/sdk-node",
+      "visibility": "public",
+      "default_branch": "main",
+      "default_head": "dd2a6e4302841b500f045e21dc10398ff84d206e",
+      "default_subject": "Merge pull request #39 from agentpm-dev/feature/category-hardening"
+    },
+    {
+      "repo": "agentpm-dev/sdk-python",
+      "visibility": "public",
+      "default_branch": "main",
+      "default_head": "5d426077bec0c935d810f270d2e55fdb3b6a1a60",
+      "default_subject": "Merge pull request #35 from agentpm-dev/feature/category-hardening"
+    }
+  ]
+}

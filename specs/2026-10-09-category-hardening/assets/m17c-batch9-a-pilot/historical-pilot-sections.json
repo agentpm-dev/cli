@@ -1,0 +1,308 @@
+[
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "whoami",
+    "fragment": "whoami",
+    "source_text": "# whoami\n\nCheck the current authentication status and token scopes.\n\n",
+    "sha256": "e0dda9379e5a55924777779408a85ac879e349d5325bef95b1aca62b35a56049",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#agentpm-whoami",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "Overview",
+    "fragment": "overview",
+    "source_text": "## Overview\n\n`agentpm whoami` verifies your credentials against the registry and prints the authenticated user and scopes. If no token is provided/resolved, it prints a helpful message and exits successfully (status 0).\n\n",
+    "sha256": "b7163d3d44b33e99ddbcd496f289679d6e508b05fd57597339a2a4e5bfd2260d",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#agentpm-whoami",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "Command synopsis",
+    "fragment": "command-synopsis",
+    "source_text": "### Command synopsis\n```bash\nagentpm whoami [--token <PAT>]\n```\n\n",
+    "sha256": "c4b68aa4b1dd71eaa5386eb0092cd61752df48b371e489e22b91b9a7f7c20963",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#synopsis",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "Arguments",
+    "fragment": "arguments",
+    "source_text": "### Arguments\n- **`--token <PAT>` (env: `AGENTPM_TOKEN`)**. Personal Access Token for headless auth (overrides env/file).\n\n<Callout type=\"info\" title=\"Token resolution order\">\n    flag (--token) > env (AGENTPM_TOKEN) > token file (written by agentpm login).\n</Callout>\n\n",
+    "sha256": "0f2dce282683082d34f82f831dba6599cb1b806f42fc90e35ddf4c339f8687ad",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#options",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "Examples",
+    "fragment": "examples",
+    "source_text": "## Examples\n\n**Logged in (valid token)**:\n```bash\nagentpm whoami\n\u2705  Logged in as you@example.com ([\"packages:publish\"])\n```\n\n**Not authenticated (no token found)**:\n```bash\nagentpm whoami\nNot authenticated. Set AGENTPM_TOKEN or pass --token, or run `agentpm login --paste`.\n```\n\n**Invalid/expired token**:\n```bash\nagentpm whoami\nError: Credentials rejected while trying to check authentication. Check that your PAT is valid and unrevoked; update AGENTPM_TOKEN, pass --token, or run `agentpm login --paste`.\n```\n\nValid authentication and the no-token informational result exit `0`. Rejected\ncredentials, connection failures, and other registry failures exit `1`; invalid\ncommand usage exits `2`.\n\n",
+    "sha256": "a98ee530dec89e694da8fc84b831c3db0de6a7b2614dbdf05f23e9898380f20c",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#examples",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "heading": "Registry connection failures",
+    "fragment": "registry-connection-failures",
+    "source_text": "## Registry connection failures\n\nRegistry-backed commands such as `install`, `export --skill`, `new`, `publish`,\n`login`, and namespace signer operations use the same connection-error format.\nThe message names the operation and server, distinguishes connection failures\nfrom timeouts, and suggests checking the network and registry address before retrying.\nInternal API endpoint paths are not the primary error message.\n\nFor underlying transport causes, enable debug logging for the CLI, for example\n`RUST_LOG=agentpm=debug agentpm whoami`. Normal errors remain concise; debug output\ndoes not include signed download/upload URLs from the formatter.",
+    "sha256": "4ddc64881bccb57dc7de39114249513e22faeb0c35e7f545543ab4410763ffdc",
+    "mapped_destination": "/docs/v0.2/reference/cli/whoami#errors-and-exit-status",
+    "disposition": "Identity/scopes, precedence, informational no-token exit and rejection/transport errors retained in Whoami/index. Detailed Login flags remain A full."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "knowledge",
+    "fragment": "knowledge",
+    "source_text": "# knowledge\n\nBuild and validate local `kind: \"knowledge\"` packages.\n\n",
+    "sha256": "83cf29cbcd3cfd67499040a016ba258bdd13645420b156afefbccbcbe9ea7f96",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Overview",
+    "fragment": "overview",
+    "source_text": "## Overview\n\n`agentpm knowledge` exposes the local developer loop for Knowledge artifacts:\n\n- `agentpm knowledge build` validates the selected Knowledge mode, computes derived metadata, and rewrites `agent.json`\n- `agentpm knowledge inspect` validates and displays local or installed Knowledge metadata\n- `agentpm knowledge query` performs exact local search for built vector-mode Knowledge artifacts when a query vector is provided directly or produced by an embedding command adapter\n\n",
+    "sha256": "f268e6b925428810e0367f334453d7a4e1a0ed08ee02da3a0f5a0baf2fc04870",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Command synopsis",
+    "fragment": "command-synopsis",
+    "source_text": "### Command synopsis\n\n```bash\nagentpm knowledge build [--manifest <path>]\nagentpm knowledge inspect <path-or-package> [--json]\nagentpm knowledge query <path-or-package> [query text] [--vector-json <file|->] [--embedding-command <cmd>] [--top-k <n>] [--score-threshold <f64>] [--json] [--include-text] [--include-metadata]\n```\n\n",
+    "sha256": "9c778f366a21515863364216f681970902f6d06b265127b40333de7baea410cd",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#synopsis",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Subcommands",
+    "fragment": "subcommands",
+    "source_text": "### Subcommands\n\n- **`build`**. Validate the local Knowledge package and update derived metadata in `agent.json`.\n- **`inspect`**. Validate and display metadata for a local or installed Knowledge package.\n- **`query`**. Run exact local vector search against a built vector-mode Knowledge package.\n\n",
+    "sha256": "70c8208544fa4a2992472947e4a40fb8ca20f4b47e7706f607a6c286156b46c6",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#subcommands",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "agentpm knowledge build",
+    "fragment": "agentpm-knowledge-build",
+    "source_text": "## `agentpm knowledge build`\n\n`agentpm knowledge build` resolves the package root from the manifest path, requires an explicit supported `standard`, validates canonical standalone APDS rules, checks that `kind` is `knowledge`, and then branches by `knowledge.mode`. Missing or unsupported declarations fail before build output is written. Use [local manifest migration](lint#older-local-manifests) to upgrade an older authored file; there is no legacy build bypass.\n\n",
+    "sha256": "dc1c19dd5fbbfd0d4ed60db4296cee3da864fd2a56083872cdf0d9fe1bdf3388",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Context mode",
+    "fragment": "context-mode",
+    "source_text": "### Context mode\n\nFor `mode: \"context\"`, the command:\n\n- requires at least one declared `knowledge.documents[]` entry\n- validates every declared document path\n- computes per-document `bytes` and `sha256`\n- computes `knowledge.context.content_hash` from the declared document payloads in declaration order using a deterministic aggregate hash\n- writes:\n  - `knowledge.context.document_count`\n  - `knowledge.context.total_bytes`\n  - `knowledge.context.content_hash`\n\n",
+    "sha256": "00c1e1df59fad83ce2af1aae162d112ca26a884d8e7c9e91a39d84059c36f8a6",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Vector mode",
+    "fragment": "vector-mode",
+    "source_text": "### Vector mode\n\nFor `mode: \"vector\"`, the command:\n\n- validates `knowledge/chunks.jsonl`\n- validates `knowledge/sources.jsonl`\n- validates the declared raw little-endian float32 vector file\n- verifies vector count matches chunk count\n- computes `knowledge.corpus.content_hash` from the canonical chunks and sources file bytes in deterministic labeled order\n- computes `knowledge.embedding.vectors_hash` from the raw vector file bytes\n- writes:\n  - `knowledge.corpus.chunk_count`\n  - `knowledge.corpus.source_count`\n  - `knowledge.corpus.content_hash`\n  - `knowledge.embedding.vector_count`\n  - `knowledge.embedding.vectors_hash`\n- generates or refreshes:\n  - `knowledge/indexes/default/metadata.json`\n- updates `knowledge.indexes[]` with the default `agentpm-local` index entry\n\nThe generated `metadata.json` records the local index build details, including:\n\n- `format_version`\n- `algorithm`\n- `metric`\n- `normalized`\n- `source_corpus_hash`\n- `source_chunks_hash`\n- `source_sources_hash`\n- `source_vectors_hash`\n- canonical `chunks_path`, `sources_path`, and `vectors_path`\n- `dimensions`, `chunk_count`, `source_count`, and `vector_count`\n\nThe local index does not duplicate the canonical vectors or emit a separate row-to-chunk map. Query should treat:\n\n- `knowledge/chunks.jsonl`\n- `knowledge/sources.jsonl`\n- `knowledge.embedding.vectors_path`\n\nas the canonical source-of-truth payloads.\n\n",
+    "sha256": "aef9a8ef997428bcf16c4ef123d4098215439deb2e761c273a56c6aff1c85751",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Arguments",
+    "fragment": "arguments",
+    "source_text": "### Arguments\n\n- **`--manifest <path>` (default: `agent.json`)**. Path to the Knowledge manifest to build.\n\n",
+    "sha256": "8f4eb5f567cedfa2f74f7f0936c034eb5e2003d3606b8e1c06420ec5de21d415",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#options",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "agentpm knowledge inspect",
+    "fragment": "agentpm-knowledge-inspect",
+    "source_text": "## `agentpm knowledge inspect`\n\n`agentpm knowledge inspect` works for:\n\n- a package directory containing `agent.json`\n- a direct `agent.json` path\n- an installed package ref already present under `.agentpm/knowledge/...`\n\nThe command re-validates the package using the same local build-check path as publish/query, then prints current Knowledge metadata.\n\nAuthored local directories and manifest paths must explicitly declare a supported\n`standard` and pass canonical standalone APDS validation before inspection. Existing\nhistorical installed packages remain inspectable through package references,\ninstalled directory or manifest paths, and symlinks to those paths without adding\na declaration or rewriting their bytes. Inspection is read-only. Build freshness\nis checked separately from standalone APDS validity; a valid manifest can still\nhave stale derived metadata.\n\nHuman output starts with the same summary structure as Memory inspect:\n\n```text\nKnowledge: package-name@0.1.0\nTarget: .\nStatus: fresh\nManifest: agent.json\n```\n\nThe overall status is `stale` if either manifest-derived metadata or local vector\nindex metadata is stale. Kind-specific details follow, including `Manifest status`\nand, for vector packages, `Index status`. Human paths omit redundant `.` components\nand use working-directory-relative paths where possible. `--json` retains the\nexisting structured fields and full paths for automation.\n\n",
+    "sha256": "bd3b2a27185bb15d7a989959b0dd8268967ccb3b2c1f2c5dc9095cc85f41db1b",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-inspect",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Context mode",
+    "fragment": "context-mode-1",
+    "source_text": "### Context mode\n\nFor `mode: \"context\"`, inspect shows:\n\n- declared document paths\n- content types and roles when present\n- per-document `bytes` and `sha256`\n- aggregate `knowledge.context.document_count`\n- aggregate `knowledge.context.total_bytes`\n- aggregate `knowledge.context.content_hash`\n- whether the manifest\u2019s stored derived metadata is still fresh\n\n",
+    "sha256": "1db0c38b52b108b5edd3380828d574b9e53d0226400815f539f0d56390cec746",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Vector mode",
+    "fragment": "vector-mode-1",
+    "source_text": "### Vector mode\n\nFor `mode: \"vector\"`, inspect shows:\n\n- chunk count and source count\n- embedding provider/model\n- dimensions\n- metric\n- normalized flag\n- canonical vectors path and vectors hash\n- default local index path\n- local index type and algorithm\n- local index metadata freshness\n- retrieval defaults when present\n\n",
+    "sha256": "ce2410a36f4b9e15ca2331cd94ca7ddc836510317b05c8586f9bf63268e4cc52",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-build",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Arguments",
+    "fragment": "arguments-1",
+    "source_text": "### Arguments\n\n- **`<path-or-package>`**. Local package path, direct manifest path, or installed package ref such as `@zack/python-docs`.\n- **`--json`**. Emit structured JSON instead of the human-readable summary.\n\n",
+    "sha256": "ec86656a37b2c1b6e364ebb5a550e8b97233e26d8b8b6fc81bcbe6cfd625a1b8",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#options",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "agentpm knowledge query",
+    "fragment": "agentpm-knowledge-query",
+    "source_text": "## `agentpm knowledge query`\n\n`agentpm knowledge query` is currently vector-mode only.\n\n- For `mode: \"vector\"`, it validates the built manifest and local index metadata, opens the canonical declared vector file, runs exact local search, and hydrates ranked chunk/source rows from the canonical `chunks.jsonl` and `sources.jsonl` files.\n- For `mode: \"context\"`, it fails clearly because there is no vector index and the package is intended for direct context loading rather than semantic retrieval.\n\nQuery supports two vector input paths:\n\n- `--vector-json` to pass the query vector directly\n- `--embedding-command` to turn query text into a vector via a user-provided adapter command\n\n",
+    "sha256": "72b97960bfd488b73650d9d27580a5535a6949af1ec68c9a901905455709930c",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#agentpm-knowledge-query",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Query behavior",
+    "fragment": "query-behavior",
+    "source_text": "### Query behavior\n\nFor the current local exact-search implementation:\n\n- only `metric: \"cosine\"` with `normalized: true` is supported\n- vector row `N` maps to chunk line `N` in `chunks.jsonl`\n- the command validates manifest-derived counts and hashes before searching\n- the command validates `knowledge/indexes/default/metadata.json` before searching\n\n",
+    "sha256": "e61d13702fcec2222cb99cff3fdb1fdd5b1bf7282f6973cb41876041028c2863",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#behavior-and-output-2",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Arguments",
+    "fragment": "arguments-2",
+    "source_text": "### Arguments\n\n- **`<path-or-package>`**. Local package path, direct manifest path, or installed package ref such as `@zack/python-docs`.\n- **`--vector-json <file|->`**. Query vector payload as JSON from a file or stdin.\n  - The JSON may be:\n    - an array of numeric values\n    - an object with `vector` or `values`\n  - Optional object metadata such as `provider`, `model`, and `dimensions` is validated against the manifest when present.\n- **`--embedding-command <cmd>`**. Execute a command adapter that reads query text plus embedding metadata on stdin and writes vector JSON on stdout.\n  - Requires query text input.\n  - AgentPM executes argv directly rather than via a shell.\n  - Adapter stdin JSON:\n\n```json\n{\n  \"text\": \"How does auth work?\",\n  \"embedding\": {\n    \"provider\": \"openai\",\n    \"model\": \"text-embedding-3-small\",\n    \"dimensions\": 1536,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  }\n}\n```\n\n- Adapter stdout JSON:\n\n```json\n{\n  \"vector\": [0.012, -0.083, 0.44],\n  \"provider\": \"openai\",\n  \"model\": \"text-embedding-3-small\",\n  \"dimensions\": 1536\n}\n```\n\n- AgentPM validates the returned vector length and any returned provider/model/dimensions metadata against the Knowledge manifest before retrieval.\n- **`--top-k <n>`**. Number of ranked rows to return. Defaults to `knowledge.retrieval.default_top_k` when present, otherwise `5`.\n- **`--score-threshold <f64>`**. Drop results below the supplied score threshold.\n- **`--json`**. Emit structured JSON instead of the human-readable summary.\n- **`--include-text`**. Include chunk text in results.\n- **`--include-metadata`**. Include chunk/source metadata objects in results.\n\n",
+    "sha256": "f81828efc21ef5c156bc42aaeabc670b06381a4d0636bb221e23b37e4a076053",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#options",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Examples",
+    "fragment": "examples",
+    "source_text": "## Examples\n\n",
+    "sha256": "94cf66fed56b2d022ec8d84d8a417f3e7ba5b5f6ee9e00b129cdcb1404797bd3",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Build the Knowledge package in the current directory",
+    "fragment": "build-the-knowledge-package-in-the-current-directory",
+    "source_text": "### Build the Knowledge package in the current directory\n\n```bash\nagentpm knowledge build\n```\n\n",
+    "sha256": "cb719a4551162e0400c4076da104df5b597ce2422796de72555e59dfb8d24d8b",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Build from an explicit manifest path",
+    "fragment": "build-from-an-explicit-manifest-path",
+    "source_text": "### Build from an explicit manifest path\n\n```bash\nagentpm knowledge build --manifest ./agent.json\n```\n\n",
+    "sha256": "70228891b587c595f5314173b7c9275131e96938586ede2ad7a02c8ed5e1a583",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Inspect a local Knowledge package",
+    "fragment": "inspect-a-local-knowledge-package",
+    "source_text": "### Inspect a local Knowledge package\n\n```bash\nagentpm knowledge inspect .\n```\n\n",
+    "sha256": "6d964967bd327a5bebdf630aab573473cab7a08df148b0db039e4754c8f137a8",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples-1",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Inspect an installed Knowledge package",
+    "fragment": "inspect-an-installed-knowledge-package",
+    "source_text": "### Inspect an installed Knowledge package\n\n```bash\nagentpm knowledge inspect @zack/python-docs\n```\n\n",
+    "sha256": "704d05bf58fe05d51aad52de1bffe77bf05b869e008e52b3381c752194e2e7b4",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples-1",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Query a vector-mode package with a JSON vector",
+    "fragment": "query-a-vector-mode-package-with-a-json-vector",
+    "source_text": "### Query a vector-mode package with a JSON vector\n\n```bash\nagentpm knowledge query . --vector-json query.json --top-k 3 --include-text\n```\n\n",
+    "sha256": "b210b1a5fb3c7bf9259efa02c5ed0091707becaebd3d234ddeb0ea5991dbcbe0",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples-2",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Query a vector-mode package with an embedding adapter command",
+    "fragment": "query-a-vector-mode-package-with-an-embedding-adapter-command",
+    "source_text": "### Query a vector-mode package with an embedding adapter command\n\n```bash\nagentpm knowledge query . \"How does auth work?\" \\\n  --embedding-command 'python3 scripts/knowledge_openai_embeddings.py adapter' \\\n  --top-k 3 \\\n  --include-text\n```\n\n",
+    "sha256": "dd3671e946be54d40b83104c2a923ce3a0b4333cc433bf98002194b7fb6a5c70",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#examples-2",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Typical local workflow",
+    "fragment": "typical-local-workflow",
+    "source_text": "### Typical local workflow\n\n```bash\nagentpm lint\nagentpm knowledge build\nagentpm knowledge inspect .\nagentpm publish\n```\n\n",
+    "sha256": "d2d476db142e2c689ca5141d5ca990cd2c4270c1477592f3956dd5881177a4b8",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#related-reference",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Failure cases",
+    "fragment": "failure-cases",
+    "source_text": "## Failure cases\n\n`agentpm knowledge build` exits non-zero when:\n\n- the authored manifest lacks an explicit supported `standard` or violates canonical standalone APDS rules\n- the manifest is not `kind: \"knowledge\"`\n- schema validation fails\n- a declared context document is missing\n- a declared vector payload file is missing\n- chunk/source JSONL is malformed\n- chunk/source IDs are invalid or inconsistent\n- vector count does not match chunk count\n- vector byte length is not divisible by 4\n- the vector file is empty\n- a vector query is attempted against a context-mode package\n- query vector length does not match `knowledge.embedding.dimensions`\n- optional query vector metadata conflicts with the manifest\n- local index metadata is missing, stale, or unsupported\n\n",
+    "sha256": "222e589e9c364a8bfce7601d5c6a92813cc9e3d70982bb7d80a75b4ef07a266d",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#errors-and-exit-status",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "heading": "Notes",
+    "fragment": "notes",
+    "source_text": "## Notes\n\n- The command rewrites `agent.json` atomically using the CLI\u2019s existing manifest writer.\n- `build` is the local preparation step. It does not crawl content, chunk documents, or call embedding providers.\n- The generated `agentpm-local` index is an AgentPM-owned local artifact. The canonical portable data remains the declared documents or the chunks, sources, and vector file in the package.\n- `query` supports either explicit vectors via `--vector-json` or text-to-vector adapters via `--embedding-command`.\n- The repo includes an example adapter helper at `scripts/knowledge_openai_embeddings.py adapter` for local/manual testing with OpenAI embeddings.",
+    "sha256": "dd61d43e75dcce2b5b2644c4d43b12accb526bbfd5b13da673ebf05d2eea4861",
+    "mapped_destination": "/docs/v0.2/reference/cli/knowledge#related-reference",
+    "disposition": "Command options, local/installed read-only behavior, freshness and vector query semantics retained. Exact file/hash/index layouts remain C Knowledge formats; full adapter payload/bounds remain B protocols, with linked canonical guides."
+  },
+  {
+    "source": "docs/v0.1/cli/package.mdx",
+    "heading": "package",
+    "fragment": "package",
+    "source_text": "# package\n\nPublish/package preflight requires an explicit supported `standard` and validates\ncanonical standalone APDS rules using the bundled contract. Missing, malformed,\nor unsupported declarations fail even without `--strict`. This preflight does not\nestablish resolved-graph validity or Runner readiness; packaging also performs its\nexisting file and build-readiness checks.\n\n`--schema` is retained as a recognized option for compatibility but is rejected for publishing and packaging; remove it from these commands. Use `agentpm lint --schema FILE` only for non-authoritative local development checks. A CWD-relative schema cannot change preflight validation. There is no `--legacy` package flag; a [legacy lint preview](lint#older-local-manifests) cannot authorize packaging.\n\nBuild a package without authenticating or publishing:\n\n```bash\nagentpm package --strict --machine --output target/agentpm/build\n```\n\nThe command accepts `--manifest` and uses the same bundled validation rules as\n`publish`. It writes an archive and `package-build.json` together in the output\ndirectory. Keep those two files together when transferring a build between\nmachines. The descriptor's `artifact_path` is relative to its own directory.\n\nFor Python Tools with declared dependencies, prepare and review `agent.lock`\nfirst. Packaging reuses a fresh resolution from that lock; it does not refresh\nor resolve against PyPI:\n\n```bash\nagentpm publish --dry-run --refresh-python\n# Review and commit agent.lock before packaging in CI.\nagentpm package --machine\n```\n\n",
+    "sha256": "878b7e2b0479349d3236265c542d027afbcc80275bad94a26da0afebe154297a",
+    "mapped_destination": "/docs/v0.2/reference/cli/package#agentpm-package",
+    "disposition": "Command options, standalone preflight, prepared-lock reuse, descriptor and stdout/stderr/exit contract retained. Fan-in and saved-build validation have existing CI guide and A full Publish ownership; exact integrity/README/license/format contracts remain D."
+  },
+  {
+    "source": "docs/v0.1/cli/package.mdx",
+    "heading": "Build result",
+    "fragment": "build-result",
+    "source_text": "## Build result\n\nWith `--machine`, stdout contains one JSON result with `schema_version: 1`,\n`status`, `descriptor_path` and `build` on success. Progress, warnings and tracing\nremain on stderr. On failure, the JSON result contains an `error` with a message\nand typed payload `diagnostics` where applicable, and the command exits nonzero.\n\nThe `agentpm.package.build.v1` descriptor includes:\n\n- the archive filename, full `sha256:` digest, size and `tar.gz` format;\n- the concrete `build_target` identifying the packaging host;\n- the classified payload `target` for Python Tools (`any` or a concrete target);\n- canonical manifest and optional Python resolution digests;\n- typed payload/collection diagnostics;\n- publish metadata, including package kind/name/version and the manifest.\n\nLegacy packages have `target: null`; this does not claim portable compatibility.\nPython artifacts include generated `agentpm-artifact.json` and, when needed,\n`agentpm-python.json`. Python packaging also includes a discovered README and\ndeclared license text file when they are valid bounded UTF-8, even if `files`\nlists source only. The Registry derives package-page display text from verified\narchive bytes, using the first artifact in canonical target order for a release.\nAuthored `agent.json` is unchanged. Descriptors are build\noutputs, not new fields in the canonical release schema or the author lock.\n\n",
+    "sha256": "add57ded4ee916025de7895d6fa7916963a9754d1159031746511824aeb3e144",
+    "mapped_destination": "/docs/v0.2/reference/cli/package#synopsis",
+    "disposition": "Command options, standalone preflight, prepared-lock reuse, descriptor and stdout/stderr/exit contract retained. Fan-in and saved-build validation have existing CI guide and A full Publish ownership; exact integrity/README/license/format contracts remain D."
+  },
+  {
+    "source": "docs/v0.1/cli/package.mdx",
+    "heading": "Publish saved builds",
+    "fragment": "publish-saved-builds",
+    "source_text": "## Publish saved builds\n\nFor a portable Python Tool:\n\n```bash\nagentpm publish --build target/agentpm/build/package-build.json \\\n  --namespace your-namespace --sign --key-file /path/to/encrypted-author-key.json\n```\n\nSupply multiple `--build` arguments for a concrete-target release. CI should also\nrepeat `--expect-build-target <target>` for each required packaging host. Before\nany upload, the CLI checks local archive hashes and embedded metadata, matching\npackage identity/manifest/Python resolution, unique artifact targets, and exactly\nthe expected build hosts. A missing descriptor is an error. A failed matrix job\nmust prevent the publishing job from running.\n\nSaved-build publication also revalidates the descriptor's manifest against the\nsame canonical standalone rules, including its explicit supported `standard`.\nMatching digests do not exempt a descriptor from validation. If an older build\nlacks the declaration, upgrade the authored source and rebuild the bundle;\ndo not edit its descriptor or archive to bypass preflight.\n\nMatrix outputs mixing `any` with concrete targets are rejected with their typed\npath/reason diagnostics. Fix the source permissions or compatibility inputs and\nrebuild; do not drop outputs or relabel targets. Multiple portable builds with\nthe same `any` target are also duplicates: use one portable build. Distinct\nconcrete targets are valid and need not have identical archive bytes.\n\nPython Tools use one atomic new-format release, signed at release level when\n`--sign` is supplied. Agents, Node Tools and other existing package kinds keep\ntheir legacy publication format and accept one saved build. Normal local\n`agentpm publish` remains available and reuses the same archive preparation.\n\nSee [automated publishing](/docs/latest/advanced/ci-publishing) for encrypted\nsigning keys and complete GitHub Actions examples.",
+    "sha256": "e7649dabe7533d392a0e9857f5e62b1be11cc81e01229a9147a12bb5d573f41b",
+    "mapped_destination": "/docs/v0.2/reference/cli/package#publication-is-separate",
+    "disposition": "Command options, standalone preflight, prepared-lock reuse, descriptor and stdout/stderr/exit contract retained. Fan-in and saved-build validation have existing CI guide and A full Publish ownership; exact integrity/README/license/format contracts remain D."
+  }
+]

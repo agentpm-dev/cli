@@ -1,0 +1,8 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running tests/frozen_install.rs (target/debug/deps/frozen_install-594d6ac03be258e8)
+
+running 1 test
+test frozen_without_lock_fails_and_templates_still_use_new ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 20 filtered out; finished in 1.51s
+

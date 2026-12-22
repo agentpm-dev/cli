@@ -1,0 +1,155 @@
+{
+  "load_operation_state": {
+    "request": {
+      "package": "memory-test",
+      "package_version": "0.1.0",
+      "operation": "summarize_notes",
+      "scope": {
+        "user": "u-123"
+      },
+      "now": "2026-12-22T17:00:00Z"
+    }
+  },
+  "load_result": {
+    "ok": true,
+    "package": "memory-test",
+    "package_version": "0.1.0",
+    "operation": "summarize_notes",
+    "state": null
+  },
+  "store_operation_state": {
+    "request": {
+      "package": "memory-test",
+      "package_version": "0.1.0",
+      "operation": "summarize_notes",
+      "scope": {
+        "user": "u-123"
+      },
+      "now": "2026-12-22T17:00:00Z"
+    },
+    "state": {
+      "package": "memory-test",
+      "package_version": "0.1.0",
+      "operation": "summarize_notes",
+      "scope": {
+        "user": "u-123"
+      },
+      "trigger_type": "record_count",
+      "armed": false,
+      "baseline_at": null,
+      "last_completed_at": "2026-12-22T17:00:00Z",
+      "last_failed_at": null,
+      "next_eligible_at": null,
+      "last_observed_value": 1,
+      "last_failure": null,
+      "watermark": null,
+      "updated_at": "2026-12-22T17:00:00Z"
+    }
+  },
+  "store_result": {
+    "ok": true,
+    "package": "memory-test",
+    "package_version": "0.1.0",
+    "operation": "summarize_notes"
+  },
+  "commit_lifecycle": {
+    "request": {
+      "package": "memory-test",
+      "package_version": "0.1.0",
+      "operation": "summarize_notes",
+      "trigger_precondition": {
+        "ActiveCountAtLeast": {
+          "package": "memory-test",
+          "package_version": "0.1.0",
+          "space": "notes",
+          "scope": {
+            "user": "u-123"
+          },
+          "threshold": 1
+        }
+      },
+      "expected_sources": [
+        {
+          "package": "memory-test",
+          "package_version": "0.1.0",
+          "space": "notes",
+          "scope": {
+            "user": "u-123"
+          },
+          "record_id": "note-1",
+          "content_hash": "sha256:13d2f90972908a20a0240b9efc317d543bf4f8cf8dda192d7044e85006fe84cc"
+        }
+      ],
+      "output_writes": [
+        {
+          "package": "memory-test",
+          "package_version": "0.1.0",
+          "space": "summaries",
+          "space_model": "document",
+          "record_type": "summary",
+          "schema_version": "1.0.0",
+          "scope": {
+            "user": "u-123"
+          },
+          "operation": "upsert",
+          "record_id": "summary-1",
+          "content": {
+            "text": "A concise summary"
+          },
+          "provenance": {
+            "operation": "summarize_notes",
+            "source_record_ids": ["note-1"]
+          },
+          "now": "2026-12-22T17:00:00Z"
+        }
+      ],
+      "source_mutations": [
+        {
+          "package": "memory-test",
+          "package_version": "0.1.0",
+          "space": "notes",
+          "space_model": "collection",
+          "record_type": "note",
+          "schema_version": "1.0.0",
+          "scope": {
+            "user": "u-123"
+          },
+          "operation": "delete",
+          "record_id": "note-1",
+          "provenance": {},
+          "now": "2026-12-22T17:00:00Z"
+        }
+      ],
+      "operation_state": {
+        "package": "memory-test",
+        "package_version": "0.1.0",
+        "operation": "summarize_notes",
+        "scope": {
+          "user": "u-123"
+        },
+        "trigger_type": "record_count",
+        "armed": false,
+        "baseline_at": null,
+        "last_completed_at": "2026-12-22T17:00:00Z",
+        "last_failed_at": null,
+        "next_eligible_at": null,
+        "last_observed_value": 1,
+        "last_failure": null,
+        "watermark": null,
+        "updated_at": "2026-12-22T17:00:00Z"
+      },
+      "now": "2026-12-22T17:00:00Z"
+    }
+  },
+  "commit_result": {
+    "ok": true,
+    "package": "memory-test",
+    "package_version": "0.1.0",
+    "operation": "summarize_notes",
+    "output_record_ids": ["summary-1"],
+    "source_record_ids": ["note-1"]
+  },
+  "source_content": {
+    "text": "Original note"
+  }
+}

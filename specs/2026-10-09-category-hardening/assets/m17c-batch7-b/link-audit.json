@@ -1,0 +1,953 @@
+[
+  {
+    "id": "json-transform",
+    "heading_id": "transform-json-with-a-python-tool",
+    "goals": ["first-run", "standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/json-transform",
+    "template_source_uri": null,
+    "package_ref": "@zack/json-transform@0.1.2",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "run.choose-integration",
+        "preview_href": "/docs-preview/v0.2/run/choose-integration",
+        "public_href": "/docs/v0.2/run/choose-integration"
+      },
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      },
+      {
+        "page_id": "run.node",
+        "preview_href": "/docs-preview/v0.2/run/node",
+        "public_href": "/docs/v0.2/run/node"
+      },
+      {
+        "page_id": "run.python",
+        "preview_href": "/docs-preview/v0.2/run/python",
+        "public_href": "/docs/v0.2/run/python"
+      }
+    ]
+  },
+  {
+    "id": "devwork-copilot",
+    "heading_id": "run-a-repository-maintainer-agent-package",
+    "goals": ["first-run", "standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/devwork-python",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-copilot@0.1.11",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "start.try-an-agent-package",
+        "preview_href": "/docs-preview/v0.2/start/try-an-agent-package",
+        "public_href": "/docs/v0.2/start/try-an-agent-package"
+      },
+      {
+        "page_id": "start.understand-your-first-run",
+        "preview_href": "/docs-preview/v0.2/start/understand-your-first-run",
+        "public_href": "/docs/v0.2/start/understand-your-first-run"
+      },
+      {
+        "page_id": "concepts.composition",
+        "preview_href": "/docs-preview/v0.2/concepts/composition",
+        "public_href": "/docs/v0.2/concepts/composition"
+      }
+    ]
+  },
+  {
+    "id": "harness-minimal-agent",
+    "heading_id": "create-a-minimal-harness-workspace",
+    "goals": ["first-run", "templates"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-minimal-agent",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-minimal-agent",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-minimal-agent@0.1.2",
+    "guides": [
+      {
+        "page_id": "run.harness",
+        "preview_href": "/docs-preview/v0.2/run/harness",
+        "public_href": "/docs/v0.2/run/harness"
+      },
+      {
+        "page_id": "templates.workspace",
+        "preview_href": "/docs-preview/v0.2/templates/workspace",
+        "public_href": "/docs/v0.2/templates/workspace"
+      },
+      {
+        "page_id": "run.configure-harness",
+        "preview_href": "/docs-preview/v0.2/run/configure-harness",
+        "public_href": "/docs/v0.2/run/configure-harness"
+      }
+    ]
+  },
+  {
+    "id": "csv-query",
+    "heading_id": "query-csv-data",
+    "goals": ["first-run", "standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/csv-query",
+    "template_source_uri": null,
+    "package_ref": "@zack/csv-query@0.1.5",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "sentiment-analysis",
+    "heading_id": "analyze-sentiment-locally",
+    "goals": ["first-run", "standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/sentiment-analysis",
+    "template_source_uri": null,
+    "package_ref": "@zack/sentiment-analysis@0.1.6",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      },
+      {
+        "page_id": "reference.python-dependencies",
+        "preview_href": "/docs-preview/v0.2/reference/python-dependencies",
+        "public_href": "/docs/v0.2/reference/python-dependencies"
+      }
+    ]
+  },
+  {
+    "id": "markdown-chunk",
+    "heading_id": "chunk-markdown-for-retrieval",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/markdown-chunk",
+    "template_source_uri": null,
+    "package_ref": "@zack/markdown-chunk@0.1.2",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.knowledge.vector",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/vector",
+        "public_href": "/docs/v0.2/components/knowledge/vector"
+      },
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "document-convert",
+    "heading_id": "normalize-local-documents",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/document-convert",
+    "template_source_uri": null,
+    "package_ref": "@zack/document-convert@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      },
+      {
+        "page_id": "components.knowledge.context",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/context",
+        "public_href": "/docs/v0.2/components/knowledge/context"
+      }
+    ]
+  },
+  {
+    "id": "table-extract",
+    "heading_id": "extract-structured-tables",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/table-extract",
+    "template_source_uri": null,
+    "package_ref": "@zack/table-extract@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "web-page-extract",
+    "heading_id": "extract-public-webpage-content",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/web-page-extract",
+    "template_source_uri": null,
+    "package_ref": "@zack/web-page-extract@0.1.4",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "robots-aware-crawl",
+    "heading_id": "crawl-a-bounded-set-of-pages",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/robots-aware-crawl",
+    "template_source_uri": null,
+    "package_ref": "@zack/robots-aware-crawl@0.1.3",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "validate-order",
+    "heading_id": "author-a-tool-with-native-python-dependencies",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/validate-order",
+    "template_source_uri": null,
+    "package_ref": null,
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools.author",
+        "preview_href": "/docs-preview/v0.2/components/tools/author",
+        "public_href": "/docs/v0.2/components/tools/author"
+      },
+      {
+        "page_id": "reference.python-dependencies",
+        "preview_href": "/docs-preview/v0.2/reference/python-dependencies",
+        "public_href": "/docs/v0.2/reference/python-dependencies"
+      },
+      {
+        "page_id": "workflows.publish-from-ci",
+        "preview_href": "/docs-preview/v0.2/workflows/publish-from-ci",
+        "public_href": "/docs/v0.2/workflows/publish-from-ci"
+      }
+    ]
+  },
+  {
+    "id": "summarize-text",
+    "heading_id": "summarize-text-with-a-model-backed-tool",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-python/summarize-text",
+    "template_source_uri": null,
+    "package_ref": "@zack/summarize-text@0.1.11",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      },
+      {
+        "page_id": "reference.python-dependencies",
+        "preview_href": "/docs-preview/v0.2/reference/python-dependencies",
+        "public_href": "/docs/v0.2/reference/python-dependencies"
+      }
+    ]
+  },
+  {
+    "id": "translate-text",
+    "heading_id": "translate-text-through-a-node-tool",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/translate-text",
+    "template_source_uri": null,
+    "package_ref": "@zack/translate-text@0.1.5",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "github-issues",
+    "heading_id": "integrate-github-issue-actions",
+    "goals": ["standalone-components", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/github-issues",
+    "template_source_uri": null,
+    "package_ref": "@zack/github-issues@0.1.2",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      },
+      {
+        "page_id": "run.providers",
+        "preview_href": "/docs-preview/v0.2/run/providers",
+        "public_href": "/docs/v0.2/run/providers"
+      }
+    ]
+  },
+  {
+    "id": "slack-post-message",
+    "heading_id": "integrate-slack-messaging",
+    "goals": ["standalone-components", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/tools-node/slack-post-message",
+    "template_source_uri": null,
+    "package_ref": "@zack/slack-post-message@0.1.3",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.tools",
+        "preview_href": "/docs-preview/v0.2/components/tools",
+        "public_href": "/docs/v0.2/components/tools"
+      }
+    ]
+  },
+  {
+    "id": "incident-handoff-checklist",
+    "heading_id": "capture-a-reusable-incident-handoff-procedure",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/incident-handoff-checklist",
+    "template_source_uri": null,
+    "package_ref": "@zack/incident-handoff-checklist@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.skills",
+        "preview_href": "/docs-preview/v0.2/components/skills",
+        "public_href": "/docs/v0.2/components/skills"
+      }
+    ]
+  },
+  {
+    "id": "issue-triage-playbook",
+    "heading_id": "define-a-skill-that-inherits-a-tool",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/issue-triage-playbook",
+    "template_source_uri": null,
+    "package_ref": "@zack/issue-triage-playbook@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.skills",
+        "preview_href": "/docs-preview/v0.2/components/skills",
+        "public_href": "/docs/v0.2/components/skills"
+      },
+      {
+        "page_id": "concepts.composition",
+        "preview_href": "/docs-preview/v0.2/concepts/composition",
+        "public_href": "/docs/v0.2/concepts/composition"
+      }
+    ]
+  },
+  {
+    "id": "research-brief-playbook",
+    "heading_id": "compose-a-multi-tool-research-skill",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/research-brief-playbook",
+    "template_source_uri": null,
+    "package_ref": "@zack/research-brief-playbook@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.skills",
+        "preview_href": "/docs-preview/v0.2/components/skills",
+        "public_href": "/docs/v0.2/components/skills"
+      },
+      {
+        "page_id": "run.node",
+        "preview_href": "/docs-preview/v0.2/run/node",
+        "public_href": "/docs/v0.2/run/node"
+      }
+    ]
+  },
+  {
+    "id": "slack-status-update",
+    "heading_id": "author-a-confirmation-aware-status-update-skill",
+    "goals": ["standalone-components", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-packages/slack-status-update",
+    "template_source_uri": null,
+    "package_ref": "@zack/slack-status-update@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.skills",
+        "preview_href": "/docs-preview/v0.2/components/skills",
+        "public_href": "/docs/v0.2/components/skills"
+      }
+    ]
+  },
+  {
+    "id": "support-response-handbook",
+    "heading_id": "package-support-guidance-as-context-knowledge",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/support-response-handbook",
+    "template_source_uri": null,
+    "package_ref": "@zack/support-response-handbook@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.knowledge.context",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/context",
+        "public_href": "/docs/v0.2/components/knowledge/context"
+      }
+    ]
+  },
+  {
+    "id": "devwork-maintainer-guide",
+    "heading_id": "inspect-a-vector-knowledge-package",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/devwork-maintainer-guide",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-maintainer-guide@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.knowledge.vector",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/vector",
+        "public_href": "/docs/v0.2/components/knowledge/vector"
+      }
+    ]
+  },
+  {
+    "id": "support-customer-state",
+    "heading_id": "define-a-single-document-memory-blueprint",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/support-customer-state",
+    "template_source_uri": null,
+    "package_ref": "@zack/support-customer-state@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.memory",
+        "preview_href": "/docs-preview/v0.2/components/memory",
+        "public_href": "/docs/v0.2/components/memory"
+      }
+    ]
+  },
+  {
+    "id": "conversation-continuity",
+    "heading_id": "design-multi-space-conversation-memory",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/conversation-continuity",
+    "template_source_uri": null,
+    "package_ref": "@zack/conversation-continuity@0.1.2",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.memory.lifecycle",
+        "preview_href": "/docs-preview/v0.2/components/memory/lifecycle",
+        "public_href": "/docs/v0.2/components/memory/lifecycle"
+      }
+    ]
+  },
+  {
+    "id": "devwork-maintainer-state",
+    "heading_id": "define-maintainer-workflow-memory",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/devwork-maintainer-state",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-maintainer-state@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.memory",
+        "preview_href": "/docs-preview/v0.2/components/memory",
+        "public_href": "/docs/v0.2/components/memory"
+      }
+    ]
+  },
+  {
+    "id": "devwork-maintainer-style",
+    "heading_id": "define-a-maintainer-instruction-profile",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/devwork-maintainer-style",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-maintainer-style@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.profiles",
+        "preview_href": "/docs-preview/v0.2/components/profiles",
+        "public_href": "/docs/v0.2/components/profiles"
+      }
+    ]
+  },
+  {
+    "id": "support-response-style",
+    "heading_id": "define-a-customer-support-instruction-profile",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/profile-packages/support-response-style",
+    "template_source_uri": null,
+    "package_ref": "@zack/support-response-style@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.profiles",
+        "preview_href": "/docs-preview/v0.2/components/profiles",
+        "public_href": "/docs/v0.2/components/profiles"
+      }
+    ]
+  },
+  {
+    "id": "support-escalation-loop",
+    "heading_id": "design-a-branching-support-loop",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/support-escalation-loop",
+    "template_source_uri": null,
+    "package_ref": "@zack/support-escalation-loop@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.loops.author",
+        "preview_href": "/docs-preview/v0.2/components/loops/author",
+        "public_href": "/docs/v0.2/components/loops/author"
+      }
+    ]
+  },
+  {
+    "id": "react-loop",
+    "heading_id": "design-a-reasonactreflect-loop",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/react-loop",
+    "template_source_uri": null,
+    "package_ref": "@zack/react-loop@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.loops",
+        "preview_href": "/docs-preview/v0.2/components/loops",
+        "public_href": "/docs/v0.2/components/loops"
+      },
+      {
+        "page_id": "run.understand-runs",
+        "preview_href": "/docs-preview/v0.2/run/understand-runs",
+        "public_href": "/docs/v0.2/run/understand-runs"
+      }
+    ]
+  },
+  {
+    "id": "devwork-triage-loop",
+    "heading_id": "inspect-a-maintainer-review-and-revise-loop",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/loop-packages/devwork-triage-loop",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-triage-loop@0.1.1",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "components.loops.author",
+        "preview_href": "/docs-preview/v0.2/components/loops/author",
+        "public_href": "/docs/v0.2/components/loops/author"
+      }
+    ]
+  },
+  {
+    "id": "research-console",
+    "heading_id": "compose-an-agent-package-without-a-loop",
+    "goals": ["standalone-components", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/research-node",
+    "template_source_uri": null,
+    "package_ref": "@zack/research-console@0.1.3",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "concepts.composition",
+        "preview_href": "/docs-preview/v0.2/concepts/composition",
+        "public_href": "/docs/v0.2/concepts/composition"
+      },
+      {
+        "page_id": "run.choose-integration",
+        "preview_href": "/docs-preview/v0.2/run/choose-integration",
+        "public_href": "/docs/v0.2/run/choose-integration"
+      }
+    ]
+  },
+  {
+    "id": "ops-console",
+    "heading_id": "compose-an-incident-response-agent-package",
+    "goals": ["standalone-components"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-packages/ops-python",
+    "template_source_uri": null,
+    "package_ref": "@zack/ops-console@0.1.7",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "concepts.composition",
+        "preview_href": "/docs-preview/v0.2/concepts/composition",
+        "public_href": "/docs/v0.2/concepts/composition"
+      }
+    ]
+  },
+  {
+    "id": "cli-automation-worker",
+    "heading_id": "generate-a-daily-brief-workflow",
+    "goals": ["templates"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-cli-automation-worker",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/cli-automation-worker",
+    "package_ref": null,
+    "template_package_ref": "@zack/cli-automation-worker@0.1.1",
+    "guides": [
+      {
+        "page_id": "start.from-a-template",
+        "preview_href": "/docs-preview/v0.2/start/from-a-template",
+        "public_href": "/docs/v0.2/start/from-a-template"
+      },
+      {
+        "page_id": "templates.use",
+        "preview_href": "/docs-preview/v0.2/templates/use",
+        "public_href": "/docs/v0.2/templates/use"
+      },
+      {
+        "page_id": "templates.workspace",
+        "preview_href": "/docs-preview/v0.2/templates/workspace",
+        "public_href": "/docs/v0.2/templates/workspace"
+      }
+    ]
+  },
+  {
+    "id": "research-assistant-node",
+    "heading_id": "generate-a-node-research-assistant",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-research-node",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/research-assistant-node",
+    "package_ref": null,
+    "template_package_ref": "@zack/research-assistant-node@0.1.2",
+    "guides": [
+      {
+        "page_id": "run.node",
+        "preview_href": "/docs-preview/v0.2/run/node",
+        "public_href": "/docs/v0.2/run/node"
+      },
+      {
+        "page_id": "templates.workspace",
+        "preview_href": "/docs-preview/v0.2/templates/workspace",
+        "public_href": "/docs/v0.2/templates/workspace"
+      }
+    ]
+  },
+  {
+    "id": "triage-worker-python",
+    "heading_id": "generate-a-python-incident-triage-worker",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-ops-python",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/triage-worker-python",
+    "package_ref": null,
+    "template_package_ref": "@zack/triage-worker-python@0.1.6",
+    "guides": [
+      {
+        "page_id": "run.python",
+        "preview_href": "/docs-preview/v0.2/run/python",
+        "public_href": "/docs/v0.2/run/python"
+      },
+      {
+        "page_id": "templates.workspace",
+        "preview_href": "/docs-preview/v0.2/templates/workspace",
+        "public_href": "/docs/v0.2/templates/workspace"
+      }
+    ]
+  },
+  {
+    "id": "support-assistant-workspace",
+    "heading_id": "generate-a-multi-agent-support-workspace",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-support-assistant-workspace",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/support-assistant-workspace",
+    "package_ref": null,
+    "template_package_ref": "@zack/support-assistant-workspace@0.1.10",
+    "guides": [
+      {
+        "page_id": "templates.workspace",
+        "preview_href": "/docs-preview/v0.2/templates/workspace",
+        "public_href": "/docs/v0.2/templates/workspace"
+      },
+      {
+        "page_id": "templates.use",
+        "preview_href": "/docs-preview/v0.2/templates/use",
+        "public_href": "/docs/v0.2/templates/use"
+      },
+      {
+        "page_id": "run.python",
+        "preview_href": "/docs-preview/v0.2/run/python",
+        "public_href": "/docs/v0.2/run/python"
+      }
+    ]
+  },
+  {
+    "id": "mcp-tool-server",
+    "heading_id": "expose-a-curated-tool-set-over-mcp",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-mcp-tool-server",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/mcp-tool-server",
+    "package_ref": null,
+    "template_package_ref": "@zack/mcp-tool-server@0.1.1",
+    "guides": [
+      {
+        "page_id": "run.mcp",
+        "preview_href": "/docs-preview/v0.2/run/mcp",
+        "public_href": "/docs/v0.2/run/mcp"
+      },
+      {
+        "page_id": "templates.use",
+        "preview_href": "/docs-preview/v0.2/templates/use",
+        "public_href": "/docs/v0.2/templates/use"
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "heading_id": "host-harness-in-typescript",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-node",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-node",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-sdk-host-node@0.1.3",
+    "guides": [
+      {
+        "page_id": "run.node",
+        "preview_href": "/docs-preview/v0.2/run/node",
+        "public_href": "/docs/v0.2/run/node"
+      },
+      {
+        "page_id": "run.understand-runs",
+        "preview_href": "/docs-preview/v0.2/run/understand-runs",
+        "public_href": "/docs/v0.2/run/understand-runs"
+      },
+      {
+        "page_id": "run.configure-harness",
+        "preview_href": "/docs-preview/v0.2/run/configure-harness",
+        "public_href": "/docs/v0.2/run/configure-harness"
+      }
+    ]
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "heading_id": "host-harness-in-python",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-sdk-host-python",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-sdk-host-python",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-sdk-host-python@0.1.3",
+    "guides": [
+      {
+        "page_id": "run.python",
+        "preview_href": "/docs-preview/v0.2/run/python",
+        "public_href": "/docs/v0.2/run/python"
+      },
+      {
+        "page_id": "run.understand-runs",
+        "preview_href": "/docs-preview/v0.2/run/understand-runs",
+        "public_href": "/docs/v0.2/run/understand-runs"
+      },
+      {
+        "page_id": "run.configure-harness",
+        "preview_href": "/docs-preview/v0.2/run/configure-harness",
+        "public_href": "/docs/v0.2/run/configure-harness"
+      }
+    ]
+  },
+  {
+    "id": "devwork-langgraph",
+    "heading_id": "consume-devwork-with-langgraph",
+    "goals": ["integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/agent-app-devwork-python",
+    "template_source_uri": null,
+    "package_ref": "@zack/devwork-copilot@0.1.11",
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "run.python",
+        "preview_href": "/docs-preview/v0.2/run/python",
+        "public_href": "/docs/v0.2/run/python"
+      },
+      {
+        "page_id": "run.choose-integration",
+        "preview_href": "/docs-preview/v0.2/run/choose-integration",
+        "public_href": "/docs/v0.2/run/choose-integration"
+      },
+      {
+        "page_id": "concepts.composition",
+        "preview_href": "/docs-preview/v0.2/concepts/composition",
+        "public_href": "/docs/v0.2/concepts/composition"
+      }
+    ]
+  },
+  {
+    "id": "harness-mcp-bridge",
+    "heading_id": "import-and-export-mcp-capabilities-with-harness",
+    "goals": ["templates", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-mcp-bridge",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-mcp-bridge",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-mcp-bridge@0.1.2",
+    "guides": [
+      {
+        "page_id": "run.mcp",
+        "preview_href": "/docs-preview/v0.2/run/mcp",
+        "public_href": "/docs/v0.2/run/mcp"
+      },
+      {
+        "page_id": "run.configure-harness",
+        "preview_href": "/docs-preview/v0.2/run/configure-harness",
+        "public_href": "/docs/v0.2/run/configure-harness"
+      }
+    ]
+  },
+  {
+    "id": "skill-workflow-slack",
+    "heading_id": "export-a-starter-skill-from-an-installed-tool",
+    "goals": ["standalone-components", "integrations"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/skill-workflow-slack-post-message",
+    "template_source_uri": null,
+    "package_ref": null,
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "reference.cli.export",
+        "preview_href": "/docs-preview/v0.2/reference/cli/export",
+        "public_href": "/docs/v0.2/reference/cli/export"
+      },
+      {
+        "page_id": "components.skills",
+        "preview_href": "/docs-preview/v0.2/components/skills",
+        "public_href": "/docs/v0.2/components/skills"
+      },
+      {
+        "page_id": "run.mcp",
+        "preview_href": "/docs-preview/v0.2/run/mcp",
+        "public_href": "/docs/v0.2/run/mcp"
+      }
+    ]
+  },
+  {
+    "id": "harness-embedding-provider",
+    "heading_id": "host-an-embedding-provider-for-harness",
+    "goals": ["templates", "integrations", "advanced"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-embedding-provider",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-embedding-provider",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-embedding-provider@0.1.3",
+    "guides": [
+      {
+        "page_id": "run.providers",
+        "preview_href": "/docs-preview/v0.2/run/providers",
+        "public_href": "/docs/v0.2/run/providers"
+      },
+      {
+        "page_id": "components.knowledge.vector",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/vector",
+        "public_href": "/docs/v0.2/components/knowledge/vector"
+      }
+    ]
+  },
+  {
+    "id": "harness-provider-lab",
+    "heading_id": "build-process-backed-runtime-providers",
+    "goals": ["templates", "integrations", "advanced"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/app-harness-provider-lab",
+    "template_source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/template-packages/harness-provider-lab",
+    "package_ref": null,
+    "template_package_ref": "@zack/harness-provider-lab@0.1.3",
+    "guides": [
+      {
+        "page_id": "run.providers",
+        "preview_href": "/docs-preview/v0.2/run/providers",
+        "public_href": "/docs/v0.2/run/providers"
+      },
+      {
+        "page_id": "run.configure-harness",
+        "preview_href": "/docs-preview/v0.2/run/configure-harness",
+        "public_href": "/docs/v0.2/run/configure-harness"
+      },
+      {
+        "page_id": "reference.harness-protocols",
+        "preview_href": "/docs-preview/v0.2/reference/harness-protocols",
+        "public_href": "/docs/v0.2/reference/harness-protocols"
+      }
+    ]
+  },
+  {
+    "id": "knowledge-reference-providers",
+    "heading_id": "integrate-pinecone-or-pgvector-knowledge-retrieval",
+    "goals": ["integrations", "advanced"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/knowledge-packages/m13-reference-providers",
+    "template_source_uri": null,
+    "package_ref": null,
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "run.providers",
+        "preview_href": "/docs-preview/v0.2/run/providers",
+        "public_href": "/docs/v0.2/run/providers"
+      },
+      {
+        "page_id": "components.knowledge.vector",
+        "preview_href": "/docs-preview/v0.2/components/knowledge/vector",
+        "public_href": "/docs/v0.2/components/knowledge/vector"
+      },
+      {
+        "page_id": "reference.knowledge-formats",
+        "preview_href": "/docs-preview/v0.2/reference/knowledge-formats",
+        "public_href": "/docs/v0.2/reference/knowledge-formats"
+      }
+    ]
+  },
+  {
+    "id": "memory-reference-providers",
+    "heading_id": "integrate-postgresql-or-redis-memory-storage",
+    "goals": ["integrations", "advanced"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/memory-packages/m16-reference-providers",
+    "template_source_uri": null,
+    "package_ref": null,
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "run.providers",
+        "preview_href": "/docs-preview/v0.2/run/providers",
+        "public_href": "/docs/v0.2/run/providers"
+      },
+      {
+        "page_id": "components.memory.lifecycle",
+        "preview_href": "/docs-preview/v0.2/components/memory/lifecycle",
+        "public_href": "/docs/v0.2/components/memory/lifecycle"
+      },
+      {
+        "page_id": "reference.memory-contracts",
+        "preview_href": "/docs-preview/v0.2/reference/memory-contracts",
+        "public_href": "/docs/v0.2/reference/memory-contracts"
+      }
+    ]
+  },
+  {
+    "id": "publish-from-ci",
+    "heading_id": "automate-publishing-from-github-actions",
+    "goals": ["advanced"],
+    "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/90ad39a6e481cc86ba66e6bd921abcc72fbb35f0/publishing",
+    "template_source_uri": null,
+    "package_ref": null,
+    "template_package_ref": null,
+    "guides": [
+      {
+        "page_id": "workflows.publish-from-ci",
+        "preview_href": "/docs-preview/v0.2/workflows/publish-from-ci",
+        "public_href": "/docs/v0.2/workflows/publish-from-ci"
+      },
+      {
+        "page_id": "workflows.publish",
+        "preview_href": "/docs-preview/v0.2/workflows/publish",
+        "public_href": "/docs/v0.2/workflows/publish"
+      },
+      {
+        "page_id": "reference.release-integrity",
+        "preview_href": "/docs-preview/v0.2/reference/release-integrity",
+        "public_href": "/docs/v0.2/reference/release-integrity"
+      }
+    ]
+  }
+]

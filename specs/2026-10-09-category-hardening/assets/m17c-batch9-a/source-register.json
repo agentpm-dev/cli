@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-19",
+  "heads": {
+    "agentpm": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "agentpm-api": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3",
+    "agentpm-web": "dd3a26433032429ee0bc7b75ffcb6bc8e8ab0c21"
+  },
+  "branches": {
+    "agentpm": "docs/m17c-batch9-reference",
+    "agentpm-api": "docs/m17c-batch9-reference",
+    "agentpm-web": "feature/category-hardening"
+  },
+  "binary_version": "0.1.48 (both installed release and local candidate; version string alone does not establish source parity)",
+  "runtime": "macOS arm64",
+  "release_source_parity": [
+    {
+      "path": "crates/agentpm-cli/src/auth.rs",
+      "sha256": "b3df5661823d4c7849a6d4a52b044a32ce481466230b4b49d9a3641875113fc5",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/export.rs",
+      "sha256": "0e8af03ad4fd8ad199a37b9a4fedfe8df8e707e5deabe2c53dd4368f5c40e799",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/harness.rs",
+      "sha256": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/init.rs",
+      "sha256": "4fcf766e7981ae3fedda818643e430b0fe5b2d5150378220926d0a4f52fb8acc",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/install.rs",
+      "sha256": "3bee323a5f3b5cd1d811977e06b6e4f5e9538256645d58c007ffd04b81051d40",
+      "matches_released_v0_1_48": false
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/keys.rs",
+      "sha256": "5c09958444d0211efb717c90d224b1253a9219266009241d3417c88b6294c5b0",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/knowledge.rs",
+      "sha256": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/lint.rs",
+      "sha256": "a111360e759228ecb89662d492c3be4da93fb44da2e464a9110a4beeb849d6c4",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/login.rs",
+      "sha256": "9f9c757397d007bf063877f548787c78ee065267537d785a0e46c0edd76c7029",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/memory.rs",
+      "sha256": "f39637b80784aebd29adc86434baa4614ecc7009f0f525af7d99407f2a38e071",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/mod.rs",
+      "sha256": "6981649d0e63ab1ed331c71f91fcf4b876cdf3c52d149ef20aa43bfe66ab51ef",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/namespace.rs",
+      "sha256": "0eb9993c21d6ac9a9d0e2c61b974983e9e6e656354c495c8906264102190581d",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/new.rs",
+      "sha256": "c26e455b79f775b69c414186e0f46eb456d24fcad847223ea4019833972dba30",
+      "matches_released_v0_1_48": false
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/package.rs",
+      "sha256": "f9c47289b8da71803d21a619b3e2f4d80591352bf334e6ebc4c9041532b1463e",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/publish.rs",
+      "sha256": "bb5e353d76ed8ee2fb201a4cdcfe338dd0927be197a5eb42342502e6e60c14cf",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/run.rs",
+      "sha256": "b4f586a1a945b389b609450190bc8174fba6b9957bb888c103d2b92084ee2e94",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/serve.rs",
+      "sha256": "7f1710ce9685b0ee20e5bd97eb0212c0c68c5ba7e63648e92caa644393988794",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/commands/whoami.rs",
+      "sha256": "067b79b99ebc5a3ce72b6af26d9869f254ec96cc3fb9bec4d429b62280878fd6",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/main.rs",
+      "sha256": "e3bc2511e2edf845656becccbb8aca3635db4ddb67a6c55c3d82e4249909c000",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/manifest/apds/content.rs",
+      "sha256": "14353c371f05e867eca284debf686df47e0623cd12f59b6af21806bf1d90a2ed",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/manifest/apds/graph.rs",
+      "sha256": "f6abc08e8d695a354057578995521e377ab5d3b7af0f2152a6396ca23dad4061",
+      "matches_released_v0_1_48": true
+    },
+    {
+      "path": "crates/agentpm-cli/src/manifest/apds.rs",
+      "sha256": "d89f103273bfd0cd3cfec04d3d5ef771c86adaa37c44640b4ded94c848f6c1ad",
+      "matches_released_v0_1_48": true
+    }
+  ],
+  "paired_provenance": {
+    "schema_version": 1,
+    "source_repository": "agentpm-dev/cli",
+    "source_revision": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+    "cli_version": "0.1.48",
+    "snapshot_sha256": "a1f4e214c7701d15dc26211228397b781320bb22f2b08bfcbd2589a53bb0779d",
+    "source_path": "Parser-owner files listed and hashed in the snapshot; exporter and checked snapshot live at crates/agentpm-cli/tests/fixtures/cli-reference.json in the paired candidate.",
+    "policy": "Snapshot generated from actual Clap parser; source hashes bind all parser owners, including conditional defaults and requirements. Regenerate in CLI, sync exact bytes and source revision here, review table/snippet drift, run both gates before coordinated merge.",
+    "examples_sha256": "09dc357490506dce39f5b7d96104fe5a5ae8291226e1f33096cd6a2a6d671fa3"
+  },
+  "working_file_hashes": [
+    {
+      "path": "agentpm-api/.github/workflows/release-contract.yml",
+      "sha256": "49e25017768399764a1dc55088b664e6d75f7d8c866e1c23160f748d26cebe0e"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/_contracts/cli-reference-examples.json",
+      "sha256": "09dc357490506dce39f5b7d96104fe5a5ae8291226e1f33096cd6a2a6d671fa3"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/_contracts/cli-reference-provenance.json",
+      "sha256": "062db70cc539859b2347cbb53bab4f0fdd017ed8f5aa4c8553c4257d84cc0bdc"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/_contracts/cli-reference.json",
+      "sha256": "a1f4e214c7701d15dc26211228397b781320bb22f2b08bfcbd2589a53bb0779d"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "sha256": "0ce5d7cf8cda4c90b7638b9680e6995ceb7816bec9275354565c914aa51e929a"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/docs.manifest.json",
+      "sha256": "a098b5e0045852953104c96c652c6c8947e2a7565aca42025b8a3c6049301219"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+      "sha256": "a07cad61ef52eb704e0225fd1cb7c102a7eb4e2792de15b8daa4213388a4928e"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli.mdx",
+      "sha256": "b3b7925ceb5b3c97f8ff29c74dc6cb56ddeab0c00a205ba02139cff1fc7ed2b0"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/export.mdx",
+      "sha256": "2f3fe924bb1a847bb983a1c5d0cc371bde5f79868acd05405467c1dad3007341"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/harness.mdx",
+      "sha256": "d0f1c31d12ca009f9a13a051875a6537711b375457ff774f9a0c3aa9f27ae6e4"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/init.mdx",
+      "sha256": "cb05b0f640874ce0e5d2fb0dcf88737a3d95788978b3f47ef05be58eb2f0857d"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/install-cli.mdx",
+      "sha256": "58838720c077ab0932590698ba68b233a840c24686c9537676f5742894aefc42"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/install.mdx",
+      "sha256": "e233d3ad5c50c1338799d4c0bb0bd031c443718199ba4e0f6fae77f9f70ab8dd"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/keys.mdx",
+      "sha256": "509102d3a0c1c77e9ea67817e0813aeba5dc78c039a55d808e9e9724b5688cc2"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/knowledge.mdx",
+      "sha256": "1d0fbf6b92f0ed0c6942d02c4c882a6f9c80067328c0e2564eb946591b1bd462"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/lint.mdx",
+      "sha256": "3c52435a46d4be47f3b30734482fc5c1d18e18edee8725fc74889dbf8e20eb0e"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/login.mdx",
+      "sha256": "b6ef6c029106c352363808ee733c9081e98f2bdc67e4a63f0fcf671071b1f5fc"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/memory.mdx",
+      "sha256": "dfa1c77d5ef54e33f3d320b65de397caee1c626452570fe2d6d53dc5a8be885b"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/namespace.mdx",
+      "sha256": "0198c98ee33087318961211c888d6b89dc65c205ab37f1065a038627c29866c4"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/new.mdx",
+      "sha256": "1d09482e92b33e2c0925f4b86da2b3cbed10614fd18ce7575fbe35ddf8ae0953"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/package.blocks.json",
+      "sha256": "c717d68eef9c2a9d4baa52cf597f175227dc97bda25f420683e983ee9ea567f2"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/package.mdx",
+      "sha256": "36af2d471818663fb4ed58ee6ee1e04a5dd8972243043c05547dd41aa19e1fab"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/publish.mdx",
+      "sha256": "f9a0b2ce54df47515bf9ea22cf4a7e28d7e91b286b2d0a0cb68cd1ca2b55f7f3"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/run.mdx",
+      "sha256": "fa3a0a73e07dd6e82cd4c32f0ac76b8875d457173c09bedcc69babb1e8782dc4"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/serve.mdx",
+      "sha256": "b5a751893085210d90f91174962eb8bbfbfccc10ad2eae6b63dae97726c0c083"
+    },
+    {
+      "path": "agentpm-api/docs/v0.2/reference/cli/whoami.mdx",
+      "sha256": "ae96f44e428a548bee569fc5b687ff9e479354964a2d80a74bc38224892554f3"
+    },
+    {
+      "path": "agentpm-api/scripts/check_cli_reference.py",
+      "sha256": "8cfe6274fe8eb0bf23f3feb76fa4725a64b4f193e8879cc485991020f6920ed1"
+    },
+    {
+      "path": "agentpm-api/scripts/cli-reference.md",
+      "sha256": "221cd6fadb2f9ab291b7be6496ba40b23253a120cfd40646fccedb6a8bbda6b1"
+    },
+    {
+      "path": "agentpm-api/tests/test_cli_reference.py",
+      "sha256": "99256721e06abc21f8ea4edc173c475973b31a8baf68ffff4ee6236439202f8d"
+    },
+    {
+      "path": "agentpm-web/scripts/fixtures/accessibility.tsx",
+      "sha256": "6b3da363889fc1aaad264ad5f6c83655a2ab87fd2f979f2d2902d70eb2e7b353"
+    },
+    {
+      "path": "agentpm-web/src/components/docs/DocsArticle.tsx",
+      "sha256": "3a0d6c4e234759b04bf905a2233b59aa77d3a6dadcfd69de460a378b4adbf491"
+    },
+    {
+      "path": "agentpm-web/src/components/docs/DocsPlatform.test.tsx",
+      "sha256": "c2e3f6a8c57a78d0326fa99f97a18183edb2fdaa1be71ba564a1b7188b39594e"
+    },
+    {
+      "path": "agentpm-web/src/components/profile/NamespacePanel.test.tsx",
+      "sha256": "534118533b50a91574095edb7164be168dd242fafa0d825d7b7c0ea2e95bdd77"
+    },
+    {
+      "path": "agentpm-web/src/components/profile/NamespacePanel.tsx",
+      "sha256": "80c2039e0ea276c3b2b120627d40895bc609287c5fe891cb516cf86f3b625eaa"
+    },
+    {
+      "path": "agentpm-web/src/test-fixtures/m17b/edition.json",
+      "sha256": "859a6990102000a1816287a542a63c0805fcb8ae9a9840a84c6f5824200b0295"
+    },
+    {
+      "path": "agentpm/.github/workflows/ci.yml",
+      "sha256": "bfc1d7b2f2cf9ee1499499d981c8235604f907e99a8388cb6973e0856fd93ca3"
+    },
+    {
+      "path": "agentpm/crates/agentpm-cli/src/help_tests.rs",
+      "sha256": "c5e92547f61f5b8d5f922b09df08cd686bb29cc08f1640a3b34abde0b091d1a4"
+    },
+    {
+      "path": "agentpm/crates/agentpm-cli/tests/ci_publishing.rs",
+      "sha256": "d2592ef7196224347e03bf4c9d7a2903ff09c8c1927b8ec352fc681afce364fc"
+    },
+    {
+      "path": "agentpm/crates/agentpm-cli/tests/fixtures/cli-reference-examples.json",
+      "sha256": "09dc357490506dce39f5b7d96104fe5a5ae8291226e1f33096cd6a2a6d671fa3"
+    },
+    {
+      "path": "agentpm/crates/agentpm-cli/tests/fixtures/cli-reference.json",
+      "sha256": "a1f4e214c7701d15dc26211228397b781320bb22f2b08bfcbd2589a53bb0779d"
+    },
+    {
+      "path": "agentpm/specs/2026-10-09-category-hardening/m17c-batch8-b-verification.md",
+      "sha256": "9551edaef2b89cc79242e667df1ce6a9ac9acfc87a6f946020cc53b319570cc4"
+    },
+    {
+      "path": "agentpm/specs/2026-10-09-category-hardening/review-checklist.md",
+      "sha256": "9e83fe227b317618e9311a4de19e07ea86964821e588974edb57a77b98f48f3b"
+    },
+    {
+      "path": "agentpm/specs/2026-10-09-category-hardening/tasks.md",
+      "sha256": "3f9ab70edad81586d21859ce405ae576510014739bdc0618cd3598261dd44038"
+    },
+    {
+      "path": "agentpm/specs/2026-10-09-category-hardening/test-plan.md",
+      "sha256": "a30a774c4832ccbc723f7a21e37be14e9b98b77c52995d5eac5bbd699675ff9f"
+    }
+  ],
+  "policy": "No CLI/runtime/schema change in A. Shared native disclosure presentation is owner-requested. Existing earlier candidate fixes in new/install and Run identity remain Release Band 6 delivery requirements. No new release is claimed."
+}

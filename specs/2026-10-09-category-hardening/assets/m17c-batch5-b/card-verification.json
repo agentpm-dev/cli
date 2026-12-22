@@ -1,0 +1,18 @@
+{
+  "selected_api": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/card",
+  "anonymous": true,
+  "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+  "version": "0.1.11",
+  "markdown": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview)",
+  "latest_markdown": "[![@zack/devwork-copilot - Agent Package Card](https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/latest/card.png)](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/vlatest/overview)",
+  "image": "https://agentpackagemanager.com/packages/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/card.png",
+  "detail": "https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview",
+  "alt": "@zack/devwork-copilot - Agent Package Card",
+  "image_status": 200,
+  "png_width": 1200,
+  "png_height": 630,
+  "image_sha256": "19296c36b6f8f6f8274e35f8dc82a9ba3fa2fc89c55bcce36be10b3a1f015eaa",
+  "image_cache_control": "public, max-age=0, must-revalidate",
+  "image_etag": "\"6e58f59b22ff013f598bf9dfe837d55a6afa2acb9e51e9ee364a10b595f26794\"",
+  "provenance": "Actual anonymous public Registry projection and production share control, selected This release; no fabricated URL or independently reimplemented snippet."
+}

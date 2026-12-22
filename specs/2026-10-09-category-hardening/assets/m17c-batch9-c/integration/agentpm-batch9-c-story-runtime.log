@@ -1,0 +1,14 @@
+{
+  "commands": 55,
+  "negative_commands": 21,
+  "manifest_kinds": [
+    "agent",
+    "knowledge",
+    "loop",
+    "memory",
+    "profile",
+    "skill",
+    "template",
+    "tool"
+  ]
+}

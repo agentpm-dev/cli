@@ -1,0 +1,21 @@
+
+ RUN  v3.2.4 /Users/zackhine/projects/agentpm-project/agentpm-sdk-node
+
+tool execution timed out after 200 ms (stdout 0 bytes, stderr 0 bytes)
+Error: agentpm run --machine failed with timeout error
+preparing @fixture/tool: installed artifact target/state changed; run agentpm install again on this machine
+Error: agentpm run --machine failed with other error
+preparing @fixture/tool: managed Python environment is missing or stale for @fixture/tool@1.0.0; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages): No such file or directory (os error 2)
+Error: agentpm run --machine failed with runtime error
+preparing @fixture/tool: managed Python environment is missing or stale for @fixture/tool@1.0.0; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages): missing field `python_resolution` at line 1 column 2
+Error: agentpm run --machine failed with runtime error
+preparing @fixture/tool: managed Python environment is missing or stale for @fixture/tool@1.0.0; run `agentpm install` with the selected AGENTPM_PYTHON to provision it (use --refresh to repair damaged packages): No such file or directory (os error 2)
+Error: agentpm run --machine failed with runtime error
+ ✓ test/native-runtime.spec.ts (1 test) 2627ms
+   ✓ invokes native Python through the real CLI without provisioning at call time  2626ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  11:40:20
+   Duration  3.00s (transform 89ms, setup 0ms, collect 114ms, tests 2.63s, environment 0ms, prepare 58ms)
+

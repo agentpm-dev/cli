@@ -1,0 +1,393 @@
+[
+  {
+    "name": "all-16-pairs-strict-typescript",
+    "argv": [
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/.bin/tsc",
+      "--noEmit",
+      "--strict",
+      "--target",
+      "es2022",
+      "--module",
+      "esnext",
+      "--moduleResolution",
+      "bundler",
+      "--skipLibCheck",
+      "--types",
+      "node",
+      "--typeRoots",
+      "/Users/zackhine/projects/agentpm-project/agentpm-sdk-node/node_modules/@types",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-0.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-1.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-2.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-3.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-4.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-5.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-6.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-7.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-8.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-9.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-10.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-11.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-12.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-13.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-14.ts",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/example-15.ts"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "Create a configured client:node:construction",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/0-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/0-node",
+    "exit": 0,
+    "stdout": "not-started\n",
+    "stderr": ""
+  },
+  {
+    "name": "Create a configured client:python:construction",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/0-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/0-python",
+    "exit": 0,
+    "stdout": "not-started\n",
+    "stderr": ""
+  },
+  {
+    "name": "Start another Run:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/1-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/1-node",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": ""
+  },
+  {
+    "name": "Start another Run:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/1-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/1-python",
+    "exit": 0,
+    "stdout": "ended\n",
+    "stderr": ""
+  },
+  {
+    "name": "Handle an idle Memory operation:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/2-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/2-node",
+    "exit": 0,
+    "stdout": "memory_operation_no_active_run\n",
+    "stderr": ""
+  },
+  {
+    "name": "Handle an idle Memory operation:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/2-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/2-python",
+    "exit": 0,
+    "stdout": "memory_operation_no_active_run\n",
+    "stderr": ""
+  },
+  {
+    "name": "Observe Run events:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/3-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/3-node",
+    "exit": 0,
+    "stdout": "run_completed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Observe Run events:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/3-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/3-python",
+    "exit": 0,
+    "stdout": "run_completed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Read buffered events:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/4-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/4-node",
+    "exit": 0,
+    "stdout": "run_completed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Read buffered events:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/4-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/4-python",
+    "exit": 0,
+    "stdout": "run_completed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a model host:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/5-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/5-node",
+    "exit": 0,
+    "stdout": "true\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a model host:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/5-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/5-python",
+    "exit": 0,
+    "stdout": "True\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register an embedding host:node:transport:embedding",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/6-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/6-node",
+    "exit": 0,
+    "stdout": "CALLBACK [1,0,0]\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register an embedding host:python:transport:embedding",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/6-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/6-python",
+    "exit": 0,
+    "stdout": "CALLBACK [1.0, 0.0, 0.0]\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a Knowledge host:node:transport:knowledge",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/7-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/7-node",
+    "exit": 0,
+    "stdout": "CALLBACK {\"ok\":true,\"package\":\"@fixture/docs\",\"version\":\"1.0.0\",\"mode\":\"context_document\",\"document\":\"context.md\",\"content\":\"Local fixture context.\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a Knowledge host:python:transport:knowledge",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/7-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/7-python",
+    "exit": 0,
+    "stdout": "CALLBACK {\"ok\": true, \"package\": \"@fixture/docs\", \"version\": \"1.0.0\", \"mode\": \"context_document\", \"document\": \"context.md\", \"content\": \"Local fixture context.\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a Memory host:node:transport:memory",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/8-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/8-node",
+    "exit": 0,
+    "stdout": "true\nCALLBACK {\"ok\":true,\"package\":\"@fixture/memory\",\"package_version\":\"1.0.0\",\"space\":\"notes\",\"count\":2}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register a Memory host:python:transport:memory",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/8-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/8-python",
+    "exit": 0,
+    "stdout": "True\nCALLBACK {\"ok\": true, \"package\": \"@fixture/memory\", \"package_version\": \"1.0.0\", \"space\": \"notes\", \"count\": 2}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Inspect host registrations:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/9-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/9-node",
+    "exit": 0,
+    "stdout": "true\nmodel true\nhook true\napproval true\n",
+    "stderr": ""
+  },
+  {
+    "name": "Inspect host registrations:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/9-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/9-python",
+    "exit": 0,
+    "stdout": "True\nmodel True\nhook True\napproval True\n",
+    "stderr": ""
+  },
+  {
+    "name": "Reject a Tool call:node:transport:hook",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/10-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/10-node",
+    "exit": 0,
+    "stdout": "CALLBACK {\"decision\":\"reject\",\"reason\":\"Tool execution is disabled in this fixture.\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Reject a Tool call:python:transport:hook",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/10-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/10-python",
+    "exit": 0,
+    "stdout": "CALLBACK {\"decision\": \"reject\", \"reason\": \"Tool execution is disabled in this fixture.\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register an approval policy:node:transport:approval",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/11-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/11-node",
+    "exit": 0,
+    "stdout": "CALLBACK {\"decision\":\"deny\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Register an approval policy:python:transport:approval",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/11-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/11-python",
+    "exit": 0,
+    "stdout": "CALLBACK {\"decision\": \"deny\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Cancel an active Run:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/12-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/12-node",
+    "exit": 0,
+    "stdout": "run_failed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Cancel an active Run:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/12-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/12-python",
+    "exit": 0,
+    "stdout": "run_failed\n",
+    "stderr": ""
+  },
+  {
+    "name": "Close a Session:node:real-cli",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/13-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/13-node",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "Close a Session:python:real-cli",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/13-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/13-python",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "Serve a Knowledge process:node:process:knowledge",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/14-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/14-node",
+    "exit": 0,
+    "stdout": "{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"initialized\",\"id\":\"init\",\"service\":\"knowledge\",\"result\":{\"modes\":[\"context_document\"],\"features\":[],\"registry_id\":\"fixture-kb\",\"ready\":true}}\n{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"response\",\"id\":\"request\",\"service\":\"knowledge\",\"result\":{\"ok\":true,\"package\":\"@fixture/docs\",\"version\":\"1.0.0\",\"mode\":\"context_document\",\"document\":\"context.md\",\"content\":\"Local fixture context.\"}}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Serve a Knowledge process:python:process:knowledge",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/14-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/14-python",
+    "exit": 0,
+    "stdout": "{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"initialized\",\"id\":\"init\",\"service\":\"knowledge\",\"result\":{\"modes\":[\"context_document\"],\"features\":[],\"registry_id\":\"fixture-kb\",\"ready\":true}}\n{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"response\",\"id\":\"request\",\"service\":\"knowledge\",\"result\":{\"ok\":true,\"package\":\"@fixture/docs\",\"version\":\"1.0.0\",\"mode\":\"context_document\",\"document\":\"context.md\",\"content\":\"Local fixture context.\"}}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Serve a Memory process:node:process:memory",
+    "argv": [
+      "node",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/15-node/example.mjs"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/15-node",
+    "exit": 0,
+    "stdout": "{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"initialized\",\"id\":\"init\",\"service\":\"memory\",\"result\":{\"descriptor\":{\"space_models\":[\"collection\"],\"retrieval_modes\":[\"filter\"]},\"registry_id\":\"fixture-memory\",\"ready\":true}}\n{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"response\",\"id\":\"request\",\"service\":\"memory\",\"result\":{\"ok\":true,\"package\":\"@fixture/memory\",\"package_version\":\"1.0.0\",\"space\":\"notes\",\"count\":2}}\n",
+    "stderr": ""
+  },
+  {
+    "name": "Serve a Memory process:python:process:memory",
+    "argv": [
+      "/tmp/m17c-batch6-python-sdk/bin/python",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/15-python/example.py"
+    ],
+    "cwd": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-expanded-examples-wnl6fyp_/15-python",
+    "exit": 0,
+    "stdout": "{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"initialized\",\"id\":\"init\",\"service\":\"memory\",\"result\":{\"descriptor\":{\"space_models\":[\"collection\"],\"retrieval_modes\":[\"filter\"]},\"registry_id\":\"fixture-memory\",\"ready\":true}}\n{\"protocol\":\"agentpm-service\",\"version\":1,\"kind\":\"response\",\"id\":\"request\",\"service\":\"memory\",\"result\":{\"ok\":true,\"package\":\"@fixture/memory\",\"package_version\":\"1.0.0\",\"space\":\"notes\",\"count\":2}}\n",
+    "stderr": ""
+  }
+]

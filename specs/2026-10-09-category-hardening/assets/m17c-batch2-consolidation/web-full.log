@@ -1,0 +1,10 @@
+ ✓ src/app/namespaces/[namespaceId]/layout.test.tsx (1 test) 31ms
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 9ms
+ ✓ src/lib/package-card-renderer.test.tsx (17 tests) 2353ms
+   ✓ skill search thumbnail rasterizes as a square and downsamples to an opaque small image without external assets 356ms
+
+ Test Files  152 passed (152)
+      Tests  1233 passed (1233)
+   Start at  17:00:46
+   Duration  18.05s (transform 7.72s, setup 14.94s, collect 45.74s, tests 49.59s, environment 60.90s, prepare 10.95s)
+

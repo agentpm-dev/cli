@@ -1,0 +1,460 @@
+[
+  {
+    "id": "json-transform",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 30ms\nChecked in 0.16ms\n",
+        "seconds": 0.17
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nOK\n",
+        "seconds": 0.07
+      }
+    ]
+  },
+  {
+    "id": "csv-query",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 30ms\nChecked in 0.17ms\n",
+        "seconds": 0.17
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "seconds": 0.07
+      }
+    ]
+  },
+  {
+    "id": "sentiment-analysis",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 9 packages in 453ms\nPrepared 8 packages in 204ms\nInstalled 8 packages in 14ms\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + idna==3.22\n + python-dotenv==1.2.4\n + requests==2.34.2\n + urllib3==2.8.1\n + vadersentiment==3.3.2\n",
+        "seconds": 0.81
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.052s\n\nOK\n",
+        "seconds": 0.19
+      }
+    ]
+  },
+  {
+    "id": "markdown-chunk",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 5ms\nChecked in 0.00ms\n",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n",
+        "seconds": 0.07
+      }
+    ]
+  },
+  {
+    "id": "document-convert",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 4ms\nChecked in 0.00ms\n",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.005s\n\nOK\n",
+        "seconds": 0.08
+      }
+    ]
+  },
+  {
+    "id": "table-extract",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 3ms\nChecked in 0.00ms\n",
+        "seconds": 0.02
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n",
+        "seconds": 0.07
+      }
+    ]
+  },
+  {
+    "id": "web-page-extract",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +2\n++\nProgress: resolved 26, reused 2, downloaded 0, added 2, done\n\ndependencies:\n+ esbuild 0.24.2 (0.28.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 449ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.5
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/web-page-extract@0.1.4 test /private<workspace>/development/web-page-extract\n> node --test\n\nTAP version 13\n# Subtest: extractPageData returns normalized metadata and markdown content\nok 1 - extractPageData returns normalized metadata and markdown content\n  ---\n  duration_ms: 2.146584\n  ...\n# Subtest: webPageExtract fetches and parses a page\nok 2 - webPageExtract fetches and parses a page\n  ---\n  duration_ms: 11.000666\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 50.954291\n",
+        "stderr": "",
+        "seconds": 0.23
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/web-page-extract@0.1.4 build /private<workspace>/development/web-page-extract\n> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js\n\n",
+        "stderr": "\n  dist/index.js  7.3kb\n\n\u26a1 Done in 129ms\n",
+        "seconds": 0.98
+      }
+    ]
+  },
+  {
+    "id": "robots-aware-crawl",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +2\n++\nProgress: resolved 26, reused 2, downloaded 0, added 2, done\n\ndependencies:\n+ esbuild 0.24.2 (0.28.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 404ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.46
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/robots-aware-crawl@0.1.3 test /private<workspace>/development/robots-aware-crawl\n> node --test\n\nTAP version 13\n# Subtest: robotsAwareCrawl follows links within limits\nok 1 - robotsAwareCrawl follows links within limits\n  ---\n  duration_ms: 10.900917\n  ...\n# Subtest: robotsAwareCrawl skips disallowed URLs\nok 2 - robotsAwareCrawl skips disallowed URLs\n  ---\n  duration_ms: 0.378917\n  ...\n# Subtest: robotsAwareCrawl honors include_patterns\nok 3 - robotsAwareCrawl honors include_patterns\n  ---\n  duration_ms: 0.457375\n  ...\n# Subtest: robotsAwareCrawl honors exclude_patterns\nok 4 - robotsAwareCrawl honors exclude_patterns\n  ---\n  duration_ms: 0.546375\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 49.795458\n",
+        "stderr": "",
+        "seconds": 0.23
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/robots-aware-crawl@0.1.3 build /private<workspace>/development/robots-aware-crawl\n> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js\n\n",
+        "stderr": "\n  dist/index.js  8.3kb\n\n\u26a1 Done in 23ms\n",
+        "seconds": 1.2
+      }
+    ]
+  },
+  {
+    "id": "validate-order",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 6 packages in 379ms\nDownloading pydantic-core (1.8MiB)\n Downloaded pydantic-core\nPrepared 5 packages in 201ms\nInstalled 5 packages in 3ms\n + annotated-types==0.8.0\n + pydantic==2.11.7\n + pydantic-core==2.33.2\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n",
+        "seconds": 0.6
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.055s\n\nOK\n",
+        "seconds": 0.63
+      }
+    ]
+  },
+  {
+    "id": "summarize-text",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--python",
+          "3.11"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 20 packages in 374ms\nDownloading pydantic-core (2.0MiB)\n Downloaded pydantic-core\nPrepared 11 packages in 383ms\nInstalled 18 packages in 21ms\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpx==0.29.0\n + idna==3.22\n + jiter==0.21.0\n + openai==1.109.1\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + sniffio==1.3.1\n + tqdm==4.70.2\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n",
+        "seconds": 0.79
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.721s\n\nOK\n",
+        "seconds": 1.66
+      }
+    ]
+  },
+  {
+    "id": "translate-text",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\u2009WARN\u2009 1 deprecated subdependencies found: node-domexception@1.0.0\nPackages: +53\n+++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 77, reused 53, downloaded 0, added 53, done\n\ndependencies:\n+ esbuild 0.24.2 (0.28.2 is available)\n+ openai 4.104.0 (7.79.0 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ dotenv-cli 10.0.0 (11.1.0 is available)\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.2s using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 1.33
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/translate-text@0.1.5 build /private<workspace>/development/translate-text\n> esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js\n\n",
+        "stderr": "\n  dist/index.js  777.0kb\n\n\u26a1 Done in 55ms\n",
+        "seconds": 0.67
+      }
+    ]
+  },
+  {
+    "id": "github-issues",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +2\n++\nProgress: resolved 26, reused 2, downloaded 0, added 2, done\n\ndependencies:\n+ esbuild 0.24.2 (0.28.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 440ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.49
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/github-issues@0.1.2 test /private<workspace>/development/github-issues\n> node --test\n\nTAP version 13\n# Subtest: list_issues returns normalized issue data\nok 1 - list_issues returns normalized issue data\n  ---\n  duration_ms: 11.126375\n  ...\n# Subtest: create_issue sends title, body, and labels\nok 2 - create_issue sends title, body, and labels\n  ---\n  duration_ms: 0.309875\n  ...\n# Subtest: comment_issue normalizes comment output\nok 3 - comment_issue normalizes comment output\n  ---\n  duration_ms: 0.271375\n  ...\n# Subtest: missing token raises an auth error\nok 4 - missing token raises an auth error\n  ---\n  duration_ms: 0.241875\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 50.776875\n",
+        "stderr": "",
+        "seconds": 0.24
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/github-issues@0.1.2 build /private<workspace>/development/github-issues\n> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js\n\n",
+        "stderr": "\n  dist/index.js  6.7kb\n\n\u26a1 Done in 25ms\n",
+        "seconds": 0.76
+      }
+    ]
+  },
+  {
+    "id": "slack-post-message",
+    "scope": "Pinned source copied to an isolated standalone package directory; development dependencies installed; no external model/service calls",
+    "runs": [
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +2\n++\nProgress: resolved 26, reused 2, downloaded 0, added 2, done\n\ndependencies:\n+ esbuild 0.24.2 (0.28.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 435ms using pnpm v10.15.0\n",
+        "stderr": "",
+        "seconds": 0.49
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/slack-post-message@0.1.3 test /private<workspace>/development/slack-post-message\n> node --test\n\nTAP version 13\n# Subtest: post_message returns normalized Slack message data\nok 1 - post_message returns normalized Slack message data\n  ---\n  duration_ms: 9.269792\n  ...\n# Subtest: update_message requires ts and returns normalized output\nok 2 - update_message requires ts and returns normalized output\n  ---\n  duration_ms: 0.578375\n  ...\n# Subtest: missing token raises an auth error\nok 3 - missing token raises an auth error\n  ---\n  duration_ms: 0.335291\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 47.145833\n",
+        "stderr": "",
+        "seconds": 0.23
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> @agentpm-examples/slack-post-message@0.1.3 build /private<workspace>/development/slack-post-message\n> esbuild src/index.js --bundle --platform=node --format=esm --target=node20 --inject:require-shim.js --outfile=dist/index.js\n\n",
+        "stderr": "\n  dist/index.js  4.2kb\n\n\u26a1 Done in 30ms\n",
+        "seconds": 0.68
+      }
+    ]
+  }
+]

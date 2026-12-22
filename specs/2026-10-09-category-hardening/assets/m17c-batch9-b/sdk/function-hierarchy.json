@@ -1,0 +1,63 @@
+[
+  {
+    "page": "node",
+    "functions": [
+      "load",
+      "loadAgent",
+      "loadSkill",
+      "loadKnowledge",
+      "loadMemory",
+      "loadProfile",
+      "loadLoop",
+      "loadMemoryContract",
+      "isInterpreterMatch"
+    ],
+    "subsections_per_function": [
+      "Parameters",
+      "Returns",
+      "Errors",
+      "Example"
+    ],
+    "fence_multiset_unchanged": true,
+    "compatibility_types_source_preserved": true,
+    "before_sha256": "5d86b5659a1f073bfceabc328dac86dd9fc28508d6413040c6f0c5f80bcd4fee",
+    "after_sha256": "c2c361e9fab25c7086c6119e82e5ce36d3a0b89bdbc172e04148e3ac0ada3fdd",
+    "function_ids_unchanged": true,
+    "shared_error_target": "shared-errors",
+    "adapter_section": "removed at owner request",
+    "formatter": "pass",
+    "helper_subsections": [
+      "Parameters",
+      "Returns",
+      "Example"
+    ],
+    "helper_errors": "Omitted: no SDK-generated errors expected for string inputs"
+  },
+  {
+    "page": "python",
+    "functions": [
+      "load",
+      "load_agent",
+      "load_skill",
+      "load_knowledge",
+      "load_memory",
+      "load_profile",
+      "load_loop",
+      "load_memory_contract"
+    ],
+    "subsections_per_function": [
+      "Parameters",
+      "Returns",
+      "Errors",
+      "Example"
+    ],
+    "fence_multiset_unchanged": true,
+    "compatibility_types_source_preserved": true,
+    "before_sha256": "5717d456db7633ddad0fd6503efb24a8794fcbc75a5c246c5dce594e9e82d96e",
+    "after_sha256": "953d99c707e847c70550a87c30853f995b2773fb3009461886e3e58f1a3b3db5",
+    "function_ids_unchanged": true,
+    "shared_error_target": "shared-errors",
+    "adapter_section": "removed at owner request",
+    "formatter": "pass"
+  }
+]

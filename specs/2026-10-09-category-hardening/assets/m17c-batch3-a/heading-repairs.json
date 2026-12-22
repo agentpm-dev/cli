@@ -1,0 +1,1406 @@
+[
+  {
+    "from": "agent.json/tools#what-is-a-\u201ctool\u201d",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "what-is-a-tool"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "tools"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#inspect-and-run-a-selected-release",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "inspect-and-run-a-selected-release"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "inspect-a-selected-release"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#scaffold-a-tool",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "scaffold-a-tool"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "continue"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#field-reference-overview",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "field-reference-overview"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "a-tool-has-a-contract-and-an-implementation"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#defining-the-entrypoint",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "defining-the-entrypoint"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "a-tool-has-a-contract-and-an-implementation"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#defining-the-environment",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "defining-the-environment"
+    },
+    "current": {
+      "page_id": "reference.environment",
+      "heading_id": "tool-environment-precedence"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#defining-inputs-and-outputs-json-schema",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "defining-inputs-and-outputs-json-schema"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "defining-inputs-and-outputs-json-schema"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#1-minimal-object-with-a-required-field",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "1-minimal-object-with-a-required-field"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "1-minimal-object-with-a-required-field"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#2-optional-params-with-defaults-document-in-description",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "2-optional-params-with-defaults-document-in-description"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "2-optional-params-with-defaults-document-in-description"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#3-enums-unions-and-nullable",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "3-enums-unions-and-nullable"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "3-enums-unions-and-nullable"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#4-arrays-and-item-schemas",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "4-arrays-and-item-schemas"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "4-arrays-and-item-schemas"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#5-numbers-with-constraints-good-for-budgetslimits",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "5-numbers-with-constraints-good-for-budgetslimits"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "5-numbers-with-constraints-good-for-budgetslimits"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#6-nested-objects-and-patternproperties",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "6-nested-objects-and-patternproperties"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "6-nested-objects-and-patternproperties"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#7-discriminated-unions-advanced",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "7-discriminated-unions-advanced"
+    },
+    "current": {
+      "page_id": "reference.tool-execution",
+      "heading_id": "7-discriminated-unions-advanced"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#packaging-files",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "packaging-files"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "a-tool-has-a-contract-and-an-implementation"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#best-practices",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "best-practices"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "authoring-and-safe-interfaces"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/tools#next-steps",
+    "previous": {
+      "page_id": "components.tools",
+      "heading_id": "next-steps"
+    },
+    "current": {
+      "page_id": "components.tools",
+      "heading_id": "continue"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#what-is-a-skill",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "what-is-a-skill"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "skills"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#when-to-use-a-skill",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "when-to-use-a-skill"
+    },
+    "current": {
+      "page_id": "concepts.choose-a-component",
+      "heading_id": "tool-or-skill"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#inspect-a-selected-skill-release",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "inspect-a-selected-skill-release"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inspect-and-create-a-skill"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#scaffold-a-skill",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "scaffold-a-skill"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inspect-and-create-a-skill"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#tool-backed-example",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "tool-backed-example"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "tools-declared-by-skills"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#field-reference",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "field-reference"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inside-a-skill-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#top-level-tools",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "top-level-tools"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "tools-declared-by-skills"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#skillentrypoint-references-scripts-and-compatibility",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "skillentrypoint-references-scripts-and-compatibility"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "references-scripts-and-compatibility"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#skillentrypoint",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "skillentrypoint"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "minimal-authored-declaration"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#skillreferences",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "skillreferences"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "minimal-authored-declaration"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#skillscripts",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "skillscripts"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "references-scripts-and-compatibility"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#skillcompatibility",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "skillcompatibility"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "references-scripts-and-compatibility"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#safe-path-rules",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "safe-path-rules"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inside-a-skill-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#packaging-rules",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "packaging-rules"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inside-a-skill-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#dependency-rules",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "dependency-rules"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "tools-declared-by-skills"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/skills#typical-workflow",
+    "previous": {
+      "page_id": "components.skills",
+      "heading_id": "typical-workflow"
+    },
+    "current": {
+      "page_id": "components.skills",
+      "heading_id": "inspect-and-create-a-skill"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/knowledge#what-is-a-knowledge-package",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "what-is-a-knowledge-package"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "knowledge"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#inspect-a-selected-knowledge-release",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "inspect-a-selected-knowledge-release"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "anatomy-and-usage"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#when-to-use-knowledge",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "when-to-use-knowledge"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "knowledge"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#the-two-modes",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "the-two-modes"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#mode-context",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "mode-context"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#mode-vector",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "mode-vector"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#scaffold-a-knowledge-package",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "scaffold-a-knowledge-package"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "continue"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#context-starter",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "context-starter"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "continue"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#vector-starter",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "vector-starter"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "continue"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#field-reference",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "field-reference"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "anatomy-and-usage"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#context-mode-details",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "context-mode-details"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#vector-mode-details",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "vector-mode-details"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#chunks-jsonl",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "chunks-jsonl"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "preparing-data-is-different-from-building-a-knowledge-package"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#sources-jsonl",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "sources-jsonl"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "preparing-data-is-different-from-building-a-knowledge-package"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#raw-vector-file",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "raw-vector-file"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "preparing-data-is-different-from-building-a-knowledge-package"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#embedding-metadata",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "embedding-metadata"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "preparing-data-is-different-from-building-a-knowledge-package"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#index-metadata",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "index-metadata"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "preparing-data-is-different-from-building-a-knowledge-package"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#typical-workflows",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "typical-workflows"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "continue"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#context-mode",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "context-mode"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#vector-mode",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "vector-mode"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "two-modes-two-consumption-paths"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#build-and-publish-rules",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "build-and-publish-rules"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "continue"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#query-vector-and-embedding-adapter-inputs",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "query-vector-and-embedding-adapter-inputs"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "build-success-is-not-retrieval-readiness"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#harness-readiness",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "harness-readiness"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "build-success-is-not-retrieval-readiness"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/knowledge#security-and-authorship-guidance",
+    "previous": {
+      "page_id": "components.knowledge",
+      "heading_id": "security-and-authorship-guidance"
+    },
+    "current": {
+      "page_id": "components.knowledge",
+      "heading_id": "build-success-is-not-retrieval-readiness"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#inspect-a-selected-memory-blueprint-release",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "inspect-a-selected-memory-blueprint-release"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "author-and-inspect"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#what-is-a-memory-blueprint",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "what-is-a-memory-blueprint"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "memory-blueprints"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#when-to-use-memory",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "when-to-use-memory"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "memory-blueprints"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#scaffold-a-memory-blueprint",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "scaffold-a-memory-blueprint"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "author-and-inspect"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#field-reference",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "field-reference"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#scopes",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "scopes"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#record-types",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "record-types"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#spaces",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "spaces"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "three-ways-to-organize-records"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#supported-models",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "supported-models"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "three-ways-to-organize-records"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#example",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "example"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "three-ways-to-organize-records"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#retrieval-modes",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "retrieval-modes"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "retrieval-and-retention-are-contracts"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#retention-capacity-and-constraints",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "retention-capacity-and-constraints"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "retrieval-and-retention-are-contracts"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#lifecycle-operations",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "lifecycle-operations"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#triggers",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "triggers"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#governance-annotations",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "governance-annotations"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#canonical-logical-record-envelope",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "canonical-logical-record-envelope"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#generated-outputs",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "generated-outputs"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "author-and-inspect"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#publish-readiness",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "publish-readiness"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "available-does-not-mean-initialized"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/memory#agent-and-template-dependencies",
+    "previous": {
+      "page_id": "components.memory",
+      "heading_id": "agent-and-template-dependencies"
+    },
+    "current": {
+      "page_id": "components.memory",
+      "heading_id": "the-blueprints-layers"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/profiles#what-is-a-profile",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "what-is-a-profile"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "instruction-profiles"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#scaffold-a-profile",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "scaffold-a-profile"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "an-authored-example"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#field-reference",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "field-reference"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "what-a-profile-declares"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#required-core",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "required-core"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "what-a-profile-declares"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#full-example",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "full-example"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "an-authored-example"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#constraints",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "constraints"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "what-a-profile-declares"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#profile-vs-skill",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "profile-vs-skill"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "profile-versus-skill-resources"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#dependencies-and-package-boundaries",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "dependencies-and-package-boundaries"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "participation-in-an-agent-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#install-and-load-flows",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "install-and-load-flows"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "participation-in-an-agent-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#use-in-an-agent-package",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "use-in-an-agent-package"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "participation-in-an-agent-package"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#inspect-a-published-profile-on-the-website",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "inspect-a-published-profile-on-the-website"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "profile-versus-skill-resources"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/profiles#readme-and-license-behavior",
+    "previous": {
+      "page_id": "components.profiles",
+      "heading_id": "readme-and-license-behavior"
+    },
+    "current": {
+      "page_id": "components.profiles",
+      "heading_id": "an-authored-example"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "agent.json/loops#what-is-a-loop",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "what-is-a-loop"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "loops"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#when-to-use-a-loop",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "when-to-use-a-loop"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "loops"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#scaffold-a-loop",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "scaffold-a-loop"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "inspect-and-author"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#field-reference",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "field-reference"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#stable-identifiers",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "stable-identifiers"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#phases-and-outcomes",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "phases-and-outcomes"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#scope-tools-deliberately",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "scope-tools-deliberately"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "scope-and-access-are-different"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#implicit-complete",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "implicit-complete"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#transitions-and-terminal-targets",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "transitions-and-terminal-targets"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "graph-validity-and-transitions"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#checkpoints",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "checkpoints"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "checkpoints-errors-and-runner-boundaries"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#limits-and-error-policy",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "limits-and-error-policy"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "checkpoints-errors-and-runner-boundaries"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#full-example",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "full-example"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "a-small-authored-workflow"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#package-boundaries",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "package-boundaries"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "scope-and-access-are-different"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#runtime-concerns-deliberately-absent-here",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "runtime-concerns-deliberately-absent-here"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "checkpoints-errors-and-runner-boundaries"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#use-in-an-agent-package",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "use-in-an-agent-package"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "scope-and-access-are-different"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "agent.json/loops#inspect-a-published-loop-on-the-website",
+    "previous": {
+      "page_id": "components.loops",
+      "heading_id": "inspect-a-published-loop-on-the-website"
+    },
+    "current": {
+      "page_id": "components.loops",
+      "heading_id": "inspect-and-author"
+    },
+    "status": "Preview heading repair only; substantive review awaits B/C"
+  },
+  {
+    "from": "publish-a-tool/agent.json#goal",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "goal"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "author-a-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#starting-point-from-init",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "starting-point-from-init"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "1-scaffold-the-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#1-entrypoint-interpreter--script",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "1-entrypoint-interpreter-script"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "3-declare-the-interface-and-entrypoint"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#2-files-everything-the-tool-needs-at-runtime",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "2-files-everything-the-tool-needs-at-runtime"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "3-declare-the-interface-and-entrypoint"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#3-inputs--outputs-json-schema-draft-2020-12",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "3-inputs-outputs-json-schema-draft-2020-12"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "3-declare-the-interface-and-entrypoint"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#4-minimal-publishable-manifest-complete-example",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "4-minimal-publishable-manifest-complete-example"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "3-declare-the-interface-and-entrypoint"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#quick-validation-before-publishing",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "quick-validation-before-publishing"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "4-validate-before-execution"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/agent.json#agentjson",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "author"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "author-a-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/init#goal",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "goal"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "author-a-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/init#1-scaffold-a-tool",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "1-scaffold-a-tool"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "1-scaffold-the-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/init#2-quick-sanity-checks-optional-now",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "2-quick-sanity-checks-optional-now"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "4-validate-before-execution"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/init#what-you\u2019ll-complete-on-the-next-page-agentjson",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "what-youll-complete-on-the-next-page-agentjson"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "1-scaffold-the-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  },
+  {
+    "from": "publish-a-tool/init#init",
+    "previous": {
+      "page_id": "components.tools.author",
+      "heading_id": "author"
+    },
+    "current": {
+      "page_id": "components.tools.author",
+      "heading_id": "author-a-tool"
+    },
+    "status": "Checkpoint A reviewed"
+  }
+]

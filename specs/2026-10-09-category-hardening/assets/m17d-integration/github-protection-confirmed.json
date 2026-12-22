@@ -1,0 +1,120 @@
+{
+  "owner_confirmed_all_five_settings": true,
+  "repositories": [
+    {
+      "repository": "agentpm-dev/cli",
+      "protected": true,
+      "public_protection_projection": {
+        "enabled": true,
+        "required_status_checks": {
+          "enforcement_level": "everyone",
+          "contexts": ["build"],
+          "checks": [
+            {
+              "context": "build",
+              "app_id": 15368
+            }
+          ]
+        }
+      }
+    },
+    {
+      "repository": "agentpm-dev/sdk-node",
+      "protected": true,
+      "public_protection_projection": {
+        "enabled": true,
+        "required_status_checks": {
+          "enforcement_level": "everyone",
+          "contexts": [
+            "build-test-lint (ubuntu-latest)",
+            "build-test-lint (macos-latest)",
+            "build-test-lint (macos-15-intel)",
+            "build-test-lint (windows-latest)"
+          ],
+          "checks": [
+            {
+              "context": "build-test-lint (ubuntu-latest)",
+              "app_id": 15368
+            },
+            {
+              "context": "build-test-lint (macos-latest)",
+              "app_id": 15368
+            },
+            {
+              "context": "build-test-lint (macos-15-intel)",
+              "app_id": 15368
+            },
+            {
+              "context": "build-test-lint (windows-latest)",
+              "app_id": 15368
+            }
+          ]
+        }
+      }
+    },
+    {
+      "repository": "agentpm-dev/sdk-python",
+      "protected": true,
+      "public_protection_projection": {
+        "enabled": true,
+        "required_status_checks": {
+          "enforcement_level": "everyone",
+          "contexts": [
+            "test-lint-build (ubuntu-latest, 3.11)",
+            "test-lint-build (ubuntu-latest, 3.12)",
+            "test-lint-build (macos-latest, 3.11)",
+            "test-lint-build (macos-15-intel, 3.11)",
+            "test-lint-build (windows-latest, 3.11)"
+          ],
+          "checks": [
+            {
+              "context": "test-lint-build (ubuntu-latest, 3.11)",
+              "app_id": 15368
+            },
+            {
+              "context": "test-lint-build (ubuntu-latest, 3.12)",
+              "app_id": 15368
+            },
+            {
+              "context": "test-lint-build (macos-latest, 3.11)",
+              "app_id": 15368
+            },
+            {
+              "context": "test-lint-build (macos-15-intel, 3.11)",
+              "app_id": 15368
+            },
+            {
+              "context": "test-lint-build (windows-latest, 3.11)",
+              "app_id": 15368
+            }
+          ]
+        }
+      }
+    },
+    {
+      "repository": "agentpm-dev/agentpm-examples",
+      "protected": true,
+      "public_protection_projection": {
+        "enabled": true,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      }
+    },
+    {
+      "repository": "agentpm-dev/.github",
+      "protected": true,
+      "public_protection_projection": {
+        "enabled": true,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      }
+    }
+  ],
+  "detail_limit": "The complete classic-protection endpoint requires authentication. No direct/force-push/deletion test was attempted."
+}

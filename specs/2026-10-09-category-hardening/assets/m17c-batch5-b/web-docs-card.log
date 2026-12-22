@@ -1,0 +1,16 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/lib/package-card-cache.test.tsx (3 tests) 9ms
+ ✓ src/lib/get-public-card.test.ts (16 tests) 11ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (26 tests) 1488ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 525ms
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 3592ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 2369ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 873ms
+
+ Test Files  4 passed (4)
+      Tests  54 passed (54)
+   Start at  11:26:39
+   Duration  4.81s (transform 506ms, setup 178ms, collect 1.46s, tests 5.10s, environment 833ms, prepare 166ms)
+

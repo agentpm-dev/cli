@@ -1,0 +1,121 @@
+{
+  "checkpoint": "M17C Batch 9 D",
+  "date": "2026-12-21",
+  "status": "owner_approved_checkpoint_e_awaiting_authorization",
+  "compiler": {
+    "checkpoint": "M17C Batch 9 D",
+    "date": "2026-12-21",
+    "digest": "2a2db8e5c7d3540eda49da39e9239a8393399147b6281575fa0e8f7bf12ea90a",
+    "revision": "m17c-batch9-reference-006",
+    "pages": 85,
+    "remaining_scaffolds": 0,
+    "approved_non_d_docs_and_normative_sources_unchanged": true,
+    "archived_v0_1_mdx_unchanged": 58,
+    "legacy_routes": 59,
+    "legacy_fragments": 715,
+    "d_exported_code_fences": 27,
+    "compiler_links_valid": true,
+    "fixture_digest_matches": true,
+    "changed_sources": [
+      "agentpm-api/docs/v0.2/docs.manifest.json",
+      "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+      "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "agentpm-api/docs/v0.2/reference/package-health-api.mdx",
+      "agentpm-api/docs/v0.2/reference/registry-discovery.mdx",
+      "agentpm-api/docs/v0.2/reference/environment.mdx",
+      "agentpm-api/docs/v0.2/reference/python-dependencies.mdx",
+      "agentpm-api/docs/v0.2/reference/release-integrity.mdx",
+      "agentpm-web/src/test-fixtures/m17b/edition.json"
+    ],
+    "boundaries": {
+      "public_latest": "v0.1",
+      "v0_2": "staged",
+      "publication": false,
+      "checkpoint_e": "unstarted",
+      "owner_d_approval": "approved 2026-12-21; acceptance recorded after compiler audit"
+    }
+  },
+  "checks": {
+    "registry_baseline": {
+      "passed": 424,
+      "subtests": 672,
+      "scope": "20 source/compiler/database/release/search modules; before final editorial followups"
+    },
+    "web_baseline": {
+      "passed": 1287,
+      "files": 156,
+      "scope": "Full suite after group badge change; before final disclosure prose"
+    },
+    "latest_source_checks": 24,
+    "latest_docs_ssr_codebox_checks": 63,
+    "typecheck": "passed",
+    "lint": "passed with five preexisting unrelated warnings",
+    "isolated_production_build": "passed",
+    "native_macOS": {
+      "resolver": 18,
+      "managed_environment_unit": 8,
+      "managed_environment_real_uv": 6,
+      "tool_runner": 24,
+      "sdk": 40,
+      "sdk_ignored": 1
+    },
+    "quality": "API hook equivalents and native MDX/TS/JSON formatting passed; browser script Prettier and node --check passed"
+  },
+  "browser": {
+    "engines": ["chromium", "webkit", "firefox"],
+    "widths": [1440, 768, 390, 320],
+    "javascript": [false, true],
+    "five_page_baseline": {
+      "combinations": 24,
+      "visits": 120
+    },
+    "format_and_health_followup": {
+      "combinations": 24,
+      "visits": 48
+    },
+    "badges_and_signal_catalog_followup": {
+      "combinations": 24,
+      "visits": 48
+    },
+    "disclosure_bodies_followup": {
+      "combinations": 24,
+      "visits": 24,
+      "all_native_disclosures": 9,
+      "rewritten_bodies": 7,
+      "scope": "Expanded keyboard controls, viewport bounds, table focus/horizontal access and nested shell toggle; subsequent source-link addition separately source/SSR checked"
+    },
+    "evidence": "integration/"
+  },
+  "actual_examples": {
+    "published_sdks": "0.1.18",
+    "released_cli": "0.1.48",
+    "sdk_results": "Ada via CLI-installed json-transform",
+    "python_authoring": "Pydantic lock preparation/package; stale-lock and binary-header negatives; no upload",
+    "native_payload_source": "publishing/native-release-check: compiled C helper, Python entrypoint; no new native publication or cross-platform execution claimed"
+  },
+  "boundaries": {
+    "owner_d_approval": "approved 2026-12-21",
+    "checkpoint_e": "unstarted",
+    "public_latest": "v0.1",
+    "v0_2": "staged",
+    "schema_runtime_sdk_changes": false,
+    "publication": false,
+    "paid_model_calls": false,
+    "commits_or_pushes": false
+  },
+  "pending": [
+    "Independent full-batch Claude review",
+    "Hosted CI",
+    "Separate authorization for E"
+  ],
+  "limitations": [
+    "Native CLI execution on Apple Silicon macOS; no native Windows/Linux or manual AT result claimed",
+    "Full-suite baselines and targeted editorial followups retain separate scope",
+    "Source examples/current metadata are not a promise of runtime readiness or continuing current verification"
+  ],
+  "owner_acceptance": {
+    "date": "2026-12-21",
+    "scope": "all five D references and current refinements",
+    "receipt": "integration/owner-approved-checkpoint-d.json"
+  }
+}

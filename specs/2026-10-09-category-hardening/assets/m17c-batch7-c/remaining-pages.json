@@ -1,0 +1,289 @@
+[
+  {
+    "id": "security",
+    "slug": "security",
+    "type": "hub",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.package-health",
+    "slug": "security/package-health",
+    "type": "guide",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.signing",
+    "slug": "security/signing",
+    "type": "guide",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.malware-scanning",
+    "slug": "security/malware-scanning",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.namespaces",
+    "slug": "security/namespaces",
+    "type": "concept",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.pats",
+    "slug": "security/pats",
+    "type": "guide",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "security.telemetry",
+    "slug": "security/telemetry",
+    "type": "concept",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli",
+    "slug": "reference/cli",
+    "type": "hub",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.install-cli",
+    "slug": "reference/cli/install-cli",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.init",
+    "slug": "reference/cli/init",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.login",
+    "slug": "reference/cli/login",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.lint",
+    "slug": "reference/cli/lint",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.install",
+    "slug": "reference/cli/install",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.new",
+    "slug": "reference/cli/new",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.publish",
+    "slug": "reference/cli/publish",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.run",
+    "slug": "reference/cli/run",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.serve",
+    "slug": "reference/cli/serve",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.harness",
+    "slug": "reference/cli/harness",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.export",
+    "slug": "reference/cli/export",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.knowledge",
+    "slug": "reference/cli/knowledge",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.memory",
+    "slug": "reference/cli/memory",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.whoami",
+    "slug": "reference/cli/whoami",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.keys",
+    "slug": "reference/cli/keys",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.cli.namespace",
+    "slug": "reference/cli/namespace",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.sdk.node",
+    "slug": "reference/sdk/node",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.sdk.python",
+    "slug": "reference/sdk/python",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.sdk.harness",
+    "slug": "reference/sdk/harness",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.sdk.discovery",
+    "slug": "reference/sdk/discovery",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.manifest",
+    "slug": "reference/manifest",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.apds",
+    "slug": "reference/apds",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.harness-config",
+    "slug": "reference/harness-config",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.harness-protocols",
+    "slug": "reference/harness-protocols",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.tool-execution",
+    "slug": "reference/tool-execution",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.knowledge-formats",
+    "slug": "reference/knowledge-formats",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.memory-contracts",
+    "slug": "reference/memory-contracts",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.loop-contract",
+    "slug": "reference/loop-contract",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.environment",
+    "slug": "reference/environment",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.python-dependencies",
+    "slug": "reference/python-dependencies",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.release-integrity",
+    "slug": "reference/release-integrity",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.package-health-api",
+    "slug": "reference/package-health-api",
+    "type": "api",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  },
+  {
+    "id": "reference.registry-discovery",
+    "slug": "reference/registry-discovery",
+    "type": "reference",
+    "scaffold": true,
+    "owner": "Remaining Security/Reference batch and M17F acceptance"
+  }
+]

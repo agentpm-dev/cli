@@ -1,0 +1,38 @@
+{
+  "roots": [
+    {
+      "repository": "agentpm",
+      "path": "LICENSE",
+      "sha256": "95813194c694c4aa0f31571834dceb1bf4379992563b434e0500e6372cd3ba38",
+      "notice": "Copyright (c) 2025 Zack Hine"
+    },
+    {
+      "repository": "agentpm-sdk-node",
+      "path": "LICENSE",
+      "sha256": "95813194c694c4aa0f31571834dceb1bf4379992563b434e0500e6372cd3ba38",
+      "notice": "Copyright (c) 2025 Zack Hine"
+    },
+    {
+      "repository": "agentpm-sdk-python",
+      "path": "LICENSE",
+      "sha256": "f2e63117519bc4a86d41416ae271ef617ce096f32caa517e6693108ca902c532",
+      "notice": "Copyright (c) 2025 Zack Hine"
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "LICENSE",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "notice": "Copyright (c) 2025 AgentPM Examples"
+    }
+  ],
+  "cli_node_difference_from_python": "Only straight versus curly quotation marks; complete license wording and copyright notice match. Existing Python notice preserved byte-for-byte.",
+  "examples_identical_nested_notices": [
+    "tools-node/translate-text/LICENSE",
+    "tools-node/http-fetch/LICENSE",
+    "tools-node/resize-image/LICENSE",
+    "tools-node/html-to-markdown/LICENSE",
+    "tools-python/pdf-to-text/LICENSE",
+    "tools-python/sentiment-analysis/LICENSE"
+  ],
+  "published_artifacts_changed": false
+}

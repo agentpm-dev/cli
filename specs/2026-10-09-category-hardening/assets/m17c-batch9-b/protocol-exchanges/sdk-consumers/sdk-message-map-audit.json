@@ -1,0 +1,8 @@
+{
+  "messages": 11,
+  "all_selected_values_match_raw_source": true,
+  "protocol_version_first_two_keys": true,
+  "every_message_has_sender_recipient_kind": true,
+  "sdk_values_distinct_from_wire_frames": true,
+  "registry_sha256": "600be1fd224a95ebca0d5cbab292116b94b5c9585c8414ceb273cb34f08fc43c"
+}

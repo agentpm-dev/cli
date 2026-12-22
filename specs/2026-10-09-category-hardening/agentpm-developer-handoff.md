@@ -229,6 +229,74 @@ how users inspect/reset the retained context. Plan privacy, credential exclusion
 local storage and deletion along with continuity. Do not equate event/report
 logging with context automatically supplied to the next model call.
 
+### Stage 3 prerequisite: reasoning-capable model transports
+
+**Owner decision, 2026-12-22:** plan built-in OpenAI Responses support in
+Stage 3, alongside an audit of equivalent capabilities in the other built-in
+providers. This is future implementation work, not part of Stage 2's model
+migration or an authorization to change its Runner contracts now.
+
+The current implementation in
+`crates/agentpm-cli/src/harness_runtime/provider.rs` sends built-in OpenAI
+requests to `/v1/chat/completions`, Anthropic requests to `/v1/messages` and
+Ollama requests to `/api/chat`. The standalone summarization/translation Tools
+and direct OpenAI research example also use Chat Completions. SDK-hosted and
+process-hosted providers can implement a different transport behind the existing
+AgentPM provider boundary; this does not add built-in Responses support.
+
+Stage 2's Luna configuration uses `reasoning_effort: "none"` for Chat Completions
+function calling. That tested configuration does not establish support for
+reasoning-enabled Tool use or other model families. Stage 3 should support the
+appropriate provider surface rather than disabling reasoning to fit the old
+transport. Recheck the then-current model documentation and API availability,
+including the owner's Terra/Astra use cases, before choosing test models.
+
+Scope the work as a separately reviewed Harness prerequisite:
+
+1. **Establish a capability matrix.** For every built-in provider, record the
+   supported endpoints, model families, reasoning controls, function calling,
+   streaming and usage fields. Audit Anthropic's Messages thinking/tool-use
+   behavior and Ollama's chat/thinking/tool-call behavior for their supported
+   models. An equivalent feature may use the existing endpoint; do not invent
+   a universal Responses-style API or assume all models accept the same options.
+2. **Implement OpenAI Responses as an explicit supported transport.** Translate
+   AgentPM model input, instructions, function definitions, call IDs, arguments
+   and Tool results into Responses items and translate returned items into the
+   existing model/action boundary. This requires an adapter, not a URL change.
+   Decide configuration, model selection and preflight diagnostics without
+   changing authored APDS definitions. Preserve existing Chat Completions users
+   and reject unsupported combinations clearly; no silent endpoint/model switch
+   or fallback that turns reasoning off.
+3. **Carry required provider state correctly.** Preserve provider-returned
+   reasoning items or opaque continuation data required between a function call
+   and its result, including multiple/parallel calls. Reconcile this with context
+   limits, compaction, cancellation, restart and the Session/Run continuity design
+   above. A provider response ID is not itself an AgentPM Session, authorization
+   grant or durable project state. Decide provider-side storage, retention and
+   replay explicitly; private context must not be retained or resent implicitly.
+4. **Preserve execution and privacy boundaries.** Keep schema validation,
+   bindings, phase restrictions, approvals, cancellation and Tool error handling
+   in the established AgentPM path. OpenAI built-in tools such as web search or
+   hosted execution are a separate capability decision, not automatically granted
+   by supporting Responses function calling. Record usage and terminal outcomes
+   accurately across reasoning and function-call turns while retaining trace
+   redaction and avoiding exposure of credentials or private reasoning content.
+5. **Reconcile consumers and verification.** Inventory affected Harness, TUI,
+   headless, machine, SDK/process-host and standalone example paths. Decide which
+   examples need migration rather than assuming a Harness change updates their
+   own OpenAI clients. Add deterministic request/response fixtures and regressions
+   for text, function call/result round trips, multiple calls, continuation data,
+   refusals, incomplete/error responses, token limits, usage, cancellation and
+   any supported streaming. Use bounded live checks for a reasoning-enabled model
+   plus existing Luna/Chat Completions regressions, and equivalent tests for any
+   other provider capability added. Update provider configuration/reference docs
+   and compatibility guidance from the verified behavior.
+
+Starting references are the provider implementations above, the
+[OpenAI Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create),
+the [OpenAI Luna model requirements](https://developers.openai.com/api/docs/models/gpt-6-luna)
+and the current provider documentation selected during Stage 3 planning.
+
 ### Plan the supporting package inventory with ChatGPT
 
 This brief is intended for the next **ChatGPT planning session**. Developer will
@@ -317,13 +385,48 @@ public docs refresh belongs to the later docs work, not this handoff.
 
 **Planning boundary, December 12, 2026:** Stage 2 Release Band 6 M17A–F is building a general-purpose public Knowledge package, **not** the AgentPM Developer assistant or its specialized Knowledge composition. The owner-selected documentation architecture is in `M17A_v0.2_information_architecture_DRAFT_2026-12-12.md` §§9–15, with source disposition in `M17A_documentation_content_audit_2026-12-12.md`, high-level documentation UI in `M17A_v0.2_docs_high_level_mock.html`, and independent architecture review instructions in `M17A_release_band6_review_brief_2026-12-12.md`. This brief remains a **future implementation handoff**, not an instruction to modify Harness or add Developer in M17.
 
-**General public `@zack/agentpm-docs` v0.2 corpus for M17E (approved source selection, not yet built):** final published canonical v0.2 concept/guide/reference text, including *complete normalized Markdown exports* generated from exact version-pinned Try/Template JSON guide recipes; pinned public `/agent-package-management` explanatory text (from `agentpm-dev/website/src/app/agent-package-management/page.tsx`); unchanged APDS 1.0.0 normative `README.md`, `manifest.schema.json`, `semantics.md`, conformance rule index/guide and curated representative cases from the exact immutable release; and a **small conditional** group of tested maintained example READMEs (`app-harness-minimal-agent`, `app-harness-sdk-host-node`, `app-harness-sdk-host-python`, `agent-app-devwork-python`, `app-harness-mcp-bridge`). Include any example only after its version, exact commands, source ownership and explicit redistribution permission/license are verified. The examples repository currently has no top-level LICENSE file; absence of a clear grant is an exclusion, not presumed permission. Do not bulk-embed test fixtures, raw JSX, author/publisher-owned Registry READMEs, historical v0.1 as if current, or private implementation/runtime data.
+**General public `@zack/agentpm-docs` v0.2 corpus for M17E (approved source selection, not yet built):** final published canonical v0.2 concept/guide/reference text, including _complete normalized Markdown exports_ generated from exact version-pinned Try/Template JSON guide recipes; pinned public `/agent-package-management` explanatory text (from `agentpm-dev/website/src/app/agent-package-management/page.tsx`); unchanged APDS 1.0.0 normative `README.md`, `manifest.schema.json`, `semantics.md`, conformance rule index/guide and curated representative cases from the exact immutable release; and a **small conditional** group of tested maintained example READMEs (`app-harness-minimal-agent`, `app-harness-sdk-host-node`, `app-harness-sdk-host-python`, `agent-app-devwork-python`, `app-harness-mcp-bridge`). Include any example only after its version, exact commands, source ownership and explicit redistribution permission/license are verified. The examples repository currently has no top-level LICENSE file; absence of a clear grant is an exclusion, not presumed permission. Do not bulk-embed test fixtures, raw JSX, author/publisher-owned Registry READMEs, historical v0.1 as if current, or private implementation/runtime data.
 
 **Source precedence by question:** APDS pinned schema/semantics are normative for portable definition and behavior; version-qualified official v0.2 docs plus tested released CLI/SDK/Registry behavior explain AgentPM's actual supported product; the edition-pinned compiled recipe is the sole source for that tutorial's commands and expectations; the category explainer supplies conceptual framing; verified example material illustrates usage without overriding normative or product contracts. Correct same-scope conflicts **before** producing chunks/embeddings. Each included source must retain canonical URI/heading, source ID/role, Git commit or immutable release, exact version/recipe/manifest digest, content hash, compiler/transform revision, visibility and permission/license. A higher vector score is not a source-authority policy.
 
 **Developer-specific future Knowledge sources to evaluate separately:** current and version-pinned CLI command/API implementation and machine result shapes; both SDK public APIs and typed contracts; selected maintainer-reviewed AgentPM examples, Templates, Skills/Profiles and authoring guides; APDS conformance/validation fixtures and generated source contracts relevant to the assistant; targeted Registry/Runner/provider detail when safe and necessary; workspace authoring/test automation patterns; optional approved internal operational references. Each needs freshness, licensing, access scope, confidentiality and duplicate/conflict gates. General public `agentpm-docs` is a helpful baseline but **not by itself a complete Developer tool plan**. No automatic ingestion of private source, no assumption that Developer sees images or runs UI clients, and no requirement that a future assistant use a new Runner or rewrite APDS.
 
 **Implementation boundary:** M17E compiles/publishes the general Knowledge snapshot; later AgentPM Developer planning separately chooses its Knowledge/Tool/Skill/Profile/Loop graph, retrieval hierarchy, evaluation questions, explicit permissions and schedule for maintenance. The M17A source policy does not initiate Developer implementation or imply ongoing background monitoring.
+
+### General-purpose corpus preparation handoff (December 22, 2026)
+
+The `agentpm-docs` 0.1.2 candidate freezes 85 complete canonical v0.2 pages,
+the static category explainer, pinned APDS 1.0.0 and its curated conformance
+representation, and the five approved example guides. Its source plan,
+collectors, chunker, embedding adapter, tests and retrieval evidence all live in
+`agentpm-examples/knowledge-packages/agentpm-docs`. Publication and verification
+through a clean Registry installation remain owner-gated; a local candidate is
+not a published dependency for Developer.
+
+Keep these requirements in the future Developer plan:
+
+- Preserve per-source owner, access/redistribution basis, immutable revision,
+  content hashes, public citation targets and applicable product versions.
+  Separate general public content from private/internal material and specialized
+  authoring sources. Obtaining a source does not authorize redistribution.
+- Apply authority within its scope: APDS defines portable contracts; versioned
+  product docs and supported implementation define product usage; an edition's
+  compiled recipe defines its tutorial steps. Examples and category copy are
+  explanatory. A high retrieval score cannot resolve a conflict or grant access.
+- Freeze and verify sources before building; source or transformation changes
+  require fresh content hashes and embeddings for changed text. Retain original
+  normative files and complete JSON-guide exports. Do not replace immutable
+  published Knowledge bytes or let live homepage selections mutate a corpus.
+- Evaluate the future assistant with realistic multi-part questions, exact CLI
+  commands, source conflict/version cases, missing credentials, inherited Skill
+  Tools, optional/no-Loop definitions, and loader inspection versus execution.
+  The current top-five suite records two broad-question misses and successful
+  focused follow-ups. Nonempty results or keyword matches alone do not establish
+  a correct complete answer; preserve failed probes and inspect citations.
+- Decide source federation, refresh ownership, permissions, evaluation thresholds
+  and whether query decomposition/reranking is useful in that separate stage.
+  Stage 2 introduces no assistant, background reindexer, authoring UI or new
+  retrieval infrastructure.
 
 ## Inputs a future implementer must obtain
 
@@ -381,6 +484,11 @@ These are proposals for the next stage's spec, not completed checks:
 - Tests directly hold the guards they name, including falsey/truthy configuration
   inputs, unsupported kinds and unavailable dependencies. Validate useful outputs
   against the user's task, not raw package or Tool-call counts.
+- Stage 3's approved model-transport work demonstrates reasoning-enabled function
+  calling through OpenAI Responses and verifies any equivalent capability added
+  to another built-in provider. Existing transports remain compatible; context,
+  approvals, privacy, usage and Session/Run boundaries survive the full Tool
+  call/result round trip.
 
 ## Success signals and evidence limits
 

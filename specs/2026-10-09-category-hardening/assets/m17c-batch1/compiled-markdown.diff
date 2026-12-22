@@ -1,0 +1,571 @@
+--- M17B/index.md
++++ M17C-batch1/index.md
+@@ -1,7 +1,8 @@
+ # Build, reuse and run Agent Packages.
+ 
+ Learn how AgentPM makes complete agent systems and their reusable Components discoverable,
+-versioned and manageable. Start with a working example or jump straight to a technical reference.
++versioned and manageable. Start with a working example, [understand what an Agent Package is](/docs/v0.2/concepts/agent-packages),
++or jump straight to a technical reference.
+ 
+ [Quickstart →](/docs/v0.2/start/quickstart)
+ [Choose a Component](/docs/v0.2/concepts/choose-a-component)
+--- M17B/concepts/agent-packages.md
++++ M17C-batch1/concepts/agent-packages.md
+@@ -1,45 +1,60 @@
+ # Agent Packages
+ 
+-This is an unfinished scaffold in the protected documentation preview.
++An **Agent Package** is a versioned software artifact describing one complete authored agent system: its definition, the parts it depends on and the requirements a compatible consumer needs to understand it.
+ 
+-Define Agent Package vs acting Agent vs kind:agent, complete authored system and runtime boundary.
++That is the same definition used in the [Agent Package Management introduction](/agent-package-management). In practical terms, it gives an agent system a name, a version and an inspectable description of how its parts belong together.
+ 
+-## What is AgentPM™?
++## Why package the complete agent?
+ 
+-This section is an unfinished scaffold for content migration.
++Imagine a team builds an assistant to help with engineering issue triage. The assistant may rely on a Tool that summarizes text, instructions for reviewing issues, prepared maintainer guidance and a workflow for deciding what happens next.
+ 
+-## Why AgentPM?
++Passing the application repository to another developer might not be enough. They still need to identify the correct supporting pieces, versions and expectations. Without that information, reusing the assistant becomes an exercise in reconstructing its original setup.
+ 
+-This section is an unfinished scaffold for content migration.
++An Agent Package makes the **authored system** the unit of reuse. Instead of treating its Tool or prompt as the whole agent, you can identify and share the definition that connects the pieces.
+ 
+-## Key features
++It complements Git repositories, language-specific dependencies and agent frameworks; it does not replace them.
+ 
+-This section is an unfinished scaffold for content migration.
++## What does an Agent Package describe?
+ 
+-## Artifact kinds
++Every AgentPM package has an `agent.json` manifest. An Agent Package uses `"kind": "agent"` and has its own name and version.
+ 
+-This section is an unfinished scaffold for content migration.
++Its definition can describe:
+ 
+-## Package pages and stars
++- **Identity and purpose:** which authored system this is and what it is intended to do.
++- **Dependencies:** references to reusable Components, with their declared versions.
++- **Participation:** optional information about where those Components are intended to apply.
++- **Requirements:** information that helps a compatible consumer determine whether it can interpret and use the package.
+ 
+-This section is an unfinished scaffold for content migration.
++The Components are independently reusable packages. They do not all have to be copied into the Agent Package archive, and an Agent Package does **not** need one of each Component kind.
+ 
+-## Install the CLI
++For a first look at the different pieces, see [Artifact types](/docs/v0.2/concepts/artifact-types). To learn how they are connected, see [Composition](/docs/v0.2/concepts/composition).
+ 
+-This section is an unfinished scaffold for content migration.
++## A package definition is not a running agent
+ 
+-## macOS & Linux
++An **Agent Package** is the versioned artifact. An **agent** is the software operating in an execution environment.
+ 
+-This section is an unfinished scaffold for content migration.
++A **Runner** is software that interprets a supported Agent Package and operates the agent. AgentPM includes a Runner called **Harness**, but the Agent Package definition is distinct from Harness.
+ 
+-## Windows
++This distinction matters:
+ 
+-This section is an unfinished scaffold for content migration.
++- Creating or publishing a package does not execute it.
++- Installing a package prepares the selected dependencies; it does not start an agent.
++- A package can be valid under its definition standard even if a particular Runner cannot execute it. For example, a valid Agent Package may omit a Loop that AgentPM Harness requires.
+ 
+-## Search, filters and namespace discovery
++The [Validity and readiness](/docs/v0.2/concepts/validity-and-readiness) page explains these separate checks.
+ 
+-This section is an unfinished scaffold for content migration.
++## Inspect a published Agent Package
+ 
+-## Featured and Trending
++The published [`@zack/devwork-copilot@0.1.11`](https://agentpackagemanager.com/agents/3199cd1c-dfe1-4f08-92a9-fdebef838c86/v0.1.11/overview) is a concrete example. Its authored manifest references a summarization Tool, an issue-triage Skill, maintainer Knowledge, a Memory Blueprint, an Instruction Profile and a Loop.
+ 
+-This section is an unfinished scaffold for content migration.
++Those references describe the intended system; they do not mean every Component is used in every task.
++
++On its Registry page, inspect the selected version's **Overview**, **Composition** and **View agent.json** information. Notice the difference between the Agent Package's identity and the independently versioned Components it references.
++
++You can [try a published Agent Package](/docs/v0.2/start/try-an-agent-package) when you're ready to install and run an example.
++
++## Where to go next
++
++If you are learning the model, continue with [Artifact types](/docs/v0.2/concepts/artifact-types) and [Choosing the right Component](/docs/v0.2/concepts/choose-a-component).
++
++If you want to build, see [Build an Agent Package](/docs/v0.2/start/build-an-agent-package). If you need the exact declaration fields, go to the [Manifest reference](/docs/v0.2/reference/manifest) and the [versioned APDS specification](/standards/agentpm/1.0.0).
+--- M17B/concepts/artifact-types.md
++++ M17C-batch1/concepts/artifact-types.md
+@@ -1,5 +1,52 @@
+ # Artifact types
+ 
+-This is an unfinished scaffold in the protected documentation preview.
++AgentPM manages three groups of reusable artifacts: **Agent Packages**, **Components** and **Templates**. They have different jobs, even though each can be versioned and distributed.
+ 
+-Agent Package, six independent Components and Template are different reusable artifact groups.
++| Artifact group | What it gives you | Typical next step |
++|---|---|---|
++| **Agent Package** | A definition of one complete authored agent system and its declared relationships | Inspect or install it; run it with a compatible Runner when supported and configured |
++| **Component** | One reusable part, such as an executable Tool or prepared Knowledge | Use it independently or include it in an Agent Package |
++| **Template** | A starting point for generating a project or workspace | Scaffold with `agentpm new`, then inspect and work with the generated files |
++
++An Agent Package is represented by `kind: "agent"` in its manifest. **Component** is the reader-facing name for six other package kinds. Templates use `kind: "template"`; they are neither Agent Packages nor Components.
++
++## Agent Packages: the complete authored system
++
++An Agent Package describes an agent's identity, dependencies and other authored expectations. It may reference several Components or none at all. "Complete" refers to the package definition under its selected standard, not a guarantee that the package is immediately runnable.
++
++For the underlying idea, read [Agent Packages](/docs/v0.2/concepts/agent-packages).
++
++## Components: independently reusable parts
++
++The six Components each describe a different responsibility.
++
++| Component | What it provides | Example |
++|---|---|---|
++| [**Tool**](/docs/v0.2/components/tools) | An executable operation with defined inputs and outputs | Summarize a note |
++| [**Skill**](/docs/v0.2/components/skills) | Reusable procedural instructions and supporting resources | A repeatable issue-triage procedure |
++| [**Knowledge**](/docs/v0.2/components/knowledge) | Prepared information available as context or for retrieval | A maintainer handbook |
++| [**Memory Blueprint**](/docs/v0.2/components/memory) | A declaration of persistent record shapes and lifecycle policies | Structure for ongoing work threads |
++| [**Instruction Profile**](/docs/v0.2/components/profiles) | Identity, objectives and behavioral guidance | A maintainer's review style |
++| [**Loop**](/docs/v0.2/components/loops) | Phases, outcomes, transitions and access policy | Inspect an issue, draft a response, then resolve or hand off |
++
++A Component can be published, installed and consumed without first creating an Agent Package. A Tool, for example, can be invoked directly or through an SDK. Declaring a Skill or a Loop is different from automatically executing any script or workflow it describes.
++
++An Agent Package uses only the Components its system needs. These are **not six required slots**.
++
++If you're deciding between them, see [Choose the right Component](/docs/v0.2/concepts/choose-a-component).
++
++## Templates: starting points, not agents
++
++A Template scaffolds files for a new project. It might create a starter Agent Package, a Tool-based workflow or an application that uses the SDK.
++
++The `agentpm new` command generates the workspace using the chosen Template. It does **not** execute the Template's suggested workflow just because files were generated. You inspect, customize and run the generated project through its advertised execution surface.
++
++See [Start from a Template](/docs/v0.2/start/from-a-template) for the first-use walkthrough, or [Use a Template](/docs/v0.2/templates/use) for the general workflow.
++
++## How they fit together
++
++For a maintainer-assistance project, a Template might create a workspace. That workspace could contain an Agent Package whose definition references a Tool for summarization, a Skill for review instructions and a Loop for workflow phases. Or the project might use the summarization Tool on its own without an Agent Package.
++
++These are options, not steps everyone must follow.
++
++Next, learn how to [choose the right Component](/docs/v0.2/concepts/choose-a-component) or how [Composition](/docs/v0.2/concepts/composition) connects declared dependencies inside an Agent Package.
+--- M17B/concepts/choose-a-component.md
++++ M17C-batch1/concepts/choose-a-component.md
+@@ -1,23 +1,82 @@
+ # Choose the right Component
+ 
+-A Tool provides an executable capability. A Skill provides procedural instructions.
+-Knowledge supplies prepared context; a Memory Blueprint declares record structure and maintenance policies.
+-An Instruction Profile expresses identity and behavioral guidance. A Loop declares phases, outcomes and transitions.
++You don't need to start by designing a complete Agent Package. Start with the capability you want to reuse.
+ 
+-## Choose for your task
++AgentPM has six Component kinds. Some represent operations, some represent information or instructions, and others describe behavior or workflow. **You can use Components independently**, then combine them in an Agent Package when that makes sense.
+ 
+-Use a Tool for a callable operation, a Skill for reusable instructions, Knowledge for authored context,
+-and a Memory Blueprint for the shape of persistent memory. A Profile guides behavior; a Loop describes workflow.
+-Each Component can be used independently. An Agent Package composes the kinds it needs; it need not contain all six.
++## Start with the job
+ 
+-## Keep the execution boundary clear
++| I need to… | Start with… | Why |
++|---|---|---|
++| Call an API, transform a document or summarize text | [**Tool**](/docs/v0.2/components/tools) | Software can invoke a concrete operation with defined input and output |
++| Give a developer or agent a reusable procedure | [**Skill**](/docs/v0.2/components/skills) | It packages instructions and related resources |
++| Supply prepared reference information | [**Knowledge**](/docs/v0.2/components/knowledge) | The consumer can read or retrieve authored context |
++| Define ongoing records and their maintenance rules | [**Memory Blueprint**](/docs/v0.2/components/memory) | It describes the shape and lifecycle of persistent information |
++| Define a role, objectives or behavioral boundaries | [**Instruction Profile**](/docs/v0.2/components/profiles) | It expresses how an agent is intended to approach its work |
++| Describe phases, possible outcomes and transitions | [**Loop**](/docs/v0.2/components/loops) | It captures the authored structure of a workflow |
+ 
+-A valid Agent Package can omit a Loop. Harness execution requires a compatible Loop and configured Runner.
+-Installing a package, checking APDS conformance and observing a successful Run establish different facts.
++These are starting points. An application may need several of them—or only one.
++
++## Tool or Skill?
++
++Choose a **Tool** when you need something to *happen in software*: fetch data, call a service, resize an image or summarize a piece of text. A Tool declares an executable entrypoint and an input/output contract.
++
++Choose a **Skill** when you need a *reusable way of doing something*: how to review an issue, which checks to perform, or how to prepare a maintainer handoff. A Skill can include supporting references and scripts, and it can declare Tool dependencies. That doesn't make the Skill itself an automatically executed Tool.
++
++For example, "summarize this note" could be a Tool operation. "Review the issue, check for missing evidence, then prepare a handoff" is a good candidate for a Skill.
++
++## Knowledge or Memory Blueprint?
++
++Use **Knowledge** for prepared information the consumer may need to consult: technical documentation, policies or a project handbook. AgentPM supports direct-context and vector-retrieval Knowledge packages, depending on how the information is prepared.
++
++Use a **Memory Blueprint** to define persistent record structures and lifecycle expectations, such as an active work thread that may change between Runs. A Blueprint is a declaration; it is **not the stored records themselves** or a promise that a particular runtime has supplied a Memory service.
++
++A maintainer guide can be Knowledge. The shape and retention policy for ongoing maintainer notes can be a Memory Blueprint.
++
++## Skill, Instruction Profile or Loop?
++
++These overlap in everyday language, but they describe different things:
++
++- A **Skill** explains *how to carry out a procedure*.
++- An **Instruction Profile** expresses *who the agent is meant to be and how it should behave*.
++- A **Loop** describes *which workflow phases and outcomes are possible*, including access restrictions.
++
++For issue triage, the review checklist might belong in a Skill; an instruction to be a concise, cautious maintainer assistant might belong in a Profile; and inspect → draft → resolve-or-handoff might belong in a Loop.
++
++A Profile doesn't grant executable permissions, and a Loop definition doesn't start a Run by itself.
++
++## Components work on their own
++
++You can publish and install an individual Component without creating an Agent Package. This is particularly useful for **Tools**.
++
++An installed Tool can be executed directly using the [`agentpm run` command](/docs/v0.2/reference/cli/run), or invoked from an application through an AgentPM SDK. You don't need Harness merely to call an individual Tool.
++
++### Node and Python Tools can be used across languages
++
++The Tool's implementation language doesn't have to match the application calling it. **A Node application using the AgentPM Node SDK can invoke an installed Python Tool; a Python application using the AgentPM Python SDK can invoke an installed Node Tool.**
++
++AgentPM makes this possible by delegating execution to its CLI, which launches the Tool using its declared runtime. It doesn't translate code between languages. The installed Tool, compatible interpreter, dependencies and required environment still have to be available.
++
++For a working example, see [Run Tools from Node](/docs/v0.2/run/node) or [Run Tools from Python](/docs/v0.2/run/python). For the exact execution contract, use [Tool execution](/docs/v0.2/reference/tool-execution).
++
++## Combine Components when the task calls for it
++
++A maintainer-assistance Agent Package might reference a Tool that summarizes notes, a Skill that explains the review process and Knowledge containing team guidance. A Loop could describe phases for the task. Another developer could reuse the Tool alone in a separate application.
++
++You don't need all six kinds, and you don't need to adopt a particular Runner simply to reuse an individual Component.
+ 
+ **An authored composition**
+ 
+ An Agent Package can reference independently reusable Components. These relationships declare composition; they do not establish execution order or local readiness.
+ 
++- Diagram element: Agent Package
++- Diagram element: Tool
++- Diagram element: Skill
++- Diagram element: Knowledge
++- Diagram element: Memory Blueprint
++- Diagram element: Instruction Profile
++- Diagram element: Loop
+ - Agent Package → selected Components: authored dependencies and bindings.
+ - A compatible Runner interprets a supported Loop; the package itself does not execute.
++
++When you're ready to describe how an Agent Package brings pieces together, continue to [Composition](/docs/v0.2/concepts/composition). To author a specific Component, follow its linked guide rather than trying to derive every manifest field from this overview.
+--- M17B/concepts/composition.md
++++ M17C-batch1/concepts/composition.md
+@@ -1,109 +1,97 @@
+ # Composition
+ 
+-This is an unfinished scaffold in the protected documentation preview.
++An Agent Package brings reusable parts together into one authored agent system. **Composition** describes which Components the system depends on and where those Components are intended to participate.
+ 
+-Dependencies, global/phase bindings, inherited Tool candidates, Loop access and ambiguous exact versions.
++Imagine an assistant that helps maintainers review issues. It might summarize notes, consult a review procedure and move through phases such as inspecting an issue and handing work off. Those responsibilities can be described as separately reusable packages rather than one inseparable application.
+ 
+-## What is an “agent”?
++## Start with the parts
+ 
+-This section is an unfinished scaffold for content migration.
++An Agent Package may reference any of the six [Component kinds](/docs/v0.2/concepts/artifact-types#components-independently-reusable-parts):
+ 
+-## Inspect a selected release on the Registry
++- **Tool** can summarize a note.
++- **Skill** can provide an issue-review procedure.
++- **Knowledge** can supply maintainer guidance.
++- **Loop** can describe phases and possible outcomes.
+ 
+-This section is an unfinished scaffold for content migration.
++This is an example, not a required four-part pattern. A package may use more kinds, fewer kinds or no Components at all.
+ 
+-## Use an authored example
++**A maintainer Agent Package and its referenced Components**
+ 
+-This section is an unfinished scaffold for content migration.
++The Agent Package is the versioned definition. The diagram shows representative declared relationships, not the sequence of a Run, and not every part must be present in every Agent Package. The exact published devwork-copilot manifest contains additional Component declarations and bindings beyond this simplified view.
+ 
+-## Scaffold an agent
++- Diagram element: Agent Package
++- Diagram element: Tool: summarize-text
++- Diagram element: Skill: issue-triage-playbook
++- Diagram element: Knowledge: devwork-maintainer-guide
++- Diagram element: Loop: devwork-triage-loop
++- The Agent Package declares its referenced Components and their required package versions.
++- Bindings describe where declared Components participate in the workflow.
++- The Loop can further restrict which activities may occur in a phase; installation itself does not execute the workflow.
+ 
+-This section is an unfinished scaffold for content migration.
++## Dependencies: what the package needs
+ 
+-## Field reference (overview)
++A **dependency** references another package that is part of the authored system. Dependencies can have exact version requirements so the selected versions can be resolved and recorded during installation.
+ 
+-This section is an unfinished scaffold for content migration.
++The published `@zack/devwork-copilot@0.1.11` declares, among other Components, this Tool and Skill:
+ 
+-## Declaring tools
++**Illustrative** · devwork-tool-skill-manifest-excerpt · compiled
+ 
+-This section is an unfinished scaffold for content migration.
++```json
++{
++  "tools": [
++    { "name": "@zack/summarize-text", "version": "0.1.11" }
++  ],
++  "skills": [
++    { "name": "@zack/issue-triage-playbook", "version": "0.1.1" }
++  ]
++}
++```
+ 
+-## String spec (concise)
++**Manifest excerpt, not a standalone valid `agent.json`.** These fields are reproduced from the published example's authored source. Other required fields and dependencies are intentionally omitted. The [Manifest reference](/docs/v0.2/reference/manifest) explains the complete structure.
+ 
+-This section is an unfinished scaffold for content migration.
++Declaring a dependency answers **what belongs to the system**. It doesn't by itself answer **where a capability participates**.
+ 
+-## Object form (explicit)
++## Bindings: where the parts participate
+ 
+-This section is an unfinished scaffold for content migration.
++A **binding** describes where a declared Component is intended to be available. AgentPM supports binding Components globally and to named Loop phases.
+ 
+-## Declaring skills
++For example, a maintainer system might use an Instruction Profile throughout a Run, while making a summarization Tool available only when inspecting or drafting an issue.
+ 
+-This section is an unfinished scaffold for content migration.
++The important distinction is:
+ 
+-## Declaring knowledge
++- **Dependency:** this Tool or other Component is part of the Agent Package.
++- **Binding:** this declared Component participates in these parts of the agent's workflow.
+ 
+-This section is an unfinished scaffold for content migration.
++Bindings refer to declared dependencies rather than creating new ones. Some Components, including Skills, can bring their own declared dependencies. For example, a Skill may declare Tools that participate where that Skill is bound.
+ 
+-## Declaring memory
++You don't need to understand every binding form to understand the model. For exact fields, inherited Tool participation and Memory operation semantics, consult the [Manifest reference](/docs/v0.2/reference/manifest), [Skills](/docs/v0.2/components/skills) and [Memory contracts](/docs/v0.2/reference/memory-contracts).
+ 
+-This section is an unfinished scaffold for content migration.
++## A Loop can further restrict access
+ 
+-## Declaring profiles
++A **Loop** describes phases, possible outcomes and transitions. It can also declare access policy for activities in a phase.
+ 
+-This section is an unfinished scaffold for content migration.
++A binding does not override that policy. A Tool can be a declared dependency and bound for participation without being usable in a phase whose Loop access rules prohibit Tools.
+ 
+-## Declaring a loop
++Think of the three roles this way:
+ 
+-This section is an unfinished scaffold for content migration.
++| Question | Answered by |
++|---|---|
++| What reusable parts belong to the Agent Package? | **Dependencies** |
++| Where are those declared parts intended to participate? | **Bindings** |
++| What kinds of activity does a workflow phase allow? | **Loop access policy** |
+ 
+-## Bindings
++The Runner must interpret the supported composition and enforce the relevant execution constraints. The declaration alone does not start a Tool or a Run.
+ 
+-This section is an unfinished scaffold for content migration.
++For more, read [Loops](/docs/v0.2/components/loops), [Loop authoring](/docs/v0.2/components/loops/author), and the [APDS 1.0.0 specification](/standards/agentpm/1.0.0).
+ 
+-## Memory bindings
++## Keep versions and execution separate
+ 
+-This section is an unfinished scaffold for content migration.
++An installation selects exact dependency versions and records the result in `agent.lock`. Different packages can have different dependencies or version requirements.
+ 
+-## MCP bindings
++This page introduces the idea; it doesn't specify every resolution or conflict rule. When multiple active references create an ambiguous Tool identity, AgentPM Harness may reject the combination rather than guess. See the [Manifest reference](/docs/v0.2/reference/manifest) and [Harness](/docs/v0.2/run/harness) for implementation-specific guidance.
+ 
+-This section is an unfinished scaffold for content migration.
++A composed definition can also be valid without a Loop. That doesn't make it executable through Harness. [Validity and readiness](/docs/v0.2/concepts/validity-and-readiness) explains why.
+ 
+-## Consumer context
++## Explore next
+ 
+-This section is an unfinished scaffold for content migration.
+-
+-## Loop access versus bindings
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Installing tools, skills, knowledge, memory, profiles, and loops for an agent
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Direct package install vs manifest-driven install
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Manifest-driven install
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Direct package install
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Lockfile (high level)
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Example: two agents, two versions of the same tool
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## How agents and tools work together
+-
+-This section is an unfinished scaffold for content migration.
+-
+-## Best practices
+-
+-This section is an unfinished scaffold for content migration.
++Read [Build an Agent Package](/docs/v0.2/start/build-an-agent-package) when you want to author a composition, or [Artifact types](/docs/v0.2/concepts/artifact-types) when you want to revisit the individual kinds. The [Manifest reference](/docs/v0.2/reference/manifest) and [APDS specification](/standards/agentpm/1.0.0) are the places for complete syntax and normative interpretation rules.
+--- M17B/concepts/lifecycle.md
++++ M17C-batch1/concepts/lifecycle.md
+@@ -1,5 +1,69 @@
+ # Lifecycle
+ 
+-This is an unfinished scaffold in the protected documentation preview.
++An Agent Package is useful when developers can manage it like other software: give it an identity, declare its dependencies, validate the definition, choose versions and reuse it in another project.
+ 
+-Author, validate, build, publish, install, consume; APDS, Manager, Registry, Runner roles; package-vs-local files overview.
++**Agent Package Management** is the set of tools and practices for doing that with complete agents and their reusable parts. The [Agent Package Management introduction](/agent-package-management) uses the same terminology and explains why the approach matters.
++
++These activities are not a mandatory sequence. You can author and use local packages without publishing anything, and installation does not automatically execute a package.
++
++## Define and validate
++
++An author starts with a package definition, conventionally in `agent.json`. It identifies the package kind, name, version and other requirements. An Agent Package can also declare Components and their relationships.
++
++The [Agent Package Definition Standard (APDS)](/standards/agentpm/1.0.0) defines the format and meaning of supported declarations. AgentPM's `agentpm lint` command checks a definition against the relevant rules.
++
++Validation tells you about what was checked. It does **not** prove that a particular Runner is configured to execute the package.
++
++To create your own definition, see [Build an Agent Package](/docs/v0.2/start/build-an-agent-package). To inspect the exact manifest fields, use the [Manifest reference](/docs/v0.2/reference/manifest).
++
++## Publish and discover
++
++Authors can publish versioned artifacts to a Registry, where other developers can discover and inspect them. Publishing is optional for local work.
++
++A published Agent Package can reference independently published Components rather than copying every dependency into the same archive.
++
++The **Registry** makes published versions available and exposes the information needed to inspect the selected release. Discovering a package does not establish that it is suitable or ready to run on your machine.
++
++When you are ready to distribute something, follow [Publish your first package](/docs/v0.2/workflows/publish). For browsing, start with [Discover packages](/docs/v0.2/workflows/discover-packages).
++
++## Install and reuse
++
++The **Manager**, implemented by AgentPM's CLI, resolves and installs package versions. An installation can produce an `agent.lock` file recording the selected dependencies for reproducibility.
++
++Installing prepares the package and its required local artifacts. It does not invoke a Tool, open an agent session or start a Runner.
++
++Different projects can consume the same published Tool or Skill independently. A project can also install an Agent Package that brings several Components together.
++
++See [Install and update](/docs/v0.2/workflows/install-and-update) for the practical workflow.
++
++## Use the installed artifact
++
++What happens next depends on the artifact and your application:
++
++- **Tool:** invoke an installed executable capability directly with `agentpm run`, or through a Node or Python SDK.
++- **Other Components:** load or inspect their authored content and metadata through supported consumers.
++- **Agent Package:** a compatible **Runner** can interpret its supported definition and execute the agent in a configured environment. **AgentPM Harness** is the built-in Runner.
++- **Template:** scaffold a workspace using `agentpm new`; follow the generated project's actual supported execution surface.
++
++Loading a definition through an SDK is not the same as running an agent. And the presence of a Loop or a published package does not itself supply model credentials, compatible runtimes or authorization.
++
++[Run and integrate](/docs/v0.2/run/choose-integration) explains the available consumption paths.
++
++## Four responsibilities, working together
++
++AgentPM brings together four roles that may be implemented separately:
++
++| Role | What it does |
++|---|---|
++| **Standard** | Describes the package format, requirements and meaning of declarations |
++| **Registry** | Makes published package identities and versions discoverable and available |
++| **Manager** | Handles package creation, dependency resolution, installation and publication |
++| **Runner** | Interprets and operates a supported agent in a configured environment |
++
++[Agent Package Management introduction](/agent-package-management) explains these same roles in broader context. AgentPM includes a Registry, a CLI-based Manager and Harness as a Runner; a valid package definition need not be tied to those particular implementations.
++
++## From lifecycle to readiness
++
++You can have a valid package that has not been published, a published package that is not installed, or an installed Agent Package that cannot run under a particular Runner.
++
++These are different stages and different claims. Continue to [Validity and readiness](/docs/v0.2/concepts/validity-and-readiness) to understand how to distinguish them.
+--- M17B/concepts/validity-and-readiness.md
++++ M17C-batch1/concepts/validity-and-readiness.md
+@@ -1,5 +1,71 @@
+ # Validity and readiness
+ 
+-This is an unfinished scaffold in the protected documentation preview.
++A valid Agent Package is not necessarily a runnable Agent Package. And a runnable definition is not necessarily ready to execute in your environment.
+ 
+-APDS declaration/evaluation, Registry evidence, Runner support, installed state, local readiness and actual execution are distinct.
++These distinctions matter when installing, reusing and troubleshooting packages. Instead of asking whether a package simply "works," ask **what has actually been checked**.
++
++## Six different questions
++
++| Question | What an answer establishes | What it does not establish |
++|---|---|---|
++| **Is the definition valid?** | Its declarations conform to the applicable, evaluated standard and scope | That it has been published, installed or can be executed |
++| **Is the release available?** | The intended published version is accessible through the Registry | That the local environment can use it |
++| **Is it installed?** | The selected package and dependencies were installed and recorded | That an agent has started |
++| **Does a Runner support it?** | The Runner can interpret the relevant definition and capabilities | That providers, credentials and local services are ready |
++| **Is this environment ready?** | Necessary local Runner configuration and requirements have passed preflight | That the task will produce a successful outcome |
++| **What happened in execution?** | The Run's observed status, output and trace | That every other task will also succeed |
++
++These aren't six mandatory steps for every artifact. For example, you can use an individual Tool directly without a Harness Agent Run. The table separates different kinds of evidence.
++
++## Definition validity comes first
++
++AgentPM's **Agent Package Definition Standard (APDS)** specifies how supported artifacts are structured and interpreted.
++
++A result of validation should be read at the scope actually evaluated. Checking an individual manifest is not the same as inspecting all resolved dependencies or packaged files, and unsupported or unavailable information is not a successful conformance check.
++
++A conformant Agent Package can have **no Tools and no Loop**. A missing Loop does not, by itself, make the authored definition invalid.
++
++Learn about the contract in the [Manifest reference](/docs/v0.2/reference/manifest) and the [APDS 1.0.0 specification](/standards/agentpm/1.0.0).
++
++## Publication and installation are separate
++
++The Registry can make a selected package version available for discovery and installation. An installed workspace can record its exact selected versions in `agent.lock`.
++
++Neither event starts a Tool or an agent. A published release can be unavailable to a particular user because of visibility or authorization, and a successful install can still leave runtime prerequisites unmet.
++
++For the practical process, see [Install and update](/docs/v0.2/workflows/install-and-update).
++
++## Runner compatibility is not local readiness
++
++A **Runner** interprets Agent Package definitions it supports. AgentPM Harness is one such Runner.
++
++Consider two situations:
++
++- **Valid but not Harness-runnable:** an Agent Package has no Loop. That may be valid under APDS, but Harness requires a compatible Loop for execution.
++- **Supported but not ready here:** the Agent Package has a supported Loop, but this machine has no configured model provider, credential or required runtime service.
++
++These need different fixes. Changing the manifest is not the same as configuring the environment.
++
++Harness offers a readiness preflight using `agentpm harness <package-spec> --json`. See [Run with Harness](/docs/v0.2/run/harness) and [Configure Harness](/docs/v0.2/run/configure-harness) for complete setup and commands.
++
++## A successful preflight is not a successful Run
++
++Preflight examines support and configuration before execution. Actual results depend on the task, model, Tools and other runtime behavior.
++
++Inspect the Run's **terminal status**, output and trace rather than inferring success from an exit message or from the presence of a Tool call.
++
++For example, a maintainer-review task may validly finish by handing work to another maintainer. A `handed_off` outcome can represent successful task completion if the task expected a handoff. A provider error or limit failure is not success. A short supplied-text task may finish without invoking a Tool at all.
++
++Read [Understand your first Run](/docs/v0.2/start/understand-your-first-run) to connect these distinctions to a real first-use example.
++
++## Package Health and security evidence answer additional questions
++
++A signature, Registry attestation, malware scan or declared compatibility requirement provides information about a specific check or claim. None is a blanket statement that a package is safe, high-quality or runnable everywhere.
++
++Similarly, stars and install counts show interest and usage, not independent security verification.
++
++Always inspect the evidence for the **selected package version** and note whether a check was verified, not evaluated, incomplete, unavailable or inapplicable. See [Package Health](/docs/v0.2/security/package-health) and [Signing](/docs/v0.2/security/signing) for the detailed interpretation.
++
++## Where to go next
++
++If you're new to AgentPM, [Quickstart](/docs/v0.2/start/quickstart) covers the required installation, configuration, preflight and first useful Run. For technical interpretation, use the [Harness reference](/docs/v0.2/reference/cli/harness) and the [APDS specification](/standards/agentpm/1.0.0).

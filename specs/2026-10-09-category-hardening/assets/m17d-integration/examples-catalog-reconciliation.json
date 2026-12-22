@@ -1,0 +1,111 @@
+[
+  {
+    "id": "research-assistant-node",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "agent-app-research-node",
+    "changes_from_batch7": ["agent-app-research-node/README.md"],
+    "source_readme_hashes": {
+      "agent-app-research-node/README.md": "3686c4904514753bdc5dbf221c73dba2f297c923d022ccc6fccf2faf482047bc"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. The no-model SDK smoke returned the expected missing-key result.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "triage-worker-python",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "agent-app-ops-python",
+    "changes_from_batch7": ["agent-app-ops-python/README.md"],
+    "source_readme_hashes": {
+      "agent-app-ops-python/README.md": "e4e18f01f92dbbd61762a01e7209e1849a8f8bb9a735bd1238dd2caca5da82aa"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "support-assistant-workspace",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "agent-app-support-assistant-workspace",
+    "changes_from_batch7": ["agent-app-support-assistant-workspace/README.md"],
+    "source_readme_hashes": {
+      "agent-app-support-assistant-workspace/README.md": "473fe83f8e382300b817682a0d17739581b4d82051f0ec6feaded70baa488998"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "app-harness-sdk-host-node",
+    "changes_from_batch7": ["app-harness-sdk-host-node/README.md"],
+    "source_readme_hashes": {
+      "app-harness-sdk-host-node/README.md": "18971c897062524b734016e97e829036ee69bea310ac90028a446a122725a8d9"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. Deterministic SDK-hosted Harness Run passed without an external model.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "app-harness-sdk-host-python",
+    "changes_from_batch7": ["app-harness-sdk-host-python/README.md"],
+    "source_readme_hashes": {
+      "app-harness-sdk-host-python/README.md": "7f5dbd9abf5e054ed53acc830596ad82aee0cc4020df1018c63c76d60c76922e"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. Deterministic SDK-hosted Harness Run passed without an external model.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "devwork-langgraph",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "agent-app-devwork-python",
+    "changes_from_batch7": ["agent-app-devwork-python/README.md"],
+    "source_readme_hashes": {
+      "agent-app-devwork-python/README.md": "f20d91771a2edc8a6a1348806f7d3614aaa04cac6e9040c0330703aca22bb909"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. The no-model SDK smoke returned the expected missing-key result.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "harness-embedding-provider",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "app-harness-embedding-provider",
+    "changes_from_batch7": ["app-harness-embedding-provider/README.md"],
+    "source_readme_hashes": {
+      "app-harness-embedding-provider/README.md": "35c8033464fe9c3fc87c317db186d9affa5364baeb9a5cac9cd61059780a44a3"
+    },
+    "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. No paid embedding or live retrieval run is claimed.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  },
+  {
+    "id": "publish-from-ci",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "source_path": "publishing",
+    "changes_from_batch7": [
+      "publishing/README.md",
+      "publishing/native-release-check/README.md",
+      "publishing/native-release-check/agent.json"
+    ],
+    "source_readme_hashes": {
+      "publishing/README.md": "2c234a8971caf1be18f004ef28ac35fdaf4048a1c28957c509e718db66fc01f9",
+      "publishing/native-release-check/README.md": "07855ab671f54f9a102f37d7781894c0367ab29ba7bb236f7fdae36c29cefb8e"
+    },
+    "fresh_scope": "2026-12-21: source release-selection guidance reconciled; publishing contract tests passed. The existing prepared native example remains unpublished; no tag, build matrix or publication was run.",
+    "status": "fixture-verified",
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
+  }
+]

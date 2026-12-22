@@ -1,0 +1,257 @@
+{
+  "mode": "guide-baseline",
+  "page_sha256": "87f442a3c01b5a9aa483c60bb29ac83286f1047c719ae8e804420c0d83120164",
+  "sdk_version": "0.1.18",
+  "cli": {
+    "path": "/opt/homebrew/bin/agentpm",
+    "version": "agentpm 0.1.48",
+    "sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312"
+  },
+  "temporary_root": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/harness-protocol-sdk-1bvtmtfl",
+  "correlation": [
+    {
+      "language": "node",
+      "control_requests": [
+        {
+          "method": "initialize",
+          "id": "sdk-1",
+          "request_sequence": 1,
+          "response_sequence": 3
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-2",
+          "request_sequence": 4,
+          "response_sequence": 5
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-3",
+          "request_sequence": 6,
+          "response_sequence": 7
+        },
+        {
+          "method": "register_host_service",
+          "id": "sdk-4",
+          "request_sequence": 8,
+          "response_sequence": 9
+        },
+        {
+          "method": "preflight",
+          "id": "sdk-5",
+          "request_sequence": 10,
+          "response_sequence": 11
+        },
+        {
+          "method": "start_run",
+          "id": "sdk-6",
+          "request_sequence": 12,
+          "response_sequence": 70
+        },
+        {
+          "method": "shutdown",
+          "id": "sdk-7",
+          "request_sequence": 71,
+          "response_sequence": 72
+        }
+      ],
+      "host_requests": [
+        {
+          "id": "host-hook-session-hook-1",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 20,
+          "response_sequence": 21
+        },
+        {
+          "id": "host-model-session-model-2",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 25,
+          "response_sequence": 26
+        },
+        {
+          "id": "host-approval-controller-3",
+          "role": "approval",
+          "registry_id": "controller",
+          "method": "request_approval",
+          "request_sequence": 32,
+          "response_sequence": 33
+        },
+        {
+          "id": "host-hook-session-hook-4",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 41,
+          "response_sequence": 42
+        },
+        {
+          "id": "host-model-session-model-5",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 46,
+          "response_sequence": 47
+        },
+        {
+          "id": "host-hook-session-hook-6",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 57,
+          "response_sequence": 58
+        },
+        {
+          "id": "host-model-session-model-7",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 62,
+          "response_sequence": 63
+        }
+      ],
+      "terminal_event": {
+        "event_id": "evt-sess-18f30d023b6a2e70-2-42",
+        "event_type": "run_completed",
+        "payload": {
+          "output": "[redacted]",
+          "payload_type": "terminal",
+          "status": "ended"
+        },
+        "run_id": "run-18f30d023b89f728-3",
+        "run_sequence": 42,
+        "schema_version": 1,
+        "session_id": "sess-18f30d023b6a2e70-2",
+        "session_sequence": 42,
+        "timestamp": "2026-12-20T19:29:39.496153Z"
+      },
+      "result_status": "ended",
+      "source_boundaries": "real CLI with saved deterministic local Agent Package/Loop and local SDK callbacks; no mock responses or external model calls"
+    },
+    {
+      "language": "python",
+      "control_requests": [
+        {
+          "method": "initialize",
+          "id": "py-sdk-1",
+          "request_sequence": 1,
+          "response_sequence": 3
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-2",
+          "request_sequence": 4,
+          "response_sequence": 5
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-3",
+          "request_sequence": 6,
+          "response_sequence": 7
+        },
+        {
+          "method": "register_host_service",
+          "id": "py-sdk-4",
+          "request_sequence": 8,
+          "response_sequence": 9
+        },
+        {
+          "method": "preflight",
+          "id": "py-sdk-5",
+          "request_sequence": 10,
+          "response_sequence": 11
+        },
+        {
+          "method": "start_run",
+          "id": "py-sdk-6",
+          "request_sequence": 12,
+          "response_sequence": 70
+        },
+        {
+          "method": "shutdown",
+          "id": "py-sdk-7",
+          "request_sequence": 71,
+          "response_sequence": 72
+        }
+      ],
+      "host_requests": [
+        {
+          "id": "host-hook-session-hook-1",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 20,
+          "response_sequence": 21
+        },
+        {
+          "id": "host-model-session-model-2",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 25,
+          "response_sequence": 26
+        },
+        {
+          "id": "host-approval-controller-3",
+          "role": "approval",
+          "registry_id": "controller",
+          "method": "request_approval",
+          "request_sequence": 32,
+          "response_sequence": 33
+        },
+        {
+          "id": "host-hook-session-hook-4",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 41,
+          "response_sequence": 42
+        },
+        {
+          "id": "host-model-session-model-5",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 46,
+          "response_sequence": 47
+        },
+        {
+          "id": "host-hook-session-hook-6",
+          "role": "hook",
+          "registry_id": "session-hook",
+          "method": "before_model_request",
+          "request_sequence": 57,
+          "response_sequence": 58
+        },
+        {
+          "id": "host-model-session-model-7",
+          "role": "model",
+          "registry_id": "session-model",
+          "method": "generate",
+          "request_sequence": 62,
+          "response_sequence": 63
+        }
+      ],
+      "terminal_event": {
+        "event_id": "evt-sess-18f30d0240e09a88-2-42",
+        "event_type": "run_completed",
+        "payload": {
+          "output": "[redacted]",
+          "payload_type": "terminal",
+          "status": "ended"
+        },
+        "run_id": "run-18f30d0240f2edf0-3",
+        "run_sequence": 42,
+        "schema_version": 1,
+        "session_id": "sess-18f30d0240e09a88-2",
+        "session_sequence": 42,
+        "timestamp": "2026-12-20T19:29:39.585585Z"
+      },
+      "result_status": "ended",
+      "source_boundaries": "real CLI with saved deterministic local Agent Package/Loop and local SDK callbacks; no mock responses or external model calls"
+    }
+  ]
+}

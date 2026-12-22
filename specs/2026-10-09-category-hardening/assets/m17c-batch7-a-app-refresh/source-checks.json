@@ -1,0 +1,355 @@
+[
+  {
+    "app": "agent-app-ops-python",
+    "workspace": "<verification-workspace>/clean-source/agent-app-ops-python-uzqhb82d/agent-app-ops-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["uv", "sync", "--python", "3.11"],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 41ms\nInstalled 48 packages in 81ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.0\n + langchain-core==1.9.5\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.0\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.19\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n"
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-c",
+          "import json\nfrom app.tooling import load_langchain_tools,load_agent_loop_package,load_agent_memory_packages,load_agent_profile_packages\nagent,skills,tools,metas=load_langchain_tools()\nassert agent['manifest']['version']=='0.1.7'\nloop=load_agent_loop_package(agent); memory=load_agent_memory_packages(agent); profiles=load_agent_profile_packages(agent)\nassert loop['loaded']['manifest']['version']=='0.1.1'\nassert memory[0]['loaded']['manifest']['version']=='0.1.2'\nassert profiles[0]['loaded']['manifest']['version']=='0.1.1'\ntool=next(tool for tool in tools if tool.name.replace('-','_').endswith('json_transform'))\noutput=tool.invoke({'input':{'user':{'name':'Ada'}},'operations':[{'op':'pluck','path':'user.name','as':'name'}]})\nassert json.loads(output)['result']['name']=='Ada'\nprint(json.dumps({'agent_version':agent['manifest']['version'],'loop_version':loop['loaded']['manifest']['version'],'memory_version':memory[0]['loaded']['manifest']['version'],'profile_version':profiles[0]['loaded']['manifest']['version'],'skill_versions':{s['manifest']['name']:s['manifest']['version'] for s in skills},'tool_names':[tool.name for tool in tools],'result':output}))\n"
+        ],
+        "exit": 0,
+        "stdout": "[tool result]\n{\"applied_operations\": [\"pluck\"], \"ok\": true, \"result\": {\"name\": \"Ada\"}, \"validation_errors\": []}\n{\"agent_version\": \"0.1.7\", \"loop_version\": \"0.1.1\", \"memory_version\": \"0.1.2\", \"profile_version\": \"0.1.1\", \"skill_versions\": {\"incident-handoff-checklist\": \"0.1.1\", \"slack-status-update\": \"0.1.1\", \"issue-triage-playbook\": \"0.1.1\"}, \"tool_names\": [\"csv-query\", \"json-transform\", \"summarize-text\"], \"result\": \"{\\\"applied_operations\\\": [\\\"pluck\\\"], \\\"ok\\\": true, \\\"result\\\": {\\\"name\\\": \\\"Ada\\\"}, \\\"validation_errors\\\": []}\"}\n",
+        "stderr": "Skipping unavailable Tool @zack/slack-post-message@0.1.3: Missing environment variable: SLACK_BOT_TOKEN. SLACK_BOT_TOKEN is required and has no default value.\nSkipping unavailable Tool @zack/github-issues@0.1.2: Missing environment variable: GITHUB_TOKEN. GITHUB_TOKEN is required and has no default value.\n"
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "agent-app-support-assistant-workspace",
+    "workspace": "<verification-workspace>/clean-source/agent-app-support-assistant-workspace",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["uv", "sync", "--python", "3.11"],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 217ms\nPrepared 4 packages in 135ms\nInstalled 4 packages in 2ms\n + agentpm==0.1.18\n + click==8.5.1\n + python-dotenv==1.2.4\n + semver==3.2.2\n"
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+      },
+      {
+        "command": ["uv", "run", "python", "-m", "app.main"],
+        "exit": 0,
+        "stdout": "\nzack-workspace\nGenerated multi-agent workspace example\nSample thread: /private<verification-workspace>/clean-source/agent-app-support-assistant-workspace/sample-inputs/support-thread.md\n\nWorkspace manifests:\n- agent.json\n- agents/answer-drafter.agent.json\n- agents/escalation-reviewer.agent.json\n\nPublished agent roots:\n- @zack/ops-console@0.1.7\n\nRoot loop dependency:\n- @zack/support-escalation-loop@0.1.1\n\nRoot knowledge dependencies:\n- @zack/support-response-handbook@0.1.1\n\nRoot memory dependencies:\n- @zack/support-customer-state@0.1.1\n\nRoot profile dependencies:\n- @zack/support-response-style@0.1.1\n\nInstalled loop details:\n- Package: @zack/support-escalation-loop@0.1.1\n- Entry phase: triage\n- Phases: 3\n- Transitions: 6\n\nInstalled knowledge details:\n- Package: @zack/support-response-handbook@0.1.1\n- Mode: context\n- Documents: 3\n  - /private<verification-workspace>/clean-source/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.1/knowledge/docs/response-principles.md\n  - /private<verification-workspace>/clean-source/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.1/knowledge/docs/escalation-guidelines.md\n  - /private<verification-workspace>/clean-source/agent-app-support-assistant-workspace/.agentpm/knowledge/zack/support-response-handbook/0.1.1/knowledge/docs/message-templates.md\n\nInstalled memory details:\n- Package: @zack/support-customer-state@0.1.1\n- Spaces: customer_state\n- Operations: 2\n- Contracts: 1\n- Customer state contract required fields: id, record_type, space, scope, schema_version, created_at, content\n\nInstalled profile details:\n- Package: @zack/support-response-style@0.1.1\n- Role: Customer support responder\n- Objectives: 3\n- Constraints: 3\n- Tone: calm, direct, empathetic\n\nNo OPENAI_API_KEY found. Skipping the illustrative summary step.\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "app-harness-sdk-host-node",
+    "workspace": "<verification-workspace>/clean-source/app-harness-sdk-host-node",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "install"],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1s using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "test"],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 test /private<verification-workspace>/clean-source/app-harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 476.520959\n  ...\n# Subtest: scaffold includes the Harness SDK host files\nok 2 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.572959\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 3 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.178417\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 508.653667\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "build"],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 build /private<verification-workspace>/clean-source/app-harness-sdk-host-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.84 KB\nESM \u26a1\ufe0f Build success in 347ms\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "dev", "--", "--preflight-only"],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 dev /private<verification-workspace>/clean-source/app-harness-sdk-host-node\n> tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: ready\nHost services: 3\n- model:node-host-model active=true\n- hook:sdk-before-model active=true\n- approval:controller active=true\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "dev", "--", "Inspect this updated source workspace."],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 dev /private<verification-workspace>/clean-source/app-harness-sdk-host-node\n> tsx src/main.ts -- 'Inspect this updated source workspace.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f287e503087e30-3\n[event] phase_started run-18f287e503087e30-3\n[event] phase_result_ready run-18f287e503087e30-3\n[event] approval_requested run-18f287e503087e30-3\n[event] approval_approved run-18f287e503087e30-3\n[event] phase_started run-18f287e503087e30-3\n[event] phase_result_ready run-18f287e503087e30-3\n[event] phase_started run-18f287e503087e30-3\n[event] phase_result_ready run-18f287e503087e30-3\n[event] run_completed run-18f287e503087e30-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<verification-workspace>/clean-source/app-harness-sdk-host-node/.agentpm-state/runs/run-18f287e503087e30-3/events.jsonl\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "app-harness-sdk-host-python",
+    "workspace": "<verification-workspace>/clean-source/app-harness-sdk-host-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["uv", "sync", "--python", "3.11"],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 92ms\nInstalled 3 packages in 2ms\n + agentpm==0.1.18\n + python-dotenv==1.2.4\n + semver==3.2.2\n"
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_*.py"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      },
+      {
+        "command": ["uv", "run", "python", "-m", "app.main", "--preflight-only"],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\nHost services: 3\n- model:python-host-model active=True\n- hook:sdk-before-model active=True\n- approval:controller active=True\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.main",
+          "Inspect this updated source workspace."
+        ],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\n[event] run_started run-18f287e4b5d25190-3\n[event] phase_started run-18f287e4b5d25190-3\n[event] phase_result_ready run-18f287e4b5d25190-3\n[event] approval_requested run-18f287e4b5d25190-3\n[event] approval_approved run-18f287e4b5d25190-3\n[event] phase_started run-18f287e4b5d25190-3\n[event] phase_result_ready run-18f287e4b5d25190-3\n[event] phase_started run-18f287e4b5d25190-3\n[event] phase_result_ready run-18f287e4b5d25190-3\n[event] run_completed run-18f287e4b5d25190-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<verification-workspace>/clean-source/app-harness-sdk-host-python/.agentpm-state/runs/run-18f287e4b5d25190-3/events.jsonl\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "app-harness-embedding-provider",
+    "workspace": "<verification-workspace>/clean-source/app-harness-embedding-provider-8b6napb8/app-harness-embedding-provider",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "install"],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.1s using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "test"],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 test /private<verification-workspace>/clean-source/app-harness-embedding-provider-8b6napb8/app-harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 446.223792\n  ...\n# Subtest: scaffold includes the hosted embedding provider files\nok 2 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.562042\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 3 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.380875\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 4 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.101875\n  ...\n# Subtest: credentials stay out of the Harness config\nok 5 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.092666\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 480.090208\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "build"],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 build /private<verification-workspace>/clean-source/app-harness-embedding-provider-8b6napb8/app-harness-embedding-provider\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.98 KB\nESM \u26a1\ufe0f Build success in 370ms\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "dev", "--", "--preflight-only"],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 dev /private<verification-workspace>/clean-source/app-harness-embedding-provider-8b6napb8/app-harness-embedding-provider\n> node scripts/configure-agent-bindings.mjs && tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: failed\nHost services: 2\n- embedding:local-openai-embeddings active=true\n- approval:controller active=true\n[\n  {\n    \"code\": \"legacy_standard_inferred\",\n    \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\",\n    \"severity\": \"info\"\n  },\n  {\n    \"code\": \"model_provider_not_ready\",\n    \"message\": \"Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.\",\n    \"path\": \"agentpm.harness.json#/model/provider\",\n    \"severity\": \"fatal\"\n  }\n]\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "app-harness-mcp-bridge",
+    "workspace": "<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "install"],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 126ms using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "test"],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 test /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: harness config uses scoped HTTP MCP import with env-projected credential\nok 1 - harness config uses scoped HTTP MCP import with env-projected credential\n  ---\n  duration_ms: 1.094042\n  ...\n# Subtest: runtime and setup scripts exist\nok 2 - runtime and setup scripts exist\n  ---\n  duration_ms: 0.086792\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 40.057458\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "setup:bindings"],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 setup:bindings /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge\n> node scripts/configure-agent-bindings.mjs\n\nMCP export surface authored-tools is already configured.\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "harness:json"],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 harness:json /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge\n> node scripts/run-with-mcp-server.mjs -- agentpm harness --json\n\n{\n  \"status\": \"ready\",\n  \"diagnostics\": [],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": [\n      {\n        \"id\": \"authored-tools\",\n        \"tools\": [\n          \"@zack/csv-query\",\n          \"@zack/json-transform\"\n        ]\n      }\n    ]\n  },\n  \"mcp_imports\": {\n    \"enabled\": true,\n    \"servers\": [\n      {\n        \"id\": \"bridge-search\",\n        \"transport\": \"http\",\n        \"scope\": \"phases:act\",\n        \"tools\": [\n          \"lookup\"\n        ],\n        \"env\": [\n          \"MCP_BRIDGE_AUTHORIZATION\"\n        ],\n        \"headers\": [\n          \"Authorization\",\n          \"X-AgentPM-Workspace\"\n        ],\n        \"startup_timeout_ms\": null,\n        \"request_timeout_ms\": null,\n        \"restart\": null\n      }\n    ]\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"conformant\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"loop:@zack/react-loop@0.1.1\",\n        \"file\": \".agentpm/loops/zack/react-loop/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/csv-query@0.1.5\",\n        \"file\": \".agentpm/tools/zack/csv-query/0.1.5/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/json-transform@0.1.2\",\n        \"file\": \".agentpm/tools/zack/json-transform/0.1.2/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"supported\",\n  \"local_readiness\": \"ready\"\n}\n",
+        "stderr": "MCP bridge fixture listening on http://127.0.0.1:18241/mcp\n"
+      },
+      {
+        "command": [
+          "pnpm",
+          "run",
+          "harness:headless",
+          "--",
+          "Verify the imported lookup tool in this source app."
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 harness:headless /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge\n> node scripts/run-headless.mjs -- 'Verify the imported lookup tool in this source app.'\n\n{\n  \"final\": \"MCP bridge completed: AgentPM authored tools are exportable outward, and the scoped HTTP MCP import ran inside Harness.\"\n}\n",
+        "stderr": "MCP bridge fixture listening on http://127.0.0.1:18241/mcp\nAgentPM Harness preflight\nHarness supported APDS standards: agentpm / 1.0.0\nAPDS definition (standalone/resolved checks): conformant; Runner behavior not evaluated.\nHarness support: supported; local runtime readiness: ready.\nWorkspace: /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge\nLockfile: /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge/agent.lock\nState dir: /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge/.agentpm-state\nConfig: /private<verification-workspace>/clean-source/app-harness-mcp-bridge-3m7_m84g/app-harness-mcp-bridge/agentpm.harness.json\nAgent: app-harness-mcp-bridge@0.1.0\nLoop: @zack/react-loop@0.1.1\nResolved packages: 3\nRuntime scopes: 1\nConsumer context: not configured\n\nStatic capabilities:\n- pending runtime activation: 4\n\nMCP exports:\n- enabled: true\n- host: 127.0.0.1\n- restart: max_attempts=1, backoff_ms=250\n- surfaces: 1\n  - `authored-tools`: tools: @zack/csv-query, @zack/json-transform\n\nMCP imports:\n- servers: 1\n  - `bridge-search`: transport: http, scope: phases:act, tools: lookup, env: MCP_BRIDGE_AUTHORIZATION, headers: X-AgentPM-Workspace, Authorization\n\nStatus: Ready\nExecution: starting one-shot headless run after preflight.\n"
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  },
+  {
+    "app": "app-harness-provider-lab",
+    "workspace": "<verification-workspace>/clean-source/app-harness-provider-lab-07o51fce/app-harness-provider-lab",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--frozen",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "install"],
+        "exit": 0,
+        "stdout": "Already up to date\n\nDone in 130ms using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "test"],
+        "exit": 0,
+        "stdout": "\n> app-harness-provider-lab@0.1.0 test /private<verification-workspace>/clean-source/app-harness-provider-lab-07o51fce/app-harness-provider-lab\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: Memory process advertises and reads/writes the installed Blueprint version\nok 1 - Memory process advertises and reads/writes the installed Blueprint version\n  ---\n  duration_ms: 30.408041\n  ...\n# Subtest: harness config wires all process provider bridges without literal secrets\nok 2 - harness config wires all process provider bridges without literal secrets\n  ---\n  duration_ms: 0.727167\n  ...\n# Subtest: template runtime services exist\nok 3 - template runtime services exist\n  ---\n  duration_ms: 0.076\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 66.626917\n",
+        "stderr": ""
+      },
+      {
+        "command": ["pnpm", "setup:bindings"],
+        "exit": 0,
+        "stdout": "\n> app-harness-provider-lab@0.1.0 setup:bindings /private<verification-workspace>/clean-source/app-harness-provider-lab-07o51fce/app-harness-provider-lab\n> node scripts/configure-agent-bindings.mjs\n\nProvider lab bindings are already configured.\n",
+        "stderr": ""
+      },
+      {
+        "command": ["/opt/homebrew/bin/agentpm", "harness", "--json"],
+        "exit": 0,
+        "stdout": "{\n  \"status\": \"ready\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"info\",\n      \"code\": \"legacy_standard_inferred\",\n      \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": []\n  },\n  \"mcp_imports\": {\n    \"enabled\": false,\n    \"servers\": []\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"legacy_inferred\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"knowledge:@zack/agentpm-docs@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/agentpm-docs/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"knowledge:@zack/devwork-maintainer-guide@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"loop:@zack/react-loop@0.1.1\",\n        \"file\": \".agentpm/loops/zack/react-loop/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"memory:@zack/support-customer-state@0.1.1\",\n        \"file\": \".agentpm/memory/zack/support-customer-state/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-MEM-001\",\n          \"APDS-MEM-003\",\n          \"APDS-MEM-004\",\n          \"APDS-MEM-005\",\n          \"APDS-MEM-007\",\n          \"APDS-MEM-008\",\n          \"APDS-MEM-010\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\",\n          \"APDS-MEM-001\",\n          \"APDS-MEM-003\",\n          \"APDS-MEM-004\",\n          \"APDS-MEM-005\",\n          \"APDS-MEM-007\",\n          \"APDS-MEM-008\",\n          \"APDS-MEM-010\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"supported\",\n  \"local_readiness\": \"ready\"\n}\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Clean authored source copy; all installed state recreated by AgentPM frozen install. Language dependencies use repo-native uv/pnpm. Deterministic/local inspection only; no paid model/backend or real messaging action."
+  }
+]

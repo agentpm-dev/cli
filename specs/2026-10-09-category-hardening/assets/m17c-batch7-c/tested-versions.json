@@ -1,0 +1,8 @@
+{
+  "released_cli": "agentpm 0.1.48",
+  "candidate_cli_version": "agentpm 0.1.48",
+  "candidate_cli_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+  "published_python_sdk": "0.1.18",
+  "published_node_sdk": "0.1.18; exact A/Batch 6 distribution receipts reused",
+  "scope": "C verifies versions and reuses exact prior CLI-created consumer/install/SDK/runtime receipts; no paid request or new package publication."
+}

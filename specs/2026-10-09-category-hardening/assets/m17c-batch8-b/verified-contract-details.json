@@ -1,0 +1,247 @@
+{
+  "namespace_role_matrix": [
+    {
+      "role": "owner",
+      "scope": "Actual role helpers; entitlement and authentication checked separately",
+      "observed": {
+        "view": true,
+        "publish_role": true,
+        "yank": true,
+        "metadata_and_signer_controls": true,
+        "members": true,
+        "billing": true
+      }
+    },
+    {
+      "role": "admin",
+      "scope": "Actual role helpers; entitlement and authentication checked separately",
+      "observed": {
+        "view": true,
+        "publish_role": true,
+        "yank": true,
+        "metadata_and_signer_controls": true,
+        "members": true,
+        "billing": false
+      }
+    },
+    {
+      "role": "member",
+      "scope": "Actual role helpers; entitlement and authentication checked separately",
+      "observed": {
+        "view": true,
+        "publish_role": true,
+        "yank": false,
+        "metadata_and_signer_controls": false,
+        "members": false,
+        "billing": false
+      }
+    },
+    {
+      "role": "unrelated",
+      "scope": "Actual role helpers; entitlement and authentication checked separately",
+      "observed": {
+        "view": false,
+        "publish_role": false,
+        "yank": false,
+        "metadata_and_signer_controls": false,
+        "members": false,
+        "billing": false
+      }
+    }
+  ],
+  "publish_scope_matrix": [
+    {
+      "kind": "agent",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "tool",
+      "packages:publish": true,
+      "tools:publish": true,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "skill",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "knowledge",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "memory",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "profile",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "loop",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    },
+    {
+      "kind": "template",
+      "packages:publish": true,
+      "tools:publish": false,
+      "no_publish_scope": false
+    }
+  ],
+  "browser_events": {
+    "landing_viewed": {},
+    "docs_viewed": {},
+    "explore_searched": {
+      "sort": [
+        "Most downloaded",
+        "Newest",
+        "Relevance",
+        "Trending"
+      ],
+      "filter_count": "integer 0..100000; bool rejected"
+    },
+    "package_viewed": {
+      "kind": [
+        "agent",
+        "knowledge",
+        "loop",
+        "memory",
+        "profile",
+        "skill",
+        "template",
+        "tool"
+      ]
+    },
+    "namespace_viewed": {},
+    "signup_started": {
+      "method": [
+        "email"
+      ]
+    },
+    "pricing_viewed": {},
+    "checkout_started": {
+      "plan": [
+        "pro",
+        "team"
+      ]
+    }
+  },
+  "registry_events": {
+    "account_created": {},
+    "package_install_completed": {
+      "package_count": "integer 0..100000; bool rejected"
+    },
+    "publish_completed": {
+      "kind": [
+        "agent",
+        "knowledge",
+        "loop",
+        "memory",
+        "profile",
+        "skill",
+        "template",
+        "tool"
+      ],
+      "visibility": [
+        "private",
+        "public",
+        "unlisted"
+      ]
+    },
+    "package_starred": {},
+    "package_unstarred": {},
+    "feedback_submitted": {
+      "has_email": "boolean",
+      "follow_up": "boolean"
+    },
+    "subscription_started": {
+      "plan": [
+        "free",
+        "pro",
+        "team",
+        "unknown"
+      ],
+      "test_mode": "boolean"
+    },
+    "subscription_updated": {
+      "plan": [
+        "free",
+        "pro",
+        "team",
+        "unknown"
+      ],
+      "test_mode": "boolean"
+    },
+    "subscription_cancelled": {
+      "plan": [
+        "free",
+        "pro",
+        "team",
+        "unknown"
+      ],
+      "test_mode": "boolean"
+    },
+    "subscription_payment_failed": {
+      "plan": [
+        "free",
+        "pro",
+        "team",
+        "unknown"
+      ],
+      "test_mode": "boolean"
+    }
+  },
+  "cli_events": [
+    "cli_first_used",
+    "harness_started",
+    "harness_completed"
+  ],
+  "cli_properties": {
+    "required": [
+      "cli_version",
+      "os_family",
+      "architecture"
+    ],
+    "run_events": [
+      "runtime_mode"
+    ],
+    "terminal_event": [
+      "terminal_outcome"
+    ],
+    "wire_identity": "random UUID v4 install_id; Registry prefixes cli_; no PAT or website identity join"
+  },
+  "cli_state_files": [
+    "telemetry-id",
+    "telemetry-first-used"
+  ],
+  "cli_transport": "/analytics/cli; anonymous; no retries/exit flush; rechecks opt-out before init, enqueue and send",
+  "cli_opt_out": "AGENTPM_TELEMETRY=0 OR [telemetry] enabled=false; value 1 cannot override configured false; unreadable/invalid telemetry configuration fails capture closed",
+  "web_privacy": "Explicit bounded events; client suppresses capture/identity for DNT=1 or GPC=true. Server operational events are separate.",
+  "feedback": "Only explicit submission; survey payload contains entered answers and optional email; general event contains only has_email/follow_up booleans; initial consent false",
+  "configuration_paths": {
+    "macOS": "~/Library/Application Support/com.agentpm.AgentPM/config.toml",
+    "Linux": "${XDG_CONFIG_HOME:-~/.config}/agentpm/config.toml",
+    "Windows": "%APPDATA%\\agentpm\\AgentPM\\config\\config.toml"
+  },
+  "path_evidence": "Config::project_dirs + actual directories 5.0.1 lin/mac/win implementation; current-host CLI test persistence is isolated. No native Windows/Linux shell execution claimed.",
+  "remaining_reference_owner": [
+    "reference/cli/login",
+    "reference/cli/whoami",
+    "reference/cli/namespace",
+    "reference/cli/harness",
+    "reference/harness-config",
+    "reference/harness-protocols"
+  ],
+  "sdk_scope": "Current Node/Python SDK sources inspected: no separate telemetry instrumentation; hosted Harness uses CLI machine surface."
+}

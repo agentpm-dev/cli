@@ -1,0 +1,759 @@
+{
+  "scope": "Final source audit; original six repositories remain on existing review/release branches. No package publication or production edition promotion.",
+  "examples": {
+    "base": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "changed_paths": [
+      "LICENSE",
+      "README.md",
+      "agent-app-devwork-python/README.md",
+      "agent-app-ops-python/README.md",
+      "agent-app-research-node/README.md",
+      "agent-app-support-assistant-workspace/README.md",
+      "app-harness-embedding-provider/README.md",
+      "app-harness-sdk-host-node/README.md",
+      "app-harness-sdk-host-python/README.md",
+      "publishing/README.md"
+    ],
+    "all_other_tracked_files_byte_unchanged": true,
+    "protected_tracked_files": 651,
+    "readmes_unchanged_outside_allowlist": 73,
+    "branch": "feature/category-hardening"
+  },
+  "unchanged": {
+    "cli_normative_files": 195,
+    "node_runtime_files": 4,
+    "registry_vendored_apds_files": 196,
+    "registry_historical_v01_files": 59,
+    "existing_capture_files": 94
+  },
+  "captured_locks_added_without_byte_changes": [
+    {
+      "path": "docs/v0.2/_fixtures/mcp-integration/observed/agent.lock",
+      "sha256": "9ccc60f01d164a2d9f39e611c0075b6e7333c39e261e32282c141a3ea31cd9cc",
+      "existing_provenance_matches": true
+    },
+    {
+      "path": "docs/v0.2/_fixtures/process-provider/observed/agent.lock",
+      "sha256": "0c264bcfe8e33b89bff5809089de2c3527c9b166640c755aeca729ca8013a064",
+      "existing_provenance_matches": true
+    },
+    {
+      "path": "docs/v0.2/_fixtures/sdk-integration/metadata-agent.lock",
+      "sha256": "150a0fd7d16fb107013fa440e314ca29dd95703274d54a73b4495857adfdc62f",
+      "existing_provenance_matches": true
+    },
+    {
+      "path": "docs/v0.2/_fixtures/sdk-integration/observed/node/agent.lock",
+      "sha256": "9b50b49ddb6bf9bcbf1d8a07ca3e99314f6f24f6bdfdbde28b33d2b651500486",
+      "existing_provenance_matches": true
+    },
+    {
+      "path": "docs/v0.2/_fixtures/sdk-integration/observed/python/agent.lock",
+      "sha256": "ad7e1e3cfdd3e566b90e9b879a7b6754921417b9e52aa0ceb0cd635a9be9a66f",
+      "existing_provenance_matches": true
+    },
+    {
+      "path": "docs/v0.2/_fixtures/successive-runs/agent.lock",
+      "sha256": "85f71991c635816a12c2726e7b73798bee69e6a56c1bc0de9fedf9c0bcbaa748",
+      "existing_provenance_matches": true
+    }
+  ],
+  "catalog": {
+    "entries": 46,
+    "changed_entries": [
+      {
+        "id": "research-assistant-node",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "triage-worker-python",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "support-assistant-workspace",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "harness-sdk-host-node",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "harness-sdk-host-python",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "devwork-langgraph",
+        "changed_fields": ["evidence", "source_revision", "source_uri"]
+      },
+      {
+        "id": "harness-embedding-provider",
+        "changed_fields": [
+          "evidence",
+          "source_revision",
+          "source_uri",
+          "template_source_uri"
+        ]
+      },
+      {
+        "id": "publish-from-ci",
+        "changed_fields": ["evidence", "source_revision", "source_uri"]
+      }
+    ],
+    "unaffected_entries": 38,
+    "package_versions_and_statuses_unchanged": true,
+    "release_gate": "Source integration and all M17D reviews/CI complete. Public cutover remains Release Band 6/M17F.",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31"
+  },
+  "public_readme_links": [
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/cli/install-cli",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/start/try-an-agent-package",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/start/build-an-agent-package",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/start/from-a-template",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/examples",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/workflows/publish",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/cli",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "relative_target": "standards/agentpm/1.0.0/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm",
+      "relative_target": "schemas/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm",
+      "url": "https://agentpackagemanager.com/docs/latest/security/telemetry",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm",
+      "relative_target": "rust-toolchain.toml",
+      "exists": true
+    },
+    {
+      "repo": "agentpm",
+      "relative_target": "scripts/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm",
+      "relative_target": "LICENSE",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/cli/install-cli",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/run/node",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/harness",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/node",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/discovery",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/run/troubleshooting",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/run/node",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/node",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/harness",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/examples",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "url": "https://agentpackagemanager.com/docs/latest/security/telemetry",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "relative_target": "LICENSE",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/cli/install-cli",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/run/python",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/harness",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/python",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/discovery",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/run/troubleshooting",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/run/python",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/python",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/sdk/harness",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/examples",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "url": "https://agentpackagemanager.com/docs/latest/security/telemetry",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "relative_target": "LICENSE",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "url": "https://agentpackagemanager.com/docs/latest/examples",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-devwork-python/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-research-node/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/web-page-extract/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/wikipedia-scrape/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/github-issues/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/robots-aware-crawl/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/slack-post-message/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/translate-text/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-node/resize-image",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/document-convert/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/summarize-text/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/markdown-chunk/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/sentiment-analysis/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/csv-query/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/validate-order/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/json-transform/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "tools-python/table-extract/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-research-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-ops-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-minimal-agent/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-sdk-host-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-sdk-host-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-embedding-provider/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-provider-lab/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-harness-mcp-bridge/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-support-assistant-workspace/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-devwork-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-cli-automation-worker/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "app-mcp-tool-server/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-app-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-packages/research-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-packages/ops-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "agent-packages/devwork-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "knowledge-packages/support-response-handbook/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "knowledge-packages/devwork-maintainer-guide/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "knowledge-packages/agentpm-docs/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "knowledge-packages/m13-reference-corpus/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "knowledge-packages/m13-reference-providers/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "loop-packages/react-loop/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "loop-packages/support-escalation-loop/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "loop-packages/incident-response-loop/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "loop-packages/devwork-triage-loop/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "memory-packages/support-customer-state/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "memory-packages/conversation-continuity/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "memory-packages/devwork-maintainer-state/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "profile-packages/support-response-style/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "profile-packages/incident-operator-style/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "profile-packages/devwork-maintainer-style/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "skill-packages/incident-handoff-checklist/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "skill-packages/slack-status-update/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "skill-packages/issue-triage-playbook/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "skill-packages/research-brief-playbook/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-minimal-agent/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-sdk-host-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-sdk-host-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-embedding-provider/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-provider-lab/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/harness-mcp-bridge/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/research-assistant-node/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/triage-worker-python/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/cli-automation-worker/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/mcp-tool-server/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "template-packages/support-assistant-workspace/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "skill-workflow-slack-post-message/",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "publishing/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/python-dependencies",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-examples",
+      "url": "https://agentpackagemanager.com/docs/latest/reference/release-integrity",
+      "staged_canonical_slug_exists": true,
+      "live_deep_link_gate": "Release Band 6 cutover; public latest remains v0.1"
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "publishing/README.md",
+      "exists": true
+    },
+    {
+      "repo": "agentpm-examples",
+      "relative_target": "LICENSE",
+      "exists": true
+    }
+  ],
+  "remaining_reviews": {
+    "owner_final": true,
+    "claude": true,
+    "fresh_hosted_ci": true
+  },
+  "owner_final_approval": {
+    "passed": true,
+    "confirmed_on": "2026-12-21",
+    "scope": "M17D final visual/editorial acceptance; Claude review and CI remain open"
+  },
+  "community_support_link_fix": {
+    "pr": 3,
+    "merged": true,
+    "merge_commit": "aabe5e34964f5e2b9427438e52459fba824e2f6d"
+  },
+  "python_typing_followup": {
+    "source_files": ["src/agentpm/core.py", "src/agentpm/harness.py"],
+    "scope": "Removed redundant casts and ignore; explicit literal tuple for both mypy versions; typed identity cast on hook input. No public API or runtime behavior change.",
+    "removed_shadow_config": "mypy.ini",
+    "regression": "tests/test_typecheck_config.py"
+  },
+  "claude_review": {
+    "passed": true,
+    "confirmed_on": "2026-12-21",
+    "result": "No additional findings after the recorded review corrections"
+  },
+  "source_integration": {
+    "complete": true,
+    "merge_commit": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "receipt": "examples-source-integrated.json"
+  },
+  "milestone_status": "complete",
+  "checkout_closeout_receipt": "merged-and-restored.json"
+}

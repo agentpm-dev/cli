@@ -1,0 +1,22 @@
+
+> @agentpm/sdk@0.1.18 build /Users/zackhine/projects/agentpm-project/agentpm-sdk-node
+> tsup src/index.ts --format cjs,esm --dts --clean
+
+CLI Building entry: src/index.ts
+CLI Using tsconfig: tsconfig.json
+CLI tsup v8.5.0
+CLI Using tsup config: /Users/zackhine/projects/agentpm-project/agentpm-sdk-node/tsup.config.ts
+CLI Target: node20
+CLI Cleaning output folder
+CJS Build start
+ESM Build start
+CJS dist/index.cjs     142.58 KB
+CJS dist/index.cjs.map 278.22 KB
+CJS ⚡️ Build success in 30ms
+ESM dist/index.js     139.39 KB
+ESM dist/index.js.map 276.12 KB
+ESM ⚡️ Build success in 30ms
+DTS Build start
+DTS ⚡️ Build success in 610ms
+DTS dist/index.d.cts 37.49 KB
+DTS dist/index.d.ts  37.49 KB

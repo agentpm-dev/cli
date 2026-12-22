@@ -1,0 +1,36 @@
+{
+  "scope": "Temporary copy only. Checked-in and published native example remain unchanged; no upload.",
+  "receipts": [
+    {
+      "case": "Unmodified source strict lint",
+      "exit": 1,
+      "stdout": "\u2717 agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+      "stderr": "Error: Lint failed\n"
+    },
+    {
+      "case": "Actual native compilation",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Supported declaration on isolated copy",
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "Native saved build on isolated copy",
+      "exit": 0,
+      "stdout": "{\"build\":{\"artifact_path\":\"native-release-check-0.1.0-python311.release.tar.gz\",\"artifact_sha256\":\"sha256:47cd9422049bde503f6d34e4c90cfe7905b58b664cb391951c8173dfe8341f88\",\"artifact_size\":2935,\"build_target\":\"aarch64-apple-darwin\",\"diagnostics\":[{\"code\":\"native_content\",\"help\":\"Review the shipped file and its classification before publishing for other platforms.\",\"message\":\"contains native or compiled payload content\",\"path\":\"bin/native-helper\",\"severity\":\"warning\",\"target\":\"aarch64-apple-darwin\"}],\"format\":\"tar.gz\",\"manifest_digest\":\"sha256:3dde98e3399d73aa887c14d4dbd8efe56a0331a027fa60afe2d3ae7e92d067f6\",\"metadata\":{\"artifact\":{\"diagnostics\":[{\"code\":\"native_content\",\"help\":\"Review the shipped file and its classification before publishing for other platforms.\",\"message\":\"contains native or compiled payload content\",\"path\":\"bin/native-helper\",\"severity\":\"warning\",\"target\":\"aarch64-apple-darwin\"}],\"format\":\"tar.gz\",\"target\":\"aarch64-apple-darwin\"},\"client\":{\"arch\":\"aarch64\",\"os\":\"macos\",\"product\":\"agentpm-cli\",\"version\":\"0.1.48\"},\"license\":{\"spdx\":\"MIT\"},\"manifest\":{\"$schema\":\"https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json\",\"description\":\"A small native helper demonstrating target-specific package publication.\",\"entrypoint\":{\"args\":[\"tool.py\"],\"command\":\"python\"},\"files\":[\"tool.py\",\"bin\",\"README.md\"],\"inputs\":{\"additionalProperties\":false,\"properties\":{\"value\":{\"maximum\":1000,\"minimum\":-1000,\"type\":\"integer\"}},\"required\":[\"value\"],\"type\":\"object\"},\"kind\":\"tool\",\"license\":{\"spdx\":\"MIT\"},\"name\":\"native-release-check\",\"outputs\":{\"additionalProperties\":false,\"properties\":{\"value\":{\"type\":\"integer\"}},\"required\":[\"value\"],\"type\":\"object\"},\"readme\":\"README.md\",\"runtime\":{\"type\":\"python\",\"version\":\"3.11\"},\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"},\"version\":\"0.1.0\"},\"readme\":{\"content\":\"# Native release check\\n\\nThis small publication fixture compiles a C helper on each native runner. Its\\nPython entrypoint invokes that helper and returns the input integer plus one.\\nThe compiled helper makes each payload target-specific; no target is relabeled.\\n\\nFor a local build, using a CLI with `agentpm package` support:\\n\\n```bash\\npython build.py\\nagentpm lint --strict\\nagentpm package --machine\\n```\\n\\nThe `publish-native-example.yml` workflow builds Apple Silicon macOS, Intel\\nmacOS, Linux x86-64 and Windows x64 from one tag, then publishes one complete\\nsigned release.\\nSee [publishing setup](https://github.com/agentpm-dev/agentpm-examples/tree/main/publishing) before creating a release tag. This fixture\\nis independent of the two maintained package examples.\\n\\n`build.py` uses `cc` on macOS/Linux and locates the x64 MSVC Build Tools with\\nVisual Studio's `vswhere.exe` on Windows; see the\\n[MSVC command-line setup guide](https://learn.microsoft.com/en-us/cpp/build/building-on-the-command-line?view=msvc-170). The Windows build initializes\\n`vcvars64.bat` and links the C runtime statically (`/MT`); the consumer does not\\nneed a compiler or a separate Visual C++ runtime installation for this helper.\\nUse Python 3.11+ to build locally; GitHub's Windows runner supplies MSVC.\\n\\nEvery runner packages the same manifest, whose `files` list includes `bin/`.\\nOnly its compiled `bin/native-helper` (Unix) or `bin/native-helper.exe` (Windows)\\nis placed there; object files remain in temporary storage. The Python entrypoint\\nselects the platform's filename. All four build outputs are required before\\npublication, and each platform then performs a strict install and executes its\\nown selected artifact in a clean consumer. Linux arm64 is not included.\\n\",\"path\":\"README.md\",\"sha256\":\"bdf5079a9c343568e9deb213b976d6175c994a128db26e03e724dedd1f38d12c\"},\"sha256\":\"47cd9422049bde503f6d34e4c90cfe7905b58b664cb391951c8173dfe8341f88\",\"size\":2935,\"skill_manual\":null},\"python_resolution_digest\":null,\"target\":\"aarch64-apple-darwin\",\"type\":\"agentpm.package.build.v1\"},\"descriptor_path\":\"target/agentpm/build/package-build.json\",\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": "Warning: bin/native-helper: contains native or compiled payload content Tool payload classified as aarch64-apple-darwin.\nReview the shipped file and its classification before publishing for other platforms.\n\u2713 Tool payload: aarch64-apple-darwin (format: tar.gz)\n\u2713 README: \"README.md\" (sha256 bdf5079a9c343568e9deb213b976d6175c994a128db26e03e724dedd1f38d12c)\n\u2713 License: MIT\n"
+    }
+  ],
+  "proposed_source_fields": {
+    "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+    "standard": {
+      "id": "agentpm",
+      "version": "1.0.0"
+    }
+  }
+}

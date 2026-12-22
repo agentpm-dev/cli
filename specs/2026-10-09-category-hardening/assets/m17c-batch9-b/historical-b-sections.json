@@ -1,0 +1,548 @@
+[
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Harness Config",
+    "source_text": "# Harness Config\n\n`agentpm.harness.json` is the consumer-owned runtime configuration file for `agentpm harness`. It is optional, source-control friendly, and not packaged with the Agent.\n\nIf the file exists, `version` is required. Version 1 is strict: unknown fields are rejected except for open ID-keyed registries/maps and provider-specific `model.options`.\n\nAll relative paths resolve from the discovered workspace root, not from the config file's own directory.\n\n",
+    "sha256": "17acd1fbb6ccfc1d82f20cc912b19af536014c388c597942a391266be64d954c",
+    "destination": "/docs/v0.2/reference/harness-config#harness-configuration"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Minimal Config",
+    "source_text": "## Minimal Config\n\n```json\n{\n  \"version\": 1\n}\n```\n\nA missing config file is equivalent to version-1 defaults plus CLI, SDK, and environment values.\n\n",
+    "sha256": "6a58be8e31cc38e4847593c79f06fdd74165d7af942ec51c5d8bc5f4a2ed3330",
+    "destination": "/docs/v0.2/reference/harness-config#minimal-config"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Complete Version-1 Reference",
+    "source_text": "## Complete Version-1 Reference\n\nThis example is intentionally populated so every nested registry/mapping shape is concrete. Real workspaces should omit unused sections rather than emitting empty objects.\n\n```json\n{\n  \"version\": 1,\n  \"model\": {\n    \"provider\": \"openai\",\n    \"model\": \"gpt-5\",\n    \"options\": {\n      \"temperature\": 0.2\n    }\n  },\n  \"providers\": {\n    \"models\": {\n      \"company-model\": {\n        \"implementation\": {\n          \"type\": \"process\",\n          \"command\": \"python\",\n          \"args\": [\"runtime/company_model_provider.py\"],\n          \"cwd\": \".\",\n          \"env\": [\"COMPANY_MODEL_API_KEY\"],\n          \"startup_timeout_ms\": 15000,\n          \"request_timeout_ms\": 120000,\n          \"restart\": {\n            \"max_attempts\": 1,\n            \"backoff_ms\": 250\n          }\n        }\n      }\n    },\n    \"embeddings\": {\n      \"example-4d\": {\n        \"implementation\": {\n          \"type\": \"process\",\n          \"command\": \"python\",\n          \"args\": [\"runtime/example_embedder.py\"],\n          \"env\": []\n        }\n      }\n    }\n  },\n  \"scopes\": {\n    \"user\": \"user-42\",\n    \"conversation\": \"incident-abc\"\n  },\n  \"runtime\": {\n    \"state_dir\": \".agentpm-state\",\n    \"limits\": {\n      \"max_steps\": 100,\n      \"max_model_calls_per_phase\": 24,\n      \"max_tool_calls_per_phase\": 16,\n      \"max_actions_per_phase\": 64,\n      \"max_tool_call_repairs\": 2,\n      \"max_structured_output_repairs\": 2,\n      \"max_memory_operation_repairs\": 2\n    }\n  },\n  \"hooks\": {\n    \"implementations\": {\n      \"workspace-policy\": {\n        \"implementation\": {\n          \"type\": \"process\",\n          \"command\": \"python\",\n          \"args\": [\"runtime/hooks.py\"],\n          \"env\": [\"POLICY_SERVICE_TOKEN\"]\n        }\n      }\n    },\n    \"bindings\": [\n      {\n        \"hook\": \"before_model_request\",\n        \"implementation\": \"workspace-policy\",\n        \"failure_policy\": \"closed\"\n      },\n      {\n        \"hook\": \"before_tool_call\",\n        \"implementation\": \"workspace-policy\",\n        \"failure_policy\": \"closed\"\n      },\n      {\n        \"hook\": \"before_memory_write\",\n        \"implementation\": \"workspace-policy\",\n        \"failure_policy\": \"continue\"\n      }\n    ]\n  },\n  \"knowledge\": {\n    \"runtimes\": {\n      \"pinecone-prod\": {\n        \"implementation\": {\n          \"type\": \"process\",\n          \"command\": \"python\",\n          \"args\": [\"runtime/pinecone_knowledge.py\"],\n          \"env\": [\"PINECONE_API_KEY\"]\n        }\n      }\n    },\n    \"packages\": {\n      \"@zack/agentpm-docs\": {\n        \"runtime\": \"pinecone-prod\"\n      }\n    },\n    \"embedding_matches\": [\n      {\n        \"match\": {\n          \"provider\": \"bring-your-own\",\n          \"model\": \"example-normalized-4d\",\n          \"dimensions\": 4,\n          \"normalized\": true\n        },\n        \"embedding_provider\": \"example-4d\"\n      }\n    ]\n  },\n  \"memory\": {\n    \"write_review\": {\n      \"points\": [\"phase_end\", \"run_end\"]\n    },\n    \"local\": {\n      \"semantic\": {\n        \"embedding_provider\": \"example-4d\",\n        \"model\": \"example-normalized-4d\",\n        \"dimensions\": 4\n      }\n    },\n    \"runtimes\": {\n      \"postgres-prod\": {\n        \"implementation\": {\n          \"type\": \"process\",\n          \"command\": \"python\",\n          \"args\": [\"runtime/postgres_memory.py\"],\n          \"env\": [\"DATABASE_URL\"]\n        }\n      }\n    },\n    \"packages\": {\n      \"@zack/conversation-continuity\": {\n        \"runtime\": \"postgres-prod\"\n      }\n    }\n  },\n  \"mcp\": {\n    \"imports\": {\n      \"github\": {\n        \"transport\": \"stdio\",\n        \"command\": \"github-mcp-server\",\n        \"args\": [],\n        \"env\": [\"GITHUB_TOKEN\"],\n        \"scope\": {\n          \"mode\": \"phases\",\n          \"phases\": [\"assess\", \"execute\"]\n        },\n        \"tools\": [\"get_issue\", \"search_issues\"],\n        \"startup_timeout_ms\": 15000,\n        \"request_timeout_ms\": 120000,\n        \"restart\": {\n          \"max_attempts\": 1,\n          \"backoff_ms\": 250\n        }\n      },\n      \"company-search\": {\n        \"transport\": \"http\",\n        \"url\": \"https://mcp.example.com/mcp\",\n        \"headers\": {\n          \"Authorization\": {\n            \"env\": \"COMPANY_MCP_AUTHORIZATION\"\n          },\n          \"X-Workspace\": {\n            \"value\": \"support\"\n          }\n        },\n        \"scope\": {\n          \"mode\": \"global\"\n        }\n      }\n    },\n    \"exports\": {\n      \"enabled\": true,\n      \"host\": \"127.0.0.1\"\n    }\n  },\n  \"approvals\": {\n    \"controller\": {\n      \"implementation\": {\n        \"type\": \"process\",\n        \"command\": \"python\",\n        \"args\": [\"runtime/approval_controller.py\"],\n        \"env\": []\n      }\n    },\n    \"timeout_ms\": 300000\n  },\n  \"trace\": {\n    \"enabled\": true,\n    \"level\": \"normal\",\n    \"content\": \"redacted\"\n  },\n  \"ui\": {\n    \"branding\": {\n      \"name\": \"AgentPM Harness\",\n      \"subtitle\": null,\n      \"accent\": null\n    }\n  }\n}\n```\n\n",
+    "sha256": "5296fbc30942b52d7da4837054e3f1157d08b2ffec18238fb948ebc06493bae6",
+    "destination": "/docs/v0.2/reference/harness-config#complete-version-1-reference"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Runtime Limits",
+    "source_text": "## Runtime Limits\n\n`runtime.limits.max_steps` is a consumer-owned Harness ceiling. It may tighten an installed Loop's authored `loop.limits.max_steps`, but it cannot loosen it. Harness uses the stricter value when both are present. For example, if the Loop package declares `loop.limits.max_steps: 16` and the workspace config sets `runtime.limits.max_steps: 100`, the Run still stops at 16 steps.\n\nOther Harness limits, such as model calls per phase, Tool calls per phase, total actions per phase, and repair counts, are runtime-only settings. Loop packages currently author only `loop.limits.max_steps`.\n\n",
+    "sha256": "09db43ef7944166dbf6495d394a40eff67b8f7119f309d2520e25d206f10560f",
+    "destination": "/docs/v0.2/reference/harness-config#runtime-limits"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Implementation Descriptors",
+    "source_text": "## Implementation Descriptors\n\nCustom model providers, embedding providers, Hooks, Knowledge runtimes, Memory runtimes, and approval controllers use a shared implementation descriptor.\n\nProcess-backed:\n\n```json\n{\n  \"type\": \"process\",\n  \"command\": \"python\",\n  \"args\": [\"runtime/provider.py\"],\n  \"cwd\": \".\",\n  \"env\": [\"PROVIDER_API_KEY\"],\n  \"startup_timeout_ms\": 15000,\n  \"request_timeout_ms\": 120000,\n  \"restart\": {\n    \"max_attempts\": 1,\n    \"backoff_ms\": 250\n  }\n}\n```\n\nHost-backed:\n\n```json\n{\n  \"type\": \"host\",\n  \"request_timeout_ms\": 120000\n}\n```\n\n`process` implementations speak the `agentpm-service` protocol over persistent stdin/stdout. `host` implementations are supplied by a connected machine/SDK client. Harness never silently replaces an unavailable configured implementation.\n\nFor runnable examples, start with `@zack/harness-embedding-provider` for a small EmbeddingProvider setup or `@zack/harness-provider-lab@0.1.2` for process-backed model, embedding, KnowledgeRuntime, and MemoryRuntime providers. The full index is in [Example Project](../examples/example-project).\n\n",
+    "sha256": "c4facfff148d72f9c9103b430ed3fe6f36fba472e169252f56da75e4c316eace",
+    "destination": "/docs/v0.2/reference/harness-config#implementation-descriptors"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Model And Provider Config",
+    "source_text": "## Model And Provider Config\n\nBuilt-in model providers are:\n\n- `openai`\n- `anthropic`\n- `ollama`\n\nOther `model.provider` values must match `providers.models`. Model IDs are open strings and are not enumerated by AgentPM. `model.options` is provider-specific JSON and must not contain secrets.\n\n",
+    "sha256": "165e96c6311d61c161788fa1c6c6d16f2d479230aefc3f534235d668f66bd758",
+    "destination": "/docs/v0.2/reference/harness-config#model-and-provider-config"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Hooks",
+    "source_text": "## Hooks\n\nVersion-1 Hook IDs:\n\n- `before_model_request`\n- `before_tool_selection`\n- `before_tool_call`\n- `before_knowledge_request`\n- `after_knowledge_retrieval`\n- `before_memory_read`\n- `before_memory_write`\n- `before_memory_operation`\n\n`failure_policy` is `closed` or `continue` and defaults to `closed`.\n\n",
+    "sha256": "f84e035b1ef65135ea962c442a15510f9408943a7fdaee6df32940f818d0fe0b",
+    "destination": "/docs/v0.2/reference/harness-config#hooks"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "MCP",
+    "source_text": "## MCP\n\n`mcp.imports` brings external MCP servers into phase execution according to explicit scope. `mcp.exports` hosts Agent-authored outward MCP surfaces. Exported MCP surfaces are Session-owned, not Run-owned; calls to them do not become part of the active Run merely because their timing overlaps it. TUI and machine Sessions host exports while the Session is open; one-shot headless starts them only for the invocation and records final export state in the report.\n\n",
+    "sha256": "4527397358bb7795292913363400897ae8ccc285657c56a090d6660e63be203e",
+    "destination": "/docs/v0.2/reference/harness-config#mcp"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-config.mdx",
+    "heading": "Trace And Branding",
+    "source_text": "## Trace And Branding\n\nTrace defaults:\n\n```json\n{\n  \"trace\": {\n    \"enabled\": true,\n    \"level\": \"normal\",\n    \"content\": \"redacted\"\n  }\n}\n```\n\n`trace.level` is `minimal`, `normal`, or `verbose`. `trace.content` is `none`, `redacted`, or `full`.\n\nBranding is limited to name, subtitle, and accent. Harness does not provide arbitrary TUI layout/theme/plugin scripting.",
+    "sha256": "70381ddd69537d113c10ae811f71f6be02f1843b6fb5d32dd2effaeacbd5c9f3",
+    "destination": "/docs/v0.2/reference/harness-config#trace-and-branding"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "Harness Protocols",
+    "source_text": "# Harness Protocols\n\nHarness exposes stable process boundaries so clients and providers can integrate without using the official SDKs.\n\n",
+    "sha256": "4139943bc2c0a720adb1f8f39db7eabb8d1000df8dce2db827a0612cb515c1fb",
+    "destination": "/docs/v0.2/reference/harness-protocols#harness-protocols"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "Harness Machine Protocol",
+    "source_text": "## Harness Machine Protocol\n\n`agentpm harness --machine` speaks newline-delimited UTF-8 JSON on stdout/stdin.\n\n```json\n{\n  \"protocol\": \"agentpm-harness-machine\",\n  \"version\": 1,\n  \"kind\": \"request\",\n  \"id\": \"req-1\",\n  \"method\": \"start_run\",\n  \"payload\": {\n    \"input\": \"Summarize the incident.\"\n  }\n}\n```\n\nMachine stdout is protocol-only. Human prose belongs in structured result payloads, reports, traces, or stderr diagnostics.\n\nRequired message families:\n\n- client requests: initialize, preflight, start Run, cancel Run, invoke external Memory operation, shutdown\n- Harness events: the same stable events written to trace, subject to subscription/content policy\n- host-service requests: Hook/model/embedding/Knowledge/Memory/approval calls for configured `type: \"host\"` implementations\n- host-service responses: correlated typed success/error responses\n- terminal responses: structured Run/preflight results and report references\n\nA machine Session permits at most one active Run. A `start_run` request while another Run is active returns a structured busy/active-Run error and leaves the existing Run untouched.\n\n",
+    "sha256": "c7ac13ffd609c7c34fd81e9b0bc450d8ddb794eba4ec65f66b706bf467add3d6",
+    "destination": "/docs/v0.2/reference/harness-protocols#harness-machine-protocol"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "Common Process-Service Protocol",
+    "source_text": "## Common Process-Service Protocol\n\nConfigured `type: \"process\"` providers use the `agentpm-service` newline-delimited JSON protocol over persistent stdin/stdout. Human diagnostics from the child process belong on stderr.\n\nRequest envelope:\n\n```json\n{\n  \"protocol\": \"agentpm-service\",\n  \"version\": 1,\n  \"kind\": \"request\",\n  \"id\": \"req-123\",\n  \"service\": \"knowledge\",\n  \"method\": \"retrieve\",\n  \"payload\": {}\n}\n```\n\nResponse envelope:\n\n```json\n{\n  \"protocol\": \"agentpm-service\",\n  \"version\": 1,\n  \"kind\": \"response\",\n  \"id\": \"req-123\",\n  \"service\": \"knowledge\",\n  \"result\": {}\n}\n```\n\nErrors are typed response frames with the same `id`. Events may use `kind: \"event\"`, but an event can never replace a required response.\n\nHarness initializes every process service with Session/workspace-safe metadata, requested role/registry ID, protocol version, and role-specific initialization data. The service must return its role and live capability advertisement. A process that reports the wrong role, incompatible protocol version, or insufficient capabilities is unavailable during preflight.\n\nMinimum roles:\n\n| Role | Minimum methods |\n| --- | --- |\n| `model` | `initialize`, `generate` |\n| `embedding` | `initialize`, `embed` |\n| `hook` | `initialize`, `invoke` |\n| `knowledge` | `initialize`, `retrieve` |\n| `memory` | `initialize`, read/write/count/state/batch/lifecycle primitives |\n| `approval` | `initialize`, `request_approval` |\n\n",
+    "sha256": "2f5533c6e268f0c706859a6ace716106c3cbdf67d7288a38357fe6a4ba22d471",
+    "destination": "/docs/v0.2/reference/harness-protocols#common-process-service-protocol"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "agentpm run --machine",
+    "source_text": "## `agentpm run --machine`\n\nHarness direct Tool calls use the public Tool machine boundary instead of a generic service provider.\n\n```bash\nagentpm run @zack/echo-json --machine --input '{\"message\":\"hello\"}'\n```\n\nSuccess:\n\n```json\n{\n  \"schema_version\": 1,\n  \"status\": \"success\",\n  \"tool\": {\n    \"package\": \"@zack/echo-json\",\n    \"version\": \"0.1.0\"\n  },\n  \"output\": {\n    \"message\": \"hello\"\n  }\n}\n```\n\nFailure:\n\n```json\n{\n  \"schema_version\": 1,\n  \"status\": \"error\",\n  \"error\": {\n    \"category\": \"runtime\",\n    \"message\": \"...\"\n  }\n}\n```\n\nThe Tool package, runner, timeout, and output validation are the same as plain `agentpm run`; machine mode only changes stdout framing.\n\n",
+    "sha256": "89bfce8cddd11b53f6909df7e574d7c8c822a3b8128cdaf4dca4a209aa49998a",
+    "destination": "/docs/v0.2/reference/harness-protocols#agentpm-run---machine"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "Knowledge Query Machine Behavior",
+    "source_text": "## Knowledge Query Machine Behavior\n\nHarness local vector Knowledge retrieval uses the same public Knowledge query semantics:\n\n```bash\nagentpm knowledge query @zack/python-docs \"How does auth work?\" \\\n  --embedding-command 'python3 scripts/embed.py' \\\n  --top-k 3 \\\n  --json \\\n  --include-text\n```\n\nAgentPM validates the built Knowledge manifest, local index metadata, vector length, optional provider/model/dimension metadata, and freshness before returning results. There is no silent fallback to a configured external provider or local vector search when an explicit runtime mapping is unavailable.\n\n",
+    "sha256": "a2add41ea64f472bff02b845cac12dea0377bee2fcf45d670cffec3d044d8418",
+    "destination": "/docs/v0.2/reference/harness-protocols#knowledge-query-machine-behavior"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "agentpm serve --mcp --machine",
+    "source_text": "## `agentpm serve --mcp --machine`\n\nOutward MCP export uses the public MCP serving surface:\n\n```bash\nagentpm serve --mcp --machine\n```\n\nMachine mode emits lifecycle and call events on stdout while the HTTP MCP server handles `initialize`, `tools/list`, and `tools/call`. This is the contract Harness-managed MCP exports build on; imported MCP servers still speak MCP directly rather than `agentpm-service`.\n\nInteractive TUI and machine Harness Sessions host configured Agent-bound MCP export surfaces for the Session lifetime. One-shot headless Harness also starts configured exports for the duration of its single invocation and records final export state in the report, but it exits after the Run rather than providing a long-lived rediscovery channel.\n\nFor a runnable MCP import/export workspace, generate `@zack/harness-mcp-bridge`. It shows an Agent-authored export surface alongside an explicitly scoped runtime MCP import. See [Example Project](../examples/example-project) for setup commands.\n\n",
+    "sha256": "d3c756a7976dff58811e99b0094cc7f1839e34136b007e00ce65f6d34b3f3f79",
+    "destination": "/docs/v0.2/reference/harness-protocols#agentpm-serve---mcp---machine"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/advanced/harness-protocols.mdx",
+    "heading": "Protocol Stability Rules",
+    "source_text": "## Protocol Stability Rules\n\n- Preserve opaque IDs exactly.\n- Treat protocol versions as compatibility gates.\n- Do not infer request identity from line ordering.\n- Do not place secrets in initialization payloads when they were projected through environment variables.\n- Return typed unsupported-capability errors instead of claiming readiness for unsupported behavior.\n- Never substitute a different local runtime silently for an explicitly configured process/host runtime.",
+    "sha256": "010f68df41396a1d4d876de3d3908e5fd5015a22892fafe8df78fdf92179b22c",
+    "destination": "/docs/v0.2/reference/harness-protocols#protocol-stability-rules"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Harness SDK APIs",
+    "source_text": "# Harness SDK APIs\n\nThe Node and Python SDKs are typed machine-protocol clients around the Rust HarnessEngine. They start `agentpm harness --machine`, register host services, stream events, and return structured Run results.\n\n",
+    "sha256": "0f16df436d00eebe15108663543adca0d1d750ebc38f961a64da7bf4b8511580",
+    "destination": "/docs/v0.2/reference/sdk/harness#harness-sdk-api"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Node",
+    "source_text": "## Node\n\n```ts\nimport { HarnessClient, type BeforeToolCallHookHandler } from '@agentpm/sdk';\n\nconst harness = new HarnessClient({\n  agent: '@zack/support-agent@0.1.0',\n  cwd: process.cwd(),\n});\n\nharness.registerModelProvider('company-model', async ({ request }) => ({\n  id: 'turn-1',\n  assistant_content: 'Approved response from host model.',\n  actions: [],\n  finish_reason: 'stop',\n  usage: {\n    model_calls: 1,\n    input_tokens: 20,\n    output_tokens: 8,\n  },\n  provider_metadata: { model: request.selection.model },\n}));\n\nconst beforeToolCall: BeforeToolCallHookHandler = async (input) => ({\n  decision: 'continue',\n  patch: { arguments: input.arguments },\n});\n\nharness.onBeforeToolCall(beforeToolCall);\nharness.onApproval(async () => 'approve');\n\nconst result = await harness.run('Use the configured agent.');\nawait harness.shutdown();\n```\n\nUseful APIs:\n\n- `initialize()` and `preflight()` inspect the Session before running.\n- `run(input)` starts one Run and waits for terminal result.\n- `startRun(input)` is the lower-level equivalent that accepts extra payload fields.\n- `cancelRun()` cancels the active Run.\n- `invokeMemoryOperation(payload)` invokes an external Memory operation while a Run is active.\n- `onEvent(listener)` subscribes to Harness events.\n- `eventsIterator()` yields buffered and future events.\n- `registerModelProvider()`, `registerEmbeddingProvider()`, `registerKnowledgeRuntime()`, `registerMemoryRuntime()`, and `registerHostProvider()` register SDK-hosted providers.\n- `onBeforeModelRequest()`, `onBeforeToolSelection()`, `onBeforeToolCall()`, `onBeforeKnowledgeRequest()`, `onAfterKnowledgeRetrieval()`, `onBeforeMemoryRead()`, `onBeforeMemoryWrite()`, and `onBeforeMemoryOperation()` register Hook helpers.\n- `onApproval()` registers an approval controller.\n\n",
+    "sha256": "a00489971c4aadf62bd728ffc58839dbdc04ff7e8cccf6b7d99ddac34e991644",
+    "destination": "/docs/v0.2/reference/sdk/harness#harnessclient-constructor"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Python",
+    "source_text": "## Python\n\n```py\nfrom agentpm import HarnessClient\n\nharness = HarnessClient(agent=\"@zack/support-agent@0.1.0\")\n\ndef model_provider(request):\n    return {\n        \"id\": \"turn-1\",\n        \"assistant_content\": \"Approved response from host model.\",\n        \"actions\": [],\n        \"finish_reason\": \"stop\",\n        \"usage\": {\n            \"model_calls\": 1,\n            \"input_tokens\": 20,\n            \"output_tokens\": 8,\n        },\n        \"provider_metadata\": {\"model\": request[\"selection\"][\"model\"]},\n    }\n\ndef before_tool_call(input):\n    return {\n        \"decision\": \"continue\",\n        \"patch\": {\"arguments\": input[\"arguments\"]},\n    }\n\nharness.register_model_provider(\"company-model\", model_provider)\nharness.on_before_tool_call(before_tool_call)\nharness.on_approval(lambda checkpoint: \"approve\")\n\nresult = harness.run(\"Use the configured agent.\")\nharness.shutdown()\n```\n\nUseful APIs mirror the Node client:\n\n- `initialize()` and `preflight()`\n- `run(input)` and `start_run(input)`\n- `cancel_run()`\n- `invoke_memory_operation(payload)`\n- `on_event(listener)` and `events()`\n- `register_model_provider()`, `register_embedding_provider()`, `register_knowledge_runtime()`, `register_memory_runtime()`, and `register_host_provider()`\n- `on_before_model_request()`, `on_before_tool_selection()`, `on_before_tool_call()`, `on_before_knowledge_request()`, `on_after_knowledge_retrieval()`, `on_before_memory_read()`, `on_before_memory_write()`, and `on_before_memory_operation()`\n- `on_approval()`\n\n",
+    "sha256": "a27e79b61c1276cc5376ebc802458d64e7f48b27871274ec2e34238c48390f5d",
+    "destination": "/docs/v0.2/reference/sdk/harness#harnessclient-constructor"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Host Providers",
+    "source_text": "## Host Providers\n\nRegister host services before starting a Run. Host capability advertisement is role-specific:\n\n- model providers advertise provider/model identity, semantic-action support, structured-output support, multimodal-input support, optional context window, and usage reporting.\n- embedding providers advertise supported embedding spaces.\n- Knowledge runtimes advertise package/version/corpus realization and supported retrieval features.\n- Memory runtimes advertise supported Memory Blueprint capabilities.\n- approval controllers advertise approval support and optional cancellation support.\n\nHarness rejects configured `type: \"host\"` implementations that do not have an active SDK registration. It does not fall back to a built-in runtime for that configured ID.\n\n",
+    "sha256": "24685f69ec9a1af566f3d3554b4eb5ce639086de48156654e595c20ae0f1b3cc",
+    "destination": "/docs/v0.2/reference/sdk/harness#providers"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Hook Decisions",
+    "source_text": "## Hook Decisions\n\nHook handlers return either:\n\n```json\n{ \"decision\": \"continue\", \"patch\": {} }\n```\n\nor:\n\n```json\n{ \"decision\": \"reject\", \"message\": \"Policy rejected this operation.\" }\n```\n\nReturning `undefined` in Node or `None` in Python is treated as continue with no patch. Each Hook sees a constrained snapshot for its Hook ID and cannot mutate arbitrary Harness state.\n\n",
+    "sha256": "0b867660bf19cb346054f686c22c1253aabaf9c9708c0306a28cf15fa55d6699",
+    "destination": "/docs/v0.2/reference/sdk/harness#hookdecision"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Provider Processes",
+    "source_text": "## Provider Processes\n\nFor CLI-launched providers, both SDKs also expose process-service helpers:\n\n- Node: `serveKnowledgeRuntimeProcess()` and `serveMemoryRuntimeProcess()`\n- Python: `serve_knowledge_runtime_process()` and `serve_memory_runtime_process()`\n\nThese serve the public `agentpm-service` protocol for process-backed Knowledge and Memory runtimes. The reference Pinecone/pgvector Knowledge providers and PostgreSQL/pgvector/Redis Memory providers are examples to copy from, not provider-specific SDK exports.\n\n",
+    "sha256": "9b14d2f4980cb92646ea81bf4a28d76d1b75759fde57891812784dfa5c2730de",
+    "destination": "/docs/v0.2/reference/sdk/harness#process-helpers"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/harness.mdx",
+    "heading": "Runnable Templates",
+    "source_text": "## Runnable Templates\n\nThe examples repo includes SDK-hosted Harness templates that show the machine protocol as a real app boundary:\n\n```bash\nagentpm new @zack/harness-sdk-host-node my-node-host\nagentpm new @zack/harness-sdk-host-python my-python-host\n```\n\nUse these when your application owns host model providers, Hooks, approvals, cancellation, event streaming, or report handling. See [Example Project](../examples/example-project) for the full Harness template family.",
+    "sha256": "d34f85ff283f65625021716e53cd938f9ef21e3e001b7fe8956555ea6df61fd2",
+    "destination": "/docs/v0.2/reference/sdk/harness#runnable-templates"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Node SDK",
+    "source_text": "# Node SDK\n\nInstall packages with the CLI, load tools, and inspect installed agents, skills, knowledge packages, memory blueprints, instruction profiles, and loops from Node.\n\n",
+    "sha256": "cb8baa16959d743046d7effa59b0fde59e63806b4c350b0900a920df2a58d717",
+    "destination": "/docs/v0.2/reference/sdk/node#node-sdk-api"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "CLI and lock compatibility",
+    "source_text": "## CLI and lock compatibility\n\nSDK **0.1.17+** requires **AgentPM CLI 0.1.43+** for every Tool call,\nincluding Node and older vendored Python Tools. Install the CLI separately and\ncheck `agentpm --version`. Set `AGENTPM` to an absolute CLI executable path when\nit is not on PATH; it is a single executable, not a shell command.\n\n**Runtime prerequisite for containers and CI:** Include CLI 0.1.43+ in the final\nruntime image or CI job that executes SDK Tool calls, on PATH or at the absolute\npath configured by `AGENTPM`. Installing `@agentpm/sdk` does not install the CLI.\nA CLI available only on the host or in a discarded build stage does not satisfy\nthis requirement. Check `agentpm --version` inside the actual runtime container\nor job before running the app's Tool-call smoke test.\n\nThe SDK reads `agent.lock` **v2, v3 and v4** without rewriting it. Unsupported\nfuture or malformed locks fail with update/install guidance. An installed Agent\ncan be loaded from a project containing just `agent.lock` and `.agentpm`; no app\n`agent.json` is required. Exact locked references remain exact when other\nversions coexist. A local author Tool root is not an installed Agent.\n\nCalls follow **app \u2192 SDK \u2192 `agentpm run --machine` \u2192 Tool**. The SDK unwraps the\nCLI result and returns the Tool's original JSON data. A Tool's `ok: false` stays\nordinary returned data; runner failures raise an exception. Interpreter, schema,\ntarget, installed-state, timeout and managed-environment checks belong to the\nCLI. They happen on invocation, so metadata loading itself needs no CLI or\navailable Tool interpreter. The SDK retains bounded input/output transport and\npasses the requested timeout to the CLI. Ctrl-C is handled by the CLI's scoped\nchild cleanup; SDK interruption also terminates its CLI child.\n\nEnvironment precedence is ambient values, defaults for missing variables,\nentrypoint env, then caller env. Required variables may come from any of these\nlayers. Managed Python strips `PYTHONPATH` and `PYTHONHOME` after layering. Use\n`AGENTPM_PYTHON` to select a compatible base interpreter **before install**, not\nto bypass the managed environment. Caller options and credential values are not\nprinted in SDK debug output; credential values are redacted from CLI diagnostics.\nTool results are returned unchanged, so Tools must not return secrets themselves.\n\nRun `agentpm install` explicitly to provision dependencies. If runtime state is\nmissing/stale, reinstall with the selected `AGENTPM_PYTHON`; use\n`agentpm install --refresh` to repair damaged packages. Calls never auto-install,\nresolve from an index, rewrite the lock or fall back to app/global Python.\nOlder SDK versions do not become v4-compatible merely because CLI install passed.\n\n",
+    "sha256": "ab45c05326168ce57992e6e0388b8a9defad71663a2248b62ccf9e48d8a14b83",
+    "destination": "/docs/v0.2/reference/sdk/node#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Goal",
+    "source_text": "## Goal\n\nInstall the Node SDK and use:\n\n- `load()` to call a published tool\n- `loadAgent()` to inspect an installed agent package and its resolved packages\n- `loadSkill()` to inspect an installed skill package and its resolved tools\n- `loadKnowledge()` to inspect an installed knowledge package and its mode-specific metadata\n- `loadMemory()` to inspect an installed memory blueprint package and its generated contracts\n- `loadProfile()` to inspect an installed instruction profile package and its authored metadata\n- `loadLoop()` to inspect an installed loop package and its authored orchestration metadata\n\n",
+    "sha256": "57f4818fe2fad5a1950f9ba8e2fdd1e89c9536968caeeaa57f02b522827551ed",
+    "destination": "/docs/v0.2/reference/sdk/node#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "1) Install a tool",
+    "source_text": "## 1) Install a tool\n\nFrom your project with an **agent manifest**:\n\n```bash\n# declare and install a specific tool version\nagentpm install @zack/summarize@0.1.3\n# or: edit agent.json \u2192 tools[] then run agentpm install\n```\n\nThis resolves and prepares the tool under: `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published agent package directly:\n\n```bash\nagentpm install @zack/support-agent@0.1.0\n```\n\nThat writes:\n\n- the installed agent under `.agentpm/agents/<namespace>/<name>/<version>`\n- its resolved knowledge packages under `.agentpm/knowledge/<namespace>/<name>/<version>`\n- its resolved memory packages under `.agentpm/memory/<namespace>/<name>/<version>`\n- its resolved profile packages under `.agentpm/profiles/<namespace>/<name>/<version>`\n- its resolved loop package under `.agentpm/loops/<namespace>/<name>/<version>`\n- its resolved skills under `.agentpm/skills/<namespace>/<name>/<version>`\n- its resolved tools under `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published skill package directly:\n\n```bash\nagentpm install @zack/incident-commander@0.1.0\n```\n\nThat writes:\n\n- the installed skill under `.agentpm/skills/<namespace>/<name>/<version>`\n- its resolved tools under `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published knowledge package directly:\n\n```bash\nagentpm install @zack/python-docs@0.1.0\n```\n\nThat writes:\n\n- the installed knowledge package under `.agentpm/knowledge/<namespace>/<name>/<version>`\n\nYou can also install a published memory package directly:\n\n```bash\nagentpm install @zack/profile-memory@0.1.0\n```\n\nThat writes:\n\n- the installed memory package under `.agentpm/memory/<namespace>/<name>/<version>`\n\nYou can also install a published profile package directly:\n\n```bash\nagentpm install @zack/support-style@0.1.0\n```\n\nThat writes:\n\n- the installed profile package under `.agentpm/profiles/<namespace>/<name>/<version>`\n\nYou can also install a published loop package directly:\n\n```bash\nagentpm install @zack/incident-response-loop@1.0.0\n```\n\nThat writes:\n\n- the installed loop package under `.agentpm/loops/<namespace>/<name>/<version>`\n\n",
+    "sha256": "67467b0cea119896a8e85ad219cb91518a96cb20e23bf2892bbaf6e648c06b59",
+    "destination": "/docs/v0.2/reference/sdk/node#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "2) Install the Node SDK",
+    "source_text": "## 2) Install the Node SDK\n\n```bash\npnpm add @agentpm/sdk\n# or: npm i @agentpm/sdk\n```\n\n",
+    "sha256": "ed31c23399020f3ed039b8ac27e3513432ac85f23ec1692678c659c1a6cb7f5f",
+    "destination": "/docs/v0.2/reference/sdk/node#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "3) The load() function (core API)",
+    "source_text": "## 3) The load() function (core API)\n\n`load()` resolves the tool and returns a callable bound to a managed subprocess.\n\n",
+    "sha256": "e10b04aec04839bafb391425a2c39be5f18b29d63092bffb851f5707ce3054f9",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Basic usage",
+    "source_text": "### Basic usage\n\n```ts\nimport { load } from \"@agentpm/sdk\";\n\n// simplest form: just the spec\nconst summarize = await load(\"@zack/summarize@0.1.3\");\n\nconst result = await summarize({\n  text: \"Cats are elegant, enigmatic creatures.\",\n});\nconsole.log(result);\n```\n\n",
+    "sha256": "4a483d897dfaa3ac468e95ada78fecec42c29164ec9f7736aec3e793e7a3f6ec",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Type signature (simplified)",
+    "source_text": "### Type signature (simplified)\n\n```ts\n// without metadata\nfunction load(\n  spec: string,\n  opts?: LoadOptions,\n): Promise<(input: JsonValue) => Promise<JsonValue>>;\n\n// with metadata\nfunction load(\n  spec: string,\n  opts: LoadOptions & { withMeta: true },\n): Promise<{\n  func: (input: JsonValue) => Promise<JsonValue>;\n  meta: ToolMeta;\n}>;\n```\n\n",
+    "sha256": "1044892eb5bd48af474e3d83344c4bb418728d3b3f257d553716e02699810b8a",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Options",
+    "source_text": "### Options\n\n```ts\ntype LoadOptions = {\n  withMeta?: boolean; // include manifest metadata in the return value\n  timeoutMs?: number; // hard cap per-invoke (default: 120_000 ms)\n  toolDirOverride?: string; // use a custom tool root (tests/local layouts)\n  env?: Record<string, string>; // merged into the subprocess environment\n};\n```\n\n",
+    "sha256": "81d36255911e0170dfc651c7a7c757f7e4540552b9a64293fde94e14e7929b68",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Example with environment and timeout",
+    "source_text": "### Example with environment and timeout\n\n```ts\nconst capitalize = await load(\"@zack/capitalize@0.1.11\", {\n  env: {\n    OPENAI_API_KEY: process.env.OPENAI_API_KEY!, // passed to the subprocess\n  },\n  timeoutMs: 30_000,\n});\n\nconst out = await capitalize({\n  text: \"Cats are some of the most amazing creatures\u2014loving, curious, and a little wild at heart.\",\n  doKeywords: true,\n  doSentiment: true,\n  doSummary: true,\n  maxSummaryChars: 200,\n});\n```\n\n",
+    "sha256": "30784593b7ce0e8dd567fc2fed5e40dc315b4722a80886d4285bcac8a8d5bccd",
+    "destination": "/docs/v0.2/reference/sdk/node#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "4) Loading with metadata",
+    "source_text": "## 4) Loading with metadata\n\nAsk `load()` for manifest data you can hand to your agent runtime (for tool descriptions, IO schemas, etc.).\n\n```ts\nconst { func: cap, meta } = await load(\"@zack/capitalize@0.1.11\", {\n  withMeta: true,\n});\n\n/*\nmeta: {\n  name: string;\n  version: string;\n  description?: string;\n  inputs?: JsonValue;   // JSON Schema (Draft 2020-12)\n  outputs?: JsonValue;  // JSON Schema (Draft 2020-12)\n  runtime?: { type: 'node'|'python'; version?: string };\n}\n*/\n\nconst out2 = await cap({ text: \"hi\" });\n```\n\n",
+    "sha256": "1cba9c66a2078bd57ea16de8bb05fc737465ef499b9c70461d339daa78a3ce46",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Using meta to configure an agent tool (example)",
+    "source_text": "### Using meta to configure an agent tool (example)\n\n```ts\nimport { load } from \"@agentpm/sdk\";\n\n// Load two tools and convert to a generic agent tool spec\nconst tools = await Promise.all([\n  load(\"@zack/capitalize@0.1.11\", { withMeta: true }),\n  load(\"@zack/summarize@0.1.3\", { withMeta: true }),\n]);\n\nconst agentTools = tools.map(({ func, meta }) => ({\n  name: meta.name,\n  description: meta.description ?? \"AgentPM tool\",\n  // helpful: concatenate description + IO shapes for better tool selection\n  longDescription: `${meta.description ?? \"\"}\\n\\nInputs: ${JSON.stringify(meta.inputs)}\\nOutputs: ${JSON.stringify(meta.outputs)}`,\n  // the callable your agent will invoke\n  call: func,\n}));\n\n// agentTools can be registered with your agent runtime\u2019s tool loader\n```\n\n",
+    "sha256": "22c0c03807ec07706eebb8fb901a9986d9c70949dbf1d6bf34cf3103743b9608",
+    "destination": "/docs/v0.2/reference/sdk/node#toolmeta"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "5) Loading an installed agent package",
+    "source_text": "## 5) Loading an installed agent package\n\nUse `loadAgent()` when you want metadata for a registry-installed agent package plus the concrete package refs it resolved to at install time.\n\n```ts\nimport { load, loadAgent, loadSkill } from \"@agentpm/sdk\";\n\nconst agent = await loadAgent(\"@zack/support-agent@0.1.0\");\nconst firstSkill = agent.resolvedSkills[0];\nconst skill = await loadSkill(`${firstSkill.name}@${firstSkill.version}`);\nconst firstTool = skill.resolvedTools[0];\nconst tool = await load(`${firstTool.name}@${firstTool.version}`);\n```\n\nWhat `loadAgent()` returns:\n\n- the installed agent manifest\n- the installed agent root path\n- `resolvedKnowledge`, which are the exact knowledge package refs represented in `agent.lock`\n- `resolvedMemory`, which are the exact memory package refs represented in `agent.lock`\n- `resolvedProfiles`, which are the exact profile package refs represented in `agent.lock`\n- `resolvedLoop`, which is the exact singular loop ref represented in `agent.lock`\n- reserved refs (`knowledge`, `memory`, `profiles`) from the lockfile metadata path\n- `resolvedTools`, which are the exact tool package refs represented in `agent.lock`\n- `resolvedSkills`, which are the exact skill package refs represented in `agent.lock`\n\nCompatibility note:\n\n- `resolvedKnowledge` is populated from the modern first-class `root.knowledge` entries in `agent.lock`.\n- `reserved.knowledge` is legacy pass-through metadata from older lockfile shapes. For current installs, treat `resolvedKnowledge` as authoritative and expect `reserved.knowledge` to usually be empty.\n- If your workspace still has an older lockfile shape where Knowledge refs only exist under `reserved.knowledge`, rerun `agentpm install` to rewrite the lockfile.\n- `resolvedLoop` is populated from the modern first-class `root.loop` entry in `agent.lock`.\n- `resolvedProfiles` is populated from the modern first-class `root.profiles` entries in `agent.lock`.\n- `reserved.profiles` is legacy pass-through metadata from older lockfile shapes. For current installs, treat `resolvedProfiles` as authoritative and expect `reserved.profiles` to usually be empty.\n- `manifest.loop` and `manifest.bindings` preserve the authored declarative metadata from the installed `agent.json`.\n\nWhat it does **not** do:\n\n- it does not execute the agent package\n- it does not orchestrate the tools for you\n- it does not load the local project `./agent.json`\n\n",
+    "sha256": "b599320b3104981199446446fe130779e26a8a99486044bb812e48cabde97530",
+    "destination": "/docs/v0.2/reference/sdk/node#loadagent"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "6) Loading an installed skill package",
+    "source_text": "## 6) Loading an installed skill package\n\nUse `loadSkill()` when you want metadata for a registry-installed skill package plus the concrete tool refs it resolved to at install time.\n\n```ts\nimport { loadSkill } from \"@agentpm/sdk\";\n\nconst skill = await loadSkill(\"@zack/incident-commander@0.1.0\");\n\nconsole.log(skill.entrypointPath);\nconsole.log(skill.entrypointContent);\nconsole.log(skill.references);\nconsole.log(skill.scripts);\nconsole.log(skill.resolvedTools);\n```\n\n`loadSkill()` returns an inspectable Skill object. Skills are not runnable SDK objects by themselves.\n\n",
+    "sha256": "73dc9c5cc846b587273c64294bc3743953bf679e4f4f333e31a27560c7e20bca",
+    "destination": "/docs/v0.2/reference/sdk/node#loadskill"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "7) Loading an installed knowledge package",
+    "source_text": "## 7) Loading an installed knowledge package\n\nUse `loadKnowledge()` when you want metadata for a registry-installed knowledge package plus the canonical package-relative paths it declares.\n\n```ts\nimport { loadKnowledge } from \"@agentpm/sdk\";\n\nconst knowledge = await loadKnowledge(\"@zack/python-docs@0.1.0\");\n\nconsole.log(knowledge.knowledge.mode);\nconsole.log(knowledge.documentPaths);\nconsole.log(knowledge.chunksPath);\nconsole.log(knowledge.sourcesPath);\nconsole.log(knowledge.vectorsPath);\nconsole.log(knowledge.indexPaths);\n```\n\n`loadKnowledge()` returns an inspectable Knowledge object. Knowledge packages are not runnable SDK objects by themselves.\n\n",
+    "sha256": "1c58e6ed81c0e9cbc1fc082c77658d7f0c2f3f1937a3b4b9c2e3e92889e17543",
+    "destination": "/docs/v0.2/reference/sdk/node#loadknowledge"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "8) Loading an installed memory package",
+    "source_text": "## 8) Loading an installed memory package\n\nUse `loadMemory()` when you want authored Memory Blueprint metadata, parsed build metadata, the persisted contract index, and on-demand access to resolved contracts.\n\n```ts\nimport { loadMemory, loadMemoryContract } from \"@agentpm/sdk\";\n\nconst memory = await loadMemory(\"@zack/profile-memory@0.1.0\");\nconst contract = loadMemoryContract(memory, {\n  space: \"profile\",\n  recordType: \"user_preference\",\n});\n\nconsole.log(memory.memory.spaces);\nconsole.log(memory.build);\nconsole.log(memory.contractIndex);\nconsole.log(memory.contracts);\nconsole.log(contract);\n```\n\n`loadMemory()` returns an inspectable Memory object. Memory packages are not runnable SDK objects by themselves and do not provide live record CRUD behavior.\n\n",
+    "sha256": "00714e91d0db147392a1c55e3ff047a125726e9482cc93dbf7f75c931ba19618",
+    "destination": "/docs/v0.2/reference/sdk/node#loadmemory"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "9) Loading an installed profile package",
+    "source_text": "## 9) Loading an installed profile package\n\nUse `loadProfile()` when you want authored Instruction Profile metadata from an installed registry package.\n\n```ts\nimport { loadProfile } from \"@agentpm/sdk\";\n\nconst profile = await loadProfile(\"@zack/support-style@0.1.0\");\n\nconsole.log(profile.profile.identity.role);\nconsole.log(profile.profile.objectives);\nconsole.log(profile.profile.communication);\n```\n\n`loadProfile()` returns an inspectable Profile object. Profiles are metadata only:\n\n- the installed profile manifest\n- the installed package root path\n- parsed authored `profile` metadata\n\nIt does not compile prompts, interpret README content as instructions, enforce constraints, or execute runtime behavior.\n\n",
+    "sha256": "0a22b8f6844aca3b2e24222c34a75ba82777db31f3659973da7fffac5e0aa219",
+    "destination": "/docs/v0.2/reference/sdk/node#loadprofile"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "10) Loading an installed loop package",
+    "source_text": "## 10) Loading an installed loop package\n\nUse `loadLoop()` when you want authored Loop metadata from an installed registry package.\n\n```ts\nimport { loadLoop } from \"@agentpm/sdk\";\n\nconst loop = await loadLoop(\"@zack/incident-response-loop@1.0.0\");\n\nconsole.log(loop.loop.entry_phase);\nconsole.log(loop.loop.phases);\nconsole.log(loop.loop.transitions);\nconsole.log(loop.loop.error_policy);\n```\n\n`loadLoop()` returns an inspectable Loop object containing:\n\n- the installed loop manifest\n- the installed package root path\n- parsed authored `loop` metadata\n\nIt does not execute the graph, choose a model, resolve Agent phase bindings, validate Memory selectors against installed blueprints, start MCP, or read `consumer_context.file`. Use `HarnessClient` when you want the SDK to host `agentpm harness --machine`.\n\n",
+    "sha256": "f339eea7081baf81c9b6d6f200c966b21bab608c602b951f6031716dbb487be4",
+    "destination": "/docs/v0.2/reference/sdk/node#loadloop"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "load() stays tool-only",
+    "source_text": "### `load()` stays tool-only\n\n```ts\nimport { load } from \"@agentpm/sdk\";\n\nawait load(\"@zack/incident-commander@0.1.0\");\n// throws: use loadSkill(\"@zack/incident-commander@0.1.0\") instead\n\nawait load(\"@zack/python-docs@0.1.0\");\n// throws: use loadKnowledge(\"@zack/python-docs@0.1.0\") instead\n\nawait load(\"@zack/profile-memory@0.1.0\");\n// throws: use loadMemory(\"@zack/profile-memory@0.1.0\") instead\n\nawait load(\"@zack/support-style@0.1.0\");\n// throws: use loadProfile(\"@zack/support-style@0.1.0\") instead\n\nawait load(\"@zack/incident-response-loop@1.0.0\");\n// throws: use loadLoop(\"@zack/incident-response-loop@1.0.0\") instead\n```\n\n",
+    "sha256": "e0c455a2f2dc19b6e5789685ec361832ea0d51b5e294b92fa6593d222a3db269",
+    "destination": "/docs/v0.2/reference/sdk/node#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "11) Execution contract (how tools must behave)",
+    "source_text": "## 11) Execution contract (how tools must behave)\n\nFor a tool to work with the SDK, it must follow this process protocol:\n\n- **STDIN**: SDK sends the input to the CLI, which writes JSON to the Tool subprocess stdin.\n- **STDOUT**: Tool writes **exactly one** JSON object (tool **outputs**) to stdout (typically the **last** line).\n- **STDERR**: Any logs/diagnostics go to **stderr**.\n- **Exit code**: `0` on success; non-zero indicates failure.\n\nExample Node tool main (pattern):\n\n```ts\nasync function readStdin(): Promise<string> {\n  const chunks: Buffer[] = [];\n  for await (const chunk of process.stdin) chunks.push(chunk as Buffer);\n  return Buffer.concat(chunks).toString(\"utf8\");\n}\n\nasync function main() {\n  try {\n    const raw = await readStdin();\n    const input = raw.trim() ? JSON.parse(raw) : {};\n\n    // ... do work ...\n    const out = { ok: true };\n\n    // IMPORTANT: single JSON object to stdout\n    process.stdout.write(JSON.stringify(out));\n  } catch (e: any) {\n    console.error(e?.stack || String(e)); // stderr\n    process.exit(1);\n  }\n}\n\nif (import.meta.url === `file://${process.argv[1]}`) main();\n```\n\n",
+    "sha256": "5060ca65d7477e2bf47a8d7ff572aa99627eb85a31a1d8f55677adb9697a7669",
+    "destination": "/docs/v0.2/reference/sdk/node#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "12) Loading and invocation checks",
+    "source_text": "## 12) Loading and invocation checks\n\n`load()` discovers installed metadata, preserves the selected exact version,\nand checks required environment variables. It returns the same callable shape\nas before. It does not start a Tool or provision an environment.\n\nWhen you invoke the callable, the SDK requires CLI 0.1.43+ and delegates to\n`agentpm run --machine`. The CLI checks the entrypoint interpreter family,\nruntime version, input/output schemas, installed target state and managed\nPython environment. Runtime failures raise SDK exceptions; Python timeout\nfailures raise `TimeoutError`, and Node failures reject the Promise. A Tool\nreturning `ok: false` remains normal Tool data.\n\n",
+    "sha256": "3b5b823a1f00acd35a1de2e53774c3288210744467e1fc716be4fa1437bd409e",
+    "destination": "/docs/v0.2/reference/sdk/node#shared-errors"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "13) CLI-owned execution",
+    "source_text": "## 13) CLI-owned execution\n\nThe CLI launches the selected installed payload in `tool_root / entrypoint.cwd`\n(default `.`). Caller env overrides entrypoint env; defaults fill missing values.\nIt owns timeout, output limits and child cleanup. The SDK bridge keeps the\nhistorical 10 MB Tool-output budget and support for a JSON object after legacy\nstdout logs, while waiting for a completed CLI result. Write logs to stderr in\nnew Tools. A Tool must finish before the timeout, even if it already printed JSON.\n\nDependency-bearing Python runs in the CLI-provisioned environment with ambient\n`PYTHONPATH`/`PYTHONHOME` removed. Legacy vendored Python and Node Tools also use\nthe CLI; the SDK no longer adds its own interpreter flags, temporary HOME,\nresource limits or separate subprocess policy. Put any required Node runtime\nflags explicitly in `entrypoint.args`.\n\n",
+    "sha256": "a818caab2591b9698cf55b38433709a867030b62ac3e2f3336acfe8ccd78f50d",
+    "destination": "/docs/v0.2/reference/sdk/node#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "14) Troubleshooting",
+    "source_text": "## 14) Troubleshooting\n\n- **Interpreter not found**\n  - Ensure `node`/`python` is on `PATH`. Use the CLI diagnostic to repair interpreter selection; SDK errors do not dump PATH.\n- **Timeouts**\n  - Increase `timeoutMs` in `load()` or set `entrypoint.timeout_ms` (SDK uses the per-call value).\n- **Non-JSON output**\n  - Make sure only one **valid JSON** object is written to stdout; logs go to stderr.\n- **Runtime mismatch**\n  - Align `runtime.type` (`node`/`python`) with `entrypoint.command`.\n- **Local testing / custom layouts**\n  - Use `toolDirOverride` in Node or `tool_dir_override` in Python to select an installed-tools base directory.\n- **Modern package loading requires a current `agent.lock`**\n  - `loadAgent()` and `loadSkill()` read modern lockfile shapes. If the lockfile is missing or too old, rerun `agentpm install`.\n- **Agent installed on disk but not in the lockfile**\n  - `loadAgent()` uses the installed agent directory **and** the `agent.lock` root entry together. If the lockfile is missing the agent root, reinstall it.\n- **Skill installed on disk but not in the lockfile**\n  - `loadSkill()` uses the installed skill directory **and** the `agent.lock` root entry together. If the lockfile is missing the skill root, reinstall it.\n\n",
+    "sha256": "971176497d1a77e3a41cbbf43c828628734582ab5d0dbebbe8ee621f83fd246d",
+    "destination": "/docs/v0.2/reference/sdk/node#shared-errors"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "15) Best practices",
+    "source_text": "## 15) Best practices\n\n- **Define strong IO schemas** so agents construct correct arguments.\n- **Keep logs off stdout**; stdout is reserved for the final JSON.\n- **Set sensible timeouts** (`entrypoint.timeout_ms`) and document required env vars in your tool README/manifest descriptions.\n\n",
+    "sha256": "6534614d884c0e2c6a0cd171906142e6d5205361e0d98c5836cbd49b4cce03ac",
+    "destination": "/docs/v0.2/reference/sdk/node#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/node.mdx",
+    "heading": "Release and migration reference",
+    "source_text": "## Release and migration reference\n\nKeep SDK **0.1.17+** and CLI **0.1.43+** installed together. Upgrade this SDK with\nits language package manager; update AgentPM packages using `agentpm install`.\nA newer CLI alone does not make an older SDK understand v4 managed Tool state.\n\nSee [Python dependency migration](../advanced/python-dependencies#migrate-a-vendored-python-tool)\nand [release integrity](../advanced/release-integrity) for the legacy/new-format\nboundary, portable lock state, target selection and actual signature/attestation\nverification. The [maintained examples](../examples/example-project) include\nno-model smoke entrypoints that invoke the installed Python Tool through each SDK.",
+    "sha256": "6f4cd13df399382c7363dfa268c828119673370b26d3568295cb87cf5a1cb2c8",
+    "destination": "/docs/v0.2/reference/sdk/node#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Python SDK",
+    "source_text": "# Python SDK\n\nInstall packages with the CLI, load tools, and inspect installed agents, skills, knowledge packages, memory blueprints, instruction profiles, and loops from Python.\n\n",
+    "sha256": "98e29c15195e7a0f3a703619f95a6377be953bb27b2cbbc1f3f0b47815dfda9b",
+    "destination": "/docs/v0.2/reference/sdk/python#python-sdk-api"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "CLI and lock compatibility",
+    "source_text": "## CLI and lock compatibility\n\nSDK **0.1.17+** requires **AgentPM CLI 0.1.43+** for every Tool call,\nincluding Node and older vendored Python Tools. Install the CLI separately and\ncheck `agentpm --version`. Set `AGENTPM` to an absolute CLI executable path when\nit is not on PATH; it is a single executable, not a shell command.\n\n**Runtime prerequisite for containers and CI:** Include CLI 0.1.43+ in the final\nruntime image or CI job that executes SDK Tool calls, on PATH or at the absolute\npath configured by `AGENTPM`. Installing the Python `agentpm` SDK does not install\nthe CLI. A CLI available only on the host or in a discarded build stage does not\nsatisfy this requirement. Check `agentpm --version` inside the actual runtime\ncontainer or job before running the app's Tool-call smoke test.\n\nThe SDK reads `agent.lock` **v2, v3 and v4** without rewriting it. Unsupported\nfuture or malformed locks fail with update/install guidance. An installed Agent\ncan be loaded from a project containing just `agent.lock` and `.agentpm`; no app\n`agent.json` is required. Exact locked references remain exact when other\nversions coexist. A local author Tool root is not an installed Agent.\n\nCalls follow **app \u2192 SDK \u2192 `agentpm run --machine` \u2192 Tool**. The SDK unwraps the\nCLI result and returns the Tool's original JSON data. A Tool's `ok: false` stays\nordinary returned data; runner failures raise an exception. Interpreter, schema,\ntarget, installed-state, timeout and managed-environment checks belong to the\nCLI. They happen on invocation, so metadata loading itself needs no CLI or\navailable Tool interpreter. The SDK retains bounded input/output transport and\npasses the requested timeout to the CLI. Ctrl-C is handled by the CLI's scoped\nchild cleanup; SDK interruption also terminates its CLI child.\n\nEnvironment precedence is ambient values, defaults for missing variables,\nentrypoint env, then caller env. Required variables may come from any of these\nlayers. Managed Python strips `PYTHONPATH` and `PYTHONHOME` after layering. Use\n`AGENTPM_PYTHON` to select a compatible base interpreter **before install**, not\nto bypass the managed environment. Caller options and credential values are not\nprinted in SDK debug output; credential values are redacted from CLI diagnostics.\nTool results are returned unchanged, so Tools must not return secrets themselves.\n\nRun `agentpm install` explicitly to provision dependencies. If runtime state is\nmissing/stale, reinstall with the selected `AGENTPM_PYTHON`; use\n`agentpm install --refresh` to repair damaged packages. Calls never auto-install,\nresolve from an index, rewrite the lock or fall back to app/global Python.\nOlder SDK versions do not become v4-compatible merely because CLI install passed.\n\n",
+    "sha256": "8c70e3c0c548c4b891906486a7d66b987a73b0586ee946114bedf05c5f281fff",
+    "destination": "/docs/v0.2/reference/sdk/python#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Goal",
+    "source_text": "## Goal\n\nInstall the Python SDK and use:\n\n- `load()` to call a published tool\n- `load_agent()` to inspect an installed agent package and its resolved packages\n- `load_skill()` to inspect an installed skill package and its resolved tools\n- `load_knowledge()` to inspect an installed knowledge package and its mode-specific metadata\n- `load_memory()` to inspect an installed memory blueprint package and its generated contracts\n- `load_profile()` to inspect an installed instruction profile package and its authored metadata\n- `load_loop()` to inspect an installed loop package and its authored orchestration metadata\n\n",
+    "sha256": "1f137cbdb3ecdc636008665c5694727781db014a1adf7294c87df8f341e14ffa",
+    "destination": "/docs/v0.2/reference/sdk/python#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "1) Install a tool",
+    "source_text": "## 1) Install a tool\n\nFrom your project with an **agent manifest**:\n\n```bash\n# declare and install a specific tool version\nagentpm install @zack/summarize@0.1.3\n# or: edit agent.json \u2192 tools[] then run agentpm install\n```\n\nThis resolves and prepares the tool under: `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published agent package directly:\n\n```bash\nagentpm install @zack/support-agent@0.1.0\n```\n\nThat writes:\n\n- the installed agent under `.agentpm/agents/<namespace>/<name>/<version>`\n- its resolved knowledge packages under `.agentpm/knowledge/<namespace>/<name>/<version>`\n- its resolved memory packages under `.agentpm/memory/<namespace>/<name>/<version>`\n- its resolved profile packages under `.agentpm/profiles/<namespace>/<name>/<version>`\n- its resolved loop package under `.agentpm/loops/<namespace>/<name>/<version>`\n- its resolved skills under `.agentpm/skills/<namespace>/<name>/<version>`\n- its resolved tools under `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published skill package directly:\n\n```bash\nagentpm install @zack/incident-commander@0.1.0\n```\n\nThat writes:\n\n- the installed skill under `.agentpm/skills/<namespace>/<name>/<version>`\n- its resolved tools under `.agentpm/tools/<namespace>/<name>/<version>`\n\nYou can also install a published knowledge package directly:\n\n```bash\nagentpm install @zack/python-docs@0.1.0\n```\n\nThat writes:\n\n- the installed knowledge package under `.agentpm/knowledge/<namespace>/<name>/<version>`\n\nYou can also install a published memory blueprint package directly:\n\n```bash\nagentpm install @zack/profile-memory@0.1.0\n```\n\nThat writes:\n\n- the installed memory package under `.agentpm/memory/<namespace>/<name>/<version>`\n\nYou can also install a published profile package directly:\n\n```bash\nagentpm install @zack/support-style@0.1.0\n```\n\nThat writes:\n\n- the installed profile package under `.agentpm/profiles/<namespace>/<name>/<version>`\n\nYou can also install a published loop package directly:\n\n```bash\nagentpm install @zack/incident-response-loop@1.0.0\n```\n\nThat writes:\n\n- the installed loop package under `.agentpm/loops/<namespace>/<name>/<version>`\n\n",
+    "sha256": "55fd204165ee26452f5cb7c5a68f6fbc114c9ba9b38b050c84c119dbdb0ef3ce",
+    "destination": "/docs/v0.2/reference/sdk/python#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "2) Install the Python SDK",
+    "source_text": "## 2) Install the Python SDK\n\n```bash\nuv pip install agentpm\n# or: pip install agentpm\n```\n\n",
+    "sha256": "ff2926943a4d22272159f39ad75fa37e1493978116323a353286c37d64323509",
+    "destination": "/docs/v0.2/reference/sdk/python#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "3) The load() function (core API)",
+    "source_text": "## 3) The load() function (core API)\n\n`load()` resolves the tool and returns a callable bound to a managed subprocess.\n\n",
+    "sha256": "e10b04aec04839bafb391425a2c39be5f18b29d63092bffb851f5707ce3054f9",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Basic usage",
+    "source_text": "### Basic usage\n\n```py\nfrom agentpm import load\n\nsummarize = load(\"@zack/summarize@0.1.3\")\nresult = summarize({ \"text\": \"Cats are elegant, enigmatic creatures.\" })\nprint(result)\n```\n\n",
+    "sha256": "c91d3da3bb29c88abdb960e33ad7cb6006d1cb03d2894abf098cea57f03d83f2",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Type signature (overloads)",
+    "source_text": "### Type signature (overloads)\n\n```py\nfrom typing import Callable, TypedDict, Literal\n\nToolFunc = Callable[[JsonValue], JsonValue]\n\nclass LoadedWithMeta(TypedDict):\n    func: ToolFunc\n    meta: ToolMeta\n\ndef load(\n    spec: str,\n    with_meta: bool = False,\n    timeout: float | None = None,\n    tool_dir_override: str | None = None,\n    env: dict[str, str] | None = None,\n) -> ToolFunc | LoadedWithMeta: ...\n```\n\n",
+    "sha256": "b9c93b201db4e3062d562fa8b5e7aafc5bd155dbc35d3c888f5399825358ab2f",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Arguments",
+    "source_text": "### Arguments\n\n- `spec: str` \u2014 tool spec like `@namespace/name@0.1.3`\n- `with_meta: bool = False` \u2014 include manifest metadata in the return value\n- `timeout: float | None = None` \u2014 per-call hard cap in seconds (default: `120.0`)\n- `tool_dir_override: str | None = None` \u2014 custom tool root (tests/local layouts)\n- `env: dict[str, str] | None = None` \u2014 merged into the subprocess environment\n\n",
+    "sha256": "ab87d0fe8cff596e570485d3d01fb07022123c44eb045e6d16b8af4140d6e986",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Example with environment and timeout",
+    "source_text": "### Example with environment and timeout\n\n```py\nfrom agentpm import load\nimport os\n\ncapitalize = load(\n    \"@zack/capitalize@0.1.11\",\n    timeout=30.0,\n    env={ \"OPENAI_API_KEY\": os.environ[\"OPENAI_API_KEY\"] },\n)\n\nout = capitalize({\n    \"text\": \"Cats are some of the most amazing creatures\u2014loving, curious, and a little wild at heart.\",\n    \"doKeywords\": True,\n    \"doSentiment\": True,\n    \"doSummary\": True,\n    \"maxSummaryChars\": 200,\n})\nprint(out)\n```\n\n",
+    "sha256": "1c768484c608040f0db02fc0f1cc72d816fc1140466889951afacf531730c04b",
+    "destination": "/docs/v0.2/reference/sdk/python#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "4) Loading with metadata",
+    "source_text": "## 4) Loading with metadata\n\nAsk `load()` for manifest data you can hand to your agent runtime (for tool descriptions, IO schemas, etc.).\n\n```py\nfrom agentpm import load\n\nloaded = load(\"@zack/capitalize@0.1.11\", with_meta=True)\nfunc = loaded[\"func\"]\nmeta = loaded[\"meta\"]\n\nout2 = func({ \"text\": \"hi\" })\n```\n\n`meta` fields:\n\n```py\n# meta: ToolMeta\n# {\n#   \"name\": str,\n#   \"version\": str,\n#   \"description\": str | None,\n#   \"inputs\": JsonValue | None,   # JSON Schema (Draft 2020-12)\n#   \"outputs\": JsonValue | None,  # JSON Schema (Draft 2020-12)\n#   \"runtime\": { \"type\": \"node|python\", \"version\": \"\u2026\" } | None\n# }\n```\n\n",
+    "sha256": "47482f7342f94482dd8d8184efa80cd62cfb423c344212411faa2fbc03f3b099",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Using meta to configure an agent tool (example)",
+    "source_text": "### Using meta to configure an agent tool (example)\n\n```py\nfrom agentpm import load\nimport json\n\ntools = [\n    load(\"@zack/capitalize@0.1.11\", with_meta=True),\n    load(\"@zack/summarize@0.1.3\", with_meta=True),\n]\n\nagent_tools = []\nfor t in tools:\n    func, meta = t[\"func\"], t[\"meta\"]\n    agent_tools.append({\n        \"name\": meta[\"name\"],\n        \"description\": meta.get(\"description\") or \"AgentPM tool\",\n        # helpful: concatenate description + IO shapes for better tool selection\n        \"longDescription\": f'{meta.get(\"description\",\"\")}\\n\\n'\n                           f'Inputs: {json.dumps(meta.get(\"inputs\"))}\\n'\n                           f'Outputs: {json.dumps(meta.get(\"outputs\"))}',\n        \"call\": func,  # the callable your agent runtime will invoke\n    })\n\n# register agent_tools with your agent runtime\u2019s tool loader\n```\n\n",
+    "sha256": "7b34aa76d319659802c6dbf8a3e5c465f31722531dc552eacbfde9a9e2127812",
+    "destination": "/docs/v0.2/reference/sdk/python#toolmeta"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "5) Loading an installed agent package",
+    "source_text": "## 5) Loading an installed agent package\n\nUse `load_agent()` when you want metadata for a registry-installed agent package plus the concrete package refs it resolved to at install time.\n\n```py\nfrom agentpm import load, load_agent, load_skill\n\nagent = load_agent(\"@zack/support-agent@0.1.0\")\nfirst_skill = agent[\"resolvedSkills\"][0]\nskill = load_skill(f'{first_skill[\"name\"]}@{first_skill[\"version\"]}')\nfirst_tool = skill[\"resolvedTools\"][0]\ntool = load(f'{first_tool[\"name\"]}@{first_tool[\"version\"]}')\n```\n\nWhat `load_agent()` returns:\n\n- the installed agent manifest\n- the installed agent root path\n- `resolvedKnowledge`, which are the exact knowledge package refs represented in `agent.lock`\n- `resolvedMemory`, which are the exact memory package refs represented in `agent.lock`\n- `resolvedProfiles`, which are the exact profile package refs represented in `agent.lock`\n- `resolvedLoop`, which is the exact singular loop ref represented in `agent.lock`\n- reserved refs (`knowledge`, `memory`, `profiles`) from the lockfile metadata path\n- `resolvedTools`, which are the exact tool package refs represented in `agent.lock`\n- `resolvedSkills`, which are the exact skill package refs represented in `agent.lock`\n\nCompatibility note:\n\n- `resolvedKnowledge` is populated from the modern first-class `root.knowledge` entries in `agent.lock`.\n- `reserved.knowledge` is legacy pass-through metadata from older lockfile shapes. For current installs, treat `resolvedKnowledge` as authoritative and expect `reserved.knowledge` to usually be empty.\n- If your workspace still has an older lockfile shape where Knowledge refs only exist under `reserved.knowledge`, rerun `agentpm install` to rewrite the lockfile.\n- `resolvedLoop` is populated from the modern first-class `root.loop` entry in `agent.lock`.\n- `resolvedProfiles` is populated from the modern first-class `root.profiles` entries in `agent.lock`.\n- `reserved.profiles` is legacy pass-through metadata from older lockfile shapes. For current installs, treat `resolvedProfiles` as authoritative and expect `reserved.profiles` to usually be empty.\n- `manifest[\"loop\"]` and `manifest[\"bindings\"]` preserve the authored declarative metadata from the installed `agent.json`.\n\nWhat it does **not** do:\n\n- it does not execute the agent package\n- it does not orchestrate the tools for you\n- it does not load the local project `./agent.json`\n\nThat makes `load_agent()` the Python mirror of the Node SDK\u2019s `loadAgent()`:\n\n- inspect an installed agent package\n- get the exact resolved package refs\n- choose which skills and tools to load into your runtime\n\n",
+    "sha256": "f87262a62eee6fbcd23d2105da0b8bb995eb2557a97310448fcb1bb397a5f955",
+    "destination": "/docs/v0.2/reference/sdk/python#load_agent"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "6) Loading an installed skill package",
+    "source_text": "## 6) Loading an installed skill package\n\nUse `load_skill()` when you want metadata for a registry-installed skill package plus the concrete tool refs it resolved to at install time.\n\n```py\nfrom agentpm import load_skill\n\nskill = load_skill(\"@zack/incident-commander@0.1.0\")\n\nprint(skill[\"entrypointPath\"])\nprint(skill[\"entrypointContent\"])\nprint(skill[\"references\"])\nprint(skill[\"scripts\"])\nprint(skill[\"resolvedTools\"])\n```\n\n`load_skill()` returns an inspectable Skill object. Skills are not runnable SDK objects by themselves.\n\n",
+    "sha256": "7342f420d0fdad9029e7082c92c342423c7d923444e9f24d52f6b0be98107cca",
+    "destination": "/docs/v0.2/reference/sdk/python#load_skill"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "7) Loading an installed knowledge package",
+    "source_text": "## 7) Loading an installed knowledge package\n\nUse `load_knowledge()` when you want metadata for a registry-installed Knowledge package plus the canonical package-relative paths it declares.\n\n```py\nfrom agentpm import load_knowledge\n\nknowledge = load_knowledge(\"@zack/python-docs@0.1.0\")\n\nprint(knowledge[\"knowledge\"][\"mode\"])\nprint(knowledge[\"documentPaths\"])\nprint(knowledge[\"chunksPath\"])\nprint(knowledge[\"sourcesPath\"])\nprint(knowledge[\"vectorsPath\"])\nprint(knowledge[\"indexPaths\"])\n```\n\n`load_knowledge()` returns an inspectable knowledge object. Knowledge packages are not runnable SDK objects by themselves.\n\n",
+    "sha256": "224f2ce07e05a68465adf14ebee3858b24e8f041bfb72df6f1fe30f085098ebc",
+    "destination": "/docs/v0.2/reference/sdk/python#load_knowledge"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "8) Loading an installed memory blueprint package",
+    "source_text": "## 8) Loading an installed memory blueprint package\n\nUse `load_memory()` when you want authored memory blueprint metadata, parsed build metadata, the persisted contract index, and on-demand access to resolved contracts.\n\n```py\nfrom agentpm import load_memory, load_memory_contract\n\nmemory = load_memory(\"@zack/profile-memory@0.1.0\")\ncontract = load_memory_contract(\n    memory,\n    space=\"profile\",\n    record_type=\"user_preference\",\n)\n\nprint(memory[\"memory\"][\"spaces\"])\nprint(memory[\"build\"])\nprint(memory[\"contractIndex\"])\nprint(memory[\"contracts\"])\nprint(contract)\n```\n\n`load_memory()` returns an inspectable memory object. Memory packages are not runnable SDK objects by themselves and do not provide live record CRUD behavior.\n\n",
+    "sha256": "e3ae6454384cb63e8237ee71e1dcee64e674ff2dce55f617030d6ba77a639700",
+    "destination": "/docs/v0.2/reference/sdk/python#load_memory"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "9) Loading an installed instruction profile package",
+    "source_text": "## 9) Loading an installed instruction profile package\n\nUse `load_profile()` when you want authored Instruction Profile metadata from an installed registry package.\n\n```py\nfrom agentpm import load_profile\n\nprofile = load_profile(\"@zack/support-style@0.1.0\")\n\nprint(profile[\"profile\"][\"identity\"][\"role\"])\nprint(profile[\"profile\"][\"objectives\"])\nprint(profile[\"profile\"][\"communication\"])\n```\n\n`load_profile()` returns an inspectable profile object containing:\n\n- the installed profile manifest\n- the installed package root path\n- parsed authored `profile` metadata\n\nIt does not compile prompts, interpret README content as instructions, enforce constraints, or execute runtime behavior.\n\n",
+    "sha256": "37d2b6cffb59278c3f231ca26f00e2c25fe499b41ea089379aa9c4f92395aeef",
+    "destination": "/docs/v0.2/reference/sdk/python#load_profile"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "10) Loading an installed loop package",
+    "source_text": "## 10) Loading an installed loop package\n\nUse `load_loop()` when you want authored Loop metadata from an installed registry package.\n\n```py\nfrom agentpm import load_loop\n\nloop = load_loop(\"@zack/incident-response-loop@1.0.0\")\n\nprint(loop[\"loop\"][\"entry_phase\"])\nprint(loop[\"loop\"][\"phases\"])\nprint(loop[\"loop\"][\"transitions\"])\nprint(loop[\"loop\"][\"error_policy\"])\n```\n\n`load_loop()` returns an inspectable Loop object containing:\n\n- the installed loop manifest\n- the installed package root path\n- parsed authored `loop` metadata\n\nIt does not execute the graph, choose a model, resolve Agent phase bindings, validate Memory selectors against installed blueprints, start MCP, or read `consumer_context.file`. Use `HarnessClient` when you want the SDK to host `agentpm harness --machine`.\n\n",
+    "sha256": "befac546ea2c67361ea5f2b3e682ae7945375a634cf5f78167f3527a1c65245e",
+    "destination": "/docs/v0.2/reference/sdk/python#load_loop"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "load() stays tool-only",
+    "source_text": "### `load()` stays tool-only\n\n```py\nfrom agentpm import load\n\nload(\"@zack/incident-commander@0.1.0\")\n# raises: use load_skill(\"@zack/incident-commander@0.1.0\") instead\n\nload(\"@zack/python-docs@0.1.0\")\n# raises: use load_knowledge(\"@zack/python-docs@0.1.0\") instead\n\nload(\"@zack/profile-memory@0.1.0\")\n# raises: use load_memory(\"@zack/profile-memory@0.1.0\") instead\n\nload(\"@zack/support-style@0.1.0\")\n# raises: use load_profile(\"@zack/support-style@0.1.0\") instead\n\nload(\"@zack/incident-response-loop@1.0.0\")\n# raises: use load_loop(\"@zack/incident-response-loop@1.0.0\") instead\n```\n\n",
+    "sha256": "6903a6b940d7e74cfd1f0aeb9b94ec38fcd8c3d29a64f9eab1105754d7e74926",
+    "destination": "/docs/v0.2/reference/sdk/python#load"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "11) Execution contract (how tools must behave)",
+    "source_text": "## 11) Execution contract (how tools must behave)\n\nFor a tool to work with the SDK, it must follow this process protocol:\n\n- **STDIN**: SDK sends the input to the CLI, which writes JSON to the Tool subprocess stdin.\n- **STDOUT**: Tool writes **exactly one** JSON object (tool **outputs**) to stdout (typically the **last** line).\n- **STDERR**: Any logs/diagnostics go to **stderr**.\n- **Exit code**: `0` on success; non-zero indicates failure.\n\n(The full rationale and Node example are on the **Node SDK** page; the contract is identical here.)\n\n",
+    "sha256": "09dafb4c5e0f5a9a707d698e9cc5972a5393016ac35749859211b3121d166cbf",
+    "destination": "/docs/v0.2/reference/sdk/python#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "12) Loading and invocation checks",
+    "source_text": "## 12) Loading and invocation checks\n\n`load()` discovers installed metadata, preserves the selected exact version,\nand checks required environment variables. It returns the same callable shape\nas before. It does not start a Tool or provision an environment.\n\nWhen you invoke the callable, the SDK requires CLI 0.1.43+ and delegates to\n`agentpm run --machine`. The CLI checks the entrypoint interpreter family,\nruntime version, input/output schemas, installed target state and managed\nPython environment. Runtime failures raise SDK exceptions; Python timeout\nfailures raise `TimeoutError`, and Node failures reject the Promise. A Tool\nreturning `ok: false` remains normal Tool data.\n\n",
+    "sha256": "3b5b823a1f00acd35a1de2e53774c3288210744467e1fc716be4fa1437bd409e",
+    "destination": "/docs/v0.2/reference/sdk/python#shared-errors"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "13) CLI-owned execution",
+    "source_text": "## 13) CLI-owned execution\n\nThe CLI launches the selected installed payload in `tool_root / entrypoint.cwd`\n(default `.`). Caller env overrides entrypoint env; defaults fill missing values.\nIt owns timeout, output limits and child cleanup. The SDK bridge keeps the\nhistorical 10 MB Tool-output budget and support for a JSON object after legacy\nstdout logs, while waiting for a completed CLI result. Write logs to stderr in\nnew Tools. A Tool must finish before the timeout, even if it already printed JSON.\n\nDependency-bearing Python runs in the CLI-provisioned environment with ambient\n`PYTHONPATH`/`PYTHONHOME` removed. Legacy vendored Python and Node Tools also use\nthe CLI; the SDK no longer adds its own interpreter flags, temporary HOME,\nresource limits or separate subprocess policy. Put any required Node runtime\nflags explicitly in `entrypoint.args`.\n\n",
+    "sha256": "a818caab2591b9698cf55b38433709a867030b62ac3e2f3336acfe8ccd78f50d",
+    "destination": "/docs/v0.2/reference/sdk/python#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "14) Troubleshooting",
+    "source_text": "## 14) Troubleshooting\n\n- **Interpreter not found**\n  - Ensure `node`/`python` is on `PATH`. Use the CLI diagnostic to repair interpreter selection; SDK errors do not dump PATH.\n- **Timeouts**\n  - Increase `timeout` (seconds) in `load()` or set `entrypoint.timeout_ms` (SDK uses the per-call value).\n- **Non-JSON output**\n  - Make sure only one **valid JSON** object is written to stdout; logs go to stderr. The CLI diagnostic points to its failure logs; the SDK forwards redacted stderr.\n- **Runtime mismatch**\n  - Align `runtime.type` (`node`/`python`) with `entrypoint.command`.\n- **Local testing / custom layouts**\n  - Use `toolDirOverride` in Node or `tool_dir_override` in Python to select an installed-tools base directory.\n- **Modern package loading requires a current `agent.lock`**\n  - `load_agent()` and `load_skill()` read modern lockfile shapes. If the lockfile is missing or too old, rerun `agentpm install`.\n- **Agent installed on disk but not in the lockfile**\n  - `load_agent()` uses the installed agent directory **and** the `agent.lock` root entry together. If the lockfile is missing the agent root, reinstall it.\n- **Skill installed on disk but not in the lockfile**\n  - `load_skill()` uses the installed skill directory **and** the `agent.lock` root entry together. If the lockfile is missing the skill root, reinstall it.\n\n",
+    "sha256": "c3f6bb5c3a0f5bcf3f28b5fdcbffeef0c71255d38e5971e47c27669b3bcd4c16",
+    "destination": "/docs/v0.2/reference/sdk/python#shared-errors"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "15) Best practices",
+    "source_text": "## 15) Best practices\n\n- **Define strong IO schemas** so agents construct correct arguments.\n- **Keep logs off stdout**; stdout is reserved for the final JSON.\n- **Set sensible timeouts** (`entrypoint.timeout_ms`) and document required env vars in your tool README/manifest descriptions.\n\n",
+    "sha256": "6534614d884c0e2c6a0cd171906142e6d5205361e0d98c5836cbd49b4cce03ac",
+    "destination": "/docs/v0.2/reference/sdk/python#environment-and-invocation"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/python.mdx",
+    "heading": "Release and migration reference",
+    "source_text": "## Release and migration reference\n\nKeep SDK **0.1.17+** and CLI **0.1.43+** installed together. Upgrade this SDK with\nits language package manager; update AgentPM packages using `agentpm install`.\nA newer CLI alone does not make an older SDK understand v4 managed Tool state.\n\nSee [Python dependency migration](../advanced/python-dependencies#migrate-a-vendored-python-tool)\nand [release integrity](../advanced/release-integrity) for the legacy/new-format\nboundary, portable lock state, target selection and actual signature/attestation\nverification. The [maintained examples](../examples/example-project) include\nno-model smoke entrypoints that invoke the installed Python Tool through each SDK.",
+    "sha256": "6f4cd13df399382c7363dfa268c828119673370b26d3568295cb87cf5a1cb2c8",
+    "destination": "/docs/v0.2/reference/sdk/python#package-and-compatibility"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/tool-discovery.mdx",
+    "heading": "Package Discovery",
+    "source_text": "# Package Discovery\n\nWhere the SDK looks for installed tools, skills, knowledge, memory, profiles, loops, and installed agents on disk.\n\n",
+    "sha256": "fdadf307d95b9fa4e013128af56479be2eb38d0d19cf8de3ea740a89ed386f26",
+    "destination": "/docs/v0.2/reference/sdk/discovery#sdk-package-discovery"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/tool-discovery.mdx",
+    "heading": "Goal",
+    "source_text": "## Goal\n\nUnderstand the resolution order and on-disk layout so you can control where installed tools, agents, skills, knowledge packages, memory blueprints, instruction profiles, and loops are loaded from.\n\nSDK 0.1.17+ reads lock v2/v3/v4 without changing it. The nearest `agent.lock`\nis also a project marker, so installed Agent composition works without an app\nmanifest. Per-call directory overrides take priority over environment/project\nlocations. Discovery binds an exact installed version and directory; Tool calls\nthen delegate to AgentPM CLI 0.1.43+ in that captured project context. Custom\nlayouts do not bypass the CLI's managed-environment or installed-target checks.\n\n",
+    "sha256": "d0988b61e83419338cf261b8f39349e38f60f2fcc9de4e962b8474a7abbe4c1d",
+    "destination": "/docs/v0.2/reference/sdk/discovery#supported-loaders"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/tool-discovery.mdx",
+    "heading": "Resolution order",
+    "source_text": "## Resolution order\n\nThe SDK searches for a tool in this order:\n1. **`AGENTPM_TOOL_DIR` (env var)** \u2013 Highest priority override.\n2. **Project-local**: `./.agentpm/tools` \u2013 Typically created by `agentpm install`.\n3. **User-local**: `~/.agentpm/tools` \u2013 Shared across projects for convenience.\n\n You can also override per call:\n - Node: `load(spec, { toolDirOverride: \"/path/to/tools\" })`\n - Python: `load(spec, tool_dir_override=\"/path/to/tools\")`\n\nFor installed agent packages, the SDK searches in this order:\n1. **`AGENTPM_AGENT_DIR` (env var)** \u2013 Highest priority override for installed agents.\n2. **Project-local**: `./.agentpm/agents`\n3. **User-local**: `~/.agentpm/agents`\n\nYou can also override per call:\n- Node: `loadAgent(spec, { agentDirOverride: \"/path/to/agents\" })`\n- Python: `load_agent(spec, agent_dir_override=\"/path/to/agents\")`\n\nFor installed skill packages, the SDK searches in this order:\n1. **`AGENTPM_SKILL_DIR` (env var)** \u2013 Highest priority override for installed skills.\n2. **Project-local**: `./.agentpm/skills`\n3. **User-local**: `~/.agentpm/skills`\n\nYou can also override per call:\n- Node: `loadSkill(spec, { skillDirOverride: \"/path/to/skills\" })`\n- Python: `load_skill(spec, skill_dir_override=\"/path/to/skills\")`\n\nFor installed knowledge packages, the SDK searches in this order:\n1. **`AGENTPM_KNOWLEDGE_DIR` (env var)** \u2013 Highest priority override for installed knowledge packages.\n2. **Project-local**: `./.agentpm/knowledge`\n3. **User-local**: `~/.agentpm/knowledge`\n\nYou can also override per call:\n- Node: `loadKnowledge(spec, { knowledgeDirOverride: \"/path/to/knowledge\" })`\n- Python: `load_knowledge(spec, knowledge_dir_override=\"/path/to/knowledge\")`\n\nFor installed memory blueprint packages, the SDK searches in this order:\n1. **`AGENTPM_MEMORY_DIR` (env var)** \u2013 Highest priority override for installed memory packages.\n2. **Project-local**: `./.agentpm/memory`\n3. **User-local**: `~/.agentpm/memory`\n\nYou can also override per call:\n- Node: `loadMemory(spec, { memoryDirOverride: \"/path/to/memory\" })`\n- Python: `load_memory(spec, memory_dir_override=\"/path/to/memory\")`\n\nFor installed profile packages, the SDK searches in this order:\n1. **`AGENTPM_PROFILE_DIR` (env var)** \u2013 Highest priority override for installed profiles.\n2. **Project-local**: `./.agentpm/profiles`\n3. **User-local**: `~/.agentpm/profiles`\n\nYou can also override per call:\n- Node: `loadProfile(spec, { profileDirOverride: \"/path/to/profiles\" })`\n- Python: `load_profile(spec, profile_dir_override=\"/path/to/profiles\")`\n\nFor installed loop packages, the SDK searches in this order:\n1. **`AGENTPM_LOOP_DIR` (env var)** \u2013 Highest priority override for installed loops.\n2. **Project-local**: `./.agentpm/loops`\n3. **User-local**: `~/.agentpm/loops`\n\nYou can also override per call:\n- Node: `loadLoop(spec, { loopDirOverride: \"/path/to/loops\" })`\n- Python: `load_loop(spec, loop_dir_override=\"/path/to/loops\")`\n\n",
+    "sha256": "2aecc3eca5955d4f5ce3efa2e93fb0a4f52cd7b3314fa6da90a220e236c9e834",
+    "destination": "/docs/v0.2/reference/sdk/discovery#directory-overrides"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/tool-discovery.mdx",
+    "heading": "Directory layout",
+    "source_text": "## Directory layout\n\nEach tool is stored under an namespace/name/version path:\n```bash\n.agentpm/\n  tools/\n    @zack/summarize/\n      0.1.0/\n        agent.json\n        dist/...\n        prompts/...\n        (other packaged files\u2026)\n```\n\n- The SDK reads the `agent.json` inside the version folder to determine how to execute the tool.\n- Multiple versions can coexist under the same tool directory; the spec you pass to `load()` picks the version.\n\nInstalled registry agent packages live under the parallel `agents` layout:\n\n```bash\n.agentpm/\n  agents/\n    @zack/support-agent/\n      0.1.0/\n        agent.json\n        README.md\n```\n\n- `loadAgent()` / `load_agent()` resolve from the installed agent directory plus the matching root entry in `agent.lock`.\n\nInstalled registry skill packages live under the parallel `skills` layout:\n\n```bash\n.agentpm/\n  skills/\n    @zack/incident-commander/\n      0.1.0/\n        agent.json\n        SKILL.md\n        references/...\n        scripts/...\n```\n\n- `loadSkill()` / `load_skill()` resolve from the installed skill directory plus the matching root entry in `agent.lock`.\n\nInstalled registry knowledge packages live under the parallel `knowledge` layout:\n\n```bash\n.agentpm/\n  knowledge/\n    @zack/python-docs/\n      0.1.0/\n        agent.json\n        knowledge/...\n```\n\n- `loadKnowledge()` / `load_knowledge()` resolve directly from the installed knowledge directory.\n- `loadAgent()` / `load_agent()` surface resolved knowledge relationships from the matching `agent.lock` root entry.\n\nInstalled registry memory blueprint packages live under the parallel `memory` layout:\n\n```bash\n.agentpm/\n  memory/\n    @zack/profile-memory/\n      0.1.0/\n        agent.json\n        memory/\n          build.json\n          contracts/\n```\n\n- `loadMemory()` / `load_memory()` resolve directly from the installed memory directory.\n- `loadAgent()` / `load_agent()` surface resolved memory relationships from the matching `agent.lock` root entry.\n\nInstalled registry profile packages live under the parallel `profiles` layout:\n\n```bash\n.agentpm/\n  profiles/\n    @zack/support-style/\n      0.1.0/\n        agent.json\n        README.md\n```\n\n- `loadProfile()` / `load_profile()` resolve directly from the installed profile directory.\n- `loadAgent()` / `load_agent()` surface resolved profile relationships from the matching `agent.lock` root entry.\n\nInstalled registry loop packages live under the parallel `loops` layout:\n\n```bash\n.agentpm/\n  loops/\n    @zack/incident-response-loop/\n      1.0.0/\n        agent.json\n        README.md\n```\n\n- `loadLoop()` / `load_loop()` resolve directly from the installed loop directory.\n- `loadAgent()` / `load_agent()` surface singular resolved loop relationships from the matching `agent.lock` root entry when present.\n\n",
+    "sha256": "108c8a78d82c0ec9caf0394aaad6e23e48c999f076aeeb8b9f4aa4e2fd0312b8",
+    "destination": "/docs/v0.2/reference/sdk/discovery#directory-layout"
+  },
+  {
+    "source": "agentpm-api/docs/v0.1/sdks/tool-discovery.mdx",
+    "heading": "Not included here",
+    "source_text": "## Not included here\n\nTemplates are not SDK-loadable package artifacts today.\n\n- The CLI can install and expand Templates through `agentpm new`.\n- The Node and Python SDKs do not provide `loadTemplate()` / `load_template()`.\n- This page therefore covers the full installed-package discovery model for the package kinds the SDKs can actually load.",
+    "sha256": "958ad8609d7ea300bbe822377c3832328ca8a5c0f274ea0484d155e26cd48244",
+    "destination": "/docs/v0.2/reference/sdk/discovery#errors-and-language-differences"
+  }
+]

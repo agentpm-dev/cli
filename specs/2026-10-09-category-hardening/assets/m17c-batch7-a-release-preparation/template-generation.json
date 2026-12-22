@@ -1,0 +1,157 @@
+[
+  {
+    "template": "harness-sdk-host-node",
+    "generated_workspace": "<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated",
+    "exact_dependency_gate": {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "new",
+        "<agentpm-project>/agentpm-examples/template-packages/harness-sdk-host-node/agent.json",
+        "<verification-workspace>/harness-sdk-host-node-qic16cga/exact-generated"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: HTTP 422: no_satisfying_version: no version satisfies range '0.1.1' \u2014 {\"available\":[\"0.1.0\"]}\n"
+    },
+    "verification_substitution": {
+      "only_change": "template.dependencies.loop",
+      "candidate_value": "@zack/react-loop@0.1.1",
+      "temporary_value": "@zack/react-loop@0.1.0",
+      "reason": "New Component not yet published; authored Loop body is unchanged. This verifies generated payload, not exact candidate Registry resolution."
+    },
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "new",
+          "<verification-workspace>/harness-sdk-host-node-qic16cga/verification-source/agent.json",
+          "<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated"
+        ],
+        "exit": 0,
+        "stdout": "Created project: <verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated\nNext: run `agentpm lint` from <verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated, then review <verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated/README.md before running the generated entrypoints.\nCreate local env file: cp .env.local.example .env.local\nInstall Node dependencies: pnpm install\nRun the SDK-hosted Harness example: pnpm dev -- \"Use the SDK-hosted Harness example to inspect this generated workspace.\"\nRun scaffold tests: pnpm test\nCheck SDK-hosted Harness readiness: pnpm dev -- --preflight-only\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.2s using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 test /private<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 543.034208\n  ...\n# Subtest: scaffold includes the Harness SDK host files\nok 2 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.535459\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 3 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.166708\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 579.921042\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 build /private<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.84 KB\nESM \u26a1\ufe0f Build success in 436ms\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 dev /private<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated\n> tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: ready\nHost services: 3\n- model:node-host-model active=true\n- hook:sdk-before-model active=true\n- approval:controller active=true\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "Inspect the generated deterministic workspace."
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 dev /private<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated\n> tsx src/main.ts -- 'Inspect the generated deterministic workspace.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f2852b34953d88-3\n[event] phase_started run-18f2852b34953d88-3\n[event] phase_result_ready run-18f2852b34953d88-3\n[event] approval_requested run-18f2852b34953d88-3\n[event] approval_approved run-18f2852b34953d88-3\n[event] phase_started run-18f2852b34953d88-3\n[event] phase_result_ready run-18f2852b34953d88-3\n[event] phase_started run-18f2852b34953d88-3\n[event] phase_result_ready run-18f2852b34953d88-3\n[event] run_completed run-18f2852b34953d88-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<verification-workspace>/harness-sdk-host-node-qic16cga/payload-generated/.agentpm-state/runs/run-18f2852b34953d88-3/events.jsonl\n",
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "template": "harness-embedding-provider",
+    "generated_workspace": "<verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated",
+    "exact_dependency_gate": {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "new",
+        "<agentpm-project>/agentpm-examples/template-packages/harness-embedding-provider/agent.json",
+        "<verification-workspace>/harness-embedding-provider-ad0cawyi/exact-generated"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: HTTP 422: no_satisfying_version: no version satisfies range '0.1.1' \u2014 {\"available\":[\"0.1.0\"]}\n"
+    },
+    "verification_substitution": {
+      "only_change": "template.dependencies.loop",
+      "candidate_value": "@zack/react-loop@0.1.1",
+      "temporary_value": "@zack/react-loop@0.1.0",
+      "reason": "New Component not yet published; authored Loop body is unchanged. This verifies generated payload, not exact candidate Registry resolution."
+    },
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "new",
+          "<verification-workspace>/harness-embedding-provider-ad0cawyi/verification-source/agent.json",
+          "<verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated"
+        ],
+        "exit": 0,
+        "stdout": "Created project: <verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated\nNext: run `agentpm lint` from <verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated, then review <verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated/README.md before running the generated entrypoints.\nCreate local env file: cp .env.local.example .env.local\nInstall Node dependencies: pnpm install\nConfigure local Agent Knowledge bindings: pnpm setup:bindings\nCheck standalone Harness readiness: agentpm harness --json\nOpen the Harness TUI: agentpm harness\nCheck SDK-hosted embedding readiness: pnpm dev -- --preflight-only\nRun one Knowledge-backed prompt: pnpm dev -- \"Use the AgentPM docs Knowledge package to explain how Harness SDK-hosted providers work.\"\nRun scaffold tests: pnpm test\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "install"
+        ],
+        "exit": 0,
+        "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +56\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 131, reused 56, downloaded 0, added 56, done\n\ndependencies:\n+ @agentpm/sdk 0.1.18\n+ dotenv 16.6.1 (18.0.10 is available)\n\ndevDependencies:\n+ @types/node 22.20.8 (26.6.12 is available)\n+ tsup 8.5.1 (9.0.0 is available)\n+ tsx 4.23.16\n+ typescript 5.9.3 (7.1.2 is available)\n\n\u256d Warning \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502                                                                              \u2502\n\u2502   Ignored build scripts: esbuild.                                            \u2502\n\u2502   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     \u2502\n\u2502   to run scripts.                                                            \u2502\n\u2502                                                                              \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nDone in 1.2s using pnpm v10.15.0\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "test"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 test /private<verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 545.437958\n  ...\n# Subtest: scaffold includes the hosted embedding provider files\nok 2 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 1.535125\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 3 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.532042\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 4 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.164042\n  ...\n# Subtest: credentials stay out of the Harness config\nok 5 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.104125\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 583.207166\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "build"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 build /private<verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.98 KB\nESM \u26a1\ufe0f Build success in 412ms\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> payload-generated@0.1.0 dev /private<verification-workspace>/harness-embedding-provider-ad0cawyi/payload-generated\n> node scripts/configure-agent-bindings.mjs && tsx src/main.ts -- --preflight-only\n\nConfigured @zack/agentpm-docs Knowledge bindings for reason.\nHarness session initialized\nPreflight status: failed\nHost services: 2\n- embedding:local-openai-embeddings active=true\n- approval:controller active=true\n[\n  {\n    \"code\": \"legacy_standard_inferred\",\n    \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\",\n    \"severity\": \"info\"\n  },\n  {\n    \"code\": \"model_provider_not_ready\",\n    \"message\": \"Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.\",\n    \"path\": \"agentpm.harness.json#/model/provider\",\n    \"severity\": \"fatal\"\n  }\n]\n",
+        "stderr": ""
+      }
+    ]
+  }
+]

@@ -98,6 +98,82 @@ fn text(output: &Output) -> String {
 }
 
 #[test]
+fn local_key_generation_list_and_public_export_use_the_same_identity() {
+    use std::io::Write;
+    use std::time::{Duration, Instant};
+
+    let fixture = Fixture::new("agent");
+    let mut command = fixture.command("keys");
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+
+        // rpassword opens CONIN$/CONOUT$ directly, ignoring piped stdin when a
+        // console is attached. Detach this test child to exercise stdin fallback.
+        const DETACHED_PROCESS: u32 = 0x0000_0008;
+        command.creation_flags(DETACHED_PROCESS);
+    }
+    let mut child = command
+        .args(["generate", "--label", "Isolated documentation check"])
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    child
+        .stdin
+        .take()
+        .unwrap()
+        .write_all(b"fixture-passphrase\nfixture-passphrase\n")
+        .unwrap();
+    let deadline = Instant::now() + Duration::from_secs(30);
+    while child.try_wait().unwrap().is_none() {
+        if Instant::now() >= deadline {
+            // Reap the child and retain its diagnostics instead of hanging CI.
+            let _ = child.kill();
+            let output = child.wait_with_output().unwrap();
+            panic!(
+                "keys generate timed out after 30 seconds: {}",
+                text(&output)
+            );
+        }
+        std::thread::sleep(Duration::from_millis(20));
+    }
+    let generated = child.wait_with_output().unwrap();
+    assert!(generated.status.success(), "{}", text(&generated));
+    let generated = String::from_utf8(generated.stdout).unwrap();
+    let id = generated
+        .lines()
+        .find_map(|line| line.trim().strip_prefix("id: "))
+        .unwrap();
+    let stored = generated
+        .lines()
+        .find_map(|line| line.trim().strip_prefix("stored at: "))
+        .map(PathBuf::from)
+        .unwrap();
+    assert!(stored.starts_with(&fixture.0));
+    let encrypted: Value = serde_json::from_slice(&fs::read(stored).unwrap()).unwrap();
+    assert!(encrypted.get("private_key").is_none());
+    assert_eq!(encrypted["kdf"], "argon2id");
+    assert!(!encrypted["ciphertext_b64"].as_str().unwrap().is_empty());
+
+    let listed = fixture.command("keys").arg("list").output().unwrap();
+    assert!(listed.status.success(), "{}", text(&listed));
+    assert!(String::from_utf8(listed.stdout).unwrap().contains(id));
+    let public_path = fixture.0.join("pub.txt");
+    let exported = fixture
+        .command("keys")
+        .args(["export", "--key-id", id, "--out"])
+        .arg(&public_path)
+        .output()
+        .unwrap();
+    assert!(exported.status.success(), "{}", text(&exported));
+    let public = fs::read_to_string(public_path).unwrap();
+    assert_eq!(public.trim(), encrypted["public_key_b64"].as_str().unwrap());
+    assert_eq!(B64.decode(public.trim()).unwrap().len(), 32);
+}
+
+#[test]
 fn machine_bundle_is_relocatable_and_changed_bytes_fail_before_network() {
     let fixture = Fixture::new("tool");
     let before = fs::read(fixture.0.join("agent.json")).unwrap();

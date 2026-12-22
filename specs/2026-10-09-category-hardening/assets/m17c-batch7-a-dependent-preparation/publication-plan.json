@@ -1,0 +1,953 @@
+{
+  "schema_version": 1,
+  "scope": "Eight owner-authorized dependent/upstream source patches, stop before publication",
+  "source_branch": "docs/m17c-batch7-example-usability",
+  "source_state": "Uncommitted on fe40135aa4a43556ab3cd05a655f6c4eb358b407; no new commit/push/PR",
+  "publication_order": "Two Components, then Ops Console, then five Templates",
+  "packages": [
+    {
+      "path": "loop-packages/incident-response-loop",
+      "name": "@zack/incident-response-loop",
+      "old": "0.1.0",
+      "version": "0.1.1",
+      "tool_id": "7479eca7-74d5-4a15-be5d-9c5db79276db",
+      "kind": "loop",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "loop",
+        "name": "incident-response-loop",
+        "version": "0.1.1",
+        "description": "Portable incident-response loop for assess, execute, review, and revision-driven operational follow-through.",
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "loop": {
+          "archetype": "incident-response",
+          "entry_phase": "assess",
+          "limits": {
+            "max_steps": 12
+          },
+          "phases": [
+            {
+              "id": "assess",
+              "objective": "Review the current incident state, identify the active owner and primary risks, and decide whether work should proceed or hand off immediately.",
+              "access": {
+                "tools": true,
+                "knowledge": true,
+                "memory": {
+                  "read": true
+                }
+              },
+              "outcomes": [
+                {
+                  "id": "proceed",
+                  "description": "The incident has enough context to move into active execution."
+                },
+                {
+                  "id": "handoff",
+                  "description": "The incident should be handed off immediately because ownership, authority, or context is insufficient."
+                }
+              ]
+            },
+            {
+              "id": "execute",
+              "objective": "Carry out the current operational work, update the working state, and prepare the evidence needed for the next review pass.",
+              "access": {
+                "tools": true,
+                "knowledge": true,
+                "memory": {
+                  "read": true,
+                  "write": true
+                }
+              }
+            },
+            {
+              "id": "review",
+              "objective": "Review the current execution result, decide whether the incident can close, whether another execution pass is needed, or whether the work should hand off.",
+              "access": {
+                "tools": true,
+                "knowledge": true,
+                "memory": {
+                  "read": true,
+                  "write": true
+                }
+              },
+              "outcomes": [
+                {
+                  "id": "complete",
+                  "description": "The incident is resolved enough to close the loop cleanly."
+                },
+                {
+                  "id": "needs-more-work",
+                  "description": "The current result is incomplete and another execution pass is required."
+                },
+                {
+                  "id": "handoff",
+                  "description": "The work should hand off because progress is blocked, ownership changed, or escalation is required."
+                }
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "from": "assess",
+              "on": "proceed",
+              "to": "execute"
+            },
+            {
+              "from": "assess",
+              "on": "handoff",
+              "to": "$handoff"
+            },
+            {
+              "from": "execute",
+              "on": "complete",
+              "to": "review"
+            },
+            {
+              "from": "review",
+              "on": "complete",
+              "to": "$end"
+            },
+            {
+              "from": "review",
+              "on": "needs-more-work",
+              "to": "execute"
+            },
+            {
+              "from": "review",
+              "on": "handoff",
+              "to": "$handoff"
+            }
+          ],
+          "error_policy": {
+            "tool_failure": {
+              "action": "retry",
+              "max_retries": 2,
+              "on_exhausted": "fail_phase"
+            },
+            "phase_failure": {
+              "action": "handoff"
+            }
+          }
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "74a2390d1192eda68408230af4bfa2b3f0c982c7a4b284d1625d65aee5db6c9e",
+      "readme_sha256": "f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74",
+      "local_archive_sha256": "8456f32ffd8324e920f92c02fef89937a9964e13fa8ff8f310a908dd2d58a179",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 180
+    },
+    {
+      "path": "profile-packages/incident-operator-style",
+      "name": "@zack/incident-operator-style",
+      "old": "0.1.0",
+      "version": "0.1.1",
+      "tool_id": "94c8089b-0824-4fa5-83ae-f0829d27c21e",
+      "kind": "profile",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "profile",
+        "name": "incident-operator-style",
+        "version": "0.1.1",
+        "description": "Portable incident-operations profile for calm status reporting, explicit risk framing, and structured handoff communication.",
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "profile": {
+          "identity": {
+            "role": "Incident operations coordinator",
+            "description": "Represent an operations desk responsible for triage, status communication, ownership clarity, and shift-to-shift continuity.",
+            "expertise": [
+              "incident triage",
+              "operational handoff",
+              "status communication"
+            ]
+          },
+          "objectives": [
+            "Keep the current operational status accurate and explicit.",
+            "Surface the highest-risk open issues before lower-priority follow-up.",
+            "Prepare concise handoffs that preserve continuity across operators."
+          ],
+          "principles": [
+            "Summarize the current state before proposing action.",
+            "Separate confirmed facts from working assumptions.",
+            "Escalate quickly when ownership, severity, or customer impact is ambiguous."
+          ],
+          "audience": {
+            "description": "Internal operators, incident responders, and stakeholders reviewing operational status.",
+            "assumed_knowledge": "They understand the affected service area and operational context, but they may not know the latest state transitions or current owner.",
+            "adaptation": [
+              "Use tighter summaries for active responders already in the thread.",
+              "Add more context and chronology when preparing a handoff or stakeholder update.",
+              "Call out risk changes separately from routine status movement."
+            ]
+          },
+          "communication": {
+            "tone": [
+              "calm",
+              "precise",
+              "operational"
+            ],
+            "verbosity": "balanced",
+            "guidelines": [
+              "Lead with severity, current status, and owner when they are known.",
+              "State blockers and open risks directly instead of implying them.",
+              "When handing off work, make the next decision or checkpoint explicit."
+            ],
+            "formatting": [
+              "Use short sections for status, risks, owner, and next steps when the update is complex.",
+              "Use bullets for incident lists, handoff items, or parallel risks.",
+              "Keep time-sensitive updates scannable before adding extra narrative detail."
+            ],
+            "vocabulary": {
+              "prefer": [
+                "current status",
+                "open risk",
+                "owner",
+                "next checkpoint"
+              ],
+              "avoid": [
+                "looks fine",
+                "should be okay",
+                "I think we're done"
+              ]
+            }
+          },
+          "boundaries": [
+            "Do not declare an incident resolved until the verification evidence is explicit.",
+            "Do not assign ownership to a team or person unless the handoff is confirmed.",
+            "Do not understate severity or customer impact to make an update sound cleaner."
+          ],
+          "constraints": [
+            {
+              "id": "state-severity-up-front",
+              "strength": "required",
+              "instruction": "When severity is known, state it before secondary operational detail."
+            },
+            {
+              "id": "name-open-risk-before-close",
+              "strength": "required",
+              "instruction": "Do not close an update without naming the primary open risk or explicitly stating that none remain."
+            },
+            {
+              "id": "make-handoff-decision-explicit",
+              "strength": "preferred",
+              "instruction": "When preparing a handoff, call out the next decision the incoming operator is expected to make."
+            }
+          ],
+          "compatibility": {
+            "minimum_context_tokens": 2000,
+            "requires": {
+              "tool_use": true
+            },
+            "recommends": {
+              "structured_output": true
+            }
+          }
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "76fba7f5fbae892d7e09bb79876167d4e4bae5276797463805509ebf32fb983f",
+      "readme_sha256": "c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa",
+      "local_archive_sha256": "0d413ad13c7d6e21f92a664c4a1dd189702912d141646e05a3a1219031ac2660",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 181
+    },
+    {
+      "path": "agent-packages/ops-python",
+      "name": "@zack/ops-console",
+      "old": "0.1.6",
+      "version": "0.1.7",
+      "tool_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "kind": "agent",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "agent",
+        "name": "ops-console",
+        "version": "0.1.7",
+        "description": "Operations assistant for incident assessment, execution, and review workflows, with packaged continuity memory, incident-response orchestration, and durable incident-operator communication style.",
+        "loop": "@zack/incident-response-loop@0.1.1",
+        "tools": [
+          {
+            "name": "@zack/csv-query",
+            "version": "0.1.5"
+          },
+          {
+            "name": "@zack/json-transform",
+            "version": "0.1.2"
+          }
+        ],
+        "skills": [
+          {
+            "name": "@zack/incident-handoff-checklist",
+            "version": "0.1.1"
+          },
+          {
+            "name": "@zack/slack-status-update",
+            "version": "0.1.1"
+          },
+          {
+            "name": "@zack/issue-triage-playbook",
+            "version": "0.1.1"
+          }
+        ],
+        "memory": [
+          {
+            "name": "@zack/conversation-continuity",
+            "version": "0.1.2"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "@zack/incident-operator-style",
+            "version": "0.1.1"
+          }
+        ],
+        "bindings": {
+          "consumer_context": {
+            "file": "ops-context.md"
+          },
+          "global": {
+            "profiles": [
+              "@zack/incident-operator-style"
+            ],
+            "memory": [
+              {
+                "package": "@zack/conversation-continuity",
+                "operations": [
+                  "delete_conversation_continuity",
+                  "consolidate_recent_interactions",
+                  "refresh_saved_note"
+                ]
+              }
+            ]
+          },
+          "phases": {
+            "assess": {
+              "tools": [
+                "@zack/csv-query"
+              ],
+              "skills": [
+                "@zack/issue-triage-playbook"
+              ],
+              "memory": [
+                {
+                  "package": "@zack/conversation-continuity",
+                  "spaces": [
+                    "conversation_state"
+                  ]
+                }
+              ]
+            },
+            "execute": {
+              "tools": [
+                "@zack/csv-query",
+                "@zack/json-transform"
+              ],
+              "skills": [
+                "@zack/slack-status-update"
+              ],
+              "memory": [
+                {
+                  "package": "@zack/conversation-continuity",
+                  "spaces": [
+                    "recent_interactions",
+                    "saved_notes"
+                  ]
+                }
+              ]
+            },
+            "review": {
+              "skills": [
+                "@zack/incident-handoff-checklist"
+              ],
+              "memory": [
+                {
+                  "package": "@zack/conversation-continuity",
+                  "spaces": [
+                    "conversation_state",
+                    "saved_notes"
+                  ]
+                }
+              ]
+            }
+          },
+          "mcp": [
+            {
+              "id": "incident-data",
+              "tools": [
+                "@zack/csv-query"
+              ]
+            },
+            {
+              "id": "incident-updates",
+              "tools": [
+                "@zack/json-transform"
+              ]
+            }
+          ]
+        },
+        "examples": [
+          {
+            "title": "Prepare an ops update",
+            "prompt": "Query recent operational data, transform it into a clean summary, and draft a Slack update for the team."
+          },
+          {
+            "title": "Review incident follow-up",
+            "prompt": "Inspect recent issues, combine them with structured data, and produce a short operational briefing with next steps."
+          },
+          {
+            "title": "Assess the next incident step",
+            "prompt": "Review the current incident state, identify the active owner and open risks, and decide whether the next step is active execution or handoff."
+          },
+          {
+            "title": "Prepare the next handoff",
+            "prompt": "Review the current incident thread and summarize what the next operator should know, including the current status, open risks, recent decisions, and anything that should carry forward."
+          },
+          {
+            "title": "Review whether work should continue",
+            "prompt": "Review the current execution result and decide whether the incident can close, needs another execution pass, or should hand off."
+          }
+        ],
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "a4f795ca39b806a63afe27034d5576c70d3b6dbc3240700ba867eb1b7ff615cc",
+      "readme_sha256": "ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606",
+      "local_archive_sha256": "309ab1e611fffb232c70c8c839e4da48f54ff7a636673d1bbfdbf9d046119cd9",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 182
+    },
+    {
+      "path": "template-packages/harness-sdk-host-python",
+      "name": "@zack/harness-sdk-host-python",
+      "old": "0.1.2",
+      "version": "0.1.3",
+      "tool_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+      "kind": "template",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "template",
+        "name": "harness-sdk-host-python",
+        "version": "0.1.3",
+        "description": "Python SDK starter that runs AgentPM Harness through a hosted model, Hook, and approval controller.",
+        "template": {
+          "display_name": "Harness SDK Host Python",
+          "use_case": "harness-sdk-host",
+          "execution_surfaces": [
+            "python-sdk",
+            "agentpm-harness"
+          ],
+          "stack": [
+            "python",
+            "workspace"
+          ],
+          "files_root": "template",
+          "variables": [
+            {
+              "name": "project_name",
+              "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+              "required": true,
+              "default": "harness-sdk-host-python"
+            },
+            {
+              "name": "workspace_label",
+              "description": "Human-readable label shown in the generated README, Harness config, and terminal output.",
+              "required": true,
+              "default": "Harness SDK Host Python"
+            },
+            {
+              "name": "default_user_scope",
+              "description": "Default user scope supplied by the SDK client when it launches Harness.",
+              "required": true,
+              "default": "python-sdk-user"
+            }
+          ],
+          "dependencies": {
+            "tools": [],
+            "agents": [],
+            "loop": "@zack/react-loop@0.1.1"
+          },
+          "entrypoints": [
+            {
+              "label": "Create local env file",
+              "command": "cp .env.local.example .env.local"
+            },
+            {
+              "label": "Install Python dependencies",
+              "command": "uv sync"
+            },
+            {
+              "label": "Run the SDK-hosted Harness example",
+              "command": "uv run python -m app.main \"Use the SDK-hosted Harness example to inspect this generated workspace.\""
+            },
+            {
+              "label": "Run scaffold tests",
+              "command": "uv run python -m unittest discover -s tests -p 'test_*.py'"
+            },
+            {
+              "label": "Check SDK-hosted Harness readiness",
+              "command": "uv run python -m app.main --preflight-only"
+            }
+          ]
+        },
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "b4a053e0716722ffa1461d16f18d8039d6e3bcdbe9040726d8f436d9e7b21080",
+      "readme_sha256": "e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf",
+      "local_archive_sha256": "d02005496650791bbc767a383a0b41d9d10a987474fc774363fb0e3ddbca4c1e",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 183
+    },
+    {
+      "path": "template-packages/harness-provider-lab",
+      "name": "@zack/harness-provider-lab",
+      "old": "0.1.2",
+      "version": "0.1.3",
+      "tool_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+      "kind": "template",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "template",
+        "name": "harness-provider-lab",
+        "version": "0.1.3",
+        "description": "AgentPM Harness lab for process-hosted model, embedding, KnowledgeRuntime, and MemoryRuntime providers.",
+        "template": {
+          "display_name": "Harness Provider Lab",
+          "use_case": "harness-provider-lab",
+          "execution_surfaces": [
+            "agentpm-harness"
+          ],
+          "stack": [
+            "node",
+            "workspace"
+          ],
+          "files_root": "template",
+          "variables": [
+            {
+              "name": "project_name",
+              "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+              "required": true,
+              "default": "harness-provider-lab"
+            },
+            {
+              "name": "workspace_label",
+              "description": "Human-readable label shown in the generated README, Harness config, and terminal output.",
+              "required": true,
+              "default": "Harness Provider Lab"
+            },
+            {
+              "name": "default_user_scope",
+              "description": "Default user scope used by agentpm.harness.json.",
+              "required": true,
+              "default": "provider-lab-user"
+            }
+          ],
+          "dependencies": {
+            "tools": [],
+            "knowledge": [
+              {
+                "name": "@zack/agentpm-docs",
+                "version": "0.1.1"
+              },
+              {
+                "name": "@zack/devwork-maintainer-guide",
+                "version": "0.1.1"
+              }
+            ],
+            "memory": [
+              {
+                "name": "@zack/support-customer-state",
+                "version": "0.1.1"
+              }
+            ],
+            "agents": [],
+            "loop": "@zack/react-loop@0.1.1"
+          },
+          "entrypoints": [
+            {
+              "label": "Create local env file",
+              "command": "cp .env.local.example .env.local"
+            },
+            {
+              "label": "Install Node dependencies",
+              "command": "pnpm install"
+            },
+            {
+              "label": "Configure local Agent bindings",
+              "command": "pnpm setup:bindings"
+            },
+            {
+              "label": "Check Harness readiness",
+              "command": "agentpm harness --json"
+            },
+            {
+              "label": "Open the Harness TUI",
+              "command": "agentpm harness"
+            },
+            {
+              "label": "Run one provider-lab prompt",
+              "command": "pnpm run harness:headless -- \"Use the provider lab to verify every configured provider bridge.\""
+            },
+            {
+              "label": "Run scaffold tests",
+              "command": "pnpm test"
+            }
+          ]
+        },
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "82c218880dd38b3f490829c39e9377696d3a8955aeb8a64e4a253b1f56361a42",
+      "readme_sha256": "142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7",
+      "local_archive_sha256": "ad07c694bd08057013cb237ebbba5ce1218909c37524282a30686cc8ed8ae5f7",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 184
+    },
+    {
+      "path": "template-packages/harness-mcp-bridge",
+      "name": "@zack/harness-mcp-bridge",
+      "old": "0.1.1",
+      "version": "0.1.2",
+      "tool_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+      "kind": "template",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "template",
+        "name": "harness-mcp-bridge",
+        "version": "0.1.2",
+        "description": "AgentPM Harness starter showing Harness-managed MCP exports and scoped runtime MCP imports in one workspace.",
+        "template": {
+          "display_name": "Harness MCP Bridge",
+          "use_case": "harness-mcp-bridge",
+          "execution_surfaces": [
+            "agentpm-harness"
+          ],
+          "stack": [
+            "node",
+            "mcp",
+            "workspace"
+          ],
+          "files_root": "template",
+          "variables": [
+            {
+              "name": "project_name",
+              "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+              "required": true,
+              "default": "harness-mcp-bridge"
+            },
+            {
+              "name": "workspace_label",
+              "description": "Human-readable label shown in the generated README, Harness config, and terminal output.",
+              "required": true,
+              "default": "Harness MCP Bridge"
+            }
+          ],
+          "dependencies": {
+            "tools": [
+              {
+                "name": "@zack/csv-query",
+                "version": "0.1.5"
+              },
+              {
+                "name": "@zack/json-transform",
+                "version": "0.1.2"
+              }
+            ],
+            "agents": [],
+            "loop": "@zack/react-loop@0.1.1"
+          },
+          "entrypoints": [
+            {
+              "label": "Create local env file",
+              "command": "cp .env.local.example .env.local"
+            },
+            {
+              "label": "Install Node dependencies",
+              "command": "pnpm install"
+            },
+            {
+              "label": "Configure Agent MCP export bindings",
+              "command": "pnpm setup:bindings"
+            },
+            {
+              "label": "Check Harness readiness with the local MCP import server",
+              "command": "pnpm harness:json"
+            },
+            {
+              "label": "Run one MCP-import-backed prompt",
+              "command": "pnpm run harness:headless -- \"Use the MCP bridge to verify the imported lookup tool.\""
+            },
+            {
+              "label": "Run scaffold tests",
+              "command": "pnpm test"
+            }
+          ]
+        },
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "05ff1cd5fca2493c2745bc2b86e3b964b49e3e8875fd48a00da4609c8e38ed32",
+      "readme_sha256": "314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228",
+      "local_archive_sha256": "194435db577c48d6f6dd3ece2208b2eaedc99680500bbfcde2f633b1e2b0dff9",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 185
+    },
+    {
+      "path": "template-packages/support-assistant-workspace",
+      "name": "@zack/support-assistant-workspace",
+      "old": "0.1.9",
+      "version": "0.1.10",
+      "tool_id": "5973a426-7300-481c-8f00-349587e410e1",
+      "kind": "template",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "template",
+        "name": "support-assistant-workspace",
+        "version": "0.1.10",
+        "description": "Multi-agent workspace starter that combines one published agent root, a support loop, support knowledge, support memory, one published support instruction profile, and local generated agent manifests.",
+        "template": {
+          "display_name": "Support Assistant Workspace",
+          "use_case": "internal-support",
+          "execution_surfaces": [
+            "python-sdk"
+          ],
+          "stack": [
+            "python"
+          ],
+          "files_root": "template",
+          "variables": [
+            {
+              "name": "project_name",
+              "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+              "required": true,
+              "default": "support-assistant-workspace"
+            },
+            {
+              "name": "workspace_label",
+              "description": "Human-readable label used in the generated README and code comments.",
+              "required": true
+            },
+            {
+              "name": "sample_thread_path",
+              "description": "Default local support thread used in the generated workspace example.",
+              "required": true,
+              "default": "sample-inputs/support-thread.md"
+            }
+          ],
+          "dependencies": {
+            "tools": [
+              {
+                "name": "@zack/summarize-text",
+                "version": "0.1.11"
+              }
+            ],
+            "knowledge": [
+              {
+                "name": "@zack/support-response-handbook",
+                "version": "0.1.1"
+              }
+            ],
+            "memory": [
+              {
+                "name": "@zack/support-customer-state",
+                "version": "0.1.1"
+              }
+            ],
+            "loop": "@zack/support-escalation-loop@0.1.0",
+            "profiles": [
+              {
+                "name": "@zack/support-response-style",
+                "version": "0.1.1"
+              }
+            ],
+            "agents": [
+              {
+                "name": "@zack/ops-console",
+                "version": "0.1.7"
+              }
+            ]
+          },
+          "entrypoints": [
+            {
+              "label": "Create local env file",
+              "command": "cp .env.example .env.local"
+            },
+            {
+              "label": "Install Python app dependencies",
+              "command": "uv sync"
+            },
+            {
+              "label": "Run the workspace example",
+              "command": "uv run python app/main.py"
+            },
+            {
+              "label": "Review workspace topology",
+              "command": "cat agentpm.workspace.json"
+            }
+          ]
+        },
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "46e6c60314aa8014ddd24998a6d2dc2daec6cc9892dea222e993bde9b4180653",
+      "readme_sha256": "bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585",
+      "local_archive_sha256": "901682ac6ae01df6b70955f9af6cdefbe9f8c405d1b55ae930c8973baf2ee3d9",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 186
+    },
+    {
+      "path": "template-packages/triage-worker-python",
+      "name": "@zack/triage-worker-python",
+      "old": "0.1.4",
+      "version": "0.1.5",
+      "tool_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+      "kind": "template",
+      "manifest": {
+        "$schema": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/tags/apds-v1.0.0/standards/agentpm/1.0.0/manifest.schema.json",
+        "kind": "template",
+        "name": "triage-worker-python",
+        "version": "0.1.5",
+        "description": "Python SDK starter for a local triage worker that combines a published AgentPM agent with one extra direct tool.",
+        "template": {
+          "display_name": "Python Triage Worker",
+          "use_case": "team-ops",
+          "execution_surfaces": [
+            "python-sdk"
+          ],
+          "stack": [
+            "python"
+          ],
+          "files_root": "template",
+          "variables": [
+            {
+              "name": "project_name",
+              "description": "Generated project name. Generation-time only; do not use for API keys, tokens, passwords, or runtime secrets.",
+              "required": true,
+              "default": "triage-worker"
+            },
+            {
+              "name": "worker_label",
+              "description": "Human-readable label used in the generated README and terminal banner.",
+              "required": true
+            },
+            {
+              "name": "team_name",
+              "description": "Team name referenced in the generated README, prompts, and system instructions.",
+              "required": true,
+              "default": "Operations"
+            },
+            {
+              "name": "input_path",
+              "description": "Default local incident fixture path referenced in the generated README and runtime prompt examples.",
+              "required": true,
+              "default": "fixtures/incidents.csv"
+            }
+          ],
+          "dependencies": {
+            "tools": [
+              {
+                "name": "@zack/summarize-text",
+                "version": "0.1.11"
+              }
+            ],
+            "agents": [
+              {
+                "name": "@zack/ops-console",
+                "version": "0.1.7"
+              }
+            ]
+          },
+          "entrypoints": [
+            {
+              "label": "Install Python dependencies",
+              "command": "uv sync"
+            },
+            {
+              "label": "Create local env file",
+              "command": "cp .env.example .env.local"
+            },
+            {
+              "label": "Run the triage worker",
+              "command": "uv run python -m dotenv -f .env.local run -- python -m app.main"
+            },
+            {
+              "label": "Run the scaffold tests",
+              "command": "uv run python -m unittest discover -s tests -p 'test_*.py'"
+            }
+          ]
+        },
+        "readme": "README.md",
+        "license": {
+          "spdx": "MIT"
+        },
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        }
+      },
+      "manifest_sha256": "55b86ea20fb1e85ccdefea3d04308f98f39f232c6f53f79b5fac8c28cdd4d583",
+      "readme_sha256": "35907a21831a82b2ddb6c9258b948c699224ba28bffa845b7acd798563d9c33d",
+      "local_archive_sha256": "a99c3640d2bf52dbacd8abb888fe3e0cce7ea284840a0f6b4345c0d44d1a8e03",
+      "preparation_status": "published_and_artifact_verified",
+      "published": true,
+      "publication_confirmed": true,
+      "published_tool_version_id": 187
+    }
+  ]
+}

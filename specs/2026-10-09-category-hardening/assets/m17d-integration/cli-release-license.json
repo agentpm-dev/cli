@@ -1,0 +1,8 @@
+{
+  "command_from_actual_workflow": "tar -C \"target/${TGT}/release\" -czf \"dist/${BIN}-${TGT}.tar.gz\" \"${BIN}\" -C \"${GITHUB_WORKSPACE}\" LICENSE",
+  "archive_members": ["agentpm", "LICENSE"],
+  "binary_bytes_preserved": true,
+  "license_bytes_match_root": true,
+  "existing_published_assets_changed": false,
+  "windows_scope": "Compress-Archive now receives binary and LICENSE paths; native PowerShell release packaging remains a release CI check."
+}

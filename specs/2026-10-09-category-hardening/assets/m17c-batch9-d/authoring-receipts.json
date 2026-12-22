@@ -1,0 +1,69 @@
+{
+  "workdir": "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139",
+  "cli": "/opt/homebrew/bin/agentpm",
+  "receipts": [
+    {
+      "args": [
+        "init",
+        "--kind",
+        "tool",
+        "--name",
+        "dependency-reference"
+      ],
+      "exit_code": 0,
+      "stdout": "Created /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/agent.json\nCreated /private/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/main.py\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "lint",
+        "--strict"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "publish",
+        "--dry-run",
+        "--refresh-python"
+      ],
+      "exit_code": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/dependency-reference-0.1.0-python311.tar.gz\n",
+      "stderr": "\u2713 Python dependencies resolved: 5 distributions, sha256:c4c431a9a080a78acbb7a04baccc55559d90cd6f1233d28688bbb9ade7625820\n\u2713 Tool payload: any (format: tar.gz)\n"
+    },
+    {
+      "args": [
+        "package",
+        "--output",
+        "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/build"
+      ],
+      "exit_code": 0,
+      "stdout": "Package built: /var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/build/package-build.json\n",
+      "stderr": "\u2022 Validating manifest\u2026\n\u2713 Validating manifest (1ms) \u2014 schema + semantics\n\u2022 Preparing Python dependencies\u2026\n\u2713 Python dependencies resolved: 5 distributions, sha256:c4c431a9a080a78acbb7a04baccc55559d90cd6f1233d28688bbb9ade7625820\n\u2022 Packaging files\u2026\n\u2713 Packaging files (0ms) \u2014 3335 bytes, sha256: b35156b045be\n\u2713 Tool payload: any (format: tar.gz)\n"
+    },
+    {
+      "args": [
+        "package",
+        "--output",
+        "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/stale-build"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "\u2022 Validating manifest\u2026\n\u2713 Validating manifest (1ms) \u2014 schema + semantics\nError: Python resolution in agent.lock is missing or stale. Run agentpm publish --dry-run --refresh-python, review and commit agent.lock, then publish again; no resolver acquisition or upload was attempted.\n"
+    },
+    {
+      "args": [
+        "package",
+        "--output",
+        "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-batch9-d-author-255pg139/bad-build"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "\u2022 Validating manifest\u2026\n\u2713 Validating manifest (1ms) \u2014 schema + semantics\n\u2022 Packaging files\u2026\nError: packaging tool into tar.gz\n\nCaused by:\n    0: classifying Tool payload\n    1: Error: bad.png: does not match the required PNG signature; packaging failed.\n       Rename the file to match its actual format, or replace it with valid PNG data. If renamed, update manifest.files and any code/template references, then publish again. Renaming to an unrecognized format can still make the payload target-specific.\n"
+    }
+  ],
+  "lockfile_version": 4,
+  "publication": false
+}

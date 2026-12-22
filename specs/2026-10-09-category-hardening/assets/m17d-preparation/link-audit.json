@@ -1,0 +1,914 @@
+{
+  "method": "Inline Markdown links outside fenced examples in recommended/retained README surfaces. Local file/directory existence only; fragments, reference-style links, bare URLs and external behavior need separately stated checks. Private README external target values omitted from this public handoff.",
+  "links": [
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 10,
+      "target": "https://www.agentpackagemanager.com/docs/latest/advanced/analytics-and-feedback",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 11,
+      "target": "https://www.agentpackagemanager.com/privacy",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 32,
+      "target": "https://github.com/agentpm-dev/cli/actions/workflows/ci.yml/badge.svg",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 33,
+      "target": "https://img.shields.io/badge/homebrew-agentpm--dev%2Ftap-blue",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 34,
+      "target": "https://img.shields.io/badge/scoop-agentpm--dev%2Fscoop--bucket-blue",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 230,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/cli/lint#older-local-manifests",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 387,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/cli/harness",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 405,
+      "target": "./schemas/README.md",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 450,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/python-dependencies",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 503,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/ci-publishing",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 504,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/release-integrity",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 507,
+      "target": "https://github.com/agentpm-dev/cli/issues",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 513,
+      "target": "scripts/README.md",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "README.md",
+      "line": 532,
+      "target": "https://raw.githubusercontent.com/agentpm-dev/cli/refs/heads/main/LICENSE",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "schemas/README.md",
+      "line": 480,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/python-dependencies",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm",
+      "source_path": "schemas/README.md",
+      "line": 481,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/release-integrity",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 41,
+      "target": "agent-app-devwork-python/README.md#sdk-smoke-without-a-model-request",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 42,
+      "target": "agent-app-research-node/README.md#calling-a-managed-python-tool-from-node",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 49,
+      "target": "tools-node/web-page-extract/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 50,
+      "target": "tools-node/wikipedia-scrape/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 51,
+      "target": "tools-node/github-issues/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 52,
+      "target": "tools-node/robots-aware-crawl/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 53,
+      "target": "tools-node/slack-post-message/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 54,
+      "target": "tools-node/translate-text/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 55,
+      "target": "tools-node/resize-image",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 56,
+      "target": "tools-python/document-convert/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 57,
+      "target": "tools-python/summarize-text/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 58,
+      "target": "tools-python/markdown-chunk/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 59,
+      "target": "tools-python/sentiment-analysis/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 60,
+      "target": "tools-python/csv-query/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 61,
+      "target": "tools-python/validate-order/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 62,
+      "target": "tools-python/json-transform/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 63,
+      "target": "tools-python/table-extract/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 65,
+      "target": "agent-app-research-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 66,
+      "target": "agent-app-ops-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 67,
+      "target": "app-harness-minimal-agent/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 68,
+      "target": "app-harness-sdk-host-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 69,
+      "target": "app-harness-sdk-host-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 70,
+      "target": "app-harness-embedding-provider/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 71,
+      "target": "app-harness-provider-lab/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 72,
+      "target": "app-harness-mcp-bridge/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 73,
+      "target": "agent-app-support-assistant-workspace/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 74,
+      "target": "agent-app-devwork-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 75,
+      "target": "app-cli-automation-worker/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 76,
+      "target": "app-mcp-tool-server/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 77,
+      "target": "agent-app-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 78,
+      "target": "agent-app-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 81,
+      "target": "agent-packages/research-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 82,
+      "target": "agent-packages/ops-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 83,
+      "target": "agent-packages/devwork-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 86,
+      "target": "knowledge-packages/support-response-handbook/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 87,
+      "target": "knowledge-packages/devwork-maintainer-guide/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 88,
+      "target": "knowledge-packages/agentpm-docs/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 89,
+      "target": "knowledge-packages/m13-reference-corpus/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 90,
+      "target": "knowledge-packages/m13-reference-providers/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 93,
+      "target": "loop-packages/react-loop/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 94,
+      "target": "loop-packages/support-escalation-loop/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 95,
+      "target": "loop-packages/incident-response-loop/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 96,
+      "target": "loop-packages/devwork-triage-loop/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 99,
+      "target": "memory-packages/support-customer-state/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 100,
+      "target": "memory-packages/conversation-continuity/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 101,
+      "target": "memory-packages/devwork-maintainer-state/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 104,
+      "target": "profile-packages/support-response-style/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 105,
+      "target": "profile-packages/incident-operator-style/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 106,
+      "target": "profile-packages/devwork-maintainer-style/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 109,
+      "target": "skill-packages/incident-handoff-checklist/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 110,
+      "target": "skill-packages/slack-status-update/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 111,
+      "target": "skill-packages/issue-triage-playbook/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 112,
+      "target": "skill-packages/research-brief-playbook/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 115,
+      "target": "template-packages/harness-minimal-agent/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 116,
+      "target": "template-packages/harness-sdk-host-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 117,
+      "target": "template-packages/harness-sdk-host-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 118,
+      "target": "template-packages/harness-embedding-provider/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 119,
+      "target": "template-packages/harness-provider-lab/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 120,
+      "target": "template-packages/harness-mcp-bridge/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 121,
+      "target": "template-packages/research-assistant-node/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 122,
+      "target": "template-packages/triage-worker-python/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 123,
+      "target": "template-packages/cli-automation-worker/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 124,
+      "target": "template-packages/mcp-tool-server/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 125,
+      "target": "template-packages/support-assistant-workspace/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 128,
+      "target": "skill-workflow-slack-post-message/",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 324,
+      "target": "publishing/README.md",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 339,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/python-dependencies",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 340,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/release-integrity",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "README.md",
+      "line": 341,
+      "target": "publishing/README.md",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "agent-app-devwork-python/README.md",
+      "line": 15,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/agent-packages/devwork-python",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "agent-app-research-node/README.md",
+      "line": 17,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/template-packages/research-assistant-node",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-embedding-provider/README.md",
+      "line": 16,
+      "target": "../template-packages/harness-embedding-provider",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-mcp-bridge/README.md",
+      "line": 16,
+      "target": "../template-packages/harness-mcp-bridge",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-minimal-agent/README.md",
+      "line": 11,
+      "target": "../template-packages/harness-minimal-agent",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-provider-lab/README.md",
+      "line": 19,
+      "target": "../template-packages/harness-provider-lab",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-sdk-host-node/README.md",
+      "line": 11,
+      "target": "../template-packages/harness-sdk-host-node",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "app-harness-sdk-host-python/README.md",
+      "line": 11,
+      "target": "../template-packages/harness-sdk-host-python",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "knowledge-packages/m13-reference-providers/README.md",
+      "line": 134,
+      "target": "#local-sdk-before-publish",
+      "status": "fragment-requires-rendered-anchor-review"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "knowledge-packages/m13-reference-providers/README.md",
+      "line": 142,
+      "target": "#sdk-setup",
+      "status": "fragment-requires-rendered-anchor-review"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "knowledge-packages/m13-reference-providers/README.md",
+      "line": 163,
+      "target": "#local-sdk-before-publish",
+      "status": "fragment-requires-rendered-anchor-review"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "knowledge-packages/m13-reference-providers/README.md",
+      "line": 171,
+      "target": "#sdk-setup",
+      "status": "fragment-requires-rendered-anchor-review"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "publishing/README.md",
+      "line": 43,
+      "target": "https://github.com/agentpm-dev/agentpm-examples",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "publishing/README.md",
+      "line": 148,
+      "target": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "publishing/README.md",
+      "line": 149,
+      "target": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-examples",
+      "source_path": "publishing/README.md",
+      "line": 230,
+      "target": "FAILURE_CHECKS.md",
+      "status": "local-target-exists",
+      "fragment_checked": false
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 248,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/m13-reference-providers",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 250,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/m16-reference-providers",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 736,
+      "target": "https://github.com/agentpm-dev/sdk-node/tree/main/examples/node-agent",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 765,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/mixed-runtimes-with-docker#apple-silicon-and-amd64-emulation",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 822,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/python-dependencies",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 823,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/release-integrity",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 824,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/environment-variables",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 825,
+      "target": "https://github.com/agentpm-dev/agentpm-examples",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-node",
+      "source_path": "README.md",
+      "line": 827,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/analytics-and-feedback",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 267,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/m13-reference-providers",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 269,
+      "target": "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/m16-reference-providers",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 664,
+      "target": "https://github.com/agentpm-dev/sdk-python/tree/main/examples/python-agent",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 693,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/mixed-runtimes-with-docker#apple-silicon-and-amd64-emulation",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 753,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/python-dependencies",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 754,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/release-integrity",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 755,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/environment-variables",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 756,
+      "target": "https://github.com/agentpm-dev/agentpm-examples",
+      "status": "external-not-live-verified"
+    },
+    {
+      "repo": "agentpm-sdk-python",
+      "source_path": "README.md",
+      "line": 758,
+      "target": "https://www.agentpackagemanager.com/docs/v0.1/advanced/analytics-and-feedback",
+      "status": "external-not-live-verified"
+    }
+  ]
+}

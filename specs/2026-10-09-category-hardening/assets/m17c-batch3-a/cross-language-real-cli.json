@@ -1,0 +1,65 @@
+{
+  "boundary": "Test-owned local Registry and deterministic package archives; installed with the released real CLI, no production package or credential, no provisioning claim beyond these dependency-free fixtures. Both SDK calls run after the fixture server stops.",
+  "calls": [
+    "/v1/tools/install/resolve",
+    "/v1/tools/install/init",
+    "/word-count",
+    "/node-echo",
+    "/v1/tools/install/finalize"
+  ],
+  "lock_unchanged_by_invocation": true,
+  "receipts": [
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "--base-url",
+        "http://127.0.0.1:58611",
+        "install",
+        "--machine",
+        "--token",
+        "apm_docs.fixture"
+      ],
+      "input": null,
+      "exit": 0,
+      "stdout": "{\"schema_version\":1,\"status\":\"success\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "--input-type=module",
+        "-e",
+        "import {load} from \"file:///Users/zackhine/projects/agentpm-project/agentpm-sdk-node/dist/index.js\";const tool=await load('@fixture/word-count@0.1.0');console.log(JSON.stringify(await tool({text:'hello from Node'})));"
+      ],
+      "input": null,
+      "exit": 0,
+      "stdout": "{\"word_count\":3}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/zackhine/projects/agentpm-project/agentpm-sdk-python/.venv/bin/python",
+        "-c",
+        "from agentpm import load; import json; print(json.dumps(load('@fixture/node-echo@0.1.0')({'text':'hello from Python'})))"
+      ],
+      "input": null,
+      "exit": 0,
+      "stdout": "{\"echo\": \"hello from Python\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "run",
+        "@fixture/word-count@0.1.0",
+        "--machine",
+        "--input",
+        "{\"text\":12}"
+      ],
+      "input": null,
+      "exit": 1,
+      "stdout": "{\"error\":{\"category\":\"schema\",\"message\":\"tool input failed schema validation for @fixture/word-count:\\n- 12 is not of type \\\"string\\\" at instance /text vs schema /properties/text/type\"},\"schema_version\":1,\"status\":\"error\"}\n",
+      "stderr": "tool input failed schema validation for @fixture/word-count:\n- 12 is not of type \"string\" at instance /text vs schema /properties/text/type\nError: agentpm run --machine failed with schema error\n"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "checkpoint": "M17C Batch 8 A",
+  "date": "2026-12-19",
+  "builder_status": "complete; owner approved 2026-12-19",
+  "preview": "http://localhost:3000/docs-preview/v0.2/security",
+  "revision": "m17c-batch8-security-002",
+  "digest": "e5f28c2084a9d4f0070fa36dd74b0c0f431e470e8893106118f84bf408b92767",
+  "pages": [
+    "security",
+    "security/package-health",
+    "security/signing",
+    "security/malware-scanning"
+  ],
+  "registry_trust_tests": 240,
+  "registry_docs_publication_signer_tests": 164,
+  "registry_subtests": 632,
+  "web_ssr_tests": 42,
+  "rust_selected_tests": 23,
+  "rust_optional_ignored": 1,
+  "browser_combinations": 24,
+  "browser_page_visits": 96,
+  "public_ui_widths": [
+    1440,
+    390
+  ],
+  "real_strict_install": "released CLI 0.1.48; exact Devwork Copilot 0.1.11; passed",
+  "unsigned_case": "isolated actual publication + released CLI strict rejection; no actual GuardDuty run",
+  "preservation": {
+    "archived_sources": 58,
+    "routes": 59,
+    "fragments": 715,
+    "a_historical_sections": 25
+  },
+  "checks": {
+    "python_quality": "all configured equivalents pass",
+    "clippy": "workspace/all targets pass",
+    "rust_format": "pass",
+    "typecheck": "pass",
+    "final_copy_ssr": "42 pass"
+  },
+  "remaining": [
+    "Checkpoint B identity/access/privacy",
+    "Full-batch owner, Claude and hosted CI",
+    "Batch 9 precise Reference migration and later M17D/E/F"
+  ],
+  "publication": "v0.2 staged; public latest v0.1; no edition promotion, publication, commit or push",
+  "latest_editorial_amendment": "Replaced editorial belong-to phrasing with a direct See reference instruction. Prior GuardDuty link and other editorial corrections retained. Compiler/links/archive checks and staged preview refreshed; earlier test/browser results retain their recorded scope.",
+  "owner_checkpoint_a": "passed 2026-12-19; B authorized"
+}

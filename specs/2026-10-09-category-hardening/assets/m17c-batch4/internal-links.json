@@ -1,0 +1,102 @@
+[
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.use",
+    "href": "/docs/v0.2/reference/cli/new",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/concepts/validity-and-readiness",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/reference/cli/lint#older-local-manifests",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/templates/author",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/reference/cli/new",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.workspace",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/templates/use",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/reference/manifest",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/workflows/publish",
+    "target_scaffold": true
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/templates/workspace",
+    "target_scaffold": false
+  },
+  {
+    "page": "templates.author",
+    "href": "/docs/v0.2/start/from-a-template",
+    "target_scaffold": false
+  }
+]

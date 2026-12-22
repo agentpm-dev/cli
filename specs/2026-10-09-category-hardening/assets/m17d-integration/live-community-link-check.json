@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://agentpackagemanager.com/docs/latest",
+    "status": 200,
+    "final_url": "https://agentpackagemanager.com/docs/latest"
+  },
+  {
+    "url": "https://agentpackagemanager.com/docs/latest/examples",
+    "status": 404
+  },
+  {
+    "url": "https://agentpackagemanager.com/standards/agentpm/1.0.0",
+    "status": 200,
+    "final_url": "https://agentpackagemanager.com/standards/agentpm/1.0.0"
+  }
+]

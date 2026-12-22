@@ -1,0 +1,40 @@
+{
+  "owner_enabled": true,
+  "owner_confirmed_security_and_support_email_delivery": true,
+  "repositories": [
+    {
+      "repository": "agentpm-dev/cli",
+      "enabled": true,
+      "advisories_url": "https://github.com/agentpm-dev/cli/security/advisories",
+      "private_report_link_present": true,
+      "report_button_present": true,
+      "submitted_report": false
+    },
+    {
+      "repository": "agentpm-dev/sdk-node",
+      "enabled": true,
+      "advisories_url": "https://github.com/agentpm-dev/sdk-node/security/advisories",
+      "private_report_link_present": true,
+      "report_button_present": true,
+      "submitted_report": false
+    },
+    {
+      "repository": "agentpm-dev/sdk-python",
+      "enabled": true,
+      "advisories_url": "https://github.com/agentpm-dev/sdk-python/security/advisories",
+      "private_report_link_present": true,
+      "report_button_present": true,
+      "submitted_report": false
+    },
+    {
+      "repository": "agentpm-dev/agentpm-examples",
+      "enabled": true,
+      "advisories_url": "https://github.com/agentpm-dev/agentpm-examples/security/advisories",
+      "private_report_link_present": true,
+      "report_button_present": true,
+      "submitted_report": false
+    }
+  ],
+  "notification_delivery": "Owner confirmed Security alerts subscription on all four repositories and GitHub Watching email notification settings. No synthetic vulnerability report was submitted.",
+  "owner_confirmed_security_alert_watch_and_watching_email": true
+}

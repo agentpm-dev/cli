@@ -1,0 +1,471 @@
+[
+  {
+    "name": "@zack/incident-handoff-checklist",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-SKILL-001"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/support-response-handbook",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-KNOW-001",
+        "APDS-KNOW-002",
+        "APDS-KNOW-003"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-KNOW-001",
+        "APDS-KNOW-003"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/support-customer-state",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-006",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010",
+        "APDS-MEM-012"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/conversation-continuity",
+    "version": "0.1.2",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-006",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010",
+        "APDS-MEM-012"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-MEM-001",
+        "APDS-MEM-003",
+        "APDS-MEM-004",
+        "APDS-MEM-005",
+        "APDS-MEM-007",
+        "APDS-MEM-008",
+        "APDS-MEM-010"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/support-response-style",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-PROFILE-001"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-PROFILE-001"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/support-escalation-loop",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-LOOP-001",
+        "APDS-LOOP-002",
+        "APDS-LOOP-005",
+        "APDS-LOOP-006"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-LOOP-001",
+        "APDS-LOOP-002",
+        "APDS-LOOP-005",
+        "APDS-LOOP-006"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/react-loop",
+    "version": "0.1.1",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-LOOP-001",
+        "APDS-LOOP-002",
+        "APDS-LOOP-005",
+        "APDS-LOOP-006"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    },
+    "resolved": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "resolved",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-002",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-LOOP-001",
+        "APDS-LOOP-002",
+        "APDS-LOOP-005",
+        "APDS-LOOP-006"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/harness-embedding-provider",
+    "version": "0.1.3",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-TEMPLATE-001"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  },
+  {
+    "name": "@zack/harness-sdk-host-node",
+    "version": "0.1.3",
+    "packaged": {
+      "standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "level": "packaged",
+      "status": "conformant",
+      "evaluated_rules": [
+        "APDS-GRAPH-001",
+        "APDS-GRAPH-003",
+        "APDS-ID-001",
+        "APDS-ID-002",
+        "APDS-ID-003",
+        "APDS-TEMPLATE-001"
+      ],
+      "unevaluated": [],
+      "supported_standard": {
+        "id": "agentpm",
+        "version": "1.0.0"
+      },
+      "runner_evaluated": false,
+      "issues": [],
+      "notes": []
+    }
+  }
+]

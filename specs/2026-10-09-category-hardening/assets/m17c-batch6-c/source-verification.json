@@ -1,0 +1,149 @@
+{
+  "recorded_on": "2026-12-18",
+  "scope": "Checkpoint C accepted; D authorized on 2026-12-18. Whole-batch independent review and hosted CI remain pending.",
+  "heads": {
+    "agentpm": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
+    "agentpm-api": "4593f83d4c6965ab0cad37c359b8d256b8cbbb55",
+    "agentpm-web": "a16ee4acb059af26fe89ed1d98db7da45591e9c7",
+    "agentpm-examples": "d536a73426f3083c097ad3ae42daf608e49ba258",
+    "agentpm-sdk-node": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "agentpm-sdk-python": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437"
+  },
+  "revision": "m17c-batch6-run-integrate-001",
+  "edition_digest": "cbdd68d885f545d293899782b9450eb6428facf6c5f127fea1cf7b91db60f0c2",
+  "checkpoint_c": {
+    "run.mcp": {
+      "slug": "run/mcp",
+      "type": "guide",
+      "sha256": "48c59b334b90988b5491159ee0e42e78cf74283ca3aebb08ddabde28660d28e5",
+      "headings": [
+        {
+          "id": "integrate-with-mcp",
+          "text": "Integrate with MCP",
+          "level": 1,
+          "source": "run/mcp.mdx",
+          "line": 1
+        },
+        {
+          "id": "1-use-an-existing-mcp-server-inside-harness",
+          "text": "1. Use an existing MCP server inside Harness",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 11
+        },
+        {
+          "id": "2-serve-installed-agentpm-tools-to-another-host",
+          "text": "2. Serve installed AgentPM Tools to another host",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 415
+        },
+        {
+          "id": "3-connect-from-claude-or-codex",
+          "text": "3. Connect from Claude or Codex",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 499
+        },
+        {
+          "id": "4-expose-authored-agent-capabilities-through-harness",
+          "text": "4. Expose authored Agent capabilities through Harness",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 513
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "run/mcp.mdx",
+          "line": 608
+        }
+      ]
+    },
+    "run.providers": {
+      "slug": "run/providers",
+      "type": "guide",
+      "sha256": "141c13726d8794080024f13bce604c4f240b8190647aa948d933549aa8d6ba36",
+      "headings": [
+        {
+          "id": "bring-your-own-runtime-providers",
+          "text": "Bring your own runtime providers",
+          "level": 1,
+          "source": "run/providers.mdx",
+          "line": 1
+        },
+        {
+          "id": "choose-the-simplest-route",
+          "text": "Choose the simplest route",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 5
+        },
+        {
+          "id": "the-process-provider-boundary",
+          "text": "The process-provider boundary",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 17
+        },
+        {
+          "id": "start-with-a-bounded-provider-test",
+          "text": "Start with a bounded provider test",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 244
+        },
+        {
+          "id": "what-crosses-the-process-boundary",
+          "text": "What crosses the process boundary",
+          "level": 3,
+          "source": "run/providers.mdx",
+          "line": 265
+        },
+        {
+          "id": "knowledge-connect-an-existing-retrieval-backend",
+          "text": "Knowledge: connect an existing retrieval backend",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 288
+        },
+        {
+          "id": "memory-bring-your-own-durable-storage",
+          "text": "Memory: bring your own durable storage",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 317
+        },
+        {
+          "id": "secrets-and-operational-scope",
+          "text": "Secrets and operational scope",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 344
+        },
+        {
+          "id": "next",
+          "text": "Next",
+          "level": 2,
+          "source": "run/providers.mdx",
+          "line": 350
+        }
+      ]
+    }
+  },
+  "approved_A_B_content_preserved": true,
+  "approved_batches_1_to_5_v01_recipes_recording_unchanged": true,
+  "pages": 85,
+  "scaffolds": 42,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "retention_sections": 42,
+  "ledger_source_rows": 58,
+  "limits": "No paid model or live PostgreSQL/Redis/Pinecone checks; reference-provider tests use mocks. Existing corrected CLI candidate is separately identified from released 0.1.48; both documented core examples complete with both binaries. No runtime/schema change, package publication or docs promotion.",
+  "owner_acceptance": {
+    "status": "passed",
+    "date": "2026-12-18",
+    "scope": "visual and editorial; Checkpoint D authorized"
+  }
+}

@@ -1,0 +1,6018 @@
+{
+  "date": "2026-12-21",
+  "note": "All dispositions are recommendations only. Published-package and historical exclusions override generic milestone rewrite language. Private README bodies/headings are intentionally not copied.",
+  "surfaces": [
+    {
+      "repository": "agentpm",
+      "path": "LICENSE",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "adc37366f403835c1470ab2df93d3837d4719372fc1ef8593d922e06f033f8b2",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm",
+      "path": "README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "1232e5ee487d939835b9bceb7607f2390b24c14cedcfe09857e0203259bb2126",
+      "surface": "readme",
+      "disposition": "rewrite",
+      "reason": "Concise category framing and tested first use; correct Template output-directory example; move detailed reference to docs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "AgentPM\u2122 CLI"
+        },
+        {
+          "line": 36,
+          "title": "Installation"
+        },
+        {
+          "line": 38,
+          "title": "Option A \u2014 Package Managers"
+        },
+        {
+          "line": 40,
+          "title": "Homebrew (macOS & Linux)"
+        },
+        {
+          "line": 69,
+          "title": "Scoop (Windows)"
+        },
+        {
+          "line": 99,
+          "title": "Option B \u2014 From source (devs & contributors)"
+        },
+        {
+          "line": 124,
+          "title": "Option C \u2014 Prebuilt binaries (no Rust toolchain)"
+        },
+        {
+          "line": 126,
+          "title": "macOS (Intel/Apple Silicon) and Linux x86_64."
+        },
+        {
+          "line": 174,
+          "title": "Quick start"
+        },
+        {
+          "line": 212,
+          "title": "Validate authored manifests"
+        },
+        {
+          "line": 232,
+          "title": "Workflow templates"
+        },
+        {
+          "line": 281,
+          "title": "Manifest-driven local agent install"
+        },
+        {
+          "line": 301,
+          "title": "Direct package install"
+        },
+        {
+          "line": 356,
+          "title": "Harness execution"
+        },
+        {
+          "line": 389,
+          "title": "Publishing"
+        },
+        {
+          "line": 403,
+          "title": "Manifest schema"
+        },
+        {
+          "line": 407,
+          "title": "Local template authoring"
+        },
+        {
+          "line": 429,
+          "title": "Python Tools and portable releases"
+        },
+        {
+          "line": 509,
+          "title": "Contributing"
+        },
+        {
+          "line": 515,
+          "title": "Run locally:"
+        },
+        {
+          "line": 523,
+          "title": "Pre-commit hooks (optional):"
+        },
+        {
+          "line": 530,
+          "title": "License"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/knowledge_context_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "7b5e609fa5bf0662b3105a1ca439745b22c5e229758376f8cea151229316ea92",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{KNOWLEDGE_TITLE}}"
+        },
+        {
+          "line": 5,
+          "title": "What this scaffold is for"
+        },
+        {
+          "line": 9,
+          "title": "What to edit next"
+        },
+        {
+          "line": 16,
+          "title": "Notes"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/knowledge_vector_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "29c73d2f804e3c241b2cab798f0ed028ff805f96503c69314c489b03f15c7cf3",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{KNOWLEDGE_TITLE}}"
+        },
+        {
+          "line": 5,
+          "title": "What this scaffold is for"
+        },
+        {
+          "line": 9,
+          "title": "What to edit next"
+        },
+        {
+          "line": 19,
+          "title": "Notes"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/loop_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "343134fa755930d0acb1d2276b4f3089ebfd1ccbdd2a3010ac1de94f09b3cec8",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{LOOP_TITLE}}"
+        },
+        {
+          "line": 5,
+          "title": "What this scaffold is for"
+        },
+        {
+          "line": 9,
+          "title": "Files in this starter"
+        },
+        {
+          "line": 14,
+          "title": "What to edit next"
+        },
+        {
+          "line": 21,
+          "title": "Notes"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/memory_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "057e17e434a19e8dd94f1ddb39693f486bea8039b3e9d4dc7c2028a39f478ef1",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{MEMORY_TITLE}}"
+        },
+        {
+          "line": 5,
+          "title": "What this scaffold is for"
+        },
+        {
+          "line": 9,
+          "title": "Files in this starter"
+        },
+        {
+          "line": 15,
+          "title": "What to edit next"
+        },
+        {
+          "line": 23,
+          "title": "Publish readiness"
+        },
+        {
+          "line": 29,
+          "title": "Notes"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/profile_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a74efbd76832cfc8f44a51a42c44f23f2c063e74f97c2aa1b1b1ccdb931256da",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{PROFILE_TITLE}}"
+        },
+        {
+          "line": 5,
+          "title": "What this scaffold is for"
+        },
+        {
+          "line": 9,
+          "title": "Files in this starter"
+        },
+        {
+          "line": 14,
+          "title": "Instruction Profiles vs Skills"
+        },
+        {
+          "line": 19,
+          "title": "What to edit next"
+        },
+        {
+          "line": 25,
+          "title": "Notes"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/assets/templates/template_generated_README.md.tpl",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "fe2181583d648b007153ed07977424d58c90496dc91f5c4b672804cc9e5d7406",
+      "surface": "readme-template",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{PROJECT_DISPLAY_NAME}}"
+        },
+        {
+          "line": 7,
+          "title": "What to edit first"
+        },
+        {
+          "line": 16,
+          "title": "Security note"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "crates/agentpm-cli/tests/fixtures/locks/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a00a0f698c4e810362c02e5e08e53872e2a5410dd1d4077659771619c705942f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Pre-11B Lock Snapshots"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "schemas/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a8f36fe15d1208314419be21f818424e2103af877fc89c2dde3cebc4ca81721e",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Incorrect optional/uninterpreted standard claim and invalid Tool entrypoint example; prefer normative APDS links to a second contract.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "AgentPM Schemas"
+        },
+        {
+          "line": 16,
+          "title": "Quick start"
+        },
+        {
+          "line": 18,
+          "title": "Generate from the CLI"
+        },
+        {
+          "line": 146,
+          "title": "Validate locally"
+        },
+        {
+          "line": 165,
+          "title": "Harness config schema"
+        },
+        {
+          "line": 216,
+          "title": "Field reference (overview)"
+        },
+        {
+          "line": 257,
+          "title": "Examples"
+        },
+        {
+          "line": 259,
+          "title": "Tool (single-tool package)"
+        },
+        {
+          "line": 275,
+          "title": "Agent (composed)"
+        },
+        {
+          "line": 300,
+          "title": "Skill (procedural package)"
+        },
+        {
+          "line": 319,
+          "title": "Template (workflow starter package)"
+        },
+        {
+          "line": 356,
+          "title": "Template fields"
+        },
+        {
+          "line": 376,
+          "title": "Defining `inputs` and `outputs`"
+        },
+        {
+          "line": 408,
+          "title": "Defining `entrypoint`"
+        },
+        {
+          "line": 420,
+          "title": "Defining `environment`"
+        },
+        {
+          "line": 442,
+          "title": "Versioning & stability"
+        },
+        {
+          "line": 450,
+          "title": "Design notes"
+        },
+        {
+          "line": 458,
+          "title": "Contributing"
+        },
+        {
+          "line": 467,
+          "title": "Python dependency and release contracts"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "scripts/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "21b4b659ea9dbf643ecb39f8afb51ceb0446e77110415718b14b61276ac5cf9e",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Valid development/parity commands; --apds remains a compatibility alias. Prefer --scope only if this file is otherwise updated.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "CLI development checks"
+        },
+        {
+          "line": 5,
+          "title": "Check generated package scaffolds"
+        },
+        {
+          "line": 20,
+          "title": "Check actual CLI acceptance of APDS examples"
+        },
+        {
+          "line": 35,
+          "title": "Check authoring validation and legacy inspection"
+        },
+        {
+          "line": 47,
+          "title": "Run the complete Rust APDS validation corpus"
+        },
+        {
+          "line": 66,
+          "title": "Validate a package with supplied context"
+        },
+        {
+          "line": 83,
+          "title": "Validator capability boundaries"
+        },
+        {
+          "line": 94,
+          "title": "Frozen install regression checks"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-08-20-harness/manual-tests/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f77aeb1cfb24618a10ff0b6df3e5d790fcafd1ec86d5e6c76ef4752d6f5f85cd",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Harness Manual Test Runbooks"
+        },
+        {
+          "line": 11,
+          "title": "Runbooks"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-06-immediate-hardening/manual-tests/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e087023a5686db46953419a883705caf48cc15f7d9cb398348937184a1fa57d2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Immediate Hardening Manual Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-06-immediate-hardening/manual-tests/fixtures/m11a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ca9dbb190bd1018a8f197b0d6ce66f7bc6e7aa8a519a27fee84d3873a06e4209",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M11A Local Fixture"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-06-immediate-hardening/manual-tests/fixtures/m11b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ea42ed13be77eabddc00240a4363386f35125e5fbd53147437486f995a4240ff",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Python Lock and Publish Check"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-06-immediate-hardening/manual-tests/fixtures/m14a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "36808bbc17ae22b5ffddd14e83586cc5b54a3396a5698255afe224ac6b49c472",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Development signing check"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/experiments/m10a-knowledge-overview/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "45cb0a88a73c3479fe93a7431546e2574ca97209ec812d987808b1d71dc58ae2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Knowledge Overview \u2014 semantic design experiment"
+        },
+        {
+          "line": 10,
+          "title": "Open the experiment"
+        },
+        {
+          "line": 31,
+          "title": "Design decisions"
+        },
+        {
+          "line": 53,
+          "title": "Content browsing boundary"
+        },
+        {
+          "line": 68,
+          "title": "Verification and limitations"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/action-gates/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d8646c51646aa201ea40404e3da012f0bef4f6973f364dcc587f2f7640928ad6",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M10A action-gate mutation proof"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/bindings-preview/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "5e6a92ed3656231e2531c7962f625c68a1bca7b874b92397e131e654648f7af4",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Local M10A browser adapters"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/knowledge-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "19d061b9c3844b260b62670d227f38f4107e3cfc984d76098fb65fd90a430785",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/loop-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "2ab50afff152ac07942c4056e11d1f39536ab78d4946109caba4bff4b0a6ee13",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/loop-refine-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "2ab50afff152ac07942c4056e11d1f39536ab78d4946109caba4bff4b0a6ee13",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/memory-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f307cd697611c742675eee71653a6b50f4e6fc8827ba810b4eddf6ec35f0a58a",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/profile-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "af59f07e503041d50138a8ad395da9c54cdac093a50b6bff12774ecbd3f0b4ed",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/profile-refine-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c379ffa478cd7e155ae55bbb0f326505bd96c09edce68ce4f7de7f1cec0d4dba",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/skill-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "6004c33e1cd7a845727b1dcf11b88cc8f370f13508abc1ac47461c2e82f526af",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/skill-empty-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "6004c33e1cd7a845727b1dcf11b88cc8f370f13508abc1ac47461c2e82f526af",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/template-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "19851f7bdfb44d7415f6c9700f120098d7094bd1fbdd1631e2b1fcbbd75382a0",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/template-refine-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "8156cd882af159b04bd5cdf77d84c76037836cd0dc7099908b98a92ea34cce63",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m10a/tool-browser/readme-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "80a23cc2529427b5b1995e86960dfa4955e66f04b244466f1edea53287421123",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m13a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "338c37369a2497493c0a2972657e69ca1755b17ddc24c75d4c31ae4097b414d9",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M13A builder evidence"
+        },
+        {
+          "line": 13,
+          "title": "Final checks"
+        },
+        {
+          "line": 34,
+          "title": "Browser reports and attempts"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m13b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "348f7b485098ef73eed2b9ffff5c3cc4e0bd6346e3bfc238e5705bd2da8aca2a",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M13B builder evidence"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/archive-extracted-initial/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e6a4b45b758625faa4b79c1d66c816b4e25eda75ae61fde0b518b8838eda0fdf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-guide"
+        },
+        {
+          "line": 20,
+          "title": "Retrieval readiness"
+        },
+        {
+          "line": 28,
+          "title": "Local development"
+        },
+        {
+          "line": 44,
+          "title": "Install after publication"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/archive-extracted/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b0194e412bdcacee8403ce2d6ab2e8f105c567f8b18eec4ed4b14a165098dcbd",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-guide"
+        },
+        {
+          "line": 19,
+          "title": "Retrieval readiness"
+        },
+        {
+          "line": 27,
+          "title": "Local development"
+        },
+        {
+          "line": 42,
+          "title": "Install after publication"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-guide/knowledge-build-probe/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e6a4b45b758625faa4b79c1d66c816b4e25eda75ae61fde0b518b8838eda0fdf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-guide"
+        },
+        {
+          "line": 20,
+          "title": "Retrieval readiness"
+        },
+        {
+          "line": 28,
+          "title": "Local development"
+        },
+        {
+          "line": 44,
+          "title": "Install after publication"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-state/readme-links.json",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "241a3aecb1dafcdb30142aa779382c535adeba825c02d31a9f29697354ce4b04",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-state/unpacked/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c1f027f127d7beb1b0ad6eab1b063c86cbb4e542812dd52355c67e7598dd06fc",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-state"
+        },
+        {
+          "line": 22,
+          "title": "Local development"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-maintainer-style/unpacked/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "968e261a991b7016d650f86d0e111132ab7b8c5ff4b12c593ae4abc85269e617",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-style"
+        },
+        {
+          "line": 18,
+          "title": "Release 0.1.1"
+        },
+        {
+          "line": 24,
+          "title": "Validate and package locally"
+        },
+        {
+          "line": 40,
+          "title": "Use after publication"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/devwork-triage-loop/unpacked/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "02267d50ddcdaad16f235b7d8a9c5c08ddf237d5a440653bb80e6c68a305a400",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-triage-loop"
+        },
+        {
+          "line": 7,
+          "title": "Authored graph"
+        },
+        {
+          "line": 31,
+          "title": "Installation and execution"
+        },
+        {
+          "line": 41,
+          "title": "Local validation and packaging"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/docs/readme-language-audit-before.json",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e0f4d81f1f0c391815711241cd102fa39a42bfdef840ce7bd4c435eef31b9aa2",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m15a1/docs/readme-language-cleanup.json",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a7a9028b8813586b59968ae445829be62db49be408864277913bed34d61ef80c",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m16a/reproduction/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "72194b3472e9308d4ddcf46f5ece9884073d334882351455b9cfc2fac3bc8333",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M16A verification reproduction"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch4/authored/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "01168e0d3238b387e98ff72e51de14d6663925556a033f2ada0587c0a982bbd6",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Review Notes Starter"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch4/authored/template/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "41c392cceb29bdf9cbed04fd690d8eee28616aef6dae30919bcc35e5b9669dd5",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch4/published-generated/cli-automation-worker/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "6280915a9bfc4e423fd7783704e51ccbb6a7035e0f54877cd0aa39364cbbe790",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "cli-automation-worker"
+        },
+        {
+          "line": 12,
+          "title": "What this project does"
+        },
+        {
+          "line": 22,
+          "title": "Setup"
+        },
+        {
+          "line": 33,
+          "title": "Run"
+        },
+        {
+          "line": 39,
+          "title": "Inputs and outputs"
+        },
+        {
+          "line": 51,
+          "title": "Why this example matters"
+        },
+        {
+          "line": 67,
+          "title": "Review the sample source"
+        },
+        {
+          "line": 77,
+          "title": "Tests"
+        },
+        {
+          "line": 83,
+          "title": "Release dependency pins"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch4/published-generated/harness-minimal-agent/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d8640209f87d5645792cd2682d6fda7bacc98352a1a0706a776c0c7fff3d662b",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "harness-minimal-agent"
+        },
+        {
+          "line": 7,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 15,
+          "title": "Package graph"
+        },
+        {
+          "line": 32,
+          "title": "First run"
+        },
+        {
+          "line": 66,
+          "title": "Headless run"
+        },
+        {
+          "line": 91,
+          "title": "Local Ollama option"
+        },
+        {
+          "line": 111,
+          "title": "If it does not run"
+        },
+        {
+          "line": 133,
+          "title": "Common next additions"
+        },
+        {
+          "line": 143,
+          "title": "Cross-platform notes"
+        },
+        {
+          "line": 154,
+          "title": "Files to know"
+        },
+        {
+          "line": 162,
+          "title": "Release dependency pins"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch8-a/security.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "2840e415dc305d8fa35257dfb873eee62e1968c4744fb9febccf6652a62e64ce",
+      "surface": "policy/evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "7a5eeff42cca84d8feb59072cdf88cf628c8e3753317bef2e7ebab511356afdf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Harness reference verification"
+        },
+        {
+          "line": 5,
+          "title": "Results"
+        },
+        {
+          "line": 14,
+          "title": "Configuration excerpt refinement"
+        },
+        {
+          "line": 24,
+          "title": "Source and release comparison"
+        },
+        {
+          "line": 30,
+          "title": "Historical and deferred content disposition"
+        },
+        {
+          "line": 38,
+          "title": "Reproduce"
+        },
+        {
+          "line": 51,
+          "title": "Limits and parent gates"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-b/sdk/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d974cddd884ca88c23d65096cbddbc7ac3d3ebaf3122ca986b8f800ced6f942f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "SDK reference evidence"
+        },
+        {
+          "line": 5,
+          "title": "Reproduce"
+        },
+        {
+          "line": 27,
+          "title": "Final results"
+        },
+        {
+          "line": 38,
+          "title": "Setup corrections and expected failures"
+        },
+        {
+          "line": 46,
+          "title": "Retention corrections and limits"
+        },
+        {
+          "line": 52,
+          "title": "Type-link refinement"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-c/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "50eac6921bce4b5dbd0a876c14e084815f4378ab2a8228995b2de54c51ce9a44",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Checkpoint C verification artifacts"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-d/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "1e5291d49a924dc2183a7578bd515561428012828804ab60f5e490e6f2b0ad51",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Checkpoint D verification artifacts"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-e/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "05fdf4a77688a817e44aa27194677ebf9c96628443a53c17c0a967ccca32e4fc",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Batch 9 E evidence"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-e/compiled/_fixtures/container-app/readme.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5ff7f4c69f4631268318d1940a6c2fbbc2f9640929f6233052c2713f89dc0cb",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Container JSON app"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m17c-batch9-e/compiled/security.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "2840e415dc305d8fa35257dfb873eee62e1968c4744fb9febccf6652a62e64ce",
+      "surface": "policy/evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/m9a/controlled-browser/readme-anchor-390.png",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "bfc30727da17da54703012ebc987892b07ee2e72b0c5468e4e2da15c3c3c9466",
+      "surface": "historical-evidence",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/assets/mocks/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "39eed0e91b8c506bf8668807229c88ef335cdf38de267f3c90ca52047b4869bb",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Layout mocks (dark shell) \u2014 SUPERSEDED"
+        },
+        {
+          "line": 26,
+          "title": "Why these are kept"
+        },
+        {
+          "line": 56,
+          "title": "These are references, not the implementation"
+        },
+        {
+          "line": 78,
+          "title": "Mock plumbing that must not ship"
+        },
+        {
+          "line": 95,
+          "title": "Rules that are easy to break"
+        },
+        {
+          "line": 100,
+          "title": "The site is dark"
+        },
+        {
+          "line": 106,
+          "title": "Header keeps the shipped treatment"
+        },
+        {
+          "line": 116,
+          "title": "Kind tokens are fixed"
+        },
+        {
+          "line": 122,
+          "title": "Identity marks keep their shape, not just their gradient"
+        },
+        {
+          "line": 152,
+          "title": "Trust claims are constrained by M7A / M6A"
+        },
+        {
+          "line": 173,
+          "title": "Terminology"
+        },
+        {
+          "line": 181,
+          "title": "Landing page"
+        },
+        {
+          "line": 225,
+          "title": "Explore"
+        },
+        {
+          "line": 255,
+          "title": "Detail pages"
+        },
+        {
+          "line": 283,
+          "title": "Data"
+        },
+        {
+          "line": 311,
+          "title": "Mobile"
+        },
+        {
+          "line": 329,
+          "title": "Open questions"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "32162783506c0aae7da0957ec03ecc5f5a2b0f5a6311b20a1e43d6d5d7175cf3",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Category Hardening Manual Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m14b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4d8fb8ebcabfb310d54e66ba03800451d87de8a0045915cdd5767895b87365dd",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Local M14B image-crawl fixture"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m3b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "85ec3942070fa0086e65321b4d425106020ce8858531ac97133e1557b50e3b2e",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M3B manual inputs"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m4a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "dc17c6f1b4098190db1e551754f9f7751754febd7de5fded25b63ff823d2180c",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M4A manual publication fixtures"
+        },
+        {
+          "line": 15,
+          "title": "Files you can inspect"
+        },
+        {
+          "line": 37,
+          "title": "Helper actions"
+        },
+        {
+          "line": 77,
+          "title": "Builder checks versus operator acceptance"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m5a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "bdbdb5a0fd42781fd26ab23b2905b50db96f9934c445d821df0214261021d7f2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M5A manual-test fixtures"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m5b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "eb664f662bcb0db426febf398df3d14951241226db7dbc8f8dc251eda3e772a4",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M5B manual-test fixtures"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m6a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "62e00ac119ab7621ebea6e5da73f0c0d659b22a2a54594cf2ccc9a50294bdf0f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M6A manual fixtures"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m6b/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "af37ca0b368a3488cc70075b969bef3181f6aea59d66d5f826d82b9d94e053e4",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M6B manual fixture helpers"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "specs/2026-10-09-category-hardening/manual-tests/fixtures/m8a/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "5c1613f23a419c90a3c7a9938b045d54cf72d204d9d9b44cf3bcaa8bf71b3a03",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "M8A local web fixture helper"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "standards/agentpm/1.0.0/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "7607e88683644d70dc3d4848ebb423283c5b5a9802ec404fb296deb0c20febd7",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "AgentPM APDS 1.0.0"
+        },
+        {
+          "line": 17,
+          "title": "Documents and precedence"
+        },
+        {
+          "line": 43,
+          "title": "Terminology and roles"
+        },
+        {
+          "line": 62,
+          "title": "Artifact kinds and names"
+        },
+        {
+          "line": 70,
+          "title": "Declaring the standard"
+        },
+        {
+          "line": 88,
+          "title": "Evaluation levels and evidence"
+        },
+        {
+          "line": 97,
+          "title": "Registry and Runner independence"
+        },
+        {
+          "line": 101,
+          "title": "Boundaries and implementation support"
+        },
+        {
+          "line": 107,
+          "title": "Version 1.0.0 immutability and extensions"
+        },
+        {
+          "line": 113,
+          "title": "Canonical source and editor links"
+        },
+        {
+          "line": 127,
+          "title": "Reporting ambiguity"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "standards/agentpm/1.0.0/conformance/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "19354412247aa49cad066a5f78ced7da17adb7d0d38b6c6b064832e814a519bf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "APDS 1.0.0 conformance tests"
+        },
+        {
+          "line": 7,
+          "title": "Run the corpus checks"
+        },
+        {
+          "line": 32,
+          "title": "Test your validator"
+        },
+        {
+          "line": 87,
+          "title": "Example integration: AgentPM's Rust CLI"
+        },
+        {
+          "line": 98,
+          "title": "Test a Manager or Runner"
+        },
+        {
+          "line": 104,
+          "title": "Coverage and version integrity"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm",
+      "path": "standards/agentpm/1.0.0/conformance/fixtures/packaged/template-files/template/README.md",
+      "revision": "b1d30fa816711d76a957d70f190b2a1cee1d8740",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "28b91d86f2f47a8eeac7e01d74178eaec29f2f11dab6d9811b27b17bf95bc5da",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "e738a9676ea46b19c082257a9a19e27f6102b39229d7bfbc4f5e09faec830f1c",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Private maintainer setup: test dependency installation and staged documentation operations."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "app/apds/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "e0cb5bfbb51beed354556457bd9b4676dffa64ab843fe28a8737b8a43530039e",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "app/apds/contracts/agentpm/1.0.0/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "7607e88683644d70dc3d4848ebb423283c5b5a9802ec404fb296deb0c20febd7",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "app/apds/contracts/agentpm/1.0.0/conformance/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "19354412247aa49cad066a5f78ced7da17adb7d0d38b6c6b064832e814a519bf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "app/apds/contracts/agentpm/1.0.0/conformance/fixtures/packaged/template-files/template/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "28b91d86f2f47a8eeac7e01d74178eaec29f2f11dab6d9811b27b17bf95bc5da",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "config/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "3d816fb73755dba26580c11117bfb44508e8d27128d32079e241bef185e791f9",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.2/_fixtures/container-app/readme.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "b5ff7f4c69f4631268318d1940a6c2fbbc2f9640929f6233052c2713f89dc0cb",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm-api",
+      "path": "docs/v0.2/_fixtures/successive-runs/README.md",
+      "revision": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "eecb629e04d507d02cb85a8814a583e7efa8e89abbf4cdf6bc58435cebbacbc3",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Immutable normative, vendored contract, historical evidence or captured fixture; no editorial rewrite."
+    },
+    {
+      "repository": "agentpm-web",
+      "path": "README.md",
+      "revision": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "d925f2e112ea67aef498e6ce2ce666d249977682f1a24c5d1bad77449534bb22",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Private maintainer setup: current auth route, staged preview and docs checks."
+    },
+    {
+      "repository": "agentpm-web",
+      "path": "src/components/packages/README.md",
+      "revision": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "bdf0b5169fc29ef700a84349025d2d98b8794b2112d7765cd0af469254cfb545",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Private architecture guide still describes completed M12A hero adoption as future work; preserve actual privacy/cache design."
+    },
+    {
+      "repository": "agentpm-web",
+      "path": "src/content/standards/README.md",
+      "revision": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "visibility": "private",
+      "owner": "agentpm-dev",
+      "audience": "maintainer",
+      "sha256": "1d6fdadd02d45cf58543b0f27a07428118222e2061d9fc5c25a6fe9f1028f0fe",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "No necessary source correction identified; preserve existing material."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "6a51501814c92857d466767dd107391bc7f19d6dcc1e7f18a3679eed96f70e19",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary corrections only: contradictory Python vendoring guidance, outdated app count and root-relative test commands that fail when pasted sequentially; retain structure and verified evidence.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agentpm-examples"
+        },
+        {
+          "line": 7,
+          "title": "AgentPM\u2122 Examples Repository"
+        },
+        {
+          "line": 9,
+          "title": "What is this?"
+        },
+        {
+          "line": 30,
+          "title": "SDK prerequisites"
+        },
+        {
+          "line": 46,
+          "title": "Contents"
+        },
+        {
+          "line": 130,
+          "title": "Current agent patterns"
+        },
+        {
+          "line": 173,
+          "title": "Example groups"
+        },
+        {
+          "line": 200,
+          "title": "Interoperability surfaces"
+        },
+        {
+          "line": 224,
+          "title": "Install workflows shown in this repo"
+        },
+        {
+          "line": 257,
+          "title": "Quick workspace setup"
+        },
+        {
+          "line": 273,
+          "title": "Portability & dependencies (Python vendoring, JS bundling)"
+        },
+        {
+          "line": 275,
+          "title": "Python (vendoring)"
+        },
+        {
+          "line": 281,
+          "title": "JavaScript/Node (bundling)"
+        },
+        {
+          "line": 287,
+          "title": "Running the core building block tests"
+        },
+        {
+          "line": 296,
+          "title": "Running the integration tool tests"
+        },
+        {
+          "line": 303,
+          "title": "Running the retrieval and document tests"
+        },
+        {
+          "line": 311,
+          "title": "Running the current agent apps"
+        },
+        {
+          "line": 322,
+          "title": "Automated publication"
+        },
+        {
+          "line": 327,
+          "title": "Python Tool authoring and migration"
+        },
+        {
+          "line": 350,
+          "title": "Declared Template release updates"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-devwork-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a8f525c98d69a4736c966a135eaa46e26326403ecedd3eca5a07e1ecef7aa4ff",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agent-app-devwork-python"
+        },
+        {
+          "line": 5,
+          "title": "What it does"
+        },
+        {
+          "line": 17,
+          "title": "Pattern"
+        },
+        {
+          "line": 38,
+          "title": "Expected agent install"
+        },
+        {
+          "line": 66,
+          "title": "Setup"
+        },
+        {
+          "line": 76,
+          "title": "Environment"
+        },
+        {
+          "line": 90,
+          "title": "Run"
+        },
+        {
+          "line": 97,
+          "title": "Run tests"
+        },
+        {
+          "line": 104,
+          "title": "REPL commands"
+        },
+        {
+          "line": 113,
+          "title": "Example prompts"
+        },
+        {
+          "line": 127,
+          "title": "Notes"
+        },
+        {
+          "line": 140,
+          "title": "SDK smoke without a model request"
+        },
+        {
+          "line": 155,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c3fcd8d69a2ff20394f87cee6a4ca782e80c9982d952692923543e90420873fe",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Explicit legacy consumer, excluded from the recommended catalog; no cosmetic maintenance sweep.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Node Agent"
+        },
+        {
+          "line": 6,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 13,
+          "title": "What it does"
+        },
+        {
+          "line": 23,
+          "title": "Key differences vs Python agent"
+        },
+        {
+          "line": 28,
+          "title": "AgentPM & tools"
+        },
+        {
+          "line": 47,
+          "title": "Quirks"
+        },
+        {
+          "line": 53,
+          "title": "Setup & run"
+        },
+        {
+          "line": 64,
+          "title": "Example output"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-ops-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d2fe9bfcf3e193f6045abfab8ec832ed142b5852c37aaa4362eec1e509a16b42",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agent-app-ops-python"
+        },
+        {
+          "line": 10,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 17,
+          "title": "How to use this app"
+        },
+        {
+          "line": 29,
+          "title": "What this app does"
+        },
+        {
+          "line": 45,
+          "title": "Setup"
+        },
+        {
+          "line": 60,
+          "title": "Run"
+        },
+        {
+          "line": 78,
+          "title": "Fixture-first workflow"
+        },
+        {
+          "line": 105,
+          "title": "Example prompts"
+        },
+        {
+          "line": 117,
+          "title": "Tests"
+        },
+        {
+          "line": 124,
+          "title": "Updated AgentPM dependencies"
+        },
+        {
+          "line": 149,
+          "title": "Available Tools"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "5aa935a6ec5d09d5d8ff6c1fff1b183a2ca5aa15b663caef8e23af4828b34c33",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Explicit legacy consumer, excluded from the recommended catalog; no cosmetic maintenance sweep.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Python Agent"
+        },
+        {
+          "line": 6,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 13,
+          "title": "What it does"
+        },
+        {
+          "line": 23,
+          "title": "AgentPM & tools"
+        },
+        {
+          "line": 42,
+          "title": "Quirks"
+        },
+        {
+          "line": 48,
+          "title": "Setup & run"
+        },
+        {
+          "line": 58,
+          "title": "Example output"
+        },
+        {
+          "line": 139,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-research-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "55f1a7447ec20a6b971141210f89ece66b28de862a8e229e2d341690786d79f3",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agent-app-research-node"
+        },
+        {
+          "line": 5,
+          "title": "What it does"
+        },
+        {
+          "line": 19,
+          "title": "Pattern"
+        },
+        {
+          "line": 41,
+          "title": "Setup"
+        },
+        {
+          "line": 55,
+          "title": "Environment"
+        },
+        {
+          "line": 70,
+          "title": "Run in dev mode"
+        },
+        {
+          "line": 76,
+          "title": "Build and run"
+        },
+        {
+          "line": 83,
+          "title": "REPL commands"
+        },
+        {
+          "line": 90,
+          "title": "Example prompts"
+        },
+        {
+          "line": 98,
+          "title": "Notes"
+        },
+        {
+          "line": 106,
+          "title": "Calling a managed Python Tool from Node"
+        },
+        {
+          "line": 128,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-app-support-assistant-workspace/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4816967ab904649250b6e57ab6cd2f7fa061fcf4e2dee687b6df08a5e7e3aa98",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agent-app-support-assistant-workspace"
+        },
+        {
+          "line": 7,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 14,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 34,
+          "title": "Important model"
+        },
+        {
+          "line": 72,
+          "title": "Suggested role breakdown"
+        },
+        {
+          "line": 87,
+          "title": "Setup"
+        },
+        {
+          "line": 99,
+          "title": "Run the illustrative example"
+        },
+        {
+          "line": 108,
+          "title": "Sample support thread"
+        },
+        {
+          "line": 118,
+          "title": "How to extend this workspace"
+        },
+        {
+          "line": 127,
+          "title": "Files to inspect first"
+        },
+        {
+          "line": 136,
+          "title": "Tests"
+        },
+        {
+          "line": 142,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-packages/devwork-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b7457474c52edf046e81423a2fccc926fb952b58141272916259c8ca37a0023f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-copilot"
+        },
+        {
+          "line": 20,
+          "title": "Install and inspect"
+        },
+        {
+          "line": 34,
+          "title": "Supplied-text Harness check"
+        },
+        {
+          "line": 65,
+          "title": "Develop and publish"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "agent-packages/devwork-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/devwork-copilot@0.1.11"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-packages/ops-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ce54be9332e760ebf3accc831942b0650bc33c3996a9cffee5c332df1a3c3606",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "ops-console"
+        },
+        {
+          "line": 7,
+          "title": "Composition and workflow"
+        },
+        {
+          "line": 19,
+          "title": "Install and inspect"
+        },
+        {
+          "line": 36,
+          "title": "Develop and publish"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "agent-packages/ops-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/ops-console@0.1.7"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "agent-packages/research-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "067bd03c4e2f936313868366685a238e368f3e5c5eebf3ff0c16a6c4ec79a2fd",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "research-console"
+        },
+        {
+          "line": 7,
+          "title": "Composition"
+        },
+        {
+          "line": 24,
+          "title": "Install and inspect"
+        },
+        {
+          "line": 41,
+          "title": "Develop and publish"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "agent-packages/research-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/research-console@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-cli-automation-worker/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "adda79fd94ab9550d720e61d2bc3a48078a0968a7c85a1138e6d1233b9445346",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-cli-automation-worker"
+        },
+        {
+          "line": 12,
+          "title": "What this project does"
+        },
+        {
+          "line": 22,
+          "title": "Setup"
+        },
+        {
+          "line": 33,
+          "title": "Run"
+        },
+        {
+          "line": 39,
+          "title": "Inputs and outputs"
+        },
+        {
+          "line": 51,
+          "title": "Why this example matters"
+        },
+        {
+          "line": 67,
+          "title": "Review the sample source"
+        },
+        {
+          "line": 77,
+          "title": "Tests"
+        },
+        {
+          "line": 83,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-embedding-provider/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "fea908856d0cbe619fb2f3e5b1925e98b80261b3da8c0c5eceb5586f8e26a2ba",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-embedding-provider"
+        },
+        {
+          "line": 18,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 25,
+          "title": "Package Shape"
+        },
+        {
+          "line": 46,
+          "title": "What This Workspace Shows"
+        },
+        {
+          "line": 57,
+          "title": "Setup"
+        },
+        {
+          "line": 79,
+          "title": "First Run"
+        },
+        {
+          "line": 121,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 133,
+          "title": "What To Inspect"
+        },
+        {
+          "line": 143,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 154,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-mcp-bridge/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "55024078db1683690d9ec9ad8ccb2f08e9467ce1fe127c985601828154f9fd19",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-mcp-bridge"
+        },
+        {
+          "line": 18,
+          "title": "Package Shape"
+        },
+        {
+          "line": 41,
+          "title": "Setup"
+        },
+        {
+          "line": 63,
+          "title": "First Run: Harness Import"
+        },
+        {
+          "line": 86,
+          "title": "TUI Run"
+        },
+        {
+          "line": 100,
+          "title": "Harness MCP Export"
+        },
+        {
+          "line": 111,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 128,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 139,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-minimal-agent/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "9c1e46e1b1b6fe10424fb90decb4acbf08f6485a80756e623e258f07f757f25a",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-minimal-agent"
+        },
+        {
+          "line": 13,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 21,
+          "title": "Package graph"
+        },
+        {
+          "line": 38,
+          "title": "First run"
+        },
+        {
+          "line": 75,
+          "title": "Headless run"
+        },
+        {
+          "line": 100,
+          "title": "Local Ollama option"
+        },
+        {
+          "line": 120,
+          "title": "If it does not run"
+        },
+        {
+          "line": 142,
+          "title": "Common next additions"
+        },
+        {
+          "line": 152,
+          "title": "Cross-platform notes"
+        },
+        {
+          "line": 163,
+          "title": "Files to know"
+        },
+        {
+          "line": 171,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-provider-lab/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "39872960abb94e1f249364ee556ffb0a4ec6c124f7150461134c4dbfc7571389",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-provider-lab"
+        },
+        {
+          "line": 21,
+          "title": "Package Shape"
+        },
+        {
+          "line": 32,
+          "title": "What This Workspace Shows"
+        },
+        {
+          "line": 42,
+          "title": "Setup"
+        },
+        {
+          "line": 66,
+          "title": "First Run"
+        },
+        {
+          "line": 95,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 107,
+          "title": "What To Inspect"
+        },
+        {
+          "line": 118,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 129,
+          "title": "Tests"
+        },
+        {
+          "line": 135,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-sdk-host-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a46deb85daaebb95f3645e956d41ab766459c65c6432a7f673c7b3a06cae4b8f",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-sdk-host-node"
+        },
+        {
+          "line": 13,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 20,
+          "title": "Package shape"
+        },
+        {
+          "line": 32,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 42,
+          "title": "Setup"
+        },
+        {
+          "line": 62,
+          "title": "First run"
+        },
+        {
+          "line": 70,
+          "title": "If it does not run"
+        },
+        {
+          "line": 80,
+          "title": "What to inspect"
+        },
+        {
+          "line": 87,
+          "title": "Common next additions"
+        },
+        {
+          "line": 98,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-harness-sdk-host-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b9d92b34e1004b541d76793f6d6facaa27b09fd744c88afa03cf212151d529f0",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Necessary prerequisite correction only: advertised CLI 0.1.43 cannot read provenance-bearing checked-in lock; CLI 0.1.47+ needed.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-harness-sdk-host-python"
+        },
+        {
+          "line": 13,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 20,
+          "title": "Package shape"
+        },
+        {
+          "line": 32,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 42,
+          "title": "Setup"
+        },
+        {
+          "line": 62,
+          "title": "First run"
+        },
+        {
+          "line": 70,
+          "title": "If it does not run"
+        },
+        {
+          "line": 80,
+          "title": "What to inspect"
+        },
+        {
+          "line": 87,
+          "title": "Common next additions"
+        },
+        {
+          "line": 98,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "app-mcp-tool-server/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ee132186a59108d74e1b0a39d3a37945f2d47402cc3d24c7a402929b0fc5b560",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "app-mcp-tool-server"
+        },
+        {
+          "line": 11,
+          "title": "What this project does"
+        },
+        {
+          "line": 21,
+          "title": "Setup"
+        },
+        {
+          "line": 42,
+          "title": "Start the server"
+        },
+        {
+          "line": 56,
+          "title": "HTTP endpoints"
+        },
+        {
+          "line": 63,
+          "title": "Example MCP requests"
+        },
+        {
+          "line": 65,
+          "title": "Initialize"
+        },
+        {
+          "line": 78,
+          "title": "List tools"
+        },
+        {
+          "line": 91,
+          "title": "Call `document-convert`"
+        },
+        {
+          "line": 112,
+          "title": "Call `summarize-text`"
+        },
+        {
+          "line": 131,
+          "title": "Sample local document"
+        },
+        {
+          "line": 141,
+          "title": "Connection guidance"
+        },
+        {
+          "line": 154,
+          "title": "Tests"
+        },
+        {
+          "line": 160,
+          "title": "Updated AgentPM dependencies"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "knowledge-packages/agentpm-docs/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b84c943add5410cc1a4bcfa8453e40a9e2c99c8fd2944bde4da92bdfc5d12457",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "agentpm-docs"
+        },
+        {
+          "line": 15,
+          "title": "Corpus prep workflow"
+        },
+        {
+          "line": 29,
+          "title": "Local development"
+        },
+        {
+          "line": 53,
+          "title": "Query demo"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "knowledge-packages/agentpm-docs/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "knowledge-packages/devwork-maintainer-guide/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b0194e412bdcacee8403ce2d6ab2e8f105c567f8b18eec4ed4b14a165098dcbd",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-guide"
+        },
+        {
+          "line": 19,
+          "title": "Retrieval readiness"
+        },
+        {
+          "line": 27,
+          "title": "Local development"
+        },
+        {
+          "line": 42,
+          "title": "Install after publication"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "knowledge-packages/devwork-maintainer-guide",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/devwork-maintainer-guide@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "knowledge-packages/m13-reference-corpus/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "7acce1a2efc4abfd2837ef8c98202305ea16e1f1c96bf4af9f451c0a49eff413",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Reference Knowledge Corpus"
+        },
+        {
+          "line": 7,
+          "title": "Build locally"
+        },
+        {
+          "line": 20,
+          "title": "External provider setup"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "knowledge-packages/m13-reference-corpus/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "knowledge-packages/m13-reference-providers/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e76f83bb7328c8eca0ec0f8edda9a8d2bf2cb89c478a318eafa44e2cfae48098",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "KnowledgeRuntime reference providers"
+        },
+        {
+          "line": 10,
+          "title": "Shared contract"
+        },
+        {
+          "line": 44,
+          "title": "Prepare the example corpus"
+        },
+        {
+          "line": 58,
+          "title": "SDK setup"
+        },
+        {
+          "line": 73,
+          "title": "Harness workspace"
+        },
+        {
+          "line": 115,
+          "title": "Pinecone"
+        },
+        {
+          "line": 146,
+          "title": "pgvector"
+        },
+        {
+          "line": 175,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "knowledge-packages/support-response-handbook/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "db6781660b67850157083c81a694039deac60e9c49110fcd46e7babd67bd0bfe",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "support-response-handbook"
+        },
+        {
+          "line": 22,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "knowledge-packages/support-response-handbook",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-response-handbook@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "loop-packages/devwork-triage-loop/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "02267d50ddcdaad16f235b7d8a9c5c08ddf237d5a440653bb80e6c68a305a400",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-triage-loop"
+        },
+        {
+          "line": 7,
+          "title": "Authored graph"
+        },
+        {
+          "line": 31,
+          "title": "Installation and execution"
+        },
+        {
+          "line": 41,
+          "title": "Local validation and packaging"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "loop-packages/devwork-triage-loop",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/devwork-triage-loop@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "loop-packages/incident-response-loop/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f12c044c93d63c70685674d2084a61ab9f8ac8aa51fa6cb63f707d5a75ff8d74",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "incident-response-loop"
+        },
+        {
+          "line": 26,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "loop-packages/incident-response-loop/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "loop-packages/react-loop/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f1e4075e3c7dd64a2e23fed8b541ef0326ba38ad27c1167febf03bb52f2d14f6",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "react-loop"
+        },
+        {
+          "line": 27,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "loop-packages/react-loop",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/react-loop@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "loop-packages/support-escalation-loop/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "0834b95d4548ff6b7c98a00fb19cb586e9962594991b50056b44d3d224eec59c",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "support-escalation-loop"
+        },
+        {
+          "line": 26,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "loop-packages/support-escalation-loop",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-escalation-loop@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "memory-packages/conversation-continuity/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f4906b71db3e7cbbdd7193b8963dd29df8387ad9f135f538310de5e43995564a",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "conversation-continuity"
+        },
+        {
+          "line": 24,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "memory-packages/conversation-continuity",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/conversation-continuity@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "memory-packages/devwork-maintainer-state/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c1f027f127d7beb1b0ad6eab1b063c86cbb4e542812dd52355c67e7598dd06fc",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-state"
+        },
+        {
+          "line": 22,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "memory-packages/devwork-maintainer-state",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/devwork-maintainer-state@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "memory-packages/m16-reference-memory/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ac8e31584c89d6900394c52a313596bcb7343a31d23194f73a967080e8e40ad7",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Reference Memory Blueprint"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "memory-packages/m16-reference-memory/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "memory-packages/m16-reference-providers/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e61ed07f0f50b6661560600688d590ec39326ddd8a055316ea75bfc80a9fc70b",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "MemoryRuntime reference providers"
+        },
+        {
+          "line": 10,
+          "title": "Shared contract"
+        },
+        {
+          "line": 28,
+          "title": "SDK setup"
+        },
+        {
+          "line": 43,
+          "title": "Capability advertisement"
+        },
+        {
+          "line": 51,
+          "title": "Harness workspace"
+        },
+        {
+          "line": 120,
+          "title": "Tests"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "memory-packages/support-customer-state/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "5e891f32da81e3e1d780b1c507fd75afd3506d4543795be917e2ebac3871f70c",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "support-customer-state"
+        },
+        {
+          "line": 21,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "memory-packages/support-customer-state",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-customer-state@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "profile-packages/devwork-maintainer-style/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "698211457d227b9c55639eddac8af8e66a57f928bfb48221c98c7f08b985160f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "devwork-maintainer-style"
+        },
+        {
+          "line": 18,
+          "title": "Release 0.1.1"
+        },
+        {
+          "line": 24,
+          "title": "Validate and package locally"
+        },
+        {
+          "line": 38,
+          "title": "Use after publication"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "profile-packages/devwork-maintainer-style",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/devwork-maintainer-style@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "profile-packages/incident-operator-style/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c74ade8ac799fe4c829ea42128dce1b84dd34d166f3b284141c93631d11a0cfa",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "incident-operator-style"
+        },
+        {
+          "line": 20,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "profile-packages/incident-operator-style/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "profile-packages/support-response-style/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d7f4e7b15273d9fff1b1bd8caa84333766fdb7a71acc2f76c1a625240255b224",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "support-response-style"
+        },
+        {
+          "line": 20,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "profile-packages/support-response-style",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-response-style@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "publishing/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "eb6b009106b2a7abf9c694baa90f7e7fb2b1df46102e175da9f06bbded8ddd5a",
+      "surface": "readme",
+      "disposition": "targeted-update",
+      "reason": "Current-version paragraph still identifies ops-console 0.1.6; confirmed current source/catalog is 0.1.7. Preserve explicitly historical release receipts.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Publishing from GitHub Actions"
+        },
+        {
+          "line": 32,
+          "title": "Setup"
+        },
+        {
+          "line": 41,
+          "title": "1. Enable the workflows"
+        },
+        {
+          "line": 52,
+          "title": "2. Add repository variables"
+        },
+        {
+          "line": 69,
+          "title": "3. Create the publishing environment"
+        },
+        {
+          "line": 89,
+          "title": "4. Add environment secrets"
+        },
+        {
+          "line": 133,
+          "title": "5. Check setup before tagging"
+        },
+        {
+          "line": 163,
+          "title": "Prepare a maintained release"
+        },
+        {
+          "line": 227,
+          "title": "What the workflows verify"
+        },
+        {
+          "line": 284,
+          "title": "Published Template versions"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "publishing/native-release-check/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "07855ab671f54f9a102f37d7781894c0367ab29ba7bb236f7fdae36c29cefb8e",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Published package identity; current prepared source 0.1.1 does not reopen its README for M17D editing.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Native release check"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "publishing/native-release-check",
+        "published_version": "0.1.0",
+        "source_version": "0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "skill-packages/incident-handoff-checklist/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "10b96886198cbd1cb6b6e8aae9f6607b8d8f7d385db674d4ecf74680d024eb36",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "incident-handoff-checklist"
+        },
+        {
+          "line": 17,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "skill-packages/incident-handoff-checklist",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/incident-handoff-checklist@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "skill-packages/issue-triage-playbook/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c214f1bee6aa679446174a0fc2495b422e6c053a122190ed8794c9111c22641c",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "issue-triage-playbook"
+        },
+        {
+          "line": 20,
+          "title": "Files"
+        },
+        {
+          "line": 28,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "skill-packages/issue-triage-playbook",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/issue-triage-playbook@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "skill-packages/research-brief-playbook/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "c5ec79e69e542673534a2da1d74c27feb8801f37d85defcc7870a76516d280d4",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "research-brief-playbook"
+        },
+        {
+          "line": 23,
+          "title": "Files"
+        },
+        {
+          "line": 39,
+          "title": "Local development"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "skill-packages/research-brief-playbook",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/research-brief-playbook@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "skill-packages/slack-status-update/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "0f32aaf5b0ec643781ab939c8ec8967aa6662f477ede51cfd50eba9445646817",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "slack-status-update"
+        },
+        {
+          "line": 9,
+          "title": "Files"
+        },
+        {
+          "line": 16,
+          "title": "Develop and validate"
+        },
+        {
+          "line": 29,
+          "title": "Install and use"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "skill-packages/slack-status-update",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/slack-status-update@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "skill-workflow-slack-post-message/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "99a6fc1ded0b81dfb2eef6a4fd69e3ee856b79f44b0b04a403b68cff9ceca6fe",
+      "surface": "readme",
+      "disposition": "retain",
+      "reason": "Maintained non-package source instructions already scoped and verified in Batch 7; retain absent a concrete defect.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "skill-workflow-slack-post-message"
+        },
+        {
+          "line": 12,
+          "title": "Pattern"
+        },
+        {
+          "line": 19,
+          "title": "Tool"
+        },
+        {
+          "line": 30,
+          "title": "Setup"
+        },
+        {
+          "line": 40,
+          "title": "Generate the skill scaffold"
+        },
+        {
+          "line": 60,
+          "title": "Files"
+        },
+        {
+          "line": 84,
+          "title": "How an agent would use this"
+        },
+        {
+          "line": 95,
+          "title": "Why this pattern works"
+        },
+        {
+          "line": 112,
+          "title": "Before sending a message"
+        },
+        {
+          "line": 122,
+          "title": "Manual command examples"
+        },
+        {
+          "line": 142,
+          "title": "Relationship to MCP"
+        },
+        {
+          "line": 152,
+          "title": "When to use this example"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/cli-automation-worker/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f8b5fec62b3ec0d3d0eb3e1d8239f2139186731f990aed9874ccb7c6cdc7e9e8",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "cli-automation-worker"
+        },
+        {
+          "line": 12,
+          "title": "Generated project shape"
+        },
+        {
+          "line": 26,
+          "title": "Tool chain"
+        },
+        {
+          "line": 35,
+          "title": "Variables"
+        },
+        {
+          "line": 44,
+          "title": "Local development"
+        },
+        {
+          "line": 64,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/cli-automation-worker",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/cli-automation-worker@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/cli-automation-worker/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "0f5ad8e9974211bba650c097d9e4c429c24550a63601146e1c832df26026529d",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 12,
+          "title": "What this project does"
+        },
+        {
+          "line": 22,
+          "title": "Setup"
+        },
+        {
+          "line": 33,
+          "title": "Run"
+        },
+        {
+          "line": 39,
+          "title": "Inputs and outputs"
+        },
+        {
+          "line": 51,
+          "title": "Why this example matters"
+        },
+        {
+          "line": 67,
+          "title": "Review the sample source"
+        },
+        {
+          "line": 77,
+          "title": "Tests"
+        },
+        {
+          "line": 83,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/cli-automation-worker",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/cli-automation-worker@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-embedding-provider/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "bd9c90a463cf4db8dea39d07052196d4918ea75848df4b9d61e89807a4c737f1",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "harness-embedding-provider"
+        },
+        {
+          "line": 9,
+          "title": "SDK compatibility update"
+        },
+        {
+          "line": 14,
+          "title": "What It Demonstrates"
+        },
+        {
+          "line": 22,
+          "title": "Generate Locally"
+        },
+        {
+          "line": 36,
+          "title": "Publish Checks"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-embedding-provider",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-embedding-provider@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-embedding-provider/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "da767341b9f8cfe303c55b477a40ff72deeead3f0e86e1b8677c3f3b3a081578",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 12,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 19,
+          "title": "Package Shape"
+        },
+        {
+          "line": 40,
+          "title": "What This Workspace Shows"
+        },
+        {
+          "line": 51,
+          "title": "Setup"
+        },
+        {
+          "line": 67,
+          "title": "First Run"
+        },
+        {
+          "line": 109,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 121,
+          "title": "What To Inspect"
+        },
+        {
+          "line": 131,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 142,
+          "title": "Tests"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-embedding-provider",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-embedding-provider@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-mcp-bridge/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "314269982741b57299621e323a43895c1405b38245da875355eecbf5109c8228",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "harness-mcp-bridge"
+        },
+        {
+          "line": 16,
+          "title": "What It Demonstrates"
+        },
+        {
+          "line": 26,
+          "title": "Generate Locally"
+        },
+        {
+          "line": 39,
+          "title": "Publish Checks"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-mcp-bridge",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-mcp-bridge@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-mcp-bridge/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d244cf4eae3ade83af5374ea46ee5da3d1da9f5dab5377b9b84c22a669e758b5",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 12,
+          "title": "Package Shape"
+        },
+        {
+          "line": 35,
+          "title": "Setup"
+        },
+        {
+          "line": 51,
+          "title": "First Run: Harness Import"
+        },
+        {
+          "line": 74,
+          "title": "TUI Run"
+        },
+        {
+          "line": 88,
+          "title": "Harness MCP Export"
+        },
+        {
+          "line": 99,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 116,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 127,
+          "title": "Tests"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-mcp-bridge",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-mcp-bridge@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-minimal-agent/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "7b6020a08af019d0f9542c750aa554611e17c5194c400142af26efcfc716dc40",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "harness-minimal-agent"
+        },
+        {
+          "line": 7,
+          "title": "What gets generated"
+        },
+        {
+          "line": 22,
+          "title": "Dependency model"
+        },
+        {
+          "line": 39,
+          "title": "Local development"
+        },
+        {
+          "line": 61,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-minimal-agent",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-minimal-agent@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-minimal-agent/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4b1a22a884b27ba54ada945239a00b24bb4d92721a66dcbbe286c5ecf7fbd621",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 7,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 15,
+          "title": "Package graph"
+        },
+        {
+          "line": 32,
+          "title": "First run"
+        },
+        {
+          "line": 66,
+          "title": "Headless run"
+        },
+        {
+          "line": 91,
+          "title": "Local Ollama option"
+        },
+        {
+          "line": 111,
+          "title": "If it does not run"
+        },
+        {
+          "line": 133,
+          "title": "Common next additions"
+        },
+        {
+          "line": 143,
+          "title": "Cross-platform notes"
+        },
+        {
+          "line": 154,
+          "title": "Files to know"
+        },
+        {
+          "line": 162,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-minimal-agent",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-minimal-agent@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-provider-lab/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "142c448cae1d3c7bcdf066974a2f92bef972710114c73bd14b362360050923c7",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "harness-provider-lab"
+        },
+        {
+          "line": 16,
+          "title": "What It Demonstrates"
+        },
+        {
+          "line": 25,
+          "title": "Generate Locally"
+        },
+        {
+          "line": 40,
+          "title": "Publish Checks"
+        },
+        {
+          "line": 49,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-provider-lab",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-provider-lab@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-provider-lab/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "1a0e649cc08ea1ecb386ae70642f961a9ad895de5745bdc322f1e267a8834709",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 15,
+          "title": "Package Shape"
+        },
+        {
+          "line": 26,
+          "title": "What This Workspace Shows"
+        },
+        {
+          "line": 36,
+          "title": "Setup"
+        },
+        {
+          "line": 52,
+          "title": "First Run"
+        },
+        {
+          "line": 81,
+          "title": "If It Does Not Run"
+        },
+        {
+          "line": 93,
+          "title": "What To Inspect"
+        },
+        {
+          "line": 104,
+          "title": "Common Next Additions"
+        },
+        {
+          "line": 115,
+          "title": "Tests"
+        },
+        {
+          "line": 121,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-provider-lab",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-provider-lab@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-sdk-host-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "31844ac05a89570a1e57dfc485e08d0d238f0f7cd00701188569cdf738c256ea",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Harness SDK Host Node"
+        },
+        {
+          "line": 28,
+          "title": "SDK compatibility update"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-sdk-host-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-node@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-sdk-host-node/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "06d49dfe2ee82bcbe1705e82320aaeda097dce16bee95046edbdae640bef5b77",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 7,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 14,
+          "title": "Package shape"
+        },
+        {
+          "line": 26,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 36,
+          "title": "Setup"
+        },
+        {
+          "line": 50,
+          "title": "First run"
+        },
+        {
+          "line": 58,
+          "title": "If it does not run"
+        },
+        {
+          "line": 68,
+          "title": "What to inspect"
+        },
+        {
+          "line": 75,
+          "title": "Common next additions"
+        },
+        {
+          "line": 86,
+          "title": "Tests"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-sdk-host-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-node@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-sdk-host-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e3787be6b5c44db596a67d85fae24a8d4db5d9be9e6e0809dd1d3a50d4ad8abf",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "Harness SDK Host Python"
+        },
+        {
+          "line": 26,
+          "title": "SDK compatibility update"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-sdk-host-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-python@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/harness-sdk-host-python/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "426eeb494f6793b429a4c5da8c2a50b9820a8cf1e7a4cb9cc5f3556bcb31ab58",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 7,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 14,
+          "title": "Package shape"
+        },
+        {
+          "line": 26,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 36,
+          "title": "Setup"
+        },
+        {
+          "line": 50,
+          "title": "First run"
+        },
+        {
+          "line": 58,
+          "title": "If it does not run"
+        },
+        {
+          "line": 68,
+          "title": "What to inspect"
+        },
+        {
+          "line": 75,
+          "title": "Common next additions"
+        },
+        {
+          "line": 86,
+          "title": "Tests"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/harness-sdk-host-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/harness-sdk-host-python@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/mcp-tool-server/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d80eae09e269594c5568790d4e0b71559587e5b9edf927ba97e900df38281365",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "mcp-tool-server"
+        },
+        {
+          "line": 12,
+          "title": "Generated project shape"
+        },
+        {
+          "line": 24,
+          "title": "Curated tool set"
+        },
+        {
+          "line": 32,
+          "title": "Variables"
+        },
+        {
+          "line": 40,
+          "title": "Local development"
+        },
+        {
+          "line": 60,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/mcp-tool-server",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/mcp-tool-server@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/mcp-tool-server/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "1b3974c274cfd0084fd4180fc6f8486967c2a2ffaf27be3671d667367ba01ee0",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 11,
+          "title": "What this project does"
+        },
+        {
+          "line": 21,
+          "title": "Setup"
+        },
+        {
+          "line": 42,
+          "title": "Start the server"
+        },
+        {
+          "line": 56,
+          "title": "HTTP endpoints"
+        },
+        {
+          "line": 63,
+          "title": "Example MCP requests"
+        },
+        {
+          "line": 65,
+          "title": "Initialize"
+        },
+        {
+          "line": 78,
+          "title": "List tools"
+        },
+        {
+          "line": 91,
+          "title": "Call `document-convert`"
+        },
+        {
+          "line": 112,
+          "title": "Call `summarize-text`"
+        },
+        {
+          "line": 131,
+          "title": "Sample local document"
+        },
+        {
+          "line": 141,
+          "title": "Connection guidance"
+        },
+        {
+          "line": 154,
+          "title": "Tests"
+        },
+        {
+          "line": 160,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/mcp-tool-server",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/mcp-tool-server@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/research-assistant-node/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "e18c8b1ad3219d505d0dfd4d1cd8a94d93d214279cb03c12db238060d4e3ae6f",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "research-assistant-node"
+        },
+        {
+          "line": 12,
+          "title": "SDK compatibility update"
+        },
+        {
+          "line": 17,
+          "title": "Generated project shape"
+        },
+        {
+          "line": 30,
+          "title": "Tool set"
+        },
+        {
+          "line": 42,
+          "title": "Local development"
+        },
+        {
+          "line": 62,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/research-assistant-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/research-assistant-node@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/research-assistant-node/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "6afdc0456eea9707bfdda312140b334d7ba1d78be0a69ee9bd526c64ade20ff6",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 5,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 12,
+          "title": "What it does"
+        },
+        {
+          "line": 23,
+          "title": "Setup"
+        },
+        {
+          "line": 42,
+          "title": "Run in dev mode"
+        },
+        {
+          "line": 48,
+          "title": "Build and run"
+        },
+        {
+          "line": 55,
+          "title": "REPL commands"
+        },
+        {
+          "line": 62,
+          "title": "Example prompts"
+        },
+        {
+          "line": 70,
+          "title": "Notes"
+        },
+        {
+          "line": 76,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/research-assistant-node",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/research-assistant-node@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/support-assistant-workspace/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "bbdac0018d609206152d4aa2030be6b0d5101180a29384229fdc27c446d62585",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "support-assistant-workspace"
+        },
+        {
+          "line": 18,
+          "title": "SDK compatibility update"
+        },
+        {
+          "line": 23,
+          "title": "Workspace shape"
+        },
+        {
+          "line": 35,
+          "title": "Published and local roles"
+        },
+        {
+          "line": 60,
+          "title": "Variables"
+        },
+        {
+          "line": 68,
+          "title": "Local development"
+        },
+        {
+          "line": 88,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/support-assistant-workspace",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-assistant-workspace@0.1.10"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/support-assistant-workspace/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b7735e9e56257762f05c2f0068c77d2eaa8fc62f2b3baf05939468ced0259ca2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 7,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 14,
+          "title": "What this workspace shows"
+        },
+        {
+          "line": 34,
+          "title": "Important model"
+        },
+        {
+          "line": 72,
+          "title": "Suggested role breakdown"
+        },
+        {
+          "line": 87,
+          "title": "Setup"
+        },
+        {
+          "line": 99,
+          "title": "Run the illustrative example"
+        },
+        {
+          "line": 107,
+          "title": "Sample support thread"
+        },
+        {
+          "line": 117,
+          "title": "How to extend this workspace"
+        },
+        {
+          "line": 126,
+          "title": "Files to inspect first"
+        },
+        {
+          "line": 135,
+          "title": "Tests"
+        },
+        {
+          "line": 141,
+          "title": "Release dependency pins"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/support-assistant-workspace",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/support-assistant-workspace@0.1.10"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/triage-worker-python/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "fc75332462335ac57aa708f8bc454597c5beb9cd5d25026be4ecb0ca01a595ce",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "triage-worker-python"
+        },
+        {
+          "line": 13,
+          "title": "SDK compatibility update"
+        },
+        {
+          "line": 18,
+          "title": "Runtime story"
+        },
+        {
+          "line": 35,
+          "title": "Generated project shape"
+        },
+        {
+          "line": 48,
+          "title": "Variables"
+        },
+        {
+          "line": 57,
+          "title": "Dependency model"
+        },
+        {
+          "line": 73,
+          "title": "Local development"
+        },
+        {
+          "line": 93,
+          "title": "Release dependency pins"
+        },
+        {
+          "line": 106,
+          "title": "Tool credential availability"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/triage-worker-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/triage-worker-python@0.1.6"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "template-packages/triage-worker-python/template/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "98483d565fde76744558e81e1f8e172e72d6584fa96910c042c2bec7ccc551c5",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "{{ project_name }}"
+        },
+        {
+          "line": 10,
+          "title": "SDK and CLI prerequisites"
+        },
+        {
+          "line": 17,
+          "title": "How to use this app"
+        },
+        {
+          "line": 29,
+          "title": "What this app does"
+        },
+        {
+          "line": 38,
+          "title": "Setup"
+        },
+        {
+          "line": 52,
+          "title": "Run"
+        },
+        {
+          "line": 58,
+          "title": "Fixture-first workflow"
+        },
+        {
+          "line": 85,
+          "title": "Example prompts"
+        },
+        {
+          "line": 95,
+          "title": "Tests"
+        },
+        {
+          "line": 101,
+          "title": "Release dependency pins"
+        },
+        {
+          "line": 110,
+          "title": "Available Tools"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "template-packages/triage-worker-python",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/triage-worker-python@0.1.6"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/github-issues/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a797c6d862d7b3fe07e686a7fe50e758cb3eae41c91a60fa25d9e0df89d5a3db",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "github-issues"
+        },
+        {
+          "line": 9,
+          "title": "Why install it"
+        },
+        {
+          "line": 13,
+          "title": "Inputs"
+        },
+        {
+          "line": 25,
+          "title": "Outputs"
+        },
+        {
+          "line": 34,
+          "title": "Environment variables"
+        },
+        {
+          "line": 39,
+          "title": "Local development"
+        },
+        {
+          "line": 55,
+          "title": "Example invocation"
+        },
+        {
+          "line": 61,
+          "title": "Publish"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-node/github-issues",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/github-issues@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/html-to-markdown/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/html-to-markdown/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "90204a56cbdc3d4fc5a3874166821cf2d30fa2ae133acac4b2277143601c4bb2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "html-to-markdown"
+        },
+        {
+          "line": 3,
+          "title": "What it does"
+        },
+        {
+          "line": 7,
+          "title": "AgentPM manifest"
+        },
+        {
+          "line": 13,
+          "title": "Quirks"
+        },
+        {
+          "line": 20,
+          "title": "Setup & run"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-node/html-to-markdown/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/http-fetch/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/http-fetch/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f1589f63152ea0d2c750fa839647902be3b70592e039df520ee65a4ae1c92cba",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "http-fetch"
+        },
+        {
+          "line": 3,
+          "title": "What it does"
+        },
+        {
+          "line": 6,
+          "title": "AgentPM manifest"
+        },
+        {
+          "line": 12,
+          "title": "Quirks"
+        },
+        {
+          "line": 19,
+          "title": "Setup & run"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-node/http-fetch/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/resize-image/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/resize-image/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "74aa8660da76da1075d567b9c1739d1b57afb412a0f58e6dc74ca659fcb1f078",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "resize-image"
+        },
+        {
+          "line": 3,
+          "title": "What it does"
+        },
+        {
+          "line": 6,
+          "title": "AgentPM manifest"
+        },
+        {
+          "line": 12,
+          "title": "Quirks"
+        },
+        {
+          "line": 18,
+          "title": "Setup & run"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-node/resize-image/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/robots-aware-crawl/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4c001e75fe4f6571f42dd0704f180abbfe262e280dc67e8b75b86e731a5a1122",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "robots-aware-crawl"
+        },
+        {
+          "line": 5,
+          "title": "Why install it"
+        },
+        {
+          "line": 9,
+          "title": "Inputs"
+        },
+        {
+          "line": 20,
+          "title": "Outputs"
+        },
+        {
+          "line": 28,
+          "title": "Local development"
+        },
+        {
+          "line": 46,
+          "title": "Example invocation"
+        },
+        {
+          "line": 52,
+          "title": "Validate and package"
+        },
+        {
+          "line": 65,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-node/robots-aware-crawl",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/robots-aware-crawl@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/slack-post-message/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4b54b6c56a84b61bac775afdf54eafeab327d2a98fe6e3839e5f71d2771646ad",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "slack-post-message"
+        },
+        {
+          "line": 7,
+          "title": "Why install it"
+        },
+        {
+          "line": 11,
+          "title": "Inputs"
+        },
+        {
+          "line": 20,
+          "title": "Outputs"
+        },
+        {
+          "line": 28,
+          "title": "Environment variables"
+        },
+        {
+          "line": 33,
+          "title": "Develop and test"
+        },
+        {
+          "line": 48,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-node/slack-post-message",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/slack-post-message@0.1.3"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/translate-text/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/translate-text/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "8743d3bc6232de4950f00e838fd5e70e5c6afa77793e3b908eac9dd168adb00a",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "translate-text"
+        },
+        {
+          "line": 5,
+          "title": "Interface"
+        },
+        {
+          "line": 13,
+          "title": "Develop and build"
+        },
+        {
+          "line": 27,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-node/translate-text",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/translate-text@0.1.5"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/web-page-extract/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "d9e4b816bd986997b9b6ad672dca87ac687633c4408b6236df8beda28b9ba804",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "web-page-extract"
+        },
+        {
+          "line": 5,
+          "title": "Why install it"
+        },
+        {
+          "line": 9,
+          "title": "Inputs"
+        },
+        {
+          "line": 17,
+          "title": "Outputs"
+        },
+        {
+          "line": 31,
+          "title": "Local development"
+        },
+        {
+          "line": 49,
+          "title": "Example invocation"
+        },
+        {
+          "line": 55,
+          "title": "Validate and package"
+        },
+        {
+          "line": 68,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-node/web-page-extract",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/web-page-extract@0.1.4"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-node/wikipedia-scrape/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "4542c0d88ac624d3b41817c46d3389e1f6cdd06e97fedb130c9ac1466ebce2d2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "wikipedia-scrape"
+        },
+        {
+          "line": 3,
+          "title": "What it does"
+        },
+        {
+          "line": 9,
+          "title": "AgentPM manifest"
+        },
+        {
+          "line": 15,
+          "title": "Quirks"
+        },
+        {
+          "line": 21,
+          "title": "Run in isolation"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-node/wikipedia-scrape/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/csv-query/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "3296c5747d888812ca01b521ed0877ce4c8a8d6877dad5627a67e4c5bd7363be",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "csv-query"
+        },
+        {
+          "line": 7,
+          "title": "Why install it"
+        },
+        {
+          "line": 11,
+          "title": "Inputs"
+        },
+        {
+          "line": 22,
+          "title": "Outputs"
+        },
+        {
+          "line": 29,
+          "title": "Develop and test"
+        },
+        {
+          "line": 60,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/csv-query",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/csv-query@0.1.5"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/document-convert/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "26c1158051ec391e82a5f100b2b00a062b46944d851180d215d727870848f607",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "document-convert"
+        },
+        {
+          "line": 5,
+          "title": "Why install it"
+        },
+        {
+          "line": 9,
+          "title": "Inputs"
+        },
+        {
+          "line": 15,
+          "title": "Outputs"
+        },
+        {
+          "line": 22,
+          "title": "Local development"
+        },
+        {
+          "line": 34,
+          "title": "Example invocation"
+        },
+        {
+          "line": 49,
+          "title": "Validate and package"
+        },
+        {
+          "line": 62,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/document-convert",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/document-convert@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/json-transform/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ce6d7bb74a4268f9d9c506682766f1cda916e3d87346835d085c45b36aa7f42b",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "json-transform"
+        },
+        {
+          "line": 7,
+          "title": "Why install it"
+        },
+        {
+          "line": 11,
+          "title": "Inputs"
+        },
+        {
+          "line": 16,
+          "title": "Outputs"
+        },
+        {
+          "line": 22,
+          "title": "Supported operations"
+        },
+        {
+          "line": 32,
+          "title": "Develop and test"
+        },
+        {
+          "line": 68,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/json-transform",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/json-transform@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/markdown-chunk/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a7dcb46ae7f5dffb1179fe29995d4ece9f40dd31d81307c5c062e8d0499149d7",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "markdown-chunk"
+        },
+        {
+          "line": 5,
+          "title": "Why install it"
+        },
+        {
+          "line": 9,
+          "title": "Inputs"
+        },
+        {
+          "line": 17,
+          "title": "Outputs"
+        },
+        {
+          "line": 22,
+          "title": "How it chunks"
+        },
+        {
+          "line": 33,
+          "title": "Local development"
+        },
+        {
+          "line": 45,
+          "title": "Example invocation"
+        },
+        {
+          "line": 60,
+          "title": "Validate and package"
+        },
+        {
+          "line": 73,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/markdown-chunk",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/markdown-chunk@0.1.2"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/pdf-to-text/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/pdf-to-text/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f743d41b35ffb3d6214532c17d6bf1606938889cf01245a298174a0556a631e1",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "pdf-to-text"
+        },
+        {
+          "line": 3,
+          "title": "What it does"
+        },
+        {
+          "line": 6,
+          "title": "AgentPM manifest"
+        },
+        {
+          "line": 12,
+          "title": "Quirks"
+        },
+        {
+          "line": 16,
+          "title": "Setup & run"
+        },
+        {
+          "line": 29,
+          "title": "Vendor Dependencies before publishing"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-python/pdf-to-text/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/sentiment-analysis/LICENSE",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "b5288e049fa9db34dc063d0530d78c142ca9783a586be0ee491791ebd3ebd3a6",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/sentiment-analysis/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "159f3644158052c9dc9fb9ac169f4bbdeb85a34876e48a50fe2e801a80a44e73",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "sentiment-analysis"
+        },
+        {
+          "line": 13,
+          "title": "Input and output"
+        },
+        {
+          "line": 29,
+          "title": "Develop and test"
+        },
+        {
+          "line": 51,
+          "title": "Prepare and publish"
+        },
+        {
+          "line": 69,
+          "title": "Consumer use"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/sentiment-analysis",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/sentiment-analysis@0.1.6"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/summarize-text/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "1370734539180a767b0b80d8c675d227135db850a3625d73a7521b47f6a34fc0",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "summarize-text"
+        },
+        {
+          "line": 13,
+          "title": "Develop and Test"
+        },
+        {
+          "line": 39,
+          "title": "Prepare and Publish"
+        },
+        {
+          "line": 63,
+          "title": "Consumer Use"
+        },
+        {
+          "line": 83,
+          "title": "Automated publication"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/summarize-text",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/summarize-text@0.1.11"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/table-extract/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a87983f168eb5c28c961ef91078d3c0648974d89d2859c6940beb8da9b6d14d2",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Owner excludes all READMEs within published example packages, including generated Template READMEs.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "table-extract"
+        },
+        {
+          "line": 5,
+          "title": "Why install it"
+        },
+        {
+          "line": 9,
+          "title": "Inputs"
+        },
+        {
+          "line": 18,
+          "title": "Outputs"
+        },
+        {
+          "line": 25,
+          "title": "Local development"
+        },
+        {
+          "line": 33,
+          "title": "Example invocation"
+        },
+        {
+          "line": 48,
+          "title": "Validate and package"
+        },
+        {
+          "line": 61,
+          "title": "Install and run"
+        }
+      ],
+      "package_boundary": {
+        "source_directory": "tools-python/table-extract",
+        "publication_evidence": "assets/m17c-batch7-c/published-current.json",
+        "published_ref": "@zack/table-extract@0.1.1"
+      }
+    },
+    {
+      "repository": "agentpm-examples",
+      "path": "tools-python/validate-order/README.md",
+      "revision": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "ee17ff249514f8eca9b1d794779f53882d0e5520936c934451e41f8fe8e00c33",
+      "surface": "readme",
+      "disposition": "exclude",
+      "reason": "Package source outside the 40-entry confirmation set; publication status not newly established. Hold README unchanged rather than assuming editable.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "validate-order"
+        },
+        {
+          "line": 11,
+          "title": "Develop the Tool"
+        },
+        {
+          "line": 26,
+          "title": "Prepare and Publish"
+        },
+        {
+          "line": 44,
+          "title": "Use the Published Tool"
+        }
+      ],
+      "package_boundary": {
+        "manifest_path": "tools-python/validate-order/agent.json",
+        "status": "conservative-package-boundary"
+      }
+    },
+    {
+      "repository": "agentpm-sdk-node",
+      "path": "README.md",
+      "revision": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "a911b7db755a5acfe55c37a826b786c1dbf9cd2e943ca504fd70d87db0335607",
+      "surface": "readme",
+      "disposition": "rewrite",
+      "reason": "Consumer-first tested example; remove unsupported Node adapter import; distinguish install/load/run and keep accurate CLI baseline.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "AgentPM\u2122 Node SDK"
+        },
+        {
+          "line": 20,
+          "title": "CLI and lock compatibility"
+        },
+        {
+          "line": 62,
+          "title": "Installation"
+        },
+        {
+          "line": 92,
+          "title": "Quick Start"
+        },
+        {
+          "line": 94,
+          "title": "Minimal usage"
+        },
+        {
+          "line": 106,
+          "title": "With metadata (build richer tool descriptions)"
+        },
+        {
+          "line": 126,
+          "title": "Load an installed agent package"
+        },
+        {
+          "line": 183,
+          "title": "Run Harness over the machine protocol"
+        },
+        {
+          "line": 252,
+          "title": "Load an installed skill package"
+        },
+        {
+          "line": 268,
+          "title": "Load an installed Knowledge package"
+        },
+        {
+          "line": 290,
+          "title": "Load an installed Memory package"
+        },
+        {
+          "line": 321,
+          "title": "Load an installed Profile package"
+        },
+        {
+          "line": 339,
+          "title": "Load an installed Loop package"
+        },
+        {
+          "line": 358,
+          "title": "`load()` stays tool-only"
+        },
+        {
+          "line": 379,
+          "title": "CJS require"
+        },
+        {
+          "line": 387,
+          "title": "Where tools are discovered"
+        },
+        {
+          "line": 461,
+          "title": "Where installed agents are discovered"
+        },
+        {
+          "line": 477,
+          "title": "Where installed skills are discovered"
+        },
+        {
+          "line": 493,
+          "title": "Where installed Knowledge packages are discovered"
+        },
+        {
+          "line": 509,
+          "title": "Where installed Memory packages are discovered"
+        },
+        {
+          "line": 525,
+          "title": "Where installed Loop packages are discovered"
+        },
+        {
+          "line": 543,
+          "title": "Manifest & Runtime Contract"
+        },
+        {
+          "line": 584,
+          "title": "TypeScript & Module Formats"
+        },
+        {
+          "line": 594,
+          "title": "Development (this repo)"
+        },
+        {
+          "line": 609,
+          "title": "Pre-commit hooks (Husky v9+)"
+        },
+        {
+          "line": 642,
+          "title": "ESLint v9 (flat config)"
+        },
+        {
+          "line": 667,
+          "title": "Optional: LangChain adapter"
+        },
+        {
+          "line": 686,
+          "title": "Publishing"
+        },
+        {
+          "line": 711,
+          "title": "Running mixed-runtime Agent apps with Docker"
+        },
+        {
+          "line": 727,
+          "title": "When to use it"
+        },
+        {
+          "line": 734,
+          "title": "How to use it"
+        },
+        {
+          "line": 769,
+          "title": "Troubleshooting"
+        },
+        {
+          "line": 783,
+          "title": "Troubleshooting"
+        },
+        {
+          "line": 799,
+          "title": "License"
+        },
+        {
+          "line": 803,
+          "title": "Releases, locks and migration"
+        },
+        {
+          "line": 829,
+          "title": "Contributor verification"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-sdk-python",
+      "path": "LICENSE",
+      "revision": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "f2e63117519bc4a86d41416ae271ef617ce096f32caa517e6693108ca902c532",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Existing license/notice; preserve legal text and attribution. No new license inferred."
+    },
+    {
+      "repository": "agentpm-sdk-python",
+      "path": "README.md",
+      "revision": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "visibility": "public",
+      "owner": "agentpm-dev",
+      "audience": "public developer",
+      "sha256": "620cd911ba03412bbb69a66a2ad2e49983b20ea4fe4bfccf94cd689d8672ce34",
+      "surface": "readme",
+      "disposition": "rewrite",
+      "reason": "Consumer-first tested example; clarify Python 3.11 prerequisite and separate editable contributor setup.",
+      "headings": [
+        {
+          "line": 1,
+          "title": "AgentPM\u2122 Python SDK"
+        },
+        {
+          "line": 20,
+          "title": "CLI and lock compatibility"
+        },
+        {
+          "line": 62,
+          "title": "Installation"
+        },
+        {
+          "line": 64,
+          "title": "From PyPI (recommended)"
+        },
+        {
+          "line": 88,
+          "title": "Quick Start (with `uv`)"
+        },
+        {
+          "line": 109,
+          "title": "Using the SDK"
+        },
+        {
+          "line": 121,
+          "title": "With metadata (build richer tool descriptions)"
+        },
+        {
+          "line": 139,
+          "title": "Load an installed agent package"
+        },
+        {
+          "line": 203,
+          "title": "Run Harness over the machine protocol"
+        },
+        {
+          "line": 271,
+          "title": "Load an installed skill package"
+        },
+        {
+          "line": 287,
+          "title": "Load an installed Knowledge package"
+        },
+        {
+          "line": 309,
+          "title": "Load an installed Memory package"
+        },
+        {
+          "line": 341,
+          "title": "Load an installed Profile package"
+        },
+        {
+          "line": 359,
+          "title": "Load an installed Loop package"
+        },
+        {
+          "line": 378,
+          "title": "`load()` stays tool-only"
+        },
+        {
+          "line": 399,
+          "title": "Optional: LangChain adapter"
+        },
+        {
+          "line": 418,
+          "title": "Where tools are discovered"
+        },
+        {
+          "line": 482,
+          "title": "Where installed agents are discovered"
+        },
+        {
+          "line": 496,
+          "title": "Where installed skills are discovered"
+        },
+        {
+          "line": 510,
+          "title": "Where installed Knowledge packages are discovered"
+        },
+        {
+          "line": 524,
+          "title": "Where installed Memory packages are discovered"
+        },
+        {
+          "line": 540,
+          "title": "Manifest & Runtime Contract"
+        },
+        {
+          "line": 585,
+          "title": "Development"
+        },
+        {
+          "line": 587,
+          "title": "Project layout"
+        },
+        {
+          "line": 607,
+          "title": "Common tasks (via `uv`)"
+        },
+        {
+          "line": 621,
+          "title": "Building & Publishing"
+        },
+        {
+          "line": 639,
+          "title": "Running mixed-runtime Agent apps with Docker"
+        },
+        {
+          "line": 655,
+          "title": "When to use it"
+        },
+        {
+          "line": 662,
+          "title": "How to use it"
+        },
+        {
+          "line": 697,
+          "title": "Troubleshooting"
+        },
+        {
+          "line": 711,
+          "title": "Troubleshooting"
+        },
+        {
+          "line": 730,
+          "title": "License"
+        },
+        {
+          "line": 734,
+          "title": "Releases, locks and migration"
+        },
+        {
+          "line": 760,
+          "title": "Contributor verification"
+        }
+      ]
+    },
+    {
+      "repository": "agentpm-web",
+      "path": "public/fonts/cards/inter-LICENSE.txt",
+      "revision": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "visibility": "private",
+      "owner": "third-party font copyright holders; bundled by agentpm-dev",
+      "audience": "maintainer / font redistribution",
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Preserve third-party font license and attribution; no ownership or grant change."
+    },
+    {
+      "repository": "agentpm-web",
+      "path": "public/fonts/cards/mono-LICENSE.txt",
+      "revision": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+      "visibility": "private",
+      "owner": "third-party font copyright holders; bundled by agentpm-dev",
+      "audience": "maintainer / font redistribution",
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+      "surface": "license/notice",
+      "disposition": "retain",
+      "reason": "Preserve third-party font license and attribution; no ownership or grant change."
+    }
+  ],
+  "policy_surfaces": [
+    {
+      "repository": "agentpm",
+      "repo_local_contributor_policy_files": [
+        "specs/2026-10-09-category-hardening/assets/m17c-batch8-a/security.md",
+        "specs/2026-10-09-category-hardening/assets/m17c-batch9-e/compiled/security.md"
+      ],
+      "licenses": ["LICENSE"],
+      "workflow_files": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/resolver-contract.yml"
+      ],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    },
+    {
+      "repository": "agentpm-api",
+      "repo_local_contributor_policy_files": [],
+      "licenses": [],
+      "workflow_files": [
+        ".github/workflows/apds-parity.yml",
+        ".github/workflows/docs-container.yml",
+        ".github/workflows/release-contract.yml"
+      ],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    },
+    {
+      "repository": "agentpm-web",
+      "repo_local_contributor_policy_files": [],
+      "licenses": ["public/fonts/cards/inter-LICENSE.txt", "public/fonts/cards/mono-LICENSE.txt"],
+      "workflow_files": [".github/workflows/ci.yml"],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    },
+    {
+      "repository": "agentpm-examples",
+      "repo_local_contributor_policy_files": [],
+      "licenses": [
+        "tools-node/html-to-markdown/LICENSE",
+        "tools-node/http-fetch/LICENSE",
+        "tools-node/resize-image/LICENSE",
+        "tools-node/translate-text/LICENSE",
+        "tools-python/pdf-to-text/LICENSE",
+        "tools-python/sentiment-analysis/LICENSE"
+      ],
+      "workflow_files": [
+        ".github/workflows/publish-examples.yml",
+        ".github/workflows/publish-native-example.yml",
+        ".github/workflows/publishing-contracts.yml"
+      ],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    },
+    {
+      "repository": "agentpm-sdk-node",
+      "repo_local_contributor_policy_files": [],
+      "licenses": [],
+      "workflow_files": [".github/workflows/ci.yml", ".github/workflows/release.yml"],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    },
+    {
+      "repository": "agentpm-sdk-python",
+      "repo_local_contributor_policy_files": [],
+      "licenses": ["LICENSE"],
+      "workflow_files": [".github/workflows/ci.yml", ".github/workflows/release.yml"],
+      "organization_inherited_policies": "not established; owner confirmation needed",
+      "named_maintainers": "No CODEOWNERS assignment found; organization ownership does not assign review/support responsibility."
+    }
+  ]
+}

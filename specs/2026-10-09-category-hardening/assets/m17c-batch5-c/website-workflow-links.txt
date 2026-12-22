@@ -1,0 +1,13 @@
+src/app/status/page.tsx:147:            url="/docs/latest/cli/install#doc-article"
+src/components/docs/LegacyDocsFragment.test.tsx:13:  history.replaceState(null, '', '/docs/latest/publish-a-tool/pubilsh#signing');
+src/components/docs/LegacyDocsFragment.test.tsx:16:      destinations={{ signing: '/docs/v0.2/security/signing#publish' }}
+src/components/docs/LegacyDocsFragment.test.tsx:17:      canonical="/docs/v0.2/workflows/publish"
+src/components/docs/LegacyDocsFragment.test.tsx:22:    '/docs/v0.2/security/signing#publish',
+src/components/docs/LegacyDocsFragment.test.tsx:28:  history.replaceState(null, '', '/docs/latest/publish-a-tool/pubilsh');
+src/components/docs/LegacyDocsFragment.test.tsx:29:  render(<LegacyDocsFragment destinations={{}} canonical="/docs/v0.2/workflows/publish" />);
+src/components/docs/LegacyDocsFragment.test.tsx:32:    '/docs/v0.2/workflows/publish',
+src/components/packages/AgentActions.test.tsx:105:    '/docs/v0.1/cli/install',
+src/components/packages/AgentActions.test.tsx:109:  ).toHaveAttribute('href', '/docs/v0.1/cli/publish#upgrade-an-older-publisher');
+src/components/packages/PackageCliGuidance.tsx:16:        <a className="text-sky-400 hover:underline" href="/docs/v0.1/cli/install">
+src/components/packages/PackageCliGuidance.tsx:22:          href="/docs/v0.1/cli/publish#upgrade-an-older-publisher"
+src/app/sitemap.test.ts:198:      expect(entries).toContainEqual({ url: `${SITE_URL}/docs/v0.2/cli/install` });

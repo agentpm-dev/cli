@@ -77,7 +77,7 @@ impl NewArgs {
             step.ok("none (public templates only)");
         }
 
-        let mut client = AgentPmClient::new(base_url)?;
+        let mut client = AgentPmClient::new(base_url.clone())?;
         if let Some(tok) = token {
             client = client.with_token(tok);
         }
@@ -136,11 +136,19 @@ impl NewArgs {
 
             let mut step = crate::ui::Step::new("Installing workspace dependencies", quiet);
             if !dependency_response.items.is_empty() {
+                let consumer = crate::python_environment::install_context(&dependency_response)?;
+                let key_cache = cfg.config_dir.join("registry-keysets");
                 let init = client
-                    .install_init(&agentpm_sdk::models::install::ResolveResponse {
-                        items: dependency_response.items.clone(),
-                    })
+                    .install_init_for_consumer(
+                        &dependency_response,
+                        consumer,
+                        agentpm_sdk::provenance::VerificationPolicy::default(),
+                        Some(&key_cache),
+                    )
                     .await?;
+                for artifact in &init.artifacts {
+                    crate::python_environment::validate_install_runtime(artifact)?;
+                }
                 let cache_dir = target_dir.join(".agentpm/cache");
                 let tools_dir = target_dir.join(".agentpm/tools");
                 let agents_dir = target_dir.join(".agentpm/agents");
@@ -171,6 +179,14 @@ impl NewArgs {
                         profiles_dir: &profiles_dir,
                         loops_dir: &loops_dir,
                     },
+                    false,
+                    quiet,
+                )
+                .await?;
+                crate::python_environment::prepare_install(
+                    &target_dir,
+                    &init,
+                    &base_url,
                     false,
                     quiet,
                 )

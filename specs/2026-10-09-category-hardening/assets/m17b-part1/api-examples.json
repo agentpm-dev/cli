@@ -1,0 +1,640 @@
+{
+  "public_versions": {
+    "status": 200,
+    "body": {
+      "versions": [
+        {
+          "isAlias": true,
+          "isLatest": false,
+          "isVisible": true,
+          "label": "latest",
+          "name": "latest",
+          "notesUrl": null,
+          "releasedAt": null,
+          "target": "v0.1"
+        },
+        {
+          "isAlias": false,
+          "isLatest": true,
+          "isVisible": true,
+          "label": "v0.1",
+          "name": "v0.1",
+          "notesUrl": null,
+          "releasedAt": null,
+          "target": null
+        }
+      ]
+    }
+  },
+  "staged_navigation_public": {
+    "status": 404
+  },
+  "preview_navigation": {
+    "status": 200,
+    "headers": {
+      "Cache-Control": "no-store",
+      "X-Robots-Tag": "noindex, nofollow",
+      "Vary": "Authorization"
+    },
+    "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+    "source_revision": "scaffold-001",
+    "page_count": 86,
+    "navigation": [
+      {
+        "children": [
+          "docs.home",
+          "start.quickstart",
+          "start.try-an-agent-package",
+          "start.understand-your-first-run",
+          "start.build-an-agent-package",
+          "start.from-a-template"
+        ],
+        "id": "group.start-here",
+        "label": "Start here"
+      },
+      {
+        "children": [
+          "concepts.agent-packages",
+          "concepts.artifact-types",
+          "concepts.choose-a-component",
+          "concepts.composition",
+          "concepts.lifecycle",
+          "concepts.validity-and-readiness"
+        ],
+        "id": "group.core-concepts",
+        "label": "Core concepts"
+      },
+      {
+        "children": [
+          "components.tools",
+          "components.tools.author",
+          "components.skills",
+          "components.knowledge",
+          "components.knowledge.context",
+          "components.knowledge.vector",
+          "components.memory",
+          "components.memory.lifecycle",
+          "components.profiles",
+          "components.loops",
+          "components.loops.author"
+        ],
+        "id": "group.components",
+        "label": "Components"
+      },
+      {
+        "children": [
+          "templates.use",
+          "templates.author",
+          "templates.workspace"
+        ],
+        "id": "group.templates",
+        "label": "Templates"
+      },
+      {
+        "children": [
+          "workflows.discover-packages",
+          "workflows.install-and-update",
+          "workflows.publish",
+          "workflows.publish-new-version",
+          "workflows.share-an-agent-package",
+          "workflows.publish-from-ci",
+          "workflows.private-packages"
+        ],
+        "id": "group.workflows",
+        "label": "Workflows"
+      },
+      {
+        "children": [
+          "run.choose-integration",
+          "run.harness",
+          "run.understand-runs",
+          "run.configure-harness",
+          "run.node",
+          "run.python",
+          "run.mcp",
+          "run.providers",
+          "run.deploy",
+          "run.troubleshooting"
+        ],
+        "id": "group.run-integrate",
+        "label": "Run & integrate"
+      },
+      {
+        "children": [
+          "examples"
+        ],
+        "id": "group.examples",
+        "label": "Examples"
+      },
+      {
+        "children": [
+          "security",
+          "security.package-health",
+          "security.signing",
+          "security.malware-scanning",
+          "security.namespaces",
+          "security.pats",
+          "security.telemetry"
+        ],
+        "id": "group.security-trust",
+        "label": "Security & trust"
+      },
+      {
+        "children": [
+          "reference.cli",
+          "reference.manifest",
+          "reference.apds",
+          "reference.harness-config",
+          "reference.harness-protocols",
+          "reference.tool-execution",
+          "reference.knowledge-formats",
+          "reference.memory-contracts",
+          "reference.loop-contract",
+          "reference.environment",
+          "reference.python-dependencies",
+          "reference.release-integrity",
+          "reference.package-health-api",
+          "reference.registry-discovery",
+          "group.reference.cli",
+          "group.reference.sdk"
+        ],
+        "id": "group.reference",
+        "label": "Reference"
+      },
+      {
+        "children": [
+          "reference.cli.install-cli",
+          "reference.cli.init",
+          "reference.cli.login",
+          "reference.cli.lint",
+          "reference.cli.install",
+          "reference.cli.new",
+          "reference.cli.package",
+          "reference.cli.publish",
+          "reference.cli.run",
+          "reference.cli.serve",
+          "reference.cli.harness",
+          "reference.cli.export",
+          "reference.cli.knowledge",
+          "reference.cli.memory",
+          "reference.cli.whoami",
+          "reference.cli.keys",
+          "reference.cli.namespace"
+        ],
+        "id": "group.reference.cli",
+        "label": "CLI commands"
+      },
+      {
+        "children": [
+          "reference.sdk.node",
+          "reference.sdk.python",
+          "reference.sdk.harness",
+          "reference.sdk.discovery"
+        ],
+        "id": "group.reference.sdk",
+        "label": "SDKs"
+      }
+    ],
+    "journeys": [
+      {
+        "id": "try",
+        "steps": [
+          "start.quickstart",
+          "start.try-an-agent-package",
+          "start.understand-your-first-run"
+        ],
+        "title": "Try AgentPM"
+      },
+      {
+        "id": "build",
+        "steps": [
+          "concepts.agent-packages",
+          "start.build-an-agent-package",
+          "workflows.publish"
+        ],
+        "title": "Build an Agent Package"
+      },
+      {
+        "id": "component",
+        "steps": [
+          "concepts.choose-a-component",
+          "components.tools",
+          "components.tools.author"
+        ],
+        "title": "Use a standalone Component"
+      },
+      {
+        "id": "template",
+        "steps": [
+          "start.from-a-template",
+          "templates.workspace",
+          "templates.author"
+        ],
+        "title": "Start from a Template"
+      },
+      {
+        "id": "integrate",
+        "steps": [
+          "run.choose-integration",
+          "run.node",
+          "run.python"
+        ],
+        "title": "Integrate with an application"
+      }
+    ],
+    "catalog": {
+      "entries": [
+        {
+          "evidence": null,
+          "expected_outcome": "A generated shell workflow writes a brief from local notes.",
+          "goals": [
+            "standalone-components",
+            "templates"
+          ],
+          "id": "cli-automation-worker",
+          "owner": "agentpm-dev",
+          "page_id": "start.from-a-template",
+          "prerequisites": [
+            "AgentPM CLI 0.1.48+",
+            "Python 3.11+",
+            "Bash or WSL",
+            "OPENAI_API_KEY"
+          ],
+          "source_revision": "c7bad6c4525cd46c94fd2e11c0047a37b296dd2c",
+          "source_uri": "https://github.com/agentpm-dev/agentpm-examples/tree/c7bad6c4525cd46c94fd2e11c0047a37b296dd2c/template-packages/cli-automation-worker",
+          "status": "illustrative",
+          "surface": "agentpm-run",
+          "title": "Turn local notes into a daily brief"
+        }
+      ],
+      "schema_version": 1
+    },
+    "example_breadcrumb": [
+      "group.reference",
+      "group.reference.cli",
+      "reference.cli.package"
+    ],
+    "migration_route_count": 58
+  },
+  "preview_guide": {
+    "status": 200,
+    "page_id": "start.try-an-agent-package",
+    "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+    "headings": [
+      {
+        "id": "guide-title",
+        "level": 1,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Prepare a maintainer handoff"
+      },
+      {
+        "id": "install",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Install in a new workspace"
+      },
+      {
+        "id": "configure",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Configure the Runner"
+      },
+      {
+        "id": "credential",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Set the model credential"
+      },
+      {
+        "id": "preflight",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Check Runner readiness"
+      },
+      {
+        "id": "run",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Run the supplied task"
+      },
+      {
+        "id": "expected",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "What to expect"
+      },
+      {
+        "id": "report",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Inspect the Run report"
+      },
+      {
+        "id": "tui",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Use the interactive TUI"
+      },
+      {
+        "id": "next-steps",
+        "level": 2,
+        "source": "try-maintainer-handoff@revision-001",
+        "text": "Next steps"
+      }
+    ],
+    "provenance": {
+      "canonical_uri": "https://agentpackagemanager.com/docs/v0.2/start/try-an-agent-package",
+      "compiler": "agentpm-docs-1",
+      "edition": "v0.2",
+      "headings": [
+        {
+          "id": "guide-title",
+          "level": 1,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Prepare a maintainer handoff"
+        },
+        {
+          "id": "install",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Install in a new workspace"
+        },
+        {
+          "id": "configure",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Configure the Runner"
+        },
+        {
+          "id": "credential",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Set the model credential"
+        },
+        {
+          "id": "preflight",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Check Runner readiness"
+        },
+        {
+          "id": "run",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Run the supplied task"
+        },
+        {
+          "id": "expected",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "What to expect"
+        },
+        {
+          "id": "report",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Inspect the Run report"
+        },
+        {
+          "id": "tui",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Use the interactive TUI"
+        },
+        {
+          "id": "next-steps",
+          "level": 2,
+          "source": "try-maintainer-handoff@revision-001",
+          "text": "Next steps"
+        }
+      ],
+      "ir_sha256": "438a421d39c0cb3919ec42b5f1eef58ad2c3ef9ce532b6c6a0c8d176f2e545f9",
+      "license": "MIT",
+      "manifest_origin": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11",
+      "manifest_sha256": "909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
+      "markdown_sha256": "7bbe0aba247e89f0b4503e589b0b1d21fd9cf0f692f8cb913e635dde2bdcfd87",
+      "package": {
+        "kind": "agent",
+        "name": "@zack/devwork-copilot",
+        "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+        "version": "0.1.11"
+      },
+      "page_id": "start.try-an-agent-package",
+      "recipe_ref": "try-maintainer-handoff@revision-001",
+      "recipe_sha256": "85a29d017c83ab856fc15dbd63fc400e6cef8b7b412f8342fd2f731454e1f304",
+      "release_source_sha256": "03cbb6caef96d1399b34c3c0de659e4033f4029dcc1e9a99cf6b62bbd3c73181",
+      "source_revision": "public-release-0.1.11",
+      "status": "compiled",
+      "tested_versions": {}
+    },
+    "first_step": {
+      "check": "Installation succeeds and records agent.lock.",
+      "explanation": "Use a Bash-compatible shell on macOS/Linux or WSL. Installation records agent.lock; it does not execute the Agent. Keep this workspace for every later step.",
+      "id": "install",
+      "optional": false,
+      "snippets": [
+        {
+          "evidence": null,
+          "id": "install.1",
+          "language": "bash",
+          "role": "command",
+          "shell": "bash",
+          "source": "try-maintainer-handoff@revision-001",
+          "status": "compiled",
+          "text": "mkdir agentpm-starter\ncd agentpm-starter\nagentpm install @zack/devwork-copilot@0.1.11 --require-signature --require-attestation",
+          "working_directory": "."
+        }
+      ],
+      "title": "Install in a new workspace"
+    }
+  },
+  "search": {
+    "status": 200,
+    "body": {
+      "results": [
+        {
+          "excerpt": "&lt;a id=&quot;guide-title&quot;&gt;&lt;/a&gt;\nPrepare a maintainer handoff\nInstall the pinned Agent Package, configure Harness and prepare a concise maintainer handoff.\nA concise handoff describing the disappearing search results, the refresh workaround and the",
+          "heading_id": "guide-title",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#guide-title"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;guide-title&quot;&gt;&lt;/a&gt;\nPrepare a maintainer handoff\nInstall the pinned Agent Package, configure Harness and prepare a concise maintainer handoff.\nA concise handoff describing the disappearing search results, the refresh workaround and the",
+          "heading_id": "guide-title",
+          "page_id": "start.quickstart",
+          "title": "Quickstart",
+          "type": "guide",
+          "url": "/docs/v0.2/start/quickstart#guide-title"
+        },
+        {
+          "excerpt": "only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.\n\nCheck: The model, limits, scopes and consumer context match the files shown.",
+          "heading_id": "configure",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#configure"
+        },
+        {
+          "excerpt": " id=&quot;expected&quot;&gt;&lt;/a&gt;\nWhat to expect\nRequired step.\nA concise handoff describing the disappearing search results, the refresh workaround and the regression test needed before merging. A handed_off status is successful: the review is complete ",
+          "heading_id": "expected",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#expected"
+        },
+        {
+          "excerpt": " · compiled\nSave as `starter-prompt.txt`.\nPrepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores t",
+          "heading_id": "run",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#run"
+        },
+        {
+          "excerpt": "d model and local readiness.\n**Expected outcome**\nA concise handoff describing the disappearing search results, the refresh workaround and the regression test needed before merging. A handed_off status is successful: the review is complete ",
+          "heading_id": "tui",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#tui"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;credential&quot;&gt;&lt;/a&gt;\nSet the model credential\nRequired step.\nSet the credential in the same terminal. Choose the syntax for your shell. Do not commit credentials.\n**Command** · bash · credential.1.bash · compiled\nexport OPENAI_API_KEY=yo",
+          "heading_id": "credential",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#credential"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;install&quot;&gt;&lt;/a&gt;\nInstall in a new workspace\nRequired step.\nUse a Bash-compatible shell on macOS/Linux or WSL. Installation records agent.lock; it does not execute the Agent. Keep this workspace for every later step.\n**Command** · bash ·",
+          "heading_id": "install",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#install"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;next-steps&quot;&gt;&lt;/a&gt;\nNext steps\n[start.understand-your-first-run](/docs/v0.2/start/understand-your-first-run)\n[start.build-an-agent-package](/docs/v0.2/start/build-an-agent-package)",
+          "heading_id": "next-steps",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#next-steps"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;preflight&quot;&gt;&lt;/a&gt;\nCheck Runner readiness\nRequired step.\nPreflight does not run the Agent. If the provider or key is missing, fix the configuration or environment in this terminal and repeat preflight. A supported definition alone does ",
+          "heading_id": "preflight",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#preflight"
+        },
+        {
+          "excerpt": "&lt;a id=&quot;report&quot;&gt;&lt;/a&gt;\nInspect the Run report\nRequired step.\nRead first-run.json and its trace for actions and terminal status. Limits apply per phase, not to the full model bill inside Tools.\n**Command** · bash · agent.report · compiled\ncat f",
+          "heading_id": "report",
+          "page_id": "start.try-an-agent-package",
+          "title": "Prepare a maintainer handoff",
+          "type": "guide",
+          "url": "/docs/v0.2/start/try-an-agent-package#report"
+        },
+        {
+          "excerpt": "only the supplied text and produce a concise human-readable handoff. Do not change stored Memory for this task.\n\nCheck: The model, limits, scopes and consumer context match the files shown.",
+          "heading_id": "configure",
+          "page_id": "start.quickstart",
+          "title": "Quickstart",
+          "type": "guide",
+          "url": "/docs/v0.2/start/quickstart#configure"
+        },
+        {
+          "excerpt": " id=&quot;expected&quot;&gt;&lt;/a&gt;\nWhat to expect\nRequired step.\nA concise handoff describing the disappearing search results, the refresh workaround and the regression test needed before merging. A handed_off status is successful: the review is complete ",
+          "heading_id": "expected",
+          "page_id": "start.quickstart",
+          "title": "Quickstart",
+          "type": "guide",
+          "url": "/docs/v0.2/start/quickstart#expected"
+        },
+        {
+          "excerpt": " · compiled\nSave as `starter-prompt.txt`.\nPrepare a concise handoff for the next maintainer from this note: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores t",
+          "heading_id": "run",
+          "page_id": "start.quickstart",
+          "title": "Quickstart",
+          "type": "guide",
+          "url": "/docs/v0.2/start/quickstart#run"
+        },
+        {
+          "excerpt": "d model and local readiness.\n**Expected outcome**\nA concise handoff describing the disappearing search results, the refresh workaround and the regression test needed before merging. A handed_off status is successful: the review is complete ",
+          "heading_id": "tui",
+          "page_id": "start.quickstart",
+          "title": "Quickstart",
+          "type": "guide",
+          "url": "/docs/v0.2/start/quickstart#tui"
+        }
+      ],
+      "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+      "version": "v0.2"
+    }
+  },
+  "public_latest": {
+    "status": 200,
+    "version": "v0.1",
+    "slug": "cli/package"
+  },
+  "legacy_typo": {
+    "redirect": {
+      "canonical_route": "/docs/v0.2/workflows/publish",
+      "fragments": {
+        "0-namespace-required": {
+          "heading_id": "0-namespace-required",
+          "page_id": "workflows.publish"
+        },
+        "1-sanity-check-optional-but-recommended": {
+          "heading_id": "1-sanity-check-optional-but-recommended",
+          "page_id": "workflows.publish"
+        },
+        "2-publish-for-real": {
+          "heading_id": "2-publish-for-real",
+          "page_id": "workflows.publish"
+        },
+        "3-versioning--immutability": {
+          "heading_id": "3-versioning-immutability",
+          "page_id": "workflows.publish"
+        },
+        "after-publishing": {
+          "heading_id": "after-publishing",
+          "page_id": "workflows.publish"
+        },
+        "common-options": {
+          "heading_id": "common-options",
+          "page_id": "workflows.publish"
+        },
+        "goal": {
+          "heading_id": "goal",
+          "page_id": "workflows.publish"
+        },
+        "publish": {
+          "heading_id": "publish",
+          "page_id": "workflows.publish"
+        },
+        "python-release-and-ci-workflows": {
+          "heading_id": "python-release-and-ci-workflows",
+          "page_id": "workflows.publish"
+        },
+        "tool-execution-contract": {
+          "heading_id": "tool-execution-contract",
+          "page_id": "workflows.publish"
+        },
+        "troubleshooting": {
+          "heading_id": "troubleshooting",
+          "page_id": "workflows.publish"
+        }
+      },
+      "page_id": "workflows.publish",
+      "slug": "workflows/publish"
+    },
+    "source_digest": "d5268197daf1a647f6db0a22ce538803f1e4a65f78e48ea85b02b0c7d17c540f",
+    "version": "v0.2"
+  }
+}

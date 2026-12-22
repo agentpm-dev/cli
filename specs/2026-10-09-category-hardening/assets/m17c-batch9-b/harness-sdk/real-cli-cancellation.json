@@ -1,0 +1,26 @@
+[
+  {
+    "language": "node",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "approval `approve-next-action` failed: run cancellation requested\n",
+    "error": {
+      "code": "run_failed",
+      "message": "approval `approve-next-action` failed: run cancellation requested"
+    },
+    "cli": "/opt/homebrew/bin/agentpm",
+    "setup": "unchanged guide host with only 700 ms deterministic model delay; SIGINT after callback marker"
+  },
+  {
+    "language": "python",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "approval `approve-next-action` failed: run cancellation requested\n",
+    "error": {
+      "code": "run_failed",
+      "message": "approval `approve-next-action` failed: run cancellation requested"
+    },
+    "cli": "/opt/homebrew/bin/agentpm",
+    "setup": "unchanged guide host with only 700 ms deterministic model delay; SIGINT after callback marker"
+  }
+]

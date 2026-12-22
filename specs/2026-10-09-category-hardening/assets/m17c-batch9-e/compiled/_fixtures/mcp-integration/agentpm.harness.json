@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "model": {
+    "provider": "bridge-model",
+    "model": "deterministic-bridge"
+  },
+  "providers": {
+    "models": {
+      "bridge-model": {
+        "implementation": {
+          "type": "host"
+        }
+      }
+    }
+  },
+  "approvals": {
+    "controller": {
+      "implementation": {
+        "type": "host"
+      }
+    }
+  },
+  "mcp": {
+    "imports": {
+      "bridge-search": {
+        "transport": "http",
+        "url": "http://127.0.0.1:18241/mcp",
+        "headers": {
+          "Authorization": {
+            "env": "MCP_BRIDGE_AUTHORIZATION"
+          }
+        },
+        "scope": {
+          "mode": "phases",
+          "phases": ["act"]
+        },
+        "tools": ["lookup"]
+      }
+    },
+    "exports": {
+      "enabled": false,
+      "host": "127.0.0.1"
+    }
+  },
+  "runtime": {
+    "limits": {
+      "max_steps": 6,
+      "max_model_calls_per_phase": 4
+    }
+  },
+  "trace": {
+    "level": "normal",
+    "content": "full"
+  }
+}

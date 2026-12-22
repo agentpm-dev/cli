@@ -1,0 +1,12 @@
+{
+  "pages": 85,
+  "retention_sections": 66,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "A": [
+    {
+      "page": "run.choose-integration",
+      "reason": "Exact Python inspection heading link repaired to follow the B terminology correction. Reversing this one URL reproduces the owner-accepted A Markdown hash. No other A copy/source changed."
+    }
+  ]
+}

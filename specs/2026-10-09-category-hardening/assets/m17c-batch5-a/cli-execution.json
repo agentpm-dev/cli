@@ -1,0 +1,177 @@
+{
+  "cli": "/opt/homebrew/bin/agentpm",
+  "binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "environment": "Released CLI production default; credential env removed. Existing cached CLI credentials are not altered. Anonymous HTTP reads are recorded separately.",
+  "receipts": [
+    {
+      "case": "Released CLI version",
+      "command": [
+        "agentpm",
+        "--version"
+      ],
+      "exit": 0,
+      "seconds": 0.02,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    },
+    {
+      "case": "Exact published Agent Package direct install",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 2.41,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Bare frozen command has no authored manifest after a direct install",
+      "command": [
+        "agentpm",
+        "install",
+        "--frozen",
+        "--quiet"
+      ],
+      "exit": 1,
+      "seconds": 0.01,
+      "stdout": "",
+      "stderr": "Error: loading agent.json\n\nCaused by:\n    0: reading agent.json\n    1: No such file or directory (os error 2)\n"
+    },
+    {
+      "case": "Direct frozen replay with package spec",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 1.56,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Frozen refresh repairs extracted bytes without changing locked graph",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11",
+        "--frozen",
+        "--refresh",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 2.51,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Authored local manifest strict lint",
+      "command": [
+        "agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "seconds": 0.02,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "case": "Authored local manifest dependency install",
+      "command": [
+        "agentpm",
+        "install",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 2.68,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Authored frozen replay",
+      "command": [
+        "agentpm",
+        "install",
+        "--frozen",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 1.24,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Frozen rejects incompatible authored request",
+      "command": [
+        "agentpm",
+        "install",
+        "--frozen",
+        "--quiet"
+      ],
+      "exit": 1,
+      "seconds": 0.01,
+      "stdout": "",
+      "stderr": "Error: checking frozen dependencies for local:agent\n\nCaused by:\n    No locked tool @zack/summarize-text satisfies 999.0.0; run agentpm install without --frozen to update the lock\n"
+    },
+    {
+      "case": "Direct spec cannot replace conflicting authored selector without flag",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/summarize-text@0.1.11",
+        "--quiet"
+      ],
+      "exit": 1,
+      "seconds": 1.09,
+      "stdout": "",
+      "stderr": "Error: Tool @zack/summarize-text already exists in agent.json with a different version range. Pass --update-range to update it.\n"
+    },
+    {
+      "case": "Explicit update-range changes authored requirement and resolves",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/summarize-text@0.1.11",
+        "--update-range",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 1.28,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Real compatible published range",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/devwork-maintainer-style@^0.1.1",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 1.2,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "case": "Range frozen replay",
+      "command": [
+        "agentpm",
+        "install",
+        "@zack/devwork-maintainer-style@^0.1.1",
+        "--frozen",
+        "--quiet"
+      ],
+      "exit": 0,
+      "seconds": 0.55,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

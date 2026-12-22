@@ -1,0 +1,124 @@
+[
+  {
+    "label": "init-example",
+    "argv": [
+      "init",
+      "--name",
+      "validation-example"
+    ],
+    "exit_code": 0,
+    "stdout": "Created /private<workspace>/agent.json\nAgent Package created. Add Components as needed, then run agentpm lint.\nTo run it with agentpm harness, first add a Loop dependency and configure a model.\n",
+    "stderr": ""
+  },
+  {
+    "label": "install-exact-tool",
+    "argv": [
+      "install",
+      "@zack/json-transform@0.1.2"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "label": "resolved-graph",
+    "argv": [
+      "lint",
+      "agent.json",
+      "--apds",
+      "resolved",
+      "--graph",
+      "selected-graph.json"
+    ],
+    "exit_code": 0,
+    "stdout": "\u2713 agent.json\n  APDS resolved scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "resolved-missing-graph",
+    "argv": [
+      "lint",
+      "agent.json",
+      "--apds",
+      "resolved"
+    ],
+    "exit_code": 1,
+    "stdout": "\u2717 agent.json\n  APDS resolved scope: incomplete; Runner behavior not evaluated.\n  Unevaluated: APDS-GRAPH-002\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "packaged-root",
+    "argv": [
+      "lint",
+      ".agentpm/tools/zack/json-transform/0.1.2/agent.json",
+      "--apds",
+      "packaged",
+      "--package-root",
+      ".agentpm/tools/zack/json-transform/0.1.2"
+    ],
+    "exit_code": 0,
+    "stdout": "\u2713 .agentpm/tools/zack/json-transform/0.1.2/agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "packaged-missing-root",
+    "argv": [
+      "lint",
+      ".agentpm/tools/zack/json-transform/0.1.2/agent.json",
+      "--apds",
+      "packaged"
+    ],
+    "exit_code": 1,
+    "stdout": "\u2717 .agentpm/tools/zack/json-transform/0.1.2/agent.json\n  APDS packaged scope: incomplete; Runner behavior not evaluated.\n  Unevaluated: APDS-ID-004\n",
+    "stderr": "Error: Lint failed\n"
+  },
+  {
+    "label": "init-local-tool",
+    "argv": [
+      "init",
+      "--kind",
+      "tool",
+      "--out-dir",
+      "my-tool"
+    ],
+    "exit_code": 0,
+    "stdout": "Created my-tool/agent.json\nCreated my-tool/main.py\n",
+    "stderr": ""
+  },
+  {
+    "label": "packaged-local-tool",
+    "argv": [
+      "lint",
+      "my-tool/agent.json",
+      "--apds",
+      "packaged",
+      "--package-root",
+      "my-tool"
+    ],
+    "exit_code": 0,
+    "stdout": "\u2713 my-tool/agent.json\n  APDS packaged scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": ""
+  },
+  {
+    "label": "selected-graph",
+    "value": {
+      "complete": true,
+      "artifacts": [
+        {
+          "id": "json-transform",
+          "identity": "@zack/json-transform",
+          "kind": "tool",
+          "version": "0.1.2",
+          "manifest": ".agentpm/tools/zack/json-transform/0.1.2/agent.json"
+        }
+      ],
+      "edges": [
+        {
+          "from": "root",
+          "field": "/tools/0",
+          "to": "json-transform"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-20",
+  "boundary": "Final builder working-copy content; owner approved all six Checkpoint B pages on 2026-12-20. No commit, publication or hosted CI receipt.",
+  "repos": {
+    "agentpm": {
+      "head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-api": {
+      "head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3",
+      "branch": "docs/m17c-batch9-reference"
+    },
+    "agentpm-web": {
+      "head": "dd3a26433032429ee0bc7b75ffcb6bc8e8ab0c21",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-node": {
+      "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+      "branch": "feature/category-hardening"
+    },
+    "agentpm-sdk-python": {
+      "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+      "branch": "feature/category-hardening"
+    }
+  },
+  "files": {
+    "agentpm-api/docs/v0.2/reference/sdk/node.mdx": "ce9e2d6db7b0cae969b0e70dec4e025ae2ec5f3bf174e0df81847fd7cc2be0fd",
+    "agentpm-api/docs/v0.2/reference/sdk/python.mdx": "7865154be7e46456935fa278ee01adac18f3c7dea0b2c546bcf1b778ea74c5df",
+    "agentpm-api/docs/v0.2/reference/sdk/harness.mdx": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+    "agentpm-api/docs/v0.2/reference/sdk/discovery.mdx": "b5b743300174fb494cbe198c22375428930f31c2b2fe35bdcae24c2c7e547d98",
+    "agentpm-api/docs/v0.2/reference/harness-config.mdx": "9b18d6bf0c0eff3ff5c30c1b8d0f190d365d8e674a54a5ec638f4b11b0b80028",
+    "agentpm-api/docs/v0.2/reference/harness-protocols.mdx": "77dcb6b669928808738abaac677c0d074c4f5c06a70a4ecdb3509e32d1083132",
+    "agentpm-api/docs/v0.2/docs.manifest.json": "d0f2e01f0eda3faeefc4477624701f58d38ed741bb3fe82520bef82e3c921603",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json": "ac8f40641e38730ba7559ee3abc558459deca9e625b41b5d9c5f19e25d88c901",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md": "d65684d81c7035e10084de8632321b936cd044da1273bd10fdf7bf3978ff5eb9",
+    "agentpm-web/src/components/docs/DocsArticle.tsx": "865d57822c8e5a23a72889dd4b1bc811b8304dd7bb95724729e299bfdf3b8f03",
+    "agentpm-web/src/components/docs/DocsExperience.tsx": "cf2b6e54a9ea6cf5f6fe9df30be39d28a03cf9c1d5fffe97e10ea8cf4883bf99",
+    "agentpm-web/src/components/docs/DocsPlatform.test.tsx": "9b6612b1c9ebfbb476aaf6703be731a2c50747db6ea98dfe637f66e74f47d948",
+    "agentpm-web/src/components/docs/DocsExperience.test.tsx": "31e9f969ec991e20cf0f70dd96ae178088fb3f5a2d466428b3843df485a7141a",
+    "agentpm-web/scripts/fixtures/docs-interactions.tsx": "ecd2c4e607d58bbd2d5ed734a3a8932f5b0b65a46a941055499e8f7979ad295e",
+    "agentpm-web/scripts/check-docs-browser.mjs": "42f02eda7ef00ebc5e4d0a6c2e28b5b24733b3c1400f5504ffad8d77ab4af33e",
+    "agentpm-web/src/test-fixtures/m17b/edition.json": "5424ac989d924f0bd2a19019bf988e0fe4497c658e32be2b49a193894f70d47d"
+  }
+}

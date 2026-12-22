@@ -1,0 +1,15 @@
+{
+  "ledger_sources": 58,
+  "ledger_matches_all_historical_sources": true,
+  "routes_preserved": 58,
+  "historical_aliases": {
+    "getting-started/introduction": {
+      "aliases": 11,
+      "changed_targets": 10
+    },
+    "agent.json/agents": {
+      "aliases": 27,
+      "changed_targets": 26
+    }
+  }
+}

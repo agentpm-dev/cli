@@ -1,0 +1,17 @@
+[
+  {
+    "path": "$USER_CACHE/AgentPM/runtimes/uv/0.13.5/aarch64-apple-darwin/uv",
+    "exists": true,
+    "kind": "file"
+  },
+  {
+    "path": "$USER_CACHE/AgentPM/python-index",
+    "exists": true,
+    "kind": "directory"
+  },
+  {
+    "path": "$USER_CACHE/AgentPM/python-resolutions",
+    "exists": true,
+    "kind": "directory"
+  }
+]

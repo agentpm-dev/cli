@@ -1,0 +1,1 @@
+Summarize this handoff for the next maintainer: Changing search filters sometimes makes all results disappear. I reproduced it on mobile and desktop. Refreshing the page restores the results. We should add a regression test before merging a fix. Explain the problem, the workaround and the next action. Work only from this note; repository access is not needed.

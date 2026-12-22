@@ -1,0 +1,602 @@
+{
+  "checked_at": "2026-12-21T18:12:06.908582+00:00",
+  "edition_digest": "42e64108e4f2e4f7da94b223f33a75dc96c1832512a56142092890616a7be334",
+  "pins": [
+    {
+      "requested": "@zack/cli-automation-worker@0.1.1",
+      "observed_release": "@zack/cli-automation-worker@0.1.1",
+      "kind": "template",
+      "package_id": "8b738be0-596e-404f-b053-086ff4d7cfea",
+      "url": "https://api.agentpackagemanager.com/tools/8b738be0-596e-404f-b053-086ff4d7cfea/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/cli/new",
+        "start/from-a-template"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/conversation-continuity@0.1.2",
+      "observed_release": "@zack/conversation-continuity@0.1.2",
+      "kind": "memory",
+      "package_id": "31c63d45-866d-4e33-94ba-fff309fef7d3",
+      "url": "https://api.agentpackagemanager.com/tools/31c63d45-866d-4e33-94ba-fff309fef7d3/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/csv-query@0.1.5",
+      "observed_release": "@zack/csv-query@0.1.5",
+      "kind": "tool",
+      "package_id": "c4f1a7ad-4416-42ff-ada2-ff13e8636e71",
+      "url": "https://api.agentpackagemanager.com/tools/c4f1a7ad-4416-42ff-ada2-ff13e8636e71/0.1.5/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-copilot@0.1.11",
+      "observed_release": "@zack/devwork-copilot@0.1.11",
+      "kind": "agent",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "url": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/health",
+      "status": 200,
+      "pages": [
+        "concepts/agent-packages",
+        "concepts/composition",
+        "examples",
+        "reference/cli/harness",
+        "reference/cli/install",
+        "reference/package-health-api",
+        "reference/release-integrity",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/harness",
+        "run/node",
+        "run/python",
+        "security/package-health",
+        "security/signing",
+        "start/try-an-agent-package",
+        "start/understand-your-first-run",
+        "workflows/discover-packages",
+        "workflows/install-and-update",
+        "workflows/share-an-agent-package"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-copilot@^0.1.11",
+      "observed_release": "@zack/devwork-copilot@0.1.11",
+      "kind": "agent",
+      "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+      "url": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11/health",
+      "status": 200,
+      "pages": [
+        "workflows/install-and-update"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-maintainer-guide@0.1.1",
+      "observed_release": "@zack/devwork-maintainer-guide@0.1.1",
+      "kind": "knowledge",
+      "package_id": "d9d0f329-dce5-4da0-b86b-75c9694c85c6",
+      "url": "https://api.agentpackagemanager.com/tools/d9d0f329-dce5-4da0-b86b-75c9694c85c6/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-maintainer-state@0.1.1",
+      "observed_release": "@zack/devwork-maintainer-state@0.1.1",
+      "kind": "memory",
+      "package_id": "4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c",
+      "url": "https://api.agentpackagemanager.com/tools/4ef918dd-2e47-4c97-a7e4-f8b64fefbd4c/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-maintainer-style@0.1.1",
+      "observed_release": "@zack/devwork-maintainer-style@0.1.1",
+      "kind": "profile",
+      "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "url": "https://api.agentpackagemanager.com/tools/84c72c3c-b832-41cc-ae88-6cb878a0cc93/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/cli/install",
+        "reference/sdk/discovery",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-maintainer-style@^0.1.0",
+      "observed_release": "@zack/devwork-maintainer-style@0.1.1",
+      "kind": "profile",
+      "package_id": "84c72c3c-b832-41cc-ae88-6cb878a0cc93",
+      "url": "https://api.agentpackagemanager.com/tools/84c72c3c-b832-41cc-ae88-6cb878a0cc93/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "reference/sdk/discovery"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/devwork-triage-loop@0.1.1",
+      "observed_release": "@zack/devwork-triage-loop@0.1.1",
+      "kind": "loop",
+      "package_id": "b3a18958-5a80-4e14-bf2f-8cf5be32c316",
+      "url": "https://api.agentpackagemanager.com/tools/b3a18958-5a80-4e14-bf2f-8cf5be32c316/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python",
+        "start/build-an-agent-package"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/document-convert@0.1.1",
+      "observed_release": "@zack/document-convert@0.1.1",
+      "kind": "tool",
+      "package_id": "9462ad49-3ce6-4626-888f-f2ce446f940f",
+      "url": "https://api.agentpackagemanager.com/tools/9462ad49-3ce6-4626-888f-f2ce446f940f/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/cli/serve",
+        "templates/author"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/github-issues@0.1.2",
+      "observed_release": "@zack/github-issues@0.1.2",
+      "kind": "tool",
+      "package_id": "fd28a1ca-6bb4-4ef4-ab4d-f3678c535db5",
+      "url": "https://api.agentpackagemanager.com/tools/fd28a1ca-6bb4-4ef4-ab4d-f3678c535db5/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "run/node",
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-embedding-provider@0.1.3",
+      "observed_release": "@zack/harness-embedding-provider@0.1.3",
+      "kind": "template",
+      "package_id": "5761e5e9-4238-4c4a-93c7-0b431df0d505",
+      "url": "https://api.agentpackagemanager.com/tools/5761e5e9-4238-4c4a-93c7-0b431df0d505/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-mcp-bridge@0.1.2",
+      "observed_release": "@zack/harness-mcp-bridge@0.1.2",
+      "kind": "template",
+      "package_id": "d65f3565-60fe-4ecc-a5e6-12f0b3af596d",
+      "url": "https://api.agentpackagemanager.com/tools/d65f3565-60fe-4ecc-a5e6-12f0b3af596d/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-minimal-agent@0.1.2",
+      "observed_release": "@zack/harness-minimal-agent@0.1.2",
+      "kind": "template",
+      "package_id": "b062f6a6-1188-4ecd-9fac-722e27d7fcf5",
+      "url": "https://api.agentpackagemanager.com/tools/b062f6a6-1188-4ecd-9fac-722e27d7fcf5/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "run/harness"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-provider-lab@0.1.3",
+      "observed_release": "@zack/harness-provider-lab@0.1.3",
+      "kind": "template",
+      "package_id": "c6f1384f-2d2c-4961-9f03-7b0e6ddb744d",
+      "url": "https://api.agentpackagemanager.com/tools/c6f1384f-2d2c-4961-9f03-7b0e6ddb744d/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-sdk-host-node@0.1.3",
+      "observed_release": "@zack/harness-sdk-host-node@0.1.3",
+      "kind": "template",
+      "package_id": "10a43786-3bf0-4d75-abcf-803cea6e7707",
+      "url": "https://api.agentpackagemanager.com/tools/10a43786-3bf0-4d75-abcf-803cea6e7707/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/harness-sdk-host-python@0.1.3",
+      "observed_release": "@zack/harness-sdk-host-python@0.1.3",
+      "kind": "template",
+      "package_id": "890cd558-6087-4cef-9315-cfc17a7251c4",
+      "url": "https://api.agentpackagemanager.com/tools/890cd558-6087-4cef-9315-cfc17a7251c4/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/http-fetch@0.1.1",
+      "observed_release": "@zack/http-fetch@0.1.1",
+      "kind": "tool",
+      "package_id": "af5f8bac-47b6-44f8-878e-171c6e842392",
+      "url": "https://api.agentpackagemanager.com/tools/af5f8bac-47b6-44f8-878e-171c6e842392/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/incident-handoff-checklist@0.1.1",
+      "observed_release": "@zack/incident-handoff-checklist@0.1.1",
+      "kind": "skill",
+      "package_id": "045c4e70-8773-403f-8b7c-d741a8f6fa5f",
+      "url": "https://api.agentpackagemanager.com/tools/045c4e70-8773-403f-8b7c-d741a8f6fa5f/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/issue-triage-playbook@0.1.1",
+      "observed_release": "@zack/issue-triage-playbook@0.1.1",
+      "kind": "skill",
+      "package_id": "6fc3b173-8bea-4486-b2cb-0dbddc6945c9",
+      "url": "https://api.agentpackagemanager.com/tools/6fc3b173-8bea-4486-b2cb-0dbddc6945c9/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/node",
+        "run/python"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/json-transform@0.1.2",
+      "observed_release": "@zack/json-transform@0.1.2",
+      "kind": "tool",
+      "package_id": "849fa5c9-b1c2-40f2-9152-27d5f503d3a4",
+      "url": "https://api.agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "reference/cli/export",
+        "reference/cli/lint",
+        "reference/cli/run",
+        "reference/cli/serve",
+        "reference/environment",
+        "reference/release-integrity",
+        "reference/sdk/node",
+        "reference/sdk/python",
+        "run/choose-integration",
+        "run/deploy",
+        "run/mcp",
+        "run/node",
+        "run/python",
+        "run/troubleshooting"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/markdown-chunk@0.1.2",
+      "observed_release": "@zack/markdown-chunk@0.1.2",
+      "kind": "tool",
+      "package_id": "d4b23206-4820-453a-bb65-49b9e1d86d0e",
+      "url": "https://api.agentpackagemanager.com/tools/d4b23206-4820-453a-bb65-49b9e1d86d0e/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/mcp-tool-server@0.1.1",
+      "observed_release": "@zack/mcp-tool-server@0.1.1",
+      "kind": "template",
+      "package_id": "a3d6d334-61e9-4476-9c5c-ee45fa319c5b",
+      "url": "https://api.agentpackagemanager.com/tools/a3d6d334-61e9-4476-9c5c-ee45fa319c5b/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/ops-console@0.1.7",
+      "observed_release": "@zack/ops-console@0.1.7",
+      "kind": "agent",
+      "package_id": "7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67",
+      "url": "https://api.agentpackagemanager.com/tools/7d07cc2a-4a6f-4b38-8726-f06dc5ca9c67/0.1.7/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/react-loop@0.1.0",
+      "observed_release": "@zack/react-loop@0.1.0",
+      "kind": "loop",
+      "package_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+      "url": "https://api.agentpackagemanager.com/tools/29e07d82-7f2e-4f11-a89a-69d37c103f01/0.1.0/health",
+      "status": 200,
+      "pages": [
+        "run/node",
+        "run/providers",
+        "run/python",
+        "run/understand-runs"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/react-loop@0.1.1",
+      "observed_release": "@zack/react-loop@0.1.1",
+      "kind": "loop",
+      "package_id": "29e07d82-7f2e-4f11-a89a-69d37c103f01",
+      "url": "https://api.agentpackagemanager.com/tools/29e07d82-7f2e-4f11-a89a-69d37c103f01/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/research-assistant-node@0.1.2",
+      "observed_release": "@zack/research-assistant-node@0.1.2",
+      "kind": "template",
+      "package_id": "b244af81-7f68-4dc8-ac05-5d6fe4c4e351",
+      "url": "https://api.agentpackagemanager.com/tools/b244af81-7f68-4dc8-ac05-5d6fe4c4e351/0.1.2/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/research-brief-playbook@0.1.1",
+      "observed_release": "@zack/research-brief-playbook@0.1.1",
+      "kind": "skill",
+      "package_id": "a7a4159e-70fc-4c6e-8060-cffd3d742805",
+      "url": "https://api.agentpackagemanager.com/tools/a7a4159e-70fc-4c6e-8060-cffd3d742805/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/research-console@0.1.3",
+      "observed_release": "@zack/research-console@0.1.3",
+      "kind": "agent",
+      "package_id": "f5ce78b4-384e-4611-b6ed-ea599dafc85e",
+      "url": "https://api.agentpackagemanager.com/tools/f5ce78b4-384e-4611-b6ed-ea599dafc85e/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/robots-aware-crawl@0.1.3",
+      "observed_release": "@zack/robots-aware-crawl@0.1.3",
+      "kind": "tool",
+      "package_id": "ae106e0c-0e19-4c09-95bd-e21eba468dde",
+      "url": "https://api.agentpackagemanager.com/tools/ae106e0c-0e19-4c09-95bd-e21eba468dde/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/sentiment-analysis@0.1.6",
+      "observed_release": "@zack/sentiment-analysis@0.1.6",
+      "kind": "tool",
+      "package_id": "ef95378c-0b2f-4d6b-b769-be8c0e9185cb",
+      "url": "https://api.agentpackagemanager.com/tools/ef95378c-0b2f-4d6b-b769-be8c0e9185cb/0.1.6/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/slack-post-message@0.1.3",
+      "observed_release": "@zack/slack-post-message@0.1.3",
+      "kind": "tool",
+      "package_id": "3774e2c9-4d78-48e5-a05a-82f1e6584278",
+      "url": "https://api.agentpackagemanager.com/tools/3774e2c9-4d78-48e5-a05a-82f1e6584278/0.1.3/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/slack-status-update@0.1.1",
+      "observed_release": "@zack/slack-status-update@0.1.1",
+      "kind": "skill",
+      "package_id": "39803431-7deb-46d2-9dd9-abcbb30147ff",
+      "url": "https://api.agentpackagemanager.com/tools/39803431-7deb-46d2-9dd9-abcbb30147ff/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/summarize-text@0.1.11",
+      "observed_release": "@zack/summarize-text@0.1.11",
+      "kind": "tool",
+      "package_id": "b36a9384-ed1b-4379-80ce-736f520dcd5c",
+      "url": "https://api.agentpackagemanager.com/tools/b36a9384-ed1b-4379-80ce-736f520dcd5c/0.1.11/health",
+      "status": 200,
+      "pages": [
+        "examples",
+        "run/node",
+        "run/python",
+        "start/build-an-agent-package"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/support-assistant-workspace@0.1.10",
+      "observed_release": "@zack/support-assistant-workspace@0.1.10",
+      "kind": "template",
+      "package_id": "5973a426-7300-481c-8f00-349587e410e1",
+      "url": "https://api.agentpackagemanager.com/tools/5973a426-7300-481c-8f00-349587e410e1/0.1.10/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/support-customer-state@0.1.1",
+      "observed_release": "@zack/support-customer-state@0.1.1",
+      "kind": "memory",
+      "package_id": "71e367e1-0789-4303-8e95-6e60c6141470",
+      "url": "https://api.agentpackagemanager.com/tools/71e367e1-0789-4303-8e95-6e60c6141470/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/support-escalation-loop@0.1.1",
+      "observed_release": "@zack/support-escalation-loop@0.1.1",
+      "kind": "loop",
+      "package_id": "043800f9-3af7-4325-a724-c8025ae357e5",
+      "url": "https://api.agentpackagemanager.com/tools/043800f9-3af7-4325-a724-c8025ae357e5/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/support-response-handbook@0.1.1",
+      "observed_release": "@zack/support-response-handbook@0.1.1",
+      "kind": "knowledge",
+      "package_id": "2bae5ffb-cf25-4bdd-bc6f-e251f1b56751",
+      "url": "https://api.agentpackagemanager.com/tools/2bae5ffb-cf25-4bdd-bc6f-e251f1b56751/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/support-response-style@0.1.1",
+      "observed_release": "@zack/support-response-style@0.1.1",
+      "kind": "profile",
+      "package_id": "d0dc08a6-a772-49a4-b357-24c7617fb93f",
+      "url": "https://api.agentpackagemanager.com/tools/d0dc08a6-a772-49a4-b357-24c7617fb93f/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/table-extract@0.1.1",
+      "observed_release": "@zack/table-extract@0.1.1",
+      "kind": "tool",
+      "package_id": "b31cefdf-80d9-4ce2-9925-871aeb6e8dd6",
+      "url": "https://api.agentpackagemanager.com/tools/b31cefdf-80d9-4ce2-9925-871aeb6e8dd6/0.1.1/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/translate-text@0.1.5",
+      "observed_release": "@zack/translate-text@0.1.5",
+      "kind": "tool",
+      "package_id": "750ac6aa-e998-48c7-931a-6f67f6996c05",
+      "url": "https://api.agentpackagemanager.com/tools/750ac6aa-e998-48c7-931a-6f67f6996c05/0.1.5/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/triage-worker-python@0.1.6",
+      "observed_release": "@zack/triage-worker-python@0.1.6",
+      "kind": "template",
+      "package_id": "c3236f89-1159-455d-9821-9cf89389c7a0",
+      "url": "https://api.agentpackagemanager.com/tools/c3236f89-1159-455d-9821-9cf89389c7a0/0.1.6/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    },
+    {
+      "requested": "@zack/web-page-extract@0.1.4",
+      "observed_release": "@zack/web-page-extract@0.1.4",
+      "kind": "tool",
+      "package_id": "c86336e2-00b4-4065-8840-cad881d8a026",
+      "url": "https://api.agentpackagemanager.com/tools/c86336e2-00b4-4065-8840-cad881d8a026/0.1.4/health",
+      "status": 200,
+      "pages": [
+        "examples"
+      ],
+      "scope": "Anonymous selected-release existence and identity; no install, new runtime/security result or guarantee of future availability."
+    }
+  ]
+}

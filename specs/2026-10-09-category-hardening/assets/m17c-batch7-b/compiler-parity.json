@@ -1,0 +1,10 @@
+{
+  "compiler": "agentpm-docs-edition-5",
+  "source_revision": "m17c-batch7-examples-005",
+  "source_digest": "fe6257d3d6b81572691fe66e5ddaa40b9d7265417ac66eb16031a30c1e1d9c2f",
+  "deterministic_compilation": true,
+  "fixture_matches_compiler": true,
+  "all_46_metadata_and_refs_in_markdown": true,
+  "canonical_heading_ids_retained": true,
+  "misleading_contribution_link_removed": true
+}

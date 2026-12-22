@@ -1,0 +1,34 @@
+[
+  {
+    "method": "GET",
+    "path": "/index.html"
+  },
+  {
+    "method": "GET",
+    "path": "/robots.txt"
+  },
+  {
+    "method": "GET",
+    "path": "/index.html"
+  },
+  {
+    "method": "GET",
+    "path": "/second"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/chat/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/chat/completions"
+  },
+  {
+    "method": "GET",
+    "path": "/github/repos/example/catalog/issues?state=open&per_page=20"
+  },
+  {
+    "method": "POST",
+    "path": "/slack/chat.postMessage"
+  }
+]

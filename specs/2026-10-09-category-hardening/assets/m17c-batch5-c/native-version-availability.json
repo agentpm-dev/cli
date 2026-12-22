@@ -1,0 +1,34 @@
+[
+  {
+    "selector": "latest",
+    "status": 200,
+    "response": {
+      "items": [
+        {
+          "integrity": "b1287236ec801362e47df42e32696731adc4f394d23fea15b788be91a4157b82",
+          "kind": "tool",
+          "name": "@zack/native-release-check",
+          "standard": {
+            "id": "agentpm",
+            "version": "1.0.0"
+          },
+          "standard_origin": "legacy_inferred",
+          "version": "0.1.0"
+        }
+      ]
+    }
+  },
+  {
+    "selector": "0.1.1",
+    "status": 422,
+    "response": {
+      "code": "no_satisfying_version",
+      "details": {
+        "available": [
+          "0.1.0"
+        ]
+      },
+      "message": "no version satisfies range '0.1.1'"
+    }
+  }
+]

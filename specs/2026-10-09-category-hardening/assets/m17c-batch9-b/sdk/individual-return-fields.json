@@ -1,0 +1,20 @@
+[
+  {
+    "page": "node",
+    "grouped_rows_replaced": 6,
+    "individual_field_rows": 15,
+    "declaration_fences_preserved": true,
+    "headings_types_source_preserved": true,
+    "source_sha256": "cff84e968b8f9a7064f350921cf9be3cc1ac052b2d17a9c2b95eb3aa0a984007",
+    "all_return_rows_one_field": true
+  },
+  {
+    "page": "python",
+    "grouped_rows_replaced": 6,
+    "individual_field_rows": 15,
+    "declaration_fences_preserved": true,
+    "headings_types_source_preserved": true,
+    "source_sha256": "7c0673aaf8f947e49864de343969b2f02827b579482f002172a4ead6fe152573",
+    "all_return_rows_one_field": true
+  }
+]

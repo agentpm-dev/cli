@@ -1,0 +1,4395 @@
+{
+  "cli_version": "0.1.49",
+  "commands": [
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Version",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print version",
+          "hidden": false,
+          "id": "version",
+          "index": null,
+          "long": "version",
+          "possible_values": null,
+          "required": false,
+          "short": "V",
+          "short_aliases": [
+            "V"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token for headless auth (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "whoami"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Prompt once to paste a PAT (input hidden). Default if TTY and no --stdin",
+          "hidden": false,
+          "id": "paste",
+          "index": null,
+          "long": "paste",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PASTE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Read a PAT from stdin (single line, trimmed). Default if not a TTY",
+          "hidden": false,
+          "id": "stdin",
+          "index": null,
+          "long": "stdin",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "STDIN"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Validate the token but do not write credentials to disk",
+          "hidden": false,
+          "id": "no_write",
+          "index": null,
+          "long": "no-write",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "NO_WRITE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Force browser-assisted device flow",
+          "hidden": false,
+          "id": "device",
+          "index": null,
+          "long": "device",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DEVICE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Do not auto-open the browser in device flow",
+          "hidden": false,
+          "id": "no_open",
+          "index": null,
+          "long": "no-open",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "NO_OPEN"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "600"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Override device-flow timeout (seconds)",
+          "hidden": false,
+          "id": "timeout",
+          "index": null,
+          "long": "timeout",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SECS"
+          ],
+          "value_type": "u64",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "0"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Optional starting poll interval (seconds). If 0, use server-provided",
+          "hidden": false,
+          "id": "interval",
+          "index": null,
+          "long": "interval",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SECS"
+          ],
+          "value_type": "u64",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Optional scopes to request (repeat flag)",
+          "hidden": false,
+          "id": "scopes",
+          "index": null,
+          "long": "scope",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SCOPE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Optional positional token; \"-\" means stdin",
+          "hidden": false,
+          "id": "token_opt",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TOKEN_OPT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "login"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Package kind (defaults to an Agent Package)",
+          "hidden": false,
+          "id": "kind",
+          "index": null,
+          "long": "kind",
+          "possible_values": [
+            "tool",
+            "agent",
+            "template",
+            "skill",
+            "knowledge",
+            "memory",
+            "profile",
+            "loop"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "KIND"
+          ],
+          "value_type": "enum",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "context"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Knowledge mode when --kind knowledge: direct context documents or prepared vector corpus",
+          "hidden": false,
+          "id": "mode",
+          "index": null,
+          "long": "mode",
+          "possible_values": [
+            "context",
+            "vector"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MODE"
+          ],
+          "value_type": "enum",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "my-agent"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Local package name; defaults to my-agent, or my-<kind> for an explicit Component/Template",
+          "hidden": false,
+          "id": "name",
+          "index": null,
+          "long": "name",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "NAME"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "A reusable Agent Package defining an agent's capabilities and behavior."
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Package purpose; the default describes the selected scaffold",
+          "hidden": false,
+          "id": "description",
+          "index": null,
+          "long": "description",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DESCRIPTION"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Output directory (defaults to current dir)",
+          "hidden": false,
+          "id": "out_dir",
+          "index": null,
+          "long": "out-dir",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "OUT_DIR"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "init"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1..",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Files/dirs/globs to lint. Defaults to ./agent.json",
+          "hidden": false,
+          "id": "paths",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATHS"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Local schema for non-authoritative development lint (not APDS conformance)",
+          "hidden": false,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Treat warnings as errors",
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "STRICT"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "pretty"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Output format: pretty | JSON | ndjson",
+          "hidden": false,
+          "id": "format",
+          "index": null,
+          "long": "format",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FORMAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Attempt automatic fixes (non-invasive)",
+          "hidden": false,
+          "id": "fix",
+          "index": null,
+          "long": "fix",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FIX"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "apds",
+            "fix",
+            "schema"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Read-only compatibility check for undeclared historical manifests",
+          "hidden": false,
+          "id": "legacy",
+          "index": null,
+          "long": "legacy",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "LEGACY"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "schema",
+            "fix"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Validation scope for the manifest's declared standard (defaults to standalone)",
+          "hidden": false,
+          "id": "apds",
+          "index": null,
+          "long": "apds",
+          "possible_values": [
+            "standalone",
+            "resolved",
+            "packaged"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SCOPE"
+          ],
+          "value_type": "enum",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Local selected-dependency graph JSON for --apds resolved",
+          "hidden": false,
+          "id": "graph",
+          "index": null,
+          "long": "graph",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Complete supplied package directory for --apds packaged",
+          "hidden": false,
+          "id": "package_root",
+          "index": null,
+          "long": "package-root",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DIR"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "lint"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "knowledge"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Path to the Knowledge manifest to build",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "knowledge",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "JSON"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "knowledge",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "query_text",
+          "index": 2,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "QUERY_TEXT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "top_k",
+          "index": null,
+          "long": "top-k",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TOP_K"
+          ],
+          "value_type": "usize",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "score_threshold",
+          "index": null,
+          "long": "score-threshold",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SCORE_THRESHOLD"
+          ],
+          "value_type": "f64",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "JSON"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "include_text",
+          "index": null,
+          "long": "include-text",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "INCLUDE_TEXT"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "include_metadata",
+          "index": null,
+          "long": "include-metadata",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "INCLUDE_METADATA"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "vector_json",
+          "index": null,
+          "long": "vector-json",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE|-"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "embedding_command",
+          "index": null,
+          "long": "embedding-command",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "CMD"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "knowledge",
+        "query"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "memory"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Path to the Memory manifest to build",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "memory",
+        "build"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "target",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH_OR_PACKAGE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "JSON"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "memory",
+        "inspect"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Path to the manifest (agent.json)",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Retained for compatibility; overrides are rejected by publish preflight",
+          "hidden": true,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "URL|PATH"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Treat manifest-lint warnings as errors; payload narrowing warnings remain diagnostic",
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "STRICT"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Validate/package without upload; prepare missing or stale Python resolution in agent.lock",
+          "hidden": false,
+          "id": "dry_run",
+          "index": null,
+          "long": "dry-run",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DRY_RUN"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Suppress progress output (also auto-enabled when not a TTY)",
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "QUIET"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Sign with an encrypted author key; unlock with AGENTPM_KEY_PASSPHRASE or a prompt",
+          "hidden": false,
+          "id": "sign",
+          "index": null,
+          "long": "sign",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SIGN"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Key id to use when --sign (from `agentpm keys list`)",
+          "hidden": false,
+          "id": "key_id",
+          "index": null,
+          "long": "key-id",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "KEY_ID"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "key_id"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Encrypted StoredKeyV1 JSON file for signing on an ephemeral runner",
+          "hidden": false,
+          "id": "key_file",
+          "index": null,
+          "long": "key-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "dry_run",
+            "refresh_python"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Publish saved package-build descriptors instead of rebuilding source",
+          "hidden": false,
+          "id": "builds",
+          "index": null,
+          "long": "build",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DESCRIPTOR"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Require these matrix build hosts before publishing (repeat per host)",
+          "hidden": false,
+          "id": "expected_build_targets",
+          "index": null,
+          "long": "expect-build-target",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "EXPECTED_BUILD_TARGETS"
+          ],
+          "value_type": "custom",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token for headless auth (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Namespace to publish into (required for Python releases)",
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "HANDLE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Refresh Python dependency resolution and its local Tool entry in agent.lock (requires --dry-run)",
+          "hidden": false,
+          "id": "refresh_python",
+          "index": null,
+          "long": "refresh-python",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "REFRESH_PYTHON"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "publish"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Manifest to package; Python dependencies require a prepared agent.lock",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Retained for compatibility; overrides are rejected by package preflight",
+          "hidden": true,
+          "id": "schema",
+          "index": null,
+          "long": "schema",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SCHEMA"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Treat manifest-lint warnings as errors",
+          "hidden": false,
+          "id": "strict",
+          "index": null,
+          "long": "strict",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "STRICT"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "target/agentpm/build"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Bundle directory containing package-build.json and its archive",
+          "hidden": false,
+          "id": "output",
+          "index": null,
+          "long": "output",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "OUTPUT"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Emit one JSON result on stdout; progress and warnings stay on stderr",
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MACHINE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "package"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "agent.json"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Path to the consumer manifest (agent.json)",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Optional spec like @owner/name@^1.2",
+          "hidden": false,
+          "id": "spec",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SPEC"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Replay the portable lock without changing it; never substitute a locked version",
+          "hidden": false,
+          "id": "frozen",
+          "index": null,
+          "long": "frozen",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FROZEN"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Refresh AgentPM packages and repair local runtimes; Python dependencies replay the recorded resolution",
+          "hidden": false,
+          "id": "refresh",
+          "index": null,
+          "long": "refresh",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "REFRESH"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Update range in agent.json if spec conflicts",
+          "hidden": false,
+          "id": "update_range",
+          "index": null,
+          "long": "update-range",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "UPDATE_RANGE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Reduce output",
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "QUIET"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Require a cryptographically verified Registry attestation for every package",
+          "hidden": false,
+          "id": "require_attestation",
+          "index": null,
+          "long": "require-attestation",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "REQUIRE_ATTESTATION"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Require at least one valid trusted author signature for every package",
+          "hidden": false,
+          "id": "require_signature",
+          "index": null,
+          "long": "require-signature",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "REQUIRE_SIGNATURE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Emit a structured JSON result; never prompt for compatibility recovery",
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MACHINE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token for headless auth (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "install"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Template source: @namespace/name[@version], a local template directory, or a local agent.json path",
+          "hidden": false,
+          "id": "template_ref",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TEMPLATE_REF"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Optional target directory for the generated project",
+          "hidden": false,
+          "id": "target_dir",
+          "index": 2,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TARGET_DIR"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Generation-time variable overrides (repeatable, KEY=VALUE)",
+          "hidden": false,
+          "id": "vars",
+          "index": null,
+          "long": "var",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "KEY=VALUE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Reduce output",
+          "hidden": false,
+          "id": "quiet",
+          "index": null,
+          "long": "quiet",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "QUIET"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token for registry-backed templates (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "new"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Tool spec to execute, e.g. @namespace/name, @namespace/name@0.1.0, @namespace/name@latest",
+          "hidden": false,
+          "id": "spec",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SPEC"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input_file"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Inline JSON input payload",
+          "hidden": false,
+          "id": "input",
+          "index": null,
+          "long": "input",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "INPUT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Path to a JSON input payload file",
+          "hidden": false,
+          "id": "input_file",
+          "index": null,
+          "long": "input-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Override the manifest/default timeout for this invocation",
+          "hidden": false,
+          "id": "timeout_ms",
+          "index": null,
+          "long": "timeout-ms",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TIMEOUT_MS"
+          ],
+          "value_type": "u64",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Emit a stable machine-readable JSON result envelope on stdout",
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MACHINE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "input",
+            "input_file"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Read SDK invocation context and input together from stdin",
+          "hidden": true,
+          "id": "sdk_request",
+          "index": null,
+          "long": "sdk-request",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "SDK_REQUEST"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "run"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Start the built-in local MCP server",
+          "hidden": false,
+          "id": "mcp",
+          "index": null,
+          "long": "mcp",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MCP"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "127.0.0.1"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Host address for the MCP server",
+          "hidden": false,
+          "id": "host",
+          "index": null,
+          "long": "host",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "HOST"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "7331"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Port for the MCP server",
+          "hidden": false,
+          "id": "port",
+          "index": null,
+          "long": "port",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PORT"
+          ],
+          "value_type": "u16",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Restrict exposure to a specific package ref; repeatable",
+          "hidden": false,
+          "id": "tool",
+          "index": null,
+          "long": "tool",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PACKAGE_REF"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Restrict exposure to a comma-separated list of package refs",
+          "hidden": false,
+          "id": "tools",
+          "index": null,
+          "long": "tools",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PACKAGE_REFS"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Emit machine-readable JSONL lifecycle and call events on stdout",
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MACHINE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "serve"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Agent package identity to run, for example @owner/name or @owner/name@version",
+          "hidden": false,
+          "id": "agent",
+          "index": 1,
+          "long": null,
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "AGENT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Path to agentpm.harness.json",
+          "hidden": false,
+          "id": "config",
+          "index": null,
+          "long": "config",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Override runtime.state_dir for this Harness session",
+          "hidden": false,
+          "id": "state_dir",
+          "index": null,
+          "long": "state-dir",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "DIR"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Append",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Resolve a runtime scope value, for example --scope user=user_123",
+          "hidden": false,
+          "id": "scopes",
+          "index": null,
+          "long": "scope",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "KEY=VALUE"
+          ],
+          "value_type": "custom",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "headless"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Use the machine-readable protocol for SDK and host integrations",
+          "hidden": false,
+          "id": "machine",
+          "index": null,
+          "long": "machine",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MACHINE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [
+            "machine"
+          ],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Execute one Run without the interactive terminal UI",
+          "hidden": false,
+          "id": "headless",
+          "index": null,
+          "long": "headless",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "HEADLESS"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Emit the preflight report as JSON",
+          "hidden": false,
+          "id": "json",
+          "index": null,
+          "long": "json",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "JSON"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Include detailed human-readable preflight sections",
+          "hidden": false,
+          "id": "verbose",
+          "index": null,
+          "long": "verbose",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "VERBOSE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input_file"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Run input text for one-shot --headless execution",
+          "hidden": false,
+          "id": "input",
+          "index": null,
+          "long": "input",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "TEXT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [
+            "input"
+          ],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "File containing Run input for one-shot --headless execution",
+          "hidden": false,
+          "id": "input_file",
+          "index": null,
+          "long": "input-file",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Override the generated run report path for one-shot --headless execution",
+          "hidden": false,
+          "id": "report",
+          "index": null,
+          "long": "report",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FILE"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help (see more with '--help')",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "harness"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Generate a starter Skill scaffold from an installed or published Tool",
+          "hidden": false,
+          "id": "skill",
+          "index": null,
+          "long": "skill",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PACKAGE_REF"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Override the output directory (default: skills/<tool-name>)",
+          "hidden": false,
+          "id": "output",
+          "index": null,
+          "long": "output",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PATH"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Also generate a starter kind=\"skill\" agent.json",
+          "hidden": false,
+          "id": "manifest",
+          "index": null,
+          "long": "manifest",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "MANIFEST"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "SetTrue",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [
+            "false"
+          ],
+          "environment": null,
+          "global": false,
+          "help": "Overwrite an existing output directory",
+          "hidden": false,
+          "id": "force",
+          "index": null,
+          "long": "force",
+          "possible_values": [
+            "true",
+            "false"
+          ],
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "FORCE"
+          ],
+          "value_type": "boolean",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token for private remote export fallback",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "keys"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "label",
+          "index": null,
+          "long": "label",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "LABEL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "keys",
+        "generate"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "keys",
+        "list"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Key id (fingerprint prefix) to export",
+          "hidden": false,
+          "id": "key_id",
+          "index": null,
+          "long": "key-id",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "KEY_ID"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Output file (defaults to stdout if omitted)",
+          "hidden": false,
+          "id": "out",
+          "index": null,
+          "long": "out",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "OUT"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "keys",
+        "export"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "namespace"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "NAMESPACE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "label",
+          "index": null,
+          "long": "label",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "LABEL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Path to a file containing the public key (SSH, PEM, or raw base64). If omitted, read from stdin",
+          "hidden": false,
+          "id": "pubkey",
+          "index": null,
+          "long": "pubkey",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PUBKEY"
+          ],
+          "value_type": "path",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "namespace",
+        "add-signer"
+      ]
+    },
+    {
+      "aliases": [],
+      "arguments": [
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "namespace",
+          "index": null,
+          "long": "namespace",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "NAMESPACE"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": null,
+          "hidden": false,
+          "id": "signer_id",
+          "index": null,
+          "long": "signer-id",
+          "possible_values": null,
+          "required": true,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "UUID"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [],
+          "environment": "AGENTPM_TOKEN",
+          "global": false,
+          "help": "Personal Access Token (overrides env/file)",
+          "hidden": false,
+          "id": "token",
+          "index": null,
+          "long": "token",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "PAT"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Set",
+          "aliases": [],
+          "arity": "1",
+          "conflicts": [],
+          "default_values": [
+            "<build-default-registry>"
+          ],
+          "environment": "AGENTPM_BASE_URL",
+          "global": true,
+          "help": "API base URL (env: AGENTPM_BASE_URL)",
+          "hidden": false,
+          "id": "base_url",
+          "index": null,
+          "long": "base-url",
+          "possible_values": null,
+          "required": false,
+          "short": null,
+          "short_aliases": [],
+          "value_names": [
+            "BASE_URL"
+          ],
+          "value_type": "string",
+          "visible_aliases": []
+        },
+        {
+          "action": "Help",
+          "aliases": [],
+          "arity": "0",
+          "conflicts": [],
+          "default_values": [],
+          "environment": null,
+          "global": false,
+          "help": "Print help",
+          "hidden": false,
+          "id": "help",
+          "index": null,
+          "long": "help",
+          "possible_values": null,
+          "required": false,
+          "short": "h",
+          "short_aliases": [
+            "h"
+          ],
+          "value_names": [],
+          "value_type": "string",
+          "visible_aliases": []
+        }
+      ],
+      "path": [
+        "agentpm",
+        "namespace",
+        "revoke-signer"
+      ]
+    }
+  ],
+  "policy": {
+    "builtins": "help/version options at index; generated help subcommands omitted",
+    "globals": "index only; base-url build default normalized",
+    "hidden": "recorded here, excluded from public option tables; compatibility prose separate"
+  },
+  "schema_version": 1,
+  "sources": {
+    "src/commands/export.rs": "0e8af03ad4fd8ad199a37b9a4fedfe8df8e707e5deabe2c53dd4368f5c40e799",
+    "src/commands/harness.rs": "b99f386c2e8f87ef03b36313bd38c1714e3f104d7cb6cd26d6fe5eea225962a5",
+    "src/commands/init.rs": "4fcf766e7981ae3fedda818643e430b0fe5b2d5150378220926d0a4f52fb8acc",
+    "src/commands/install.rs": "3bee323a5f3b5cd1d811977e06b6e4f5e9538256645d58c007ffd04b81051d40",
+    "src/commands/keys.rs": "5c09958444d0211efb717c90d224b1253a9219266009241d3417c88b6294c5b0",
+    "src/commands/knowledge.rs": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+    "src/commands/lint.rs": "a111360e759228ecb89662d492c3be4da93fb44da2e464a9110a4beeb849d6c4",
+    "src/commands/login.rs": "9f9c757397d007bf063877f548787c78ee065267537d785a0e46c0edd76c7029",
+    "src/commands/memory.rs": "f39637b80784aebd29adc86434baa4614ecc7009f0f525af7d99407f2a38e071",
+    "src/commands/mod.rs": "6981649d0e63ab1ed331c71f91fcf4b876cdf3c52d149ef20aa43bfe66ab51ef",
+    "src/commands/namespace.rs": "0eb9993c21d6ac9a9d0e2c61b974983e9e6e656354c495c8906264102190581d",
+    "src/commands/new.rs": "c26e455b79f775b69c414186e0f46eb456d24fcad847223ea4019833972dba30",
+    "src/commands/package.rs": "f9c47289b8da71803d21a619b3e2f4d80591352bf334e6ebc4c9041532b1463e",
+    "src/commands/publish.rs": "bb5e353d76ed8ee2fb201a4cdcfe338dd0927be197a5eb42342502e6e60c14cf",
+    "src/commands/run.rs": "b4f586a1a945b389b609450190bc8174fba6b9957bb888c103d2b92084ee2e94",
+    "src/commands/serve.rs": "7f1710ce9685b0ee20e5bd97eb0212c0c68c5ba7e63648e92caa644393988794",
+    "src/commands/whoami.rs": "067b79b99ebc5a3ce72b6af26d9869f254ec96cc3fb9bec4d429b62280878fd6",
+    "src/main.rs": "e3bc2511e2edf845656becccbb8aca3635db4ddb67a6c55c3d82e4249909c000"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "cli_head": "6b7308c9043c8a7cf8d258a4c87787fb303a775b",
+  "registry_head": "a1534564e9b7515ad03ab43e7ab20d03f6cff6a3",
+  "web_head": "dd3a26433032429ee0bc7b75ffcb6bc8e8ab0c21",
+  "cli_version": "0.1.48",
+  "runtime": "macOS arm64",
+  "source_parity": {
+    "crates/agentpm-cli/src/main.rs": {
+      "sha256": "e3bc2511e2edf845656becccbb8aca3635db4ddb67a6c55c3d82e4249909c000",
+      "same_as_v0_1_48": true
+    },
+    "crates/agentpm-cli/src/commands/whoami.rs": {
+      "sha256": "067b79b99ebc5a3ce72b6af26d9869f254ec96cc3fb9bec4d429b62280878fd6",
+      "same_as_v0_1_48": true
+    },
+    "crates/agentpm-cli/src/commands/knowledge.rs": {
+      "sha256": "3b7e9b70b29c822f0582b610a41c50f5ac1bc79ce49a5b69f91b312e3f7c767e",
+      "same_as_v0_1_48": true
+    },
+    "crates/agentpm-cli/src/commands/package.rs": {
+      "sha256": "f9c47289b8da71803d21a619b3e2f4d80591352bf334e6ebc4c9041532b1463e",
+      "same_as_v0_1_48": true
+    },
+    "crates/agentpm-cli/src/auth.rs": {
+      "sha256": "b3df5661823d4c7849a6d4a52b044a32ce481466230b4b49d9a3641875113fc5",
+      "same_as_v0_1_48": true
+    }
+  },
+  "scope": "Pilot references only; test changes are local candidate work, not a new release.",
+  "working_file_hashes": {
+    "agentpm/crates/agentpm-cli/src/help_tests.rs": "e1a5236ad6dad7f13ed2dc6b265ac9fbca5287c182dc168de4fecc37fc3fed83",
+    "agentpm/crates/agentpm-cli/tests/ci_publishing.rs": "d2592ef7196224347e03bf4c9d7a2903ff09c8c1927b8ec352fc681afce364fc",
+    "agentpm-api/docs/v0.2/docs.manifest.json": "40c043a72f5c895a6726a3a6da826aa9cb8b1f440e144f00f80679647aaee50d",
+    "agentpm-api/docs/v0.2/reference/cli.mdx": "fd9389af0207b4b738ab42f8e89dd6729577f0045af386adae6cb5935b831ad6",
+    "agentpm-api/docs/v0.2/reference/cli/whoami.mdx": "092141d929d61a82cd87fd4083d882c60512bad2b95f75c608eced652c30b4d3",
+    "agentpm-api/docs/v0.2/reference/cli/knowledge.mdx": "a13b1f45240fb67c7c5bc0f229663b7e090846a10b96f5e66ceed5bb6a063e31",
+    "agentpm-api/docs/v0.2/reference/cli/package.mdx": "2aada967ba335d2d04b324fabcd6719de774022ff45f526262f60a224b744a9c",
+    "agentpm-web/src/components/docs/DocsPlatform.test.tsx": "878fcc252857440e83589b7508f0ab861d4d1d2fe570b941c86fc474b81aa776",
+    "agentpm-web/src/test-fixtures/m17b/edition.json": "ffc2683567d865f31b622cecec01078e055da9821faa445183b70e7f51f1e8e2"
+  }
+}

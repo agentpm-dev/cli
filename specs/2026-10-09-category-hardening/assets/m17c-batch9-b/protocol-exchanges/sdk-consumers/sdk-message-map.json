@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "scope": "Builder projection registry: actual Node capture; IDs and values unchanged; ordering only puts protocol/version first",
+  "origin": {
+    "capture_file": "authored-node.frames.jsonl",
+    "capture_sha256": "e2340d28be3d2c040859fda25676b5bba3fc0f8794609894b4c3c01dd0b2bed3",
+    "runtime_receipt": "authored-summary.json",
+    "fixture": "Deterministic local callbacks, published SDK0.1.18 and released CLI0.1.48; no invented messages or values"
+  },
+  "reader_note": "Wire frames include protocol/version/kind; sdk_delivery.value is separately labeled and is not a wire frame. Selected-field projections omit fields without changing retained names or values. IDs are captured opaque values, not caller-generated constants to depend on.",
+  "messages": [
+    {
+      "key": "initialize.request",
+      "sdk_call": "client.initialize()",
+      "sender": "Application SDK",
+      "recipient": "Harness CLI",
+      "kind": "request",
+      "caption": "Application SDK → Harness CLI — request",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 1,
+        "capture_sequence": 1,
+        "raw_file": "authored-node-sdk-to-cli.jsonl",
+        "raw_line": 1,
+        "raw_line_sha256": "024d5d80f4155abf7507074766b3371107c7717b1cb10edf6f536c9f1dfcfd1a"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-1",
+        "method": "initialize",
+        "payload": {}
+      }
+    },
+    {
+      "key": "initialize.response",
+      "sdk_call": "client.initialize()",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "response",
+      "caption": "Harness CLI → Application SDK — response",
+      "projection": "selected fields",
+      "omitted_json_pointers": [
+        "/payload/mcp_exports",
+        "/payload/preflight/apds",
+        "/payload/preflight/diagnostics",
+        "/payload/preflight/harness_support",
+        "/payload/preflight/local_readiness",
+        "/payload/preflight/mcp_exports",
+        "/payload/preflight/mcp_imports",
+        "/payload/preflight/supported_standards"
+      ],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 3,
+        "capture_sequence": 3,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 2,
+        "raw_line_sha256": "666baea0115d3c4b0d1ac58e10a82772b0055ebae48fc6deb915391eba330ca1"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-1",
+        "payload": {
+          "session": {
+            "protocol": "agentpm-harness-machine",
+            "version": 1
+          },
+          "preflight": {
+            "status": "ready"
+          },
+          "required_host_services": [
+            {
+              "registry_id": "session-model",
+              "role": "model"
+            },
+            {
+              "registry_id": "session-hook",
+              "role": "hook"
+            },
+            {
+              "registry_id": "controller",
+              "role": "approval"
+            }
+          ]
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK return object — selected outer-payload fields; not a wire envelope",
+        "source_json_pointer": "/payload",
+        "value_kind": "return object",
+        "projection": "selected fields",
+        "value": {
+          "session": {
+            "protocol": "agentpm-harness-machine",
+            "version": 1
+          },
+          "preflight": {
+            "status": "ready"
+          },
+          "required_host_services": [
+            {
+              "registry_id": "session-model",
+              "role": "model"
+            },
+            {
+              "registry_id": "session-hook",
+              "role": "hook"
+            },
+            {
+              "registry_id": "controller",
+              "role": "approval"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "preflight.request",
+      "sdk_call": "client.preflight()",
+      "sender": "Application SDK",
+      "recipient": "Harness CLI",
+      "kind": "request",
+      "caption": "Application SDK → Harness CLI — request",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 10,
+        "capture_sequence": 10,
+        "raw_file": "authored-node-sdk-to-cli.jsonl",
+        "raw_line": 5,
+        "raw_line_sha256": "7df99fc361b0388ee64b4be3d4ef12792d5b8f12daa3ff99d9b77e434515f79a"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-5",
+        "method": "preflight",
+        "payload": {}
+      }
+    },
+    {
+      "key": "preflight.response",
+      "sdk_call": "client.preflight()",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "response",
+      "caption": "Harness CLI → Application SDK — response",
+      "projection": "selected fields",
+      "omitted_json_pointers": [
+        "/payload/mcp_exports",
+        "/payload/report/apds",
+        "/payload/report/diagnostics",
+        "/payload/report/mcp_exports",
+        "/payload/report/mcp_imports"
+      ],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 11,
+        "capture_sequence": 11,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 6,
+        "raw_line_sha256": "8a15a63bb62b4321618fe7c241fa2909fae62f4c7ebbdf96691bddc8f0c90941"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-5",
+        "payload": {
+          "report": {
+            "status": "ready",
+            "supported_standards": [
+              {
+                "id": "agentpm",
+                "version": "1.0.0"
+              }
+            ],
+            "harness_support": "supported",
+            "local_readiness": "ready"
+          }
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK return object — selected outer-payload fields, including nested report",
+        "source_json_pointer": "/payload",
+        "value_kind": "return object",
+        "projection": "selected fields",
+        "value": {
+          "report": {
+            "status": "ready",
+            "supported_standards": [
+              {
+                "id": "agentpm",
+                "version": "1.0.0"
+              }
+            ],
+            "harness_support": "supported",
+            "local_readiness": "ready"
+          }
+        }
+      }
+    },
+    {
+      "key": "start_run.request",
+      "sdk_call": "client.run() / client.startRun()",
+      "sender": "Application SDK",
+      "recipient": "Harness CLI",
+      "kind": "request",
+      "caption": "Application SDK → Harness CLI — request",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 12,
+        "capture_sequence": 12,
+        "raw_file": "authored-node-sdk-to-cli.jsonl",
+        "raw_line": 6,
+        "raw_line_sha256": "680cd1ae0c3dbfe15411356705afb3bc6e49396001a4ad76f6a68187bedd7c50"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-6",
+        "method": "start_run",
+        "payload": {
+          "input": "Check this local SDK host."
+        }
+      }
+    },
+    {
+      "key": "start_run.response",
+      "sdk_call": "client.run() / client.startRun()",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "response",
+      "caption": "Harness CLI → Application SDK — response",
+      "projection": "selected fields",
+      "omitted_json_pointers": [
+        "/payload/report/action_summaries",
+        "/payload/report/agent",
+        "/payload/report/approval_summary",
+        "/payload/report/cancellation_summary",
+        "/payload/report/checkpoint_summaries",
+        "/payload/report/consumer_context",
+        "/payload/report/diagnostics",
+        "/payload/report/duration_ms",
+        "/payload/report/ended_at",
+        "/payload/report/error_count",
+        "/payload/report/knowledge_summaries",
+        "/payload/report/loop_package",
+        "/payload/report/mcp_summaries",
+        "/payload/report/memory_summaries",
+        "/payload/report/phase_summaries",
+        "/payload/report/preflight_status",
+        "/payload/report/repair_count",
+        "/payload/report/report_version",
+        "/payload/report/retry_count",
+        "/payload/report/runtime",
+        "/payload/report/runtime_sources",
+        "/payload/report/scope_summaries",
+        "/payload/report/started_at",
+        "/payload/report/terminal_output",
+        "/payload/report/tool_summaries",
+        "/payload/report/trace_path",
+        "/payload/report/usage"
+      ],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 70,
+        "capture_sequence": 70,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 57,
+        "raw_line_sha256": "c99cc03a5b90cbd1890c93a122c3cf9ae3485b4ff95c11dbf0b880f006e25500"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-6",
+        "payload": {
+          "status": "ended",
+          "output": "[redacted]",
+          "report": {
+            "session_id": "sess-18f30de7926c37a0-2",
+            "run_id": "run-18f30de792908880-3",
+            "terminal_status": "ended"
+          }
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK Run result — selected outer-payload fields; not a wire envelope",
+        "source_json_pointer": "/payload",
+        "value_kind": "return object",
+        "projection": "selected fields",
+        "value": {
+          "status": "ended",
+          "output": "[redacted]",
+          "report": {
+            "session_id": "sess-18f30de7926c37a0-2",
+            "run_id": "run-18f30de792908880-3",
+            "terminal_status": "ended"
+          }
+        }
+      }
+    },
+    {
+      "key": "run_completed.event",
+      "sdk_call": "client.waitForEvent() / client.wait_for_event(); no wire request",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "event",
+      "caption": "Harness CLI → Application SDK — event",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 68,
+        "capture_sequence": 68,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 55,
+        "raw_line_sha256": "3fbd481b1b65e21b182b5f9068ab67e492545949a106bfbdc6903682311609f0"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "event",
+        "method": "harness_event",
+        "payload": {
+          "event_id": "evt-sess-18f30de7926c37a0-2-42",
+          "event_type": "run_completed",
+          "payload": {
+            "output": "[redacted]",
+            "payload_type": "terminal",
+            "status": "ended"
+          },
+          "run_id": "run-18f30de792908880-3",
+          "run_sequence": 42,
+          "schema_version": 1,
+          "session_id": "sess-18f30de7926c37a0-2",
+          "session_sequence": 42,
+          "timestamp": "2026-12-20T19:46:04.504684Z"
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK event value — the complete outer payload; its nested payload remains tagged event data",
+        "source_json_pointer": "/payload",
+        "value_kind": "structured event",
+        "projection": "complete value",
+        "value": {
+          "event_id": "evt-sess-18f30de7926c37a0-2-42",
+          "event_type": "run_completed",
+          "payload": {
+            "output": "[redacted]",
+            "payload_type": "terminal",
+            "status": "ended"
+          },
+          "run_id": "run-18f30de792908880-3",
+          "run_sequence": 42,
+          "schema_version": 1,
+          "session_id": "sess-18f30de7926c37a0-2",
+          "session_sequence": 42,
+          "timestamp": "2026-12-20T19:46:04.504684Z"
+        }
+      }
+    },
+    {
+      "key": "shutdown.request",
+      "sdk_call": "client.shutdown()",
+      "sender": "Application SDK",
+      "recipient": "Harness CLI",
+      "kind": "request",
+      "caption": "Application SDK → Harness CLI — request",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 71,
+        "capture_sequence": 71,
+        "raw_file": "authored-node-sdk-to-cli.jsonl",
+        "raw_line": 14,
+        "raw_line_sha256": "770fbd495745336c740490a3dfc7785459363c8900f01cfb49b1c033d92e6d24"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "sdk-7",
+        "method": "shutdown",
+        "payload": {}
+      }
+    },
+    {
+      "key": "shutdown.response",
+      "sdk_call": "client.shutdown()",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "response",
+      "caption": "Harness CLI → Application SDK — response",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 72,
+        "capture_sequence": 72,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 58,
+        "raw_line_sha256": "f8006e3c8cbe471ccf0e1ebf78e9ff415d195d982ebfa227ec54da4421114ffe"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "sdk-7",
+        "payload": {
+          "shutdown": true
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK return object — outer payload",
+        "source_json_pointer": "/payload",
+        "value_kind": "return object",
+        "projection": "complete value",
+        "value": {
+          "shutdown": true
+        }
+      }
+    },
+    {
+      "key": "approval.request",
+      "sdk_call": "client.onApproval() / client.on_approval() handler invocation",
+      "sender": "Harness CLI",
+      "recipient": "Application SDK",
+      "kind": "request",
+      "caption": "Harness CLI → Application SDK — request",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 32,
+        "capture_sequence": 32,
+        "raw_file": "authored-node-cli-to-sdk.jsonl",
+        "raw_line": 24,
+        "raw_line_sha256": "cf157354deb55b5c62ad94da18e91f3899fffa628b1d96601ec901d2c250a547"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "request",
+        "id": "host-approval-controller-3",
+        "method": "host_service",
+        "payload": {
+          "method": "request_approval",
+          "payload": {
+            "checkpoint": {
+              "before_phase": "act",
+              "id": "approve-next-action",
+              "on_reject": "reason",
+              "type": "approval"
+            }
+          },
+          "registry_id": "controller",
+          "role": "approval"
+        }
+      },
+      "sdk_delivery": {
+        "label": "SDK callback input — inner approval payload only; the SDK retains the outer correlation ID",
+        "source_json_pointer": "/payload/payload",
+        "value_kind": "callback input",
+        "projection": "complete value",
+        "value": {
+          "checkpoint": {
+            "before_phase": "act",
+            "id": "approve-next-action",
+            "on_reject": "reason",
+            "type": "approval"
+          }
+        }
+      }
+    },
+    {
+      "key": "approval.response",
+      "sdk_call": "SDK reply after the approval handler returns",
+      "sender": "Application SDK",
+      "recipient": "Harness CLI",
+      "kind": "response",
+      "caption": "Application SDK → Harness CLI — response",
+      "projection": "complete frame",
+      "omitted_json_pointers": [],
+      "source": {
+        "capture_file": "authored-node.frames.jsonl",
+        "capture_record_line": 33,
+        "capture_sequence": 33,
+        "raw_file": "authored-node-sdk-to-cli.jsonl",
+        "raw_line": 9,
+        "raw_line_sha256": "0874b931af714829fc87b625d15316833f23bc7f1ca8c209cb8dc56eb5ace38e"
+      },
+      "wire_frame": {
+        "protocol": "agentpm-harness-machine",
+        "version": 1,
+        "kind": "response",
+        "id": "host-approval-controller-3",
+        "payload": {
+          "decision": "approve"
+        }
+      }
+    }
+  ]
+}

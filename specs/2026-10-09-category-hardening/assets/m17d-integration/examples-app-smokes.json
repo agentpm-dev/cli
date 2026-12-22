@@ -1,0 +1,463 @@
+[
+  {
+    "argv": ["uv", "sync", "--python", "3.11"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 532ms\nDownloading openai (2.7MiB)\nDownloading langsmith (1.2MiB)\n Downloaded langsmith\n Downloaded openai\nPrepared 14 packages in 491ms\nInstalled 48 packages in 61ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.1\n + langchain-core==1.9.6\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.2\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.19\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n"
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "@zack/devwork-copilot@0.1.11",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "@zack/devwork-copilot@0.1.11",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-c",
+      "import importlib.metadata; print(importlib.metadata.version('agentpm'))"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["uv", "sync", "--python", "3.11"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-ops-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 50 packages in 11ms\nInstalled 48 packages in 59ms\n + agentpm==0.1.18\n + annotated-types==0.8.0\n + anyio==4.16.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + distro==1.9.0\n + h11==0.16.0\n + httpcore==1.0.9\n + httpcore2==2.18.1\n + httpx==0.29.0\n + httpx2==2.18.1\n + idna==3.22\n + jiter==0.21.0\n + jsonpatch==1.49\n + jsonpointer==3.12\n + langchain==1.7.1\n + langchain-core==1.9.6\n + langchain-openai==1.8.11\n + langchain-protocol==0.0.22\n + langgraph==1.3.5\n + langgraph-checkpoint==4.4.1\n + langgraph-prebuilt==1.2.0\n + langgraph-sdk==0.4.17\n + langsmith==0.18.2\n + meteorjson==3.13.0\n + openai==3.74.1\n + ormsgpack==1.13.1\n + packaging==26.4\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-dotenv==1.2.4\n + pyyaml==6.0.5\n + regex==2026.12.19\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + semver==3.2.2\n + sniffio==1.3.1\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.1\n + uuid-utils==1.3.0\n + websockets==17.4\n + xxhash==4.1.0\n + zstandard==0.26.0\n"
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-ops-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-ops-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-ops-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-c",
+      "import importlib.metadata; print(importlib.metadata.version('agentpm'))"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-ops-python",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "test"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 test /private/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node\n> node --test\n\nTAP version 13\n# Subtest: research assistant loads direct tools and local skills from the generated manifest\nok 1 - research assistant loads direct tools and local skills from the generated manifest\n  ---\n  duration_ms: 2.097917\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 48.3265\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "build"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 build /private/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 8.57 KB\nESM \u26a1\ufe0f Build success in 257ms\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "node",
+      "--input-type=module",
+      "-e",
+      "import {createRequire} from 'node:module'; console.log(createRequire(import.meta.url)('@agentpm/sdk/package.json').version)"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["uv", "sync", "--python", "3.11"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-support-assistant-workspace",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 4ms\nInstalled 4 packages in 2ms\n + agentpm==0.1.18\n + click==8.5.1\n + python-dotenv==1.2.4\n + semver==3.2.2\n"
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-support-assistant-workspace",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-support-assistant-workspace",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-support-assistant-workspace",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-c",
+      "import importlib.metadata; print(importlib.metadata.version('agentpm'))"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-support-assistant-workspace",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "test"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider",
+    "exit_code": 0,
+    "stdout": "\n> app-harness-embedding-provider@0.1.0 test /private/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 535.768667\n  ...\n# Subtest: scaffold includes the hosted embedding provider files\nok 2 - scaffold includes the hosted embedding provider files\n  ---\n  duration_ms: 0.663791\n  ...\n# Subtest: standalone Harness config maps docs embeddings to the process provider\nok 3 - standalone Harness config maps docs embeddings to the process provider\n  ---\n  duration_ms: 0.496042\n  ...\n# Subtest: SDK Harness config maps docs embeddings to the host provider\nok 4 - SDK Harness config maps docs embeddings to the host provider\n  ---\n  duration_ms: 0.171625\n  ...\n# Subtest: credentials stay out of the Harness config\nok 5 - credentials stay out of the Harness config\n  ---\n  duration_ms: 0.1615\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 572.21825\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "build"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider",
+    "exit_code": 0,
+    "stdout": "\n> app-harness-embedding-provider@0.1.0 build /private/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.98 KB\nESM \u26a1\ufe0f Build success in 11ms\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "node",
+      "--input-type=module",
+      "-e",
+      "import {createRequire} from 'node:module'; console.log(createRequire(import.meta.url)('@agentpm/sdk/package.json').version)"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-embedding-provider",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "test"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "\n> app-harness-sdk-host-node@0.1.0 test /private/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node\n> node --test tests/*.mjs\n\nTAP version 13\n# Subtest: loads .env.local and preserves a terminal CLI override\nok 1 - loads .env.local and preserves a terminal CLI override\n  ---\n  duration_ms: 207.144125\n  ...\n# Subtest: scaffold includes the Harness SDK host files\nok 2 - scaffold includes the Harness SDK host files\n  ---\n  duration_ms: 0.611083\n  ...\n# Subtest: Harness config uses host implementations for model, Hook, and approvals\nok 3 - Harness config uses host implementations for model, Hook, and approvals\n  ---\n  duration_ms: 0.235375\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 240.695834\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "build"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "\n> app-harness-sdk-host-node@0.1.0 build /private/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node\n> tsup src/main.ts --out-dir dist --format esm --clean\n\nCLI Building entry: src/main.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2022\nCLI Cleaning output folder\nESM Build start\nESM dist/main.js 6.84 KB\nESM \u26a1\ufe0f Build success in 9ms\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "node",
+      "--input-type=module",
+      "-e",
+      "import {createRequire} from 'node:module'; console.log(createRequire(import.meta.url)('@agentpm/sdk/package.json').version)"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["uv", "sync", "--python", "3.11"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 5 packages in 4ms\nInstalled 3 packages in 2ms\n + agentpm==0.1.18\n + python-dotenv==1.2.4\n + semver==3.2.2\n"
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/tmp/agentpm-m17d/cli-installed/bin/agentpm",
+      "install",
+      "--frozen",
+      "--require-signature",
+      "--require-attestation"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-c",
+      "import importlib.metadata; print(importlib.metadata.version('agentpm'))"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "0.1.18\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "app.sdk_smoke",
+      "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-devwork-python",
+    "exit_code": 0,
+    "stdout": "{\"agent\": \"0.1.11\", \"tool\": \"@zack/summarize-text@0.1.11\", \"output\": {\"error\": {\"code\": \"INPUT_MISSING_API_KEY\", \"message\": \"OPENAI_API_KEY is not set\"}, \"ok\": false}}\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["pnpm", "sdk:smoke"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node",
+    "exit_code": 0,
+    "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 sdk:smoke /private/tmp/agentpm-m17d/agentpm-examples/agent-app-research-node\n> tsx src/sdk-smoke.ts\n\n{\"skill\":\"0.1.1\",\"tool\":\"@zack/summarize-text@0.1.11\",\"output\":{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}}\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "pnpm",
+      "dev",
+      "--",
+      "Use this SDK-hosted Harness example to inspect the generated workspace."
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node",
+    "exit_code": 0,
+    "stdout": "\n> app-harness-sdk-host-node@0.1.0 dev /private/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node\n> tsx src/main.ts -- 'Use this SDK-hosted Harness example to inspect the generated workspace.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f36f0a53ffad88-3\n[event] phase_started run-18f36f0a53ffad88-3\n[event] phase_result_ready run-18f36f0a53ffad88-3\n[event] approval_requested run-18f36f0a53ffad88-3\n[event] approval_approved run-18f36f0a53ffad88-3\n[event] phase_started run-18f36f0a53ffad88-3\n[event] phase_result_ready run-18f36f0a53ffad88-3\n[event] phase_started run-18f36f0a53ffad88-3\n[event] phase_result_ready run-18f36f0a53ffad88-3\n[event] run_completed run-18f36f0a53ffad88-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-node/.agentpm-state/runs/run-18f36f0a53ffad88-3/events.jsonl\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "uv",
+      "run",
+      "python",
+      "-m",
+      "app.main",
+      "Use this SDK-hosted Harness example to inspect the generated workspace."
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python",
+    "exit_code": 0,
+    "stdout": "Harness session initialized\nPreflight status: ready\n[event] run_started run-18f36f0a5cc41008-3\n[event] phase_started run-18f36f0a5cc41008-3\n[event] phase_result_ready run-18f36f0a5cc41008-3\n[event] approval_requested run-18f36f0a5cc41008-3\n[event] approval_approved run-18f36f0a5cc41008-3\n[event] phase_started run-18f36f0a5cc41008-3\n[event] phase_result_ready run-18f36f0a5cc41008-3\n[event] phase_started run-18f36f0a5cc41008-3\n[event] phase_result_ready run-18f36f0a5cc41008-3\n[event] run_completed run-18f36f0a5cc41008-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private/tmp/agentpm-m17d/agentpm-examples/app-harness-sdk-host-python/.agentpm-state/runs/run-18f36f0a5cc41008-3/events.jsonl\n",
+    "stderr": ""
+  }
+]

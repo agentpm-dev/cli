@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15T03:20:31.608190+00:00",
+  "cli_build": "Local corrected CLI build; not an already released binary",
+  "binary_sha256": "dff3db562242b72626c788055b9daa1b5341c5e7581594cbfe01f9c2c04d3a08",
+  "recipe_sha256": "cc4bc413ca488db5f41ed9c0169b0eddcc9f0b7ece72c8b06592c5f8f014e988",
+  "steps": [
+    {
+      "step": "scaffold",
+      "command": "agentpm new @zack/cli-automation-worker@0.1.1 my-project --var project_name=my-project --var 'workflow_label=Daily Brief'\ncd my-project",
+      "exit_code": 0
+    },
+    {
+      "step": "prepare-1",
+      "command": "agentpm lint\npython3 -m unittest discover -s tests -p 'test_*.py'",
+      "exit_code": 0
+    },
+    {
+      "step": "prepare-2",
+      "command": "cat sample-inputs/daily-notes.md",
+      "exit_code": 0
+    },
+    {
+      "step": "run",
+      "command": "bash scripts/run-daily-brief.sh",
+      "exit_code": 0
+    },
+    {
+      "step": "inspect",
+      "command": "cat outputs/daily-brief.md",
+      "exit_code": 0
+    }
+  ],
+  "no_second_install": true,
+  "workspace": "<temporary-project-parent>",
+  "cli_version": "agentpm 0.1.48",
+  "environments_ready_after_new": [
+    ".agentpm/runtimes/python/zack/summarize-text/0.1.11/aarch64-apple-darwin/0ba4c20cd75692206d8afd5b499a3409c3d7d2f1e4761712154c4ff81250ed46/ready.json"
+  ],
+  "output_sha256": "49302c801e1dbcec6fc91dea88393bd5f50f884f9451fa543f404a8568da4c30",
+  "cli_source_revision": "038e6c5e88c56fe69b90b4f59e113db1a27997e9",
+  "runtime_patch_sha256": "055ca986744c44eca1131ca3b80c85f6d84b51c2f197a11162d564ca8377a973",
+  "recorded_binary_matches_current_build": true
+}

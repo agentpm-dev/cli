@@ -1,0 +1,47 @@
+{
+  "findings": {
+    "2": "Removed shadowing mypy.ini; default discovery reads pyproject.toml, Python 3.11 and strict mode. Type-only source cleanup preserves API/runtime behavior.",
+    "3": "Added all six omitted docs test modules to the existing release-contract CI step. No uncovered test_docs_* module remains.",
+    "privacy_link": "Normalized staged Security Privacy Policy URL to the canonical non-www host; compiler-owned website fixture refreshed."
+  },
+  "python_sdk_suites": {
+    "311": {
+      "passed": 121,
+      "skipped": 2,
+      "log_sha256": "1cb0e538ed57739e0af330256b804c0c73a4937267ed5df93a8f519a19a43198"
+    },
+    "312": {
+      "passed": 121,
+      "skipped": 2,
+      "log_sha256": "1cb0e538ed57739e0af330256b804c0c73a4937267ed5df93a8f519a19a43198"
+    }
+  },
+  "mypy": {
+    "default_discovery": "pyproject.toml",
+    "target": "3.11",
+    "strict": true,
+    "locked_checker": "1.17.1",
+    "precommit_checker": "1.11.2",
+    "both_passed": true,
+    "source_files_checked": 7,
+    "mutation_receipt": "mypy-config-regressions.json"
+  },
+  "registry_docs": {
+    "newly_selected_modules": 6,
+    "tests_passed": 54,
+    "subtests_passed": 4,
+    "with_content_checks": {
+      "tests_passed": 59,
+      "subtests_passed": 220
+    },
+    "total_docs_modules_selected_somewhere": 16,
+    "unselected_modules": []
+  },
+  "website_fixture_digest": "fd833f73af8d814540fdadea56cc019aa623aa5b1f73511b720f7c1a7db1fdac",
+  "independent_rereview": "passed",
+  "hosted_ci": "passed",
+  "rereview_confirmed_on": "2026-12-21",
+  "additional_findings": [],
+  "ci_confirmed_on": "2026-12-21",
+  "milestone_status": "complete"
+}

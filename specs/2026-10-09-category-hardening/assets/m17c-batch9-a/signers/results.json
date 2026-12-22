@@ -1,0 +1,115 @@
+{
+  "boundary": "Real profile components, synthetic authorized account data; clipboard intercepted; API writes denied. No real account/signer/credential mutation.",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "keyboardCopy": true,
+      "visibleCopyFeedback": true,
+      "failureAndRetry": true,
+      "exactSignerId": true,
+      "distinctFingerprint": true,
+      "correctCommand": true,
+      "noOverflow": true,
+      "axe": []
+    }
+  ],
+  "mutations": [],
+  "actualCliParserHelp": true
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "pnpm",
+      "exec",
+      "prettier",
+      "--config",
+      ".prettierrc",
+      "--check",
+      "<agentpm-project>/agentpm-examples/agent-packages/ops-python/README.md",
+      "<agentpm-project>/agentpm-examples/agent-packages/ops-python/agent.json",
+      "<agentpm-project>/agentpm-examples/loop-packages/incident-response-loop/README.md",
+      "<agentpm-project>/agentpm-examples/loop-packages/incident-response-loop/agent.json",
+      "<agentpm-project>/agentpm-examples/profile-packages/incident-operator-style/README.md",
+      "<agentpm-project>/agentpm-examples/profile-packages/incident-operator-style/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-mcp-bridge/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-mcp-bridge/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-mcp-bridge/template/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-provider-lab/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-provider-lab/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-provider-lab/template/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-provider-lab/template/runtime/reference-memory-runtime.mjs",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-sdk-host-python/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-sdk-host-python/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-sdk-host-python/template/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/support-assistant-workspace/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/support-assistant-workspace/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/support-assistant-workspace/template/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/triage-worker-python/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/triage-worker-python/agent.json",
+      "<agentpm-project>/agentpm-examples/template-packages/triage-worker-python/template/README.md",
+      "<agentpm-project>/agentpm-examples/template-packages/harness-provider-lab/template/tests/memory-version.mjs"
+    ],
+    "exit": 0,
+    "output": "Checking formatting...\nAll matched files use Prettier code style!\n"
+  },
+  {
+    "command": [
+      "/tmp/agentpm-m17c-batch5-quality/bin/python",
+      "-m",
+      "black",
+      "--check",
+      "<agentpm-project>/agentpm-examples/template-packages/support-assistant-workspace/template/app/main.py",
+      "<agentpm-project>/agentpm-examples/template-packages/triage-worker-python/template/app/tooling.py",
+      "<agentpm-project>/agentpm-examples/template-packages/triage-worker-python/template/tests/test_scaffold.py"
+    ],
+    "exit": 0,
+    "output": "All done! \u2728 \ud83c\udf70 \u2728\n3 files would be left unchanged.\n"
+  }
+]

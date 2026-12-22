@@ -1,0 +1,102 @@
+[
+  {
+    "source": "run/mcp",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-mcp-bridge"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://agentpackagemanager.com/tools/849fa5c9-b1c2-40f2-9152-27d5f503d3a4/v0.1.2/overview"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/cli/serve"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://developers.openai.com/codex/mcp/"
+  },
+  {
+    "source": "run/mcp",
+    "href": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/mcp",
+    "href": "/docs/v0.2/run/providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/configure-harness"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/components/memory#what-the-reference-harness-supports"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node#3-host-harness-from-node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python#3-host-harness-from-python"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/app-harness-provider-lab"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://www.npmjs.com/package/@agentpm/sdk"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://agentpackagemanager.com/loops/29e07d82-7f2e-4f11-a89a-69d37c103f01/v0.1.0/overview"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/knowledge-packages/m13-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/knowledge-packages/m13-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/tree/main/memory-packages/m16-reference-providers"
+  },
+  {
+    "source": "run/providers",
+    "href": "https://github.com/agentpm-dev/agentpm-examples/blob/main/memory-packages/m16-reference-providers/README.md"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/node"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/run/python"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-config"
+  },
+  {
+    "source": "run/providers",
+    "href": "/docs/v0.2/reference/harness-protocols"
+  }
+]

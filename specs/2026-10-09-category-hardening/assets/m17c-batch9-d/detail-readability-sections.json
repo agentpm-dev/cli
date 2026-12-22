@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "request": "Retain technical detail while restructuring disclosure bodies",
+  "rewritten_sections": [
+    "Author locks, archive metadata and version compatibility",
+    "Environment identity, isolation and installation bounds",
+    "Classification, explicit file collection and binary diagnostics",
+    "How the portable dependency set is resolved",
+    "Managed uv version, cache and overrides",
+    "Portable resolution fields and an illustrative JSON shape",
+    "Required hosts, proxies, caches and offline preparation"
+  ],
+  "actual_resolution_packages": 5,
+  "shown_package": "pydantic",
+  "shown_version": "2.14.4",
+  "boundaries": "No runtime, schema, source archive or approved non-D page changes."
+}

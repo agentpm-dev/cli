@@ -1,0 +1,384 @@
+{
+  "cli_version": "0.1.48",
+  "cli_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "receipts": [
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "knowledge",
+        "--name",
+        "team-guide",
+        "--mode",
+        "context"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/team-guide/agent.json\nCreated /private$WORKSPACE/team-guide/README.md\nCreated /private$WORKSPACE/team-guide/knowledge/docs/context.md\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-guide@0.1.0\nMode: context\nDocuments: 2\nTotal bytes: 240\nContent hash: sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build\": {\n    \"content_hash\": \"sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f\",\n    \"document_count\": 2,\n    \"total_bytes\": 240\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private$WORKSPACE/team-guide/./agent.json\",\n  \"mode\": \"context\",\n  \"name\": \"team-guide\",\n  \"package_root\": \"/private$WORKSPACE/team-guide\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/team-guide-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 b0334c1a0c78269a57833acf9b65a05186aa4d1dff2307d7019a7b92b69b5ed1)\n"
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: declared path does not exist: /private$WORKSPACE/team-guide/knowledge/docs/review-checklist.md\n\nCaused by:\n    No such file or directory (os error 2)\n"
+    },
+    {
+      "workspace": "team-guide",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-guide@0.1.0\nMode: context\nDocuments: 2\nTotal bytes: 240\nContent hash: sha256:7618d40ceeb32eb84eb610998bee667ccd56e12e829fb839fd563c207ddd840f\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "knowledge",
+        "--name",
+        "team-search",
+        "--mode",
+        "vector"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/team-search/agent.json\nCreated /private$WORKSPACE/team-search/README.md\nCreated /private$WORKSPACE/team-search/knowledge/chunks.jsonl\nCreated /private$WORKSPACE/team-search/knowledge/sources.jsonl\nCreated /private$WORKSPACE/team-search/knowledge/embeddings\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "python3",
+        "prepare.py"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-search@0.1.0\nMode: vector\nChunks: 2\nSources: 1\nVectors: 2\nDimensions: 2\nIndex: knowledge/indexes/default\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build\": {\n    \"chunk_count\": 2,\n    \"corpus_hash\": \"sha256:663808ea3ba672ce1656235cf9f5667ae99ca7bb6718c070879cfbfd1ba49087\",\n    \"dimensions\": 2,\n    \"source_count\": 1,\n    \"vector_count\": 2,\n    \"vectors_hash\": \"sha256:a666c95f0822c64e01580063e9bb27c629d4d0534e3163a9611738599f97df2a\"\n  },\n  \"index\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"algorithm\": \"exact\",\n    \"built_at\": \"2026-12-16T18:29:54Z\",\n    \"format_version\": 1,\n    \"fresh\": true,\n    \"metadata_path\": \"/private$WORKSPACE/team-search/knowledge/indexes/default/metadata.json\",\n    \"mismatches\": [],\n    \"path\": \"knowledge/indexes/default\",\n    \"type\": \"agentpm-local\"\n  },\n  \"manifest_metadata_fresh\": true,\n  \"manifest_metadata_mismatches\": [],\n  \"manifest_path\": \"/private$WORKSPACE/team-search/./agent.json\",\n  \"mode\": \"vector\",\n  \"name\": \"team-search\",\n  \"package_root\": \"/private$WORKSPACE/team-search\",\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/team-search-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 ed35fff8e030026fee44df1903c246c8e43fe4358ade4fb1e2ced20fda44615d)\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "query.json",
+        "--top-k",
+        "1",
+        "--include-text",
+        "--include-metadata",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"mode\": \"vector\",\n  \"name\": \"team-search\",\n  \"query\": {\n    \"algorithm\": \"exact\",\n    \"include_metadata\": true,\n    \"include_text\": true,\n    \"metric\": \"cosine\",\n    \"normalized\": true\n  },\n  \"results\": [\n    {\n      \"chunk_id\": \"handoff\",\n      \"chunk_metadata\": {\n        \"section\": \"Handoffs\"\n      },\n      \"row\": 0,\n      \"score\": 1.0,\n      \"source_id\": \"team-guide\",\n      \"source_metadata\": {\n        \"id\": \"team-guide\",\n        \"title\": \"Illustrative team guide\",\n        \"uri\": \"https://example.org/team-guide\"\n      },\n      \"source_title\": \"Illustrative team guide\",\n      \"source_uri\": \"https://example.org/team-guide\",\n      \"text\": \"A handoff names the issue and next action.\"\n    }\n  ],\n  \"target\": \".\",\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "bad-query.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: query vector length 1 does not match knowledge.embedding.dimensions 2\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "bad-query.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: query vector metadata model `wrong-model` does not match knowledge.embedding.model `demo-unit-vectors`\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "query",
+        ".",
+        "--vector-json",
+        "bad-query.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: query vector norm 2.000000 is incompatible with normalized=true embedding space\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: vector file byte length must be divisible by 4: /private$WORKSPACE/team-search/knowledge/embeddings/default.f32\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: vector file float count 4 is not divisible by dimensions 3\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: chunk `handoff` references unknown source_id `missing-source`\n"
+    },
+    {
+      "workspace": "team-search",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "knowledge",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Knowledge build complete: team-search@0.1.0\nMode: vector\nChunks: 2\nSources: 1\nVectors: 2\nDimensions: 2\nIndex: knowledge/indexes/default\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "memory",
+        "--name",
+        "launch-memory"
+      ],
+      "exit": 0,
+      "stdout": "Created /private$WORKSPACE/launch-memory/agent.json\nCreated /private$WORKSPACE/launch-memory/README.md\nCreated /private$WORKSPACE/launch-memory/schemas/user-preference.schema.json\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "memory",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Memory build complete: launch-memory@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 3\nOperations: 0\nContracts: 3\nOutput: memory/contracts\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "memory",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-16T18:29:55Z\",\n    \"contract_count\": 3,\n    \"contracts_hash\": \"sha256:bb9575d330ee3eb95b8b21efecb72524b36e724eab853636d946de002fb1abd5\",\n    \"contracts_index_hash\": \"sha256:4abfe0b4227807564c957d5ba396a8f6f197358aa3a21dac7ee2f9108a3c5fc0\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:2076eb9110d8e7060dd05acea046530de86beab08a5ee713fa512444d932c785\",\n    \"source_manifest_hash\": \"sha256:f822c23b559dff67efed8cd29058124217adcd63700b342ec1f693b47cd15d68\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/entry.schema.json\",\n        \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"sequence\",\n        \"path\": \"memory/contracts/activity.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"activity\"\n      },\n      {\n        \"model\": \"collection\",\n        \"path\": \"memory/contracts/findings.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"findings\"\n      },\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/status.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"status\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"contracts\": [\n    {\n      \"available\": true,\n      \"model\": \"sequence\",\n      \"path\": \"memory/contracts/activity.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"activity\"\n    },\n    {\n      \"available\": true,\n      \"model\": \"collection\",\n      \"path\": \"memory/contracts/findings.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"findings\"\n    },\n    {\n      \"available\": true,\n      \"model\": \"document\",\n      \"path\": \"memory/contracts/status.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"status\"\n    }\n  ],\n  \"expected_build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-16T18:29:55Z\",\n    \"contract_count\": 3,\n    \"contracts_hash\": \"sha256:bb9575d330ee3eb95b8b21efecb72524b36e724eab853636d946de002fb1abd5\",\n    \"contracts_index_hash\": \"sha256:4abfe0b4227807564c957d5ba396a8f6f197358aa3a21dac7ee2f9108a3c5fc0\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:2076eb9110d8e7060dd05acea046530de86beab08a5ee713fa512444d932c785\",\n    \"source_manifest_hash\": \"sha256:f822c23b559dff67efed8cd29058124217adcd63700b342ec1f693b47cd15d68\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/entry.schema.json\",\n        \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"expected_contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"sequence\",\n        \"path\": \"memory/contracts/activity.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:bfb148cf3798d2032cfd9d9c99c4b26399e25f732e0675b4a9ffcbf22669f358\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"activity\"\n      },\n      {\n        \"model\": \"collection\",\n        \"path\": \"memory/contracts/findings.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:aa2c303881bf22f9536787c11ae60d45cd8079a5091156c972beaa77ded2e153\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"findings\"\n      },\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/status.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:f5e2dcf2e9d5015e62f80f0d7b63ed3785b48190c00014961c475322adc164fd\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"status\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"kind\": \"memory\",\n  \"memory\": {\n    \"operations\": {},\n    \"record_types\": {\n      \"entry\": {\n        \"description\": \"A short project note.\",\n        \"schema\": \"schemas/entry.schema.json\",\n        \"version\": \"1.0.0\"\n      }\n    },\n    \"scopes\": {\n      \"project\": {\n        \"description\": \"The project whose records are retained.\"\n      }\n    },\n    \"spaces\": {\n      \"activity\": {\n        \"capacity\": null,\n        \"constraints\": {\n          \"append_only\": true\n        },\n        \"description\": \"An ordered project activity log.\",\n        \"model\": \"sequence\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": {\n          \"on_expire\": \"delete\",\n          \"ttl\": \"P30D\"\n        },\n        \"retrieval\": {\n          \"modes\": [\n            \"chronological\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      },\n      \"findings\": {\n        \"capacity\": {\n          \"max_records\": 50\n        },\n        \"constraints\": null,\n        \"description\": \"Distinct research findings for the project.\",\n        \"model\": \"collection\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"filter\",\n            \"full_text\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      },\n      \"status\": {\n        \"capacity\": null,\n        \"constraints\": null,\n        \"description\": \"The current project status.\",\n        \"model\": \"document\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"key\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      }\n    }\n  },\n  \"mismatches\": [],\n  \"name\": \"launch-memory\",\n  \"source_schemas\": [\n    {\n      \"exists\": true,\n      \"path\": \"schemas/entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n    }\n  ],\n  \"status\": \"fresh\",\n  \"target\": {\n    \"build_path\": \"/private$WORKSPACE/launch-memory/memory/build.json\",\n    \"contract_index_path\": \"/private$WORKSPACE/launch-memory/memory/contracts/index.json\",\n    \"input\": \".\",\n    \"manifest_path\": \"/private$WORKSPACE/launch-memory/./agent.json\",\n    \"package_root\": \"/private$WORKSPACE/launch-memory\"\n  },\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/launch-memory-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 294310692ebb4c51ddb376a144053e835d00bef3efa7e7553174ffd105178820)\n"
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "exit": 0,
+      "stdout": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "memory",
+        "build"
+      ],
+      "exit": 0,
+      "stdout": "Memory build complete: launch-memory@0.1.0\nScopes: 1\nRecord types: 1\nSpaces: 3\nOperations: 1\nContracts: 3\nOutput: memory/contracts\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "memory",
+        "inspect",
+        ".",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-16T18:29:55Z\",\n    \"contract_count\": 3,\n    \"contracts_hash\": \"sha256:dd302bf3ec10a84997bf6a8cc7e7bbb8a33ff2fc599c7bb31d01ed0912b24098\",\n    \"contracts_index_hash\": \"sha256:1d08b0fce0da3bbe83dd3b2fdf35569e4426f4292021ecfa6459e6412de13412\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:df88a864de91e35e3095ae96258ec671ae43e1f26e5afc4ff83b342d1c1d3957\",\n    \"source_manifest_hash\": \"sha256:dc23b68c251ff767422e8375b8021d28e4f9afe0f125eba3678899c9849f1973\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/entry.schema.json\",\n        \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"sequence\",\n        \"path\": \"memory/contracts/activity.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:1170b3a2ce014741c9b3aef42518897d503e11fb1a14de00145710e422f3d7d9\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"activity\"\n      },\n      {\n        \"model\": \"collection\",\n        \"path\": \"memory/contracts/findings.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:d4446751477deda2ddea3cae4c61328e4eaf583a1db45c55a116d1c28b766049\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"findings\"\n      },\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/status.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:700b73ec26e32832cf772fca6769598e9068685ce6eac546d9e24ac9cebac2ce\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"status\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"contracts\": [\n    {\n      \"available\": true,\n      \"model\": \"sequence\",\n      \"path\": \"memory/contracts/activity.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:1170b3a2ce014741c9b3aef42518897d503e11fb1a14de00145710e422f3d7d9\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"activity\"\n    },\n    {\n      \"available\": true,\n      \"model\": \"collection\",\n      \"path\": \"memory/contracts/findings.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:d4446751477deda2ddea3cae4c61328e4eaf583a1db45c55a116d1c28b766049\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"findings\"\n    },\n    {\n      \"available\": true,\n      \"model\": \"document\",\n      \"path\": \"memory/contracts/status.entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"schema_version\": \"1.0.0\",\n      \"sha256\": \"sha256:700b73ec26e32832cf772fca6769598e9068685ce6eac546d9e24ac9cebac2ce\",\n      \"source_schema\": \"schemas/entry.schema.json\",\n      \"space\": \"status\"\n    }\n  ],\n  \"expected_build_metadata\": {\n    \"agentpm_version\": \"0.1.48\",\n    \"built_at\": \"2026-12-16T18:29:55Z\",\n    \"contract_count\": 3,\n    \"contracts_hash\": \"sha256:dd302bf3ec10a84997bf6a8cc7e7bbb8a33ff2fc599c7bb31d01ed0912b24098\",\n    \"contracts_index_hash\": \"sha256:1d08b0fce0da3bbe83dd3b2fdf35569e4426f4292021ecfa6459e6412de13412\",\n    \"format_version\": 1,\n    \"manifest_path\": \"agent.json\",\n    \"source_contract_inputs_hash\": \"sha256:df88a864de91e35e3095ae96258ec671ae43e1f26e5afc4ff83b342d1c1d3957\",\n    \"source_manifest_hash\": \"sha256:dc23b68c251ff767422e8375b8021d28e4f9afe0f125eba3678899c9849f1973\",\n    \"source_schemas\": [\n      {\n        \"path\": \"schemas/entry.schema.json\",\n        \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n      }\n    ],\n    \"source_schemas_hash\": \"sha256:67fcaa24fe57fe3e4d377097d73308d7b0d296087aa3dec7047f1889bdcd8734\",\n    \"type\": \"agentpm-memory-contracts\"\n  },\n  \"expected_contract_index\": {\n    \"contracts\": [\n      {\n        \"model\": \"sequence\",\n        \"path\": \"memory/contracts/activity.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:1170b3a2ce014741c9b3aef42518897d503e11fb1a14de00145710e422f3d7d9\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"activity\"\n      },\n      {\n        \"model\": \"collection\",\n        \"path\": \"memory/contracts/findings.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:d4446751477deda2ddea3cae4c61328e4eaf583a1db45c55a116d1c28b766049\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"findings\"\n      },\n      {\n        \"model\": \"document\",\n        \"path\": \"memory/contracts/status.entry.schema.json\",\n        \"record_type\": \"entry\",\n        \"schema_version\": \"1.0.0\",\n        \"sha256\": \"sha256:700b73ec26e32832cf772fca6769598e9068685ce6eac546d9e24ac9cebac2ce\",\n        \"source_schema\": \"schemas/entry.schema.json\",\n        \"space\": \"status\"\n      }\n    ],\n    \"format_version\": 1,\n    \"type\": \"agentpm-memory-contract-index\"\n  },\n  \"kind\": \"memory\",\n  \"memory\": {\n    \"operations\": {\n      \"refresh_status\": {\n        \"description\": \"Rewrite the current project status concisely, preserving its facts.\",\n        \"inputs\": [\n          {\n            \"record_type\": \"entry\",\n            \"space\": \"status\"\n          }\n        ],\n        \"output\": {\n          \"record_type\": \"entry\",\n          \"space\": \"status\"\n        },\n        \"output_mode\": \"replace_input\",\n        \"preserve_provenance\": true,\n        \"source_handling\": \"retain\",\n        \"trigger\": {\n          \"type\": \"external\"\n        },\n        \"type\": \"transform\"\n      }\n    },\n    \"record_types\": {\n      \"entry\": {\n        \"description\": \"A short project note.\",\n        \"schema\": \"schemas/entry.schema.json\",\n        \"version\": \"1.0.0\"\n      }\n    },\n    \"scopes\": {\n      \"project\": {\n        \"description\": \"The project whose records are retained.\"\n      }\n    },\n    \"spaces\": {\n      \"activity\": {\n        \"capacity\": null,\n        \"constraints\": {\n          \"append_only\": true\n        },\n        \"description\": \"An ordered project activity log.\",\n        \"model\": \"sequence\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": {\n          \"on_expire\": \"delete\",\n          \"ttl\": \"P30D\"\n        },\n        \"retrieval\": {\n          \"modes\": [\n            \"chronological\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      },\n      \"findings\": {\n        \"capacity\": {\n          \"max_records\": 50\n        },\n        \"constraints\": null,\n        \"description\": \"Distinct research findings for the project.\",\n        \"model\": \"collection\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"filter\",\n            \"full_text\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      },\n      \"status\": {\n        \"capacity\": null,\n        \"constraints\": null,\n        \"description\": \"The current project status.\",\n        \"model\": \"document\",\n        \"record_types\": [\n          \"entry\"\n        ],\n        \"retention\": null,\n        \"retrieval\": {\n          \"modes\": [\n            \"key\"\n          ]\n        },\n        \"scope\": [\n          \"project\"\n        ]\n      }\n    }\n  },\n  \"mismatches\": [],\n  \"name\": \"launch-memory\",\n  \"source_schemas\": [\n    {\n      \"exists\": true,\n      \"path\": \"schemas/entry.schema.json\",\n      \"record_type\": \"entry\",\n      \"sha256\": \"sha256:029c60f024f5396d4965de42def11f25084cb93fc782f43bf27b06e047fa2c1e\"\n    }\n  ],\n  \"status\": \"fresh\",\n  \"target\": {\n    \"build_path\": \"/private$WORKSPACE/launch-memory/memory/build.json\",\n    \"contract_index_path\": \"/private$WORKSPACE/launch-memory/memory/contracts/index.json\",\n    \"input\": \".\",\n    \"manifest_path\": \"/private$WORKSPACE/launch-memory/./agent.json\",\n    \"package_root\": \"/private$WORKSPACE/launch-memory\"\n  },\n  \"version\": \"0.1.0\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "Dry-run: artifact created at target/agentpm/launch-memory-0.1.0.tar.gz\n",
+      "stderr": "\u2713 README: \"README.md\" (sha256 294310692ebb4c51ddb376a144053e835d00bef3efa7e7553174ffd105178820)\n"
+    },
+    {
+      "workspace": "launch-memory",
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "memory",
+        "build"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: manifest validation failed for agent.json:\n- [error] record type `entry` references schema `schemas/entry.schema.json`, which could not be read. Restore the file or correct the schema path in agent.json. (instance /memory/record_types/entry/schema)\n"
+    }
+  ]
+}

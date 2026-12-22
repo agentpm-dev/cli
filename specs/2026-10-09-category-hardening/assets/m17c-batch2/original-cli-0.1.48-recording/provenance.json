@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-15T01:55:25.521433Z",
+  "package": {
+    "package_id": "3199cd1c-dfe1-4f08-92a9-fdebef838c86",
+    "kind": "agent",
+    "name": "@zack/devwork-copilot",
+    "version": "0.1.11"
+  },
+  "manifest_sha256": "909da76ccb96c6a3a7b283d398afeca383351f9cf5c6edb0fc8ef81bf2be627d",
+  "recipe_ref": "try-maintainer-handoff@revision-002",
+  "recipe_sha256": "7512c3249342db50e460761cfd9a8aaf97cf0271a9856d08997bec0d69d889fa",
+  "recipe_sha256_at_execution": "9568afcff0d40416567e6e9771d4f64673e4502d70dcbb05bc12894a05611c13",
+  "recipe_source_at_execution": "Registry PR 151 head e3b8e1f9db07ab9bda5e9c07c89f628181f6035e",
+  "recipe_changes_after_execution": "Added explicit shell variants, PowerShell report inspection, shorter shared prerequisites, a preflight explanatory note and an explicit report filename in the checkpoint. The supplied prompt, configuration, context, pinned package and executed Bash install/preflight/headless commands are unchanged; every file is checked against the final compiler output.",
+  "cli_version": "0.1.48",
+  "rust_sdk_version": "0.1.17",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "cli_binary_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "host_sdks": "No Node or Python host SDK was used; execution was through the released CLI.",
+  "manifest_origin": "https://api.agentpackagemanager.com/tools/3199cd1c-dfe1-4f08-92a9-fdebef838c86/0.1.11",
+  "source_revision": "public-release-0.1.11",
+  "license": "MIT",
+  "command": "agentpm harness @zack/devwork-copilot@0.1.11 --headless --input-file starter-prompt.txt --report first-run.json",
+  "trace_policy": {
+    "enabled": true,
+    "level": "normal",
+    "content": "redacted"
+  },
+  "terminal_status": "handed_off",
+  "phase_summaries": [
+    {
+      "outcome": "handoff",
+      "phase_execution_id": "phase-exec-1",
+      "phase_id": "inspect-issue",
+      "status": "completed"
+    }
+  ],
+  "event_count": 21,
+  "event_types": [
+    "run_started",
+    "consumer_context_loaded",
+    "phase_enter_requested",
+    "effective_phase_computed",
+    "tool_candidates_computed",
+    "knowledge_surface_unavailable",
+    "memory_surface_ready",
+    "memory_surface_ready",
+    "memory_operation_eligible",
+    "memory_operation_eligible",
+    "memory_operation_eligible",
+    "skill_activated",
+    "phase_started",
+    "memory_trigger_evaluated",
+    "model_request_started",
+    "model_request_completed",
+    "outcome_selected",
+    "phase_result_ready",
+    "transition_selected",
+    "run_completed",
+    "session_usage_updated"
+  ],
+  "usage": {
+    "accepted_semantic_actions": 1,
+    "cost": {
+      "amount": null,
+      "currency": null
+    },
+    "duration_ms": 3222,
+    "embedding_requests": 0,
+    "knowledge_requests": 0,
+    "memory_requests": 0,
+    "model_calls": 1,
+    "tokens": {
+      "input_tokens": 3268,
+      "output_tokens": 69,
+      "total_tokens": 3337
+    },
+    "tool_calls": 0,
+    "tool_retries": 0
+  },
+  "observations": [
+    "One completed inspect-issue phase selected handoff and transitioned to $handoff.",
+    "No executable Tool invocation, Knowledge request, Memory request or embedding request occurred.",
+    "The model proposed a phase_completion semantic action. Its provider finish_reason tool_calls is not an AgentPM Tool invocation.",
+    "CLI 0.1.48 reports the synthetic-agent@0.0.0 engine placeholder in agent; selected release identity comes from this provenance and the verified installation.",
+    "The normal trace contains 21 lines with original sequence gaps; sequences and event semantics were not rewritten.",
+    "The report does not record monetary cost; no observed dollar cost is claimed.",
+    "The released CLI may use locally cached Registry credentials for installation; this is not an anonymous installation test."
+  ],
+  "sanitization": {
+    "policy": "Full files retained; only local absolute paths replaced with <runtime-state>, <workspace> or <home>. Model content was redacted by Harness itself. No event was removed or fabricated.",
+    "raw_report_sha256": "9cb902b8ea06925a9fee82e5af89d5437fd077e6cc26161f829c6abd2ae5b1b3",
+    "raw_trace_sha256": "59ad67a87c948f8042ac675f6fef4e0a2c6398f53f0e66b8b21d139b63fa2547"
+  },
+  "files": {
+    "report.json": "a528af5df11434291c27048ee3c35683b0b45ec4da5fe244d5c58f9b0352ecff",
+    "events.jsonl": "9454265785ccda4f5e559729ffdc9a20405ea68bcc2b19a919d0bbf055ae2bbe",
+    "starter-prompt.txt": "7bf22b5b62323af35374cc812974b0045e483eec4be7c7c720cf36bf64a540e3",
+    "agentpm.harness.json": "98f2ee885793af0c74b8c12226aed880bd87f5465bc3fcd4cc06cd8feddc48fa",
+    "maintainer-context.md": "ae522c45cc4b5ddc790379007936eefcdc20f9a005f01340bc88142b91268d20",
+    "executed-recipe.json": "9568afcff0d40416567e6e9771d4f64673e4502d70dcbb05bc12894a05611c13"
+  }
+}

@@ -1,0 +1,824 @@
+[
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/install-cli",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/whoami",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/init",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/lint",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/new",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/package",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/run",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/harness",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/serve",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/export",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/knowledge",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/memory",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/keys",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/namespace",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/environment",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install-cli",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install-cli",
+    "href": "/docs/v0.2/reference/cli",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install-cli",
+    "href": "/docs/v0.2/reference/cli#registry-connection-failures",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/init",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/init",
+    "href": "/docs/v0.2/start/build-an-agent-package",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/init",
+    "href": "/docs/v0.2/templates/author",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/init",
+    "href": "/docs/v0.2/reference/cli/lint",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/reference/cli/whoami",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/reference/cli/whoami",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/login",
+    "href": "/docs/v0.2/reference/environment",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/apds",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/manifest",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/cli/new",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/workflows/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/apds",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/lint",
+    "href": "/docs/v0.2/reference/cli/package",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/cli/new",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/python-dependencies",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/security/package-health",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/python-dependencies",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/install",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/start/from-a-template",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/reference/cli/lint#older-local-manifests",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/templates/use",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/templates/workspace",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/new",
+    "href": "/docs/v0.2/reference/cli/install",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/python-dependencies",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/package",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/cli/package",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/workflows/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/package-health-api",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/cli/package",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/python-dependencies",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/publish",
+    "href": "/docs/v0.2/reference/release-integrity",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/run",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/run",
+    "href": "/docs/v0.2/run/choose-integration",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/run",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/run",
+    "href": "/docs/v0.2/reference/sdk/node",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/run",
+    "href": "/docs/v0.2/reference/sdk/python",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/serve",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/serve",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/serve",
+    "href": "/docs/v0.2/run/mcp",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/serve",
+    "href": "/docs/v0.2/reference/tool-execution",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/serve",
+    "href": "/docs/v0.2/reference/cli/run",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/run/harness",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/reference/harness-config",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/run/configure-harness",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/run/understand-runs",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/reference/sdk/harness",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/harness",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/export",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/export",
+    "href": "/docs/v0.2/components/skills",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/export",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/export",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/knowledge-formats",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/sdk/discovery",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/workflows/install-and-update",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/knowledge-formats",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/components/knowledge/context",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/components/knowledge/vector",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/knowledge-formats",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/harness-protocols",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/knowledge",
+    "href": "/docs/v0.2/reference/cli/lint",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/components/memory",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/reference/memory-contracts",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/memory",
+    "href": "/docs/v0.2/reference/cli/publish",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/whoami",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/whoami",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/whoami",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/whoami",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/whoami",
+    "href": "/docs/v0.2/reference/environment",
+    "valid": true,
+    "awaiting_later_reference": true
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli/namespace#agentpm-namespace-add-signer",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/workflows/publish-from-ci",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/keys",
+    "href": "/docs/v0.2/reference/cli/namespace",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli/keys#agentpm-keys-export",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli#global-options-and-help",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/security/namespaces",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/security/signing",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli/keys",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/reference/cli/login",
+    "valid": true,
+    "awaiting_later_reference": false
+  },
+  {
+    "source": "reference/cli/namespace",
+    "href": "/docs/v0.2/security/pats",
+    "valid": true,
+    "awaiting_later_reference": false
+  }
+]

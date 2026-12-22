@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.1.49 — Unreleased
+
+- Record the selected Agent Package identity in Run reports instead of the
+  internal engine placeholder.
+- Prepare Python Tool environments while generating a project with `agentpm new`,
+  so a successful scaffold can run its installed Tools without a second install.
+- Refresh CLI documentation, contribution and support entry points, and include
+  the license in release archives. Published package and APDS contracts remain
+  unchanged.
+
+## 0.1.48 — 2026-12-11
+
+- Refresh top-level and lifecycle command help around Agent Packages, reusable
+  Components and Templates, with practical starting commands and explicit
+  definition, installation and execution boundaries.
+- Clarify Harness machine/headless interfaces, validation-scope help and the
+  distinction between saved package builds and publication dry runs. Show
+  kind-dependent scaffold defaults without misleading static default labels.
+- Known issue: `agentpm new` can leave generated Python Tool environments
+  unprepared. Run `agentpm install` in the generated project before invoking
+  those Tools. The pending 0.1.49 update prepares them during generation.
+
 ## 0.1.47 — 2026-11-21
 
 - Build Harness runtime capabilities only from the selected Agent's checked,

@@ -1,0 +1,126 @@
+{
+  "owner_confirmed_merge_on": "2026-12-21",
+  "examples_pr": 47,
+  "tested_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+  "final_pr_head": "65999a5f9bcf1fa2666dbade0a6bfe42755aefb6",
+  "merged_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+  "merged_branch": "feature/category-hardening",
+  "selected_subtrees": [
+    {
+      "path": "agent-app-devwork-python",
+      "tested_tree": "e1614446958f4818478c66b58f1a27b13b0cccfd",
+      "merged_tree": "e1614446958f4818478c66b58f1a27b13b0cccfd",
+      "identical": true
+    },
+    {
+      "path": "agent-app-ops-python",
+      "tested_tree": "e413ed30deb2a00c9cb9209ace4e3188c18ef1d4",
+      "merged_tree": "e413ed30deb2a00c9cb9209ace4e3188c18ef1d4",
+      "identical": true
+    },
+    {
+      "path": "agent-app-research-node",
+      "tested_tree": "b5648cccc4772babb07293ea61946355ddc8f865",
+      "merged_tree": "b5648cccc4772babb07293ea61946355ddc8f865",
+      "identical": true
+    },
+    {
+      "path": "agent-app-support-assistant-workspace",
+      "tested_tree": "bc61649602c4495b01365fc3fe1eb1715cf08256",
+      "merged_tree": "bc61649602c4495b01365fc3fe1eb1715cf08256",
+      "identical": true
+    },
+    {
+      "path": "app-harness-embedding-provider",
+      "tested_tree": "d973544b775ea45c88db9a4ff52bab76275a03f6",
+      "merged_tree": "d973544b775ea45c88db9a4ff52bab76275a03f6",
+      "identical": true
+    },
+    {
+      "path": "app-harness-sdk-host-node",
+      "tested_tree": "80665598975b0ad00c40af5d3fb63b25a03abc79",
+      "merged_tree": "80665598975b0ad00c40af5d3fb63b25a03abc79",
+      "identical": true
+    },
+    {
+      "path": "app-harness-sdk-host-python",
+      "tested_tree": "4ac7846a98f0d51f8a0c6ec132b15951955fb361",
+      "merged_tree": "4ac7846a98f0d51f8a0c6ec132b15951955fb361",
+      "identical": true
+    },
+    {
+      "path": "publishing",
+      "tested_tree": "c9ee4be8d8c5052a9c72502947192653afebb7be",
+      "merged_tree": "c9ee4be8d8c5052a9c72502947192653afebb7be",
+      "identical": true
+    },
+    {
+      "path": "template-packages/harness-embedding-provider",
+      "tested_tree": "2c7b0445b474198c673ba0775b9b7d8a99579200",
+      "merged_tree": "2c7b0445b474198c673ba0775b9b7d8a99579200",
+      "identical": true
+    },
+    {
+      "path": "template-packages/harness-sdk-host-node",
+      "tested_tree": "bb17297267be26e60df32a4ebf75fbd4e38d4423",
+      "merged_tree": "bb17297267be26e60df32a4ebf75fbd4e38d4423",
+      "identical": true
+    },
+    {
+      "path": "template-packages/harness-sdk-host-python",
+      "tested_tree": "18796b60898ebfdb0206aef28a30eeb5bf825c2e",
+      "merged_tree": "18796b60898ebfdb0206aef28a30eeb5bf825c2e",
+      "identical": true
+    },
+    {
+      "path": "template-packages/research-assistant-node",
+      "tested_tree": "507b1c7112c46c14fc29ecbb61d6158684d3166f",
+      "merged_tree": "507b1c7112c46c14fc29ecbb61d6158684d3166f",
+      "identical": true
+    },
+    {
+      "path": "template-packages/support-assistant-workspace",
+      "tested_tree": "25165c237cb098e39241a72909304c0939af658b",
+      "merged_tree": "25165c237cb098e39241a72909304c0939af658b",
+      "identical": true
+    },
+    {
+      "path": "template-packages/triage-worker-python",
+      "tested_tree": "34924d0f5f3cf08a5d3ed57948f189780ae7ce42",
+      "merged_tree": "34924d0f5f3cf08a5d3ed57948f189780ae7ce42",
+      "identical": true
+    }
+  ],
+  "catalog_entries_updated": [
+    "devwork-langgraph",
+    "harness-embedding-provider",
+    "harness-sdk-host-node",
+    "harness-sdk-host-python",
+    "publish-from-ci",
+    "research-assistant-node",
+    "support-assistant-workspace",
+    "triage-worker-python"
+  ],
+  "catalog_entries_preserved": 46,
+  "unaffected_entries": 38,
+  "package_versions_and_statuses_unchanged": true,
+  "runtime_retests_required": false,
+  "remaining_gate": "All M17D CI/reviews and source integration complete; release publication and public docs promotion remain separate.",
+  "validation": {
+    "compiler": {
+      "pages": 85,
+      "scaffolds": 0,
+      "digest": "e4a60c85962eebc07b11b4244cc1a7eeb5896ff7cb684375cf5894eab6c5995d"
+    },
+    "catalog_tests": 5,
+    "catalog_subtests": 24,
+    "web_ssr_catalog_tests": 21,
+    "web_log_sha256": "d7fc1f8f98622ff60efe490fe5fdb63c1e1c3956c824653f20b82e67bc27b571"
+  },
+  "examples_ci": "Passed, owner-confirmed before merge",
+  "local_checkout": {
+    "branch": "feature/category-hardening",
+    "head": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "clean": true
+  }
+}

@@ -334,3 +334,44 @@ Explore creation entries are proposals only. The newcomer script is ready, but
 zero participant sessions leaves comprehension unverified; owner scheduling is
 nonblocking. Hand this context to the strategy pipeline if later real usage or
 research supports content; do not present the brief as a shipped assistant.
+
+
+## M17B Part 1 engineering lead
+
+Potential later angle: one version-pinned instructional source can feed a human
+guide, accessible text export, Docs search and a future Knowledge corpus without
+reconstructing instructions from React. The backend now compiles exact-release
+Try/Template recipes and explicitly stages documentation editions; its evidence
+is source/compiler/API and transaction testing. The new web experience, full
+content, corpus ingestion and public cutover are not delivered by this part.
+No blog authored and no new adoption, usability or real-model success claim.
+
+
+## M17B Part 2 engineering lead
+
+The staged web renderer now consumes the same compiled instructions and heading
+records as text export and search, including manifest-owned Docs-home/catalog
+copy. Potential future content can explain keeping one versioned source across
+human guides and machine retrieval without hidden React-only instructions. The
+86-page preview contains 80 unfinished scaffolds; no public v0.2 launch, completed
+content rewrite, real-reader usability result or new model-execution claim is
+supported by this checkpoint. Independent review and final acceptance remain open.
+
+
+## M17C Batch 1 integration note
+
+The first six substantive concept articles now render through the staged shared
+platform. Integration caught a concrete text-export gap: diagram element labels
+were visual-only; they now survive accessible SSR, Markdown and search text.
+This could support later source-parity content, after owner editorial acceptance.
+It is not a public docs launch, completed M17C or new runtime verification claim.
+
+## Release Band 6 Knowledge preparation lead
+
+Potential later engineering angle: the same complete compiled guide text can
+serve the website and a source-attributed, independently versioned Knowledge
+artifact. The candidate includes scoped authority, pinned normative originals,
+redistribution boundaries and actual source/archive retrieval checks. Two broad
+query misses remain visible alongside successful focused follow-ups. This is a
+prepared candidate, not a published release, universal retrieval benchmark,
+assistant implementation or evidence of reader adoption. No blog drafted.

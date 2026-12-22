@@ -1,0 +1,14 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+
+running 7 tests
+test commands::harness::tui::render::tests::workspace_renders_apds_support_separately_from_harness_and_runtime ... ok
+test commands::publish::metadata_tests::declared_metadata_is_archived_and_passes_packaged_apds_for_all_missing_paths ... ok
+test io::download::target_tests::apds_embedded_identity_and_origin_fail_before_replacing_an_install ... ok
+test semver::types::apds_lock_tests::apds_exact_identity_collisions_remain_separate_without_host_state ... ok
+test semver::types::apds_lock_tests::apds_fields_require_v4_and_reject_unknown_unsupported_and_partial_metadata ... ok
+test semver::types::apds_lock_tests::apds_local_root_is_refreshed_from_authored_manifest_including_legacy_inference ... ok
+test semver::types::apds_lock_tests::apds_v4_roundtrip_frozen_plan_and_regeneration_preserve_origin_and_digest ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 1183 filtered out; finished in 0.07s
+

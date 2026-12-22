@@ -1,0 +1,72 @@
+{
+  "page_sha256": "ba80e902c5d0b8399391f0a2cc39de6954675614d40d5eaf5efc10cabb72c240",
+  "runtime_tested_page_sha256": "5a8ab97e9491e120c1f6cc1bc53c1b4e4f589a811c7c0374f179931e35f7e653",
+  "paired_executable_examples": 19,
+  "new_examples": {
+    "pairs": 16,
+    "strict_typescript_examples": 16,
+    "typescript_compiler_invocations": 1,
+    "runtime_checks": 32,
+    "real_released_cli_checks": 16,
+    "callback_transport_fixture_checks": 10,
+    "process_service_subprocess_checks": 4,
+    "constructor_no_spawn_checks": 2,
+    "receipt": "expanded-example-summary.json"
+  },
+  "original_examples_reverified": {
+    "pairs": 3,
+    "helper_checks": 18,
+    "strict_typescript_examples": 3,
+    "python_syntax_checks": 3,
+    "both_languages_runtime": true,
+    "receipt": "authored-checks.json"
+  },
+  "total_strict_typescript_examples": 19,
+  "total_python_examples_runtime_checked": 19,
+  "published_native_sdk_tests_historical": {
+    "passed": 62,
+    "skipped": 2,
+    "machine_fixture_passes": 50,
+    "actual_cli_passes": 12,
+    "receipt": "test-results.json",
+    "reuse_reason": "SDK sources/packages unchanged; new doc snippets checked independently"
+  },
+  "signature_presentation": {
+    "converted_records": 39,
+    "byte_exact": true,
+    "runtime_examples_unchanged": true,
+    "receipt": "signature-codebox-verification.json"
+  },
+  "types": {
+    "local_entries": 98,
+    "source_derived_node_aliases": 95,
+    "unchanged_during_example_and_signature_followups": true
+  },
+  "compiler": {
+    "edition": "v0.2",
+    "digest": "3c9fc46d9caca1efc6091551905c18d435cbb81b406c5ce4074499f53307e03b",
+    "pages": 85,
+    "harness_markdown_source_parity": true,
+    "links_validated": true
+  },
+  "quality": {
+    "black": "all three helpers pass",
+    "ruff": "all three helpers pass",
+    "prettier": "MDX passes",
+    "diff_whitespace": "passes"
+  },
+  "limits": [
+    "Provider transport fixtures assert SDK callback mapping and payloads; they do not certify real CLI provider readiness or complete production Memory storage",
+    "Memory operation example intentionally asserts idle rejection; no active operation or persistent user-data mutation",
+    "No paid model requests, production changes, runtime contract changes or publication",
+    "Python3.11 verified; distribution>=3.10 metadata discrepancy retained internally only",
+    "Parent owns six-page integration/browser/UI validation/owner approval"
+  ],
+  "purpose_first_presentation": {
+    "receipt": "purpose-first-verification.json",
+    "callable_descriptions_first": 37,
+    "unchanged_fences": 205,
+    "all_heading_ids_and_subsection_contents_preserved": true,
+    "runtime_repeat": false
+  }
+}

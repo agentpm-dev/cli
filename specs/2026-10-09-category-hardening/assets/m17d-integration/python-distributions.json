@@ -1,0 +1,30 @@
+{
+  "agentpm-0.1.18-py3-none-any.whl": {
+    "requires_python": ">=3.11",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License",
+      "Programming Language :: Python :: 3",
+      "Programming Language :: Python :: 3 :: Only",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Typing :: Typed"
+    ],
+    "typed": true,
+    "license_files": ["agentpm-0.1.18.dist-info/licenses/LICENSE"],
+    "sha256": "a691124958a3fe83a7d6cc6efc3ad061ab6508d3903aef9eef4d4c3af9e67f71"
+  },
+  "agentpm-0.1.18.tar.gz": {
+    "requires_python": ">=3.11",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License",
+      "Programming Language :: Python :: 3",
+      "Programming Language :: Python :: 3 :: Only",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Typing :: Typed"
+    ],
+    "typed": true,
+    "license_files": ["agentpm-0.1.18/LICENSE"],
+    "sha256": "a932089cd6ca4ff23fdf1dcdb1a869935bd4da48ea281ce94295526d8a2f6683"
+  }
+}

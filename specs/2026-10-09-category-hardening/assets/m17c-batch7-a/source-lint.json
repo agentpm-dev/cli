@@ -1,0 +1,548 @@
+[
+  {
+    "id": "json-transform",
+    "source_path": "tools-python/json-transform",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.03
+  },
+  {
+    "id": "devwork-copilot",
+    "source_path": "agent-packages/devwork-python",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.04
+  },
+  {
+    "id": "harness-minimal-agent",
+    "source_path": "app-harness-minimal-agent",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.03
+  },
+  {
+    "id": "csv-query",
+    "source_path": "tools-python/csv-query",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.03
+  },
+  {
+    "id": "sentiment-analysis",
+    "source_path": "tools-python/sentiment-analysis",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "markdown-chunk",
+    "source_path": "tools-python/markdown-chunk",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "document-convert",
+    "source_path": "tools-python/document-convert",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "table-extract",
+    "source_path": "tools-python/table-extract",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "web-page-extract",
+    "source_path": "tools-node/web-page-extract",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "robots-aware-crawl",
+    "source_path": "tools-node/robots-aware-crawl",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "validate-order",
+    "source_path": "tools-python/validate-order",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "summarize-text",
+    "source_path": "tools-python/summarize-text",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "translate-text",
+    "source_path": "tools-node/translate-text",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "github-issues",
+    "source_path": "tools-node/github-issues",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "slack-post-message",
+    "source_path": "tools-node/slack-post-message",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "incident-handoff-checklist",
+    "source_path": "skill-packages/incident-handoff-checklist",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "issue-triage-playbook",
+    "source_path": "skill-packages/issue-triage-playbook",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "research-brief-playbook",
+    "source_path": "skill-packages/research-brief-playbook",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "slack-status-update",
+    "source_path": "skill-packages/slack-status-update",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "support-response-handbook",
+    "source_path": "knowledge-packages/support-response-handbook",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "devwork-maintainer-guide",
+    "source_path": "knowledge-packages/devwork-maintainer-guide",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "support-customer-state",
+    "source_path": "memory-packages/support-customer-state",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "conversation-continuity",
+    "source_path": "memory-packages/conversation-continuity",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "devwork-maintainer-state",
+    "source_path": "memory-packages/devwork-maintainer-state",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "devwork-maintainer-style",
+    "source_path": "profile-packages/devwork-maintainer-style",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "support-response-style",
+    "source_path": "profile-packages/support-response-style",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "support-escalation-loop",
+    "source_path": "loop-packages/support-escalation-loop",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "react-loop",
+    "source_path": "loop-packages/react-loop",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "devwork-triage-loop",
+    "source_path": "loop-packages/devwork-triage-loop",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "research-console",
+    "source_path": "agent-packages/research-node",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "ops-console",
+    "source_path": "agent-packages/ops-python",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "cli-automation-worker",
+    "source_path": "app-cli-automation-worker",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "research-assistant-node",
+    "source_path": "agent-app-research-node",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "triage-worker-python",
+    "source_path": "agent-app-ops-python",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "support-assistant-workspace",
+    "source_path": "agent-app-support-assistant-workspace",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "mcp-tool-server",
+    "source_path": "app-mcp-tool-server",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "source_path": "app-harness-sdk-host-node",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "source_path": "app-harness-sdk-host-python",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "harness-mcp-bridge",
+    "source_path": "app-harness-mcp-bridge",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "skill-workflow-slack",
+    "source_path": "skill-workflow-slack-post-message",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  [ERROR] [APDS-ID-002] Required field `version` is missing.\n        at instance /version\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "harness-embedding-provider",
+    "source_path": "app-harness-embedding-provider",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 1,
+    "stdout": "\u2717 ./agent.json\n  [ERROR] [APDS-ID-001] Required field `standard` is missing. Review this local manifest, add `\"standard\":{\"id\":\"agentpm\",\"version\":\"1.0.0\"}`, then run `agentpm lint` again. Existing published artifacts must not be rewritten.\n        at instance /standard\n  [WARN ] Missing $schema; editors may lack IntelliSense.\n        at instance /\n  APDS standalone scope: nonconformant; Runner behavior not evaluated.\n",
+    "stderr": "Error: Lint failed\n",
+    "seconds": 0.01
+  },
+  {
+    "id": "harness-provider-lab",
+    "source_path": "app-harness-provider-lab",
+    "command": [
+      "agentpm",
+      "lint",
+      "."
+    ],
+    "exit": 0,
+    "stdout": "\u2713 ./agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n",
+    "stderr": "",
+    "seconds": 0.01
+  }
+]

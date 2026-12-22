@@ -1,0 +1,43 @@
+{
+  "agentpm": {
+    "branch": "docs/m17c-batch7-examples",
+    "head": "6dfc61c117a009ea0ef01525368ef15e8e37095f",
+    "tracked_changes": [
+      "specs/2026-10-09-category-hardening/assets/m17c-batch6-d/source-verification.json",
+      "specs/2026-10-09-category-hardening/assets/m17c-batch6-d/verification-summary.json",
+      "specs/2026-10-09-category-hardening/m17c-batch6-d-verification.md",
+      "specs/2026-10-09-category-hardening/tasks.md",
+      "specs/2026-10-09-category-hardening/test-plan.md"
+    ]
+  },
+  "agentpm-api": {
+    "branch": "docs/m17c-batch7-examples",
+    "head": "29a6cd6edcc6002a209231cfd8d40f102e73a2f1",
+    "tracked_changes": [
+      "app/docs/edition_compiler.py",
+      "docs/v0.2/docs.manifest.json",
+      "docs/v0.2/examples.catalog.json",
+      "tests/test_docs_platform.py"
+    ]
+  },
+  "agentpm-web": {
+    "branch": "feature/category-hardening",
+    "head": "77689f830449d6fdf821c4d3661715b3ed0df972",
+    "tracked_changes": []
+  },
+  "agentpm-examples": {
+    "branch": "docs/m17c-batch7-example-usability",
+    "head": "fe40135aa4a43556ab3cd05a655f6c4eb358b407",
+    "tracked_changes": []
+  },
+  "agentpm-sdk-node": {
+    "branch": "feature/category-hardening",
+    "head": "4bcdb13ecaef09659b76de29760ea2a2c4fa3b77",
+    "tracked_changes": []
+  },
+  "agentpm-sdk-python": {
+    "branch": "feature/category-hardening",
+    "head": "b5d88bf62a0e80a724f93a7cc1c12ddfeaec8437",
+    "tracked_changes": []
+  }
+}

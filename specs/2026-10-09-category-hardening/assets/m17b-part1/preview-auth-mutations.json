@@ -1,0 +1,37 @@
+[
+  {
+    "mutation": "minimum_length_removed",
+    "killed": true,
+    "tests_run": 4,
+    "failing_tests_or_subtests": [
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview (configured='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', path='/docs/preview/versions')",
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview (configured='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', path='/docs/preview/versions/v0.2/navigation')",
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview (configured='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', path='/docs/preview/versions/v0.2/sidebar')",
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview (configured='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', path='/docs/preview/versions/v0.2/pages/start/try-an-agent-package')",
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview (configured='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', path='/docs/preview/versions/v0.2/search?q=handoff')",
+      "test_docs_platform.DocsPreviewAuthTests.test_short_missing_and_non_string_configuration_disables_preview"
+    ],
+    "errors": 0,
+    "method": "Function compiled and patched in memory; production source file never edited."
+  },
+  {
+    "mutation": "constant_time_replaced_with_equality",
+    "killed": true,
+    "tests_run": 4,
+    "failing_tests_or_subtests": [
+      "test_docs_platform.DocsPreviewAuthTests.test_32_character_token_is_accepted_using_constant_time_comparison (path='/docs/preview/versions')",
+      "test_docs_platform.DocsPreviewAuthTests.test_32_character_token_is_accepted_using_constant_time_comparison (path='/docs/preview/versions/v0.2/navigation')",
+      "test_docs_platform.DocsPreviewAuthTests.test_32_character_token_is_accepted_using_constant_time_comparison (path='/docs/preview/versions/v0.2/sidebar')",
+      "test_docs_platform.DocsPreviewAuthTests.test_32_character_token_is_accepted_using_constant_time_comparison (path='/docs/preview/versions/v0.2/pages/start/try-an-agent-package')",
+      "test_docs_platform.DocsPreviewAuthTests.test_32_character_token_is_accepted_using_constant_time_comparison (path='/docs/preview/versions/v0.2/search?q=handoff')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access (path='/docs/preview/versions')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access (path='/docs/preview/versions/v0.2/navigation')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access (path='/docs/preview/versions/v0.2/sidebar')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access (path='/docs/preview/versions/v0.2/pages/start/try-an-agent-package')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access (path='/docs/preview/versions/v0.2/search?q=handoff')",
+      "test_docs_platform.DocsPreviewAuthTests.test_constant_time_comparison_result_controls_access"
+    ],
+    "errors": 0,
+    "method": "Function compiled and patched in memory; production source file never edited."
+  }
+]

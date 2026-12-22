@@ -1,0 +1,12 @@
+src/components/docs/LegacyDocsFragment.test.tsx:13:  history.replaceState(null, '', '/docs/latest/publish-a-tool/pubilsh#signing');
+src/components/docs/LegacyDocsFragment.test.tsx:16:      destinations={{ signing: '/docs/v0.2/security/signing#publish' }}
+src/components/docs/LegacyDocsFragment.test.tsx:17:      canonical="/docs/v0.2/workflows/publish"
+src/components/docs/LegacyDocsFragment.test.tsx:22:    '/docs/v0.2/security/signing#publish',
+src/components/docs/LegacyDocsFragment.test.tsx:28:  history.replaceState(null, '', '/docs/latest/publish-a-tool/pubilsh');
+src/components/docs/LegacyDocsFragment.test.tsx:29:  render(<LegacyDocsFragment destinations={{}} canonical="/docs/v0.2/workflows/publish" />);
+src/components/docs/LegacyDocsFragment.test.tsx:32:    '/docs/v0.2/workflows/publish',
+src/app/agents/[agentId]/[version]/layout.test.tsx:134:  expect(screen.getByText('Share this Agent Package')).toBeVisible();
+src/app/agents/[agentId]/[version]/layout.test.tsx:140:  expect(screen.queryByText('Share this Agent Package')).not.toBeInTheDocument();
+src/components/packages/PackageCardFace.test.tsx:64:  await user.click(screen.getByText('Share this Agent Package'));
+src/components/packages/PackageCliGuidance.tsx:22:          href="/docs/v0.1/cli/publish#upgrade-an-older-publisher"
+src/components/packages/AgentActions.test.tsx:109:  ).toHaveAttribute('href', '/docs/v0.1/cli/publish#upgrade-an-older-publisher');

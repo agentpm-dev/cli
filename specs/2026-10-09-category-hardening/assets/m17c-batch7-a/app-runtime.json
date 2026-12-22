@@ -1,0 +1,424 @@
+[
+  {
+    "id": "harness-minimal-agent",
+    "source_path": "app-harness-minimal-agent",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.87
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "harness",
+          "--json"
+        ],
+        "exit": 1,
+        "stdout": "{\n  \"status\": \"failed\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"warning\",\n      \"code\": \"tool_required_environment_missing\",\n      \"message\": \"Tool `@zack/summarize-text` requires environment variables that are not set for this Harness process: OPENAI_API_KEY. Actual `agentpm run` invocation remains authoritative.\"\n    },\n    {\n      \"severity\": \"warning\",\n      \"code\": \"tool_required_environment_missing\",\n      \"message\": \"Tool `@zack/github-issues` requires environment variables that are not set for this Harness process: GITHUB_TOKEN. Actual `agentpm run` invocation remains authoritative.\"\n    },\n    {\n      \"severity\": \"fatal\",\n      \"code\": \"model_provider_not_ready\",\n      \"message\": \"Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.\",\n      \"path\": \"agentpm.harness.json#/model/provider\"\n    },\n    {\n      \"severity\": \"suppressed\",\n      \"code\": \"knowledge_backend_unavailable\",\n      \"message\": \"Knowledge `@zack/devwork-maintainer-guide` is unavailable in this local runtime: installed vector artifacts are coherent but no compatible EmbeddingProvider is configured for bring-your-own/example-normalized-4d/dimensions=4/normalized=true. This is not an APDS definition verdict.\",\n      \"path\": \".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": []\n  },\n  \"mcp_imports\": {\n    \"enabled\": false,\n    \"servers\": []\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"conformant\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"knowledge:@zack/devwork-maintainer-guide@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"loop:@zack/devwork-triage-loop@0.1.1\",\n        \"file\": \".agentpm/loops/zack/devwork-triage-loop/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"memory:@zack/devwork-maintainer-state@0.1.1\",\n        \"file\": \".agentpm/memory/zack/devwork-maintainer-state/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-MEM-001\",\n          \"APDS-MEM-003\",\n          \"APDS-MEM-004\",\n          \"APDS-MEM-005\",\n          \"APDS-MEM-007\",\n          \"APDS-MEM-008\",\n          \"APDS-MEM-010\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"profile:@zack/devwork-maintainer-style@0.1.1\",\n        \"file\": \".agentpm/profiles/zack/devwork-maintainer-style/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-PROFILE-001\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"agent:@zack/devwork-copilot@0.1.11\",\n        \"file\": \".agentpm/agents/zack/devwork-copilot/0.1.11/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\",\n          \"APDS-MEM-001\",\n          \"APDS-MEM-003\",\n          \"APDS-MEM-004\",\n          \"APDS-MEM-005\",\n          \"APDS-MEM-007\",\n          \"APDS-MEM-008\",\n          \"APDS-MEM-010\",\n          \"APDS-PROFILE-001\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"skill:@zack/issue-triage-playbook@0.1.1\",\n        \"file\": \".agentpm/skills/zack/issue-triage-playbook/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/github-issues@0.1.2\",\n        \"file\": \".agentpm/tools/zack/github-issues/0.1.2/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/summarize-text@0.1.11\",\n        \"file\": \".agentpm/tools/zack/summarize-text/0.1.11/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"limited\",\n  \"local_readiness\": \"not_ready\"\n}\n",
+        "stderr": "Error: Harness preflight failed\n",
+        "seconds": 0.15
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "cli-automation-worker",
+    "source_path": "app-cli-automation-worker",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.51
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "research-assistant-node",
+    "source_path": "agent-app-research-node",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 3.43
+      },
+      {
+        "command": [
+          "pnpm",
+          "sdk:smoke"
+        ],
+        "exit": 0,
+        "stdout": "\n> agentpm-examples-agent-app-research-node@0.1.0 sdk:smoke /private<workspace>/development/research-assistant-node\n> tsx src/sdk-smoke.ts\n\n{\"skill\":\"0.1.1\",\"tool\":\"@zack/summarize-text@0.1.11\",\"output\":{\"error\":{\"code\":\"INPUT_MISSING_API_KEY\",\"message\":\"OPENAI_API_KEY is not set\"},\"ok\":false}}\n",
+        "stderr": "",
+        "seconds": 1.79
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "triage-worker-python",
+    "source_path": "agent-app-ops-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.97
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "support-assistant-workspace",
+    "source_path": "agent-app-support-assistant-workspace",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 3.77
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "mcp-tool-server",
+    "source_path": "app-mcp-tool-server",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.48
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "harness-sdk-host-node",
+    "source_path": "app-harness-sdk-host-node",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.66
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 dev /private<workspace>/development/harness-sdk-host-node\n> tsx src/main.ts -- --preflight-only\n\nHarness session initialized\nPreflight status: ready\nHost services: 3\n- model:node-host-model active=true\n- hook:sdk-before-model active=true\n- approval:controller active=true\n",
+        "stderr": "",
+        "seconds": 0.99
+      },
+      {
+        "command": [
+          "pnpm",
+          "dev",
+          "--",
+          "Inspect this local deterministic workspace."
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-sdk-host-node@0.1.0 dev /private<workspace>/development/harness-sdk-host-node\n> tsx src/main.ts -- 'Inspect this local deterministic workspace.'\n\nHarness session initialized\nPreflight status: ready\n[event] run_started run-18f28318f65883b8-3\n[event] phase_started run-18f28318f65883b8-3\n[event] phase_result_ready run-18f28318f65883b8-3\n[event] approval_requested run-18f28318f65883b8-3\n[event] approval_approved run-18f28318f65883b8-3\n[event] phase_started run-18f28318f65883b8-3\n[event] phase_result_ready run-18f28318f65883b8-3\n[event] phase_started run-18f28318f65883b8-3\n[event] phase_result_ready run-18f28318f65883b8-3\n[event] run_completed run-18f28318f65883b8-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<workspace>/development/harness-sdk-host-node/.agentpm-state/runs/run-18f28318f65883b8-3/events.jsonl\n",
+        "stderr": "",
+        "seconds": 0.31
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "harness-sdk-host-python",
+    "source_path": "app-harness-sdk-host-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.36
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.main",
+          "--preflight-only"
+        ],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\nHost services: 3\n- model:python-host-model active=True\n- hook:sdk-before-model active=True\n- approval:controller active=True\n",
+        "stderr": "",
+        "seconds": 0.18
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.main",
+          "Inspect this local deterministic workspace."
+        ],
+        "exit": 0,
+        "stdout": "Harness session initialized\nPreflight status: ready\n[event] run_started run-18f28318dc6b52a0-3\n[event] phase_started run-18f28318dc6b52a0-3\n[event] phase_result_ready run-18f28318dc6b52a0-3\n[event] approval_requested run-18f28318dc6b52a0-3\n[event] approval_approved run-18f28318dc6b52a0-3\n[event] phase_started run-18f28318dc6b52a0-3\n[event] phase_result_ready run-18f28318dc6b52a0-3\n[event] phase_started run-18f28318dc6b52a0-3\n[event] phase_result_ready run-18f28318dc6b52a0-3\n[event] run_completed run-18f28318dc6b52a0-3\nRun terminal status: ended\nCallbacks: before_model_request:reason, approval:approve-next-action, before_model_request:act, before_model_request:reflect\nModel calls: 3\nReport returned: yes\nTrace path: /private<workspace>/development/harness-sdk-host-python/.agentpm-state/runs/run-18f28318dc6b52a0-3/events.jsonl\n",
+        "stderr": "",
+        "seconds": 0.08
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "devwork-langgraph",
+    "source_path": "agent-app-devwork-python",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-copilot@0.1.11",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 4.03
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "-m",
+          "app.sdk_smoke",
+          "<workspace>/development/devwork-langgraph"
+        ],
+        "exit": 0,
+        "stdout": "{\"agent\": \"0.1.11\", \"tool\": \"@zack/summarize-text@0.1.11\", \"output\": {\"error\": {\"code\": \"INPUT_MISSING_API_KEY\", \"message\": \"OPENAI_API_KEY is not set\"}, \"ok\": false}}\n",
+        "stderr": "",
+        "seconds": 0.77
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "harness-mcp-bridge",
+    "source_path": "app-harness-mcp-bridge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 3.22
+      },
+      {
+        "command": [
+          "pnpm",
+          "setup:bindings"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 setup:bindings /private<workspace>/development/harness-mcp-bridge\n> node scripts/configure-agent-bindings.mjs\n\nMCP export surface authored-tools is already configured.\n",
+        "stderr": "",
+        "seconds": 0.2
+      },
+      {
+        "command": [
+          "pnpm",
+          "harness:json"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 harness:json /private<workspace>/development/harness-mcp-bridge\n> node scripts/run-with-mcp-server.mjs -- agentpm harness --json\n\n{\n  \"status\": \"ready\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"info\",\n      \"code\": \"legacy_standard_inferred\",\n      \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": [\n      {\n        \"id\": \"authored-tools\",\n        \"tools\": [\n          \"@zack/csv-query\",\n          \"@zack/json-transform\"\n        ]\n      }\n    ]\n  },\n  \"mcp_imports\": {\n    \"enabled\": true,\n    \"servers\": [\n      {\n        \"id\": \"bridge-search\",\n        \"transport\": \"http\",\n        \"scope\": \"phases:act\",\n        \"tools\": [\n          \"lookup\"\n        ],\n        \"env\": [\n          \"MCP_BRIDGE_AUTHORIZATION\"\n        ],\n        \"headers\": [\n          \"X-AgentPM-Workspace\",\n          \"Authorization\"\n        ],\n        \"startup_timeout_ms\": null,\n        \"request_timeout_ms\": null,\n        \"restart\": null\n      }\n    ]\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"legacy_inferred\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"loop:@zack/react-loop@0.1.0\",\n        \"file\": \".agentpm/loops/zack/react-loop/0.1.0/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/csv-query@0.1.5\",\n        \"file\": \".agentpm/tools/zack/csv-query/0.1.5/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"tool:@zack/json-transform@0.1.2\",\n        \"file\": \".agentpm/tools/zack/json-transform/0.1.2/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-TOOL-002\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"supported\",\n  \"local_readiness\": \"ready\"\n}\n",
+        "stderr": "MCP bridge fixture listening on http://127.0.0.1:18241/mcp\n",
+        "seconds": 0.32
+      },
+      {
+        "command": [
+          "pnpm",
+          "run",
+          "harness:headless",
+          "--",
+          "Use the MCP bridge to verify the imported lookup tool."
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-mcp-bridge@0.1.0 harness:headless /private<workspace>/development/harness-mcp-bridge\n> node scripts/run-headless.mjs -- 'Use the MCP bridge to verify the imported lookup tool.'\n\n{\n  \"final\": \"MCP bridge completed: AgentPM authored tools are exportable outward, and the scoped HTTP MCP import ran inside Harness.\"\n}\n",
+        "stderr": "MCP bridge fixture listening on http://127.0.0.1:18241/mcp\nAgentPM Harness preflight\nHarness supported APDS standards: agentpm / 1.0.0\nAPDS definition (standalone/resolved checks): legacy_inferred; Runner behavior not evaluated.\nHarness support: supported; local runtime readiness: ready.\nWorkspace: /private<workspace>/development/harness-mcp-bridge\nLockfile: /private<workspace>/development/harness-mcp-bridge/agent.lock\nState dir: /private<workspace>/development/harness-mcp-bridge/.agentpm-state\nConfig: /private<workspace>/development/harness-mcp-bridge/agentpm.harness.json\nAgent: app-harness-mcp-bridge@0.1.0\nLoop: @zack/react-loop@0.1.0\nResolved packages: 3\nRuntime scopes: 1\nConsumer context: not configured\n\nStatic capabilities:\n- pending runtime activation: 4\n\nMCP exports:\n- enabled: true\n- host: 127.0.0.1\n- restart: max_attempts=1, backoff_ms=250\n- surfaces: 1\n  - `authored-tools`: tools: @zack/csv-query, @zack/json-transform\n\nMCP imports:\n- servers: 1\n  - `bridge-search`: transport: http, scope: phases:act, tools: lookup, env: MCP_BRIDGE_AUTHORIZATION, headers: Authorization, X-AgentPM-Workspace\n\nDiagnostics:\n- [info] legacy_standard_inferred \u2014 Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\n\nStatus: Ready\nExecution: starting one-shot headless run after preflight.\n",
+        "seconds": 0.46
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "skill-workflow-slack",
+    "source_path": "skill-workflow-slack-post-message",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.11
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "export",
+          "--skill",
+          "@zack/slack-post-message@0.1.3"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: output directory already exists: /private<workspace>/development/skill-workflow-slack/skills/slack-post-message (pass --force to overwrite)\n",
+        "seconds": 0.02
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "harness-embedding-provider",
+    "source_path": "app-harness-embedding-provider",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.51
+      },
+      {
+        "command": [
+          "pnpm",
+          "setup:bindings"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-embedding-provider@0.1.0 setup:bindings /private<workspace>/development/harness-embedding-provider\n> node scripts/configure-agent-bindings.mjs\n\n",
+        "stderr": "",
+        "seconds": 0.21
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "harness",
+          "--json"
+        ],
+        "exit": 1,
+        "stdout": "{\n  \"status\": \"failed\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"info\",\n      \"code\": \"legacy_standard_inferred\",\n      \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\"\n    },\n    {\n      \"severity\": \"fatal\",\n      \"code\": \"model_provider_not_ready\",\n      \"message\": \"Local runtime not ready: OPENAI_API_KEY is required for model provider `openai`. Set it in the Harness process environment before running; this is not an APDS conformance failure.\",\n      \"path\": \"agentpm.harness.json#/model/provider\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": []\n  },\n  \"mcp_imports\": {\n    \"enabled\": false,\n    \"servers\": []\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"legacy_inferred\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"knowledge:@zack/agentpm-docs@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/agentpm-docs/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"loop:@zack/react-loop@0.1.0\",\n        \"file\": \".agentpm/loops/zack/react-loop/0.1.0/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"supported\",\n  \"local_readiness\": \"not_ready\"\n}\n",
+        "stderr": "Error: Harness preflight failed\n",
+        "seconds": 0.03
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  },
+  {
+    "id": "harness-provider-lab",
+    "source_path": "app-harness-provider-lab",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.8
+      },
+      {
+        "command": [
+          "pnpm",
+          "setup:bindings"
+        ],
+        "exit": 0,
+        "stdout": "\n> app-harness-provider-lab@0.1.0 setup:bindings /private<workspace>/development/harness-provider-lab\n> node scripts/configure-agent-bindings.mjs\n\nProvider lab bindings are already configured.\n",
+        "stderr": "",
+        "seconds": 0.2
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "harness",
+          "--json"
+        ],
+        "exit": 0,
+        "stdout": "{\n  \"status\": \"ready\",\n  \"diagnostics\": [\n    {\n      \"severity\": \"info\",\n      \"code\": \"legacy_standard_inferred\",\n      \"message\": \"Legacy interpretation: agentpm / 1.0.0 inferred for undeclared manifests; this is not verified APDS conformance. Source unchanged.\"\n    }\n  ],\n  \"mcp_exports\": {\n    \"enabled\": true,\n    \"host\": \"127.0.0.1\",\n    \"restart\": {\n      \"max_attempts\": 1,\n      \"backoff_ms\": 250\n    },\n    \"surfaces\": []\n  },\n  \"mcp_imports\": {\n    \"enabled\": false,\n    \"servers\": []\n  },\n  \"supported_standards\": [\n    {\n      \"id\": \"agentpm\",\n      \"version\": \"1.0.0\"\n    }\n  ],\n  \"apds\": {\n    \"status\": \"legacy_inferred\",\n    \"checked_levels\": [\n      \"standalone\",\n      \"resolved\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"knowledge:@zack/agentpm-docs@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/agentpm-docs/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"knowledge:@zack/devwork-maintainer-guide@0.1.1\",\n        \"file\": \".agentpm/knowledge/zack/devwork-maintainer-guide/0.1.1/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\"\n        ],\n        \"unevaluated\": []\n      },\n      {\n        \"artifact_id\": \"loop:@zack/react-loop@0.1.0\",\n        \"file\": \".agentpm/loops/zack/react-loop/0.1.0/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"memory:@zack/support-customer-state@0.1.0\",\n        \"file\": \".agentpm/memory/zack/support-customer-state/0.1.0/agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"legacy_inferred\",\n        \"status\": \"legacy_inferred\",\n        \"evaluated_rules\": [],\n        \"unevaluated\": [\n          \"APDS-ID-001\"\n        ]\n      },\n      {\n        \"artifact_id\": \"local:agent\",\n        \"file\": \"agent.json\",\n        \"standard\": {\n          \"id\": \"agentpm\",\n          \"version\": \"1.0.0\"\n        },\n        \"standard_origin\": \"declared\",\n        \"status\": \"conformant\",\n        \"evaluated_rules\": [\n          \"APDS-BIND-001\",\n          \"APDS-BIND-002\",\n          \"APDS-BIND-005\",\n          \"APDS-GRAPH-001\",\n          \"APDS-GRAPH-002\",\n          \"APDS-GRAPH-003\",\n          \"APDS-ID-001\",\n          \"APDS-ID-002\",\n          \"APDS-ID-003\",\n          \"APDS-KNOW-001\",\n          \"APDS-KNOW-003\",\n          \"APDS-LOOP-001\",\n          \"APDS-LOOP-002\",\n          \"APDS-LOOP-005\",\n          \"APDS-LOOP-006\",\n          \"APDS-MEM-001\",\n          \"APDS-MEM-003\",\n          \"APDS-MEM-004\",\n          \"APDS-MEM-005\",\n          \"APDS-MEM-007\",\n          \"APDS-MEM-008\",\n          \"APDS-MEM-010\"\n        ],\n        \"unevaluated\": []\n      }\n    ],\n    \"runner_evaluated\": false\n  },\n  \"harness_support\": \"supported\",\n  \"local_readiness\": \"ready\"\n}\n",
+        "stderr": "",
+        "seconds": 0.04
+      }
+    ],
+    "scope": "Real CLI installation plus deterministic Run/smoke or no-key preflight. Provider model/backend calls not performed; no credentials supplied."
+  }
+]

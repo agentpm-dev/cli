@@ -1,0 +1,21 @@
+{
+  "tool_version_id": 155,
+  "release_format": null,
+  "release_digest": null,
+  "sha_256": "cbe7\u2026a082",
+  "artifacts": [],
+  "author_signatures": [
+    {
+      "public_key_b64": "1osVSP3nzNJyLhy6SwxgCYEv0SjtuWL8rBWYnzUUDb8=",
+      "signature_b64": "1XXQbcuw5AWhRnLcd8a6EDSqF76w3wdCKVwoxMLY/4YLDAfkac7cLnR/6Q/6Y7lMKKl0QmB3gDz5AiVhFWwnBw==",
+      "statement_json": {
+        "kind": "agent",
+        "name": "devwork-copilot",
+        "type": "agentpm.package.signature.v1",
+        "version": "0.1.11",
+        "createdAt": "2026-12-10T02:32:43.672405+00:00",
+        "artifactDigest": "sha256:cbe7f0d3bab5641605f54aa5f79768c276e9f2ab2e6468a0ac8710020114a082"
+      }
+    }
+  ]
+}

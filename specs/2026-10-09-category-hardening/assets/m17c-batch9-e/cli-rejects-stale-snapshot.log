@@ -1,0 +1,21 @@
+
+running 1 test
+test help_tests::public_cli_reference_contract_matches_checked_snapshot ... FAILED
+
+failures:
+
+---- help_tests::public_cli_reference_contract_matches_checked_snapshot stdout ----
+
+thread 'help_tests::public_cli_reference_contract_matches_checked_snapshot' (43488543) panicked at crates/agentpm-cli/src/help_tests.rs:307:52:
+called `Result::unwrap()` on an `Err` value: "CLI Reference contract drift. Changed/new paths: [Array [String(\"agentpm\"), String(\"namespace\"), String(\"revoke-signer\")]]. Compare tests/fixtures/cli-reference.json, including removed paths and parser-owner source hashes. Regenerate with AGENTPM_UPDATE_CLI_REFERENCE=1 cargo test -p agentpm-cli --bin agentpm public_cli_reference_contract_matches_checked_snapshot; then sync the pinned Registry contract, provenance and authored reference tables."
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    help_tests::public_cli_reference_contract_matches_checked_snapshot
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1194 filtered out; finished in 0.06s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)
+error: test failed, to rerun pass `-p agentpm-cli --bin agentpm`

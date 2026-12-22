@@ -1,0 +1,17 @@
+[
+  {
+    "repo": "agentpm",
+    "head": "264b11e70174ce565c7db7eb2278dec4e4d6babe",
+    "branch": "docs/m17c-batch8-security"
+  },
+  {
+    "repo": "agentpm-api",
+    "head": "63428150a599557221452f195c30283e9816ca51",
+    "branch": "docs/m17c-batch8-security"
+  },
+  {
+    "repo": "agentpm-web",
+    "head": "761b07a851993651fd0698259270c8c213adb502",
+    "branch": "feature/category-hardening"
+  }
+]

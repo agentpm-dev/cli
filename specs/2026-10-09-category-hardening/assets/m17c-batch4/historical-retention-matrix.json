@@ -1,0 +1,372 @@
+[
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "What is a template?",
+    "level": 2,
+    "section_sha256": "dd69e8bbee24a2053ce7fb79f79fe3d802b0d5d69bacadeb9dc25d4d0629e737",
+    "disposition": "Retained/condensed",
+    "destination": "templates/use",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Scaffold a template",
+    "level": 2,
+    "section_sha256": "5606e2abed589ac2eb44595e5a3511c95b967915f6705e862fe8b68b56c8053b",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#1-scaffold-the-template-package",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Minimal example",
+    "level": 2,
+    "section_sha256": "e90e9ad82c6290cf4aae65719bbd6a6765950951f97a62097384a9d9abb92a1f",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#3-declare-the-template",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Key fields",
+    "level": 2,
+    "section_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.files_root`",
+    "level": 3,
+    "section_sha256": "aa8bcf508655114219fde60f0f5c5d835edf0b6e89ac93bca87369e3c6d75a28",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#the-template-package-is-not-your-generated-project",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.variables`",
+    "level": 3,
+    "section_sha256": "2a28589fcdaa09c2b851b2f20adbad33723d1bdd7ff76b6ffb874eace7bcb85a",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#generation-variables",
+    "note": "Explicit overrides precede destination-derived project_name, then authored defaults and interactive prompts. Historical generic default-before-destination wording is corrected against code and actual CLI."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.tools`",
+    "level": 3,
+    "section_sha256": "5a82c36a926b605cfde4fdf4c79dfc207e5d68d2165d06f2f7d8f20f69bb2096",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.skills`",
+    "level": 3,
+    "section_sha256": "9096d902cf80c29a3031b0ec797e4dc36b142940ea71e1da76aa0597f02bd72b",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.knowledge`",
+    "level": 3,
+    "section_sha256": "51991acc61ce73c92a7264e53bba0a18f65e90f58ef667bcff29a41462b0b8f4",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.memory`",
+    "level": 3,
+    "section_sha256": "124a95e3fb406a70d251875f9afd6d5c28dc1a8c5e019e7d58b4fd63d8a26694",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.profiles`",
+    "level": 3,
+    "section_sha256": "513a5a783a81326fe24308e4ad495267281a2cdeb878ae2859966ac5ed278622",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.loop`",
+    "level": 3,
+    "section_sha256": "492992b89aa1d9db83656f35ceed2ecad0aaae6e2f20f002a9abe90b1a342ad6",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.dependencies.agents`",
+    "level": 3,
+    "section_sha256": "0a59a909089378ce30d83f306ddca0fca4209ea14272a614d88a3e2cdfbe0d8c",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#dependency-groups",
+    "note": "All six Component families and separately recorded Agent roots retained; Loop remains singular."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "`template.entrypoints`",
+    "level": 3,
+    "section_sha256": "8b7c9d7c716983c18d4493108960c0d04b5692de0e60bf154f093b2dc4e9b2f9",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#suggested-commands",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Generated project layout",
+    "level": 2,
+    "section_sha256": "63ddb55d60cfdf83d9254f60dac7b3f006d855f629d3a16603d4b0faa4150c35",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#what-each-agentpm-file-does",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "The `agents/` convention",
+    "level": 2,
+    "section_sha256": "70c95fb689f014c28ec87fbe223ac6c366687193a931be35d1fdb2bb33b29698",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#optional-what-if-a-template-creates-several-agents",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Editable generated manifests",
+    "level": 2,
+    "section_sha256": "d2d2196c80fcfefaa26b99ee317d371ba2d7a9eb1b49520507f0ec9cb1c37b2c",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#changing-dependencies-after-generation",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "README split",
+    "level": 2,
+    "section_sha256": "0897d5550c87df33cf0f5a755086196c5e13b6ba49d2872d107132394b027620",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#the-template-package-is-not-your-generated-project",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Typical workflow",
+    "level": 2,
+    "section_sha256": "49bc7bcbcfba58294c9ff24c3684baa38a19e06644ed1fa6fecf9a0ed6618097",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#4-validate-the-template-and-generate-a-local-consumer",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Harness execution surface",
+    "level": 2,
+    "section_sha256": "f9a2064b345f787ff8db16706717a1da52329fbdee2a84608ad53e8ef9936802",
+    "disposition": "Retained/condensed",
+    "destination": "templates/use#two-very-different-kinds-of-starter",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "source_sha256": "1cf17a2a5eb8ecf75257594b1120e5c1418987be197f6c3474b9f62ebf240fe8",
+    "section": "Inspect a published Template on the website",
+    "level": 2,
+    "section_sha256": "4e79c700e5cbf2d04a8dbdb65565a844d56773a2af8b3c25055ccea98494d982",
+    "disposition": "Retained/condensed",
+    "destination": "templates/use#how-do-i-choose-a-template",
+    "note": "Retained selected-version evaluation criteria; detailed Registry UI/hash interactions remain archived pending their canonical reference batch."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Overview",
+    "level": 2,
+    "section_sha256": "582ca8b57d129344342951ebddfd4f3659fb15280fe58e1d0a0186edca26b74d",
+    "disposition": "Deferred detailed reference; concept retained in templates/use",
+    "destination": "reference/cli/new",
+    "note": "CLI reference batch owns complete flags, completion messaging, errors and compatibility. No claim of reference content completion."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Command synopsis",
+    "level": 2,
+    "section_sha256": "f74b2d0eb095ebadf56b9ef298cbcbedc9b5613773f41d8f5f925ba07eff202f",
+    "disposition": "Deferred detailed reference; concept retained in templates/use",
+    "destination": "reference/cli/new",
+    "note": "CLI reference batch owns complete flags, completion messaging, errors and compatibility. No claim of reference content completion."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Arguments",
+    "level": 2,
+    "section_sha256": "9da2d6f564be1ae7a01708f4038991bd3ae486fd5e82076fc4a2dcd3afb17b36",
+    "disposition": "Deferred detailed reference; concept retained in templates/use",
+    "destination": "reference/cli/new",
+    "note": "CLI reference batch owns complete flags, completion messaging, errors and compatibility. No claim of reference content completion."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Discover templates",
+    "level": 2,
+    "section_sha256": "b871fde48953d7c90e40be2efe17afac5c883a6aee3fa6fd82d4524ceba023dc",
+    "disposition": "Retained/condensed",
+    "destination": "templates/use#how-do-i-choose-a-template",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Published-template flow",
+    "level": 2,
+    "section_sha256": "b8cb9101beb45d9a08b964294aa5d3b51adf199701eecfffe2b00fd7ecc8708c",
+    "disposition": "Deferred detailed reference; concept retained in templates/use",
+    "destination": "reference/cli/new",
+    "note": "CLI reference batch owns complete flags, completion messaging, errors and compatibility. No claim of reference content completion."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Local-template flow",
+    "level": 2,
+    "section_sha256": "0c568c5203c8273308da63e476e9bb888e5200b10e2059c32de0713f0faf9574",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#4-validate-the-template-and-generate-a-local-consumer",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Variables and prompting",
+    "level": 2,
+    "section_sha256": "ce7fcfefca9c3ea92b451a822f4195ac191afa2b7fbdc0e3df20fb53bdde39a5",
+    "disposition": "Retained/condensed",
+    "destination": "templates/author#generation-variables",
+    "note": "Explicit overrides precede destination-derived project_name, then authored defaults and interactive prompts. Historical generic default-before-destination wording is corrected against code and actual CLI."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "What `agentpm new` writes",
+    "level": 2,
+    "section_sha256": "c4a2536f0921fdd8059828a3ac2bf6d32ff7b95507df7fac13e23922ce312dbd",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#what-each-agentpm-file-does",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "`agentpm.workspace.json`",
+    "level": 3,
+    "section_sha256": "7285c2d140e94a0af5188bd53d783b337c1f48f9466380adca924890139773a0",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#what-each-agentpm-file-does",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "`.agentpm/template.json`",
+    "level": 3,
+    "section_sha256": "aaa64eb857a9dd8314564f4747a5db16a8fa26834468f3c916603d635ace4e92",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#what-each-agentpm-file-does",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Multi-agent workspaces",
+    "level": 2,
+    "section_sha256": "b8d5fedf0e8d290697d130fc83a3302b56e6510c049ad3d11d4036d944da4a52",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#optional-what-if-a-template-creates-several-agents",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Post-generation workflow",
+    "level": 2,
+    "section_sha256": "768767bcdf28f48a5cfba95be6854920f23b91db85eaea4a8c2fe6e6bdaf3624",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#changing-dependencies-after-generation",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Upgrading generated local manifests",
+    "level": 3,
+    "section_sha256": "30bbf484439266ac188f9ac6f237993ea154f3ef928857358034feddf17332b5",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#optional-what-if-a-template-creates-several-agents + reference/cli/lint#older-local-manifests",
+    "note": "Authored local standards are preserved. Current example is declared; complete legacy remediation remains the CLI lint reference owner."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Template authoring notes",
+    "level": 2,
+    "section_sha256": "7b0d5012400ad283d13db8386656879399fabca36ee6aaa511c4dcdd7f306a57",
+    "disposition": "Retained/condensed",
+    "destination": "templates/workspace#the-template-package-is-not-your-generated-project",
+    "note": "Canonical Template learning material preserves the topic without duplicating the first-use walkthrough."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "source_sha256": "901c703cda995721ec120927c2c650f746d915603b9cd43081cd8d0ee29b090c",
+    "section": "Errors and safety",
+    "level": 2,
+    "section_sha256": "3fee9eb5e185c0c71160205b5ed5cd09bfb517a6ddf4610d8cc8e894160cae45",
+    "disposition": "Deferred detailed CLI reference",
+    "destination": "reference/cli/new",
+    "note": "The later reference/cli/new batch owns complete failure, completion and compatibility text. Current safety/cleanup behavior is exercised in real builder receipts; the unfinished reference scaffold is not claimed to contain that narrative."
+  },
+  {
+    "source": "docs/v0.1/getting-started/start-from-a-template.mdx",
+    "source_sha256": "52bff383b58df046406674b2a01dbfb31237190d76ffadfe8545803e504d0b54",
+    "section": "What next?",
+    "level": 2,
+    "section_sha256": "ef9bc8916d1308bc1479c6930b6a56794d0d4fb5ff6e161944e62d7245b8e3af",
+    "disposition": "Retained/condensed",
+    "destination": "start/from-a-template",
+    "note": "The compiler-owned recipe remains the only complete pinned first-use walkthrough; its bytes and recorded output are unchanged."
+  }
+]

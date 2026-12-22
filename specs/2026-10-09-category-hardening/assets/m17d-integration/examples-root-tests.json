@@ -1,0 +1,155 @@
+[
+  {
+    "argv": [
+      "uv",
+      "sync",
+      "--directory",
+      "tools-python/markdown-chunk",
+      "--python",
+      "3.11"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 27ms\nChecked in 0.17ms\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "sync",
+      "--directory",
+      "tools-python/csv-query",
+      "--python",
+      "3.11"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 3ms\nChecked in 0.00ms\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "sync",
+      "--directory",
+      "tools-python/json-transform",
+      "--python",
+      "3.11"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 3ms\nChecked in 0.00ms\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "sync",
+      "--directory",
+      "tools-python/document-convert",
+      "--python",
+      "3.11"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 3ms\nChecked in 0.00ms\n"
+  },
+  {
+    "argv": [
+      "uv",
+      "sync",
+      "--directory",
+      "tools-python/table-extract",
+      "--python",
+      "3.11"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Using CPython 3.11.16\nCreating virtual environment at: .venv\nResolved 1 package in 3ms\nChecked in 0.00ms\n"
+  },
+  {
+    "argv": ["bash", "-c", "(cd tools-node/web-page-extract && npm test)"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "\n> @agentpm-examples/web-page-extract@0.1.4 test\n> node --test\n\nTAP version 13\n# Subtest: extractPageData returns normalized metadata and markdown content\nok 1 - extractPageData returns normalized metadata and markdown content\n  ---\n  duration_ms: 2.32625\n  ...\n# Subtest: webPageExtract fetches and parses a page\nok 2 - webPageExtract fetches and parses a page\n  ---\n  duration_ms: 10.083167\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 48.309208\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "bash",
+      "-c",
+      "(cd tools-python/markdown-chunk && python -m unittest discover -s tests -p 'test_*.py')"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "bash",
+      "-c",
+      "(cd tools-python/csv-query && uv run --python 3.11 python -m unittest discover -s tests -p 'test_*.py')"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "bash",
+      "-c",
+      "(cd tools-python/json-transform && uv run --python 3.11 python -m unittest discover -s tests -p 'test_*.py')"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "argv": ["bash", "-c", "(cd tools-node/github-issues && npm test)"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "\n> @agentpm-examples/github-issues@0.1.2 test\n> node --test\n\nTAP version 13\n# Subtest: list_issues returns normalized issue data\nok 1 - list_issues returns normalized issue data\n  ---\n  duration_ms: 10.331333\n  ...\n# Subtest: create_issue sends title, body, and labels\nok 2 - create_issue sends title, body, and labels\n  ---\n  duration_ms: 0.283958\n  ...\n# Subtest: comment_issue normalizes comment output\nok 3 - comment_issue normalizes comment output\n  ---\n  duration_ms: 0.234583\n  ...\n# Subtest: missing token raises an auth error\nok 4 - missing token raises an auth error\n  ---\n  duration_ms: 0.215292\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 47.875334\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["bash", "-c", "(cd tools-node/slack-post-message && pnpm test)"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "\n> @agentpm-examples/slack-post-message@0.1.3 test /private/tmp/agentpm-m17d/agentpm-examples/tools-node/slack-post-message\n> node --test\n\nTAP version 13\n# Subtest: post_message returns normalized Slack message data\nok 1 - post_message returns normalized Slack message data\n  ---\n  duration_ms: 9.558583\n  ...\n# Subtest: update_message requires ts and returns normalized output\nok 2 - update_message requires ts and returns normalized output\n  ---\n  duration_ms: 0.501417\n  ...\n# Subtest: missing token raises an auth error\nok 3 - missing token raises an auth error\n  ---\n  duration_ms: 0.260792\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 50.85525\n",
+    "stderr": ""
+  },
+  {
+    "argv": ["bash", "-c", "(cd tools-node/robots-aware-crawl && npm test)"],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "\n> @agentpm-examples/robots-aware-crawl@0.1.3 test\n> node --test\n\nTAP version 13\n# Subtest: robotsAwareCrawl follows links within limits\nok 1 - robotsAwareCrawl follows links within limits\n  ---\n  duration_ms: 11.125917\n  ...\n# Subtest: robotsAwareCrawl skips disallowed URLs\nok 2 - robotsAwareCrawl skips disallowed URLs\n  ---\n  duration_ms: 0.357084\n  ...\n# Subtest: robotsAwareCrawl honors include_patterns\nok 3 - robotsAwareCrawl honors include_patterns\n  ---\n  duration_ms: 0.591375\n  ...\n# Subtest: robotsAwareCrawl honors exclude_patterns\nok 4 - robotsAwareCrawl honors exclude_patterns\n  ---\n  duration_ms: 0.936291\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 53.759791\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "bash",
+      "-c",
+      "(cd tools-python/document-convert && python -m unittest discover -s tests -p 'test_*.py')"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n"
+  },
+  {
+    "argv": [
+      "bash",
+      "-c",
+      "(cd tools-python/table-extract && python -m unittest discover -s tests -p 'test_*.py')"
+    ],
+    "cwd": "/tmp/agentpm-m17d/agentpm-examples",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n"
+  }
+]

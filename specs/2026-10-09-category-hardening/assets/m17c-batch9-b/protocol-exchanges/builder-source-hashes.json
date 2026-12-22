@@ -1,0 +1,15 @@
+{
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl": "87f6d8d2ffca8cfa6a3d8c972cefcc5eeb490be097211422470fade7fdf78915",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-unready-node.frames.jsonl": "343d905302855e30d03758e1545b65a1f1524bb3b9d5d3e424ba49c500f8d09b",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node-approval-exchange.jsonl": "4f3e9835fcc852801189b8c8de728d6199debe8eaedc84cf5f82c6b3c7e34c69",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl": "e2340d28be3d2c040859fda25676b5bba3fc0f8794609894b4c3c01dd0b2bed3",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/harness/runtime-receipts.json": "0e2b64e376c5ba404e7f49bee3d38c65d019a0017b02b8614cf60ae84a160978",
+  "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_request.json": "84aa47cea90b6af717613b8ce30093791cfc9f1346fc3ee0b48d317b2796a8e9",
+  "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_result.json": "0156c34d053dbfe95a0c7555dc12d71c2343952b375faded328583a8a38c2904",
+  "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_request.json": "f2d3eef9a9fc10531a0c21658882e11c98c7654ff47dc410edab9bbbe0759d6c",
+  "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_result.json": "82610149d977bbef71b731ab24c7a68a42f13b075a18cf31568baf20416eceb1",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-tool-receipts.json": "c9e63637a8309769c811d2c14c19c5518c8220aad854340dde1d45186b79fa71",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/builder-retained-adapter-shape.json": "25117a9b510f7cab037831dacd5f75a6bf2c11a3f60317899bd8e89a41ecc487",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-a-pilot/release-runtime-receipts.json": "a60f2351aa56e6df7b9b34455473017c2572989b5658a9548d6b283178a0e94c",
+  "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/mcp-capture.json": "2681e56f9be6b2a76b022587ea8856f67119a704440e10f396bb11d9515e7dc2"
+}

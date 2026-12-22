@@ -1,0 +1,15 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running tests/run_machine.rs (target/debug/deps/run_machine-4372bc9b7284bab1)
+
+running 8 tests
+test machine_run_failure_writes_envelope_to_stdout_and_diagnostics_to_stderr ... ok
+test machine_input_schema_category_ignores_instance_error_marker_text ... ok
+test machine_output_schema_category_ignores_instance_error_marker_text ... ok
+test machine_run_success_writes_single_stdout_envelope ... ok
+test machine_run_accepts_json_arguments_from_stdin ... ok
+test machine_output_limit_overrun_has_stable_category ... ok
+test terminating_machine_run_kills_nested_tool_child_process_group ... ok
+test sdk_request_executes_exact_override_with_caller_env_and_legacy_stdout ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+

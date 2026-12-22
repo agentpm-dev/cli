@@ -1,0 +1,64 @@
+{
+  "cli": "/opt/homebrew/Cellar/agentpm/0.1.48/bin/agentpm",
+  "version": "agentpm 0.1.48",
+  "cli_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "commands": 55,
+  "negative_commands": 21,
+  "manifest_kinds": [
+    "agent",
+    "knowledge",
+    "loop",
+    "memory",
+    "profile",
+    "skill",
+    "template",
+    "tool"
+  ],
+  "memory_record_positive": 1,
+  "memory_record_negatives": [
+    "extra scope",
+    "missing scope",
+    "wrong record version",
+    "ordinal on document",
+    "content schema mismatch",
+    "missing required timestamp"
+  ],
+  "actual_vector_result": {
+    "mode": "vector",
+    "name": "reference-vectors",
+    "query": {
+      "algorithm": "exact",
+      "include_metadata": false,
+      "include_text": false,
+      "metric": "cosine",
+      "normalized": true
+    },
+    "results": [
+      {
+        "chunk_id": "setup",
+        "chunk_metadata": null,
+        "row": 0,
+        "score": 1.0,
+        "source_id": "guide",
+        "source_metadata": null,
+        "source_title": "Illustrative team guide",
+        "source_uri": "https://example.org/guide",
+        "text": null
+      },
+      {
+        "chunk_id": "review",
+        "chunk_metadata": null,
+        "row": 1,
+        "score": 0.0,
+        "source_id": "guide",
+        "source_metadata": null,
+        "source_title": "Illustrative team guide",
+        "source_uri": "https://example.org/guide",
+        "text": null
+      }
+    ],
+    "target": ".",
+    "version": "0.1.0"
+  },
+  "boundary": "CLI scaffolds and source-extracted authored fixtures, local build/lint/query only. No installed release, Registry write, provider request or publication claimed."
+}

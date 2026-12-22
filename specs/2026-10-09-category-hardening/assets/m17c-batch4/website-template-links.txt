@@ -1,0 +1,8 @@
+src/app/explore/page.tsx:69:          Start from a Template
+src/app/explore/CatalogResults.tsx:162:            Start from a Template →
+src/app/explore/page.test.tsx:61:  expect(screen.getByRole('link', { name: 'Start from a Template' })).toBeInTheDocument();
+src/app/explore/CatalogResults.onboarding.test.tsx:24:  expect(screen.getByRole('link', { name: 'Start from a Template →' })).toHaveAttribute(
+src/app/agent-package-management/page.tsx:581:                <h3 className="font-semibold text-slate-100">Start from a Template</h3>
+src/lib/get-docs.test.ts:140:        url: '/docs/v0.2/start/from-a-template#run',
+src/components/landing/StarterPaths.tsx:106:            <h3 className="text-sm font-medium text-white">Start from a Template</h3>
+src/components/docs/DocsExperience.test.tsx:52:            url: '/docs/v0.2/start/from-a-template#run',

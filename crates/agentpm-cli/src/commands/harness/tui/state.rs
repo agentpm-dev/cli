@@ -1731,6 +1731,57 @@ fn memory_operations_from_session(session: &HarnessSession) -> Vec<TuiMemoryOper
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn tui_run_report_preserves_selected_agent_identity() {
+        use crate::harness_runtime::action::{ScriptedActionDispatcher, SemanticActionProposal};
+        use crate::harness_runtime::approval::ScriptedApprovalController;
+        use crate::harness_runtime::model::{ModelTurn, ScriptedModelRuntime};
+        use crate::harness_runtime::{NoopHookRuntime, NoopKnowledgeRuntime, SemanticAction};
+        let mut controller = crate::commands::harness::tui::test_support::test_controller();
+        let mut model = ScriptedModelRuntime::new(vec![ModelTurn {
+            assistant_content: None,
+            actions: vec![SemanticActionProposal::new(
+                "complete",
+                SemanticAction::PhaseCompletion {
+                    outcome: Some("done".into()),
+                    output: Some(serde_json::json!("done")),
+                },
+            )],
+            usage: Default::default(),
+            finish_reason: Some("stop".into()),
+            provider_metadata: Default::default(),
+        }]);
+        let mut dispatcher = ScriptedActionDispatcher::default();
+        let mut knowledge = NoopKnowledgeRuntime;
+        let mut approvals = ScriptedApprovalController::default();
+        let mut hooks = NoopHookRuntime;
+        let mut services = HarnessRuntimeServices {
+            model: &mut model,
+            dispatcher: &mut dispatcher,
+            knowledge: &mut knowledge,
+            memory: None,
+            embedding_provider: None,
+            approvals: &mut approvals,
+            hooks: &mut hooks,
+            service_events: None,
+        };
+        let directory = std::env::temp_dir().join(format!(
+            "agentpm-tui-identity-{}",
+            crate::harness_observability::allocate_harness_run_id()
+        ));
+        let paths = RunOutputPaths::resolve(&directory, "identity-run", None).unwrap();
+        let result = controller
+            .start_run_with_services("identity-run".into(), "test", &paths, &mut services)
+            .unwrap();
+        let HarnessRunResult::Terminal(terminal) = result else {
+            panic!("expected terminal report")
+        };
+        assert_eq!(terminal.report.agent.name, "@zack/test");
+        assert_eq!(terminal.report.agent.version, "0.1.0");
+        let report = controller.snapshot.reports.current_report.as_ref().unwrap();
+        assert_eq!(report.agent, terminal.report.agent);
+    }
     #[cfg(unix)]
     use crate::commands::harness::{ManagedMcpExportSurface, McpExportActivity};
     use crate::harness_plan::PreflightMcpExportSurface;

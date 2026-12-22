@@ -1,0 +1,8 @@
+{
+  "all_table_lines_byte_identical": true,
+  "table_lines": 181,
+  "table_text_sha256": "418a2883ffaf03baa9e4bfbd1682636f678356676ae0f022bde1757e894e183b",
+  "baseline_markdown_sha256": "141a270efd6a58f6e0bbf35caf407b5b7544826db061a3edb0bc1c0d0b0027e9",
+  "current_mdx_sha256": "1eab48f4ac7baadf9cd996283a9104e614562d5f405c823e566a2f3cae6355a5",
+  "baseline": "integration/harness-config-before-excerpts.md"
+}

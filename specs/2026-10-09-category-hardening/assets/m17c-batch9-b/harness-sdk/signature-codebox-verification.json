@@ -1,0 +1,239 @@
+{
+  "before_sha256": "5a8ab97e9491e120c1f6cc1bc53c1b4e4f589a811c7c0374f179931e35f7e653",
+  "page_sha256": "558b7d521e610082b7f47c15fc27cd091cfdb1c53a30f0cca0753ff222f810da",
+  "converted_signature_records": [
+    {
+      "heading": "HarnessClient.create",
+      "title": "HarnessClient.create signature",
+      "node": "HarnessClient.create(options?: HarnessClientOptions): HarnessClient",
+      "python": null
+    },
+    {
+      "heading": "start",
+      "title": "start signature",
+      "node": "start(): void",
+      "python": "start() -> None"
+    },
+    {
+      "heading": "initialize",
+      "title": "initialize signature",
+      "node": "initialize(): Promise<HarnessSessionInfo>",
+      "python": "initialize() -> dict[str, Any]"
+    },
+    {
+      "heading": "preflight",
+      "title": "preflight signature",
+      "node": "preflight(): Promise<HarnessPreflightResult>",
+      "python": "preflight() -> dict[str, Any]"
+    },
+    {
+      "heading": "supportedStandards / supported_standards",
+      "title": "supportedStandards / supported_standards signature",
+      "node": "supportedStandards(): Promise<HarnessSupportedStandard[] | undefined>",
+      "python": "supported_standards() -> list[HarnessSupportedStandard] | None"
+    },
+    {
+      "heading": "run",
+      "title": "run signature",
+      "node": "run(input: string, payload: Record<string, HarnessJsonValue> = {}): Promise<HarnessRunResult>",
+      "python": "run(input: str, **payload: JsonValue) -> dict[str, Any]"
+    },
+    {
+      "heading": "startRun / start_run",
+      "title": "startRun / start_run signature",
+      "node": "startRun(input: string, payload: Record<string, HarnessJsonValue> = {}): Promise<HarnessRunResult>",
+      "python": "start_run(input: str, **payload: JsonValue) -> dict[str, Any]"
+    },
+    {
+      "heading": "invokeMemoryOperation / invoke_memory_operation",
+      "title": "invokeMemoryOperation / invoke_memory_operation signature",
+      "node": "invokeMemoryOperation(payload: HarnessJsonValue): Promise<HarnessJsonValue>",
+      "python": "invoke_memory_operation(payload: JsonValue) -> JsonValue"
+    },
+    {
+      "heading": "onEvent",
+      "title": "onEvent signature",
+      "node": "onEvent(listener: (event: HarnessEvent) => void): () => void",
+      "python": null
+    },
+    {
+      "heading": "onStderr",
+      "title": "onStderr signature",
+      "node": "onStderr(listener: (chunk: string) => void): () => void",
+      "python": null
+    },
+    {
+      "heading": "waitForEvent / wait_for_event",
+      "title": "waitForEvent / wait_for_event signature",
+      "node": "waitForEvent(predicate: (event: HarnessEvent) => boolean, timeoutMs = 5000): Promise<HarnessEvent>",
+      "python": "wait_for_event(predicate: Callable[[dict[str, Any]], bool], timeout_seconds: float = 5.0) -> dict[str, Any]"
+    },
+    {
+      "heading": "eventsIterator / events",
+      "title": "eventsIterator / events signature",
+      "node": "eventsIterator(): AsyncIterable<HarnessEvent>",
+      "python": "events() -> Iterator[dict[str, Any]]"
+    },
+    {
+      "heading": "hostServiceRegistration / host_service_registration",
+      "title": "hostServiceRegistration / host_service_registration signature",
+      "node": "hostServiceRegistration(role: HarnessServiceRole, registryId: string): HostServiceRegistrationResult | undefined",
+      "python": "host_service_registration(role: HarnessServiceRole, registry_id: str) -> HostServiceRegistrationResult | None"
+    },
+    {
+      "heading": "hostServiceRegistrations / host_service_registrations",
+      "title": "hostServiceRegistrations / host_service_registrations signature",
+      "node": "hostServiceRegistrations(): HostServiceRegistrationResult[]",
+      "python": "host_service_registrations() -> list[HostServiceRegistrationResult]"
+    },
+    {
+      "heading": "registerModelProvider / register_model_provider",
+      "title": "registerModelProvider / register_model_provider signature",
+      "node": "registerModelProvider(registryId: string, handler: ModelProviderHandler, capabilities: ModelProviderCapabilityOverrides = {}): this",
+      "python": "register_model_provider(registry_id: str, handler: ModelProviderHandler, capabilities: ModelProviderCapabilities | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "registerEmbeddingProvider / register_embedding_provider",
+      "title": "registerEmbeddingProvider / register_embedding_provider signature",
+      "node": "registerEmbeddingProvider(registryId: string, handler: EmbeddingProviderHandler, capabilities: EmbeddingProviderCapabilities): this",
+      "python": "register_embedding_provider(registry_id: str, handler: EmbeddingProviderHandler, capabilities: EmbeddingProviderCapabilities) -> HarnessClient"
+    },
+    {
+      "heading": "registerKnowledgeRuntime / register_knowledge_runtime",
+      "title": "registerKnowledgeRuntime / register_knowledge_runtime signature",
+      "node": "registerKnowledgeRuntime(registryId: string, handler: KnowledgeRuntimeHandler, capabilities: KnowledgeProviderCapabilities): this",
+      "python": "register_knowledge_runtime(registry_id: str, handler: KnowledgeRuntimeHandler, capabilities: KnowledgeProviderCapabilities) -> HarnessClient"
+    },
+    {
+      "heading": "registerMemoryRuntime / register_memory_runtime",
+      "title": "registerMemoryRuntime / register_memory_runtime signature",
+      "node": "registerMemoryRuntime(registryId: string, handler: MemoryRuntimeHandler, capabilities: MemoryProviderCapabilities): this",
+      "python": "register_memory_runtime(registry_id: str, handler: MemoryRuntimeHandler, capabilities: MemoryProviderCapabilities) -> HarnessClient"
+    },
+    {
+      "heading": "registerHook / register_hook",
+      "title": "registerHook / register_hook signature",
+      "node": "registerHook(hook: HarnessHookId, handler: GenericHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "register_hook(hook: HarnessHookId, handler: HookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeModelRequest / on_before_model_request",
+      "title": "onBeforeModelRequest / on_before_model_request signature",
+      "node": "onBeforeModelRequest(handler: BeforeModelRequestHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_model_request(handler: BeforeModelRequestHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeToolSelection / on_before_tool_selection",
+      "title": "onBeforeToolSelection / on_before_tool_selection signature",
+      "node": "onBeforeToolSelection(handler: BeforeToolSelectionHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_tool_selection(handler: BeforeToolSelectionHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeToolCall / on_before_tool_call",
+      "title": "onBeforeToolCall / on_before_tool_call signature",
+      "node": "onBeforeToolCall(handler: BeforeToolCallHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_tool_call(handler: BeforeToolCallHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeKnowledgeRequest / on_before_knowledge_request",
+      "title": "onBeforeKnowledgeRequest / on_before_knowledge_request signature",
+      "node": "onBeforeKnowledgeRequest(handler: BeforeKnowledgeRequestHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_knowledge_request(handler: BeforeKnowledgeRequestHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onAfterKnowledgeRetrieval / on_after_knowledge_retrieval",
+      "title": "onAfterKnowledgeRetrieval / on_after_knowledge_retrieval signature",
+      "node": "onAfterKnowledgeRetrieval(handler: AfterKnowledgeRetrievalHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_after_knowledge_retrieval(handler: AfterKnowledgeRetrievalHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeMemoryRead / on_before_memory_read",
+      "title": "onBeforeMemoryRead / on_before_memory_read signature",
+      "node": "onBeforeMemoryRead(handler: BeforeMemoryReadHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_memory_read(handler: BeforeMemoryReadHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeMemoryWrite / on_before_memory_write",
+      "title": "onBeforeMemoryWrite / on_before_memory_write signature",
+      "node": "onBeforeMemoryWrite(handler: BeforeMemoryWriteHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_memory_write(handler: BeforeMemoryWriteHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onBeforeMemoryOperation / on_before_memory_operation",
+      "title": "onBeforeMemoryOperation / on_before_memory_operation signature",
+      "node": "onBeforeMemoryOperation(handler: BeforeMemoryOperationHookHandler, options: {registryId?: string; requestTimeoutMs?: number} = {}): this",
+      "python": "on_before_memory_operation(handler: BeforeMemoryOperationHookHandler, *, registry_id: str = \"sdk-hooks\", request_timeout_ms: int | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "onApproval / on_approval",
+      "title": "onApproval / on_approval signature",
+      "node": "onApproval(handler: ApprovalHandler, capabilities: Partial<ApprovalCapabilities> = {}): this",
+      "python": "on_approval(handler: ApprovalHandler, capabilities: ApprovalCapabilities | None = None) -> HarnessClient"
+    },
+    {
+      "heading": "cancelRun / cancel_run",
+      "title": "cancelRun / cancel_run signature",
+      "node": "cancelRun(): Promise<HarnessJsonValue>",
+      "python": "cancel_run() -> JsonValue"
+    },
+    {
+      "heading": "shutdown",
+      "title": "shutdown signature",
+      "node": "shutdown(): Promise<HarnessJsonValue>",
+      "python": "shutdown() -> JsonValue"
+    },
+    {
+      "heading": "stop",
+      "title": "stop signature",
+      "node": "stop(): void",
+      "python": "stop() -> None"
+    },
+    {
+      "heading": "serveMemoryRuntimeProcess / serve_memory_runtime_process",
+      "title": "serveMemoryRuntimeProcess / serve_memory_runtime_process signature",
+      "node": "serveMemoryRuntimeProcess(registryId: string, handler: MemoryRuntimeHandler, capabilities: MemoryProviderCapabilities, options: KnowledgeRuntimeProcessOptions = {}): Promise<void>",
+      "python": "serve_memory_runtime_process(registry_id: str, handler: MemoryRuntimeHandler, capabilities: MemoryProviderCapabilities, *, input_stream: TextIO | None = None, output_stream: TextIO | None = None, ready: bool = True) -> None"
+    },
+    {
+      "heading": "HarnessProtocolError constructor",
+      "title": "HarnessProtocolError constructor signature",
+      "node": "new HarnessProtocolError(error: HarnessMachineError)",
+      "python": "HarnessProtocolError(code: str, message: str) -> None"
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Host service declarations",
+      "node": "registerHostService(\n  role: HarnessServiceRole, registryId: string, handler: HostServiceHandler,\n  options?: { hooks?: HarnessHookId[]; capabilities?: HarnessJsonValue;\n              requestTimeoutMs?: number }\n): this\nhostServiceRegistration(role: HarnessServiceRole, registryId: string): HostServiceRegistrationResult | undefined\nhostServiceRegistrations(): HostServiceRegistrationResult[]"
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Host service declarations",
+      "python": "register_host_service(\n    role: HarnessServiceRole, registry_id: str, handler: HostServiceHandler,\n    *, hooks: list[HarnessHookId] | None = None,\n    capabilities: JsonValue = None, request_timeout_ms: int | None = None,\n) -> HarnessClient\nhost_service_registration(\n    role: HarnessServiceRole, registry_id: str,\n) -> HostServiceRegistrationResult | None\nhost_service_registrations() -> list[HostServiceRegistrationResult]"
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Provider overload declarations",
+      "node": "registerHostProvider(role: 'model', registryId: string, handler: HostServiceHandler,\n  capabilities?: ModelProviderCapabilityOverrides): this;\nregisterHostProvider(role: 'embedding', registryId: string, handler: HostServiceHandler,\n  capabilities?: EmbeddingProviderCapabilities): this;\nregisterHostProvider(role: 'knowledge', registryId: string, handler: HostServiceHandler,\n  capabilities?: KnowledgeProviderCapabilities): this;\nregisterHostProvider(role: 'memory', registryId: string, handler: HostServiceHandler,\n  capabilities?: MemoryProviderCapabilities): this;"
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Provider overload declarations",
+      "python": "@overload\ndef register_host_provider(self, role: Literal[\"model\"], registry_id: str,\n    handler: HostServiceHandler, capabilities: ModelProviderCapabilities | None = None\n) -> HarnessClient: ...\n@overload\ndef register_host_provider(self, role: Literal[\"embedding\"], registry_id: str,\n    handler: HostServiceHandler, capabilities: EmbeddingProviderCapabilities | None = None\n) -> HarnessClient: ...\n@overload\ndef register_host_provider(self, role: Literal[\"knowledge\"], registry_id: str,\n    handler: HostServiceHandler, capabilities: KnowledgeProviderCapabilities | None = None\n) -> HarnessClient: ...\n@overload\ndef register_host_provider(self, role: Literal[\"memory\"], registry_id: str,\n    handler: HostServiceHandler, capabilities: MemoryProviderCapabilities | None = None\n) -> HarnessClient: ..."
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Process helper declarations",
+      "node": "serveKnowledgeRuntimeProcess(\n  registryId: string, handler: KnowledgeRuntimeHandler,\n  capabilities: KnowledgeProviderCapabilities,\n  options?: KnowledgeRuntimeProcessOptions\n): Promise<void>\nserveMemoryRuntimeProcess(\n  registryId: string, handler: MemoryRuntimeHandler,\n  capabilities: MemoryProviderCapabilities,\n  options?: KnowledgeRuntimeProcessOptions\n): Promise<void>"
+    },
+    {
+      "heading": "compound declarations",
+      "title": "Process helper declarations",
+      "python": "serve_knowledge_runtime_process(\n    registry_id: str, handler: KnowledgeRuntimeHandler,\n    capabilities: KnowledgeProviderCapabilities, *,\n    input_stream: TextIO | None = None, output_stream: TextIO | None = None,\n    ready: bool = True,\n) -> None\nserve_memory_runtime_process(\n    registry_id: str, handler: MemoryRuntimeHandler,\n    capabilities: MemoryProviderCapabilities, *,\n    input_stream: TextIO | None = None, output_stream: TextIO | None = None,\n    ready: bool = True,\n) -> None"
+    }
+  ],
+  "signature_bodies_byte_identical": true,
+  "all_19_executable_pairs_byte_identical_to_runtime_checked_source": true,
+  "types_byte_identical": true,
+  "headings_byte_identical": true,
+  "runtime_repeat": "not repeated for declaration presentation; explicit example allowlists exclude signatures"
+}

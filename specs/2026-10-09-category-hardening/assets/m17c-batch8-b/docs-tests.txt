@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 /Users/zackhine/projects/agentpm-project/agentpm-web
+
+ ✓ src/components/profile/PersonalAccessTokenPanel.test.tsx (3 tests) 103ms
+ ✓ src/components/docs/DocsPlatform.test.tsx (33 tests) 3035ms
+   ✓ Component and Template pages retain every authored code example in SSR and exported Markdown 325ms
+   ✓ recorded JavaScript source uses syntax highlighting without changing its text 492ms
+   ✓ all real pages compile to SSR with exactly the Registry heading index, including every unfinished scaffold 832ms
+ ✓ src/components/docs/DocsExperience.test.tsx (9 tests) 4875ms
+   ✓ every staged route has SSR content, manifest navigation and a clear scaffold notice; optional capture uses the actual site shell 3238ms
+   ✓ all explicit legacy route and fragment handoffs offer usable no-JS links to canonical pages 1174ms
+
+ Test Files  3 passed (3)
+      Tests  45 passed (45)
+   Start at  11:44:12
+   Duration  6.14s (transform 456ms, setup 158ms, collect 1.54s, tests 8.01s, environment 988ms, prepare 107ms)
+

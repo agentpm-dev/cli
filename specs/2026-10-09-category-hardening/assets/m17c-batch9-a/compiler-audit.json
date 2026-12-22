@@ -1,0 +1,21 @@
+{
+  "revision": "m17c-batch9-reference-003",
+  "digest": "7349da9a2a5b85346f0103825f819e1f85ffa7b39063200f9289aef97a5f3a2f",
+  "edition_pages": 85,
+  "a_pages": 18,
+  "command_exit_tables": 16,
+  "non_a_mdx_unchanged": true,
+  "archived_sources_unchanged": 58,
+  "ledger_sources": 58,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "reconciled_fragment_targets": 196,
+  "legacy_cli_sections": 253,
+  "source_links": 137,
+  "cli_snapshot_exact_copy": true,
+  "cli_examples_exact_copy": true,
+  "example_argv": 63,
+  "minimal_lock_matches_actual_cli_output": true,
+  "reference_scaffolds_remaining": 17,
+  "public_state": "v0.1 public/latest; v0.2 staged; no promotion"
+}

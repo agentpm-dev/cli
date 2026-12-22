@@ -1,0 +1,161 @@
+[
+  {
+    "case": "required",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-required",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-required"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: local template manifest /private$WORKSPACE/source-required/agent.json is invalid: [\n    LintIssue {\n        file: \"/private$WORKSPACE/source-required/agent.json\",\n        level: \"error\",\n        message: \"\\\"description\\\" is a required property\",\n        instance_path: \"/template/variables/1\",\n        schema_path: \"/properties/template/required\",\n        rule_id: None,\n        human_message: Some(\n            \"Missing required field \\\"description\\\".\",\n        ),\n        details: [],\n    },\n]\n"
+  },
+  {
+    "case": "files-root-escape",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-files-root-escape",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-files-root-escape"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: local template manifest /private$WORKSPACE/source-files-root-escape/agent.json is invalid: [\n    LintIssue {\n        file: \"/private$WORKSPACE/source-files-root-escape/agent.json\",\n        level: \"error\",\n        message: \"\\\"../outside\\\" does not match \\\"^(?!/)(?!\\\\\\\\\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\\\.\\\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$\\\"\",\n        instance_path: \"/template/files_root\",\n        schema_path: \"/properties/template/properties/files_root/pattern\",\n        rule_id: None,\n        human_message: Some(\n            \"Value must match pattern ^(?!/)(?!\\\\\\\\\\\\\\\\)(?![A-Za-z]:)(?!.*(?:^|/)\\\\.\\\\.(?:/|$))(?!.*//)[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$.\",\n        ),\n        details: [],\n    },\n]\n"
+  },
+  {
+    "case": "files-root-missing",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-files-root-missing",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-files-root-missing"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: IO error for operation on /private$WORKSPACE/source-files-root-missing/absent: No such file or directory (os error 2)\n\nCaused by:\n    No such file or directory (os error 2)\n"
+  },
+  {
+    "case": "path-escape",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-path-escape",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-path-escape",
+      "--var",
+      "folder=../escaped-outside"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: local template manifest /private$WORKSPACE/source-path-escape/agent.json is invalid: [\n    LintIssue {\n        file: \"/private$WORKSPACE/source-path-escape/agent.json\",\n        level: \"error\",\n        message: \"\\\"description\\\" is a required property\",\n        instance_path: \"/template/variables/1\",\n        schema_path: \"/properties/template/required\",\n        rule_id: None,\n        human_message: Some(\n            \"Missing required field \\\"description\\\".\",\n        ),\n        details: [],\n    },\n]\n"
+  },
+  {
+    "case": "existing-destination",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-existing-destination",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-existing-destination"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: target directory $WORKSPACE/failed-existing-destination already exists and is not empty\n"
+  },
+  {
+    "case": "missing-dependency",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-missing-dependency",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-missing-dependency"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: not found\n"
+  },
+  {
+    "case": "missing-interpreter",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-missing-interpreter",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-missing-interpreter"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: unsupported interpreter override or command: $WORKSPACE/no-such-python\n"
+  },
+  {
+    "case": "copied-root",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-copied-root",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-copied-root"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: generated local agent manifests must live under agents/; found agent.json\n"
+  },
+  {
+    "case": "invalid-variable",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-invalid-variable",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/failed-invalid-variable",
+      "--var",
+      "missing_equals"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: --var values must be in key=value form (got missing_equals)\n"
+  },
+  {
+    "case": "destination derives project_name ahead of its default",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-default",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/chosen-directory"
+    ],
+    "exit": 0,
+    "stdout": "Created project: $WORKSPACE/chosen-directory\nNext: run `agentpm lint` from $WORKSPACE/chosen-directory, then review $WORKSPACE/chosen-directory/README.md before running the generated entrypoints.\nNever automatically run: touch should-not-exist\n",
+    "stderr": ""
+  },
+  {
+    "case": "explicit project_name overrides destination",
+    "command": [
+      "agentpm",
+      "new",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/source-default",
+      "/var/folders/rk/2xd4x19d0z59ly99hyx9s5lw0000gn/T/agentpm-m17c-batch4-b1wamgj9/different-directory",
+      "--var",
+      "project_name=explicit-name"
+    ],
+    "exit": 0,
+    "stdout": "Created project: $WORKSPACE/different-directory\nNext: run `agentpm lint` from $WORKSPACE/different-directory, then review $WORKSPACE/different-directory/README.md before running the generated entrypoints.\nNever automatically run: touch should-not-exist\n",
+    "stderr": ""
+  },
+  {
+    "case": "workspace rejects install positional package",
+    "command": [
+      "agentpm",
+      "install",
+      "@zack/document-convert@0.1.1"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Error: `agentpm install <spec>` is not supported for workspace projects; update the workspace manifests or agentpm.workspace.json and run `agentpm install`\n"
+  },
+  {
+    "case": "workspace install from declarations",
+    "command": [
+      "agentpm",
+      "install"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

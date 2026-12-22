@@ -1,0 +1,64 @@
+{
+  "public_repo": "agentpm-dev/.github",
+  "merged_policy_pr": 1,
+  "merged_cleanup_pr": 2,
+  "verified_merged_main": "aabe5e34964f5e2b9427438e52459fba824e2f6d",
+  "files": [
+    {
+      "path": "README.md",
+      "merged_main_sha256": "7775d6de7fd3c2a403710b0754cb3bf85c029f85b44a981ae907ee4483ec360f",
+      "candidate_sha256": "7775d6de7fd3c2a403710b0754cb3bf85c029f85b44a981ae907ee4483ec360f",
+      "pending_change": false
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "merged_main_sha256": "b19af1c59c6ae557ada7c224379d9dc559c8f228c65ec8ef9623368b34591de3",
+      "candidate_sha256": "b19af1c59c6ae557ada7c224379d9dc559c8f228c65ec8ef9623368b34591de3",
+      "pending_change": false
+    },
+    {
+      "path": "SECURITY.md",
+      "merged_main_sha256": "f8ea303fe92077230c6428137e2e152b1b40e7fca8105e6dd15175070ff8601e",
+      "candidate_sha256": "f8ea303fe92077230c6428137e2e152b1b40e7fca8105e6dd15175070ff8601e",
+      "pending_change": false
+    },
+    {
+      "path": "SUPPORT.md",
+      "merged_main_sha256": "bd35b47c3e204a8cb54051aa584306757bc4b57592edfcb5d1b9f4cec9b134bb",
+      "candidate_sha256": "bd35b47c3e204a8cb54051aa584306757bc4b57592edfcb5d1b9f4cec9b134bb",
+      "pending_change": false
+    },
+    {
+      "path": "PULL_REQUEST_TEMPLATE.md",
+      "merged_main_sha256": "42ed9bee34b7ef346dd77b89391da9854c243ace8616da8115fe749953fdb398",
+      "candidate_sha256": "42ed9bee34b7ef346dd77b89391da9854c243ace8616da8115fe749953fdb398",
+      "pending_change": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "merged_main_sha256": "675dd9c0ff02b59c72c2beacc9be9a3a775db5d749bfd002419296fbf9d5fd41",
+      "candidate_sha256": "675dd9c0ff02b59c72c2beacc9be9a3a775db5d749bfd002419296fbf9d5fd41",
+      "pending_change": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "merged_main_sha256": "12084561d534e9e911fe824b964f23834b646f59bbb3a64720c71f8fc2866556",
+      "candidate_sha256": "12084561d534e9e911fe824b964f23834b646f59bbb3a64720c71f8fc2866556",
+      "pending_change": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "merged_main_sha256": "533d7619348bd7f195bef553c524ed51c075b32603e295d21cf690534f7e7919",
+      "candidate_sha256": "533d7619348bd7f195bef553c524ed51c075b32603e295d21cf690534f7e7919",
+      "pending_change": false
+    }
+  ],
+  "merged_link_fix": {
+    "pr": "https://github.com/agentpm-dev/.github/pull/3",
+    "head": "1bea244c7a47d35b57f6d1c7416c4bb4e5a9409b",
+    "change": "One Examples link; old live docs target returns 404 while v0.2 staged.",
+    "merged": true,
+    "merge_commit": "aabe5e34964f5e2b9427438e52459fba824e2f6d",
+    "merged_at": "2026-12-22T01:59:54Z"
+  }
+}

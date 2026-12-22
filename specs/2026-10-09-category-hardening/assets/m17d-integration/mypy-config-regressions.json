@@ -1,0 +1,14 @@
+[
+  {
+    "mutation": "shadowing-ini",
+    "regression_test_rejected": true
+  },
+  {
+    "mutation": "python-floor-312",
+    "regression_test_rejected": true
+  },
+  {
+    "mutation": "strict-off",
+    "regression_test_rejected": true
+  }
+]

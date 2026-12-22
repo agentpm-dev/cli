@@ -1,0 +1,75 @@
+{
+  "status": "pass",
+  "sdk_versions": {
+    "node": "0.1.18",
+    "python": "0.1.18"
+  },
+  "cli_version": "0.1.48 released",
+  "source_matches": 10,
+  "authored_executable_blocks": 19,
+  "runtime_process_records": 27,
+  "discovery_process_groups": 2,
+  "transport_process_groups": 2,
+  "typescript": "strict declarations/examples/overload positive and negative passed",
+  "python_types": "strict mypy: 9 source files passed",
+  "pages": {
+    "reference/sdk/node": "cff84e968b8f9a7064f350921cf9be3cc1ac052b2d17a9c2b95eb3aa0a984007",
+    "reference/sdk/python": "7c0673aaf8f947e49864de343969b2f02827b579482f002172a4ead6fe152573",
+    "reference/sdk/discovery": "90399ce7e62c0dec6c76daa4ffb64f6e6cd2d70526c75ccae68bcda1f3ee48f2"
+  },
+  "docs_frozen": true,
+  "parent_compatibility_edits": "preserved and tested",
+  "pending": [
+    "parent final browser/copy checks after Returns tables",
+    "owner approval"
+  ],
+  "limits": [
+    "Python 3.10 not executed",
+    "macOS arm64 only",
+    "local cached archive fixtures do not establish production release provenance",
+    "no model calls or production account changes"
+  ],
+  "returns_refinement": {
+    "tables": 17,
+    "executable_fences_unchanged": true,
+    "headings_unchanged": true,
+    "parent_compatibility_types_source_preserved": true,
+    "compile_links_format": "pass",
+    "full_sdk_suites": "Parent reports Node 113 pass / 8 skip; Python 114 pass / 8 skip; not rerun for this editorial change."
+  },
+  "function_hierarchy": {
+    "node_functions": 9,
+    "python_functions": 8,
+    "group": "H2 Functions",
+    "functions": "H3 with unchanged names/IDs",
+    "subsections": "H4 Parameters, Returns, Errors, Example where relevant; isInterpreterMatch omits Errors",
+    "shared_errors": "H2 Shared errors; internal links use #shared-errors",
+    "interpreter_helper": "moved into Functions before Environment and invocation",
+    "code_fences": "unchanged except helper ordering"
+  },
+  "langchain_documentation": "Removed from both API references at explicit owner request; deferred to future adapters stage. Historical test receipts retained; no replacement compatibility note.",
+  "table_custom_type_links": {
+    "tables": 34,
+    "cells_with_custom_type_links": 56,
+    "status": "pass",
+    "declaration_fences": "unchanged",
+    "check_script": "check-table-type-links.py"
+  },
+  "parent_version_prose": "Parent owns upcoming version/compatibility/Discovery prose edits; no worker doc writes planned.",
+  "edition_compile_after_type_links": "Pass after alphabetical type sorting; parent migration target is resolved.",
+  "alphabetical_types": {
+    "node": 88,
+    "python": 86
+  },
+  "alphabetical_type_preservation": "Case-insensitive sorting of whole entries only; entry bodies, intro, Source footer and functions unchanged.",
+  "individual_return_fields": {
+    "node": {
+      "groups_split": 6,
+      "resulting_rows": 15
+    },
+    "python": {
+      "groups_split": 6,
+      "resulting_rows": 15
+    }
+  }
+}

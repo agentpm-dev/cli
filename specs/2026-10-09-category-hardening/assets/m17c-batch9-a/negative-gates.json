@@ -1,0 +1,16 @@
+[
+  {
+    "gate": "CLI actual CI test",
+    "mutation": "Expected snapshot omits whoami --token",
+    "exit_code": 101,
+    "stdout": "\nrunning 1 test\ntest help_tests::public_cli_reference_contract_matches_checked_snapshot ... FAILED\n\nfailures:\n\n---- help_tests::public_cli_reference_contract_matches_checked_snapshot stdout ----\n\nthread 'help_tests::public_cli_reference_contract_matches_checked_snapshot' (41491668) panicked at crates/agentpm-cli/src/help_tests.rs:307:52:\ncalled `Result::unwrap()` on an `Err` value: \"CLI Reference contract drift. Changed/new paths: [Array [String(\\\"agentpm\\\"), String(\\\"whoami\\\")]]. Compare tests/fixtures/cli-reference.json, including removed paths and parser-owner source hashes. Regenerate with AGENTPM_UPDATE_CLI_REFERENCE=1 cargo test -p agentpm-cli --bin agentpm public_cli_reference_contract_matches_checked_snapshot; then sync the pinned Registry contract, provenance and authored reference tables.\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n\n\nfailures:\n    help_tests::public_cli_reference_contract_matches_checked_snapshot\n\ntest result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1194 filtered out; finished in 0.10s\n\n",
+    "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.39s\n     Running unittests src/main.rs (target/debug/deps/agentpm-c64c43bb52ec22de)\nerror: test failed, to rerun pass `-p agentpm-cli --bin agentpm`\n"
+  },
+  {
+    "gate": "Registry actual CI checker",
+    "mutation": "Authored Whoami option renamed to unsupported flag",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "CLI Reference drift:\n- agentpm whoami: option/argument coverage missing=['--token'], unsupported/duplicate=['--unsupported']; documented=['--unsupported']\n"
+  }
+]

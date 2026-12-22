@@ -1,0 +1,597 @@
+[
+  {
+    "id": "devwork-copilot",
+    "ref": "@zack/devwork-copilot@0.1.11",
+    "kind": "agent",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-copilot@0.1.11",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.68
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "agent",
+          "@zack/devwork-copilot@0.1.11",
+          "devwork-copilot",
+          "0.1.11"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"agent\", \"name\": \"devwork-copilot\", \"version\": \"0.1.11\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"manifest\", \"manifestPath\", \"reserved\", \"resolvedKnowledge\", \"resolvedLoop\", \"resolvedMemory\", \"resolvedProfiles\", \"resolvedSkills\", \"resolvedTools\", \"root\"], \"has_loop\": true}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "incident-handoff-checklist",
+    "ref": "@zack/incident-handoff-checklist@0.1.0",
+    "kind": "skill",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/incident-handoff-checklist@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.65
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "skill",
+          "@zack/incident-handoff-checklist@0.1.0",
+          "incident-handoff-checklist",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"skill\", \"name\": \"incident-handoff-checklist\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"description\", \"entrypointContent\", \"entrypointPath\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"references\", \"resolvedTools\", \"root\", \"scripts\", \"skill\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "issue-triage-playbook",
+    "ref": "@zack/issue-triage-playbook@0.1.1",
+    "kind": "skill",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/issue-triage-playbook@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.25
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "skill",
+          "@zack/issue-triage-playbook@0.1.1",
+          "issue-triage-playbook",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"skill\", \"name\": \"issue-triage-playbook\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"description\", \"entrypointContent\", \"entrypointPath\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"references\", \"resolvedTools\", \"root\", \"scripts\", \"skill\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.06
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "research-brief-playbook",
+    "ref": "@zack/research-brief-playbook@0.1.1",
+    "kind": "skill",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/research-brief-playbook@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.51
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "skill",
+          "@zack/research-brief-playbook@0.1.1",
+          "research-brief-playbook",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"skill\", \"name\": \"research-brief-playbook\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"description\", \"entrypointContent\", \"entrypointPath\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"references\", \"resolvedTools\", \"root\", \"scripts\", \"skill\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "slack-status-update",
+    "ref": "@zack/slack-status-update@0.1.1",
+    "kind": "skill",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/slack-status-update@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.34
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "skill",
+          "@zack/slack-status-update@0.1.1",
+          "slack-status-update",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"skill\", \"name\": \"slack-status-update\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"description\", \"entrypointContent\", \"entrypointPath\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"references\", \"resolvedTools\", \"root\", \"scripts\", \"skill\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.06
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "support-response-handbook",
+    "ref": "@zack/support-response-handbook@0.1.0",
+    "kind": "knowledge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/support-response-handbook@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.07
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "knowledge",
+          "@zack/support-response-handbook@0.1.0",
+          "support-response-handbook",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"knowledge\", \"name\": \"support-response-handbook\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"chunksPath\", \"description\", \"documentPaths\", \"indexPaths\", \"kind\", \"knowledge\", \"manifest\", \"manifestPath\", \"name\", \"provenancePath\", \"root\", \"sourcesPath\", \"vectorsPath\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.06
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "devwork-maintainer-guide",
+    "ref": "@zack/devwork-maintainer-guide@0.1.1",
+    "kind": "knowledge",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-maintainer-guide@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.0
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "knowledge",
+          "@zack/devwork-maintainer-guide@0.1.1",
+          "devwork-maintainer-guide",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"knowledge\", \"name\": \"devwork-maintainer-guide\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"chunksPath\", \"description\", \"documentPaths\", \"indexPaths\", \"kind\", \"knowledge\", \"manifest\", \"manifestPath\", \"name\", \"provenancePath\", \"root\", \"sourcesPath\", \"vectorsPath\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "support-customer-state",
+    "ref": "@zack/support-customer-state@0.1.0",
+    "kind": "memory",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/support-customer-state@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.01
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "memory",
+          "@zack/support-customer-state@0.1.0",
+          "support-customer-state",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"memory\", \"name\": \"support-customer-state\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"build\", \"buildPath\", \"contractIndex\", \"contractIndexPath\", \"contracts\", \"description\", \"kind\", \"manifest\", \"manifestPath\", \"memory\", \"name\", \"root\", \"sourceSchemaPaths\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "conversation-continuity",
+    "ref": "@zack/conversation-continuity@0.1.1",
+    "kind": "memory",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/conversation-continuity@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.47
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "memory",
+          "@zack/conversation-continuity@0.1.1",
+          "conversation-continuity",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"memory\", \"name\": \"conversation-continuity\", \"version\": \"0.1.1\", \"standard\": null, \"keys\": [\"build\", \"buildPath\", \"contractIndex\", \"contractIndexPath\", \"contracts\", \"description\", \"kind\", \"manifest\", \"manifestPath\", \"memory\", \"name\", \"root\", \"sourceSchemaPaths\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "devwork-maintainer-state",
+    "ref": "@zack/devwork-maintainer-state@0.1.1",
+    "kind": "memory",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-maintainer-state@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.98
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "memory",
+          "@zack/devwork-maintainer-state@0.1.1",
+          "devwork-maintainer-state",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"memory\", \"name\": \"devwork-maintainer-state\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"build\", \"buildPath\", \"contractIndex\", \"contractIndexPath\", \"contracts\", \"description\", \"kind\", \"manifest\", \"manifestPath\", \"memory\", \"name\", \"root\", \"sourceSchemaPaths\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.08
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "devwork-maintainer-style",
+    "ref": "@zack/devwork-maintainer-style@0.1.1",
+    "kind": "profile",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-maintainer-style@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.07
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "profile",
+          "@zack/devwork-maintainer-style@0.1.1",
+          "devwork-maintainer-style",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"profile\", \"name\": \"devwork-maintainer-style\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"description\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"profile\", \"root\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.08
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "support-response-style",
+    "ref": "@zack/support-response-style@0.1.0",
+    "kind": "profile",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/support-response-style@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.13
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "profile",
+          "@zack/support-response-style@0.1.0",
+          "support-response-style",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"profile\", \"name\": \"support-response-style\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"description\", \"kind\", \"manifest\", \"manifestPath\", \"name\", \"profile\", \"root\", \"version\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.05
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "support-escalation-loop",
+    "ref": "@zack/support-escalation-loop@0.1.0",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/support-escalation-loop@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.22
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "loop",
+          "@zack/support-escalation-loop@0.1.0",
+          "support-escalation-loop",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"loop\", \"name\": \"support-escalation-loop\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"description\", \"kind\", \"loop\", \"manifest\", \"manifestPath\", \"name\", \"root\", \"version\"], \"has_loop\": true}\n",
+        "stderr": "",
+        "seconds": 0.08
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "react-loop",
+    "ref": "@zack/react-loop@0.1.0",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/react-loop@0.1.0",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.21
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "loop",
+          "@zack/react-loop@0.1.0",
+          "react-loop",
+          "0.1.0"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"loop\", \"name\": \"react-loop\", \"version\": \"0.1.0\", \"standard\": null, \"keys\": [\"description\", \"kind\", \"loop\", \"manifest\", \"manifestPath\", \"name\", \"root\", \"version\"], \"has_loop\": true}\n",
+        "stderr": "",
+        "seconds": 0.06
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "devwork-triage-loop",
+    "ref": "@zack/devwork-triage-loop@0.1.1",
+    "kind": "loop",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/devwork-triage-loop@0.1.1",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.17
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "loop",
+          "@zack/devwork-triage-loop@0.1.1",
+          "devwork-triage-loop",
+          "0.1.1"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"loop\", \"name\": \"devwork-triage-loop\", \"version\": \"0.1.1\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"description\", \"kind\", \"loop\", \"manifest\", \"manifestPath\", \"name\", \"root\", \"version\"], \"has_loop\": true}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "research-console",
+    "ref": "@zack/research-console@0.1.3",
+    "kind": "agent",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/research-console@0.1.3",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 2.98
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "agent",
+          "@zack/research-console@0.1.3",
+          "research-console",
+          "0.1.3"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"agent\", \"name\": \"research-console\", \"version\": \"0.1.3\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"manifest\", \"manifestPath\", \"reserved\", \"resolvedKnowledge\", \"resolvedLoop\", \"resolvedMemory\", \"resolvedProfiles\", \"resolvedSkills\", \"resolvedTools\", \"root\"], \"has_loop\": false}\n",
+        "stderr": "",
+        "seconds": 0.07
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  },
+  {
+    "id": "ops-console",
+    "ref": "@zack/ops-console@0.1.6",
+    "kind": "agent",
+    "runs": [
+      {
+        "command": [
+          "/opt/homebrew/bin/agentpm",
+          "install",
+          "@zack/ops-console@0.1.6",
+          "--require-signature",
+          "--require-attestation"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 1.74
+      },
+      {
+        "command": [
+          "/tmp/m17c-batch6-python-sdk/bin/python",
+          "<complete loader script>",
+          "agent",
+          "@zack/ops-console@0.1.6",
+          "ops-console",
+          "0.1.6"
+        ],
+        "exit": 0,
+        "stdout": "{\"sdk\": \"0.1.18\", \"kind\": \"agent\", \"name\": \"ops-console\", \"version\": \"0.1.6\", \"standard\": {\"id\": \"agentpm\", \"version\": \"1.0.0\"}, \"keys\": [\"manifest\", \"manifestPath\", \"reserved\", \"resolvedKnowledge\", \"resolvedLoop\", \"resolvedMemory\", \"resolvedProfiles\", \"resolvedSkills\", \"resolvedTools\", \"root\"], \"has_loop\": true}\n",
+        "stderr": "",
+        "seconds": 0.09
+      }
+    ],
+    "scope": "Actual exact signed/attested package installation and released Python SDK definition loading; no Agent Run, retrieval or Memory operation implied"
+  }
+]

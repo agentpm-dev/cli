@@ -1,0 +1,24 @@
+FROM node:22.22.2-trixie-slim@sha256:961a65354946a04bbf2bfb3a1b25b53638a0e1fdb07ff56689955b9788400903
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates curl python3 \
+    && rm -rf /var/lib/apt/lists/*
+# Verify the exact released Linux archive before extracting its executable.
+RUN curl --fail --location --retry 3 \
+      https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-unknown-linux-gnu.tar.gz \
+      -o /tmp/agentpm.tar.gz \
+    && echo '68c442684515c6f50393da2c3af736c5874a11eac17e00a70eeeebb449f54277  /tmp/agentpm.tar.gz' | sha256sum --check \
+    && tar -xzf /tmp/agentpm.tar.gz -C /usr/local/bin agentpm \
+    && chmod 755 /usr/local/bin/agentpm \
+    && rm /tmp/agentpm.tar.gz
+
+ENV AGENTPM_TELEMETRY=0 AGENTPM_PYTHON=/usr/bin/python3
+WORKDIR /app
+RUN chown node:node /app
+USER node
+COPY --chown=node:node package.json package-lock.json ./
+RUN npm ci --ignore-scripts
+COPY --chown=node:node agent.json agent.lock readme.md app.mjs ./
+# Provision using the deployment interpreter and the same user as the app.
+RUN agentpm --version && agentpm install --frozen
+CMD ["node", "app.mjs"]

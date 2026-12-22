@@ -1,0 +1,52 @@
+{
+  "checkpoint": "M17C Batch 7 B",
+  "date": "2026-12-18",
+  "edition_revision": "m17c-batch7-examples-005",
+  "source_digest": "fe6257d3d6b81572691fe66e5ddaa40b9d7265417ac66eb16031a30c1e1d9c2f",
+  "catalog_entries": 46,
+  "goals": [
+    {
+      "id": "first-run",
+      "label": "First run"
+    },
+    {
+      "id": "standalone-components",
+      "label": "Components & composition"
+    },
+    {
+      "id": "templates",
+      "label": "Templates"
+    },
+    {
+      "id": "integrations",
+      "label": "Integrations"
+    },
+    {
+      "id": "advanced",
+      "label": "Advanced"
+    }
+  ],
+  "web_tests": 1261,
+  "web_test_files": 154,
+  "registry_docs_tests": 119,
+  "registry_docs_subtests": 422,
+  "final_registry_platform_tests": 26,
+  "final_registry_platform_subtests": 104,
+  "typecheck": "passed",
+  "lint": "passed; five pre-existing warnings in unrelated files",
+  "production_build": "passed in isolated snapshot; active preview build directory unchanged",
+  "browser_combinations": 24,
+  "browser_matrix": "Chromium, WebKit and Firefox; 1440/768/390/320 px; JS and no JS",
+  "browser_scope": "Actual source-backed DocsExperience SSR and hydrated catalog, with an isolated server standing in for Next routing. Protected API/auth and coherence tests run separately; authenticated live preview visual/editorial approval remains owner-operated.",
+  "preview_refreshed": true,
+  "public_latest": "v0.1",
+  "v02_state": "staged",
+  "owner_b_acceptance": "passed, owner-confirmed 2026-12-18",
+  "claude_review": "passed with no findings; owner-confirmed 2026-12-18",
+  "hosted_ci": "passed; owner-confirmed 2026-12-18",
+  "checkpoint_c_started": true,
+  "new_catalog_search": false,
+  "publications_commits_pushes_prs": false,
+  "owner_requested_contribution_link": "Removed pending M17D contribution guidance",
+  "post_copy_targeted_tests": 62
+}

@@ -1,0 +1,149 @@
+{
+  "workspace": "$TEMP_WORKSPACE",
+  "cli": "/opt/homebrew/bin/agentpm",
+  "cli_sha256": "ec2d5644b8edc9ef721384075f65bc6003d3fab94ff9841294800363aea66312",
+  "receipts": [
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "--version"
+      ],
+      "workspace": "agentpm-m17c-batch3-a-wkvwvz8w",
+      "input": null,
+      "exit": 0,
+      "output": "agentpm 0.1.48\n"
+    },
+    {
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "workspace": "agentpm-m17c-batch3-a-wkvwvz8w",
+      "input": null,
+      "exit": 0,
+      "output": "Python 3.13.15\n"
+    },
+    {
+      "command": [
+        "node",
+        "--version"
+      ],
+      "workspace": "agentpm-m17c-batch3-a-wkvwvz8w",
+      "input": null,
+      "exit": 0,
+      "output": "v20.20.2\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "tool",
+        "--name",
+        "word-count",
+        "--description",
+        "Checkpoint A validation"
+      ],
+      "workspace": "word-count",
+      "input": null,
+      "exit": 0,
+      "output": "Created $WORKSPACE/word-count/agent.json\nCreated $WORKSPACE/word-count/main.py\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "workspace": "word-count",
+      "input": null,
+      "exit": 0,
+      "output": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "main.py"
+      ],
+      "workspace": "word-count",
+      "input": "{\"text\":\"hello from AgentPM\"}",
+      "exit": 0,
+      "output": "{\"word_count\": 3}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "publish",
+        "--dry-run"
+      ],
+      "workspace": "word-count",
+      "input": null,
+      "exit": 0,
+      "output": "\u2713 Tool payload: any (format: tar.gz)\nDry-run: artifact created at target/agentpm/word-count-0.1.0-python3.tar.gz\n"
+    },
+    {
+      "command": [
+        "python3",
+        "main.py"
+      ],
+      "workspace": "word-count",
+      "input": "{\"text\":12}",
+      "exit": 1,
+      "output": "word-count: expected an object containing only a text string\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "skill",
+        "--name",
+        "incident-review",
+        "--description",
+        "Checkpoint A validation"
+      ],
+      "workspace": "incident-review",
+      "input": null,
+      "exit": 0,
+      "output": "Created $WORKSPACE/incident-review/agent.json\nCreated $WORKSPACE/incident-review/SKILL.md\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "workspace": "incident-review",
+      "input": null,
+      "exit": 0,
+      "output": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "init",
+        "--kind",
+        "profile",
+        "--name",
+        "maintainer-handoff-style",
+        "--description",
+        "Checkpoint A validation"
+      ],
+      "workspace": "maintainer-handoff-style",
+      "input": null,
+      "exit": 0,
+      "output": "Created $WORKSPACE/maintainer-handoff-style/agent.json\nCreated $WORKSPACE/maintainer-handoff-style/README.md\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/agentpm",
+        "lint",
+        "--strict"
+      ],
+      "workspace": "maintainer-handoff-style",
+      "input": null,
+      "exit": 0,
+      "output": "\u2713 agent.json\n  APDS standalone scope: conformant; Runner behavior not evaluated.\n"
+    }
+  ]
+}

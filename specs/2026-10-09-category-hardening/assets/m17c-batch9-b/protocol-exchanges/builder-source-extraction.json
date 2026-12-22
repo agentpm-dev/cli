@@ -1,0 +1,303 @@
+[
+  {
+    "title": "Application (SDK) \u2192 Harness: start_run request",
+    "source_line": 57,
+    "sha256": "3e508e26c91f412e710db0a75af15f7ee07466290a9005f0646bb2e33d50705d",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): start_run response, selected fields",
+    "source_line": 72,
+    "sha256": "6d3ec8d781892c81e31dd9f7fc513a013304b395d09eef89a01d15cdfc2e7c77",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: rejected start_run request",
+    "source_line": 87,
+    "sha256": "3e508e26c91f412e710db0a75af15f7ee07466290a9005f0646bb2e33d50705d",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-unready-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): start_run error response",
+    "source_line": 100,
+    "sha256": "7bdd431cb501ad2bb5c18a811dd3334443576f539c38db4d47c4688e8d13d885",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-unready-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: shutdown request",
+    "source_line": 136,
+    "sha256": "29bc1a1b62e59eb282a1585be9b847a3e6c8290894b33964ae9299872be8b252",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): shutdown response",
+    "source_line": 147,
+    "sha256": "5cc1cbd0d5bcab01808e67b8ad06370baaaf88f650e105aa78c81f991ed7eed9",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): approval callback request",
+    "source_line": 167,
+    "sha256": "1232174ec8bf9d860f530c38461a1aa844e9e4d6b027705196b3d262048050ee",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node-approval-exchange.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: approval callback response",
+    "source_line": 190,
+    "sha256": "0d0261752a8ee9a909f23b0489080651cc75a229079fe487973438597dcce831",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node-approval-exchange.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: initialize request",
+    "source_line": 257,
+    "sha256": "feecd79974140f59b66d01e455fcd2b9cd1118958dd13956859dc478eb6517ea",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): initialize response, selected fields",
+    "source_line": 268,
+    "sha256": "494afd2ffc44388b5e6b0d6138ddf72b6b1c2e4bc24dfe3c6c6795b3c105eef2",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: register_host_service request",
+    "source_line": 302,
+    "sha256": "7e7d0ec1bb3c69cd1a1956dadf4ee106738c6861803fbc08f324eb2eaa6675d0",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): host registration acknowledgment",
+    "source_line": 327,
+    "sha256": "9e17e3afc99f5bab344adf25311a2fe6bafa3331d53bc96753f535101c1d45b4",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: preflight request",
+    "source_line": 349,
+    "sha256": "971fd5c8611a1abae5aab29ed24278d4e54694421920734562165e2e95736562",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): preflight response, selected fields",
+    "source_line": 360,
+    "sha256": "b2894c6394bcc63b6c5c37e05b80607c9de89914eb6f53fc46f379d7f19c8db1",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: SDK run request",
+    "source_line": 386,
+    "sha256": "3e508e26c91f412e710db0a75af15f7ee07466290a9005f0646bb2e33d50705d",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): SDK Run result, selected fields",
+    "source_line": 399,
+    "sha256": "99e31f02960918cf6898dd523301a6dc9b82eb3d659c99186d6a680eda331710",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): event received during SDK run",
+    "source_line": 421,
+    "sha256": "e54f2c6e53fd2a18277017cce64c52955bc6fd179b0c39238558e853fce79b1a",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: SDK shutdown request",
+    "source_line": 451,
+    "sha256": "29bc1a1b62e59eb282a1585be9b847a3e6c8290894b33964ae9299872be8b252",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): SDK shutdown acknowledgment",
+    "source_line": 462,
+    "sha256": "22c9a25ee7d6aaf0be0dc9a88a52e55311cdd967f54a4f02a463bed737522621",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): run_completed event",
+    "source_line": 533,
+    "sha256": "17482254de7f7158cba6487f884f7705474fb417711e0d33ddbc9700d0db90bc",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 model provider process: initialize request",
+    "source_line": 617,
+    "sha256": "e062f74fe421aab092c4c89c47ad94b6b5e2d4ef80e24c08bcbd655e0b802b56",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "objects": 1
+  },
+  {
+    "title": "Model provider process \u2192 Harness: initialized response",
+    "source_line": 634,
+    "sha256": "029c81127c533c904b24e5520ca66f049916e64e4274cbc5a566f4f5e887daa8",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 model provider process: generate request, selected fields",
+    "source_line": 670,
+    "sha256": "78370b3ff5954eadf7494ef6221fed392c3abf7fdb964f6e2fd92a4db856fc8d",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "objects": 1
+  },
+  {
+    "title": "Model provider process \u2192 Harness: generate response",
+    "source_line": 694,
+    "sha256": "296c5e91d4b83564abd7e7338e7da16f9474fa31c29a07f85055f7825b275300",
+    "origin": "harness/runtime-receipts.json released.process_cases[0].wire",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): Hook input payload, selected fields",
+    "source_line": 749,
+    "sha256": "71c6b419e3b674c0e8c9a83164afc8d20af36e8cc1a4fd7f936bee3db007084f",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): Hook request, selected fields",
+    "source_line": 806,
+    "sha256": "6bc3a694bdaf44b43874a1c1fe229f37123157e162bad826425e20359a9c6835",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: Hook response",
+    "source_line": 826,
+    "sha256": "98e1ddeb0a003cdcff43688f8cb0fc0962c8881afce3ca4945f08a37acda654e",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/draft-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Application (SDK): approval callback input payload",
+    "source_line": 842,
+    "sha256": "13edf2cfcfe39a5be42f2c1f5b8ab4f7a9dc25a0ce651fa747a19b832dcf8290",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Application (SDK) \u2192 Harness: approval response payload",
+    "source_line": 855,
+    "sha256": "117833a766dbee18d88e29e054e79660eb796faa87158de97814c763d0cb90ca",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-b/protocol-exchanges/sdk-consumers/authored-node.frames.jsonl",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 Knowledge runtime: request payload fixture",
+    "source_line": 906,
+    "sha256": "a934a1e16192f99f75995ea7f0ffbceca1b65d96385ad1b59ac9a6b923ccf355",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_request.json",
+    "objects": 1
+  },
+  {
+    "title": "Knowledge runtime \u2192 Harness: selected result payload fixture",
+    "source_line": 920,
+    "sha256": "f807a0229ededb1a9f346380ef8ad0f8e27c088e39b7c98901af7757ca6d18d3",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/knowledge_runtime_result.json",
+    "objects": 1
+  },
+  {
+    "title": "Harness \u2192 embedding runtime: request payload fixture",
+    "source_line": 940,
+    "sha256": "c332292efe212362f4fd4d133fbdd3934028ce10ab5d7c926b0cd0128886a782",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_request.json",
+    "objects": 1
+  },
+  {
+    "title": "Embedding runtime \u2192 Harness: result payload fixture",
+    "source_line": 952,
+    "sha256": "4ec21c72e7c48a03cb1587c2ed4d845fbf3c34fee05c3934ae5542bf32bb144b",
+    "origin": "agentpm/crates/agentpm-cli/fixtures/harness/knowledge/embedding_provider_result.json",
+    "objects": 1
+  },
+  {
+    "title": "CLI \u2192 caller: successful Tool stdout result",
+    "source_line": 971,
+    "sha256": "9c766f496c64b720dbbb3a6edbf39a4b0b04723b7b1ea366a0a24857d04f5815",
+    "origin": "builder-tool-receipts.json[0]",
+    "objects": 1
+  },
+  {
+    "title": "CLI \u2192 caller: Tool schema-error stdout result",
+    "source_line": 1000,
+    "sha256": "7b01097a6361f88a125a24f1ecbfe08005a57c0d267923bd539e8938b674f833",
+    "origin": "builder-tool-receipts.json[1]",
+    "objects": 1
+  },
+  {
+    "title": "Caller (SDK) \u2192 CLI: exact Tool stdin request",
+    "source_line": 1013,
+    "sha256": "16e22522f001dfa00dde66d0ba3c7704617eb61072568d7ed13ecf45ad126148",
+    "origin": "builder-tool-receipts.json[2]",
+    "objects": 1
+  },
+  {
+    "title": "Knowledge query CLI \u2192 embedding adapter: request payload shape",
+    "source_line": 1030,
+    "sha256": "0e0f62c38e19207ab246e6661cd1ea83fbdcd2a388b1c847f68ba104a5ef336c",
+    "origin": "builder-retained-adapter-shape.json",
+    "objects": 1
+  },
+  {
+    "title": "Knowledge query CLI \u2192 caller: selected stdout result",
+    "source_line": 1051,
+    "sha256": "a1230e783d1470624e90a70ebeafe6e2794f77842d6db1886caffddb7159fb9b",
+    "origin": "agentpm/specs/2026-10-09-category-hardening/assets/m17c-batch9-a-pilot/release-runtime-receipts.json cases.query-adapter",
+    "objects": 1
+  },
+  {
+    "title": "MCP client \u2192 AgentPM MCP server: HTTP initialize request",
+    "source_line": 1093,
+    "sha256": "ad18c7cfb444e7cee9939b92132701c268f5bf13b636e923197787ef467488ce",
+    "origin": "mcp-capture.json http_exchanges[0]",
+    "objects": 1
+  },
+  {
+    "title": "AgentPM MCP server \u2192 MCP client: HTTP initialize response",
+    "source_line": 1109,
+    "sha256": "32a725cbfd1855c1a7e30428db3faaa101352b886aa6f3b93316fa8cb4448859",
+    "origin": "mcp-capture.json http_exchanges[0]",
+    "objects": 1
+  },
+  {
+    "title": "AgentPM CLI \u2192 launcher: MCP ready stdout event",
+    "source_line": 1149,
+    "sha256": "c2753715094eb71f98b615739cb7e346916a1d8accf2d3bf9a2cfd257e534be8",
+    "origin": "mcp-capture.json machine_stdout_events",
+    "objects": 1
+  },
+  {
+    "title": "MCP client \u2192 AgentPM MCP server: HTTP tools/call request",
+    "source_line": 1181,
+    "sha256": "54c05af5ecfc2834e4da8213bf3fd717fc3d04d1ca1c10a3717fcbac2e0100b1",
+    "origin": "mcp-capture.json http_exchanges",
+    "objects": 1
+  },
+  {
+    "title": "AgentPM MCP server \u2192 MCP client: HTTP error response",
+    "source_line": 1193,
+    "sha256": "994210e73200edd1318f4f788eb569d04349df1d1c83f770fa9a059680cbdb70",
+    "origin": "mcp-capture.json http_exchanges",
+    "objects": 1
+  }
+]

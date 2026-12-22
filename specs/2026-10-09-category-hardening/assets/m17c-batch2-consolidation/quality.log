@@ -1,0 +1,65 @@
+black
+All done! ✨ 🍰 ✨
+3 files would be left unchanged.
+
+isort
+
+flake8
+
+pylint
+
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+
+
+mypy
+app/tools/application/cli.py:2018: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+app/tools/application/cli.py:2196: note: By default the bodies of untyped functions are not checked, consider using --check-untyped-defs  [annotation-unchecked]
+Success: no issues found in 3 source files
+
+bandit
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: B101
+[main]	INFO	running on Python 3.13.15
+[manager]	WARNING	Test in comment: fixed is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: repository is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: Pyway is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: fixture is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: exercises is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: an is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: unset is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: preview is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: credential is not a test name or id, ignoring
+[tester]	WARNING	nosec encountered (B105), but no failed test on line 208
+Run started:2026-12-16 00:03:35.134165
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 1526
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 4
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+
+pyupgrade
+
+trailing_whitespace_fixer
+
+end_of_file_fixer
+
+check_merge_conflict

@@ -1,0 +1,66 @@
+{
+  "capture_kind": "Two real sequential Runs in one actual Harness Session; deterministic example provider, not a remote LLM or invented engine events.",
+  "cli_version": "0.1.48 (local candidate containing selected-Agent report identity correction; not the published 0.1.48 binary)",
+  "cli_source_commit": "8bcabc46b3b475e0072bd04b8526b9ffe36fb30a",
+  "cli_sha256": "6e8c155df127154cb41a0e442ea6ee6b6d6993f36f7c3e702df25ebb7a00fa31",
+  "sdk": {
+    "package": "@agentpm/sdk",
+    "version": "0.1.18",
+    "source": "Released package installed from npm by pnpm"
+  },
+  "source_basis": {
+    "sdk_host": "agentpm-examples/app-harness-sdk-host-node/src/main.ts",
+    "process_model": "agentpm-examples/app-harness-provider-lab/runtime/model-provider.mjs",
+    "service_io": "agentpm-examples/app-harness-provider-lab/runtime/service-io.mjs",
+    "examples_commit": "d536a73426f3083c097ad3ae42daf608e49ba258"
+  },
+  "agent": {
+    "kind": "Local authored Agent Package",
+    "name": "session-example",
+    "version": "0.1.0"
+  },
+  "loop": {
+    "package": "@zack/react-loop",
+    "version": "0.1.0",
+    "manifest_sha256": "e44edfde6d2beb3b9c343dfdbf5d6bc0c66b1054f7e5a5563364ec706fb98156",
+    "standard_origin": "legacy_inferred; actual published manifest left unchanged"
+  },
+  "inputs": [
+    "Check the workspace setup.",
+    "List the next verification step."
+  ],
+  "session_id": "sess-18f237698870bde8-2",
+  "run_ids": [
+    "run-18f23769889512b0-3",
+    "run-18f237698965e7a0-4"
+  ],
+  "recording_transform": "Concatenate the complete Run 1 and Run 2 normal-level JSONL files in execution order; replace only temporary workspace absolute paths with <workspace>. Real identifiers, sequence gaps, timestamps and outcomes retained. Original per-Run files are also preserved.",
+  "trace_policy": {
+    "level": "normal",
+    "content": "redacted"
+  },
+  "boundaries": "No model credentials, paid model requests, Tool calls, Knowledge requests, Memory writes, publication or new runtime implementation. Configured host callback explicitly approves this local example checkpoint; headless is not automatically authorized.",
+  "sha256": {
+    "sdk-host.mjs": "50012f556c24f92adb4881289678651ffb50aa5fae3c151fc173f9ea5b5e122e",
+    "model-provider.mjs": "40e3c2448a77b54d67d2777d0584cbe1fdc94abf9024f4bb60784e316f77de62",
+    "shutdown.json": "31b1519c5c72ca15d4ef6420155dba7edfdcf9c0ae8cf1a5ad9ef4fd80db63d4",
+    "agentpm.sdk.harness.json": "749ea2ff7b85050168793a2992359965e3de994fea91773c0bedf9d60acffc70",
+    "run-1-events.jsonl": "0e02000e32f2beb166571fabe6a89a4a8ca8a5f3b15e5730d793f3a49e71fd90",
+    "report-2.json": "91d6882d298d12407cdec12c9c17d5e3018c9ffe9f84803b0686c34df38cea63",
+    "agent.json": "a49aa0a03e0cdcbc93d8110b33de1758327c9c36c887fe2dde34fbafb1bcfeee",
+    "README.md": "eecb629e04d507d02cb85a8814a583e7efa8e89abbf4cdf6bc58435cebbacbc3",
+    "report-1.json": "bf456ec05a5fbd8bd6fc30c331bb57dfce632a14c888f6c6afb0d72c0100fcb4",
+    "run-2-events.jsonl": "e0d8199684f81723373a28c7e1dac2151de7aae90fc208286d3a97161bb87ecb",
+    "agent.lock": "85f71991c635816a12c2726e7b73798bee69e6a56c1bc0de9fedf9c0bcbaa748",
+    "events.jsonl": "edab89420ac2303121562f05b0f817698599c49773e295af031981b55cc78176",
+    "initialize.json": "d06bc838f2e201134fcf30cb5f0fe629c65a0690e1c6aaae4787acf5727bfc93",
+    "approval-controller.mjs": "fc94206a1a22007bf2330b42896704fb51123a0255911817036a5ae4b0289c76",
+    "agentpm.tui.harness.json": "c50e2de3acba81fa3a071c048411852ffb73dd7a68adbaf84c4fb25404629891",
+    "agentpm.headless.harness.json": "71185b509362b7e7563d33525b3811eb9b8d7a7e53d1aaaf54b707806096eb86",
+    "preflight.json": "46c7f422a09b41b28ec6d3739f41d07b6cc70e9abb7cc7fd498e6c346d1b31df",
+    "callbacks.json": "678d03a25d9d3d68ce25315959d86b94aff65942a05ee672aea49848be947950",
+    "service-io.mjs": "35446b4c7e81498e6e66e2d76747890f730155be7d7e8955bc61aad88fcaaa7c"
+  },
+  "captured_host_source_sha256": "ed6a1502d63a7617c7e92ff3bfaea9c2484f75513058f06c7334f9a10bada20a",
+  "source_annotation": "Five explanatory comments were added to sdk-host.mjs after recording. Removing comment-only lines reproduces the captured source digest; executable statements are unchanged."
+}

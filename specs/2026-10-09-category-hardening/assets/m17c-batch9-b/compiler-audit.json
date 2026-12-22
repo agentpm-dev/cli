@@ -1,0 +1,33 @@
+{
+  "revision": "m17c-batch9-reference-004",
+  "digest": "fbb87f0e6365950ba26d99c77c2f6043acfb2a03aae82589694ffece457f0e2c",
+  "b_pages": [
+    "reference/harness-config",
+    "reference/harness-protocols",
+    "reference/sdk/discovery",
+    "reference/sdk/harness",
+    "reference/sdk/node",
+    "reference/sdk/python"
+  ],
+  "edition_pages": 85,
+  "reference_scaffolds_remaining": 11,
+  "approved_a_and_non_b_content_unchanged": true,
+  "owner_approved_five_pages_unchanged": true,
+  "archived_sources_unchanged": 58,
+  "historical_routes": 59,
+  "historical_fragments": 715,
+  "source_links": 446,
+  "legacy_primary_sections": 78,
+  "changed_docs_sources": [
+    "agentpm-api/docs/v0.2/docs.manifest.json",
+    "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+    "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+    "agentpm-api/docs/v0.2/reference/harness-config.mdx",
+    "agentpm-api/docs/v0.2/reference/harness-protocols.mdx",
+    "agentpm-api/docs/v0.2/reference/sdk/python.mdx",
+    "agentpm-api/docs/v0.2/reference/sdk/harness.mdx",
+    "agentpm-api/docs/v0.2/reference/sdk/node.mdx",
+    "agentpm-api/docs/v0.2/reference/sdk/discovery.mdx"
+  ],
+  "public_state": "v0.1 public/latest; v0.2 staged; no promotion"
+}

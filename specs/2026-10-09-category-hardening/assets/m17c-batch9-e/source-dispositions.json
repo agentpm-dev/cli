@@ -1,0 +1,466 @@
+[
+  {
+    "source": "docs/v0.1/getting-started/introduction.mdx",
+    "destination": "concepts/agent-packages",
+    "previous_status": "In progress (split)",
+    "previous_note": "Intro and AgentPM mental model moved to concepts; CLI install, discovery, Health and homepage curation still need owner-page migration.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concepts own the mental model; Workflow discovery, CLI installation, practical Package Health and Registry references own their detailed topics. All destinations are complete, with three first-use guides, Home navigation and current incoming-link mapping rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/getting-started/quickstart.mdx",
+    "destination": "start/try-an-agent-package",
+    "previous_status": "In progress (split)",
+    "previous_note": "Historical Quickstart consolidates into the canonical Try revision-002 guide; old Quickstart routes and fragments redirect to Try or their relevant Build/SDK destination. Independent Tool/SDK examples remain in run/node and run/python, illustrative pending that verification batch. Installation-depth reference remains pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Canonical edition-pinned Try and Understand your first Run contain the verified commands, supplied context, actual report/trace and consumer explanation. Quickstart redirects there without a second command source; Build, independent Tool/SDK and exact CLI references are complete."
+  },
+  {
+    "source": "docs/v0.1/getting-started/build-an-agent.mdx",
+    "destination": "start/build-an-agent-package",
+    "previous_status": "Builder verified; review pending",
+    "previous_note": "Released CLI 0.1.48: init, incremental Tool/Profile/Loop lint, final files, install, unchanged frozen replay, preflight and bounded headless handoff pass. No publication required. Text-exportable credentials include the retained historical component.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `start/build-an-agent-package` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/getting-started/try-an-agent.mdx",
+    "destination": "start/try-an-agent-package",
+    "previous_status": "Builder verified; review pending",
+    "previous_note": "Revision-002 supplies the single canonical first-run Try guide. Real pinned Run returned handed_off after two Harness model calls and one summarize-text Tool call; all 25 trace events, exact files, provenance and annotated report are captured.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Canonical edition-pinned Try and Understand your first Run contain the verified commands, supplied context, actual report/trace and consumer explanation. Quickstart redirects there without a second command source; Build, independent Tool/SDK and exact CLI references are complete."
+  },
+  {
+    "source": "docs/v0.1/getting-started/start-from-a-template.mdx",
+    "destination": "start/from-a-template",
+    "previous_status": "Builder verified; review pending",
+    "previous_note": "Exact cli-automation-worker@0.1.1 scaffold, lint, generated tests, Bash entrypoint and Daily Brief output verified from a fresh workspace using the corrected CLI; new prepares Python environments without a second install. No Harness Run. Bash-only credential presentation corrected.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `start/from-a-template` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/getting-started/sharing-agent-packages.mdx",
+    "destination": "workflows/share-an-agent-package",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Checkpoint B builder-verified; owner review pending. Real Devwork 0.1.11 production share controls supplied exact/latest snippets and PNG. Linked image, copyable Markdown, selected-version text, public eligibility and cache caveats verified; exact endpoint/SEO contracts remain Registry reference/maintainer work.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `workflows/share-an-agent-package` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/getting-started/explore-the-registry.mdx",
+    "destination": "workflows/discover-packages",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Practical kind-aware evaluation and Devwork release case rewritten; ranking/facet/search parameter details deferred to reference/registry-discovery and UI/keyboard internals to site reference.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Workflow discovery and Batch 9 D `reference/registry-discovery` are complete: actual scoped facets, explicit sorts/ranking, result/cursor and namespace constraints/pins. Website automatic browse fallback is omitted from public reference at owner request; backend behavior is unchanged."
+  },
+  {
+    "source": "docs/v0.1/agent.json/introduction.mdx",
+    "destination": "reference/manifest",
+    "previous_status": "Batch 9 C builder-verified; owner review pending",
+    "previous_note": "Shared fields, standard/editor distinction, path and historical compatibility guidance; all-eight schema-backed kind explorer with complete Markdown and verified examples.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `reference/manifest` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/agents.mdx",
+    "destination": "concepts/composition",
+    "previous_status": "In progress (split)",
+    "previous_note": "Introductory composition rewritten; field forms, MCP/Memory bindings, install modes and edge cases still need references.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `concepts/composition` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/tools.mdx",
+    "destination": "components/tools",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Tool contract, standalone CLI/SDK/Harness consumption, cross-language use and runtime/readiness boundaries rewritten. Advanced schema details retained by reference; Codex must audit field/edge-case coverage and verify callable examples.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/tools` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/skills.mdx",
+    "destination": "components/skills",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Skill instruction/resource/Tool inheritance semantics and SKILL.md versus README.md clarified. Detailed path/compatibility rules remain normative in APDS; verify source/examples and description consistency.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/skills` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/knowledge.mdx",
+    "destination": "components/knowledge",
+    "previous_status": "Migrated (review needed; split)",
+    "previous_note": "Overview plus distinct context and vector guides; v0.1 corpus metadata/build topics distributed rather than copied wholesale. Check corpus fields, index/query and source/provenance facts against CLI.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/knowledge` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/memory.mdx",
+    "destination": "components/memory",
+    "previous_status": "Migrated (review needed; split)",
+    "previous_note": "Record models, scopes, governance, runtime readiness and operations split into overview and lifecycle guide. Old no-runtime claim needs revalidation against active Harness MemoryRuntime; exhaustive schemas belong in Memory reference/APDS.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/memory` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/profiles.mdx",
+    "destination": "components/profiles",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Role/objectives/guidance, additive scope, enforcement boundary and standalone Profile example. Verify required fields, Profile-vs-Skill distinction and existing public definition.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/profiles` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/loops.mdx",
+    "destination": "components/loops",
+    "previous_status": "Migrated (review needed; split)",
+    "previous_note": "Overview plus complete branching Loop authoring guide; APDS phase/outcome/access/checkpoint limits retained by links. Real graph/JSON interactive treatment and fixture tests delegated to Codex.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `components/loops` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/templates.mdx",
+    "destination": "templates/author",
+    "previous_status": "Batch 4 accepted; merged",
+    "previous_note": "Three-page split verified through actual source/consumer generation and Tool execution, both published Template pins, all dependency groups, 22 meaningful legacy fragment mappings and a full 37-section historical audit with named reference deferrals. Owner visual/editorial approval and full Claude review passed with no findings on 2026-12-16 (owner-reported); all CI passed, also owner-confirmed.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `templates/author` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/agent.json/apds-reference.mdx",
+    "destination": "reference/apds",
+    "previous_status": "Batch 9 C builder-verified; owner review pending",
+    "previous_note": "Normative links and precedence, evaluation levels, stored manifest versus archive, legacy/unsupported declarations, validated evidence and current-versus-historical composition boundaries.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Concept/Component destination `reference/apds` is complete and owner-approved. Batch 9 C `reference/manifest`, APDS gateway, Tool/Knowledge/Memory/Loop contracts now close the named technical deferrals; D closes environment and Python resolution. Schema, example and runtime evidence is linked in the checkpoint reports."
+  },
+  {
+    "source": "docs/v0.1/cli/export.mdx",
+    "destination": "reference/cli/export",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/export` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/harness.mdx",
+    "destination": "reference/cli/harness",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/harness` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/init.mdx",
+    "destination": "reference/cli/init",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/init` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/install-cmd.mdx",
+    "destination": "reference/cli/install",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/install` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/install.mdx",
+    "destination": "reference/cli/install-cli",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/install-cli` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/keys.mdx",
+    "destination": "reference/cli/keys",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/keys` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/knowledge.mdx",
+    "destination": "reference/cli/knowledge",
+    "previous_status": "Batch 9 A pilot draft; verification pending",
+    "previous_note": "Pilot source draft: nested build/inspect/query; defaults, arguments/options, read-only freshness, vector-input precedence and output fields. Exact file/hash/index fields and adapter wire payload/limits assigned to Knowledge formats and Harness protocols in C/B; preserve old examples via verified guide links; proof pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/knowledge` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/lint.mdx",
+    "destination": "reference/cli/lint",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/lint` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/login.mdx",
+    "destination": "reference/cli/login",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/login` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/memory.mdx",
+    "destination": "reference/cli/memory",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/memory` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/namespace.mdx",
+    "destination": "reference/cli/namespace",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/namespace` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/new.mdx",
+    "destination": "reference/cli/new",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/new` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/package.mdx",
+    "destination": "reference/cli/package",
+    "previous_status": "Batch 9 A pilot draft; verification pending",
+    "previous_note": "Pilot expands earlier compiled snippet with actual public flags, preflight/hidden schema restrictions, descriptor fields and machine output. Saved-build fan-in, target restrictions and Python archive details assigned to Publish, CI, Python dependencies and Release integrity; actual help/parser/build receipts pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/package` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/publish.mdx",
+    "destination": "reference/cli/publish",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/publish` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/run.mdx",
+    "destination": "reference/cli/run",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/run` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/serve.mdx",
+    "destination": "reference/cli/serve",
+    "previous_status": "Practical integration verified; Reference pending",
+    "previous_note": "Batch 6 C verifies real HTTP initialization/discovery/calls, exact Tool naming and a real Codex client in `run/mcp`. Exhaustive CLI/HTTP errors/options remain Reference-owned.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/serve` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/cli/whoami.mdx",
+    "destination": "reference/cli/whoami",
+    "previous_status": "Batch 9 A pilot draft; verification pending",
+    "previous_note": "Pilot source draft: exact option, resolution, identity, no-token success vs error, shared connection guidance. Actual help/parser/output/exit receipts pending; no auth-state claim.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 A: `reference/cli/whoami` now supplies exact command syntax, defaults, behavior/output and error contracts. All 253 historical CLI sections have source-backed dispositions; B/C/D references now complete the named contract deferrals. Parser snapshots and all compiled-doc CLI argv are rechecked in E."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/agent.json.mdx",
+    "destination": "components/tools/author",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "New independent deterministic Python Tool authored and complete illustrative manifest; field syntax/runnable CLI gates pending Codex. Historical publish steps remain Workflow owner.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current `components/tools/author` and kind-neutral publishing/versioning/CI guides are accepted. Batch 9 CLI publish/package/keys/namespace and release-integrity references complete exact option/format/signature/scan boundaries; obsolete claims and hidden-option prose have explicit owner dispositions."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/init.mdx",
+    "destination": "components/tools/author",
+    "previous_status": "Migrated (review needed)",
+    "previous_note": "Tool init and local implementation moved to authoring guide; preserve optional publish link, verify CLI behavior and source files.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current `components/tools/author` and kind-neutral publishing/versioning/CI guides are accepted. Batch 9 CLI publish/package/keys/namespace and release-integrity references complete exact option/format/signature/scan boundaries; obsolete claims and hidden-option prose have explicit owner dispositions."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/pubilsh.mdx",
+    "destination": "workflows/publish",
+    "previous_status": "Migrated (review needed; split)",
+    "previous_note": "Replaced Tool-only first release with kind-neutral publishing, namespace/auth, dry-run versus package/publish, and selected-release checks; CI specifics, new version lifecycle and execution contract relocated to named pages/references. Preserve misspelled historical route/fragment redirects.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current `workflows/publish` and kind-neutral publishing/versioning/CI guides are accepted. Batch 9 CLI publish/package/keys/namespace and release-integrity references complete exact option/format/signature/scan boundaries; obsolete claims and hidden-option prose have explicit owner dispositions."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/signing.mdx",
+    "destination": "security/signing",
+    "previous_status": "Batch 8 A builder-verified; owner review / Reference pending",
+    "previous_note": "Generation/list/public export, isolated authorized signing and revocation, strict positive/negative consumer verification checked. Complete statement/keyset/JCS/flag contracts remain Batch 9; see the A receipts.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current `security/signing` and kind-neutral publishing/versioning/CI guides are accepted. Batch 9 CLI publish/package/keys/namespace and release-integrity references complete exact option/format/signature/scan boundaries; obsolete claims and hidden-option prose have explicit owner dispositions."
+  },
+  {
+    "source": "docs/v0.1/publish-a-tool/vulnerability-scanning.mdx",
+    "destination": "security/malware-scanning",
+    "previous_status": "Batch 8 A builder-verified; owner review / Reference pending",
+    "previous_note": "Asynchronous scan progress/result/coverage and infected whole-release yank verified through isolated fixtures. No test scanner or vulnerability guarantee; exact codes and structural limits remain Reference.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current `security/malware-scanning` and kind-neutral publishing/versioning/CI guides are accepted. Batch 9 CLI publish/package/keys/namespace and release-integrity references complete exact option/format/signature/scan boundaries; obsolete claims and hidden-option prose have explicit owner dispositions."
+  },
+  {
+    "source": "docs/v0.1/sdks/harness.mdx",
+    "destination": "reference/sdk/harness",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Node/Python SDK 0.1.18 client signatures, Session/Run/event/result/error lifecycle, registration/provider/hook/approval/cancellation/process helpers and public types are verified against published artifacts, deterministic fixtures and real local CLI hosts. Detailed wire contracts remain in Harness protocols; practical hosts remain in Run guides.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/sdk/harness` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/sdks/node.mdx",
+    "destination": "reference/sdk/node",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Exact published 0.1.18 loader overloads/options/return types, all six Component loaders, Agent Package and Memory contract loading, environment/CLI/error boundaries and installed discovery are retained in the API reference. All authored executable examples and strict TypeScript declarations pass. Adapter guidance is omitted at the owner's explicit request and deferred to the future adapters stage; no adapter feature added.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/sdk/node` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/sdks/python.mdx",
+    "destination": "reference/sdk/python",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Exact published 0.1.18 synchronous loader signatures/options/returned dictionaries and public types, all six Component loaders, Agent Package and Memory contract loading, environment/CLI/error/timeout boundaries and language-specific discovery are retained. Authored examples execute and pass strict mypy. The reader-facing requirement is Python 3.11 or later, verified on 3.11; the package-metadata discrepancy remains in internal verification evidence.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/sdk/python` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/sdks/tool-discovery.mdx",
+    "destination": "reference/sdk/discovery",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Nearest workspace-marker rules, kind-specific function/env/project/home bases, relative overrides, directory layouts, exact/latest/range/prerelease differences, lock v2/v3/v4/root/package matching and nullable paths are verified in both SDKs. No remote lookup/download or implicit selector is claimed.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/sdk/discovery` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/examples/example-project.mdx",
+    "destination": "examples",
+    "previous_status": "Batch 7 builder verified; owner/Claude passed, CI pending",
+    "previous_note": "Owner-approved A/B catalog preserves all eleven Template/app pairs, exact source/published pins, requirements and scoped evidence. Old Python Devwork/Node Research SDK smokes map to exact catalog cards and unchanged tested source. C records 19 substantive sections across both historical Examples pages; M17D contribution instructions and M17F final source retention remain distinct.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `examples` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/examples/interoperability-flow.mdx",
+    "destination": "run/mcp",
+    "previous_status": "Batch 6/7 practical paths verified; Reference pending",
+    "previous_note": "All historical steps have a recorded disposition: current deterministic Tool/Install/MCP guides and tested Skill-export source replace the unversioned capitalize teaching commands. Exact export flags/default paths/manifest behavior remain owned by `reference/cli/export` in Batch 9; M17F retains final all-source factual acceptance.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 6 MCP/SDK/standalone paths and Batch 9 `reference/cli/export` / `reference/harness-protocols` now complete the practical and exact-contract destinations; tested source and text equivalents remain available."
+  },
+  {
+    "source": "docs/v0.1/security/mfa.mdx",
+    "destination": "security",
+    "previous_status": "Batch 8 A retirement checked; owner review pending",
+    "previous_note": "Historical Coming Soon placeholder retired without a feature claim; original route/fragment resolves to overview. No MFA implementation inferred.",
+    "current_status": "Retired; replacement owner-approved",
+    "current_note": "The unsupported product-MFA article is intentionally retired; `security` explains current trust/account boundaries. Old routes/fragments remain mapped. No unsupported configuration instructions are restored."
+  },
+  {
+    "source": "docs/v0.1/security/namespaces.mdx",
+    "destination": "security/namespaces",
+    "previous_status": "Batch 8 B builder-verified; owner review pending",
+    "previous_note": "Roles/signers, last-owner safeguards, owner-backed entitlements and public/private metadata/discovery/indexing checked. Private workflow stays canonical. Reserved-handle detail omitted from guide at owner request; exact constraints retained in Reference disposition.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 8 namespaces/private-distribution guides and Batch 9 CLI namespace/signer reference are complete. Reserved-handle detail is an explicit owner-approved beginner-copy omission, not a claim that backend restrictions were removed."
+  },
+  {
+    "source": "docs/v0.1/security/pats.mdx",
+    "destination": "security/pats",
+    "previous_status": "Batch 8 B builder-verified; owner review pending",
+    "previous_note": "Actual profile create/reveal/copy/revoke UI; temporary-database PAT/device lifecycle; eight-kind publish scopes; CLI flag/env/cache precedence and device/stdin/no-write verified. Exact option contracts remain CLI Reference.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `security/pats` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/security/package-health.mdx",
+    "destination": "reference/package-health-api",
+    "previous_status": "Batch 8 A practical guide verified; exact API Reference pending",
+    "previous_note": "Dated exact public Devwork 0.1.11 observation and released-CLI strict success; actual isolated optional unsigned publication and strict rejection. All old API fields/reason codes/bounds retain their separate Reference owner.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 8 practical `security/package-health` and Batch 9 D `reference/package-health-api` are complete and owner-approved. Exact DTO fields/statuses/signals, selected-version access/no-store/errors, graph withholding and limits have source/model/DB checks."
+  },
+  {
+    "source": "docs/v0.1/advanced/analytics-and-feedback.mdx",
+    "destination": "security/telemetry",
+    "previous_status": "Batch 8 B builder-verified; owner review pending",
+    "previous_note": "All browser/Registry/CLI data boundaries and opt-out tested using collectors/mocks. Per-Run semantics, no SDK duplicate, DNT/GPC, feedback and privacy distinction retained. Exact event/state/endpoint contracts are captured in the B contract receipt and retained for Reference.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `security/telemetry` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/advanced/ci-publishing.mdx",
+    "destination": "workflows/publish-from-ci",
+    "previous_status": "Verified for Batch 5; owner, Claude and CI passed",
+    "previous_note": "Complete maintained four-runner YAML, saved build/descriptor transport, success fan-in, protected signing credentials and exact trusted consumer checked against source and local fixtures. Exact CLI/security contracts retain their named reference owners.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `workflows/publish-from-ci` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/advanced/environment-variables.mdx",
+    "destination": "reference/environment",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 D: `reference/environment` documents current consuming surfaces, defaults, precedence and process inheritance. Obsolete SDK settings are owner-approved removals; the old migration fragment leads to Host settings."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-config.mdx",
+    "destination": "reference/harness-config",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Complete version-1 schema property tables and nested variants cover runtime defaults/precedence, models/providers/scopes/limits, implementation descriptors/restarts, Hooks, Knowledge/Memory/MCP, approvals and tracing/UI. All schema sections are covered; released/candidate config positive and negative cases are executed.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/harness-config` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-protocols.mdx",
+    "destination": "reference/harness-protocols",
+    "previous_status": "Batch 9 B builder verified; owner review pending",
+    "previous_note": "Harness machine and process-service envelopes, methods, role payloads/capabilities, semantic action variants, event/result/error/timeouts/concurrency/restart and cancellation are source-verified. Tool machine, local Knowledge query/embedding adapter and HTTP MCP messages/lifecycle retain their exact separate contracts. Fixture/native checks qualify parsed examples versus runtime proof; no streaming or unsupported protocol claimed.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 B: `reference/harness-protocols` is complete and owner-approved. Exact APIs/types, configuration, discovery and protocol contracts have source-based checks, runnable receipts and complete text exports. Adapter documentation is deliberately deferred at owner request."
+  },
+  {
+    "source": "docs/v0.1/advanced/harness-providers.mdx",
+    "destination": "run/providers",
+    "previous_status": "Practical integration verified; owner C approved",
+    "previous_note": "Batch 6 C verifies a complete deterministic process model, actual wire/callbacks, reference-provider mocked conformance and explicit runtime mappings. Exhaustive schemas/protocols remain later Reference work; deployment is tracked separately in D.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `run/providers` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/advanced/mixed-runtimes-with-docker.mdx",
+    "destination": "run/deploy",
+    "previous_status": "Verified; owner, Claude and native CI passed",
+    "previous_note": "Batch 6 D replaces the old outline with an edition-owned Dockerfile, exact SDK app, declarations/locks and build/run commands. Native host app/frozen replay pass; local amd64 emulation fails Registry TLS. The native Linux container CI job passed, owner-confirmed on 2026-12-18, closing deployment acceptance. Detailed install/runtime reference remains reserved.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Current canonical destination `run/deploy` is complete and owner-approved; see E source/heading inventory and the checkpoint records below. Full-text factual-retention acceptance remains Release Band 6."
+  },
+  {
+    "source": "docs/v0.1/advanced/python-dependencies.mdx",
+    "destination": "reference/python-dependencies",
+    "previous_status": "Not started",
+    "previous_note": "Primary route identified; substantive migration and technical verification pending.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 D: `reference/python-dependencies` now covers author resolution, managed environments, payload classification, migration and resolver/network/offline details. Native CLI preparation/replay and negative cases are recorded; disclosure bodies remain readable without JS."
+  },
+  {
+    "source": "docs/v0.1/advanced/release-integrity.mdx",
+    "destination": "reference/release-integrity",
+    "previous_status": "Scenario summarized; reference pending",
+    "previous_note": "Native/portable archives, immutable versions and fresh consumer verification summarized in Batch 5 CI guide. Canonical release document, digest/signature/trust, local receipts and advanced storage remain explicitly deferred to this unfinished reference.",
+    "current_status": "Migrated; destinations owner-approved",
+    "current_note": "Batch 9 D: `reference/release-integrity` closes release/artifact inventory, canonical signature/attestation/keyset, target/structure/scan and historical-format topics. Actual public Python-release and Agent single-archive observations are qualified; old published bytes remain unchanged."
+  }
+]

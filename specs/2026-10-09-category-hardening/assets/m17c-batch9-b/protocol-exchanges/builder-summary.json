@@ -1,0 +1,10 @@
+{
+  "page_sha256": "77dcb6b669928808738abaac677c0d074c4f5c06a70a4ecdb3509e32d1083132",
+  "source_extracted_json_examples": 43,
+  "source_extracted_json_objects": 43,
+  "all_original_table_rows_retained": 121,
+  "all_original_heading_ids_retained": 20,
+  "recorded_run_callback_tool_mcp_assertions": "passed",
+  "native_mdx_compile_and_links": "passed",
+  "native_243": "unchanged baseline; not rerun"
+}

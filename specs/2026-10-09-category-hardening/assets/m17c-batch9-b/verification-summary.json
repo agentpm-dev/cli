@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-20",
+  "checkpoint": "M17C Batch 9 B",
+  "status": "builder_checks_passed_owner_checkpoint_b_approved",
+  "scope": [
+    "reference/harness-config",
+    "reference/harness-protocols",
+    "reference/sdk/discovery",
+    "reference/sdk/harness",
+    "reference/sdk/node",
+    "reference/sdk/python"
+  ],
+  "tested_versions": {
+    "node_sdk": "0.1.18",
+    "python_sdk": "0.1.18",
+    "released_cli": "0.1.48",
+    "candidate_cli": "0.1.48; binary hash recorded separately",
+    "platform": "macOS arm64; Python 3.11, Node 20"
+  },
+  "compiler": {
+    "revision": "m17c-batch9-reference-004",
+    "digest": "fbb87f0e6365950ba26d99c77c2f6043acfb2a03aae82589694ffece457f0e2c",
+    "b_pages": [
+      "reference/harness-config",
+      "reference/harness-protocols",
+      "reference/sdk/discovery",
+      "reference/sdk/harness",
+      "reference/sdk/node",
+      "reference/sdk/python"
+    ],
+    "edition_pages": 85,
+    "reference_scaffolds_remaining": 11,
+    "approved_a_and_non_b_content_unchanged": true,
+    "owner_approved_five_pages_unchanged": true,
+    "archived_sources_unchanged": 58,
+    "historical_routes": 59,
+    "historical_fragments": 715,
+    "source_links": 446,
+    "legacy_primary_sections": 78,
+    "changed_docs_sources": [
+      "agentpm-api/docs/v0.2/docs.manifest.json",
+      "agentpm-api/docs/v0.2/migrations/from-v0.1.json",
+      "agentpm-api/docs/v0.2/_editorial/m17c-content-migration-ledger.md",
+      "agentpm-api/docs/v0.2/reference/harness-config.mdx",
+      "agentpm-api/docs/v0.2/reference/harness-protocols.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/python.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/harness.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/node.mdx",
+      "agentpm-api/docs/v0.2/reference/sdk/discovery.mdx"
+    ],
+    "public_state": "v0.1 public/latest; v0.2 staged; no promotion"
+  },
+  "fixture_source_digest_matches": true,
+  "integration": {
+    "registry": {
+      "passed": 72,
+      "subtests_passed": 592
+    },
+    "web": {
+      "passed": 1277,
+      "files": 155
+    },
+    "final_docs": {
+      "passed": 52
+    },
+    "node_sdk_suite": {
+      "passed": 113,
+      "skipped": 8
+    },
+    "python_sdk_suite": {
+      "passed": 114,
+      "skipped": 8
+    },
+    "published_harness_sdk": {
+      "passed": 62,
+      "skipped": 2,
+      "machine_fixture": 50,
+      "actual_cli": 12
+    },
+    "native_runtime_baseline": {
+      "passed": 243,
+      "classification": {
+        "tool-tests": 8,
+        "config-tests": 11,
+        "mcp-serve-tests": 9,
+        "knowledge-tests": 21,
+        "runtime-tests": 180,
+        "machine-tests": 14
+      }
+    },
+    "strict_node_alias_equivalence": 95,
+    "published_loader_source_matches": 10,
+    "loader_examples": 19,
+    "strict_mypy_examples": 9,
+    "harness_original_authored_checks": 18,
+    "harness_added_pairs": 16,
+    "harness_added_strict_typescript_checks": 16,
+    "harness_added_runtime_checks": {
+      "total": 32,
+      "actual_cli": 16,
+      "callback_transport": 10,
+      "process_helpers": 4,
+      "constructor_no_spawn": 2
+    },
+    "configuration": {
+      "source_json_examples": 19,
+      "positive": 19,
+      "negative": 26,
+      "cases_per_cli": 45,
+      "cli_binaries": 2,
+      "unchanged_table_lines": 181,
+      "scope_relocation": "integration/scopes-placement.json"
+    },
+    "wire_objects": 13,
+    "machine_requests_per_cli": 7,
+    "process_provider_cases_per_cli": 2,
+    "production_build": "pass; isolated working-copy snapshot, preview undisturbed",
+    "typecheck": "pass",
+    "modified_source_lint": "pass",
+    "formatting": "pass; native Prettier and Black, retained helper Ruff checks",
+    "cli_reference_regression": "27 command paths and 63 MDX invocations match pinned contract"
+  },
+  "browser": {
+    "six_page_matrix": {
+      "combinations": 24,
+      "visits": 144,
+      "engines": [
+        "chromium",
+        "webkit",
+        "firefox"
+      ],
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "javascript": [
+        false,
+        true
+      ]
+    },
+    "final_harness_config_followup": {
+      "combinations": 18,
+      "visits": 36,
+      "widths": [
+        1440,
+        390,
+        320
+      ],
+      "javascript": [
+        false,
+        true
+      ]
+    },
+    "scope_relocation_followup": {
+      "combinations": 4,
+      "visits": 4,
+      "engine": "chromium",
+      "widths": [
+        1440,
+        390
+      ],
+      "javascript": [
+        false,
+        true
+      ]
+    },
+    "covered": [
+      "layout/no page overflow",
+      "bounded readable tables",
+      "compact type labels versus wrapping prose",
+      "nested H4 TOC accessible labels",
+      "type anchors",
+      "signature/example language switching",
+      "exact clipboard text",
+      "keyboard focus",
+      "highlighting",
+      "SSR/no-JS alternate language",
+      "Chromium switcher axe"
+    ],
+    "protocols_refinement": {
+      "combinations": 24,
+      "visits": 24,
+      "engines": [
+        "chromium",
+        "webkit",
+        "firefox"
+      ],
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "javascript": [
+        false,
+        true
+      ],
+      "native_disclosures": 6,
+      "hidden_table_keyboard_access_tested": true,
+      "evidence": "integration/protocols-newcomer/"
+    }
+  },
+  "boundaries": {
+    "approved_a_and_other_non_b_sources_unchanged": true,
+    "archived_sources": 58,
+    "routes": 59,
+    "fragment_keys": 715,
+    "remaining_reference_scaffolds": 11,
+    "public_latest": "v0.1",
+    "v0.2": "protected staged",
+    "checkpoint_c": "unstarted",
+    "production_mutation": false,
+    "external_model_requests": false,
+    "public_promotion": false
+  },
+  "pending": [
+    "Later authorized checkpoints C/D/E",
+    "Independent full-batch Claude review",
+    "Hosted CI and owner merge"
+  ],
+  "limitations": [
+    "macOS execution; native Windows/Linux and real VoiceOver not claimed",
+    "Optional external-workspace/native provider cases remain skipped",
+    "Cached archive/selected-target fixtures do not establish production release integrity",
+    "Python 3.10 not executed; reader requirement is Python 3.11+",
+    "Build retains pre-existing unrelated lint and Browserslist warnings"
+  ],
+  "provenance": {
+    "final_source_register": "integration/source-register.json",
+    "starting_boundary": "starting-source-hashes.json",
+    "scope_relocation_unchanged_runtime_values": "integration/scopes-placement.json",
+    "harness_signature_preservation": "harness-sdk/signature-codebox-verification.json",
+    "harness_purpose_reordering": "harness-sdk/purpose-first-verification.json"
+  },
+  "owner_acceptance": {
+    "date": "2026-12-20",
+    "approved": [
+      "reference/harness-config",
+      "reference/harness-protocols",
+      "reference/sdk/discovery",
+      "reference/sdk/harness",
+      "reference/sdk/node",
+      "reference/sdk/python"
+    ],
+    "pending": [],
+    "full_checkpoint_b": true,
+    "source": "Owner: Checkpoint B has my approval"
+  },
+  "protocols_refinement": {
+    "source": "protocol-exchanges/builder-README.md",
+    "source_audit": "protocol-exchanges/builder-summary.json",
+    "owner_approved_other_five_unchanged": true,
+    "retained_field_header_rows": 121,
+    "retained_original_headings": 20,
+    "source_matched_titled_json_examples": 43,
+    "sdk_consumer_pairs": 2,
+    "strict_typescript_snippets": 2,
+    "real_cli_cases": 4,
+    "positive_runs": 2,
+    "typed_error_runs": 2,
+    "positive_control_correlations": 14,
+    "positive_host_callback_correlations": 14,
+    "sdk_runtime_source": "protocol-exchanges/sdk-consumers/verification-summary.json",
+    "latest_prose_fences": "protocol-exchanges/sdk-consumers/authored-current-fence-check.json",
+    "mcp_correction": {
+      "advertised": "2025-03-26",
+      "client_requested": "2025-06-18",
+      "actual_http_receipt": "protocol-exchanges/mcp-capture.json",
+      "external_tool_executed": false
+    },
+    "browser": {
+      "combinations": 24,
+      "visits": 24,
+      "engines": [
+        "chromium",
+        "webkit",
+        "firefox"
+      ],
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "javascript": [
+        false,
+        true
+      ],
+      "native_disclosures": 6,
+      "hidden_table_keyboard_access_tested": true,
+      "evidence": "integration/protocols-newcomer/"
+    },
+    "final_registry": {
+      "passed": 72,
+      "subtests_passed": 592
+    },
+    "final_web": 1277,
+    "final_docs": 52,
+    "limits": "Deterministic local callbacks and labeled contract fixtures; no external model request or publication.",
+    "newcomer_editorial": {
+      "wording_changes": 36,
+      "relocations": 2,
+      "code_and_tables_unchanged": true,
+      "dispositions": "protocol-exchanges/parent-newcomer-review.json",
+      "final_focused_docs": 52,
+      "source_audit": "protocol-exchanges/builder-summary.json"
+    },
+    "verification_boundary": "Registry 72/592 and full web 1277 precede final prose-only pass. Final source/capture audit, docs 52, typecheck and 24 browser visits cover the final text and six disclosures; unchanged SDK/runtime examples use matching earlier execution receipts."
+  },
+  "release_band_6_audits": {
+    "newcomer_clarity": "planned; not performed full corpus",
+    "editorial_relevance": "planned; owner decisions required",
+    "structured_examples_and_message_direction": "planned; not performed full corpus",
+    "before": "M17E Knowledge source freeze and release signoff"
+  }
+}

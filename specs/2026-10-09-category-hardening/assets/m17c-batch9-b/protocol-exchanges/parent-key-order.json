@@ -1,0 +1,14 @@
+{
+  "before_sha256": "c724e23fa9d5addc1f2047193f09cc9a0f4ec9d743b581619ec2471a69414d4a",
+  "after_sha256": "e8bc3ce393a0be4ee069adabe8e01c9deb28637a721a3bc67b94e486402e82fb",
+  "changed_fences": [
+    "title=\"A Run rejected before execution: error response\"",
+    "title=\"Close the Session: response\"",
+    "title=\"Approval callback and its response: request\"",
+    "title=\"A completed Run event\"",
+    "title=\"Embedding result fixture\"",
+    "title=\"MCP ready event on stdout\""
+  ],
+  "all_json_values_unchanged": true,
+  "rule": "Objects containing both protocol and version list those keys first in that order; other formats and values are unchanged."
+}
