@@ -2,7 +2,7 @@
   "scope": "Final source audit; original six repositories remain on existing review/release branches. No package publication or production edition promotion.",
   "examples": {
     "base": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "changed_paths": [
       "LICENSE",
       "README.md",
@@ -17,7 +17,8 @@
     ],
     "all_other_tracked_files_byte_unchanged": true,
     "protected_tracked_files": 651,
-    "readmes_unchanged_outside_allowlist": 73
+    "readmes_unchanged_outside_allowlist": 73,
+    "branch": "feature/category-hardening"
   },
   "unchanged": {
     "cli_normative_files": 195,
@@ -126,7 +127,8 @@
     ],
     "unaffected_entries": 38,
     "package_versions_and_statuses_unchanged": true,
-    "release_gate": "Reconcile reviewed PR source subtree identity after owner merge; no main merge is claimed."
+    "release_gate": "Source integration complete: all 14 selected/paired Template subtree hashes match the tested source; other hosted CI and final cutover remain separate.",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31"
   },
   "public_readme_links": [
     {
@@ -746,5 +748,10 @@
     "passed": true,
     "confirmed_on": "2026-12-21",
     "result": "No additional findings after the recorded review corrections"
+  },
+  "source_integration": {
+    "complete": true,
+    "merge_commit": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
+    "receipt": "examples-source-integrated.json"
   }
 }

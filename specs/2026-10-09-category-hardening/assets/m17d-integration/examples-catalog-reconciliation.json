@@ -1,7 +1,7 @@
 [
   {
     "id": "research-assistant-node",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "agent-app-research-node",
     "changes_from_batch7": ["agent-app-research-node/README.md"],
     "source_readme_hashes": {
@@ -9,11 +9,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. The no-model SDK smoke returned the expected missing-key result.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "triage-worker-python",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "agent-app-ops-python",
     "changes_from_batch7": ["agent-app-ops-python/README.md"],
     "source_readme_hashes": {
@@ -21,11 +22,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "support-assistant-workspace",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "agent-app-support-assistant-workspace",
     "changes_from_batch7": ["agent-app-support-assistant-workspace/README.md"],
     "source_readme_hashes": {
@@ -33,11 +35,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "harness-sdk-host-node",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "app-harness-sdk-host-node",
     "changes_from_batch7": ["app-harness-sdk-host-node/README.md"],
     "source_readme_hashes": {
@@ -45,11 +48,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. Deterministic SDK-hosted Harness Run passed without an external model.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "harness-sdk-host-python",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "app-harness-sdk-host-python",
     "changes_from_batch7": ["app-harness-sdk-host-python/README.md"],
     "source_readme_hashes": {
@@ -57,11 +61,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. Deterministic SDK-hosted Harness Run passed without an external model.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "devwork-langgraph",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "agent-app-devwork-python",
     "changes_from_batch7": ["agent-app-devwork-python/README.md"],
     "source_readme_hashes": {
@@ -69,11 +74,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. The no-model SDK smoke returned the expected missing-key result.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "harness-embedding-provider",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "app-harness-embedding-provider",
     "changes_from_batch7": ["app-harness-embedding-provider/README.md"],
     "source_readme_hashes": {
@@ -81,11 +87,12 @@
     },
     "fresh_scope": "2026-12-21: corrected source prerequisites checked with CLI 0.1.48 and the source candidate; frozen install/replay and app tests passed without changing authored requests or locks. No paid embedding or live retrieval run is claimed.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   },
   {
     "id": "publish-from-ci",
-    "source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "source_revision": "0f465dfb4c4a8a80998221dcf9873a38cf242e31",
     "source_path": "publishing",
     "changes_from_batch7": [
       "publishing/README.md",
@@ -98,6 +105,7 @@
     },
     "fresh_scope": "2026-12-21: source release-selection guidance reconciled; publishing contract tests passed. The existing prepared native example remains unpublished; no tag, build matrix or publication was run.",
     "status": "fixture-verified",
-    "release_integration": "Public reviewed PR source commit; confirm selected subtree identity against the owner-merged release commit before final cutover."
+    "release_integration": "Owner merged PR #47; selected source and paired Template trees are byte-identical to the tested source. Final catalog source pins reconciled.",
+    "previous_verified_source_revision": "2e9592455fd6892dcafc12b69458deb2c9f956b1"
   }
 ]

@@ -118,18 +118,24 @@ Receipts: [CLI first use](assets/m17d-integration/cli-first-use.json),
 
 ## Catalog and documentation links
 
-Only eight catalog entries are re-pinned to reviewed public Examples source
-`2e9592455fd6892dcafc12b69458deb2c9f956b1`. Matching source/Template URLs and
+Only eight catalog entries are re-pinned to owner-merged public Examples source
+`0f465dfb4c4a8a80998221dcf9873a38cf242e31`. Matching source/Template URLs and
 fresh, qualified evidence change together. All 46 entries, package versions and
 statuses remain; 38 source revisions are unchanged. Seven app subtrees differ
 from Batch 7 only in README text; the publishing subtree additionally contains the
 previously authorized native-release-check correction. Unaffected Batch 7
 verification is reused rather than repeated.
 
-This source SHA is accessible on the reviewed PR, **not yet the final owner-merged
-feature commit**. After merge, confirm the selected subtrees are identical and
-finish the integration checklist before cutover. See
-[source reconciliation](assets/m17d-integration/examples-catalog-reconciliation.json).
+The owner merged Examples PR #47 into `feature/category-hardening` on
+2026-12-21. All 14 selected source and paired Template tree hashes match the
+tested PR source byte-for-byte; no runtime retest or package publication is
+needed. Source/Template links and the evidence register now use the final merged
+commit. The local Examples checkout is synchronized to that branch. See
+[source reconciliation](assets/m17d-integration/examples-catalog-reconciliation.json)
+and [merged-source proof](assets/m17d-integration/examples-source-integrated.json).
+The updated catalog compiles to 85 complete pages; five catalog tests / 24
+subtests and 21 website SSR/catalog checks pass. The generated website fixture
+was refreshed to the same compiler snapshot. Other hosted CI remains open.
 
 Public README relative targets resolve, and canonical `latest` destinations have
 corresponding staged pages. They must be checked live after edition cutover;
@@ -205,7 +211,6 @@ Receipts: [review follow-up](assets/m17d-integration/review-followup.json) and
 - Fresh hosted CI for the final changes. Owner final visual/editorial approval
   and independent Claude re-review passed on 2026-12-21. The earlier editorial PR runs do not validate
   these uncommitted additions; the earlier Python macOS ARM run was cancelled.
-- Final Examples source integration/subtree reconciliation after owner merge.
 - Release Band 6: next unique CLI/SDK versions, published distribution/native
   platform checks (including the Windows license archive), real auth/OAuth,
   deployed support/feedback checks, live canonical/deep links, Knowledge source
