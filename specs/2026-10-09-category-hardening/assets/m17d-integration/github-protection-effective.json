@@ -1,0 +1,67 @@
+[
+  {
+    "repository": "agentpm-dev/cli",
+    "main": {
+      "protected": true,
+      "sha": "b34628912ab5ce4a5777aa9fa8d276ef680e7250"
+    },
+    "protection": {
+      "http_status": 401,
+      "message": "Requires authentication"
+    },
+    "rulesets": [],
+    "effective_rules": []
+  },
+  {
+    "repository": "agentpm-dev/sdk-node",
+    "main": {
+      "protected": true,
+      "sha": "dd2a6e4302841b500f045e21dc10398ff84d206e"
+    },
+    "protection": {
+      "http_status": 401,
+      "message": "Requires authentication"
+    },
+    "rulesets": [],
+    "effective_rules": []
+  },
+  {
+    "repository": "agentpm-dev/sdk-python",
+    "main": {
+      "protected": true,
+      "sha": "5d426077bec0c935d810f270d2e55fdb3b6a1a60"
+    },
+    "protection": {
+      "http_status": 401,
+      "message": "Requires authentication"
+    },
+    "rulesets": [],
+    "effective_rules": []
+  },
+  {
+    "repository": "agentpm-dev/agentpm-examples",
+    "main": {
+      "protected": false,
+      "sha": "6777a1d903e3c1d4ccfb1b6f3534527943ca31db"
+    },
+    "protection": {
+      "http_status": 401,
+      "message": "Requires authentication"
+    },
+    "rulesets": [],
+    "effective_rules": []
+  },
+  {
+    "repository": "agentpm-dev/.github",
+    "main": {
+      "protected": true,
+      "sha": "7aa7410c5b0e3bb3b5d4bd217fb5a1f34925e436"
+    },
+    "protection": {
+      "http_status": 401,
+      "message": "Requires authentication"
+    },
+    "rulesets": [],
+    "effective_rules": []
+  }
+]

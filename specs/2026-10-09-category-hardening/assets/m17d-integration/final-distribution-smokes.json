@@ -1,0 +1,43 @@
+[
+  {
+    "sdk": "node",
+    "artifact_sha256": "0b41b7e632c34db6867460f9fa1cc78a73cd5370f84914ca3f16cfe9345449be",
+    "tool_output": {
+      "name": "Ada"
+    },
+    "agent_inspection": "all six kinds present"
+  },
+  {
+    "sdk": "python",
+    "python": "3.11",
+    "artifact_sha256": "9370559fce4cf0716e9d5b20a51b4a82ad66a90bfe26c7490b676f50de0144da",
+    "tool_output": {
+      "name": "Ada"
+    },
+    "agent_inspection": "all six kinds present"
+  },
+  {
+    "sdk": "python",
+    "python": "3.12",
+    "artifact_sha256": "9370559fce4cf0716e9d5b20a51b4a82ad66a90bfe26c7490b676f50de0144da",
+    "tool_output": {
+      "name": "Ada"
+    },
+    "agent_inspection": "all six kinds present"
+  },
+  {
+    "sdk": "python",
+    "python": "3.13",
+    "artifact_sha256": "9370559fce4cf0716e9d5b20a51b4a82ad66a90bfe26c7490b676f50de0144da",
+    "tool_output": {
+      "name": "Ada"
+    },
+    "agent_inspection": "all six kinds present"
+  },
+  {
+    "sdk": "python",
+    "python": "3.10",
+    "artifact_sha256": "9370559fce4cf0716e9d5b20a51b4a82ad66a90bfe26c7490b676f50de0144da",
+    "expected_install_rejection": true
+  }
+]

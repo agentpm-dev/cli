@@ -1,0 +1,21 @@
+{
+  "node": {
+    "sha256": "0b41b7e632c34db6867460f9fa1cc78a73cd5370f84914ca3f16cfe9345449be",
+    "readme_matches_source": true,
+    "license_matches_source": true,
+    "esm_cjs_and_types": true,
+    "community_links_present": true
+  },
+  "python_sdist": {
+    "sha256": "a5b2868a9bcfb7c025285fa5cf4d4b9730244762099331d5ffc3f4beb680eb45",
+    "requires_python": ">=3.11",
+    "readme_matches_source": true,
+    "license_present": true
+  },
+  "python_wheel": {
+    "sha256": "9370559fce4cf0716e9d5b20a51b4a82ad66a90bfe26c7490b676f50de0144da",
+    "requires_python": ">=3.11",
+    "community_links_present": true,
+    "typed": true
+  }
+}

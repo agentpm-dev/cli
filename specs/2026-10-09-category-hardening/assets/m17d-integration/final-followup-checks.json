@@ -1,0 +1,21 @@
+{
+  "scope": "Post-format verification of the final source-backed compiler/fixture; no content or runtime behavior change.",
+  "compiler": {
+    "pages": 85,
+    "scaffolds": 0,
+    "digest": "432061096d5ea21f2709374f34a02d7a3368c4fc243a6aed424bba51f649f736"
+  },
+  "registry_docs_checks": {
+    "passed": 41,
+    "subtests_passed": 327,
+    "seconds": 31.42
+  },
+  "website_docs_checks": {
+    "passed": 21,
+    "test_files": 2
+  },
+  "feedback_checks": {
+    "passed": 3
+  },
+  "public_receipt_credential_pattern_scan": "passed"
+}

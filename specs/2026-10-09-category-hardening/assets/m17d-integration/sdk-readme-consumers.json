@@ -1,0 +1,321 @@
+{
+  "scope": "README-extracted actual Tool calls and Agent Package inspection; published baseline plus built candidates. No model request.",
+  "released_cli_version": "agentpm 0.1.48",
+  "source_candidate_cli_sha256": "07580d1a60e876e4c2d618433b06d0b684cd85976c51cbc011674b2aafcbd645",
+  "wheel_sha256": "a691124958a3fe83a7d6cc6efc3ad061ab6508d3903aef9eef4d4c3af9e67f71",
+  "node_tarball_sha256": "a323b8052f6dba54a23f2473da3bb8df50661d51d592ff132db58be534f592da",
+  "expected_result": {
+    "name": "Ada"
+  },
+  "selected_references": {
+    "tools": ["@zack/summarize-text@0.1.11"],
+    "skills": ["@zack/issue-triage-playbook@0.1.1"],
+    "knowledge": ["@zack/devwork-maintainer-guide@0.1.1"],
+    "memory": ["@zack/devwork-maintainer-state@0.1.1"],
+    "profiles": ["@zack/devwork-maintainer-style@0.1.1"],
+    "loop": "@zack/devwork-triage-loop@0.1.1"
+  },
+  "commands": [
+    {
+      "argv": ["npm", "init", "-y"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "Wrote to /private/tmp/agentpm-m17d/sdk-readme-consumer/package.json:\n\n{\n  \"name\": \"sdk-readme-consumer\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"echo \\\"Error: no test specified\\\" && exit 1\"\n  },\n  \"keywords\": [],\n  \"author\": \"\",\n  \"license\": \"ISC\",\n  \"description\": \"\"\n}\n\n\n\n",
+      "stderr": ""
+    },
+    {
+      "argv": ["npm", "install", "--no-audit", "--no-fund", "@agentpm/sdk"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "\nadded 1 package in 577ms\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "@zack/json-transform@0.1.2"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": ["node", "tool.mjs"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\":\"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/agentpm",
+        "install",
+        "@zack/devwork-copilot@0.1.11"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": ["node", "inspect.mjs"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "npm",
+        "install",
+        "--no-audit",
+        "--no-fund",
+        "/tmp/agentpm-m17d/agentpm-sdk-node/agentpm-sdk-0.1.18.tgz"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "\nchanged 1 package in 177ms\n",
+      "stderr": ""
+    },
+    {
+      "argv": ["node", "tool.mjs"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\":\"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": ["node", "inspect.mjs"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/zackhine/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11",
+        "-m",
+        "venv",
+        "/tmp/agentpm-m17d/consumer-python-3.11"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.11/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "agentpm"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "Collecting agentpm\n  Downloading agentpm-0.1.18-py3-none-any.whl.metadata (32 kB)\nCollecting semver>=3.0.0 (from agentpm)\n  Downloading semver-3.2.2-py3-none-any.whl.metadata (5.1 kB)\nDownloading agentpm-0.1.18-py3-none-any.whl (40 kB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 41.0/41.0 kB 2.2 MB/s eta 0:00:00\nDownloading semver-3.2.2-py3-none-any.whl (20 kB)\nInstalling collected packages: semver, agentpm\nSuccessfully installed agentpm-0.1.18 semver-3.2.2\n",
+      "stderr": "\n[notice] A new release of pip is available: 24.0 -> 26.3.1\n[notice] To update, run: /tmp/agentpm-m17d/consumer-python-3.11/bin/python -m pip install --upgrade pip\n"
+    },
+    {
+      "argv": ["/tmp/agentpm-m17d/consumer-python-3.11/bin/python", "tool.py"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\": \"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.11/bin/python",
+        "inspect_package.py"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.11/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--force-reinstall",
+        "/tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "Processing /tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl\nCollecting semver>=3.0.0 (from agentpm==0.1.18)\n  Using cached semver-3.2.2-py3-none-any.whl.metadata (5.1 kB)\nUsing cached semver-3.2.2-py3-none-any.whl (20 kB)\nInstalling collected packages: semver, agentpm\n  Attempting uninstall: semver\n    Found existing installation: semver 3.2.2\n    Uninstalling semver-3.2.2:\n      Successfully uninstalled semver-3.2.2\n  Attempting uninstall: agentpm\n    Found existing installation: agentpm 0.1.18\n    Uninstalling agentpm-0.1.18:\n      Successfully uninstalled agentpm-0.1.18\nSuccessfully installed agentpm-0.1.18 semver-3.2.2\n",
+      "stderr": "\n[notice] A new release of pip is available: 24.0 -> 26.3.1\n[notice] To update, run: /tmp/agentpm-m17d/consumer-python-3.11/bin/python -m pip install --upgrade pip\n"
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.11/bin/python",
+        "-c",
+        "from agentpm import load, load_agent, HarnessClient; assert callable(load) and callable(load_agent) and callable(HarnessClient)"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": ["/tmp/agentpm-m17d/consumer-python-3.11/bin/python", "tool.py"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\": \"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.11/bin/python",
+        "inspect_package.py"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/pythons/cpython-3.12-macos-aarch64-none/bin/python3.12",
+        "-m",
+        "venv",
+        "/tmp/agentpm-m17d/consumer-python-3.12"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.12/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--force-reinstall",
+        "/tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "Processing /tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl\nCollecting semver>=3.0.0 (from agentpm==0.1.18)\n  Using cached semver-3.2.2-py3-none-any.whl.metadata (5.1 kB)\nUsing cached semver-3.2.2-py3-none-any.whl (20 kB)\nInstalling collected packages: semver, agentpm\nSuccessfully installed agentpm-0.1.18 semver-3.2.2\n",
+      "stderr": "\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: /tmp/agentpm-m17d/consumer-python-3.12/bin/python -m pip install --upgrade pip\n"
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.12/bin/python",
+        "-c",
+        "from agentpm import load, load_agent, HarnessClient; assert callable(load) and callable(load_agent) and callable(HarnessClient)"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": ["/tmp/agentpm-m17d/consumer-python-3.12/bin/python", "tool.py"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\": \"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.12/bin/python",
+        "inspect_package.py"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/python3.13",
+        "-m",
+        "venv",
+        "/tmp/agentpm-m17d/consumer-python-3.13"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.13/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--force-reinstall",
+        "/tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "Processing /tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl\nCollecting semver>=3.0.0 (from agentpm==0.1.18)\n  Using cached semver-3.2.2-py3-none-any.whl.metadata (5.1 kB)\nUsing cached semver-3.2.2-py3-none-any.whl (20 kB)\nInstalling collected packages: semver, agentpm\n\nSuccessfully installed agentpm-0.1.18 semver-3.2.2\n",
+      "stderr": "\n[notice] A new release of pip is available: 26.2 -> 26.3.1\n[notice] To update, run: /private/tmp/agentpm-m17d/consumer-python-3.13/bin/python -m pip install --upgrade pip\n"
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.13/bin/python",
+        "-c",
+        "from agentpm import load, load_agent, HarnessClient; assert callable(load) and callable(load_agent) and callable(HarnessClient)"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": ["/tmp/agentpm-m17d/consumer-python-3.13/bin/python", "tool.py"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\"name\": \"Ada\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.13/bin/python",
+        "inspect_package.py"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "{\n  \"tools\": [\n    \"@zack/summarize-text@0.1.11\"\n  ],\n  \"skills\": [\n    \"@zack/issue-triage-playbook@0.1.1\"\n  ],\n  \"knowledge\": [\n    \"@zack/devwork-maintainer-guide@0.1.1\"\n  ],\n  \"memory\": [\n    \"@zack/devwork-maintainer-state@0.1.1\"\n  ],\n  \"profiles\": [\n    \"@zack/devwork-maintainer-style@0.1.1\"\n  ],\n  \"loop\": \"@zack/devwork-triage-loop@0.1.1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/pythons/cpython-3.10-macos-aarch64-none/bin/python3.10",
+        "-m",
+        "venv",
+        "/tmp/agentpm-m17d/consumer-python-3.10"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/tmp/agentpm-m17d/consumer-python-3.10/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "/tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl"
+      ],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 1,
+      "stdout": "Processing /tmp/agentpm-m17d/agentpm-sdk-python/dist/agentpm-0.1.18-py3-none-any.whl\nCollecting semver>=3.0.0\n  Downloading semver-3.2.1-py3-none-any.whl (20 kB)\n",
+      "stderr": "ERROR: Package 'agentpm' requires a different Python: 3.10.21 not in '>=3.11'\n\n[notice] A new release of pip is available: 23.0.1 -> 26.3.1\n[notice] To update, run: /tmp/agentpm-m17d/consumer-python-3.10/bin/python -m pip install --upgrade pip\n"
+    },
+    {
+      "argv": ["/opt/homebrew/bin/agentpm", "--version"],
+      "cwd": "/tmp/agentpm-m17d/sdk-readme-consumer",
+      "exit_code": 0,
+      "stdout": "agentpm 0.1.48\n",
+      "stderr": ""
+    }
+  ]
+}
