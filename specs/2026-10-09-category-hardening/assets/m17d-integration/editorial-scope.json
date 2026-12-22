@@ -1,0 +1,44 @@
+[
+  {
+    "repository": "agentpm",
+    "base": "0cf3b3d5105567ecebe85590cb9761b9d3c3d78e",
+    "editorial_head": "dd62ab6da5e8fde0e4e658ea355d54799467d17b",
+    "editorial_changed_paths": [
+      "LICENSE",
+      "README.md",
+      "schemas/README.md",
+      "specs/2026-10-09-category-hardening/m17d-community-policy-draft.md",
+      "specs/2026-10-09-category-hardening/m17d-editorial-handoff.md",
+      "specs/2026-10-09-category-hardening/tasks.md"
+    ]
+  },
+  {
+    "repository": "agentpm-sdk-node",
+    "base": "dd2a6e4302841b500f045e21dc10398ff84d206e",
+    "editorial_head": "644da5ab272a99305bc5d43a26435ef0e5c04f1d",
+    "editorial_changed_paths": ["LICENSE", "README.md"]
+  },
+  {
+    "repository": "agentpm-sdk-python",
+    "base": "5d426077bec0c935d810f270d2e55fdb3b6a1a60",
+    "editorial_head": "d10e323eca77cd8031256736bfecdc5fe086f8ec",
+    "editorial_changed_paths": ["README.md"]
+  },
+  {
+    "repository": "agentpm-examples",
+    "base": "d5e2da8dc6022bccfb82cfaaa14cf225cbe5bb05",
+    "editorial_head": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "editorial_changed_paths": [
+      "LICENSE",
+      "README.md",
+      "agent-app-devwork-python/README.md",
+      "agent-app-ops-python/README.md",
+      "agent-app-research-node/README.md",
+      "agent-app-support-assistant-workspace/README.md",
+      "app-harness-embedding-provider/README.md",
+      "app-harness-sdk-host-node/README.md",
+      "app-harness-sdk-host-python/README.md",
+      "publishing/README.md"
+    ]
+  }
+]

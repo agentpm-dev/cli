@@ -64,8 +64,8 @@ jobs:
           BIN="agentpm"
           TGT="${{ matrix.target }}"
           SRC="target/${TGT}/release/${BIN}"
-          # tar.gz the single binary (no version in the filename → supports /latest/download/)
-          tar -C "target/${TGT}/release" -czf "dist/${BIN}-${TGT}.tar.gz" "${BIN}"
+          # Archive the binary and license (versionless filename supports /latest/download/).
+          tar -C "target/${TGT}/release" -czf "dist/${BIN}-${TGT}.tar.gz" "${BIN}" -C "${GITHUB_WORKSPACE}" LICENSE
 
           # Checksums
           if [[ "$RUNNER_OS" == "macOS" ]]; then
@@ -81,7 +81,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path dist | Out-Null
           $BinPath = "target/${{ matrix.target }}/release/agentpm.exe"
           $Zip = "dist/agentpm-${{ matrix.target }}.zip"
-          Compress-Archive -Path $BinPath -DestinationPath $Zip
+          Compress-Archive -Path @($BinPath, "LICENSE") -DestinationPath $Zip
           Get-FileHash $Zip -Algorithm SHA256 | ForEach-Object { $_.Hash + "  " + $Zip } | Out-File "dist/agentpm-${{ matrix.target }}.sha256" -Encoding ascii
 
       - name: Upload release assets (Unix)

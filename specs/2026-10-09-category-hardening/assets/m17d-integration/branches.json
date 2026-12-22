@@ -1,0 +1,32 @@
+{
+  "agentpm": {
+    "head": "dd62ab6da5e8fde0e4e658ea355d54799467d17b",
+    "branch": "docs/m17d-cli-readme",
+    "status": ""
+  },
+  "agentpm-api": {
+    "head": "990ad7822e8c755db31cc564e7a116f9707e93f9",
+    "branch": "feature/category-hardening",
+    "status": ""
+  },
+  "agentpm-web": {
+    "head": "4622e1ecd3915e50c5db415812d5dbb307bfa6ef",
+    "branch": "feature/category-hardening",
+    "status": ""
+  },
+  "agentpm-sdk-node": {
+    "head": "644da5ab272a99305bc5d43a26435ef0e5c04f1d",
+    "branch": "docs/m17d-sdk-readme",
+    "status": ""
+  },
+  "agentpm-sdk-python": {
+    "head": "d10e323eca77cd8031256736bfecdc5fe086f8ec",
+    "branch": "docs/m17d-sdk-readme",
+    "status": " M pyproject.toml\n"
+  },
+  "agentpm-examples": {
+    "head": "2e9592455fd6892dcafc12b69458deb2c9f956b1",
+    "branch": "docs/m17d-example-readmes",
+    "status": ""
+  }
+}

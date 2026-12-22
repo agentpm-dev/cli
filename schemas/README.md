@@ -2,10 +2,10 @@
 
 The CLI bundles two JSON Schemas for different files. Use the documentation references for field definitions and examples; the versioned Agent Package Definition Standard (APDS) is the normative contract for package definitions.
 
-| File | Purpose | Reference |
-| --- | --- | --- |
-| [agentpm.manifest.schema.json](agentpm.manifest.schema.json) | Structure of `agent.json` for Agent Packages, all six Component kinds and Templates | [Manifest reference](https://agentpackagemanager.com/docs/latest/reference/manifest) |
-| [agentpm.harness.schema.json](agentpm.harness.schema.json) | Structure of the optional `agentpm.harness.json` runtime configuration | [Harness configuration reference](https://agentpackagemanager.com/docs/latest/reference/harness-config) |
+| File                                                         | Purpose                                                                             | Reference                                                                                               |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [agentpm.manifest.schema.json](agentpm.manifest.schema.json) | Structure of `agent.json` for Agent Packages, all six Component kinds and Templates | [Manifest reference](https://agentpackagemanager.com/docs/latest/reference/manifest)                    |
+| [agentpm.harness.schema.json](agentpm.harness.schema.json)   | Structure of the optional `agentpm.harness.json` runtime configuration              | [Harness configuration reference](https://agentpackagemanager.com/docs/latest/reference/harness-config) |
 
 ## Package definitions
 

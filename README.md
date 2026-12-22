@@ -64,15 +64,15 @@ AgentPM manages three groups of artifacts:
 - **Components** are independently reusable parts: Tools, Skills, Knowledge, Memory Blueprints, Instruction Profiles and Loops. Agent Packages use only the Components they need.
 - **Templates** generate editable starting points for projects and workspaces.
 
-| Task | CLI |
-| --- | --- |
-| Author and validate a package definition | `agentpm init`, `agentpm lint` |
-| Install packages and resolve dependencies | `agentpm install` |
-| Generate a project from a Template | `agentpm new` |
-| Build and publish a versioned package | `agentpm package`, `agentpm publish` |
-| Invoke an installed Tool | `agentpm run` |
-| Execute a supported Agent Package | `agentpm harness` |
-| Expose Tools over MCP | `agentpm serve` |
+| Task                                      | CLI                                  |
+| ----------------------------------------- | ------------------------------------ |
+| Author and validate a package definition  | `agentpm init`, `agentpm lint`       |
+| Install packages and resolve dependencies | `agentpm install`                    |
+| Generate a project from a Template        | `agentpm new`                        |
+| Build and publish a versioned package     | `agentpm package`, `agentpm publish` |
+| Invoke an installed Tool                  | `agentpm run`                        |
+| Execute a supported Agent Package         | `agentpm harness`                    |
+| Expose Tools over MCP                     | `agentpm serve`                      |
 
 Public packages are free to install. No account needed. Publishing requires an AgentPM account and appropriate namespace access. See [the publishing guide](https://agentpackagemanager.com/docs/latest/workflows/publish).
 
@@ -121,6 +121,8 @@ cargo test --all
 See [development checks](scripts/README.md) for the APDS corpus, real CLI probes and validation-scope tests.
 
 Report reproducible CLI bugs through [GitHub Issues](https://github.com/agentpm-dev/cli/issues). For product feedback, use Feedback in the [website](https://agentpackagemanager.com) footer.
+
+Shared community guidance: [Contributing](https://github.com/agentpm-dev/.github/blob/main/CONTRIBUTING.md) · [Security reporting](https://github.com/agentpm-dev/.github/blob/main/SECURITY.md) · [Support](https://github.com/agentpm-dev/.github/blob/main/SUPPORT.md).
 
 ## License
 

@@ -1,0 +1,120 @@
+{
+  "owner_approved_merged_pr": "https://github.com/agentpm-dev/.github/pull/1",
+  "merge_commit": "b99515001b223d91117b2ce5e70054a8e909a553",
+  "public_files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "url": "https://raw.githubusercontent.com/agentpm-dev/.github/main/CONTRIBUTING.md",
+      "sha256": "b19af1c59c6ae557ada7c224379d9dc559c8f228c65ec8ef9623368b34591de3",
+      "matches_reviewed_source": true
+    },
+    {
+      "path": "SECURITY.md",
+      "url": "https://raw.githubusercontent.com/agentpm-dev/.github/main/SECURITY.md",
+      "sha256": "f8ea303fe92077230c6428137e2e152b1b40e7fca8105e6dd15175070ff8601e",
+      "matches_reviewed_source": true
+    },
+    {
+      "path": "SUPPORT.md",
+      "url": "https://raw.githubusercontent.com/agentpm-dev/.github/main/SUPPORT.md",
+      "sha256": "2b79ffb5a410f2158826f6e95fa9bbcc730a64d15e9893b02a7d2e3daf376a97",
+      "matches_reviewed_source": true
+    },
+    {
+      "path": "PULL_REQUEST_TEMPLATE.md",
+      "url": "https://raw.githubusercontent.com/agentpm-dev/.github/main/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "42ed9bee34b7ef346dd77b89391da9854c243ace8616da8115fe749953fdb398",
+      "matches_reviewed_source": true
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/agentpm-dev/.github/main/README.md",
+      "sha256": "7775d6de7fd3c2a403710b0754cb3bf85c029f85b44a981ae907ee4483ec360f",
+      "matches_reviewed_source": true
+    }
+  ],
+  "community_profiles": [
+    {
+      "repository": "agentpm-dev/cli",
+      "files": {
+        "code_of_conduct": null,
+        "contributing": {
+          "url": "https://api.github.com/repos/agentpm-dev/cli/contents/CONTRIBUTING.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/CONTRIBUTING.md"
+        },
+        "issue_template": null,
+        "pull_request_template": {
+          "url": "https://api.github.com/repos/agentpm-dev/.github/contents/PULL_REQUEST_TEMPLATE.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/PULL_REQUEST_TEMPLATE.md"
+        },
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA=",
+          "html_url": "https://github.com/agentpm-dev/cli/blob/main/LICENSE"
+        }
+      },
+      "health_percentage": 75
+    },
+    {
+      "repository": "agentpm-dev/sdk-node",
+      "files": {
+        "code_of_conduct": null,
+        "contributing": {
+          "url": "https://api.github.com/repos/agentpm-dev/sdk-node/contents/CONTRIBUTING.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/CONTRIBUTING.md"
+        },
+        "issue_template": null,
+        "pull_request_template": {
+          "url": "https://api.github.com/repos/agentpm-dev/.github/contents/PULL_REQUEST_TEMPLATE.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/PULL_REQUEST_TEMPLATE.md"
+        },
+        "license": null
+      },
+      "health_percentage": 62
+    },
+    {
+      "repository": "agentpm-dev/sdk-python",
+      "files": {
+        "code_of_conduct": null,
+        "contributing": {
+          "url": "https://api.github.com/repos/agentpm-dev/sdk-python/contents/CONTRIBUTING.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/CONTRIBUTING.md"
+        },
+        "issue_template": null,
+        "pull_request_template": {
+          "url": "https://api.github.com/repos/agentpm-dev/.github/contents/PULL_REQUEST_TEMPLATE.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/PULL_REQUEST_TEMPLATE.md"
+        },
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz",
+          "html_url": "https://github.com/agentpm-dev/sdk-python/blob/main/LICENSE"
+        }
+      },
+      "health_percentage": 75
+    },
+    {
+      "repository": "agentpm-dev/agentpm-examples",
+      "files": {
+        "code_of_conduct": null,
+        "contributing": {
+          "url": "https://api.github.com/repos/agentpm-dev/agentpm-examples/contents/CONTRIBUTING.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/CONTRIBUTING.md"
+        },
+        "issue_template": null,
+        "pull_request_template": {
+          "url": "https://api.github.com/repos/agentpm-dev/.github/contents/PULL_REQUEST_TEMPLATE.md",
+          "html_url": "https://github.com/agentpm-dev/.github/blob/main/PULL_REQUEST_TEMPLATE.md"
+        },
+        "license": null
+      },
+      "health_percentage": 75
+    }
+  ]
+}
