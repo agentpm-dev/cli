@@ -1263,3 +1263,37 @@ additional test execution or public promotion.
 **Batch 9 hosted CI acceptance (2026-12-21):** Owner confirms all CI passed after CLI conflict resolution. [CI receipt](assets/m17c-batch9-e/hosted-ci-passed.json). Final owner approval and independent Claude review are passed. Await owner confirmation of PR merges before restoring/synchronizing local `feature/category-hardening` branches. No independent run/SHA lookup, new test execution, merge, branch switch or public promotion is claimed by this status update.
 
 **Batch 9 merge/restoration closeout (2026-12-21):** Owner confirmed CLI #149 and Registry #158 merged; origin merge commits verified. CLI `ca2a999`, Registry `990ad78` and web `4622e1e` are on local `feature/category-hardening` and synchronized. All three restored trees match the reviewed branch content, and all were clean before this tracking update. [Receipt](assets/m17c-batch9-e/merged-and-restored.json). No new tests, commits, pushes or public promotion; only local closeout notes changed afterward. Later README/release-band and promotion gates remain separate.
+
+**M17F released/deployed pre-cutover evidence (December 22 local / December 23 UTC):**
+[Actual verification](m17f-precutover-verification.md) records official CLI 0.1.49
+and published SDK 0.1.19 Try/Build/Template, Tool/Agent-load/Harness-host,
+negative and packaging checks; 92 current API tests / 234 subtests, 74 Web
+tests, 6 CLI parser-reference tests and 46 live package requests pass. Production
+protected preview matches all 85 reviewed Markdown/heading records and both
+structured guide IRs; public latest remains v0.1, with anonymous isolation and
+all 58 historical pages checked. The [acceptance matrix](m17f-acceptance-matrix.md)
+links prior evidence separately from this pass. One post-merge Python ARM macOS
+allocation ended cancelled with zero steps; four other jobs and identical-source
+PR CI passed. This remains an explicit hosted-CI disposition, not a claimed pass.
+T-DOCS-12, public promotion and final Stage 2 acceptance remain open until owner
+release approval, guarded cutover and recorded post-cutover verification.
+
+
+**M17F final targeted verification:** 29 current source tests pass; the fresh
+loopback-only Chrome/WebKit/Firefox matrix passes 12 desktop/320px, JS/no-JS
+combinations (72 visits). Six final public interaction cases pass across eight
+paced document reads, with prefetch/mutations blocked. Prior owner native/AT/
+authentication evidence is explicitly carried, not claimed rerun. The owner
+confirms final fixes review/CI passed and defers the unexecuted Python hosted
+allocation follow-up. Public v0.2 and immutable Knowledge remain at the same
+reviewed digest. [Final signoff packet](m17f-final-signoff.md) and
+[acceptance matrix](m17f-acceptance-matrix.md) close builder evidence; final
+owner Stage 2 acceptance remains the single approval gate.
+
+
+**Final owner acceptance:** The owner approves the complete final package on
+December 22 local / December 23 UTC, 2026. M17F, Release Band 6 and Stage 2 are
+complete under the recorded evidence and nonblocking dispositions. This approval
+does not add test executions or turn the deferred Python runner, unfamiliar-user
+research or native/capacity limits into passed checks. See
+[final signoff](m17f-final-signoff.md).

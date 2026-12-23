@@ -227,3 +227,27 @@ See [CI receipt](assets/m17d-integration/hosted-ci-passed.json) and
 
 M17D is complete. These release gates remain separate; no package publication,
 production promotion or Stage 2 release signoff occurred in this milestone.
+
+## M17F released-source follow-up
+
+December 22 local / December 23 UTC, 2026: public Examples main contains the
+approved `publishing/native-release-check` 0.1.1 correction; the manifest bytes
+match local source. Released CLI 0.1.49 successfully builds the C helper and
+packages the native target. A fresh published Template now provisions and runs
+Python Tools without a second install. Catalog references to that workaround
+remain explicitly historical to CLI 0.1.48; current minimums require 0.1.49+.
+
+No published package README, immutable artifact or frozen Knowledge input was
+changed during this follow-up. The Examples root README's latest links for
+Examples, Python dependencies and release integrity require deployed verification
+after explicit v0.2 promotion. See [M17F pre-cutover verification](m17f-precutover-verification.md)
+for receipts, released SDK consumers and remaining release gates.
+
+## Post-promotion Examples link verification
+
+After the owner redeployed the cutover fixes, all three Examples root README
+latest links (Examples, Python dependencies and release integrity) returned 200
+with the correct concrete v0.2 canonical and article title, without a legacy
+handoff screen. Registry `operations/assets/m17f/docs-recovery-sequential.json`
+records these within 13 sequential reads. No published README or Knowledge
+source changed.
