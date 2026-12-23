@@ -375,3 +375,15 @@ redistribution boundaries and actual source/archive retrieval checks. Two broad
 query misses remain visible alongside successful focused follow-ups. This is a
 prepared candidate, not a published release, universal retrieval benchmark,
 assistant implementation or evidence of reader adoption. No blog drafted.
+
+## M17F public docs and Knowledge release handoff
+
+Potential future content: keeping versioned MDX and structured first-use guides,
+complete Markdown exports and a published source-attributed Knowledge corpus in
+agreement with actual released CLI/SDK behavior. The final package records 85
+public v0.2 pages, preserved historical docs, released first-use execution and
+clean retrieval. A narrow SQL read correction removed unnecessary complete
+snapshot transfers from metadata/cache-hit requests; it is not a generic
+benchmark or scalability claim. Any article should distinguish tested product
+behavior from zero-participant comprehension evidence and avoid implying
+market validation. No blog draft is authored in this engineering closeout.

@@ -302,7 +302,6 @@ Publication and clean-consumer tasks are checked off. Knowledge-specific
 owner/Claude review, new hosted CI, the source amendment review, actual CLI/SDK
 release/status/deployment checks and final promotion/Stage 2 signoff remain open.
 
-
 ## Knowledge review passed (2026-12-22)
 
 The owner reports "Review is passed" for the current Knowledge preparation and
@@ -311,3 +310,77 @@ records the exact release/archive and frozen edition digest. The Knowledge
 review/handoff checklist is checked off; publication and clean-consumer evidence
 were already verified. New hosted CI remains pending. This report does not
 assert final owner release approval, public docs promotion or Stage 2 signoff.
+
+## Current hosted CI passed (2026-12-22)
+
+The owner reports all CI passed after Knowledge review and verified publication.
+Knowledge preparation, immutable publication, clean-consumer verification,
+independent review and hosted CI are complete. No final release/promotion action
+is inferred. Remaining work is the coordinated CLI/SDK release and actual
+released-distribution checks, status-page versions/publication dates, Examples
+source/prerequisite/link cutover, final size/evidence reconciliation, explicit
+Registry/web/docs deployment and v0.2 promotion, post-cutover verification and
+final owner/independent release signoff.
+
+## Official CLI and SDK distributions confirmed (December 22 local / December 23 UTC)
+
+Owner-published CLI **0.1.49**, Node **@agentpm/sdk 0.1.19** and Python
+**agentpm 0.1.19** are independently confirmed on GitHub/npm/PyPI, with actual tag
+commits and publication timestamps. All four CLI platform archives and checksum
+files download and match both GitHub asset digests and checksum contents;
+Homebrew and Scoop metadata match those versions/URLs/hashes. The downloaded
+ARM macOS executable reports `agentpm 0.1.49`. Other native platform executables
+were not run on this ARM Mac.
+
+The real npm tarball contains MIT license, README, ESM/CJS and declarations.
+Actual PyPI wheel/sdist contain license/README/typing and `Requires-Python: >=3.11`.
+Fresh ESM/CJS and Python 3.11 imports pass; both SDKs invoke the actually installed
+signed/attested `@zack/json-transform@0.1.2` with the downloaded CLI and return
+`{"name":"Ada"}`. No model request was made.
+
+Receipt: Registry `operations/assets/m17f/published-distributions.json`.
+Web status source now shows CLI 0.1.49 / SDKs 0.1.19 using verified UTC publication
+dates (CLI December 22, SDKs December 23; both SDK uploads occurred December 22
+in America/Denver). Typecheck, scoped ESLint and Prettier pass. Deployment is not
+claimed. Full released Try/Build/Template/Run identity checks, remaining source
+and link cutover, explicit public docs promotion and final release evidence/signoff
+remain open.
+
+## Released and deployed pre-cutover verification (December 22 local / December 23 UTC)
+
+Official CLI 0.1.49 and published Node/Python SDK 0.1.19 pass isolated Try,
+Build, Template, Tool invocation, Agent definition loading and deterministic SDK
+Harness hosts. Real reports name the selected Agent Packages; fresh Template
+Python Tools run without a second install. Negative checks, portable build/dry-run
+and compiled native helper packaging pass. Current source checks: 92 API tests /
+234 subtests, 74 Web tests, 6 CLI reference tests and 46 live package requests.
+
+Owner-deployed status versions/dates are observed live. Production HTTP checks
+cover 66 pages, including all 58 historical v0.1 docs. The protected production
+edition matches all 85 reviewed Markdown/heading records, both guide IRs and the
+published Knowledge digest. Search, private headers and anonymous rejection
+after cache warm pass; public latest remains v0.1. No promotion performed.
+
+Final size: 92,829 → 93,238 prose words (+409 / +0.441%); 7,456 → 7,582 code
+lines (+126 / +1.690%); 1,305,545 → 1,322,888 Markdown bytes (+1.328%).
+
+The Python main ARM macOS allocation ended cancelled with zero steps; four
+other matrix jobs passed. The reviewed source has zero file differences from
+main and its PR CI passed. This is separate evidence, not a pass for the failed
+allocation. No workflow/rerun/cancellation changes were made by the builder.
+
+The CLI spec's `m17f-precutover-verification.md` and
+`m17f-acceptance-matrix.md` link the full receipts and preserved prior evidence.
+Remaining: hosted allocation disposition, explicit owner promotion approval,
+guarded cutover, public v0.2 links/search/SEO/UX/account-state checks and final
+release signoff. Owner-scheduled unfamiliar-user sessions remain nonblocking.
+
+## Final Stage 2 owner approval recorded
+
+The owner approves the complete final signoff package with “My approval is
+passed.” (December 22 local / December 23 UTC, 2026). M17F, Release Band 6 and
+Stage 2 are complete. The final acceptance matrix, exact published edition and
+Knowledge identities, review/CI and bounded interaction evidence are retained.
+Named follow-ups remain separate; this record adds no new test, deployment or
+publication result. Receipt: private Registry
+`operations/assets/m17f/final-owner-stage2-approval.json`.
