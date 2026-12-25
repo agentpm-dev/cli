@@ -1,6 +1,6 @@
 # Tasks
 
-Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the source of binding decisions D01–D35 and acceptance criteria S3-AC-01–35; [test-plan.md](test-plan.md) and [review-checklist.md](review-checklist.md) define corresponding T-01–35 and R-01–35. IDs M1A–M20A preserve the approved implementation map (101 independently reviewable slices). This follows the Stage 2 Category-Enabling Hardening handoff structure on cli/main, with smaller slices for this larger cross-repo effort. Codex implements; Claude Code reviews independently; Zack accepts and authorizes releases. No planning-chat access required.
+Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the source of binding decisions D01–D35 and acceptance criteria S3-AC-01–35; [test-plan.md](test-plan.md) and [review-checklist.md](review-checklist.md) define corresponding T-01–35 and R-01–35. IDs M1A–M20A preserve the approved implementation map (101 independently reviewable slices). This expanded second planning draft replaces the condensed first draft with implementation checklists, explicit boundaries, source anchors, edge cases and release bands inline. This follows the Stage 2 Category-Enabling Hardening handoff structure on cli/main, with smaller slices for this larger cross-repo effort. Codex implements; Claude Code reviews independently; Zack accepts and authorizes releases. No planning-chat access required.
 
 ## Execution rules and sequencing
 
@@ -11,7 +11,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - Conditional milestones (M3C, M7E/F/G, M18B and optional aspects described in spec) close with actual investigation evidence, decision and owner review or appropriately implemented/tested scope. Required underlying behavior cannot be silently made conditional. Other open interface decisions must be resolved and recorded in named slices.
 - Freeze gate below supersedes literal numerical release ordering. M1G/M6A identify all contract-sensitive work, not merely schema drafting. Candidate use before freeze is local/test/staging, **never official published package requiring unreleased APDS**. Within M10–M16, first make *candidate* dependencies/Tools/Skills/Agent graphs locally available; independently validate and use them, then finish publication-specific tasks after freeze. If an implementation prerequisite references a milestone with publication exit gate (e.g. M13F, M15B/C, M16A), the candidate portion of that milestone is sufficient for pre-freeze probes, not completion of its release checklist. Candidate probe for M16A uses representative Agent composition during M15A/B; final M16A integration follows M15B, avoiding a circular dependency. Actual final journey refinement and product proof may occur later, but every authored contract is exercised before freezing.
 
-## Release bands and signoffs
+## Release band overview
 
 | Gate | Milestone scope | Incremental deliverable |
 |---|---|---|
@@ -26,12 +26,1335 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 | Band 8 | M16A–M17C | Official Developer: Learn, Build, Maintain, optional publish, real proof. |
 | Closeout | M18A–M20A | Measurement (can be implemented earlier), ongoing process, proof catalog, editorial/Stage 4/5 handoffs and finite acceptance. |
 
-**Per-band release checklist** (repeat with band-specific evidence; not a global one-time checkbox):
+**Common release invariants** (apply in addition to the inline band-specific checkboxes below; do not mark one global checklist complete):
 - [ ] Confirm exact source commits, scoped changes, supported standards and compatibility matrix, artifact version bumps, dependency order, consumer minimums, migrations/rollback plan, and tests incl old supported versions. Distinguish candidate from released contract.
 - [ ] Claude review all affected contract/evidence and CI; Zack approves release and docs editorial plan with Planner (not an automatic changelog/doc dump). Codex makes directed docs updates; Claude reviews. Record actual versions/claims and known limitations.
 - [ ] Prepare compatible Registry/website/readers first when new writes/manifests would otherwise break; coordinate CLI binary/package manager release, then SDK tags/tests with matching CLI, publish Components in dependency order then Agent/Template. Verify actual pipeline/env and release procedures (no unapproved production). Preserve immutable packages and APDS.
 - [ ] Clean consumer install/run or appropriate real workflow on released versions, exact signed/digest evidence, appropriate cross-platform coverage, docs/Knowledge alignment, screenshots/outputs redacted; record blockers/unverified and roll back or delay when necessary.
 - [ ] Provide Stage 5 version-linked proof or explicit not-a-proof status and handoff; owner signoff. Do not wait for all future bands when independent valuable work is safe.
+
+
+## Early enablement: baselines, proof and operating processes
+
+Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operational formats, baseline, trust/contract decision inputs before expensive work.
+
+### Milestone 1: Early enablement and operating foundations
+
+#### M1A: Current-source and contract baseline
+
+> **Scope note:** Audit actual main across affected repos, Stage 2 handoffs, shipped versions, source/behavior gaps; capture baseline first-run/friction/output scenarios and representative timing/cost. Reconcile work with Stage 1/2; record rather than assume support. Baseline and implementation anchors only; no broad changes to Stage 1/2 or new runtime work.
+>
+> **Dependencies:** —. **Binding requirements:** D01 / S3-AC-01 / T-01 / R-01, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Audit cli, registry, website, both SDKs, agentpm-examples, distribution repos and .github main revisions and relevant released tags; note actual ready/deployed versions, not inferred.
+
+- [ ] Read Category Hardening original/final specs and signoff, earlier native runtime/APDS handoffs and current docs corpus; reconcile deferred checks and unrelated completed work.
+
+- [ ] Trace current APDS standard identity/version, schema/validators and artifact publish/resolve metadata; capture shared corpus and lock v4/selected graph interfaces.
+
+- [ ] Trace Harness config, plan/readiness, engine Session→Run→phase, provider/service calls, phase transcript, terminal outputs, machine transport and trace/report layout; list source files/functions and current config/help flags.
+
+- [ ] Trace SDK loaders/host execution and supported CLI prerequisites, Template generation/scaffold/root behavior, existing unpublished local root and MCP import/export behavior.
+
+- [ ] Fresh ordinary install/config/preflight/run representative Agents; capture actual number of prerequisites, time and usage/cost when available, readiness conflict and current final output.
+
+- [ ] Reproduce version collision, isolated follow-up and local unpublished composition limitation; classify validity/resolve/readiness/Run/evidence separately.
+
+- [ ] Publish baseline report with exact commands/versions/source links, gaps, negative attempts and unresolved risks; identify issue owners and affected milestones.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-01, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-01, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Dated baseline report with commands, exact revisions, before evidence and explicit not-run checks. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1B: Product proof and behavioral evaluation conventions
+
+> **Scope note:** Canonical scenarios, reproducible proof record, deterministic versus real-model rubrics, capture/refresh/privacy conventions, honest outcome and evidence thresholds; Stage 5 receives usable formats. Define proof method and usable records, not a marketing launch or paid automated model suite.
+>
+> **Dependencies:** M1A. **Binding requirements:** D02 / S3-AC-02 / T-02 / R-02, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Write technical/product/category/market proof definitions and examples; ensure founder proof distinct from outside evaluation.
+
+- [ ] Create reusable proof Markdown format including scenario/claim/audience/source, exact package/graph/model/config, prereqs, prompts/commands, expected and actual outcomes, limits, usage/time and refresh trigger.
+
+- [ ] Choose scenario set including ordinary Agent/Tool, cross-context Component reuse, exact versions, continuity, local graph, provided Template/GitHub, Developer Learn/Build/Maintain/late publish.
+
+- [ ] Define independent deterministic fixtures for contract correctness versus opt-in actual-model evaluation of task quality/source/reuse/authorization/real execution.
+
+- [ ] Establish grading dimensions and owner-approved thresholds/attempt/cost budget after baseline; retain negative runs and not-run reasons.
+
+- [ ] Show worked internal proof record on existing package, sanitize output and identify gaps; do not call ready or nonempty output a successful Run.
+
+- [ ] Deliver template/rubric, stage-5 proof distinctions and cost/privacy limits to early Stage 5 planning.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-02, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** Owner-reviewed examples of a proof record, rubric and classification of technical/product/category/market proof. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1C: First-party inventory and quality conventions
+
+> **Scope note:** Audit examples, classify maintained vs experimental/educational, namespace and ownership conventions (@agentpm, @integrations when integration-focused, @zack personal), keep agentpm-examples; discoverability, quality and release baseline. First-party source/status/quality conventions; no package migration or new catalog build quota.
+>
+> **Dependencies:** M1A. **Binding requirements:** D03 / S3-AC-03 / T-03 / R-03.
+
+**Implementation checklist**
+
+- [ ] Inventory actual examples repo package dirs/kinds and published identity/version, current README/status/dependencies/runtime/maintenance; find relevant high-reuse candidates.
+
+- [ ] Classify maintained official vs educational/personal/experimental, distinguish namespace ownership and package purpose.
+
+- [ ] Agree @agentpm official general/flagship/reusable, @integrations maintained external-focused, @zack personal; no @tools, preserve historical immutable names/versions.
+
+- [ ] Define production-quality gate for official package: independently useful typed contract, positive/negative tests, conformance, platform/runtime, README/license, safe credential, maintenance and exact publish/sign/provenance.
+
+- [ ] Identify example READMEs/docs Examples discoverability and status mismatch; propose focused editorial changes at band gate rather than move repo.
+
+- [ ] Create internal inventory file stable identity and owner, classify selected example status with evidence and maintenance trigger.
+
+- [ ] Review how new official packages will fit existing example tag/release pipeline; no autopromotion or fake trending.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-03 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03. Address blockers before completion.
+
+- [ ] **Exit gate:** Inventory with stable identifiers, owners, status and explicit quality criteria. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1D: Continuous ecosystem work process
+
+> **Scope note:** Opportunity record, lightweight Markdown implementation/review work item, lifecycle, evaluation/publish/maintain gates, demand clusters, reconnection with source and outcome assessment; early Stage 5 handoff. Establish ongoing supply process that outlives stage; not building indefinite opportunity platform or contacting users automatically.
+>
+> **Dependencies:** M1B,M1C. **Binding requirements:** D03 / S3-AC-03 / T-03 / R-03, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Design actual single Markdown record format for routine work and example; include source/date/evidence vs hypothesis/outcome, consumer job, cluster, existing alternatives, response decision, scoped implementation, test/independent review, publish/maintenance and follow-up.
+
+- [ ] Define lifecycle states intake/qualify/defer, reuse/connect/improve/compose/build, verify/approve, release if useful, reconnect and outcome assessed/pending.
+
+- [ ] Define qualification/depth cluster criteria and how to investigate Registry/current examples/alternative supply before Flintstoning new package; mature network favors authentic maintainers.
+
+- [ ] Set quality gates same as official inventory, full four-file escalation for risky normative/API/security/multi-repo changes; owner and independent review handoff.
+
+- [ ] Specify human-approved Stage 5 intake draft generation, source privacy/contact norms and follow-up to original source; track no response vs rejection/failure/success explicitly.
+
+- [ ] Walk one internal record through process (label not external validation); record where proof record and private metrics link.
+
+- [ ] Hand exact format, examples/status semantics and ongoing responsibility to Stage 5 early so tooling can draft without chat.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-03, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** Walk one internal example through process and show handoff can be used before Stage 5 product research. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1E: Internal inventory classification and measurement plan
+
+> **Scope note:** Stable package identity/cohort linkage; purpose tags are internal only; existing analytics audit, event/consent/redaction/coverage decisions, no fabricated trending/health. Plan first-party internal classification and actionable analytics, not new public APDS field or data platform.
+>
+> **Dependencies:** M1A,M1C. **Binding requirements:** D04 / S3-AC-04 / T-04 / R-04, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Inventory current web/CLI telemetry and install counters, privacy settings, IDs and coverage; distinguish observable vs missing local-only stages.
+
+- [ ] Propose stable internal package ID/version tags/cohort categories and history; select minimal existing private storage, not consumer badge/search weighting.
+
+- [ ] Write event dictionary: discovery/CTA vs install, generated Template, preflight, Run started/status, Learn/Build/Maintain where safe, reuse/creation/publish; denominators and dedup explicit.
+
+- [ ] Map actual event source, consent/offline behavior, allowed fields/retention and correlation limitations; no prompts, Tool args/results/code/secrets/private content.
+
+- [ ] Assess which events would genuinely guide Stage 5 and fix falloff; no forced telemetry/account or speculative dashboard.
+
+- [ ] Present proposed collection and retention to Zack; approve bounded M18A work or explicit not collected.
+
+- [ ] Send stable tag/measurement dictionary and blind spots to Stage 5 planning.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-04, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-04, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** Measurement dictionary and privacy/coverage decisions; owner signoff before collecting new events. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1F: Third-party execution trust review
+
+> **Scope note:** Threat/boundary assessment of Tool/process/MCP execution, inherited environment, credential scopes, workspace confinement, declared/granted/enforced capabilities and approval limits; define bounded fixes and APDS candidates. No OS-level sandbox promise. Explicit third-party execution trust review; do not promise OS sandbox or rewrite APDS 1.0.
+>
+> **Dependencies:** M1A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
+
+**Implementation checklist**
+
+- [ ] Inventory actual Tool Python/Node process, MCP/process/host services/hooks, local code, env/credentials and filesystem/network privileges; document enforcement source paths.
+
+- [ ] Trace current APDS Tool env precedence (ambient/default absent only/entrypoint/caller/protected), actual runtime behavior and credential leakage surfaces; distinguish normative vs implementation.
+
+- [ ] Construct temp adversarial fixtures for path traversal, symlink/concurrent access, untrusted Tool/MCP output, hidden phase/version, env sentinel and interrupted side effect; observe actual behavior without real secret.
+
+- [ ] Audit approvals/grants and distinction between declaration, grant and enforcement; assess variable action based on input and enum candidates; no free-text entitlement guarantee.
+
+- [ ] Identify bounded backwards-compatible mitigation candidates M2C and authored policy candidates M7D–F; determine generic credential prerequisites M11A.
+
+- [ ] Assess needed safety for first-party Tools and third-party users, residual OS privilege/limits; write actionable trust matrix and consumer messaging.
+
+- [ ] Claude/Zack review priorities/dispositions, no open-ended full sandbox build.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-05, T-20, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
+
+- [ ] **Exit gate:** Threat/test matrix with actual isolation evidence, prioritized fixes and explicit remaining limitations. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M1G: APDS/local development contract preflight
+
+> **Scope note:** Audit local roots/dependencies, locks, authored Template root generation, MCP bindings, mixed-version graphs, native operations and phase/result contracts; identify potential authored 1.1.0 additions early. Record open decisions before freezing. Cross-band authored contract discovery and pre-freeze probe plan; do not freeze APDS or implement entire later bands here.
+>
+> **Dependencies:** M1A,M1F. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D21 / S3-AC-21 / T-21 / R-21, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31.
+
+**Implementation checklist**
+
+- [ ] Trace current Loop transition/outcomes/PhaseResult/checkpoint/presentation/repair, prompt boundaries and validators, existing 1.0 contract semantics.
+
+- [ ] Inspect actual local graph/roots/lock, Template synthetic-root rendering and dependencies, MCP import/export config and native Memory ops/trigger ownership.
+
+- [ ] List potential authored fields with owning kind/version vs pure Runner/Manager policy; note required outcomes and optional decisions.
+
+- [ ] Create expected mixed-version cases (1.0 Agent+candidate Loop, candidate Agent+1.0 Component, inherited exact identity, unsupported) and evidence/readiness distinctions.
+
+- [ ] Design proposed candidate local multi-kind graph, generated GitHub workspace and representative Developer Loop+Agent+native ops; include late publish, clarify/deny and handoff/terminal.
+
+- [ ] Set actual code/validator/consumer probes and named later milestones, distinguish prototype vs clean published proof; no circular publication dependency.
+
+- [ ] Record freeze ledger format, review decisions needing Zack in M6A; no new APDS public claim.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-21, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-19, R-20, R-21, R-22, R-23, R-30, R-31. Address blockers before completion.
+
+- [ ] **Exit gate:** Cross-band contract inventory, test cases and freeze blockers, not merely a planned schema. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Early enablement — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Baseline exact main, released versions, before scenarios and gaps available to implementers and reviewer.
+
+- [ ] Proof/evaluation, first-party catalog, opportunity Markdown and internal metric/privacy decisions approved and Stage 5 receives usable drafts/templates now.
+
+- [ ] Third-party execution trust matrix and candidate APDS downstream probe ledger reviewed, owner decisions outstanding explicitly; no public candidate release.
+
+- [ ] Stage 5 research can begin/continue under human controls; ongoing process does not block finite Stage 3.
+
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+
+
+## Release Band 1: Harness foundations
+
+Ship independent generic resolution/trust/provider/readiness/config improvements without waiting for conversation or 1.1.0.
+
+### Milestone 2: Exact capability identity and trust foundations
+
+#### M2A: Resolved capability identity in Harness
+
+> **Scope note:** Use exact resolved identity when available; preserve legacy unambiguous fallback and reject actual ambiguity; phase visibility and traces. Selected graph authoritative; no aliases required. Exact Runner selection/dispatch; Manager/SDK parity M2B, no new aliases or change requiring existing authors rewrite.
+>
+> **Dependencies:** M1A,M1F. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06.
+
+**Implementation checklist**
+
+- [ ] Inspect harness_plan resolution and harness_engine/effective_phase, inherited Skill/catalog, dispatch and trace/report actual reference paths.
+
+- [ ] Create fixture Agent direct X@1 and Skill→X@2, only respective phase, same phase exact overlap, versionless unique/ambiguous, wrong kind/missing and isolated Agent.
+
+- [ ] Preserve selected node and owner edge identity (kind/name/version/source), compute effective scoped capabilities rather than global installed name map.
+
+- [ ] Use exact identity through provider action aliases/catalog mapping and action dispatcher; stable collision-resistant readable names, no alias requirement.
+
+- [ ] Allow versionless fallback only when selected owner/scope resolves unambiguously, diagnostic lists actual candidates/phase for ambiguity; no highest/first.
+
+- [ ] Ensure blocked phase/other Agent version cannot dispatch even if prior conversation named it; preserve global+phase additive policy and inherited scope.
+
+- [ ] Emit exact identities in actual result/events/reports; verify correct implementation returns distinct sentinel versions.
+
+- [ ] Regress old 1.0 and existing fixtures; document contract changes for M2B.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06. Address blockers before completion.
+
+- [ ] **Exit gate:** Exact Tool invocations/trace identity verified; legacy fixtures unchanged except intended ambiguity. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M2B: Exact composition visibility in SDKs/Manager
+
+> **Scope note:** Consistent lookup/inspection and multiple-version behavior, including native/shared contracts and locked-graph evidence. Depends on M2A contract coordination. Consistent exact inspection/metadata; not replacing SDK loader or making loadAgent execute.
+>
+> **Dependencies:** M2A. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Trace current CLI inspect/resolved graph and both SDK graph/load interfaces, lock and machine result metadata; identify bare-name fallback paths.
+
+- [ ] Align exact selected identities, owner edges and source/provenance fields, additive/versioned readers as needed; do not collapse same-name distinct versions.
+
+- [ ] Implement unambiguous legacy lookup, wrong kind/ambiguous explicit diagnostics and selected scope compatibility where relevant.
+
+- [ ] Verify CLI graph/SDK metadata cross-repo same fixture from M2A; independent old SDK/CLI release compatibility or clear minimum-version error.
+
+- [ ] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
+
+- [ ] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Inspect and invoke correct versions via CLI/SDK without new aliases; no loading-as-execution claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M2C: Execution trust and credential-boundary improvements
+
+> **Scope note:** Bounded improvements from M1F: first-party confinement prerequisites, scoped credentials, subprocess/env handling, secure error/trace treatment; preserve 1.0.0 semantics; additional authored policies reserved for Band 3. Implement compatible fixes prioritized by trust review, not complete OS isolation or new normative declarations.
+>
+> **Dependencies:** M1F,M2A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
+
+**Implementation checklist**
+
+- [ ] Use M1F threat findings to choose small actual mitigations, map scope/credentials/environment and redaction promises; no change to 1.0 normative env semantics.
+
+- [ ] Inspect actual child/process env construction and protected variables, credential resolver/grant and trace/report sanitizer; enforce narrower compatible access where appropriate.
+
+- [ ] Add secret sentinel tests across arguments, logs/stdout/stderr, events/reports/host messages; ensure legitimate defaults/empty/env overrides remain as standard.
+
+- [ ] Enforce known first-party workspace access prerequisites or safe runtime policy where promised; do not claim generic path restriction for arbitrary code.
+
+- [ ] Bound untrusted result handling/cleanup and unknown external side effects; scope checks at actual dispatch not description.
+
+- [ ] Document residual OS/network capabilities and visible trust posture, proposed generic out-of-band credential interface for M11A.
+
+- [ ] Route any authored entitlement/action/env changes to M6A/M7; don't mutate standard or broad auth redesign.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-05, T-20, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
+
+- [ ] **Exit gate:** Adversarial fixtures and no leaked secret across argv/stdout/trace/reports; release note on residual trust. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 3: Provider and configuration foundations
+
+#### M3A: Provider capability audit
+
+> **Scope note:** Current built-ins, model capability advertisements, reasoning/tool/streaming behavior and fallback boundaries. Establish model test matrix. Provider audit and capability matrix, no speculative model or provider implementations.
+>
+> **Dependencies:** M1A. **Binding requirements:** D07 / S3-AC-07 / T-07 / R-07, D08 / S3-AC-08 / T-08 / R-08, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Inspect actual harness_runtime/provider.rs BuiltInModelRuntime/transport implementations and model/provider selection config plus process/host services; verify current flags and available models.
+
+- [ ] Read current official OpenAI Responses/Chat Completions, Anthropic Messages and Ollama docs for supported model behavior/parameters; record source/date.
+
+- [ ] Compare logical prompt/call ID/args/result, thinking/opaque state, multiple calls, tool schema, streaming, usage, refusal/incomplete/errors and cancel/retention per provider.
+
+- [ ] Identify necessary Responses changes versus optional Anthropic/Ollama improvements; no endpoint-only replacement or unsupported model hardcode.
+
+- [ ] Audit existing example provider clients and host/process service compatibility; separate embeddings M3D.
+
+- [ ] Define deterministic mock fixtures and opt-in real-model matrix with Zack, costs/limits; record unsupported features/no silent fallback.
+
+- [ ] Write contract matrix and bounded work split for M3B/C/E.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-07, T-08, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-07, R-08, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Versioned provider capability and regression matrix. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3B: OpenAI Responses provider support
+
+> **Scope note:** Relevant reasoning-capable behavior and response lifecycle, preserving supported existing provider behavior. OpenAI Responses transport support, not replacing existing Chat Completions or granting hosted tools.
+>
+> **Dependencies:** M3A. **Binding requirements:** D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Inspect model logical request/transport and current Chat Completions mapping; select generic visible config transport/capability and backwards-compatible defaults from M3A.
+
+- [ ] Translate instructions/input/tool schemas and required structured phase-completion/action definitions to Responses protocol correctly.
+
+- [ ] Map item/call IDs and args, multiple/parallel calls, output result items with matching IDs, opaque provider continuation where required, not Conversation identity.
+
+- [ ] Map text, stream events, usage, refusal/incomplete/errors/unsupported params and interruption without hidden fallback or exposing private thinking.
+
+- [ ] Preserve exact scope/Tool dispatch/checkpoints: model transport cannot grant hosted tools/network or directly execute arbitrary call.
+
+- [ ] Test golden request/response and full simulated function call→Tool→result→valid outcome including wrong/malformed args and limits; old Chat Completions regressions.
+
+- [ ] Run real approved reasoning-capable model with actual Tool call and phase result, capture nonsecret configuration/usage/cost and unsupported caveats.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-07, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-07, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Actual supported model round-trip with Tool/usage plus legacy regression. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3C: Other built-in provider parity/hardening
+
+> **Scope note:** Implement justified improvements from M3A, not speculative provider proliferation; split by provider if substantive. Conditional provider parity fixes based on M3A; not implementing all features across every model.
+>
+> **Dependencies:** M3A. **Binding requirements:** D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Record concrete Anthropic/Ollama gaps relative to actual supported API rather than compare by name; choose scope/links, split by provider if needed.
+
+- [ ] Preserve existing provider configs, process/SDK-hosted service contract and approved model parameters.
+
+- [ ] Implement justified structured requests, Tool result/IDs, supported thinking/streaming/usage/refusal/error and capability diagnostics without silent mode downgrade.
+
+- [ ] Add deterministic provider-specific fixtures, compatible legacy tests, unsupported parameter/service response handling and cancellation integration M3E.
+
+- [ ] Run authorized actual model where supported/available; report unverified availability explicitly.
+
+- [ ] If no justified provider change document evidence and Zack/Claude disposition; no new provider quota.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-07, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-07, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Per-provider test/evidence or owner-reviewed no-change disposition. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3D: Built-in OpenAI embedding provider
+
+> **Scope note:** Compatible embeddings for established vector packages, correct dimensions/identity, existing process/host alternatives remain. Generic built-in OpenAI embedding provider, not automatic re-embedding or Developer-private implementation.
+>
+> **Dependencies:** M3A. **Binding requirements:** D08 / S3-AC-08 / T-08 / R-08.
+
+**Implementation checklist**
+
+- [ ] Inspect current published docs artifact embedding build metadata and example process embedding provider, Harness Knowledge/embedding mapping and credential/runtime config.
+
+- [ ] Define built-in provider configuration independent from generation model, model/dimensions/normalization consistency and approved credential resolution.
+
+- [ ] Implement query embedding through existing service interface, bounded request/response and usage/errors; preserve exact package metadata and no index mutation.
+
+- [ ] Validate identity/model/dimension/normalization/metric against built artifact, clear missing key or mismatch/degraded readiness rather than fake vector result.
+
+- [ ] Retain process and SDK-hosted embeddings with existing mapping, no mandatory Node process in common case.
+
+- [ ] Add deterministic compatible/mismatch/timeout/credential/size tests, query real current docs corpus under approved key/budget.
+
+- [ ] Record normal config example for any Agent, Developer fallback precise docs Tools in M14F/M16F.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-08 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-08. Address blockers before completion.
+
+- [ ] **Exit gate:** No external Node process for supported case; compatible query and explicit degraded readiness. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3E: Streaming, cancellation and bounded execution
+
+> **Scope note:** Normalized observable work, stop/interrupt, provider/Tool failure, no false success; preserve run semantics. Coordinate M3B/C. Generic streaming/control lifecycle; queue interaction M5B, no live prompt steering.
+>
+> **Dependencies:** M3B,M3C. **Binding requirements:** D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Inspect existing provider stream/event emitter, RunUsage/step counters, EngineControlIngress, subprocess/MCP/host lifecycle and cancellation paths.
+
+- [ ] Normalize meaningful phase/model/action/service progress and terminal status/usage, ordered events and no hidden reasoning.
+
+- [ ] Implement bounded stop/cancel across supported surfaces, signal model/Tool/process/host controls, cleanup and no new side-effectful dispatch after cancel.
+
+- [ ] Distinguish cancel, timeout, provider incomplete/refusal, Tool failure, limit and uncertain external effect; never auto replay unknown effect or fabricate completed.
+
+- [ ] Test simulated stream partial/final/invalid and multiple calls, process timeout/output/termination, host disconnect and pending approval abort with existing limits.
+
+- [ ] Verify actual supported surface cancellation, clear caller status/report/stderr, residual best-effort limitations documented.
+
+- [ ] Coordinate future input queue safe boundary without injecting current Run.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-07, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-07, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Observable terminal state, cancellation evidence, existing machine protocol regressions. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3F: Preflight and runtime readiness consistency
+
+> **Scope note:** Accurate readiness across panels/surfaces, clear unresolved credentials/runtime/config/diagnostics plus remediation, no misleading Ready. Shared readiness and truthful UI state; no redesign of TUI composer yet.
+>
+> **Dependencies:** M2A,M2C,M3D. **Binding requirements:** D09 / S3-AC-09 / T-09 / R-09.
+
+**Implementation checklist**
+
+- [ ] Inspect preflight statuses and diagnostics in harness_plan/config and TUI Run/status rendering, current --json and machine preflight outputs.
+
+- [ ] Define common blocking vs warning/degraded vs unknown/ready classification from actual Agent/Loop/graph/model/runtime/credentials/services/scopes/approval/MCP.
+
+- [ ] Treat valid non-executable Agent and missing required service distinctly; optional Knowledge provider degraded with fallback if appropriate.
+
+- [ ] Make TUI center readiness label and workspace consistent (M19 screenshot conflict Unavailable/Not ready/Ready), CLI/SDK diagnostics same meaning.
+
+- [ ] Provide actionable source/field/capability and recommended remediation for each blocked requirement; no ready=Run success.
+
+- [ ] Test invalid/legacy/no Loop, missing key/model/runtimes, optional vs required, all surfaces and existing preflight JSON; capture before/after.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-09 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-09. Address blockers before completion.
+
+- [ ] **Exit gate:** No “Ready” while hard blocked, no false Run success from preflight. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3G: General Harness configuration authoring
+
+> **Scope note:** Investigate init or separate Manager command; usable generic config from selected Agent, discoverable defaults/provider requirements and optional branding, no privileged Developer launch path. Generic Manager config creation/help; no special launch path or auto install/execution.
+>
+> **Dependencies:** M3F. **Binding requirements:** D09 / S3-AC-09 / T-09 / R-09, D17 / S3-AC-17 / T-17 / R-17.
+
+**Implementation checklist**
+
+- [ ] Review init/current config resolution precedence/overrides and actual normal Agent selection; compare optional reference init vs distinct command/scaffold with Zack.
+
+- [ ] Design source selected installed or explicit local Agent, workspace/project scope, config output path and precedence, useful defaults and unresolved requirements.
+
+- [ ] Create/copy normal agentpm.harness.json with model/runtime/service/credential reference placeholders; no secrets persisted, no silent overwrite or auto-execution.
+
+- [ ] Expose generic optional branding/config style all authors can use (name/title where justified), not hardcoded Developer.
+
+- [ ] Validate resulting config via actual resolver/environment and preflight; helpful install/launch steps and explain dependencies full graph.
+
+- [ ] Test fresh non-Developer packages/local scope, invalid reference, existing config refusal, user overrides and missing credentials, TUI/headless/SDK selection.
+
+- [ ] Record command/flags, docs editorial decision and evidence normal consumption.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-09, T-17 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-09, R-17. Address blockers before completion.
+
+- [ ] **Exit gate:** Fresh config for more than one ordinary Agent; no Developer special path. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M3H: Baseline integration / provider and readiness proof
+
+> **Scope note:** Fresh normal-Agent install and real runnable config; regression/compatibility and early measurement validation. Band 1 proof, not final conversational or candidate APDS release.
+>
+> **Dependencies:** M2B,M3D,M3E,M3F,M3G. **Binding requirements:** D01 / S3-AC-01 / T-01 / R-01, D07 / S3-AC-07 / T-07 / R-07, D08 / S3-AC-08 / T-08 / R-08, D09 / S3-AC-09 / T-09 / R-09, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Clean install at least representative ordinary Agents, exact selected graph and appropriate provider configs; include compatible vector use if available.
+
+- [ ] Reproduce preflight ready vs blocked, exact dispatch, model Tool round-trip and cancel across supported surfaces and actual host where applicable.
+
+- [ ] Compare baseline setup burden/time/observed output and provider failure paths; record unsupported/optional limits.
+
+- [ ] Execute CLI/SDK affected regression matrices and old package/standard fixtures, confirm config/credential safety.
+
+- [ ] Prepare band release version/dependency/consumer steps and Zack/Planner editorial review; no unsupported newer APDS.
+
+- [ ] Record clean-released consumer proof after authorized release separately from implementation tests.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-01, T-07, T-08, T-09, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-01, R-07, R-08, R-09, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Band 1 signoff with clean consumer proof, support caveats and owner acceptance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Release Band 1 — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Actual selected exact Tool tests including two versions/inherited scope and compatible old references; CLI+SDK metadata/host consistent.
+
+- [ ] Reviewed compatible trust fixes with canary and residual evidence, provider matrix and actual Responses/embedding where claimed; Chat Completions/other existing services regression.
+
+- [ ] Clean ordinary Agent install/config/preflight/Run and truthful TUI readiness, failure and cancel checks; baseline comparison.
+
+- [ ] Affected CLI/SDK CI/build and distribution reader ordering/minima, approved docs editorial, actual release versions and clean smoke.
+
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+
+
+## Release Band 2: Conversational Harness
+
+Deliver generic ongoing context, context controls, readable outputs, interaction-first TUI and debug accessibility as independent release.
+
+### Milestone 4: Conversation continuity and context
+
+#### M4A: Conversation model and Run boundary
+
+> **Scope note:** Define context continuity layer upstream of Runs (isolated vs continuous), IDs/order, run inputs/context, no silent phase resumption; align reports and traces with conversation navigation. Conversation model upstream of Runs only. Persistence M4B, context budget M4C, surface defaults/control M4D, TUI interaction M5C/D and authored contract M7 remain separate.
+>
+> **Dependencies:** M3H. **Binding requirements:** D11 / S3-AC-11 / T-11 / R-11.
+
+**Implementation checklist**
+
+- [ ] Read main harness_engine.rs: HarnessSession owns runtime services/active Run, RunContext has run_id/input/runtime, execute_run_with_id starts Run at Loop entry; PhaseExecutionState has phase-local transcript. Trace actual TUI/headless/machine call paths and existing session/report paths.
+
+- [ ] Describe current limitation in code/fixture: starting another Run does not include previous user conversation; preserve isolated mode as ordinary behavior, not patch by stuffing full phase transcript into new input.
+
+- [ ] Introduce generic Conversation identity separate from Session, Run, provider response and Memory scope. Model ordered turn records and stable run/session references, workspace/project and selected Agent/config identity; scope selection explicit and no global cross-Agent history.
+
+- [ ] Define turn lifecycle user message→selected prior context→new Run ID→terminal/pending status and allowed user-visible result/evidence; allocate stable sequence, keep completed/cancelled/failed/clarification distinct. In-memory model this milestone; durable storage deferred.
+
+- [ ] At Run boundary choose isolated or continuous context, validate current workspace/Agent and resolved source, assemble current user goal and separately identified prior turns rather than replacing user input with flattened history. Update generic engine/controller/prompt assembly (PromptAssemblyInput/LogicalPrompt/ModelRequest) to accept separate context; preserve consumer context and authored phase-local transcript/selected outcome and ledger.
+
+- [ ] Preserve Loop entry on every new user message, phase-effective capabilities/actual approval and Run limits; prior Tool calls/approval not replayed, previous phase not resumed. Use normal runtime services and Memory lifecycle unaffected.
+
+- [ ] Wire current Session/Run lifecycle to append ordered result/report ref after actual completion; provider IDs not Conversation ID, no old Run ID reuse, no duplicated full Tool transcript or hidden thinking.
+
+- [ ] Design conversation-index or grouped layout with current RunOutputPaths (state_dir/runs/run_id/events.jsonl, report.json override), RunReport session/run IDs and event links. Add compatible optional conversation ID/turn order/index; preserve explicit report override, old report paths or documented migration. Do not use redacted trace as authoritative context.
+
+- [ ] Create deterministic non-Developer fixture: R1 “inspect my package”, R2 “fix that ambiguous binding”; R2 receives selected user/assistant/evidence context yet starts at entry, actual source and graph reread before change. In isolated mode follow-up sees no prior turns; second workspace/Agent neither leaks context nor picks same conversation.
+
+- [ ] Test multiple Runs same Session, multiple Sessions identity model readiness for M4B, cancellation/failure status and no replay; verify actual selected Tool permission remains phase-scoped even if previous context mentioned hidden version.
+
+- [ ] Record architecture/field/path/compatibility choice with examples and before/after model input/evidence (redacted), link M4B/C/D requirements. No persistence or budget solution silently added here.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-11 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-11. Address blockers before completion.
+
+- [ ] **Exit gate:** Multi-turn Runs independently traceable with unchanged phase lifecycle. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M4B: Conversation persistence, restart and privacy
+
+> **Scope note:** Choose justified versioned store (evaluate SQLite vs files), restore independent of possibly redacted traces, retention/deletion and content policy; migration and crash handling. Durable conversation store and privacy/restart, not Memory Blueprint replacement or reconstructing trace.
+>
+> **Dependencies:** M4A. **Binding requirements:** D12 / S3-AC-12 / T-12 / R-12.
+
+**Implementation checklist**
+
+- [ ] Compare SQLite existing local Memory precedent (no extra user DB setup) vs versioned atomic JSON/JSONL for ordering/concurrency/crash/migration/retention; record choice with rationale and owner privacy defaults.
+
+- [ ] Design versioned scoped Conversation metadata, allowed retained turn contents/semantic/presentation refs, sequence/run/session/terminal links and summary metadata placeholder; independent from redacted traces and native Memory spaces.
+
+- [ ] Implement durable commit/locking/order and create/read/select/reopen/delete/reset/opt-out safe policies; preserve existing old reports and path overrides; no auto reconstruct from trace.
+
+- [ ] Handle workspace/Agent/config graph change, corrupt/unsupported store, missing artifact, crash before/after terminal commit and uncertain side effect; new Session, don't restart old Run or repeat authorization.
+
+- [ ] Test persisted records with secret sentinels and redacted/no trace, actual restart, concurrency/duplicate ordering, user deletion/reset and scope isolation; no raw provider thinking/credentials/hidden telemetry.
+
+- [ ] Keep in-session continuity when appropriate if persistence disabled and explain cross-restart unavailable; no deleting authored Memory as side effect.
+
+- [ ] Document state path/schema/version/migration and retention/controls, privacy limitations and owner acceptance.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-12 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-12. Address blockers before completion.
+
+- [ ] **Exit gate:** Restart restores allowed context without retriggering previous operations; privacy evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M4C: Context budgeting and compaction
+
+> **Scope note:** Explicit limits, prioritized context/retrieval, safe summarization/compaction, visibility into what was included/omitted; bounded costs. Context budget/compaction and visibility; not defaulting full transcript transfer or building unrelated retrieval platform.
+>
+> **Dependencies:** M4A,M4B. **Binding requirements:** D13 / S3-AC-13 / T-13 / R-13.
+
+**Implementation checklist**
+
+- [ ] Inspect existing prompt assembly and provider/context metadata; define priority types current goal/authored instructions/phase transcript/required handoff vs selected conversation turns/summary and scoped evidence.
+
+- [ ] Set budget/reserved response space, estimates/usage unavailable handling and bounded selection rules (recent/relevant user-visible context and referenced evidence, avoid giant logs).
+
+- [ ] Implement bounded truncation/compaction/summary policy with provenance source sequence/version/date, omitted count/reasons; no private reasoning/secret or global Memory dump.
+
+- [ ] Preserve validated payload/current instructions/phase capability access; explicit failure if protected context exceeds budget, never silently mutate canonical edge value.
+
+- [ ] Expose context status/selected/omitted/compacted/usage metadata/reset choices for TUI/SDK/report integration M5D, not provider-specific hidden state.
+
+- [ ] Test long conversation, huge Tool result, missing estimate/unsupported provider, stale summary and changed workspace; actual re-read before action and phase scope no leakage.
+
+- [ ] Record cost/operation limits and compare baseline, owner-approved policy.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-13 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-13. Address blockers before completion.
+
+- [ ] **Exit gate:** Deterministic bounded context, user-visible budget and exact protected payload. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M4D: Cross-surface continuity
+
+> **Scope note:** TUI conversational default, headless explicit continuation with isolated default, SDK host control; compatible lifecycle/config, parity tests. Cross-surface selection/resume/config and compatibility; no overloading machine protocol or TUI-only state.
+>
+> **Dependencies:** M4B,M4C,M2B. **Binding requirements:** D14 / S3-AC-14 / T-14 / R-14.
+
+**Implementation checklist**
+
+- [ ] Design generic config/default/override precedence and explicit new/continue/isolated/resume ID selection with project/Agent validation, documented flags/SDK protocol from actual source.
+
+- [ ] TUI conversational default and user choice new/isolated; headless isolated default unless explicit authorized continuation, show discoverable ID/report ref.
+
+- [ ] Extend machine host control with typed Node/Python conversation selection/status plus Session ownership, negotiate supported CLI version; preserve old host/client/isolated behavior.
+
+- [ ] Persist and restore across process/Session/surfaces using M4B, re-preflight/current graph, handle disabled/corrupt/mismatched scope and no auto replay.
+
+- [ ] Test TUI R1 then exit/new headless or host explicit R2 same workspace and context, unrelated ordinary headless R3 isolated; both SDK host cases, restart failure and opt-out.
+
+- [ ] Test config/CLI precedence, unique stable IDs/status and report/trace references; update parity docs and limitations. Human vs machine output M5A.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-14 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-14. Address blockers before completion.
+
+- [ ] **Exit gate:** Same intended conversation can be explicitly restored; default headless independent. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 5: Interaction, output and conversational proof
+
+#### M5A: Human and machine output surfaces
+
+> **Scope note:** Separate canonical semantic payload from display, preserve useful assistant detail, machine-readable headless/SDK reports and stdout contract; preserve existing preflight behavior; authored presentation policies in Band 3. Generic canonical vs presentation/output contract; authored terminal policy M7B. No repurposing preflight or host flags.
+>
+> **Dependencies:** M4A,M4D. **Binding requirements:** D15 / S3-AC-15 / T-15 / R-15.
+
+**Implementation checklist**
+
+- [ ] Inventory current RuntimeTerminalResult/HarnessRunResult, PhaseResult, RunReport and headless stdout/exit and machine frames/SDK consumers; capture legacy fixtures.
+
+- [ ] Define typed separation of canonical semantic value/status from optional human presentation, errors/limits/report refs and metadata; actual result not inferred from nonempty prose.
+
+- [ ] Choose explicit one-shot headless machine output selector/file/envelope preserving --json preflight and --machine bidirectional semantics, stdout/stderr/exit and compatibility; owner decision on default and reader rollout.
+
+- [ ] Implement readable final text for human TUI/headless, retain meaningful existing assistant content without unnecessary model call; structured machine value unchanged and no progress noise in parsable stream.
+
+- [ ] Wire matching Node/Python SDK result/status/protocol types and report compatibility, old clients and config; redact content per policy.
+
+- [ ] Test text/JSON/missing optional presentation, handoff/abort/failure/cancel/limits/approval and waiting when available; invalid CLI flag combinations, stdout parser and actual report.
+
+- [ ] Record candidate authored presentation needs for M6A and M7B; demonstrate human vs machine same Run semantics.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-15 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-15. Address blockers before completion.
+
+- [ ] **Exit gate:** Human and machine consumers read intended outputs; CLI conflicts and SDK backward compatibility. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M5B: Clarification and queued user input foundations
+
+> **Scope note:** Distinguish waiting/completed/failed, safe default queue into next Run, no arbitrary injection mid-operation; extensible safe-boundary model. Authored clarification semantics in M7C. Waiting-for-info and queue foundations; no complex suspension, advanced live prompt steering or approval workaround.
+>
+> **Dependencies:** M4D,M5A. **Binding requirements:** D10 / S3-AC-10 / T-10 / R-10, D16 / S3-AC-16 / T-16 / R-16.
+
+**Implementation checklist**
+
+- [ ] Design explicit generic clarification question/context and status distinguish missing information vs approval, successful end, failure/abort/cancel/limit; decide initial Run handoff/new entry behavior.
+
+- [ ] Wire TUI/headless typed result/SDK host handling using existing boundary; answer goes through current Conversation Context/new Run, no reuse previous approval or jump phase.
+
+- [ ] Implement ordered queue for active input tied to intended Conversation/scope, pending visible/edit/remove/clear/cancel; no message injection into current model/phase or permission boundary.
+
+- [ ] Define safe dispatch following terminal, failure/unknown action/pending approval behavior (pause or explicit disposition if unsafe), exit/restart behavior and no automatic replay.
+
+- [ ] Preserve existing pending approval suspension/host controls/MFA, later authored clarification candidate M7C.
+
+- [ ] Test queue order/duplicate/clear, active cancellation/error, restart/missing reply, wrong Conversation, clarification then answer and denial; no side effect twice.
+
+- [ ] Document extension point for future safe-boundary injection without implementing live steering.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-10, T-16 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-10, R-16. Address blockers before completion.
+
+- [ ] **Exit gate:** Explicit waiting and queued follow-up behavior all claimed surfaces. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M5C: Interaction-first TUI
+
+> **Scope note:** Generic branding and conversational focus; useful input/composer/streaming/status/cancellation, responsive layout; no special Developer-only behavior. Interaction-first generic TUI, inspection depth M5D; no coding-agent clone or Agent-specific special screen.
+>
+> **Dependencies:** M5A,M5B,M3G. **Binding requirements:** D17 / S3-AC-17 / T-17 / R-17, D09 / S3-AC-09 / T-09 / R-09, D10 / S3-AC-10 / T-10 / R-10.
+
+**Implementation checklist**
+
+- [ ] Review current M19 screenshot/source and normal Agents, identify confusing readiness vs idle state, diagnostic density and composer behavior; owner product priorities.
+
+- [ ] Design main focus selected Agent/Conversation, clear prompt/composer and user/assistant answer, meaningful streaming/activity/phase status and cancel; use existing style/key patterns not exact clone.
+
+- [ ] Implement follow-up/queued input state and clear operations, clarification question vs approval request, wait/no run and blocked remediation; auth not obtained via prompt.
+
+- [ ] Generic title/branding from config, no hardcoded Developer; choose collapsible panels/focus/visibility rather than mandate two formal modes.
+
+- [ ] Implement readable final presentation from M5A, long output/scroll and input responsiveness during work; no forcing raw JSON for normal human.
+
+- [ ] Test actual narrow/wide terminal/resize/key navigation, no Run, blocked/ready conflict, slow/failure/interrupt/approval/clarification; preserve debug views and trace policy.
+
+- [ ] Zack manual check baseline vs actual screen, focused improvement scope and screenshots redacted; defer detailed navigation to M5D.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-17, T-09, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-17, R-09, R-10. Address blockers before completion.
+
+- [ ] **Exit gate:** Zack manual walkthrough and baseline comparison screen captures (sanitized). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M5D: Execution and context inspection
+
+> **Scope note:** Accessible workspace/preflight, trace, memory and report panels; phase and run navigation, context/compaction visibility, debug mode without forcing noise on typical users. Execution/context inspection and debug navigation; preserve existing visibility rather than replace trace tooling.
+>
+> **Dependencies:** M5C,M4C. **Binding requirements:** D17 / S3-AC-17 / T-17 / R-17, D13 / S3-AC-13 / T-13 / R-13, D11 / S3-AC-11 / T-11 / R-11.
+
+**Implementation checklist**
+
+- [ ] Inventory Workspace/Run/Trace/Memory/Reports panels, event stream and actual link/path/phase metadata; choose generic focus/toggle/collapse behavior.
+
+- [ ] Add visible ordered Conversation/Run navigation from M4A/B, show selected Run terminal/status and report/trace reference including missing/override and old isolated history.
+
+- [ ] Expose current phase/outcome, exact visible Tool/source (incl MCP), Knowledge/Memory operations and checkpoints/readiness details; not fabricated events/model private reasoning.
+
+- [ ] Show context budget/estimate/selected/compacted/omitted info and reason, reset/disable/new as policy; trace redaction is still enforced in debug view.
+
+- [ ] Ensure typical interaction doesn't require reading dense diagnostics while learner/debugger can get workspace graph/capability status, detail of failed action and Memory/report evidence.
+
+- [ ] Test navigation across multiple Runs/failed/cancelled/no trace, resize/focus/keys, secret redaction, optional/blocked provider states; owner verifies real UI.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-17, T-13, T-11 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-17, R-13, R-11. Address blockers before completion.
+
+- [ ] **Exit gate:** Manual inspection walkthrough from one Run to linked report and context with blocked/ready cases. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M5E: Conversational experience integration proof
+
+> **Scope note:** Real multi-turn/restore/interrupt/failure workflows, all three execution surfaces, privacy/compatibility, before/after evidence. Conversational integration proof, not APDS standard publication.
+>
+> **Dependencies:** M4D,M5D. **Binding requirements:** D02 / S3-AC-02 / T-02 / R-02, D11 / S3-AC-11 / T-11 / R-11, D12 / S3-AC-12 / T-12 / R-12, D13 / S3-AC-13 / T-13 / R-13, D14 / S3-AC-14 / T-14 / R-14, D15 / S3-AC-15 / T-15 / R-15, D16 / S3-AC-16 / T-16 / R-16, D17 / S3-AC-17 / T-17 / R-17.
+
+**Implementation checklist**
+
+- [ ] Run real normal Agent multi-turn follow-up (new Run entry/actual scoped Tool), long context budget, explicit restart/resume, independent headless default and host controls both SDKs.
+
+- [ ] Demonstrate cancellation/queue/clarification/approval distinct, no duplicate side effects; inspect selected events/report/context and old run artifacts.
+
+- [ ] Verify persisted privacy, disabled storage and redacted traces, current graph after edits, no cross-Conversation leakage.
+
+- [ ] Compare TUI first-run and final response to baseline, collect actual setup/time/cost/failure and owner usability assessment.
+
+- [ ] Run affected CLI/SDK/old provider and old package tests, compatibility/env and stdout/machine contracts.
+
+- [ ] Prepare band release/docs editorial and consumer smoke, capture Stage 5 appropriate proof; no candidate APDS claims.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-02, T-11, T-12, T-13, T-14, T-15, T-16, T-17 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-11, R-12, R-13, R-14, R-15, R-16, R-17. Address blockers before completion.
+
+- [ ] **Exit gate:** Band 2 release gate, meaningful incremental conversational experience. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Release Band 2 — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Actual conversation above discrete Runs, restart/opt-out/privacy/redacted trace and long context/compaction, actual exact current graph/phase authorization; no replay.
+
+- [ ] TUI conversational default and inspection, headless isolated default and explicit resume, both SDK host supported controls; old protocol/preflight/stdout regression.
+
+- [ ] Clarification vs approval, queue/interrupt/failure, human and machine outcomes; Zack verifies real TUI across sizes and screenshots sanitized.
+
+- [ ] Approved compatibility/migration and release/docs/consumer proof under existing supported APDS; no 1.1 claim yet.
+
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+
+
+## Release Band 3: APDS 1.1.0 and structured execution
+
+Implement candidate and compatible readers. Official immutable release only after full downstream authored-contract freeze gate; compatible incremental features may ship earlier.
+
+### Milestone 6: APDS 1.1.0 candidate and multi-version consumers
+
+#### M6A: Versioned normative decision record
+
+> **Scope note:** Agree transition handoff/result formats, presentation, clarification, approvals; decide enumerated capability declarations, authored MCP imports, fully authored root Template contract as warranted. Distinguish APDS rules from Runner/Manager implementation; no 2.0.0 or in-place 1.0 edits. Normative decision record, not public standard release; distinguish authored/implementation concerns.
+>
+> **Dependencies:** M1G,M5E. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31.
+
+**Implementation checklist**
+
+- [ ] Read M1G ledger, actual APDS 1.0 normative files and manifest/engine validation; inventory each candidate field owning kind/version and downstream required scenario.
+
+- [ ] Decide transition from/on/to owning handoff contract, text/JSON dialect/schema/description, terminals, default/implicit legacy, repair and presentation optional/required semantics; no redundant target input.
+
+- [ ] Decide clarification authored vs Runner behavior, checkpoint descriptions/request context; evaluate enum/grants/action approvals and credentials from M1F, document enforceability/1.0 env.
+
+- [ ] Resolve whether authored MCP import requirement and provided Template root need normative changes; portable vs consumer config, actual generation/conformance; native Blueprint needs and exact ref compatibility.
+
+- [ ] Write mixed-version ownership compatibility model (old Agent+new Loop, inverse, Skill/Tool owner, unsupported), artifact vs graph/Runner/Health evidence; 1.0 remains immutable.
+
+- [ ] Define concrete candidate schema/prose/examples and independent fixture cases, exact fields or evidence-backed conditional exclusions, mark open interface and freeze probes.
+
+- [ ] List cross-band probes and dependencies incl candidate real Developer composition/Loop/Memory/Template/MCP/local graph; get Zack approval before changing authored interfaces, no planned patch.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-19, R-20, R-22, R-23, R-30, R-31. Address blockers before completion.
+
+- [ ] **Exit gate:** Candidate contract record reviewed; every downstream authored need has a probe and owner. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M6B: 1.1.0 candidate schema, semantics and shared fixtures
+
+> **Scope note:** Human-first normative bundle, independent validator cases and mixed-version interoperability examples. Freeze/tag only after integration evidence. Create separate candidate 1.1 bundle, never freeze merely after schema edit.
+>
+> **Dependencies:** M6A. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23.
+
+**Implementation checklist**
+
+- [ ] Copy/derive starting canonical schema/semantics in separate candidate version location; preserve exact published APDS 1.0 tag/digest and editor path behavior.
+
+- [ ] Author human-readable normative rules, version identity/selection, compatibility and illustrative examples for agreed 1.1 fields, optional defaults and legacy behavior; not just JSON Schema diff.
+
+- [ ] Assign shared stable positive/negative fixture IDs for edges/output/schema/approval/conditional fields/mixed references; fixture for invalid combination/unknown standard/legacy inferred.
+
+- [ ] Create actual candidate packages and representative selected graph test material (local), examples for 1.0 Agent+1.1 Loop and reverse; no fake published digest.
+
+- [ ] Set independent Rust/Python corpus interface and report format, fixture data version and exact before/after diff; make consumer tests consume same bundle with no mutable duplicate schema.
+
+- [ ] Mark candidate not published/supported and track exact revision/probe ledger. Allow iteration and rerun parity until freeze review.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-22, T-23 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-19, R-20, R-22, R-23. Address blockers before completion.
+
+- [ ] **Exit gate:** Candidate bundle and comparison against immutable 1.0 with fixture IDs; no publication. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M6C: Manager/CLI multi-standard validation and compatibility
+
+> **Scope note:** Reader tolerance first; init/lint/package/lock/resolve/inspect understand supported versions, legacy behavior unchanged; upgrade path and errors honest. Manager/CLI validate/read supported APDS identities/versions; no default 1.1 emission before freeze.
+>
+> **Dependencies:** M6B. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D21 / S3-AC-21 / T-21 / R-21.
+
+**Implementation checklist**
+
+- [ ] Inspect current manifest/lint/semver init/install/package/lock/inspect standard dispatch and legacy inference, old schema URL path and supported rules; map writer/reader consumers.
+
+- [ ] Implement independent Rust version-selected validation, explicit new authoring standard, no in-place changes to 1.0 schema/semantics or legacy read behavior.
+
+- [ ] Update init/lint levels/package/resolve/lock/inspect for both, owner-specific fields/selected graph and unsupported version/domain diagnostics; do not silently downgrade.
+
+- [ ] Handle mixed owner graph 1.0 Agent+candidate Loop/inverse/Skill-Tool exact refs, validation vs Runner readiness evidence as distinct; valid no Loop still no executable promise.
+
+- [ ] Ensure actual Manager graph/lock metadata and old reader migration or explicit error, released legacy artifact regressions.
+
+- [ ] Run shared fixtures both versions and compare candidate Rust results with Registry later; include actual packaged/resolved graph negatives not just standalone JSON.
+
+- [ ] Reader preparation safe; defer standard-emitting published defaults/tags until freeze, record actual candidate revision.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-06, T-21 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-06, R-21. Address blockers before completion.
+
+- [ ] **Exit gate:** Independent Rust results and compatibility matrix against frozen 1.0 and candidate. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M6D: Independent Registry multi-standard validation
+
+> **Scope note:** Publish enforcement, metadata/provenance, per-artifact/selected-graph Health & Security, compatibility evidence and old version immutability. Independent Registry version-aware validation and evidence; no trusting CLI, no candidate official publication.
+>
+> **Dependencies:** M6B,M6C. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D22 / S3-AC-22 / T-22 / R-22.
+
+**Implementation checklist**
+
+- [ ] Inspect current app/apds validator/publishing/finalize/resolve/Health metadata and migrations/source schema; plan version selection and reader-first compatible rollout.
+
+- [ ] Implement independent Python conformance for owning APDS with shared corpus and actual uploaded bytes/dependency identity validation; reject metadata/manifest standard mismatch and known invalid artifact.
+
+- [ ] Persist exact standard identity/version per artifact, selected graph evidence by actual owner and runtime support as separate, historical legacy inference only where intended.
+
+- [ ] Support compatible mixed graph, invalid/unknown/unsupported differences, private/public exact visibility and old versions unchanged; do not claim local readiness from Registry.
+
+- [ ] Test on disposable PG DB with migrations/rollback/old reader, unauthorized/invalid/mixed upload/finalize, frozen immutability and actual package digest.
+
+- [ ] Run independent corpus both versions and compare fixture IDs/outcomes with Rust; record parity discrepancies and fix, no shared validator implementation.
+
+- [ ] Candidate staging tests only; production reader compatibility and publication after formal freeze.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-06, T-22 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-06, R-22. Address blockers before completion.
+
+- [ ] **Exit gate:** Python parity results and actual Registry artifact acceptance/rejection fixtures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M6E: SDK multi-standard loading/hosting contracts
+
+> **Scope note:** Node/Python typed metadata, exact identity and structured result compatibility; verification against matching CLI and released old versions. Both SDKs typed metadata/host contract for owning standards and exact graph; metadata inspection not execution.
+>
+> **Dependencies:** M6C,M2B,M5A. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D15 / S3-AC-15 / T-15 / R-15.
+
+**Implementation checklist**
+
+- [ ] Audit Node/Python models/loaders and matching CLI machine protocol, existing standard field/metadata errors and version capability handling.
+
+- [ ] Add typed metadata for supported candidate declarations and owning APDS identity; preserve prior fixtures, validate exact selected graph without flattening same-name versions.
+
+- [ ] Support actual host protocol results/transition/presentation as Runner introduces, explicit unsupported minimum CLI version and reader compatibility; no SDK separate Loop engine.
+
+- [ ] Test 1.0, legacy inferred, candidate 1.1, mixed graph and wrong/unknown version metadata; load without executing.
+
+- [ ] Test actual host with matching CLI and candidate semantics, old released SDK/CLI where supported; exact identity and phase/terminal evidence.
+
+- [ ] Prepare version bumps/CI release ordering CLI first, avoid temporary CLI_REF/lock drift, candidate APIs not marketed GA.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-06, T-15 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-06, R-15. Address blockers before completion.
+
+- [ ] **Exit gate:** Both SDK suites with matching and legacy version matrix. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M6F: Website and evidence presentation for standards
+
+> **Scope note:** Registry detail/Health & Security/compatibility and versioned docs reflect capabilities, no false readiness or support claims. Website evidence/standard display and consumer-reader prep; no broad category redesign.
+>
+> **Dependencies:** M6D,M6E. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Audit package detail Health & Security/compatibility/versioned standard route and docs rendering, existing data DTOs/APDS links, legacy/unsupported cases.
+
+- [ ] Display exact owning standard/version and per-artifact validation/evidence separately from graph compatibility, supported Runner and local ready/run; missing evidence neutral not guaranteed secure.
+
+- [ ] Test mixed owner graph incl old Agent+new Loop and candidate vs frozen, unknown standard, no evidence, actual local/external provenance as applicable; no fake badge.
+
+- [ ] Preserve public/private eligibility and exact/latest URLs/cache; avoid changing unrelated landing/detail design.
+
+- [ ] Update standards:check/readers and versioned docs source preparation in branch, canonical immutable files only after gate; no candidate support claim on prod.
+
+- [ ] Run web CI and visual/route checks; Zack/Planner decide public editorial copy and compatibility instructions before band release.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-18, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** Website build/standards:check and visible truthful evidence on representative detail pages. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 7: Authored execution contracts and APDS closure
+
+#### M7A: Transition-level semantic handoffs
+
+> **Scope note:** Optional text/JSON/JSON Schema and descriptions on transitions (including terminal), validate/repair bounded by configured policy; pass validated payload unchanged and identifiable. Outcome-specific semantics, no duplicative input contract. Portable edge-specific handoff/repair semantics; no redundant target input or arbitrary phase override.
+>
+> **Dependencies:** M6B,M6C,M5A. **Binding requirements:** D19 / S3-AC-19 / T-19 / R-19, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Inspect LoopTransition from/on/to, explicit/implicit outcomes and terminal targets/PhaseResult existing validation/structured repair; finalize candidate fields per M6A.
+
+- [ ] Add optional edge handoff format text/JSON and schema/description, static author/Registry validation invalid edge/outcome/format/schema/dialect; preserve old uncontracted/default implicit complete.
+
+- [ ] Resolve chosen edge from actual phase/outcome, validate candidate output's format/schema; record metadata and pass exact unchanged semantic payload to target, separate context and identified edge owner.
+
+- [ ] Handle divergent outcome contracts and multiple incoming shapes, shared phase default only if justified and unambiguous; $end/$handoff/$abort applicability explicit.
+
+- [ ] For malformed result/outcome/JSON/schema errors, request bounded repair with field diagnostics, no repeated side-effect Tool; reuse prior repair config if fit or separate documented limit, usage and failure terminal.
+
+- [ ] Test repair success/exhaustion/prior Tool output, limit and wrong edge, canonical payload equality at target, legacy and mixed 1.0 Agent/candidate Loop actual execution.
+
+- [ ] Extend shared fixtures/readers and report results; candidate freeze probe real engine, not only manifest validation.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-19, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-19, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Actual selected edge trace proves canonical matching payload; fixture parity. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7B: Authored terminal/presentation policy
+
+> **Scope note:** Optional vs required human presentation and semantic output (text/JSON), distinct machine envelopes, repair/validation behavior; avoid mandatory extra call if unnecessary. Authored terminal presentation policy on canonical result; no mandatory extra model call.
+>
+> **Dependencies:** M7A,M5A. **Binding requirements:** D19 / S3-AC-19 / T-19 / R-19, D15 / S3-AC-15 / T-15 / R-15.
+
+**Implementation checklist**
+
+- [ ] Use D19 decision for optional/required presentation and description/format alongside semantic result (text/JSON); settle exact Loop field and scope/terminal applicability.
+
+- [ ] Validate authored contract independently, preserve old no-presentation Agents; use existing suitable assistant content or generate alongside semantic result, not forced second invocation.
+
+- [ ] Implement required presentation missing/invalid format repair within bounded policy and actual status; description guidance not deterministic check of truthful meaning.
+
+- [ ] Keep canonical semantic result unchanged for machine and phase consumers, human output appropriate, evidence and redaction; test stdout/preflight/host compatibility M5A.
+
+- [ ] Exercise no-policy, optional empty, required valid, missing/malformed exhausted, failure/terminal handoff; assert model call count not unnecessarily increased.
+
+- [ ] Update candidate corpus and SDK/CLI readers, actual Run proof with differing human vs machine result and known limitations.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-19, T-15 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-19, R-15. Address blockers before completion.
+
+- [ ] **Exit gate:** Readability and structured stdout/host/report compliance with tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7C: Authored clarification and continuation behavior
+
+> **Scope note:** Generic waiting/clarification/handoff semantics distinguish approval, failure and completion; reconnect safely through context and current state. Authored clarification semantics if justified, ordinary waiting/continuation required; avoid complex interactive suspension by default.
+>
+> **Dependencies:** M7A,M5B. **Binding requirements:** D16 / S3-AC-16 / T-16 / R-16, D19 / S3-AC-19 / T-19 / R-19, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Use M6A candidate decision and existing $handoff/status/approval protocol, define distinguish waiting reason/question/context and valid authored fields if needed.
+
+- [ ] Implement candidate Loop parsing/validation/Engine handling that yields explicit waiting rather than successful completion, or record Runner-only approach preserving old handoff.
+
+- [ ] Continue through M4 Conversation and new authored entry when user answers/current graph verified; keep existing pending approvals separate and denial not answer authorization.
+
+- [ ] Test missing information, answered follow-up, repeated/missing answer, restart, decline, cancel and unresolved scope; actual machine status and user prompt.
+
+- [ ] Check legacy $handoff/$end/$abort semantics and shared candidate fixtures; no hidden phase resumption or approval reuse.
+
+- [ ] Document conditional suspension/non-normative decision and actual downstream Developer probe before freeze.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-16, T-19, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-16, R-19, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Question and status compatible across surfaces; conditional scope documented. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7D: Checkpoint descriptions and approval evidence
+
+> **Scope note:** Authored description and appropriate structured request context; actual scope/action/recipient/data, reviewable reason, decision returned and respected; denial and retry. Authored checkpoint description and actual approval evidence, preserve existing approval semantics/MFA.
+>
+> **Dependencies:** M7A,M5B. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20.
+
+**Implementation checklist**
+
+- [ ] Inspect Loop checkpoints and current evaluation before target phase/ApprovalController/pending resolution; add description per candidate and assess structured required context fields.
+
+- [ ] Define actual request snapshot (identity/version/args/action/target/scope/change/evidence and known risk) from real state; validate required evidence where authored, not model fiction.
+
+- [ ] Display request description and known concrete details in TUI/headless/host; return explicit approval/deny/pending reason, existing MFA and missing-controller behavior.
+
+- [ ] Bind decision to action/material inputs/version/fingerprint and check changes at dispatch; stale requires fresh authorization, denial/pending/timeouts/cancel no allow.
+
+- [ ] Test actual checkpoint approve/deny/reject routes, pending/resume existing vs clarification, altered args/file/version, secret redaction, host/SDK and old checkpoint fixtures.
+
+- [ ] Record example publish request/evidence and candidate independent validation/actual engine probe.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-20. Address blockers before completion.
+
+- [ ] **Exit gate:** Test approval accept/deny/changed input/cancel, readable request and machine result. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7E: Capability declarations / grants (conditional)
+
+> **Scope note:** If justified by trust review, portable enumerated declarations incl. Tool action variability and credential needs; declare vs grant vs enforced explicit. Conditional enum/declaration/grant semantics; first-party trust mitigations required regardless. No full entitlement enforcement promise.
+>
+> **Dependencies:** M1F,M6A,M7D. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Use M1F/M6A threat and owner record to decide portable capability enum(s), scopes, credential use/inheritance and unknown semantics; enumerate precisely, not free text only.
+
+- [ ] Separate package declared possible effects from user/Runner granted subset and actually enforced controls, what remains unknown/advertised; verify no break to normative 1.0 env and mixed versions.
+
+- [ ] If adopted write candidate normative schema/semantics/fixtures and validators, Registry/website evidence and Runner checks where actually enforceable; no false security indicator.
+
+- [ ] Test recognized/unknown enum, absent legacy declaration, credential grant denied, scope excess, exact component owner and actual dispatch/environment; test residual where no OS restriction.
+
+- [ ] If no normative declaration justified, document why, actual scope/credential policy and residual risk with Zack/Claude; no stalled gate.
+
+- [ ] Close candidate ledger before freeze with evidence and public wording.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-20, T-05, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-20, R-05, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Owner-reviewed decision and evidence; no free-text entitlement or overclaim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7F: Action-level approvals (conditional)
+
+> **Scope note:** Assess per-input action policies vs phase-level approval; implement only enforceable bounded mechanism, never infer safety solely from description. Conditional actual invocation approvals beyond phase gates, not infer safety from model or enforce impossible general code effects.
+>
+> **Dependencies:** M7D,M7E. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05.
+
+**Implementation checklist**
+
+- [ ] Assess Tool op variability (read/write input enum) and separate first-party read/write best practice vs arbitrary third-party Tool; pick deterministic action mapping only if feasible.
+
+- [ ] Define conservative unknown/absent declaration/blanket per-invocation approval policy; actual validated args and selected identity/material fingerprint at decision+dispatch, tie to M7D.
+
+- [ ] If adopted implement candidate contract/Runner enforcement and host/TUI request, denial/stale grant and blocked dispatch; preserve ordinary phase checkpoint mechanism.
+
+- [ ] Test op=read vs op=write, malicious/missing action, arg changes after consent, old Tool and inherited scope, no authorization from description; real controlled mutation denial.
+
+- [ ] If not adopted record evidence and limitations/phase approval approach, owner review. Update freeze ledger; no universal sandbox claim.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-20, T-05 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-20, R-05. Address blockers before completion.
+
+- [ ] **Exit gate:** Conditional disposition or tested bounded action policy; first-party separate read/write preferred. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7G: Authored MCP imports (conditional)
+
+> **Scope note:** If adopted in 1.1.0, portable authored requirement/default import semantics, consumer overrides/auth/permission, effective phase/allowlist; do not overload 1.0 export semantics. Conditional portable authored MCP imports distinct from existing exports; runtime import hardening M9 regardless.
+>
+> **Dependencies:** M6A,M6B,M7E. **Binding requirements:** D23 / S3-AC-23 / T-23 / R-23, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Audit actual bindings.mcp/export and config imports from M1G/M9A early, expected Developer/GitHub authored needs; decide if portable requirement belongs in 1.1.
+
+- [ ] If adopted specify required/optional external capability IDs/default vs consumer connection/override/auth/permission, scope phase allowlist and discovery compatibility; no embedded secret or auto-server execution.
+
+- [ ] Implement candidate schema/semantics and independent validation/reader cases, no overload old export fields or fake package lock identity.
+
+- [ ] Probe actual runtime with M9 fixture before freeze: optional vs required missing, expected/new discovery, consumer override and credentials/permissions, scope and old exports.
+
+- [ ] If config-only sufficient document why and how ordinary Template provides config; required runtime behavior M9 unaffected.
+
+- [ ] Close candidate ledger with owner signoff and probe evidence (pre-freeze M9 parts may move early).
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-23, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-23, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Candidate contract and runtime probe or evidence-backed exclusion before freeze. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M7H: Fully authored Template root contract
+
+> **Scope note:** Required outcome: support provided renderable agent.json, dependency agreement, variable/conformance checks before publish and after generation. If authored contract changes, include here in 1.1; otherwise implementation in M9C. Required fully authored Template root outcome; candidate contract only if necessary; actual generation M9C before freeze.
+>
+> **Dependencies:** M6A,M6B,M6C,M6D. **Binding requirements:** D22 / S3-AC-22 / T-22 / R-22, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Read commands/new.rs root synthesis/render/dependency selection, manifest Template metadata, actual archive/Registry validation paths and existing setup scripts.
+
+- [ ] Decide proposed Manager convention vs authored Template contract; preserve synth fallback, generated Agent standard ownership vs Template and root/scope safety.
+
+- [ ] Specify dependency agreement (kind/name/version/range/role and binding), variables and representative render/standalone + packaged/resolved conformance; invalid known scaffold not publishable.
+
+- [ ] If new APDS field needed define candidate schema/semantics and shared valid/invalid fixtures, CLI/Registry independent checks against actual artifact bytes.
+
+- [ ] Coordinate actual M9C prototype render and candidate graph before standard freeze incl invalid dependency/root/variable/path tests and historical synth template.
+
+- [ ] Record owner decision on normative vs Manager implementation and freeze probe evidence, no official publication yet.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-22, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-22, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Actual rendered candidate + validators with invalid dependency/path/variable tests; freeze ledger updated. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
 
 ### Hard gate — APDS 1.1.0 freeze/publication (D18; S3-AC-18; T-18; R-18)
 
@@ -45,1437 +1368,1927 @@ This is a cross-band release checklist, not a huge new implementation milestone.
 - [ ] Once approved freeze exact schema/semantics/examples, immutable tag/canonical URLs and reader-consumer rollout, then allow standard-emitting default/official artifacts; production smoke with 1.0/1.1/mixed evidence and actual support. Escalate new normative bugs, do not mutate frozen version.
 
 
-## Milestone 1: Early enablement and operating foundations
+### Release Band 3 — integration and signoff gate
 
-### M1A: Current-source and contract baseline
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
-> Scope note: Audit actual main across affected repos, Stage 2 handoffs, shipped versions, source/behavior gaps; capture baseline first-run/friction/output scenarios and representative timing/cost. Reconcile work with Stage 1/2; record rather than assume support.
->
-> Dependencies: —. Binding requirements: D01 / S3-AC-01 / T-01 / R-01, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] Candidate separate, immutable 1.0 diff and independent validator corpus parity, both readers and owner-version mixed graphs; exact metadata/evidence.
+
+- [ ] Transition handoff/presentation/clarification/approval semantics actual code, repair/terminal cases, conditional declarations/action/import/Template decisions reviewed.
+
+- [ ] Complete hard freeze ledger below incl pre-freeze implementation probes from later milestones; delay official publication if any known authored gap. Candidate development not release.
+
+- [ ] Once approved freeze exact tag/canonical normative files, prepare reader deployments before any official new writers/artifacts, verify actual production smoke both standards/mixed and owner/editorial signoff.
 
-- [ ] Record main SHA, deployed tags, Stage 2 signoff/deferred risks and actual CLI/SDK/Registry standards/lock/protocol contracts across repos.
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
-- [ ] Capture baseline normal installs, first-run steps, readiness conflict, local graph/exact-version collision, outputs, model/time/cost; redact evidence.
 
-- [ ] Record source paths and existing tests/CI; flag missing tools/credentials and re-sequence any conflicts.
+## Release Band 4: Local development and external capabilities
 
-- [ ] **Verification / exit gate:** Dated baseline report with commands, exact revisions, before evidence and explicit not-run checks. Run applicable T checks and independent review per common rules; link actual evidence.
+Ship first-class unpublished local dev, provided-root generation and reliable generic MCP imports. Contract-sensitive probes start earlier than freeze, product release follows readiness.
 
+### Milestone 8: Unpublished local composition
 
-### M1B: Product proof and behavioral evaluation conventions
+#### M8A: Local source resolution and workspace dependency graph
 
-> Scope note: Canonical scenarios, reproducible proof record, deterministic versus real-model rubrics, capture/refresh/privacy conventions, honest outcome and evidence thresholds; Stage 5 receives usable formats.
+> **Scope note:** Explicit local-vs-Registry selection, exact version/identity, transitive composition across applicable kinds; Manager-controlled local source mapping, no false registry provenance. Clarify lock/frozen/source-change semantics and mixed standards. Manager explicit unpublished local composition across applicable kinds; runtime prep M8B and publish M8E. No new package manager.
 >
-> Dependencies: M1A. Binding requirements: D02 / S3-AC-02 / T-02 / R-02, D34 / S3-AC-34 / T-34 / R-34.
+> **Dependencies:** M1G,M2B,M6C. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
 
-- [ ] Define proof record (claim, audience, versions, graph, inputs, commands, output, evidence, limits, refresh) and deterministic vs real-model evaluation matrix for GitHub/Developer/continuity/local reuse.
+**Implementation checklist**
 
-- [ ] Set owner-approved usefulness, latency/cost/attempt thresholds after baseline; retain negative runs, no paid CI default.
+- [ ] Audit semver/types lock v4/packages/roots and actual local Tool/Agent/Skill behavior, resolver/update/install/frozen/inspect and SDK source selection; record current limits.
 
-- [ ] Deliver usable proof template and rubric to Stage 5 immediately.
+- [ ] Design explicit local source declaration/mapping (path/config/command as appropriate), exact kind/name/version/source identity and owning dependency edges; no arbitrary fallback to cache/Registry.
 
-- [ ] **Verification / exit gate:** Owner-reviewed examples of a proof record, rubric and classification of technical/product/category/market proof. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Define relative workspace clone vs absolute user-local mapping, source fingerprint/stale/frozen/refresh semantics and lock migration/older reader behavior; do not fabricate Registry digest, signature or provenance.
 
+- [ ] Extend Manager source selection/transitive dependencies across applicable Agent/Tool/Skill/Loop/Profile/Knowledge/Memory; handle actual local manifests and mixed published nodes, standard owner selection.
 
-### M1C: First-party inventory and quality conventions
+- [ ] Validate cycle, missing path, wrong kind/name/range, duplicate source/version collision and hidden fallback; report actionable source/owner error.
 
-> Scope note: Audit examples, classify maintained vs experimental/educational, namespace and ownership conventions (@agentpm, @integrations when integration-focused, @zack personal), keep agentpm-examples; discoverability, quality and release baseline.
->
-> Dependencies: M1A. Binding requirements: D03 / S3-AC-03 / T-03 / R-03.
+- [ ] Fixture local Agent→local Skill/Loop, Skill→local Tool plus published different-version Tool; actual selected graph exact identity and inspect source/lock.
+
+- [ ] Edit/add/remove/version, frozen stale/change and relative clone/repro; test prior published graph/lock and frozen untouched, update only intentional selection.
 
-- [ ] Inventory maintained and experimental examples, current namespaces, dependencies, documentation status and published versions; classify based on actual evidence.
+- [ ] Document source mapping/graph shape and provenance, candidate freeze probe (do not require published unpublished deps).
 
-- [ ] Agree quality gate, maintainer, publication/retirement policy, @agentpm/@integrations/@zack naming and discoverability in examples repo; no @tools or forced migration.
+**Verification and handoff**
 
-- [ ] Set minimum independently useful test/README/runtime/signing evidence for official packages.
+- [ ] Run focused automated and manual checks from T-21, T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Inventory with stable identifiers, owners, status and explicit quality criteria. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-06, R-18. Address blockers before completion.
 
+- [ ] **Exit gate:** Resolve+inspect deterministic exact local/mixed graph and negative fixtures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M1D: Continuous ecosystem work process
 
-> Scope note: Opportunity record, lightweight Markdown implementation/review work item, lifecycle, evaluation/publish/maintain gates, demand clusters, reconnection with source and outcome assessment; early Stage 5 handoff.
+#### M8B: Local Component readiness and runtime preparation
+
+> **Scope note:** Tool Python/Node runtime and dependency preparation, Knowledge builds and other generated artifacts; appropriate validation, install/build semantics. Split executable vs generated artifact work if necessary. Prepare local runtime/generated artifacts using existing services; not assume manifest valid means executable.
 >
-> Dependencies: M1B,M1C. Binding requirements: D03 / S3-AC-03 / T-03 / R-03, D34 / S3-AC-34 / T-34 / R-34.
+> **Dependencies:** M8A. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21.
 
-- [ ] Define the actual routine single-Markdown opportunity/work item format (evidence, clusters, alternatives, decision, scoped tasks, test/review, owner, outcome).
+**Implementation checklist**
 
-- [ ] Map intake→qualify→reuse/connect/improve/build/defer→review/publish→source follow-up→outcome assessment; specify full spec escalation and privacy/consent gates.
+- [ ] Inventory preparation requirements for local Python/Node Tool dependencies/runtime and native Knowledge build/metadata, Memory contract index, other metadata-only Components.
 
-- [ ] Deliver format and example draft to Stage 5 for human-in-loop research/tooling; track pending responses and ongoing owner outside Stage 3.
+- [ ] Use actual selected local source/preparation paths and existing uv/Node installation/runtime policies; no second resolver and no hidden arbitrary script launch.
 
-- [ ] **Verification / exit gate:** Walk one internal example through process and show handoff can be used before Stage 5 product research. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Make missing/stale generated artifacts/runtime, source edit requiring rebuild and incompatible runtime explicit readiness remediation; keep immutable Registry builds untouched.
 
+- [ ] Test Python and Node executable component prepare/run within local scope (separate phase M8C), deterministic Knowledge build/check/query metadata and Memory validation/native metadata as appropriate.
 
-### M1E: Internal inventory classification and measurement plan
+- [ ] Verify failed dependency prep and wrong platform/provider do not silently report ready, no unnecessary login for all-local graph; remote deps may need actual network/auth.
 
-> Scope note: Stable package identity/cohort linkage; purpose tags are internal only; existing analytics audit, event/consent/redaction/coverage decisions, no fabricated trending/health.
->
-> Dependencies: M1A,M1C. Binding requirements: D04 / S3-AC-04 / T-04 / R-04, D34 / S3-AC-34 / T-34 / R-34.
+- [ ] Record generated file/build contracts and how clean clone prepares, split executable vs generated artifact PRs if warranted.
 
-- [ ] Audit existing event fields/analytics, collection controls, platform gaps and classification storage; define stable package tags/version linkage not public/APDS.
+**Verification and handoff**
 
-- [ ] Specify journey events/denominators, redaction and retention/privacy, distinguish install/preflight/success/reuse/publish; no prompt/code/secret data.
+- [ ] Run focused automated and manual checks from T-21 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Agree bounded actionable metrics and deliver Stage 5 handoff; schedule only approved instrumentation.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Measurement dictionary and privacy/coverage decisions; owner signoff before collecting new events. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Local components usable without publish, readiness distinguishes failures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M1F: Third-party execution trust review
+#### M8C: Harness local composition support
 
-> Scope note: Threat/boundary assessment of Tool/process/MCP execution, inherited environment, credential scopes, workspace confinement, declared/granted/enforced capabilities and approval limits; define bounded fixes and APDS candidates. No OS-level sandbox promise.
+> **Scope note:** Resolve and execute local + published Components, inherited bindings, edits/restart, correct graph/readiness, not registry-only assumptions. Harness exact local+published execution/readiness using same authored package contracts; no local privileged policy.
 >
-> Dependencies: M1A. Binding requirements: D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
+> **Dependencies:** M8A,M8B,M3F. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D06 / S3-AC-06 / T-06 / R-06, D09 / S3-AC-09 / T-09 / R-09.
+
+**Implementation checklist**
 
-- [ ] Audit Tool runtimes/subprocess/env/credential grants, workspace symlink/TOCTOU, Skill inheritance/MCP/process providers, approvals and trace/report exposure; test controlled attacker fixtures.
+- [ ] Wire ResolvedHarnessPlan and effective_phase/dispatcher to actual Manager selected local source mapping instead of Registry-only lookup.
 
-- [ ] Compare actual declared/granted/enforced capabilities and normative 1.0 env precedence; propose bounded mitigations, enum/action policy and possible 1.1 changes, residual risk.
+- [ ] Resolve local Loop/Profile/Skill/Tool/Knowledge/Memory as applicable, use runtime prepared artifacts, source provenance visible; exact inherited scopes and APDS owner semantics unchanged.
 
-- [ ] Agree third-party execution trust review and split M2C/M7E/F/M11A implementation work; no full OS sandbox claim.
+- [ ] At preflight diagnose stale/missing local package/build/runtime and graph changes, local compatibility/evidence different from published signature.
 
-- [ ] **Verification / exit gate:** Threat/test matrix with actual isolation evidence, prioritized fixes and explicit remaining limitations. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Test actual local Agent→Skill→Tool distinct published same-name version across phases, verify returned sentinel/source and no unintended Tool exposure.
 
+- [ ] Edit local component and test intended stale/frozen/explicit refresh/restart, correct new output after reprepare; no shadowing installed graph.
 
-### M1G: APDS/local development contract preflight
+- [ ] Run real local multi-kind representative Agent incl metadata/services appropriate, not fake Registry publish, trace/report exact source; update freeze ledger.
 
-> Scope note: Audit local roots/dependencies, locks, authored Template root generation, MCP bindings, mixed-version graphs, native operations and phase/result contracts; identify potential authored 1.1.0 additions early. Record open decisions before freezing.
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-21, T-06, T-09 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-06, R-09. Address blockers before completion.
+
+- [ ] **Exit gate:** Actual local multi-kind Agent Run, correct graph and traces. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M8D: SDK local composition support
+
+> **Scope note:** Consistent local inspection/resolution and execution through Node and Python host surfaces; clear unsupported state. Node/Python SDK local metadata and actual host parity; no automatic execution from load.
 >
-> Dependencies: M1A,M1F. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D21 / S3-AC-21 / T-21 / R-21, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31.
+> **Dependencies:** M8C,M6E. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D14 / S3-AC-14 / T-14 / R-14.
+
+**Implementation checklist**
+
+- [ ] Inspect current loader/lock/root resolution and host machine CLI interface; align explicit local source metadata and kind/version/standard identity.
+
+- [ ] Implement local+published selected graph inspection/loads in both SDKs with actual Manager paths and report source/stale/unsupported errors; don't read arbitrary path or collapse graph versions.
+
+- [ ] Use matching CLI as authority for hosted Run, actual local ready/unready conditions from Harness, no duplicated runtime engine.
 
-- [ ] Inspect APDS/Loop transitions/output/checkpoints, legacy fallback, Memory native ops, local roots/lock and Template/new/MCP code.
+- [ ] Test actual local fixture M8C loaded via each SDK (metadata-only check), actual hosted Run separately, transitive Skill scope, mixed versions and fresh local changes.
 
-- [ ] List all foreseeable downstream authored fields with owner/version, candidate prototype inputs and consumer paths; mock representative Developer, GitHub, local mixed graphs and native trigger requirements on paper.
+- [ ] Test older reader/CLI compatibility or explicit minimum-level errors, local path relocation/lock and no fake Registry digest/provenance.
 
-- [ ] Establish freeze ledger and contract-sensitive early spikes; record unresolved choices for M6A.
+- [ ] Record supported surface limitations and SDK release ordering with CLI.
 
-- [ ] **Verification / exit gate:** Cross-band contract inventory, test cases and freeze blockers, not merely a planned schema. Run applicable T checks and independent review per common rules; link actual evidence.
+**Verification and handoff**
 
+- [ ] Run focused automated and manual checks from T-21, T-14 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-## Milestone 2: Exact capability identity and trust foundations
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-14. Address blockers before completion.
 
-### M2A: Resolved capability identity in Harness
+- [ ] **Exit gate:** Node/Python local fixture and actual machine protocol compatibility. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: Use exact resolved identity when available; preserve legacy unambiguous fallback and reject actual ambiguity; phase visibility and traces. Selected graph authoritative; no aliases required.
+
+#### M8E: Local-to-publish lifecycle
+
+> **Scope note:** Local lint/package/dry run without required Registry auth; ordered publication of dependencies, validation against actual distributable graph; preserve original local files & immutable published versions. Auth-free local preparation separate from real publication, not bypassing Registry authority.
 >
-> Dependencies: M1A,M1F. Binding requirements: D06 / S3-AC-06 / T-06 / R-06.
+> **Dependencies:** M8A,M8B,M6D. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D28 / S3-AC-28 / T-28 / R-28.
 
-- [ ] Trace exact identity from selected graph to phase binding, Skill-inherited Tool availability, model names, dispatch and traces/reports.
+**Implementation checklist**
 
-- [ ] Implement stable unambiguous mapping; versionless fallback only for unique scoped match; reject collisions with details, do not choose highest/first.
+- [ ] Trace package/lint/publish --dry-run and existing login/Registry dependency checks; distinguish local validation/distributability vs remote action and identify auth coupling.
 
-- [ ] Fixture same Tool two versions direct/inherited across phases and simultaneously applicable; wrong kind, missing and isolated branches.
+- [ ] Implement ordinary local lint/packaging/dry-run without login when all necessary artifacts/contracts local/public available, network/auth only for actual remote access; no Developer conditional bypass.
 
-- [ ] **Verification / exit gate:** Exact Tool invocations/trace identity verified; legacy fixtures unchanged except intended ambiguity. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Distributable graph validation rejects local path-only/unpublished/missing dependencies for publish, requires actual exact identities/version and dependency order; preserve source files and explicit local repo mapping.
 
+- [ ] Return structured actual archive/hash/diagnostics and exact packaged/resolved standard level, no fake attestation/signature/publish evidence.
 
-### M2B: Exact composition visibility in SDKs/Manager
+- [ ] Test logged-out local Tool package and Agent with unpublished dependencies (local usable vs not yet distributable), malformed artifact, remote private access correctly denied.
 
-> Scope note: Consistent lookup/inspection and multiple-version behavior, including native/shared contracts and locked-graph evidence. Depends on M2A contract coordination.
->
-> Dependencies: M2A. Binding requirements: D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] Controlled Registry tests actual dependency publication order under authorized disposable target, duplicate/version mismatch and independent validation; no automatic upload or republish.
+
+- [ ] Document local-to-publish flow and actual CLI flags/results for lifecycle Tools, candidate probe before freeze.
 
-- [ ] Align Manager inspection/resolved graph, both SDK loaders and evidence metadata with selected exact identity; document protocol changes/versioning.
+**Verification and handoff**
 
-- [ ] Add multi-version/local source-ready fixtures and unambiguous/wrong-kind cases, verify CLI matching SDK and old reader behavior.
+- [ ] Run focused automated and manual checks from T-21, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Inspect and invoke correct versions via CLI/SDK without new aliases; no loading-as-execution claim. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-28. Address blockers before completion.
 
+- [ ] **Exit gate:** Local package artifact and proof of publication eligibility vs real publication, no false provenance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M2C: Execution trust and credential-boundary improvements
 
-> Scope note: Bounded improvements from M1F: first-party confinement prerequisites, scoped credentials, subprocess/env handling, secure error/trace treatment; preserve 1.0.0 semantics; additional authored policies reserved for Band 3.
+#### M8F: Local iterative development proof
+
+> **Scope note:** Create/edit/add/remove/version/dependency/restore/clone, multiple unpublished Components, clean repro; no publish prerequisite. End-to-end local dev proof, not forcing actual publish or user account.
 >
-> Dependencies: M1F,M2A. Binding requirements: D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
+> **Dependencies:** M8C,M8D,M8E. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D02 / S3-AC-02 / T-02 / R-02.
 
-- [ ] Implement prioritized backwards-compatible credential/environment/process/trace protections; tests for env precedence, hidden secrets and scope.
+**Implementation checklist**
 
-- [ ] Enforce what is genuinely controllable; record remaining OS/network privileges, malicious Tool and abort uncertainty; establish shared credential mechanism candidate needed M11A.
+- [ ] Create clean local workspace with multiple unpublished kinds and transitive Skill→Tool (Python/Node as appropriate), selected published dependency only when needed.
 
-- [ ] Do not change APDS 1.0 normative environment; route authored differences to M6A/M7.
+- [ ] Resolve, prepare runtimes/generated Knowledge/Memory metadata, check standalone/packaged/resolved conformance, actual Harness TUI/headless and SDK host run where claimed.
 
-- [ ] **Verification / exit gate:** Adversarial fixtures and no leaked secret across argv/stdout/trace/reports; release note on residual trust. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Edit source to change output, add/remove/version dependency, frozen stale/explicit refresh and restore, clone portable path; record resulting graph/lock/provenance.
 
+- [ ] Verify missing/wrong kind/cycle/unsupported/mixed versions, no login required for all local prep, publish rejection for unresolved local dep.
 
-## Milestone 3: Provider and configuration foundations
+- [ ] Compare setup complexity against baseline and stage claims, actual code/output/tests and explicit unsupported cases.
 
-### M3A: Provider capability audit
+- [ ] Provide reproducible local test fixture, candidate freeze evidence and Band 4 proof; no proof from files merely present.
 
-> Scope note: Current built-ins, model capability advertisements, reasoning/tool/streaming behavior and fallback boundaries. Establish model test matrix.
->
-> Dependencies: M1A. Binding requirements: D07 / S3-AC-07 / T-07 / R-07, D08 / S3-AC-08 / T-08 / R-08, D10 / S3-AC-10 / T-10 / R-10.
+**Verification and handoff**
 
-- [ ] Compare actual built-in OpenAI/Anthropic/Ollama official current APIs, supported models and parameters, streaming/Tool/opaque state/usage/errors; audit examples and process/host providers.
+- [ ] Run focused automated and manual checks from T-21, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Agree actual matrix/cost and prioritized provider work with Zack; identify unsupported modes and required fallback.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-02. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Versioned provider capability and regression matrix. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Clean consumer local proof, no mandatory login/publish. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M3B: OpenAI Responses provider support
+### Milestone 9: MCP and generated workspace experience
 
-> Scope note: Relevant reasoning-capable behavior and response lifecycle, preserving supported existing provider behavior.
+#### M9A: Real MCP compatibility audit
+
+> **Scope note:** Real HTTP/stdio transport and authentication, lifecycle/discovery/schema translation, require no GitHub-specific Runner hacks. Keep exported AgentPM surfaces distinct. Current MCP compatibility audit not a wrapper catalog or GitHub-specific engine.
 >
-> Dependencies: M3A. Binding requirements: D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+> **Dependencies:** M1F,M3E,M7G. **Binding requirements:** D23 / S3-AC-23 / T-23 / R-23.
 
-- [ ] Implement OpenAI Responses transport with typed request/response items, Tool call IDs/results incl multiple calls, relevant opaque state/reasoning options, streaming/refusal/incomplete/errors and accounting.
+**Implementation checklist**
 
-- [ ] Preserve Chat Completions and config compatibility; no hosted tool or silent model fallback; no reasoning dump.
+- [ ] Inspect Harness config MCP imports/exports, runtime/mcp transport, discovery and phase/event/dispatcher mapping and serve --mcp; actual supported stdio/HTTP, credentials/header env and process lifecycle.
 
-- [ ] Test mocked lifecycle plus authorized real reasoning-capable model according to M3A.
+- [ ] Check current official GitHub MCP documented connection/auth options and read tool scope for planned small proof, no speculative URL or personal credential prompt.
 
-- [ ] **Verification / exit gate:** Actual supported model round-trip with Tool/usage plus legacy regression. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Inventory schema translation/provider restrictions, identity/name collisions, expected vs discovered tools, allowlist, result bounds, error/timeout/cancel and unsupported cases.
 
+- [ ] Separate actual external origin from packaged MCP-exported Tool, no Registry digest assumption; map authored import potential M7G vs consumer config.
 
-### M3C: Other built-in provider parity/hardening
+- [ ] Build controlled HTTP/stdio fixture server with read/write capabilities, missing/add/change and error responses; avoid real private data.
 
-> Scope note: Implement justified improvements from M3A, not speculative provider proliferation; split by provider if substantive.
->
-> Dependencies: M3A. Binding requirements: D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+- [ ] Record supported compatibility matrix, exact proposed fixes/readiness and real authorized read probe for M9B/M10; evaluate conditional inputs before freeze.
+
+**Verification and handoff**
 
-- [ ] Implement only justified Anthropic/Ollama parity/compatibility fixes, split per substantial provider, preserve process/host integrations.
+- [ ] Run focused automated and manual checks from T-23 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Run matrix with stream/Tool/unsupported capability/errors; record conditional omissions.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-23. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Per-provider test/evidence or owner-reviewed no-change disposition. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Transport/auth/capability matrix and scoped fixes. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M3D: Built-in OpenAI embedding provider
+#### M9B: MCP import readiness and trust hardening
 
-> Scope note: Compatible embeddings for established vector packages, correct dimensions/identity, existing process/host alternatives remain.
+> **Scope note:** Credentials, missing expected Tools, unexpected additions, phase allowlists, identity collision, timeout/cancel/large result and failure reporting; expose origin/provenance accurately. Implement conditional authored imports under M7G if adopted. Generic external import hardening; actual exports unchanged; no automatic broad access or remote hosting platform.
 >
-> Dependencies: M3A. Binding requirements: D08 / S3-AC-08 / T-08 / R-08.
+> **Dependencies:** M9A,M7G,M2C. **Binding requirements:** D23 / S3-AC-23 / T-23 / R-23, D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20.
 
-- [ ] Implement built-in configurable OpenAI embeddings, separate model/key settings, verify corpus metadata identity/dimension/normalization and query bounds.
+**Implementation checklist**
 
-- [ ] Keep process/host providers; no silently re-embedding immutable Knowledge; test missing credentials and mismatches.
+- [ ] Implement/verify current supported transport/auth headers/env value resolution and lifecycle cleanup, no credential in model params/logs/trace; user/consumer connection permission.
 
-- [ ] Test actual current docs corpus plus deterministic fake provider.
+- [ ] Discovery verifies expected required/optional capabilities and allowlist/phase scopes; missing/unexpected new Tool explicit, never automatically expose writes. Stable external identity vs package Tool collision.
 
-- [ ] **Verification / exit gate:** No external Node process for supported case; compatible query and explicit degraded readiness. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] If candidate authored imports adopted, wire required/default/override semantics into readiness and effective availability; otherwise config-only normal path, document decision.
 
+- [ ] Translate supported callable schemas and result/error bounds, handle unsupported schema/invalid args/401/offline/timeout/cancel/oversize/untrusted content; no model description as auth.
 
-### M3E: Streaming, cancellation and bounded execution
+- [ ] Record actual tool origin/transport/source in trace/reports and readiness diagnostic, no Registry provenance/Health claim for external Tool.
 
-> Scope note: Normalized observable work, stop/interrupt, provider/Tool failure, no false success; preserve run semantics. Coordinate M3B/C.
->
-> Dependencies: M3B,M3C. Binding requirements: D07 / S3-AC-07 / T-07 / R-07, D10 / S3-AC-10 / T-10 / R-10.
+- [ ] Run controlled HTTP/stdio fixture with denied write, name collision, unexpected additions and cleanup; regress existing export serve and package Tools.
+
+- [ ] Smoke real authorized read current server within permission where available; candidate authored import probe and supported limitations.
 
-- [ ] Normalize event/progress and cancellation in Run/provider/Tool subprocess/HTTP/SDK-host lifecycle; bound time/outputs and preserve phase/step accounting.
+**Verification and handoff**
 
-- [ ] Handle interrupt during streaming, Tool and uncertain side effects; stop without fabricated final success or automatic replay.
+- [ ] Run focused automated and manual checks from T-23, T-05, T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Test process cleanup, error/refusal/incomplete and host disconnect.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-23, R-05, R-20. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Observable terminal state, cancellation evidence, existing machine protocol regressions. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** MCP import success+failure evidence and explicit external provenance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M3F: Preflight and runtime readiness consistency
+#### M9C: Fully authored Template generation and conformance
 
-> Scope note: Accurate readiness across panels/surfaces, clear unresolved credentials/runtime/config/diagnostics plus remediation, no misleading Ready.
+> **Scope note:** Implement/complete M7H outcome; render root, reconcile deps and variables, validate publishable scaffold, consumer output and lock; preserve current synthesized root default. Optional supplied renderable Template root and legacy fallback; no arbitrary scaffold execution.
 >
-> Dependencies: M2A,M2C,M3D. Binding requirements: D09 / S3-AC-09 / T-09 / R-09.
+> **Dependencies:** M7H,M8A,M8E. **Binding requirements:** D22 / S3-AC-22 / T-22 / R-22, D18 / S3-AC-18 / T-18 / R-18.
 
-- [ ] Audit all readiness flags and calculate shared blocking/warn/unknown from selected graph, services/credentials/runtimes/scopes/approval and actual binding selection.
+**Implementation checklist**
 
-- [ ] Align TUI center and workspace, preflight JSON and SDK diagnostics, clear remedies; test ready/nonready mixtures old fixture.
+- [ ] Inspect commands/new.rs actual root synthesis/variable rendering/dependency request/selected refs and Registry packaged Template validation; create baseline synth fixture.
 
-- [ ] **Verification / exit gate:** No “Ready” while hard blocked, no false Run success from preflight. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement root selection when included scaffold has renderable Agent manifest, parse/render with declared variable policy, validate actual kind/standard/name and dependencies/bindings against Template metadata and selected graph.
 
+- [ ] Define validation author/package/Registry with representative values/known invalid root, missing/invalid variables, undeclared/range/kind/version deps, path escaping/overwrite; use independent actual artifact validators and candidate semantics if normative.
 
-### M3G: General Harness configuration authoring
+- [ ] Consumer render checks actual root manifest standalone lint and actual packaged/resolved graph+lock, correct chosen refs and normal config; no duplicate generated root or silent alteration.
 
-> Scope note: Investigate init or separate Manager command; usable generic config from selected Agent, discoverable defaults/provider requirements and optional branding, no privileged Developer launch path.
->
-> Dependencies: M3F. Binding requirements: D09 / S3-AC-09 / T-09 / R-09, D17 / S3-AC-17 / T-17 / R-17.
+- [ ] Preserve existing synth default and current safe entrypoints, safe failure/rollback, do not interpolate secrets or execute generated code automatically.
+
+- [ ] Test provided root with Loop/Skill/phase bindings, old synth template, variable-dependent invalid case, dep mismatch, path/name conflict, unsupported version and source scoped graph.
+
+- [ ] Exercise real candidate generated workspace before APDS freeze and record actual validation/consumer proof; after tag verify frozen released artifact.
 
-- [ ] Choose generic config-generation UX (init reference or separate command) and version/precedence, scope/model/service requirements and optional branding; owner decision.
+**Verification and handoff**
 
-- [ ] Implement safe generation/copy, no overwrite/implicit launch, ordinary install full graph and credential placeholders only.
+- [ ] Run focused automated and manual checks from T-22, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Test real references/local scope/missing config and help entrypoint.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-22, R-18. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Fresh config for more than one ordinary Agent; no Developer special path. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Both Template paths work, invalid scaffold fails before publish and negative render is safe. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M3H: Baseline integration / provider and readiness proof
+#### M9D: Template and local Harness lifecycle
 
-> Scope note: Fresh normal-Agent install and real runnable config; regression/compatibility and early measurement validation.
+> **Scope note:** Discovery of generated config and selected local Agent, entrypoints for runtime credentials, scopes and provider setup, no undeclared execution; retire unnecessary setup scripts in selected examples. Generic generated project setup and local Harness selection; no privileged Template script or automatic execution.
 >
-> Dependencies: M2B,M3D,M3E,M3F,M3G. Binding requirements: D01 / S3-AC-01 / T-01 / R-01, D07 / S3-AC-07 / T-07 / R-07, D08 / S3-AC-08 / T-08 / R-08, D09 / S3-AC-09 / T-09 / R-09, D10 / S3-AC-10 / T-10 / R-10.
+> **Dependencies:** M9C,M3G,M8C,M9B. **Binding requirements:** D22 / S3-AC-22 / T-22 / R-22, D09 / S3-AC-09 / T-09 / R-09.
 
-- [ ] Fresh install representative normal Agents, configure supported models/services and run/preflight through CLI and host; compare baseline steps and time.
+**Implementation checklist**
 
-- [ ] Run band regression checks; record actual support range and docs editorial decisions.
+- [ ] Trace selected Template generated files/config scripts and normal harness config/preflight/local selection; identify avoidable manual steps in existing examples.
 
-- [ ] **Verification / exit gate:** Band 1 signoff with clean consumer proof, support caveats and owner acceptance. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Generate or supply usable ordinary config for generated local Agent scope/model required services/credentials placeholders; select explicit workspace/project and local graph, config override precedence.
 
+- [ ] Expose meaningful Template entrypoints/README for service provider credentials, runtime dependencies and launch command, no secrets or auto-run/implicit login.
 
-## Milestone 4: Conversation continuity and context
+- [ ] Retire redundant setup script only for selected example after comparing same authored bindings/graph output and tests; don't remove legitimate extension scripts generally.
 
-### M4A: Conversation model and Run boundary
+- [ ] Test new provided-root and synth templates with model/credential missing and correct service, normal install/preflight/Run separately, no silent overwrite existing config.
 
-> Scope note: Define context continuity layer upstream of Runs (isolated vs continuous), IDs/order, run inputs/context, no silent phase resumption; align reports and traces with conversation navigation.
->
-> Dependencies: M3H. Binding requirements: D11 / S3-AC-11 / T-11 / R-11.
+- [ ] Measure minimal real steps and record exact paths/commands, GitHub/Developer prerequisite handoff.
+
+**Verification and handoff**
 
-- [ ] Design Conversation Context before Run, stable IDs/ordered turns/run references, isolated vs continuous selection, project/Agent identity and context composition.
+- [ ] Run focused automated and manual checks from T-22, T-09 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Implement Run-boundary behavior, reports/traces index/group and migration; no phase bypass or replay; test distinct projects/agents.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-22, R-09. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Multi-turn Runs independently traceable with unchanged phase lifecycle. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Fresh generated workspace reaches truthful preflight with minimal documented steps. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M4B: Conversation persistence, restart and privacy
+#### M9E: Cross-surface generated workspace proof
 
-> Scope note: Choose justified versioned store (evaluate SQLite vs files), restore independent of possibly redacted traces, retention/deletion and content policy; migration and crash handling.
+> **Scope note:** TUI/headless/SDK-hosted clean workflow, local+published graph and controlled MCP fixture, negative cases; close remaining prerequisites for GitHub proof. Integration proof for Band 4 and candidate freeze ledger; no GitHub external proof substituted with fake fixture.
 >
-> Dependencies: M4A. Binding requirements: D12 / S3-AC-12 / T-12 / R-12.
+> **Dependencies:** M8F,M9D. **Binding requirements:** D21 / S3-AC-21 / T-21 / R-21, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D02 / S3-AC-02 / T-02 / R-02.
 
-- [ ] Evaluate SQLite vs versioned atomic files, decide storage schema/migrations/locking and opt-out/retention/delete/resume privacy with Zack.
+**Implementation checklist**
 
-- [ ] Implement independent persistence and crash/corruption/restart avoiding redacted traces and secret content; preserve old artifacts/access paths.
+- [ ] Generate clean local workspace from ordinary Template (given root and legacy fallback), resolve multiple local/published Components and controlled MCP import.
 
-- [ ] Test concurrent sessions, incomplete runs, stale evidence, delete and redaction.
+- [ ] Run actual TUI/headless/host both SDKs where claimed with allowed read; verify selected exact graph, standard owner/candidate handoff, trace/report origin and ready state.
 
-- [ ] **Verification / exit gate:** Restart restores allowed context without retriggering previous operations; privacy evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Exercise malformed root/missing variable/credential, denied write, changed remote capability, freeze/frozen staleness and cleanup; no auto-publish.
 
+- [ ] Record scope/credential/config steps and compare prior scripts/baseline, supported limitations, future GitHub proof setup.
 
-### M4C: Context budgeting and compaction
+- [ ] Complete candidate probes for local/Template/MCP and update freeze ledger, rerun independent validators/readers if candidate changed.
 
-> Scope note: Explicit limits, prioritized context/retrieval, safe summarization/compaction, visibility into what was included/omitted; bounded costs.
->
-> Dependencies: M4A,M4B. Binding requirements: D13 / S3-AC-13 / T-13 / R-13.
+- [ ] Run band integration checks and owner editorial/clean consumer smoke when released.
 
-- [ ] Implement prioritization/budgets for history, summary, current phase/input, instruction/bindings and bounded result retrieval; protect validated handoff.
+**Verification and handoff**
 
-- [ ] Expose inclusion/omission/compaction/usage estimates, reset/opt-out, handle over-budget and no provider support.
+- [ ] Run focused automated and manual checks from T-21, T-22, T-23, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Stress long history, oversized Tool result and stale summary; test no phase scope leak.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-21, R-22, R-23, R-02. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Deterministic bounded context, user-visible budget and exact protected payload. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Band 4 proof and updated freeze ledger; candidate consumer readiness evident. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M4D: Cross-surface continuity
+### Release Band 4 — integration and signoff gate
 
-> Scope note: TUI conversational default, headless explicit continuation with isolated default, SDK host control; compatible lifecycle/config, parity tests.
->
-> Dependencies: M4B,M4C,M2B. Binding requirements: D14 / S3-AC-14 / T-14 / R-14.
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Actual local unpublished multi-kind/transitive mixed graph, Python/Node prep, clone/edit/frozen/source staleness and exact inspection/SDK host; no mandatory login for local package.
 
-- [ ] Wire TUI continuity default, explicit headless selector/isolated default and SDK host start/resume controls; define configuration precedence and protocol migration.
+- [ ] Actual generated provided-root plus synth fallback and invalid scaffold/variables/dep/path tests, independent validation, ordinary config/entrypoints/preflight.
 
-- [ ] Test continuation across surfaces/restart and no cross-project/Agent leakage, old SDK and isolated scripts.
+- [ ] Controlled HTTP/stdio MCP import/export/auth/phase/allowlist/origin and actual authorized read where supported; untrusted/denied/errors safe.
 
-- [ ] **Verification / exit gate:** Same intended conversation can be explicitly restored; default headless independent. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Candidate-related probes feed Band 3 freeze, release only supported standards; docs owner editorial and clean consumer integration proof.
 
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
-## Milestone 5: Interaction, output and conversational proof
 
-### M5A: Human and machine output surfaces
+## Release Band 5: GitHub MCP-backed flagship proof
 
-> Scope note: Separate canonical semantic payload from display, preserve useful assistant detail, machine-readable headless/SDK reports and stdout contract; preserve existing preflight behavior; authored presentation policies in Band 3.
+Release first useful read-only external maintainer experience and evidence before full Developer flagship. Candidate local graph may be exercised ahead of freeze.
+
+### Milestone 10: GitHub MCP-backed flagship proof
+
+#### M10A: GitHub workflow scope and Component inventory
+
+> **Scope note:** Useful maintainer/triage workflow and integration contract; audit existing devwork Components, avoid duplicate GitHub capabilities; choose reusable dependencies. Define useful read-only GitHub maintainer job and reused inventory, not broad integration catalog or automated write agent.
 >
-> Dependencies: M4A,M4D. Binding requirements: D15 / S3-AC-15 / T-15 / R-15.
+> **Dependencies:** M9A,M1C. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D02 / S3-AC-02 / T-02 / R-02.
 
-- [ ] Define stable semantic value vs presentation and status/error/report envelope with reader-first compatibility; choose machine headless selector/file, retain preflight --json and bidirectional --machine.
+**Implementation checklist**
 
-- [ ] Implement readable human output, no stdout protocol noise, existing assistant content reuse; propagate SDK types and versions.
+- [ ] Inspect actual current devwork-python and related examples: existing issue fetch Tool, Profile, Loop, Skill dependencies/Knowledge and reusable parsing/formatting, source-specific coupling.
 
-- [ ] Test text/json/no presentation/failure/handoff; defer authored policy to M7B.
+- [ ] Choose real maintainer prompt and expected useful triage/priority/link/next-step outcome on designated authorized repo; read-only, no posting or remote change; clarify scope if needed.
 
-- [ ] **Verification / exit gate:** Human and machine consumers read intended outputs; CLI conflicts and SDK backward compatibility. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Verify current official GitHub MCP transport/auth docs and actual Tool inventory with least capability; prefer remote HTTP when supported economical, no unnecessary Docker.
 
+- [ ] Map expected read-only phase allowlist, exclude writes and redundant inherited direct GitHub network Tools, credential env name and missing/deny paths.
 
-### M5B: Clarification and queued user input foundations
+- [ ] Decide required reusable Component changes and optional Context/Knowledge; no all-kinds quota, choose meaningful maintained @integrations Template name with Zack.
 
-> Scope note: Distinguish waiting/completed/failed, safe default queue into next Run, no arbitrary injection mid-operation; extensible safe-boundary model. Authored clarification semantics in M7C.
->
-> Dependencies: M4D,M5A. Binding requirements: D10 / S3-AC-10 / T-10 / R-10, D16 / S3-AC-16 / T-16 / R-16.
+- [ ] Write workflow spec, deterministic fixture/actual authorized evaluation rubric and phase capability inventory; line up candidate contract probes with M6/M9.
 
-- [ ] Add generic waiting-for-info state and question, distinct approval/cancel/failure/completion; next Run via context, no premature suspension promise.
+**Verification and handoff**
 
-- [ ] Queue user messages while working, visible order/cancel/clear and safe next-Run dispatch; design extension for future supported safe boundaries.
+- [ ] Run focused automated and manual checks from T-24, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Test restart, deny, stopped Run, no repeated side effects or unauthorized injection.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-02. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Explicit waiting and queued follow-up behavior all claimed surfaces. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Workflow specification, real source/credential setup and exact inventory. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M5C: Interaction-first TUI
+#### M10B: Reusable triage Skill/Tool improvements
 
-> Scope note: Generic branding and conversational focus; useful input/composer/streaming/status/cancellation, responsive layout; no special Developer-only behavior.
+> **Scope note:** Separate procedure from source-specific access as appropriate; robust data/formatting Tool where useful; test and publish reviewed dependencies in order. Reuse/improve narrow triage procedure/data-format Tools, not duplicate MCP GitHub access.
 >
-> Dependencies: M5A,M5B,M3G. Binding requirements: D17 / S3-AC-17 / T-17 / R-17, D09 / S3-AC-09 / T-09 / R-09, D10 / S3-AC-10 / T-10 / R-10.
+> **Dependencies:** M10A,M9B. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D27 / S3-AC-27 / T-27 / R-27, D29 / S3-AC-29 / T-29 / R-29.
 
-- [ ] Implement interaction-first conversational TUI composer/streaming/status/stop/queued input/clarification/approval, generic branding; no specific Agent privilege.
+**Implementation checklist**
 
-- [ ] Check narrow/wide terminals, key navigation, readability without debug panels, blocking remediation and active status.
+- [ ] Audit existing Skill/procedure and data Tools for generic source-independent I/O and current tests/contracts, classify educational versions.
 
-- [ ] **Verification / exit gate:** Zack manual walkthrough and baseline comparison screen captures (sanitized). Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Create/update independently useful triage procedure Skill and formatting/parsing Tool only if genuine need, typed result/error with input/source provenance and bounds.
 
+- [ ] Remove accidental inherited duplicate/direct network or write capability from this composition by scope/reusable package design, not mutating historical artifacts.
 
-### M5D: Execution and context inspection
+- [ ] Add deterministic realistic issue data, empty/malformed/large cases and scope inheritance tests; actual independent CLI/SDK Tool use as applicable.
 
-> Scope note: Accessible workspace/preflight, trace, memory and report panels; phase and run navigation, context/compaction visibility, debug mode without forcing noise on typical users.
->
-> Dependencies: M5C,M4C. Binding requirements: D17 / S3-AC-17 / T-17 / R-17, D13 / S3-AC-13 / T-13 / R-13, D11 / S3-AC-11 / T-11 / R-11.
+- [ ] Validate packaged/standalone/resolved candidate Component and exact deps, review README/license/platform and maintainership.
+
+- [ ] Prepare release version/order; publish reviewed immutable deps only after relevant standard/reader gate; clean independent consume.
 
-- [ ] Keep workspace readiness/graph, phase/Tool/MCP origin, Trace/Memory/Reports and context usage navigable through focus/collapse/etc; preserve existing inspection capability.
+**Verification and handoff**
 
-- [ ] Add ordered conversation/run navigation and explain omitted/compacted context, accessible debug without clutter; ensure redaction.
+- [ ] Run focused automated and manual checks from T-24, T-27, T-29 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Manual inspection walkthrough from one Run to linked report and context with blocked/ready cases. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-27, R-29. Address blockers before completion.
 
+- [ ] **Exit gate:** Independent reuse and scenario fixtures; no duplicate network or write capability. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M5E: Conversational experience integration proof
 
-> Scope note: Real multi-turn/restore/interrupt/failure workflows, all three execution surfaces, privacy/compatibility, before/after evidence.
+#### M10C: Maintainer guidance and composition
+
+> **Scope note:** Profile, Knowledge/Context if useful, Loop, phase bindings and read-only capability decisions; publish valid reusable Components; no need to use every kind. Authored maintainer behavior via normal Component packages; no GitHub-specific Runner special logic.
 >
-> Dependencies: M4D,M5D. Binding requirements: D02 / S3-AC-02 / T-02 / R-02, D11 / S3-AC-11 / T-11 / R-11, D12 / S3-AC-12 / T-12 / R-12, D13 / S3-AC-13 / T-13 / R-13, D14 / S3-AC-14 / T-14 / R-14, D15 / S3-AC-15 / T-15 / R-15, D16 / S3-AC-16 / T-16 / R-16, D17 / S3-AC-17 / T-17 / R-17.
+> **Dependencies:** M10B,M7A,M7D. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D19 / S3-AC-19 / T-19 / R-19, D29 / S3-AC-29 / T-29 / R-29.
 
-- [ ] Reproduce real multi-turn, restart, interruption, long context, clarification/queue and machine/host flow; compare baseline and record cost/latency and failures.
+**Implementation checklist**
 
-- [ ] Complete cross-surface regression/privacy evidence and owner TUI/editorial signoff.
+- [ ] Choose authored Profile and Loop phases (understand scope, inspect, analyze, deliver), optional Context/Knowledge only useful; exact package versions/standard candidate.
 
-- [ ] **Verification / exit gate:** Band 2 release gate, meaningful incremental conversational experience. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Define declared outcome/edge contracts for question/inspect fact/analyze result/deliver, actual source/links, bounded error/clarification, useful human presentation separate from semantic report.
 
+- [ ] Bind reusable procedure/Tool and actual read-only MCP capability only to appropriate phases, no inherited direct Github/write or publication Tool; verify actual effective catalog.
 
-## Milestone 6: APDS 1.1.0 candidate and multi-version consumers
+- [ ] Test candidate agent graph with required/optional credential/readiness, phase scope, handoff validity/repair and denied write; real local candidate before freeze.
 
-### M6A: Versioned normative decision record
+- [ ] Validate candidate package artifacts independently, source docs/README and exact selected refs, publish dependencies after gate.
 
-> Scope note: Agree transition handoff/result formats, presentation, clarification, approvals; decide enumerated capability declarations, authored MCP imports, fully authored root Template contract as warranted. Distinguish APDS rules from Runner/Manager implementation; no 2.0.0 or in-place 1.0 edits.
->
-> Dependencies: M1G,M5E. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31.
+- [ ] Record actual standard ownership/probe and meaningful triage outcome, not fake output.
 
-- [ ] Write normative decision ledger: source-owner boundaries, transition on/from/to contract, text/JSON, presentation/clarification/checkpoint, enums/action grants, imports, Template and native ops; conditional decisions based on M1F/G.
+**Verification and handoff**
 
-- [ ] Define mixed-version cases including 1.0 Agent + 1.1 Loop, reverse/component/versioned evidence, environment and fallback; identify implementation-only concerns.
+- [ ] Run focused automated and manual checks from T-24, T-19, T-29 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Obtain Zack approval of proposed authored changes, unresolved freeze probes and conditional exclusions; no public tag.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-19, R-29. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Candidate contract record reviewed; every downstream authored need has a probe and owner. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Actual authored role/loop, deterministic tests, correct scope and approvals. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M6B: 1.1.0 candidate schema, semantics and shared fixtures
+#### M10D: GitHub MCP-backed Template
 
-> Scope note: Human-first normative bundle, independent validator cases and mixed-version interoperability examples. Freeze/tag only after integration evidence.
+> **Scope note:** Generated local authored Agent, runtime-ready config, credential entrypoints, minimal setup, README customization guidance; namespace @integrations if maintained integration purpose. Maintained external-integration Template, not privileged preinstalled Agent or broad MCP catalog.
 >
-> Dependencies: M6A. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23.
+> **Dependencies:** M10C,M9E. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23.
 
-- [ ] Create separate working 1.1.0 schema/semantics/compatibility/examples; leave 1.0 immutable, normative prose and intentional optional fields.
+**Implementation checklist**
 
-- [ ] Create shared positive/negative corpus, legacy/mixed-version and actual representative fixtures; document test commands and cross-validator output format.
+- [ ] Author supplied-renderable root with exact Loop/Profile/Skill/other justified deps, bindings and standard version; reconcile declared Template dependency ranges/variables and validate actual render.
 
-- [ ] Keep candidate private/clearly unreleased; permit iteration through downstream contract spikes.
+- [ ] Provide normal Harness config for selected generated local Agent and read-only MCP import list and model/runtime/credential refs; no secrets, no auto launch or remote write.
 
-- [ ] **Verification / exit gate:** Candidate bundle and comparison against immutable 1.0 with fixture IDs; no publication. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Write concise entrypoint steps and README verified actual official GitHub setup, missing creds/prereqs, project scope and extension to add writes with explicit permissions/approvals if user chooses.
 
+- [ ] Use ordinary new/config/lint/package/resolve/Run from candidate workspace before freeze, verify no redundant setup script or hidden Developer logic.
 
-### M6C: Manager/CLI multi-standard validation and compatibility
+- [ ] Exercise invalid variable/path/root/dep and wrong/missing MCP settings; old generic Template flow still valid.
 
-> Scope note: Reader tolerance first; init/lint/package/lock/resolve/inspect understand supported versions, legacy behavior unchanged; upgrade path and errors honest.
->
-> Dependencies: M6B. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D21 / S3-AC-21 / T-21 / R-21.
+- [ ] Prepare reviewed official @integrations identity and version, publish after Component deps and freeze; record exact rendered/packaged graph.
 
-- [ ] Implement Manager multi-version readers/validator/lint/init/package/resolve/lock/inspect, explicit authored standard and legacy tolerance, owner-specific semantics and errors.
+**Verification and handoff**
 
-- [ ] Run shared corpus and mixed-version graphs including unsupported standard; preserve legacy data and read old artifacts.
+- [ ] Run focused automated and manual checks from T-24, T-22, T-23 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Prepare readers first; no default 1.1 emission until freeze/consumer gate.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-22, R-23. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Independent Rust results and compatibility matrix against frozen 1.0 and candidate. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Generated local Agent from candidate then released artifact, no special Runner. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M6D: Independent Registry multi-standard validation
+#### M10E: Clean published Template verification
 
-> Scope note: Publish enforcement, metadata/provenance, per-artifact/selected-graph Health & Security, compatibility evidence and old version immutability.
+> **Scope note:** Actual external GitHub read-only run on authorized repo, safe context/follow-up, deterministic fixtures for CI, failure cases, applicable TUI/headless/SDK; record real evidence. Clean published real proof, not source screenshot/mock as release evidence.
 >
-> Dependencies: M6B,M6C. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D22 / S3-AC-22 / T-22 / R-22.
+> **Dependencies:** M10D. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D02 / S3-AC-02 / T-02 / R-02.
 
-- [ ] Implement independent Registry validation at actual artifact publish, versions/metadata/evidence, owner-specific validation/compatibility and old artifact immutability.
+**Implementation checklist**
 
-- [ ] Test disposable DB migrations, authorization, invalid/unsupported/mixed graph and actual package mismatch, shared corpus parity with CLI.
+- [ ] Confirm candidate freeze/reader gate when needed, reviewed exact dependency versions, real Template archive published with normal signature/provenance; use clean workspace without examples checkout.
 
-- [ ] Reject bad artifact independent of client, no false health/readiness or production candidate publish.
+- [ ] Follow documented ordinary new/install/config and model/MCP credentials least permitted, verify actual ready vs missing auth/credential denied; record exact setup steps/time.
 
-- [ ] **Verification / exit gate:** Python parity results and actual Registry artifact acceptance/rejection fixtures. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run actual read-only authorized repo triage with intended issue inputs and real MCP call traces, useful priority/link/rationale output, confirm no remote mutation.
 
+- [ ] Verify TUI/headless/SDK claimed surfaces and actual selected graph/external origin; deterministic fixture still covers CI, not substituted for external read.
 
-### M6E: SDK multi-standard loading/hosting contracts
+- [ ] Attempt denied write/capability absent/unknown server/error in controlled fixture, validate failure/clarification and actual result/presentation status.
 
-> Scope note: Node/Python typed metadata, exact identity and structured result compatibility; verification against matching CLI and released old versions.
->
-> Dependencies: M6C,M2B,M5A. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D06 / S3-AC-06 / T-06 / R-06, D15 / S3-AC-15 / T-15 / R-15.
+- [ ] Capture sanitized exact package versions/APDS/API model and usage, real result/limits, owner check; if unavailable explicit blocked or approved narrowed claim.
+
+**Verification and handoff**
 
-- [ ] Update Node/Python metadata and host protocol types for both versions, selected graph and structured results; match CLI versions and preserve legacy loaders.
+- [ ] Run focused automated and manual checks from T-24, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Test old released package and SDK reader, mixed graph inspection, candidate semantics where supported; document minimum CLI and no load=execute.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-02. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Both SDK suites with matching and legacy version matrix. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Real external read evidence and clean released artifacts, no mocked claims. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M6F: Website and evidence presentation for standards
+#### M10F: GitHub product proof/handoff
 
-> Scope note: Registry detail/Health & Security/compatibility and versioned docs reflect capabilities, no false readiness or support claims.
+> **Scope note:** Record reproducible workflow and measured setup/time, sanitized recordings, documentation/editorial signoff, Stage 5-ready proof record and learnings fed to later Developer work. Ship first flagship proof; no PMF claim or production distribution campaign.
 >
-> Dependencies: M6D,M6E. Binding requirements: D18 / S3-AC-18 / T-18 / R-18, D34 / S3-AC-34 / T-34 / R-34.
+> **Dependencies:** M10E. **Binding requirements:** D24 / S3-AC-24 / T-24 / R-24, D34 / S3-AC-34 / T-34 / R-34.
 
-- [ ] Update website standards/Health detail/readers, accurate per-artifact vs graph vs Runner evidence; routes and exact/latest links existing patterns.
+**Implementation checklist**
 
-- [ ] Verify supported/unsupported/mixed/legacy and absent evidence, private/public eligibility; candidate not live claim.
+- [ ] Create product/category/technical proof record with tested exact versions, actual commands/prereqs and trace, expected vs actual workflow result and setup time/cost/failure attempts.
 
-- [ ] Prepare versioned docs and consumer readiness before release; owner editorial decision.
+- [ ] Capture sanitized reusable short proof/workflow/technical evidence as applicable, demonstrate actual no-write/useful outcome; note remaining friction and fixes informing Developer.
 
-- [ ] **Verification / exit gate:** Website build/standards:check and visible truthful evidence on representative detail pages. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Reproduce from reviewed published template ordinary environment independently; record unverified surfaces qualitatively.
 
+- [ ] Zack/Planner editorial placement for Examples/docs/README/entrypoint and version-correct copy; Codex scoped edits Claude review.
 
-## Milestone 7: Authored execution contracts and APDS closure
+- [ ] Deliver Stage 5 proof record and audience/use-case hypothesis, source feedback if applicable; no fake outside demand.
 
-### M7A: Transition-level semantic handoffs
+- [ ] Complete Band 5 signoff after controlled production smoke and actual supported release.
 
-> Scope note: Optional text/JSON/JSON Schema and descriptions on transitions (including terminal), validate/repair bounded by configured policy; pass validated payload unchanged and identifiable. Outcome-specific semantics, no duplicative input contract.
->
-> Dependencies: M6B,M6C,M5A. Binding requirements: D19 / S3-AC-19 / T-19 / R-19, D18 / S3-AC-18 / T-18 / R-18.
+**Verification and handoff**
 
-- [ ] Implement transition-specific optional text/JSON/schema contracts, validate edge/outcome/terminal and schema, pass validated payload unchanged to target; separate added context.
+- [ ] Run focused automated and manual checks from T-24, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Add bounded repair and limit semantics; preserve legacy no-contract, no silent coerce or transition invalid results.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-24, R-34. Address blockers before completion.
 
-- [ ] Exercise divergent outcome schemas, shared default only if justified, terminal end/handoff/abort and bad schema/repair exhausted.
+- [ ] **Exit gate:** Band 5 proof record and Stage 5 handoff; GitHub first official flagship. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-- [ ] **Verification / exit gate:** Actual selected edge trace proves canonical matching payload; fixture parity. Run applicable T checks and independent review per common rules; link actual evidence.
 
+### Release Band 5 — integration and signoff gate
 
-### M7B: Authored terminal/presentation policy
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
-> Scope note: Optional vs required human presentation and semantic output (text/JSON), distinct machine envelopes, repair/validation behavior; avoid mandatory extra call if unnecessary.
->
-> Dependencies: M7A,M5A. Binding requirements: D19 / S3-AC-19 / T-19 / R-19, D15 / S3-AC-15 / T-15 / R-15.
+- [ ] Reviewed independently useful triage Components and provided root/Template; actual read-only phase visibility, ordinary consumer requirements and permission.
+
+- [ ] Exact reviewed dependencies and standard support published before Template, fresh install/new without source checkout; actual authorized read repo triage and denied write/credential/error.
 
-- [ ] Implement optional/required authored presentation and canonical terminal output policy, presence/format bounded repair when required, reuse existing assistant content when possible.
+- [ ] Actual scoped trace/result and useful outcome on supported surfaces, setup/time/cost and test/unsupported evidence. No external mutation or fake protected Tool.
 
-- [ ] Test no extra default model call, no fabrication, machine canonical value vs human text and old behavior.
+- [ ] Zack/Planner editorial signoff and Stage 5 proof record/learned friction, released consumer smoke.
 
-- [ ] **Verification / exit gate:** Readability and structured stdout/host/report compliance with tests. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
 
-### M7C: Authored clarification and continuation behavior
+## Release Band 6: Developer reusable Tool foundation
 
-> Scope note: Generic waiting/clarification/handoff semantics distinguish approval, failure and completion; reconnect safely through context and current state.
+Reusable independent capabilities, API safety and development Tools. Safe compatible API improvements may release earlier; use local candidate dependencies for later freeze probes.
+
+### Milestone 11: Registry/docs API and discovery Tools
+
+#### M11A: API authentication and credential design
+
+> **Scope note:** Confirm current website/internal key and PAT/permissions, public/private namespace discovery; resolve credentials outside model-visible arguments, no reuse of website secret. Generic supported mechanism based on M1F/M2C. Generic auth/credential contract for Registry Tools; no website internal key distribution, model PAT or parallel auth service.
 >
-> Dependencies: M7A,M5B. Binding requirements: D16 / S3-AC-16 / T-16 / R-16, D19 / S3-AC-19 / T-19 / R-19, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M1F,M2C. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25, D05 / S3-AC-05 / T-05 / R-05.
 
-- [ ] Decide authored clarification/continuation contract from M6A; implement generic waiting/handoff and status/schema if justified, preserve existing terminals.
+**Implementation checklist**
 
-- [ ] Test repeated question, new Run via entry with current state, no auto approval, deny/interrupt and restart; defer complex suspension unless required.
+- [ ] Trace current website Next.js calls/auth headers or internal key, Registry public/private endpoints and PAT/permissions/Clerk/current device/login, CLI existing credential storage/resolution.
 
-- [ ] **Verification / exit gate:** Question and status compatible across surfaces; conditional scope documented. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Define which endpoints can be public unauthenticated, private namespace scope and required identity/version behavior, no namespace enumeration.
 
+- [ ] Choose supported generic out-of-band credential resolution (existing secure mechanism or approved narrow grant/env), distinguish read/search vs real publish authority; model-facing schemas contain no PAT.
 
-### M7D: Checkpoint descriptions and approval evidence
+- [ ] Prototype actual service/Tool request auth with controlled key, verify denied/missing/revoked/rotated token, least grant and no secret in subprocess args/model/log/error/cache/report.
 
-> Scope note: Authored description and appropriate structured request context; actual scope/action/recipient/data, reviewable reason, decision returned and respected; denial and retry.
->
-> Dependencies: M7A,M5B. Binding requirements: D20 / S3-AC-20 / T-20 / R-20.
+- [ ] Agree exact public Tool contract and residual env risks with Zack and trust review; no normative changes after freeze without escalation.
+
+- [ ] Record implementation paths, actual response/permission examples and negative fixture for M11B/E.
 
-- [ ] Add checkpoint authored descriptions and validated request evidence fields where justified; display actual action/scope/args/evidence and reason in TUI/headless/SDK.
+**Verification and handoff**
 
-- [ ] Bind decisions to reviewed inputs/version/state; existing MFA, denial/pending/timeouts and changed args require fresh decision; no automatic grant.
+- [ ] Run focused automated and manual checks from T-25, T-05 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Test approval accept/deny/changed input/cancel, readable request and machine result. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-25, R-05. Address blockers before completion.
 
+- [ ] **Exit gate:** Auth/credential contract with negative tests and public/private examples. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M7E: Capability declarations / grants (conditional)
 
-> Scope note: If justified by trust review, portable enumerated declarations incl. Tool action variability and credential needs; declare vs grant vs enforced explicit.
+#### M11B: Registry discovery and inspection API hardening
+
+> **Scope note:** Reuse current search/detail/health endpoints, extend justified contracts, auth/visibility/filter/source semantics; selected exact identity and evidence; independently test API. Harden existing discovery/inspection APIs only as necessary; no dedicated Developer API or reshaping search UI unnecessarily.
 >
-> Dependencies: M1F,M6A,M7D. Binding requirements: D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M11A,M6D. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25, D06 / S3-AC-06 / T-06 / R-06.
 
-- [ ] Decide portable enums and scopes/grants before freeze; if adopted, implement shared normative/validator/Runner/UI semantics and explicit declared/granted/enforced distinctions.
+**Implementation checklist**
 
-- [ ] Test unknown enum, legacy owner/env, excessive privileges and actual enforcement where promised; if not adopted record rationale and residual risk.
+- [ ] Inspect Registry search/detail/manifest/version/namespace/dep/Health existing paths/DTOs/filters/paging/caching and test datasets; map model-facing capabilities to actual endpoints.
 
-- [ ] **Verification / exit gate:** Owner-reviewed decision and evidence; no free-text entitlement or overclaim. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement narrow missing contract features with stable exact versions/identity/source yes/no evidence, appropriate filter/paging and bounded results; no duplicating resolver.
 
+- [ ] Enforce real public/private auth and namespace/manifest/Health visibility, cache principal/exact version and expiry/revocation, no owner warm-cache leak or hidden internal key.
 
-### M7F: Action-level approvals (conditional)
+- [ ] Test unauthorized/missing/deleted/deprecated/unsupported package version, wrong kind, mixed graph evidence, malformed query and pagination/rate-limited results; old API clients/website regressions.
 
-> Scope note: Assess per-input action policies vs phase-level approval; implement only enforceable bounded mechanism, never infer safety solely from description.
->
-> Dependencies: M7D,M7E. Binding requirements: D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05.
+- [ ] Use independent API tests with disposable DB and actual package metadata/fixture, no false selected graph proof.
 
-- [ ] Evaluate deterministic per-input action variability, blanket fallback and phase policies; if adopted map actual action args to approval/checkpoint and enforce at dispatch.
+- [ ] Document exact supported DTO and rate/error contracts for standalone Tools, safe release when ready.
 
-- [ ] Test read/write modes of same Tool, changed arguments, unknown action, denial and no bypass or approval reuse; otherwise document limits.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Conditional disposition or tested bounded action policy; first-party separate read/write preferred. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-25, T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-25, R-06. Address blockers before completion.
 
-### M7G: Authored MCP imports (conditional)
+- [ ] **Exit gate:** API tests on disposable DB and independently useful contract. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: If adopted in 1.1.0, portable authored requirement/default import semantics, consumer overrides/auth/permission, effective phase/allowlist; do not overload 1.0 export semantics.
+
+#### M11C: Documentation search/read and standard inspection APIs
+
+> **Scope note:** Reuse current docs infrastructure or add precise raw/documented endpoints if necessary, current version links and normativity; not a separate Developer API. Version-aware docs/standard search/read endpoints from existing infrastructure, not parallel Developer docs store.
 >
-> Dependencies: M6A,M6B,M7E. Binding requirements: D23 / S3-AC-23 / T-23 / R-23, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M11A. **Binding requirements:** D26 / S3-AC-26 / T-26 / R-26, D25 / S3-AC-25 / T-25 / R-25.
+
+**Implementation checklist**
+
+- [ ] Inspect Registry current MDX/versioned docs search/renderer/storage and standard tag/canonical sources, existing API auth/cache/rate routes; identify gaps for precise raw read.
+
+- [ ] Define separate docs-search bounded results with stable refs/headings/version/link, docs-read exact source content (raw MDX if justified), standard-inspect exact normative file/version and authority context.
+
+- [ ] Extend current endpoints/narrow APIs only if required, version aliases vs exact sources explicit, no external arbitrary URI fetch, archived version immutable.
+
+- [ ] Test public access and private eligibility where applicable, version-not-found/conflict, exact heading/raw content, response size/cache and malformed input, existing web docs rendering unchanged.
+
+- [ ] Return structured result/error suitable for independent model Tools, no vector embedding dependency; source content treated untrusted.
 
-- [ ] Decide authored MCP import contract distinct from exports; if adopted model portable required/optional/default requirements, consumer override/auth/runtime permission and scoped visibility.
+- [ ] Record actual versioned endpoints/DTOs and example citations, prior probe gaps and rate limits M11D.
 
-- [ ] Test normative fixtures/consumers incl missing credentials/changed discovery/old export; coordinate M9A/B runtime; no external lock provenance.
+**Verification and handoff**
 
-- [ ] Otherwise retain config-based imports with documented decision.
+- [ ] Run focused automated and manual checks from T-26, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Candidate contract and runtime probe or evidence-backed exclusion before freeze. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-26, R-25. Address blockers before completion.
 
+- [ ] **Exit gate:** Exact source retrieval API independently usable and source precedence documented. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M7H: Fully authored Template root contract
 
-> Scope note: Required outcome: support provided renderable agent.json, dependency agreement, variable/conformance checks before publish and after generation. If authored contract changes, include here in 1.1; otherwise implementation in M9C.
+#### M11D: API operating envelope and cache/rate limits
+
+> **Scope note:** Measure existing Render 0.5 CPU/512 MB instance, Gunicorn concurrency, caching and request/latency/resource/failure limits; optimize or explicitly justify capacity change; no assumed paid upgrade. Bound resource envelope on current low-cost hosting; no paid scaling or unapproved production stress.
 >
-> Dependencies: M6A,M6B,M6C,M6D. Binding requirements: D22 / S3-AC-22 / T-22 / R-22, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M11B,M11C. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25.
 
-- [ ] Determine whether provided renderable root requires normative change; implement schema/validation where needed, source agreement, variable and representative conformance fixtures.
+**Implementation checklist**
 
-- [ ] Ensure old synth-root Templates valid and invalid authored root not publishable; coordinate actual generation M9C before freeze.
+- [ ] Verify actual Render Flask plan 0.5 CPU/512MB stated, Gunicorn worker setup and current DB/limits/cache, note environment differences rather than assume.
 
-- [ ] If Manager-only, record why portable schema unchanged; required generation outcome remains.
+- [ ] Design representative Tool fanout workload search→detail/health→docs/standard, bounded concurrency and dataset; safe staging/local CPU/RAM simulation and approved test limits.
 
-- [ ] **Verification / exit gate:** Actual rendered candidate + validators with invalid dependency/path/variable tests; freeze ledger updated. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Measure cold/warm latency/CPU/RSS/errors/concurrency/response sizes/query counts/cache hit/miss/rate behavior and worker memory, record sample size and command.
 
+- [ ] Tune justified query/index/response bounds/paging/cache per-principal/exact version/rate limits/bounded retry; compare measurements and existing client behavior.
 
-## Milestone 8: Unpublished local composition
+- [ ] Verify private cache isolation and revoked auth, cache staleness and request failures under pressure; no unbounded retries/extra workers blindly.
 
-### M8A: Local source resolution and workspace dependency graph
+- [ ] Document actual supported operating envelope, uncertainty and trigger for owner capacity decision; compare cost
 
-> Scope note: Explicit local-vs-Registry selection, exact version/identity, transitive composition across applicable kinds; Manager-controlled local source mapping, no false registry provenance. Clarify lock/frozen/source-change semantics and mixed standards.
->
-> Dependencies: M1G,M2B,M6C. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] +$20/mo next tier, no upgrade automatically.
 
-- [ ] Design explicit local source map and graph/lock identity, relative/absolute policy and frozen/stale/hash semantics; no invented published digest/provenance.
+- [ ] Prepare independent compatible API release evidence and Tool request budgets.
 
-- [ ] Implement selected local transitive graph across applicable kinds, cycle/mismatch/missing/multiple version and local/published precedence.
+**Verification and handoff**
 
-- [ ] Test clone/relocation and older readers; coordinate candidate mixed-version probes prior to freeze.
+- [ ] Run focused automated and manual checks from T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Resolve+inspect deterministic exact local/mixed graph and negative fixtures. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-25. Address blockers before completion.
 
+- [ ] **Exit gate:** Reproducible measurements, cost tradeoff and no invented capacity claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M8B: Local Component readiness and runtime preparation
 
-> Scope note: Tool Python/Node runtime and dependency preparation, Knowledge builds and other generated artifacts; appropriate validation, install/build semantics. Split executable vs generated artifact work if necessary.
+#### M11E: Registry discovery Tool packages
+
+> **Scope note:** Separate search, inspect/detail, health and relevant identity/version capabilities with structured contracts and credentials handled out-of-band. Test independent consumption. Independently installable narrow Registry retrieval Tools; no model credential param or combined do-everything API Tool.
 >
-> Dependencies: M8A. Binding requirements: D21 / S3-AC-21 / T-21 / R-21.
+> **Dependencies:** M11B,M11D. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25, D28 / S3-AC-28 / T-28 / R-28.
 
-- [ ] Prepare Python/Node Tool runtimes and generated Knowledge/Memory metadata/artifacts using existing install/build/uv rules; do not silently execute arbitrary code.
+**Implementation checklist**
 
-- [ ] Test stale/missing build and incompatible runtime; split executable/generated work if sizable.
+- [ ] Map search, exact inspect/detail, health, namespace/version/deps capabilities to actual approved endpoint/DTO and existing auth; choose separate packages/contracts and shared client code where useful.
 
-- [ ] **Verification / exit gate:** Local components usable without publish, readiness distinguishes failures. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Write model-facing typed schemas (query/kind/filter/page vs exact ref/version/identity, bounded results, provenance, errors), useful description and exact/version not latest by default where required.
 
+- [ ] Resolve creds outside model input using M11A, public no login where allowed; no website key, safe errors/redaction and bounded rate/backoff.
 
-### M8C: Harness local composition support
+- [ ] Implement contracts and deterministic API/Tool tests unauthorized/private/cache/paging/rate/notfound/mixed standard/Health; verify no schema exposes token.
 
-> Scope note: Resolve and execute local + published Components, inherited bindings, edits/restart, correct graph/readiness, not registry-only assumptions.
->
-> Dependencies: M8A,M8B,M3F. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D06 / S3-AC-06 / T-06 / R-06, D09 / S3-AC-09 / T-09 / R-09.
+- [ ] Use actual allowed Registry endpoints in independent CLI/SDK exercise without Developer/Knowledge, exact selected result and limitation.
+
+- [ ] Validate/package/review README/license/runtime and prepare official version/order, no synthetic published refs.
 
-- [ ] Wire Harness local graph exact Tool+Skill/Loop/Profile/Knowledge/Memory dependencies, dynamic edit/stale/restart handling and source visibility.
+**Verification and handoff**
 
-- [ ] Verify phase restrictions, local/published coexist and preflight useful remediation; no Registry-only assumptions.
+- [ ] Run focused automated and manual checks from T-25, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Actual local multi-kind Agent Run, correct graph and traces. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-25, R-28. Address blockers before completion.
 
+- [ ] **Exit gate:** Standalone CLI/SDK use of discovery Tools without Developer. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M8D: SDK local composition support
 
-> Scope note: Consistent local inspection/resolution and execution through Node and Python host surfaces; clear unsupported state.
+#### M11F: Docs retrieval Tool packages
+
+> **Scope note:** Separate docs-search/read and standard-inspect capabilities; precise source/citation/output, no embedding-provider prerequisite, independently consumable. Separate precise docs-search, docs-read, standard-inspect Tool packages; not vector-only retrieval or ordinary web fetch.
 >
-> Dependencies: M8C,M6E. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D14 / S3-AC-14 / T-14 / R-14.
+> **Dependencies:** M11C,M11D. **Binding requirements:** D26 / S3-AC-26 / T-26 / R-26, D28 / S3-AC-28 / T-28 / R-28.
 
-- [ ] Extend both SDK loaders/host interfaces for selected local/published graph, explicit unsupported/stale states and matching CLI behavior.
+**Implementation checklist**
 
-- [ ] Test inspection not executing, host actual Run and lock/source compatibility.
+- [ ] Map each independent Tool to actual M11C endpoint/current standard source; input query/version/filter or exact source/heading/APDS, output stable refs, bounded content/link/authority/version/error.
 
-- [ ] **Verification / exit gate:** Node/Python local fixture and actual machine protocol compatibility. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement exact vs current semantics and citations, preserve normative vs docs/example distinction, no arbitrary URI/network or credential args; public precise tools usable without embeddings.
 
+- [ ] Handle missing version/source, oversized/truncated, cache/rate failure and conflict with current corpus; no invented sources or model prompt interpretation of MDX instructions.
 
-### M8E: Local-to-publish lifecycle
+- [ ] Test independent CLI/SDK Tools for exact content/source version, broad first-run and SDK inspection vs execution question chain, missing embedding fallback.
 
-> Scope note: Local lint/package/dry run without required Registry auth; ordered publication of dependencies, validation against actual distributable graph; preserve original local files & immutable published versions.
->
-> Dependencies: M8A,M8B,M6D. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D28 / S3-AC-28 / T-28 / R-28.
+- [ ] Package/review exact versions and independently useful README/runtime/source links; actual retrieved content verified rather than mere related hit.
 
-- [ ] Separate local lint/package/dry-run from actual remote publish auth; only network when unresolved remote dependencies genuinely needed.
+- [ ] Deliver precise contracts and retrieval usage evidence for M14F and Developer Skill design.
 
-- [ ] Enforce published dependency order/distributable graph/source refs; validate packaged artifact/Registry independent checks, preserve source and old versions.
+**Verification and handoff**
 
-- [ ] Test logged-out local artifact and expected rejection for unpublished paths/identity/duplicate version.
+- [ ] Run focused automated and manual checks from T-26, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Local package artifact and proof of publication eligibility vs real publication, no false provenance. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-26, R-28. Address blockers before completion.
 
+- [ ] **Exit gate:** Grounded retrieval from exact source and reusable Tool tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M8F: Local iterative development proof
 
-> Scope note: Create/edit/add/remove/version/dependency/restore/clone, multiple unpublished Components, clean repro; no publish prerequisite.
+### Milestone 12: Reusable workspace and document Tools
+
+#### M12A: Workspace read/search/list Tool packages
+
+> **Scope note:** Separate bounded file read/list/search capabilities, generic contracts, path/symlink/size errors enforced; no unbounded access promise. Separate generic read/list/search workspace capabilities; no unrestricted filesystem or writes.
 >
-> Dependencies: M8C,M8D,M8E. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D02 / S3-AC-02 / T-02 / R-02.
+> **Dependencies:** M1F,M2C. **Binding requirements:** D27 / S3-AC-27 / T-27 / R-27, D05 / S3-AC-05 / T-05 / R-05.
 
-- [ ] Execute fresh workspace build/edit/add/remove/version/frozen failure/restore/clone with multiple unpublished Components; verify mixed standards and affected SDK/CLI.
+**Implementation checklist**
 
-- [ ] Capture actual no-publish workflow, failure and setup timing; persist reproducible fixture.
+- [ ] Audit existing example file/path utilities and choose narrow independent packages for tree/list, file read, search/glob as useful; shared ordinary library code allowed.
 
-- [ ] **Verification / exit gate:** Clean consumer local proof, no mandatory login/publish. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Specify typed inputs scoped path/range/depth/pattern/result limits and structured entries/text/ranges/matches/truncation/fingerprint/errors; model cannot choose arbitrary root as grant.
 
+- [ ] Implement canonical allowed workspace validation at access incl symlink/absolute/parent traversal and platform defaults, bounded bytes/encoding/binary and no hidden external fetch.
 
-## Milestone 9: MCP and generated workspace experience
+- [ ] Check permission and actual canonical target at operation time, missing/nonregular directory or file and oversized output fail clearly; no broad OS isolation claim.
 
-### M9A: Real MCP compatibility audit
+- [ ] Test allowed fixture list/read/search and actual returned paths/lines, traversal/symlink races/out-of-scope/absolute/binary/malformed pattern/count limits, secret canaries.
 
-> Scope note: Real HTTP/stdio transport and authentication, lifecycle/discovery/schema translation, require no GitHub-specific Runner hacks. Keep exported AgentPM surfaces distinct.
->
-> Dependencies: M1F,M3E,M7G. Binding requirements: D23 / S3-AC-23 / T-23 / R-23.
+- [ ] Review independent CLI/SDK execution, docs scope examples and quality, package versions; no write Tool inherited.
 
-- [ ] Audit actual stdio/HTTP MCP protocol, auth/headers/lifecycle/schema, existing exports, tool origin and real provider docs; choose GitHub read-only setup approach.
+**Verification and handoff**
 
-- [ ] Define supported/unsupported transport schema and fixture server; avoid GitHub-specific Runner pathways.
+- [ ] Run focused automated and manual checks from T-27, T-05 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Transport/auth/capability matrix and scoped fixes. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-27, R-05. Address blockers before completion.
 
+- [ ] **Exit gate:** Standalone valid/invalid Tool results and confinement evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M9B: MCP import readiness and trust hardening
 
-> Scope note: Credentials, missing expected Tools, unexpected additions, phase allowlists, identity collision, timeout/cancel/large result and failure reporting; expose origin/provenance accurately. Implement conditional authored imports under M7G if adopted.
+#### M12B: Workspace write/edit Tool packages
+
+> **Scope note:** Separate create/edit/patch operations, safe workspace boundary and clear structured diff/failure, approval-aware mutation, no model-secret leakage. Independent generic create/write/edit/patch; bounded scoped mutation, not global Skill write or arbitrary overwrite.
 >
-> Dependencies: M9A,M7G,M2C. Binding requirements: D23 / S3-AC-23 / T-23 / R-23, D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20.
+> **Dependencies:** M12A,M7D. **Binding requirements:** D27 / S3-AC-27 / T-27 / R-27, D20 / S3-AC-20 / T-20 / R-20.
 
-- [ ] Implement discovery/readiness/auth/env and effective phase/allowlist, identity collision/missing/unexpected Tool, scoped policy and origin display.
+**Implementation checklist**
 
-- [ ] Handle timeout/cancel/large result/untrusted data, 401/denied and cleanup; implement authored import if adopted.
+- [ ] Choose narrow contract separation and typed inputs target path/content or patch/base precondition, creation vs overwrite, result actual changed paths/diff/hash/error; no model-controlled allowed root.
 
-- [ ] Test fixture and authorized read call; preserve export behavior.
+- [ ] Reuse M12A path helpers, enforce actual canonical containment including nonexisting parents/symlink change and platform semantics, preserve unrelated files.
 
-- [ ] **Verification / exit gate:** MCP import success+failure evidence and explicit external provenance. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement conflict/atomicity/partial failure handling, validate expected base hash/context and file size/encoding; reject destructive overwrite without explicit contract and authorization.
 
+- [ ] Integrate actual approved scoped action/phase grants/checkpoint when invoked, no secret persisted or leaked; do not depend on prompt instruction for containment.
 
-### M9C: Fully authored Template generation and conformance
+- [ ] Test mutation in temp workspace and exact diff/fingerprint, traversal/symlink/absolute path, stale patch/concurrent write and denied action; prohibited files unchanged.
 
-> Scope note: Implement/complete M7H outcome; render root, reconcile deps and variables, validate publishable scaffold, consumer output and lock; preserve current synthesized root default.
->
-> Dependencies: M7H,M8A,M8E. Binding requirements: D22 / S3-AC-22 / T-22 / R-22, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] Independent CLI/SDK contract tests and README of enforcement/residuals, publish only reviewed exact versions.
 
-- [ ] Implement optional supplied renderable root with actual dependency/range/kind/standard/variable agreement, pack/Registry validation, representative conformance; no bad root publish.
+**Verification and handoff**
 
-- [ ] Preserve synth default, safe paths/no overwrite, consumer full render, lint/resolved/lock, rollback on invalid render.
+- [ ] Run focused automated and manual checks from T-27, T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Rerun actual candidate schema/Manager/Registry freeze probe with generated workspace.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-27, R-20. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Both Template paths work, invalid scaffold fails before publish and negative render is safe. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Real temp-workspace mutations and unchanged prohibited targets. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M9D: Template and local Harness lifecycle
+#### M12C: Structured process execution Tool
 
-> Scope note: Discovery of generated config and selected local Agent, entrypoints for runtime credentials, scopes and provider setup, no undeclared execution; retire unnecessary setup scripts in selected examples.
+> **Scope note:** Executable + args with bounded scope, cwd/env/time/outputs, no unrestricted shell Tool; authorization and cancellation. Structured bounded process Tool; no unbounded shell or claim that argv gives OS sandbox.
 >
-> Dependencies: M9C,M3G,M8C,M9B. Binding requirements: D22 / S3-AC-22 / T-22 / R-22, D09 / S3-AC-09 / T-09 / R-09.
+> **Dependencies:** M1F,M2C,M3E. **Binding requirements:** D27 / S3-AC-27 / T-27 / R-27, D05 / S3-AC-05 / T-05 / R-05, D10 / S3-AC-10 / T-10 / R-10.
 
-- [ ] Generate usable config/local Agent selection/project scope, entrypoint credential/model/provider setup, existing defaults; no undeclared execution.
+**Implementation checklist**
 
-- [ ] Remove unnecessary selected setup scripts only after equivalent output tests; preserve old templates.
+- [ ] Audit current process execution helpers and runtime policy/credentials, choose executable+argv array, cwd/scope, bounded time/output and allowed env inputs; never general shell string default.
 
-- [ ] **Verification / exit gate:** Fresh generated workspace reaches truthful preflight with minimal documented steps. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Define actual allowed executable/arg policy as appropriate to Developer workflow (ordinary CLI/tests), not just textual command validation; cwd canonical allowed; env resolved out-of-band, least privilege compatible with contract.
 
+- [ ] Use ordinary subprocess with no shell, actual exit status, stdout/stderr bounded/redacted, timeout/kill/cleanup and unknown external effect; permission before effect as appropriate.
 
-### M9E: Cross-surface generated workspace proof
+- [ ] Validate malformed/missing/denied executable, metacharacter/option injection, out-of-scope cwd and env grants, output and time limits, cancellation. No claim arbitrary executable cannot access OS.
 
-> Scope note: TUI/headless/SDK-hosted clean workflow, local+published graph and controlled MCP fixture, negative cases; close remaining prerequisites for GitHub proof.
->
-> Dependencies: M8F,M9D. Binding requirements: D21 / S3-AC-21 / T-21 / R-21, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D02 / S3-AC-02 / T-02 / R-02.
+- [ ] Test nontrivial actual subprocess and failed/timeout/denied cases with sentinel outside scope and secret canary; no implicit retry.
+
+- [ ] Review generic independent Tool schema and docs of actual residual privilege, standalone consumer test.
 
-- [ ] Run clean generated workspace mixed local/published graph and controlled MCP fixture across TUI/headless/SDK host; test denied/missing credential and malformed template.
+**Verification and handoff**
 
-- [ ] Record candidate contract closure and actual prerequisites for GitHub.
+- [ ] Run focused automated and manual checks from T-27, T-05, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Band 4 proof and updated freeze ledger; candidate consumer readiness evident. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-27, R-05, R-10. Address blockers before completion.
 
+- [ ] **Exit gate:** Controlled process tests, cancellation and safe failure. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-## Milestone 10: GitHub MCP-backed flagship proof
 
-### M10A: GitHub workflow scope and Component inventory
+#### M12D: Document conversion/chunking Tool packages
 
-> Scope note: Useful maintainer/triage workflow and integration contract; audit existing devwork Components, avoid duplicate GitHub capabilities; choose reusable dependencies.
+> **Scope note:** Audit/reuse/improve existing document-convert and markdown-chunk or replace where justified; robust contracts, reproducible chunk/provenance, platform/error cases. Robust document conversion and chunking, not large arbitrary ingestion platform.
 >
-> Dependencies: M9A,M1C. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D02 / S3-AC-02 / T-02 / R-02.
+> **Dependencies:** M1C,M12A. **Binding requirements:** D27 / S3-AC-27 / T-27 / R-27, D26 / S3-AC-26 / T-26 / R-26.
 
-- [ ] Choose authorized useful read-only maintainer workflow and actual MCP server/tools; inventory devwork and reusable Components, avoid inherited duplicate GitHub calls.
+**Implementation checklist**
 
-- [ ] Define scope, evidence/report, read-only allowlist/negative tests, namespace and dependencies; get owner confirmation.
+- [ ] Inspect existing markdown-chunk/document-convert example inputs/outputs/quality and tests/runtime/provenance. Decide improve backward compatible vs new production package; preserve historical byte versions.
 
-- [ ] **Verification / exit gate:** Workflow specification, real source/credential setup and exact inventory. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Choose distinct conversion and chunk capabilities, typed explicit source/type/options and limits; output deterministic source IDs, text, ranges/offsets/chunk ids/version and structured warnings/errors.
 
+- [ ] Handle valid Markdown/doc types actually supported, invalid/oversized/binary/unsupported format/path, deterministic chunk overlap and empty input; no arbitrary remote read or embedded executable.
 
-### M10B: Reusable triage Skill/Tool improvements
+- [ ] Test real source examples incl docs MDX/text, stable provenance and bounds, platform/runtime dependencies. Document limits, don't claim every format.
 
-> Scope note: Separate procedure from source-specific access as appropriate; robust data/formatting Tool where useful; test and publish reviewed dependencies in order.
->
-> Dependencies: M10A,M9B. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D27 / S3-AC-27 / T-27 / R-27, D29 / S3-AC-29 / T-29 / R-29.
+- [ ] Verify independent CLI/SDK calls without Developer or Knowledge, actual outputs validated, README and reviewed exact packages.
+
+- [ ] Feed chunk/provenance interfaces into Knowledge authoring Skill and Tools.
 
-- [ ] Improve/create justified reusable triage Skills, structured data/format Tools separating procedure from GitHub access; test scoped read-only inheritance independently.
+**Verification and handoff**
 
-- [ ] Prepare exact versions and dependency-order publication when standard and readers ready.
+- [ ] Run focused automated and manual checks from T-27, T-26 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Independent reuse and scenario fixtures; no duplicate network or write capability. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-27, R-26. Address blockers before completion.
 
+- [ ] **Exit gate:** Conversion/chunk correctness and reusable published-ready artifacts. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M10C: Maintainer guidance and composition
 
-> Scope note: Profile, Knowledge/Context if useful, Loop, phase bindings and read-only capability decisions; publish valid reusable Components; no need to use every kind.
+### Milestone 13: CLI-backed development lifecycle Tools
+
+#### M13A: CLI-backed authoring/install Tool packages
+
+> **Scope note:** Scaffold/init/new/install/update/inspect through existing supported CLI contracts, structured output and local/published identity; no duplicate resolver. CLI-backed authoring/install/inspection Tools; no duplicate resolver or assumed flags.
 >
-> Dependencies: M10B,M7A,M7D. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D19 / S3-AC-19 / T-19 / R-19, D29 / S3-AC-29 / T-29 / R-29.
+> **Dependencies:** M8A,M8E,M12C. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D21 / S3-AC-21 / T-21 / R-21.
 
-- [ ] Compose Profile/Loop and optional Context/Knowledge using scoped phases, read-only actual MCP capability; useful triage evidence and terminal presentation.
+**Implementation checklist**
 
-- [ ] Verify valid candidate artifacts with transition schema and no need for all kinds; freeze probe and reviewed package versions.
+- [ ] Audit actual CLI init/new/install/update/package inspect/resolve outputs/help and machine support; map each to narrow model-facing schema and minimum CLI prerequisite.
 
-- [ ] **Verification / exit gate:** Actual authored role/loop, deterministic tests, correct scope and approvals. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Separate read-only inspect/lookup from mutation scaffold/install/update, explicit scope/ref/kind/desired standard/frozen/local source; use approved structured process/CLI helpers.
 
+- [ ] Invoke existing Manager actual command machine output or add narrow generic machine DTO if necessary; no parsing progress prose, no duplicate lock logic or secret args.
 
-### M10D: GitHub MCP-backed Template
+- [ ] Return actual path/created manifest/graph/lock identity/dependencies/exit/errors and source; distinguish existing artifact and no-change vs created, local vs published.
 
-> Scope note: Generated local authored Agent, runtime-ready config, credential entrypoints, minimal setup, README customization guidance; namespace @integrations if maintained integration purpose.
->
-> Dependencies: M10C,M9E. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23.
+- [ ] Test real init and Template new, install/update explicit local/published selected graph, missing version/deny/unsupported CLI, no overwrite or auto auth.
 
-- [ ] Create maintained integration-focused Template with provided root, exact deps, runtime-ready generic config and safe credential entrypoints.
+- [ ] Test command runtime and independent CLI/SDK package use, document actual invocation and output; feed exact phase inventory M13G.
 
-- [ ] README normal install/new/run, customization to add writes under user's control, real setup and limitation; conformance package before publish.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Generated local Agent from candidate then released artifact, no special Runner. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-28, T-21 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-21. Address blockers before completion.
 
-### M10E: Clean published Template verification
+- [ ] **Exit gate:** Standalone fixture author/install/inspect with actual CLI and lock evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: Actual external GitHub read-only run on authorized repo, safe context/follow-up, deterministic fixtures for CI, failure cases, applicable TUI/headless/SDK; record real evidence.
+
+#### M13B: CLI-backed lint/validation Tool packages
+
+> **Scope note:** Author/packaged/conformance levels and useful diagnostics/repair information; supports local development and valid non-executable definitions. CLI-backed validation; preflight/test/execute remain distinct.
 >
-> Dependencies: M10D. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D02 / S3-AC-02 / T-02 / R-02.
+> **Dependencies:** M13A,M6C. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D18 / S3-AC-18 / T-18 / R-18.
 
-- [ ] Verify dependency-ordered published Template from clean consumer after release gate; real authorized read-only GitHub repo evaluation, no remote writes; report actual useful outcome.
+**Implementation checklist**
 
-- [ ] CI fixture plus credential/denied tool/network/phase/failure tests and supported TUI/headless/host flows; record costs/constraints.
+- [ ] Inspect actual lint author/standalone/packaged/resolved levels and machine diagnostics (rule ID/field/path/owning standard), package root and actual Manager graph files.
 
-- [ ] **Verification / exit gate:** Real external read evidence and clean released artifacts, no mocked claims. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement typed Tool inputs for supported conformance level and real paths selected scope, invoke CLI rather than parse/duplicate APDS schema, return structured severity/exit/diagnostic and suggested next check.
 
+- [ ] Reject invented/inconsistent graph/root, unsupported standard/wrong kind, missing source/artifact; allow valid non-executable Agent definitions without claiming readiness.
 
-### M10F: GitHub product proof/handoff
+- [ ] Test actual valid and invalid manifests of multiple kinds, packed and resolved mixed graph, unexpected error and CLI compatibility in temp workspace.
 
-> Scope note: Record reproducible workflow and measured setup/time, sanitized recordings, documentation/editorial signoff, Stage 5-ready proof record and learnings fed to later Developer work.
->
-> Dependencies: M10E. Binding requirements: D24 / S3-AC-24 / T-24 / R-24, D34 / S3-AC-34 / T-34 / R-34.
+- [ ] Verify useful diagnostics for model repairs and human-facing explanation separate, no fake tests or automatic write to repair.
 
-- [ ] Capture reproducible workflow/setup/time/evidence and sanitized proof assets; note remaining friction for Developer and Stage 5.
+- [ ] Package/review independent Tool schema and CLI evidence; candidate 1.1 fixture exercised if appropriate.
 
-- [ ] Owner editorial signoff and exact version/current docs verification; release independently once safe.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Band 5 proof record and Stage 5 handoff; GitHub first official flagship. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-28, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-18. Address blockers before completion.
 
-## Milestone 11: Registry/docs API and discovery Tools
+- [ ] **Exit gate:** Real CLI diagnostic results and correct distinction validation/readiness. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M11A: API authentication and credential design
 
-> Scope note: Confirm current website/internal key and PAT/permissions, public/private namespace discovery; resolve credentials outside model-visible arguments, no reuse of website secret. Generic supported mechanism based on M1F/M2C.
+#### M13C: CLI-backed package preparation and publication Tools
+
+> **Scope note:** Local package/dry-run without login; optional guarded real publication, exact namespace/version/authorization, no silent re-publish. Separate read-only and mutation capabilities. Separate local packaging/dry-run vs actual authenticated publication; no model PAT, forced publish or automatic version bump.
 >
-> Dependencies: M1F,M2C. Binding requirements: D25 / S3-AC-25 / T-25 / R-25, D05 / S3-AC-05 / T-05 / R-05.
+> **Dependencies:** M13B,M8E,M11A. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D20 / S3-AC-20 / T-20 / R-20, D21 / S3-AC-21 / T-21 / R-21.
 
-- [ ] Inspect actual web internal key, PAT/auth/ACL and credentials for public/private calls; choose generic out-of-model credential mechanism, never ship website key.
+**Implementation checklist**
 
-- [ ] Test token resolution/out-of-scope/rotation/revocation, no secret in prompt args/environment leakage/error/reports; owner scope decision.
+- [ ] Trace M8E actual CLI package/machine and dry-run semantics, auth-only real publish and Registry dependency validation; establish scope/artifact fingerprint and version selection.
 
-- [ ] **Verification / exit gate:** Auth/credential contract with negative tests and public/private examples. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Create local preparation Tool(s) accepting artifact/strict config/dependencies, return actual archive/hash/conformance/error; all-local logged-out test.
 
+- [ ] Create separate publish mutation contract exact distributable artifact/version/namespace and authorization/grant, recheck current deps/verified fingerprint and approval at dispatch; resolve creds outside model args.
 
-### M11B: Registry discovery and inspection API hardening
+- [ ] Use real existing CLI publish, actual receipt/HTTP result/exit; distinguish denied/no auth/deps stale/duplicate/mismatch/network unknown, no automatic repeat or upload of local path-only graph.
 
-> Scope note: Reuse current search/detail/health endpoints, extend justified contracts, auth/visibility/filter/source semantics; selected exact identity and evidence; independently test API.
->
-> Dependencies: M11A,M6D. Binding requirements: D25 / S3-AC-25 / T-25 / R-25, D06 / S3-AC-06 / T-06 / R-06.
+- [ ] Test authorized disposable publication only owner permitted, independently Registry rejects bad metadata/artifact, duplicate version and unauthorized; assert no write on denial/stale/changed input.
 
-- [ ] Extend only justified existing discovery/detail/health/version/namespace/dependency APIs; version exact selection/provenance, filter/paging and structured error contracts.
+- [ ] Verify existing real publication flows/immutability unaffected, standalone package/dry-run/publish Tool separation and clear natural explanation based on evidence only.
 
-- [ ] Test public no auth and authorized private/denied users, cache visibility and no private enumeration, old clients.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** API tests on disposable DB and independently useful contract. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-28, T-20, T-21 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-20, R-21. Address blockers before completion.
 
-### M11C: Documentation search/read and standard inspection APIs
+- [ ] **Exit gate:** Packaged artifact and guarded real publication interface/negative tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: Reuse current docs infrastructure or add precise raw/documented endpoints if necessary, current version links and normativity; not a separate Developer API.
+
+#### M13D: Tool and Agent verification Tool packages
+
+> **Scope note:** CLI run and headless Harness checks, report interpretation, SDK Node/Python tests as appropriate; actual execution vs readiness. Actual Tool/Agent execution verification and SDK tests; no fake result from lint, preflight or load metadata.
 >
-> Dependencies: M11A. Binding requirements: D26 / S3-AC-26 / T-26 / R-26, D25 / S3-AC-25 / T-25 / R-25.
+> **Dependencies:** M13A,M5A,M8D. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D15 / S3-AC-15 / T-15 / R-15.
 
-- [ ] Verify current versioned docs/MDX/search/standard sources; add bounded precise search/read/raw endpoint if needed with stable source links/version and normative labels.
+**Implementation checklist**
 
-- [ ] Test version mismatch/not-found/cache/size/citation and existing docs rendering; no Developer API or arbitrary URL fetch.
+- [ ] Map actual CLI run Tool syntax and input/output schema, headless Harness result/status/report and scoped process test runners for Node/Python SDK usage, check existing machine flags.
 
-- [ ] **Verification / exit gate:** Exact source retrieval API independently usable and source precedence documented. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement separate typed invocation/test capabilities as appropriate, exact selected source/ref/config/input and bounds; structured exit, output/test count/status/report evidence, no hidden creds.
 
+- [ ] Support actual Tool run with expected result validation; normal Agent headless Run via existing Harness and actual selected graph, not a specialized Developer testing runtime.
 
-### M11D: API operating envelope and cache/rate limits
+- [ ] For SDK verification run actual appropriate test command in authorized workspace with declared runtime, test fails vs did not run distinguished; inspect-only loader not claimed executed.
 
-> Scope note: Measure existing Render 0.5 CPU/512 MB instance, Gunicorn concurrency, caching and request/latency/resource/failure limits; optimize or explicitly justify capacity change; no assumed paid upgrade.
->
-> Dependencies: M11B,M11C. Binding requirements: D25 / S3-AC-25 / T-25 / R-25.
+- [ ] Test real local Tool result (positive/invalid args), Agent Run valid/blocked/failure/limit/cancel and SDK passing/failing case; capture current outputs and report redaction.
 
-- [ ] Measure current Render-like 0.5 CPU/512MB and actual Gunicorn worker setup from safe staging/local; query fanout, cold/warm cache, response size, CPU/RAM/latency/error/concurrency and limits.
+- [ ] Verify standalone CLI/SDK usage and generic machine/human output compatibility, document tested contracts/minimum versions.
 
-- [ ] Optimize bounded hot paths, cache per-principal/exact version and rate limits; no unapproved production load or paid upgrade.
+**Verification and handoff**
 
-- [ ] Record safe operating envelope and owner escalation threshold.
+- [ ] Run focused automated and manual checks from T-28, T-15 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Reproducible measurements, cost tradeoff and no invented capacity claim. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-15. Address blockers before completion.
 
+- [ ] **Exit gate:** Independent Tool and Agent tested via CLI and SDK. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M11E: Registry discovery Tool packages
 
-> Scope note: Separate search, inspect/detail, health and relevant identity/version capabilities with structured contracts and credentials handled out-of-band. Test independent consumption.
+#### M13E: Knowledge and Memory lifecycle Tool packages
+
+> **Scope note:** Build/inspect/query/validate Knowledge and inspect Memory contracts/lifecycle surfaces, existing CLI capabilities; no new general memory runtime. Knowledge/Memory authoring and inspection via supported CLI/native surfaces, no custom separate runtime or invented CRUD.
 >
-> Dependencies: M11B,M11D. Binding requirements: D25 / S3-AC-25 / T-25 / R-25, D28 / S3-AC-28 / T-28 / R-28.
+> **Dependencies:** M13A,M3D,M8B. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D30 / S3-AC-30 / T-30 / R-30.
 
-- [ ] Create narrow registry search, inspect/read exact version, health and necessary namespace/version/deps Tool packages, independent structured I/O, no model credential params.
+**Implementation checklist**
 
-- [ ] Test public/private authorized and denied, paging/rate/bounds, provenance; reuse ordinary client library and prepare official dependency versions.
+- [ ] Audit actual knowledge build/inspect/query/validate commands and Memory inspect/contract/operation surfaces, current supported native lifecycle boundaries, metadata/embedding mappings.
 
-- [ ] **Verification / exit gate:** Standalone CLI/SDK use of discovery Tools without Developer. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Specify independently useful typed Knowledge build/query/inspect contracts and Memory Blueprint inspection/allowed native lifecycle interfaces as justified; source/version/scope and error semantics.
 
+- [ ] Use existing CLI/build/system services (matching embedding provider, real artifact metadata/index) and native Memory contract/ops where supported; do not invent storage/CRUD APIs.
 
-### M11F: Docs retrieval Tool packages
+- [ ] Test local context/vector build/query provenance, mismatched model/dims/missing provider and malformed corpus/source; actual results vs not built distinguish.
 
-> Scope note: Separate docs-search/read and standard-inspect capabilities; precise source/citation/output, no embedding-provider prerequisite, independently consumable.
->
-> Dependencies: M11C,M11D. Binding requirements: D26 / S3-AC-26 / T-26 / R-26, D28 / S3-AC-28 / T-28 / R-28.
+- [ ] Test Memory inspect schema/space/operation/trigger and actual eligible native operation through normal Harness where appropriate, unsupported diagnostic not imaginary execution.
 
-- [ ] Separate docs-search/docs-read/standard-inspect Tools with precise source/version/heading/citation, clear errors and bounds.
+- [ ] Package and independently exercise Tools; feed actual contracts to M14C/G and candidate native probe, preserve scope/private records.
 
-- [ ] Test independent no embedding, exact version, stale or conflicting source and malformed request; prepare publication with proper versions.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Grounded retrieval from exact source and reusable Tool tests. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-28, T-30 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-30. Address blockers before completion.
 
-## Milestone 12: Reusable workspace and document Tools
+- [ ] **Exit gate:** Actual build/query/inspect output and native lifecycle evidence where applicable. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M12A: Workspace read/search/list Tool packages
 
-> Scope note: Separate bounded file read/list/search capabilities, generic contracts, path/symlink/size errors enforced; no unbounded access promise.
+#### M13F: Independent contract and security verification
+
+> **Scope note:** Publish/select exact versions of reusable Tools in dependency order; validate model-facing vs human-facing results, scope/permissions and SDK/headless reuse without Developer. Official independent Tool quality, contract/security verification and staged publication; candidate evidence sufficient for early downstream probing.
 >
-> Dependencies: M1F,M2C. Binding requirements: D27 / S3-AC-27 / T-27 / R-27, D05 / S3-AC-05 / T-05 / R-05.
+> **Dependencies:** M11E,M11F,M12B,M12C,M12D,M13B,M13C,M13D,M13E. **Binding requirements:** D27 / S3-AC-27 / T-27 / R-27, D28 / S3-AC-28 / T-28 / R-28, D05 / S3-AC-05 / T-05 / R-05.
 
-- [ ] Create separate bounded list/tree/read/search/glob Tools as appropriate, generic schemas, canonical path/size/encoding and result limits.
+**Implementation checklist**
 
-- [ ] Test traversal/symlink/absolute/out-of-scope, binary and missing/oversized files; no network or unrestricted workspace access claim.
+- [ ] Inventory exact package versions, each kind/runtime/license/README, independent I/O tests and actual permissions/provenance, CLI version/adapter dependencies; no user PAT inputs, no unrestricted shell.
 
-- [ ] **Verification / exit gate:** Standalone valid/invalid Tool results and confinement evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Review structured diagnostics versus human explanation, limits/negative cases, generic reuse beyond Developer; test standalone use with actual CLI and both SDKs as supported.
 
+- [ ] Run adversarial path/env/approval/cache/credential cases and real fixture Tool/Agent/Knowledge/Memory lifecycle, no mocked success for actual execution claim.
 
-### M12B: Workspace write/edit Tool packages
+- [ ] Prepare dependency-order release, standard compatibility and normal example publishing/signing per exact package tags; candidate local versions for pre-freeze only.
 
-> Scope note: Separate create/edit/patch operations, safe workspace boundary and clear structured diff/failure, approval-aware mutation, no model-secret leakage.
->
-> Dependencies: M12A,M7D. Binding requirements: D27 / S3-AC-27 / T-27 / R-27, D20 / S3-AC-20 / T-20 / R-20.
+- [ ] After standard gate where applicable, publish reviewed dependencies then actual Tool versions (owner approved), fresh install from Registry without source checkout, signed/digest/metadata evidence.
 
-- [ ] Create distinct write/create/edit/patch capability with explicit path checks at action time, concurrency/diff/atomic failure and actual changed paths.
+- [ ] Report quality and platform/prereq limits, independent Claude review and band release evidence; no requirement to create every proposed Tool if contract consolidated justified.
 
-- [ ] Test symlink escape, patch conflict, no overwrite unrelated state, authorization/denial/error; no global inheritance.
+**Verification and handoff**
 
-- [ ] Share library when useful, keep narrow contracts.
+- [ ] Run focused automated and manual checks from T-27, T-28, T-05 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Real temp-workspace mutations and unchanged prohibited targets. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-27, R-28, R-05. Address blockers before completion.
 
+- [ ] **Exit gate:** Band 6 production-quality package inventory and standalone verification. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M12C: Structured process execution Tool
 
-> Scope note: Executable + args with bounded scope, cwd/env/time/outputs, no unrestricted shell Tool; authorization and cancellation.
+#### M13G: Developer Tool inventory integration
+
+> **Scope note:** Record mapping of required capabilities, appropriate scopes, dependencies, APIs and reusable Tool versions. No global binding of every capability. Inventory integration and phase map, not building all-tools globally bound Agent.
 >
-> Dependencies: M1F,M2C,M3E. Binding requirements: D27 / S3-AC-27 / T-27 / R-27, D05 / S3-AC-05 / T-05 / R-05, D10 / S3-AC-10 / T-10 / R-10.
+> **Dependencies:** M13F. **Binding requirements:** D28 / S3-AC-28 / T-28 / R-28, D31 / S3-AC-31 / T-31 / R-31.
 
-- [ ] Structured executable+argv/cwd, bounded env/time/output and executable policy; no arbitrary shell string; actual exit/stdout/stderr structured/redacted.
+**Implementation checklist**
 
-- [ ] Test injection/option escape/policy, out-of-scope cwd, secrets, cancellation and uncertain effects; document residual arbitrary executable privilege.
+- [ ] Map each Developer job (Learn, Build, Maintain, optional publish) and anticipated phases to exact independently useful Tool package/contract and allowed action kind/read-write scope.
 
-- [ ] **Verification / exit gate:** Controlled process tests, cancellation and safe failure. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record required auth/provider/version/limits/error outputs, exact source selection, inherited Tool dependencies via planned Skills and runtime capability visibility.
 
+- [ ] Identify reuse before creation and any actual missing capability blocking intended proof, scope remaining work narrowly rather than broad Tool build quota.
 
-### M12D: Document conversion/chunking Tool packages
+- [ ] Use candidate local Tools where pre-freeze, later actual published exact versions; no global write/publish dependency visibility.
 
-> Scope note: Audit/reuse/improve existing document-convert and markdown-chunk or replace where justified; robust contracts, reproducible chunk/provenance, platform/error cases.
->
-> Dependencies: M1C,M12A. Binding requirements: D27 / S3-AC-27 / T-27 / R-27, D26 / S3-AC-26 / T-26 / R-26.
+- [ ] Derive starter phase binding matrix and actual Tool I/O payload examples for Loop handoff design, distinguish model vs human output.
 
-- [ ] Review existing document-convert and markdown-chunk; improve/reuse or create independent production contracts with provenance/offset/chunk IDs, limits/platform and errors.
+- [ ] Review cross-band authored contract needs with M14/M15 and APDS freeze ledger; update official inventory metadata and provenance.
 
-- [ ] Test realistic docs, determinism/invalid/large input and independent CLI/SDK consumption; preserve historical versions.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Conversion/chunk correctness and reusable published-ready artifacts. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-28, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-28, R-31. Address blockers before completion.
 
-## Milestone 13: CLI-backed development lifecycle Tools
+- [ ] **Exit gate:** Versioned inventory/binding matrix and candidate contract probe input. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M13A: CLI-backed authoring/install Tool packages
 
-> Scope note: Scaffold/init/new/install/update/inspect through existing supported CLI contracts, structured output and local/published identity; no duplicate resolver.
->
-> Dependencies: M8A,M8E,M12C. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D21 / S3-AC-21 / T-21 / R-21.
+### Release Band 6 — integration and signoff gate
 
-- [ ] Wrap actual supported CLI init/new/install/update/inspect/resolve contracts, use structured outputs not duplicate resolver, exact source/identity and diagnostics.
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
-- [ ] Validate local/published and missing deps, old CLI/minimum version; separate read from mutation, deliberate auth.
+- [ ] API auth/access/cache/limits tested, no website key or model credential, measured current 0.5 CPU/512 MB operating envelope; no unauthorized spend.
 
-- [ ] **Verification / exit gate:** Standalone fixture author/install/inspect with actual CLI and lock evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Independent discovery/docs/read/standard and bounded workspace/process/conversion Tools contract tests, actual CLI/SDK standalone use, no vector dependency or unbounded shell.
 
+- [ ] Actual CLI-backed local author/install/validate/package/test/Knowledge/Memory and separate publish authorization and receipts; real errors and no fake verification.
 
-### M13B: CLI-backed lint/validation Tool packages
+- [ ] Signed/reviewed dependency-ordered maintained Tool versions after applicable freeze, fresh independent usage, exact phase capability inventory and editorial proof.
 
-> Scope note: Author/packaged/conformance levels and useful diagnostics/repair information; supports local development and valid non-executable definitions.
->
-> Dependencies: M13A,M6C. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
-- [ ] Wrap lint/validation levels (standalone/packaged/resolved) with structured field diagnostics, actual graph files and kind/version; no invented conformance data.
 
-- [ ] Test valid non-executable metadata, malformed/unsupported/mixed graph, failure codes and repair hints.
+## Release Band 7: Developer behavior and reusable Components
 
-- [ ] **Verification / exit gate:** Real CLI diagnostic results and correct distinction validation/readiness. Run applicable T checks and independent review per common rules; link actual evidence.
+Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plus tested authored Loop. Actual candidate representative Agent/Loop/native operations are early freeze probes.
 
+### Milestone 14: Reusable authoring and Developer Components
 
-### M13C: CLI-backed package preparation and publication Tools
+#### M14A: Artifact authoring Skills — Agent/Loop/Profile
 
-> Scope note: Local package/dry-run without login; optional guarded real publication, exact namespace/version/authorization, no silent re-publish. Separate read-only and mutation capabilities.
+> **Scope note:** Reusable authoring procedures with APDS-specific checks, independent of Developer; split per kind if needed. Reusable artifact Skills for Agent/Loop/Profile, separate procedure from Developer-specific workflow; no special Runner.
 >
-> Dependencies: M13B,M8E,M11A. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D20 / S3-AC-20 / T-20 / R-20, D21 / S3-AC-21 / T-21 / R-21.
+> **Dependencies:** M6A,M13G. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D18 / S3-AC-18 / T-18 / R-18.
 
-- [ ] Separate offline package/dry-run from authenticated publish, check distributable deps/namespace/version/approval/current artifact and receipt; no model PAT or silent re-publish.
+**Implementation checklist**
 
-- [ ] Test no login local, denial/missing auth, unpublished dep and attempt duplicate version; fixture/staging actual action only authorized.
+- [ ] Audit actual per-kind docs/APDS examples and existing Skills (source/version), select package conventions for SKILL.md/references/deps and appropriate independent capability use.
 
-- [ ] **Verification / exit gate:** Packaged artifact and guarded real publication interface/negative tests. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Author Agent Skill covering standard identity, ordinary dependencies/bindings exact scope and local graph, Profile/Loop/consumer context; actual conformance and Run checks.
 
+- [ ] Author Loop Skill covering phase objectives, outcomes/from-on-to edges, selected payload/result/presentation/clarification/checkpoints and limits/repair; both APDS versions governed per owner, actual execute matrix.
 
-### M13D: Tool and Agent verification Tool packages
+- [ ] Author Profile Skill for intended identity/instructions/compatibility, not provider runtime or privilege; ordinary author/validate/use steps.
 
-> Scope note: CLI run and headless Harness checks, report interpretation, SDK Node/Python tests as appropriate; actual execution vs readiness.
->
-> Dependencies: M13A,M5A,M8D. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D15 / S3-AC-15 / T-15 / R-15.
+- [ ] Include useful procedure, correct precise docs links/reuse/validation and publishing optional; avoid global mutation Tool inheritance, split procedure and action scope.
+
+- [ ] Test each kind's independently usable Skill against actual normal Agent/Loop/Profile fixture and current normative/CLI conformance; exact versions/candidate fixtures if applicable.
+
+- [ ] Validate packaged artifacts/README/test evidence, reviewed dependencies and publication after gate.
+
+**Verification and handoff**
 
-- [ ] Wrap CLI run and headless Agent execution, reports/status and appropriate SDK test execution; capture actual exit/test evidence, limits and cancellations.
+- [ ] Run focused automated and manual checks from T-29, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Test success/failure vs preflight only, typed machine/human distinction, no fake result.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-18. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Independent Tool and Agent tested via CLI and SDK. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Valid packaged Skills and independent authoring scenario per kind. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M13E: Knowledge and Memory lifecycle Tool packages
+#### M14B: Artifact authoring Skills — Tool/Skill/Template
 
-> Scope note: Build/inspect/query/validate Knowledge and inspect Memory contracts/lifecycle surfaces, existing CLI capabilities; no new general memory runtime.
+> **Scope note:** Contracts, scoped Tool inheritance, generated workspace and verification/publishable moment. Reusable Tool/Skill/Template author procedure Skills; not hidden codegen or a general-purpose coding agent.
 >
-> Dependencies: M13A,M3D,M8B. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D30 / S3-AC-30 / T-30 / R-30.
+> **Dependencies:** M13G,M9C. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D22 / S3-AC-22 / T-22 / R-22, D27 / S3-AC-27 / T-27 / R-27.
 
-- [ ] Wrap existing Knowledge build/inspect/query/validate and Memory blueprint metadata/contract/lifecycle surfaces with precise evidence; no new private runtime.
+**Implementation checklist**
 
-- [ ] Test local Knowledge metadata/build/provider mismatch and native Memory supported operations; explicitly unsupported operations.
+- [ ] Audit actual Tool/Skill/Template manifests/docs and existing teaching/examples, current CLI flags and conformance.
 
-- [ ] **Verification / exit gate:** Actual build/query/inspect output and native lifecycle evidence where applicable. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Tool Skill: Python/Node runtime/entrypoint/inputs-output/error/security/metadata, actual run tests, packaged/distributable validation and correct auth boundaries.
 
+- [ ] Skill Skill: SKILL.md/references/scripts and declared deps, inherited scope correct global/phase, not accidentally globally expose write, independent use.
 
-### M13F: Independent contract and security verification
+- [ ] Template Skill: template vars/dependencies/entrypoints and actual supplied-or-synth root, render/graph/lock/standalone & resolved checks, safe paths and normal config, README and validation before publish.
 
-> Scope note: Publish/select exact versions of reusable Tools in dependency order; validate model-facing vs human-facing results, scope/permissions and SDK/headless reuse without Developer.
->
-> Dependencies: M11E,M11F,M12B,M12C,M12D,M13B,M13C,M13D,M13E. Binding requirements: D27 / S3-AC-27 / T-27 / R-27, D28 / S3-AC-28 / T-28 / R-28, D05 / S3-AC-05 / T-05 / R-05.
+- [ ] Build actual representative artifact tests for each procedure, including invalid manifest/inherited scope/root dependency mismatch and non-required publishing.
+
+- [ ] Separate artifact authoring instructions from mutation Tool scope; precise reference source/version, publishable moment advice; no privileged runtime.
 
-- [ ] Review independently each reusable Tool's kind/contracts/README/license/tests/auth/limits/platform, model-oriented result and human clarity; exact package versions, publish after deps and freeze gate as applicable.
+- [ ] Package/test and prepare exact reusable identities, independent use by other authoring Agents.
 
-- [ ] Verify clean CLI/SDK execution without Developer, signed/provenance and immutable source; no broad untested quality claim.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Band 6 production-quality package inventory and standalone verification. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-29, T-22, T-27 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-22, R-27. Address blockers before completion.
 
-### M13G: Developer Tool inventory integration
+- [ ] **Exit gate:** Valid reusable Skills with representative author/test fixture. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: Record mapping of required capabilities, appropriate scopes, dependencies, APIs and reusable Tool versions. No global binding of every capability.
+
+#### M14C: Artifact authoring Skills — Knowledge/Memory
+
+> **Scope note:** Correct vector/context, embedding build and Memory Blueprint native lifecycle operations/trigger semantics; tests and constraints. Reusable Knowledge/Memory authoring procedural Skills incl native ops, not generic memory database implementation.
 >
-> Dependencies: M13F. Binding requirements: D28 / S3-AC-28 / T-28 / R-28, D31 / S3-AC-31 / T-31 / R-31.
+> **Dependencies:** M13E,M13G. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D30 / S3-AC-30 / T-30 / R-30.
 
-- [ ] Map Developer needed capabilities to exact packages/phase access, contract shapes, APIs, errors, credentials, reuse vs new; identify remaining gaps and finite scope.
+**Implementation checklist**
 
-- [ ] Inspect inherited Skill mappings before M14/M15; use normal graph and reserve writes/publish phases.
+- [ ] Audit current Knowledge context/vector, source/chunking/conversion/build metadata/index/retrieval/provenance and provider model compatibility; actual docs/APDS per version.
 
-- [ ] **Verification / exit gate:** Versioned inventory/binding matrix and candidate contract probe input. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Author Knowledge Skill with corpus/Context small reference distinction, deterministic chunking/build metadata, matching embeddings, query verification and real provenance/negative results.
 
+- [ ] Audit Memory Blueprint records/spaces/retrieval/retention/constraints/ops/triggers, global/phase scope and native lifecycle/review; define actual authoring and verification steps.
 
-## Milestone 14: Reusable authoring and Developer Components
+- [ ] Author Memory Skill to exercise native lifecycle operation eligibility and record/contract schema, not only inspect or generic CRUD; privacy/stale record/retention explicit.
 
-### M14A: Artifact authoring Skills — Agent/Loop/Profile
+- [ ] Use actual CLI/Tool contracts M13E and test authored Knowledge build/query and native Memory fixture valid/invalid, matching vs mismatch/missing provider.
 
-> Scope note: Reusable authoring procedures with APDS-specific checks, independent of Developer; split per kind if needed.
->
-> Dependencies: M6A,M13G. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D18 / S3-AC-18 / T-18 / R-18.
+- [ ] Keep read/procedure from write-capable tools by appropriate binding, independently usable outside Developer; verify exact version/reference links and package conformance.
 
-- [ ] Author reusable Agent/Loop/Profile Skills with APDS version/transition/binding and explicit validation steps, no hidden privilege; split by artifact if necessary.
+**Verification and handoff**
 
-- [ ] Test independently and inherited Tool visibility, current source citations and failure/procedure clarity.
+- [ ] Run focused automated and manual checks from T-29, T-30 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Valid packaged Skills and independent authoring scenario per kind. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-30. Address blockers before completion.
 
+- [ ] **Exit gate:** Valid reusable Skills and correct native operation evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M14B: Artifact authoring Skills — Tool/Skill/Template
 
-> Scope note: Contracts, scoped Tool inheritance, generated workspace and verification/publishable moment.
+#### M14D: Development workflow Skills
+
+> **Scope note:** Learn/discover/reuse and plan/build/maintain/check/deliver/publish procedures, proactive guidance and verification, no unauthorized actions. Scope write-capable inherited Tools narrowly. Developer workflow Skills separated from per-kind skills; collaborative action and proactive verify/publishable moment, no formal modes.
 >
-> Dependencies: M13G,M9C. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D22 / S3-AC-22 / T-22 / R-22, D27 / S3-AC-27 / T-27 / R-27.
+> **Dependencies:** M14A,M14B,M14C. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D31 / S3-AC-31 / T-31 / R-31.
 
-- [ ] Author Tool/Skill/Template Skills with schema/input-output, test/packaging, inherited scope and provided-root validation; publishable moment advice.
+**Implementation checklist**
 
-- [ ] Check actual independent authoring procedures and no global mutation Tool leak.
+- [ ] Author Learn procedure: identify exact source/standard/runtime, optional broad Knowledge then precise docs/API, show grounded answer and ask on missing scope; no writes.
 
-- [ ] **Verification / exit gate:** Valid reusable Skills with representative author/test fixture. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Author discover/reuse/compare procedure: search actual Registry/local supply and assess evidence/versions/compatibility; prefer reuse/connect/compose vs unnecessary creation, actual selected graph.
 
+- [ ] Author plan/build/maintain procedure: understand current project, scoped action proposal/requirements, use appropriate per-kind Skill/CLI, protect unrelated files, bounded repairs, actually implement when authorized.
 
-### M14C: Artifact authoring Skills — Knowledge/Memory
+- [ ] Author validate/test/deliver procedure by artifact type with real evidence, actual Tool/Agent/SDK/Knowledge/Memory test status and failure/limits; human summary separate canonical data.
 
-> Scope note: Correct vector/context, embedding build and Memory Blueprint native lifecycle operations/trigger semantics; tests and constraints.
->
-> Dependencies: M13E,M13G. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D30 / S3-AC-30 / T-30 / R-30.
+- [ ] Author optional publish/follow-up procedure: proactive advice at verified moment, local success accepted, current artifact/namespace/deps/approval/receipt, later request stale reverify.
+
+- [ ] Map expected stage/phase/capability and inherited write scope, split broadly helpful instructions from actions if needed; never global mutation Tool just for instruction.
+
+- [ ] Verify independently from Developer with representative workflows and contrary request/denied scope, package and exact tested source references.
+
+**Verification and handoff**
 
-- [ ] Author Knowledge/Memory Skills covering context/vector, build identity, native Memory scopes/triggers/ops/retention, validation and lifecycle tests.
+- [ ] Run focused automated and manual checks from T-29, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Prove through actual authoring/build/native fixture; no fabricated ops or context persistence advice.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-31. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Valid reusable Skills and correct native operation evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Independent procedure tests and phase capability table. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M14D: Development workflow Skills
+#### M14E: Developer reference Profile
 
-> Scope note: Learn/discover/reuse and plan/build/maintain/check/deliver/publish procedures, proactive guidance and verification, no unauthorized actions. Scope write-capable inherited Tools narrowly.
+> **Scope note:** AgentPM-specialized identity, collaborative default and bounded autonomy, code support scoped to AgentPM; authority, escalation, citations, helpful non-advisory operation. Ordinary Instruction Profile, domain-specific behavior not special mode/coding agent.
 >
-> Dependencies: M14A,M14B,M14C. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D31 / S3-AC-31 / T-31 / R-31.
+> **Dependencies:** M14D. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D32 / S3-AC-32 / T-32 / R-32.
 
-- [ ] Author workflow procedures for Learn/discover/reuse, plan/build/maintain/verify/deliver/publish; clarify and proactive publishable moment, bounded action and actual tests.
+**Implementation checklist**
 
-- [ ] Audit phase inheritance and scopes; verify no global mutation solely because instructions useful.
+- [ ] Review current Profile schema/identity semantics and existing example Profile packages, use supported standard/candidate where justified.
 
-- [ ] **Verification / exit gate:** Independent procedure tests and phase capability table. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Author AgentPM identity and scope: code understanding/generation for AgentPM packages/config/tests only, equal Learn/Build/Maintain, helpful advisor and actual collaborator.
 
+- [ ] Define source authority, current per-owner standard/selected artifact, explicit uncertainty, reuse/discovery first and actual test evidence, clarify missing information and authorized action; no fake results.
 
-### M14E: Developer reference Profile
+- [ ] Describe collaborative default with bounded safe autonomy, no formal Advisory/Collaborative/Autonomous modes or global entitlements; approval governed by Loop/Runner.
 
-> Scope note: AgentPM-specialized identity, collaborative default and bounded autonomy, code support scoped to AgentPM; authority, escalation, citations, helpful non-advisory operation.
->
-> Dependencies: M14D. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D32 / S3-AC-32 / T-32 / R-32.
+- [ ] Validate real Profile package/standalone/load, independently inspect and test representative behavior incl off-domain request, unsupported runtime/unknown source.
+
+- [ ] Review size/clarity/phase integration and exact dependencies/source; publish as reusable normal package after gate.
 
-- [ ] Author normal Instruction Profile: equal Learn/Build/Maintain, collaborative default plus bounded autonomous work, AgentPM code only, source authority, actual verification and escalation.
+**Verification and handoff**
 
-- [ ] Test load and representative behavior; avoid formal modes or specialized Harness feature.
+- [ ] Run focused automated and manual checks from T-29, T-32 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Valid Profile and rubric-ready behavior examples. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-32. Address blockers before completion.
 
+- [ ] **Exit gate:** Valid Profile and rubric-ready behavior examples. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M14F: Developer Knowledge packages
 
-> Scope note: Evaluate vector agentpm-docs plus compact Context reference; version/source precedence, precise docs-query fallback, embedding compatibility and current APDS. Refresh at release boundaries as needed.
+#### M14F: Developer Knowledge packages
+
+> **Scope note:** Evaluate vector agentpm-docs plus compact Context reference; version/source precedence, precise docs-query fallback, embedding compatibility and current APDS. Refresh at release boundaries as needed. Complementary current Knowledge/reference packages, no redundant stale corpus or embedding-only answers.
 >
-> Dependencies: M11F,M3D,M14D. Binding requirements: D30 / S3-AC-30 / T-30 / R-30, D26 / S3-AC-26 / T-26 / R-26.
+> **Dependencies:** M11F,M3D,M14D. **Binding requirements:** D30 / S3-AC-30 / T-30 / R-30, D26 / S3-AC-26 / T-26 / R-26.
+
+**Implementation checklist**
+
+- [ ] Inspect exact @zack/agentpm-docs published version/build/index/model/dimensions/normalization and Stage 2 probe report; recover real 19 probes/85-page baseline where available and record missing evidence.
+
+- [ ] Choose focused reference corpus role, measure Context size/token cost vs vector usefulness, prefer compact Context if adequate; distinct source/version authority and no entire docs duplication.
+
+- [ ] Build/validate normal Knowledge package(s) with real metadata/provenance, matching built-in embedding provider and chunking where appropriate, retain existing immutable docs versions.
+
+- [ ] Define retrieval procedure Knowledge broad orientation then docs-search/read/standard-inspect precise version (direct if appropriate); no embedding graceful fallback and uncertainty/source precedence.
+
+- [ ] Run retrieval probes incl prior first-run/SDK inspect-vs-execute misses, current APDS/CLI commands, wrong version/no result/missing provider; judge correct actual answer/source, not merely hits.
 
-- [ ] Audit docs vector corpus/current exact versions, 19-probe baseline, create compact Context reference if appropriate; verify size/authority and no duplicate stale corpus.
+- [ ] Document reference usage/config and phase availability, exact selected versions; candidate graph probe, final version refresh M19A after owner editorial.
 
-- [ ] Configure matching embedding metadata, fallback precise tools, cite actual version and explicit degraded provider; refresh only after editorial gate.
+**Verification and handoff**
 
-- [ ] Test broad first-run and SDK load vs run misses and representative precise contract answers.
+- [ ] Run focused automated and manual checks from T-30, T-26 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Knowledge/reference conformance and relevance/fallback evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-30, R-26. Address blockers before completion.
 
+- [ ] **Exit gate:** Knowledge/reference conformance and relevance/fallback evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M14G: Developer Memory Blueprint
 
-> Scope note: Scoped persistent project/decision/artifact state and native lifecycle trigger/operation design; avoid redundant/stale content, privacy, distinguish conversation storage.
+#### M14G: Developer Memory Blueprint
+
+> **Scope note:** Scoped persistent project/decision/artifact state and native lifecycle trigger/operation design; avoid redundant/stale content, privacy, distinguish conversation storage. New normal Memory Blueprint native lifecycle, not generic transcript or custom storage.
 >
-> Dependencies: M13E,M14C,M1G. Binding requirements: D30 / S3-AC-30 / T-30 / R-30, D11 / S3-AC-11 / T-11 / R-11, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M13E,M14C,M1G. **Binding requirements:** D30 / S3-AC-30 / T-30 / R-30, D11 / S3-AC-11 / T-11 / R-11, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Inspect actual Memory manifest definitions/record/space/operation/trigger/retention semantics and Harness memory_lifecycle/review, existing native scope/global/phase behavior; choose owning candidate fields and no new runtime if current sufficient.
+
+- [ ] Author scoped project decision, artifact/source fingerprint, actual verification status/report and bounded pending follow-up record groups (actual schema fields decided with evidence), no credentials/full transcript/code.
+
+- [ ] Define real native lifecycle operations and their triggers (Run/phase/current supported trigger types), reads/writes/retention and permitted target spaces, scopes/review and when not eligible; not generic CRUD proposal.
 
-- [ ] Author normal Memory Blueprint, project/artifact records and scoped native operations/triggers/retention, exact provenance/timestamp/fingerprint; global/phase participation and allowed spaces explicit.
+- [ ] Use existing native services/Memory binding; context separate Conversation above Run, actual current workspace truth authoritative. Store exact time/fingerprint/evidence only from actual completed actions; no persisted auth approval.
 
-- [ ] Exercise actual lifecycle eligible/ineligible ops, stale/delete/privacy and restart separation from conversations; never record secrets or transcript.
+- [ ] Test eligible vs ineligible trigger with global/phase scope and allowed cross-space target, invalid record/schema, retention/delete, isolation, privacy/secret canary, restart and changed fingerprint.
 
-- [ ] Complete representative native Memory candidate freeze probe before publication.
+- [ ] Demonstrate prior Deliver evidence used to identify candidate then actual fresh revalidation before later publish; no stale record trusted as receipt.
 
-- [ ] **Verification / exit gate:** Native operation traces and correct scope/state, no stale approval. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Exercise real candidate Blueprint+native operation traces before APDS freeze, record standard ownership, packaged/independent conformance and version.
 
+**Verification and handoff**
 
-## Milestone 15: Authored Developer Loop and publication
+- [ ] Run focused automated and manual checks from T-30, T-11, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-### M15A: Authored Developer Loop contract
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-30, R-11, R-18. Address blockers before completion.
 
-> Scope note: New Loop package, transitions/outcomes with Understand routing through discovery/plan/build/verify/deliver/publish or clarify, bounded repair/retry and late publish route; use structured handoff.
+- [ ] **Exit gate:** Native operation traces and correct scope/state, no stale approval. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 15: Authored Developer Loop and publication
+
+#### M15A: Authored Developer Loop contract
+
+> **Scope note:** New Loop package, transitions/outcomes with Understand routing through discovery/plan/build/verify/deliver/publish or clarify, bounded repair/retry and late publish route; use structured handoff. New authored Developer Loop package; not runtime hardcoded routing. Candidate local dependencies allowed for prefreeze.
 >
-> Dependencies: M13G,M14D,M14E,M14F,M14G,M7A,M7B,M7C,M7D. Binding requirements: D31 / S3-AC-31 / T-31 / R-31, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M13G,M14D,M14E,M14F,M14G,M7A,M7B,M7C,M7D. **Binding requirements:** D31 / S3-AC-31 / T-31 / R-31, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
 
-- [ ] Create new Loop transitions/outcomes/contracts from Understand to discover/plan/build/validate/test/deliver/optional publish, direct Learn and Maintain routes, clarification/revise/deny/limit/terminal edges.
+- [ ] Read D31 detailed phase/transition/payload matrix and actual Loop manifest/engine/checkpoints/repair semantics, current exact Skill/Tool inventory/scopes and native services.
 
-- [ ] Define transition payloads and bounded failures, late publish current-state revalidation route rather than entire rebuild, never bypass declared gates.
+- [ ] Choose concrete phase IDs/objectives and declared outcomes/targets: Understand clarify/learn/discover/work/late publish; Discover inspect/reuse→Plan or Deliver; Plan→Build/Modify; Validate→Test; revise bounded; Deliver end or approved publish; Publish result/deny/stale→verify/Deliver.
 
-- [ ] Prepare real candidate Agent fixture/binding and downstream freeze probe, not just diagram.
+- [ ] Author per-edge text/JSON contracts for intent/source evidence, plan, changed artifact/fingerprint, validation diagnostics/tests, delivery and actual publish receipt; no redundant target input or context duplication.
 
-- [ ] **Verification / exit gate:** Executable Loop contract and candidate actual handoff evidence (M15B final matrix). Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Define explicit missing-info, unsupported/out-of-domain, denial/approval, failed/limit/abort and terminal semantics, bounded step/repair policy; preserve legacy engine and no phase jump.
 
+- [ ] Implement earlier delivery decline then later explicit publish from Understand→current-state quick verification/appropriate Validate/Test→approval/Publish; no full rebuild if current evidence valid, no stale trust.
 
-### M15B: Loop and phase-binding contract tests
+- [ ] Map exact candidate/inherited Tool and Skill refs per phase, read-only Learn/Discover vs writes Build/Test as authorized and publication only intended phase; no global inherited mutation.
 
-> Scope note: Transition matrix incl. follow-up publish after prior delivery, no bypass approval or stale verification; exact result schemas and phase capability restrictions.
+- [ ] Build actual candidate Loop with representative local Agent composition (prototype for M16A), Profile/Knowledge/Memory normal services; static/corpus + execute declared handoff/presentation/clarification/checkpoint in real engine before freeze.
+
+- [ ] Review bounded alternate paths with Zack, precise schema/examples and procedure/scope matrix; publish only after gate M15C.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-31, T-19, T-20, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-31, R-19, R-20, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Executable Loop contract and candidate actual handoff evidence (M15B final matrix). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M15B: Loop and phase-binding contract tests
+
+> **Scope note:** Transition matrix incl. follow-up publish after prior delivery, no bypass approval or stale verification; exact result schemas and phase capability restrictions. Transition and phase-binding matrix tests, not judging solely a model's text or happy route.
 >
-> Dependencies: M15A. Binding requirements: D31 / S3-AC-31 / T-31 / R-31, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D06 / S3-AC-06 / T-06 / R-06.
+> **Dependencies:** M15A. **Binding requirements:** D31 / S3-AC-31 / T-31 / R-31, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D06 / S3-AC-06 / T-06 / R-06.
+
+**Implementation checklist**
+
+- [ ] Enumerate every declared from/on/to edge and contract, terminal and error/clarification/approval/limit routes, meaningful fixture for each; use actual engine and candidate composed Agent prototype with native Memory.
 
-- [ ] Run exhaustive declared phase/outcome edge matrix and representative actual execution: Learn direct, build revise/test fail, maintain, late publish after decline/restart/changed artifact, approve/deny, clarify and abort.
+- [ ] Exercise Understand→direct Learn/read only, discover existing reuse→Plan→Build/Modify→Validate/Test→Deliver, no-change Maintain, invalid result/repair exhausted and failed test→bounded correction/limit.
 
-- [ ] Verify schema repairs, exact payload/identity and each scope including inherited/global Tools; no publish or writes in Learn/Discover.
+- [ ] Exercise Deliver without publishing/decline; repeat same Conversation new Run “Actually let's publish it” starts Understand, resolves candidate current state and intended namespace, quick fresh check or scoped revalidate if stale, approval required.
 
-- [ ] Complete freeze ledger with actual candidate usage from M16A representative Agent even if final journey refinement later.
+- [ ] Include changed artifact/lock/namespace/version, explicit denied/unknown/duplicate/missing auth, restart/Memory fingerprint, no full rediscovery/rebuild when evidence current, no undeclared phase jump or stored approval.
 
-- [ ] **Verification / exit gate:** Transition/binding coverage report and explicit late-publish/denial negative proof. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] For each phase assert effective exact Tool IDs incl inherited/global additive, actual hidden write/publish/cross-phase version rejected, approved scope actions execute correct Tool.
 
+- [ ] Verify canonical selected edge payload passed unchanged, current context separate, terminal presentation evidence and machine status, no fake publish receipt or failure success.
 
-### M15C: Supporting package publication and provenance
+- [ ] Record coverage matrix edge→test/result and actual selected graph/phase trace, candidate prefreeze representative Agent proof and re-run after freeze; Claude review.
 
-> Scope note: Conformance, docs, dependency-ordered publication and independent usable packages; preserve exact pins and trusted fresh verification.
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-31, T-19, T-20, T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-31, R-19, R-20, R-06. Address blockers before completion.
+
+- [ ] **Exit gate:** Transition/binding coverage report and explicit late-publish/denial negative proof. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M15C: Supporting package publication and provenance
+
+> **Scope note:** Conformance, docs, dependency-ordered publication and independent usable packages; preserve exact pins and trusted fresh verification. Independent supporting component package release after freeze, no hidden test fixture as official state.
 >
-> Dependencies: M15B. Binding requirements: D29 / S3-AC-29 / T-29 / R-29, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M15B. **Binding requirements:** D29 / S3-AC-29 / T-29 / R-29, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Inventory reviewed exact versions of reusable Skills/Profile/Knowledge/Memory/Loop and supporting Tools; conformance levels appropriate kind, docs/license/maintainer/runtime, standard and graph dependencies.
+
+- [ ] Verify actual candidate APDS freeze/consumer-reader status before any official 1.1 artifacts; prior candidate local tests allowed, published immutable 1.0 unaffected.
+
+- [ ] Package/lint independent artifacts and resolved graph, validate Registry actual upload as permitted; verify signature/source/deps, generated Knowledge/Memory build metadata.
 
-- [ ] Validate all support packages via actual CLI/Registry corpus and packaged/resolved graph, review quality/README and exact published version order; after freeze, publish dependency first.
+- [ ] Publish reviewed dependency order under owner authorization per example tag pipeline; no mutable historical tag or invented source provenance.
 
-- [ ] Fresh consume independently, record provenance and failures; no historical artifact mutation.
+- [ ] Fresh install each representative independently useful Component and inspect/run appropriate native/Skill/Tool capability, exact refs and version provenance; test actual CLI/SDK support.
 
-- [ ] **Verification / exit gate:** Band 7 reviewed released Components; standard gate honored. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record Band 7 evidence, unsupported cases and actual release versions; keep Developer final graph clean and generically consumable.
 
+**Verification and handoff**
 
-## Milestone 16: Developer Agent and core journeys
+- [ ] Run focused automated and manual checks from T-29, T-30, T-31, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-### M16A: Compose Developer Agent and binding graph
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-29, R-30, R-31, R-18. Address blockers before completion.
 
-> Scope note: Normal authored Agent Package with exact resolved Loop/Tool/Skill/Knowledge/Profile/Memory bindings; conditional access by phase, no special Harness abilities.
+- [ ] **Exit gate:** Band 7 reviewed released Components; standard gate honored. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Release Band 7 — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Independent Skills/Profile, correct scope inheritance and no global mutation, versioned docs/reference+fallback and actual native Memory lifecycle eligibility/privacy.
+
+- [ ] Actual candidate phase/transition/scope matrix and representative Agent graph, direct Learn, Build/Validate/Test/Deliver, late publish/deny/stale reverify, actual presentation/canonical data; freeze probes complete before 1.1 release.
+
+- [ ] Reviewed exact package versions and dependency-ordered official release after gate, clean independent consumption; no privileged behavior or mutation of historic artifacts.
+
+- [ ] Record tests, limits, approved public docs and proof; candidate evidence separate from released state.
+
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+
+
+## Release Band 8: AgentPM Developer flagship
+
+Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ordinary install/headless and actual proof.
+
+### Milestone 16: Developer Agent and core journeys
+
+#### M16A: Compose Developer Agent and binding graph
+
+> **Scope note:** Normal authored Agent Package with exact resolved Loop/Tool/Skill/Knowledge/Profile/Memory bindings; conditional access by phase, no special Harness abilities. Normal AgentPM Developer Agent composition; candidate prototype earlier M15A/B, final graph integration here; no special Harness behavior.
 >
-> Dependencies: M15A,M15B. Binding requirements: D32 / S3-AC-32 / T-32 / R-32, D31 / S3-AC-31 / T-31 / R-31, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M15A,M15B. **Binding requirements:** D32 / S3-AC-32 / T-32 / R-32, D31 / S3-AC-31 / T-31 / R-31, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Author ordinary Agent manifest/Profile/Loop/Skills/Tools/Knowledge/Memory with declared exact selected dependency graph and governing standard, normal installed package syntax.
+
+- [ ] During prefreeze use representative local candidate dependencies/prototype early M15A/B to prove all authored fields; don't wait for published M15C, this is not official package.
+
+- [ ] For final integration resolve reviewed actual versions, compute per-phase/inherited binding matrix, global+phase additive and Loop access; no read-only phase write or globally bind publish/process just for instructions.
+
+- [ ] Validate standalone/packaged/resolved graph, Registry compatibility/evidence and ordinary Harness preflight/config/service mapping; no custom Runner code or privileged flags.
 
-- [ ] Compose normal Agent Package with exact selected Loop/Skill/Tool/Knowledge/Profile/Memory, phase-specific restrictions and no privileged implementation.
+- [ ] Run deterministic actual representative Understand/Discover/Build/Test/Deliver and late publish/scope cases using appropriate fixture, Memory lifecycle and precise doc fallback.
 
-- [ ] Build representative candidate graph early for freeze probe without waiting for M15C publication; later resolve official immutable dependencies and prove clean install.
+- [ ] Verify same ordinary load/host/headless/TUI capabilities as other Agents, exact package graph visibility and clean source-independent path after publication; record candidate vs released evidence.
 
-- [ ] **Verification / exit gate:** Ordinary graph exact scope and candidate/released evidence distinguished. Run applicable T checks and independent review per common rules; link actual evidence.
+**Verification and handoff**
 
+- [ ] Run focused automated and manual checks from T-32, T-31, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-### M16B: Learn journey
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-32, R-31, R-18. Address blockers before completion.
 
-> Scope note: Grounded help with citations and fallback docs/current Registry, headless machine consumption by external coding agents, honest unsupported/unknown.
+- [ ] **Exit gate:** Ordinary graph exact scope and candidate/released evidence distinguished. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M16B: Learn journey
+
+> **Scope note:** Grounded help with citations and fallback docs/current Registry, headless machine consumption by external coding agents, honest unsupported/unknown. Learn one of equal journeys, not wizard or obligatory authoring; ordinary headless for external Agents.
 >
-> Dependencies: M16A,M14F. Binding requirements: D32 / S3-AC-32 / T-32 / R-32, D26 / S3-AC-26 / T-26 / R-26.
+> **Dependencies:** M16A,M14F. **Binding requirements:** D32 / S3-AC-32 / T-32 / R-32, D26 / S3-AC-26 / T-26 / R-26.
+
+**Implementation checklist**
+
+- [ ] Choose actual current questions incl APDS version, CLI lifecycle and SDK load vs execute; scope version/current source and clarify ambiguity through Understand.
+
+- [ ] Use broad Knowledge where useful then precise docs-search/read/standard-inspect and Registry exact source evidence; direct precise retrieval if appropriate, answer grounded with current versions/links and honest unsupported.
+
+- [ ] Test missing vector embedding/provider degraded fallback, private/auth denied and outdated/current docs conflict without invented commands or citations.
+
+- [ ] Verify Learn direct route and effective read capabilities, no unnecessary Build/Validate/Test or write/publish; if actual example execution explicitly desired scope and verify appropriately.
+
+- [ ] Run actual model under approved budget and ordinary headless machine result for external coding agent use, same install graph normal, no specialized MCP server.
 
-- [ ] Test Learn grounded direct answers, discovery/reuse, docs vs standards/current source and unknown fallback; use same Domain Profile/Loop, no writes.
+- [ ] Evaluate source/answer correctness and usefulness via rubric, actual records of attempts/failures/cost; prepare repeat evaluation M17A.
 
-- [ ] Verify ordinary headless machine entry for other coding agents and degraded embedding/auth; no separate MCP service.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Actual useful Learn result and source/version citations. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-32, T-26 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-32, R-26. Address blockers before completion.
 
-### M16C: Build journey
+- [ ] **Exit gate:** Actual useful Learn result and source/version citations. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-> Scope note: Discover/reuse before create; clarify, plan, implement and edit AgentPM code, local install/validate/execute and deliver tested artifact, bounded failures.
+
+#### M16C: Build journey
+
+> **Scope note:** Discover/reuse before create; clarify, plan, implement and edit AgentPM code, local install/validate/execute and deliver tested artifact, bounded failures. Build AgentPM artifacts with real action and tests; no general-purpose coding scope or forced publish.
 >
-> Dependencies: M16A,M8F,M13F. Binding requirements: D32 / S3-AC-32 / T-32 / R-32, D21 / S3-AC-21 / T-21 / R-21, D28 / S3-AC-28 / T-28 / R-28.
+> **Dependencies:** M16A,M8F,M13F. **Binding requirements:** D32 / S3-AC-32 / T-32 / R-32, D21 / S3-AC-21 / T-21 / R-21, D28 / S3-AC-28 / T-28 / R-28.
+
+**Implementation checklist**
+
+- [ ] Choose useful concrete local user job with several relevant artifact types (e.g. reusable Tool + Agent using existing Skill/Loop), actual approved workspace then clarify requested outcome and constraints.
+
+- [ ] Discover actual existing Registry/local alternatives and evidence, decide reuse vs new; propose scoped plan/deps/tests and appropriate authority; actual authored route/Skill selected.
+
+- [ ] Use ordinary scoped write/edit/CLI install/new/init/prepare to create AgentPM code and config, including unpublished local composition without login where appropriate; verify changed files not unrelated project.
+
+- [ ] Validate actual manifest/graph/APDS at correct conformance levels, then execute Tool/Agent headless and SDK tests where appropriate, real outputs/correctness. Repair bounded invalid lint/test and stop honestly if unresolved.
+
+- [ ] Deliver human explanation and canonical evidence refs/status/versions/reused components, local success valid without publishing; proactive optional next action.
+
+- [ ] Test missing/runtime creds, interrupted/invalid/out-of-domain and denied scope, no unintended writes/publish; actual model useful artifact under budget.
+
+- [ ] Record verification paths and graph/exact source, repeat rubric M17A, no fake archive/publish claims.
 
-- [ ] Test Build real package from intent, discover/reuse before create, clarify/plan/write normal workspace, validate/package and run/SDK test as applicable.
+**Verification and handoff**
 
-- [ ] Repair bounded failed validation/test, stop with honest evidence; keep local accountless when remote not needed.
+- [ ] Run focused automated and manual checks from T-32, T-21, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Usable locally authored and executed artifact, exact dependency/reuse evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-32, R-21, R-28. Address blockers before completion.
 
+- [ ] **Exit gate:** Usable locally authored and executed artifact, exact dependency/reuse evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M16D: Maintain journey
 
-> Scope note: Inspect existing workspace, diagnose/fix bindings/dependencies/trust/runtime/config, propose/manage changes and actually reverify, protect unrelated code.
+#### M16D: Maintain journey
+
+> **Scope note:** Inspect existing workspace, diagnose/fix bindings/dependencies/trust/runtime/config, propose/manage changes and actually reverify, protect unrelated code. Maintain real existing package project, not wholesale rewrite or generic coding task.
 >
-> Dependencies: M16A,M8F. Binding requirements: D32 / S3-AC-32 / T-32 / R-32, D06 / S3-AC-06 / T-06 / R-06, D28 / S3-AC-28 / T-28 / R-28.
+> **Dependencies:** M16A,M8F. **Binding requirements:** D32 / S3-AC-32 / T-32 / R-32, D06 / S3-AC-06 / T-06 / R-06, D28 / S3-AC-28 / T-28 / R-28.
+
+**Implementation checklist**
+
+- [ ] Choose actual existing workspace with meaningful issue (ambiguous selected versions, wrong scope, outdated dependency/config or mismatching Knowledge provider); capture before files/graph/actual failure.
+
+- [ ] Inspect selected graph/local source and per-owner APDS/actual diagnostics, use precise docs/Registry where relevant; determine current problem, no version guess or silent update.
+
+- [ ] Propose targeted change/plan under scope, authorize relevant write/dependency update, actual scoped changes; preserve unrelated files and published immutable versions.
+
+- [ ] Validate and re-run actual failing command/Agent/Tool/SDK as appropriate, confirm observed fix vs just lint; handle test failure or no-change honest result and bounds.
+
+- [ ] Test stale prior context, missing dependency/secret/unknown source, wrong package version, denial/no change and interrupt; no unintended publish.
+
+- [ ] Deliver before/after exact evidence, maintenance advice and next action, actual model attempts/cost and rubric for M17A.
+
+**Verification and handoff**
 
-- [ ] Test Maintain on real existing package/config, diagnose dependencies/scopes/APDS/runtime and targeted changes; plan and reverify actual results.
+- [ ] Run focused automated and manual checks from T-32, T-06, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Preserve unrelated files, handle missing/stale graph and decline/no-change; do not treat previous success as proof.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-32, R-06, R-28. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Before/after actual workspace evidence and correct verification. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Before/after actual workspace evidence and correct verification. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M16E: Optional publish and follow-up journey
+#### M16E: Optional publish and follow-up journey
 
-> Scope note: Proactive publishable-moment advice, consent/namespace/approval and fresh validation of prior work; no mandatory publish or indiscriminate actions.
+> **Scope note:** Proactive publishable-moment advice, consent/namespace/approval and fresh validation of prior work; no mandatory publish or indiscriminate actions. Optional publish follow-up, local delivery remains fully successful; no default upload or automatic version/share.
 >
-> Dependencies: M16C,M16D,M13C. Binding requirements: D33 / S3-AC-33 / T-33 / R-33, D31 / S3-AC-31 / T-31 / R-31, D20 / S3-AC-20 / T-20 / R-20.
+> **Dependencies:** M16C,M16D,M13C. **Binding requirements:** D33 / S3-AC-33 / T-33 / R-33, D31 / S3-AC-31 / T-31 / R-31, D20 / S3-AC-20 / T-20 / R-20.
 
-- [ ] Test optional publishable-moment guidance, stop local at Deliver, user later requests publish through Understand, refresh current graph/artifact/test evidence; real namespace/version/permission and approval.
+**Implementation checklist**
 
-- [ ] Test denied, changed state, duplicate, no auth and publish fails; receipt only actual action; sharing separate optional D33.
+- [ ] Use actual prior Build/Maintain deliverable that passed tests and user declines/doesn't want publish; assert no actual Registry mutation or unnecessary login.
 
-- [ ] **Verification / exit gate:** Late publish route and guard evidence, no mandatory publish or secret/model prompt. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] After new user message “Actually, let's publish it”, start new Run Understand with selected Conversation/Memory reference, identify exact current local artifact/namespace/version and explicit intent, no direct phase jump.
 
+- [ ] Check current fingerprint/lock/validation freshness, distributable graph real published deps/order, actual namespace authorization and current approval; quick valid path when unchanged, route scoped Verify/Test if stale.
 
-### M16F: Developer Template and first-run configuration
+- [ ] On approved actual publication under disposable/authorized namespace use normal CLI, exact receipt/version/evidence and separate human explanation; no invented version or silent retry.
 
-> Scope note: Standard workspace selection/scopes, model/runtime, built-in embedding provider where suitable, memory/knowledge defaults, generic branding; config with credential names/entrypoints and discoverable help/install.
+- [ ] Test denied/no credentials, namespace mismatch, unpublished dependency, changed file after consent, duplicate version/failure and unknown effect; cannot reuse old approval/receipt. Local delivery status preserved.
+
+- [ ] If share action considered separate explicit owner/user consent, no auto README edit or public posting; official entry/share M17C conditional.
+
+- [ ] Capture actual later request route/edge payload and phase visibility, engine trace/Memory current-state proof and user-facing result, candidate probe before freeze where necessary.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-33, T-31, T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-33, R-31, R-20. Address blockers before completion.
+
+- [ ] **Exit gate:** Late publish route and guard evidence, no mandatory publish or secret/model prompt. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M16F: Developer Template and first-run configuration
+
+> **Scope note:** Standard workspace selection/scopes, model/runtime, built-in embedding provider where suitable, memory/knowledge defaults, generic branding; config with credential names/entrypoints and discoverable help/install. Ordinary Developer Template/config/setup/discoverability, no privileged run path or required full Developer wizard.
 >
-> Dependencies: M16A,M3G,M9D,M14F,M14G. Binding requirements: D33 / S3-AC-33 / T-33 / R-33, D09 / S3-AC-09 / T-09 / R-09, D22 / S3-AC-22 / T-22 / R-22.
+> **Dependencies:** M16A,M3G,M9D,M14F,M14G. **Binding requirements:** D33 / S3-AC-33 / T-33 / R-33, D09 / S3-AC-09 / T-09 / R-09, D22 / S3-AC-22 / T-22 / R-22.
+
+**Implementation checklist**
 
-- [ ] Create ordinary Developer starting Template/config with workspace/project, matching embedding settings, model and runtime credentials names, native Memory/Knowledge and generic branding.
+- [ ] Audit M3G generic config generation and M9 generation/entrypoints; choose working normal install selected Developer Agent/reference or provided-root Template as appropriate, full ordinary graph.
 
-- [ ] Normal CLI discover/help/install/run full graph, no special powers; show optional embedding fallback and no silent overwrite.
+- [ ] Author usable config/project scope/model/runtimes, exact built-in compatible OpenAI embedding config, native Memory/Knowledge defaults and env-ref placeholders (no key values); generic branding available to other packages.
 
-- [ ] Verify fresh consumer prerequisites and approved entrypoint copy; do not implement optional Explore/share without Zack signoff.
+- [ ] Explain actual missing provider/credential optional fallback to precise docs Tools, preflight truth, user directory/scope and normal interactive prompt ASAP; preserve local workspace.
 
-- [ ] **Verification / exit gate:** Normal install/config/generate with minimal setup and explicit missing prerequisites. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Add generic discoverable help/reference/install or config-copy instructions with normal commands, not hidden separate Developer binary/forced login/auto-execute; verify exact versions.
 
+- [ ] Test clean workspace install graph and generated config, no overwrite existing, wrong model/key/unready runtime and missing embedding fallback Learn, TUI/headless/host as applicable.
 
-## Milestone 17: Flagship evaluation and released proof
+- [ ] Zack product check setup effort compared to ordinary other Agents, approve exact package namespace/names and entrypoint copy, no automatic website launch.
 
-### M17A: Real-model evaluation and refinement
+**Verification and handoff**
 
-> Scope note: Learn/Build/Maintain equal emphasis; code/Tool and authored result quality, multiple attempts as warranted, honest cost/limits, safe failures. Bound test/fix scope; new ideas move to follow-on.
+- [ ] Run focused automated and manual checks from T-33, T-09, T-22 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-33, R-09, R-22. Address blockers before completion.
+
+- [ ] **Exit gate:** Normal install/config/generate with minimal setup and explicit missing prerequisites. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 17: Flagship evaluation and released proof
+
+#### M17A: Real-model evaluation and refinement
+
+> **Scope note:** Learn/Build/Maintain equal emphasis; code/Tool and authored result quality, multiple attempts as warranted, honest cost/limits, safe failures. Bound test/fix scope; new ideas move to follow-on. Bounded real-model evaluation and refinement, not unlimited tuning or new normative change after freeze.
 >
-> Dependencies: M16B,M16C,M16D,M16E,M16F. Binding requirements: D02 / S3-AC-02 / T-02 / R-02, D32 / S3-AC-32 / T-32 / R-32, D33 / S3-AC-33 / T-33 / R-33.
+> **Dependencies:** M16B,M16C,M16D,M16E,M16F. **Binding requirements:** D02 / S3-AC-02 / T-02 / R-02, D32 / S3-AC-32 / T-32 / R-32, D33 / S3-AC-33 / T-33 / R-33.
+
+**Implementation checklist**
+
+- [ ] Use M1B approved rubric, model/provider/attempt/cost/latency constraints and real representative Learn/Build/Maintain equally important plus clarification/late optional publish; explicit expected artifact/test evidence.
+
+- [ ] Run multiple opt-in attempts as justified, retain all attempts incl malformed source/scope/test failure/limit and actual changed artifacts/test commands and source citations, no screenshot-only.
+
+- [ ] Grade each applicable dimension (intent/source/reuse/scoped action/artifact and actual test/truthful evidence/readability), model/tool/time/cost and no hidden model reasoning.
 
-- [ ] Run owner-approved actual-model rubric for equally weighted Learn/Build/Maintain and follow-up, multiple attempts/representative models as justified; capture failed prompts/sanitized outputs/time/cost under budget.
+- [ ] Include missing embedding fallback, ambiguous graph, user decline, changed state/approval; deterministic regression fixtures separate from real quality.
 
-- [ ] Refine package behavior/contracts only within approved scope, deterministic regressions; if normative issue discovered invoke freeze/escalation not silent change.
+- [ ] Refine ordinary packaged Profile/Skills/Loop/Tools within approved scope and re-run affected tests; if authored contract issue still open delay freeze or escalate after immutable release, never silently patch standard.
 
-- [ ] **Verification / exit gate:** Rubric results incl negative attempts; actual artifacts/tests and limits. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Report per-case outcomes and unverified limits, owner acceptance thresholds and follow-up candidate vs genuine blocker.
 
+**Verification and handoff**
 
-### M17B: Published clean-consumer and cross-surface verification
+- [ ] Run focused automated and manual checks from T-02, T-32, T-33 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-> Scope note: Official @agentpm Developer plus supporting artifacts, exact clean install/frozen where applicable, TUI/continuity/headless/SDK as supported, no examples source/privileged runtime required.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-32, R-33. Address blockers before completion.
+
+- [ ] **Exit gate:** Rubric results incl negative attempts; actual artifacts/tests and limits. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M17B: Published clean-consumer and cross-surface verification
+
+> **Scope note:** Official @agentpm Developer plus supporting artifacts, exact clean install/frozen where applicable, TUI/continuity/headless/SDK as supported, no examples source/privileged runtime required. Official normal Developer publication and clean-consumer proof, no using source checkout as released proof.
 >
-> Dependencies: M17A,M15C. Binding requirements: D32 / S3-AC-32 / T-32 / R-32, D33 / S3-AC-33 / T-33 / R-33, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M17A,M15C. **Binding requirements:** D32 / S3-AC-32 / T-32 / R-32, D33 / S3-AC-33 / T-33 / R-33, D18 / S3-AC-18 / T-18 / R-18.
+
+**Implementation checklist**
+
+- [ ] Confirm candidate freeze/reader gate and reviewed exact supporting packages published in dep order, ordinary official @agentpm Agent and Template identities/version, standard and signature/metadata.
+
+- [ ] Publish via normal example tag/CLI path with Zack authorization, validate actual artefacts in Registry incl exact versions and no local-only refs/stale corpus; immutable old unchanged.
+
+- [ ] Clean consumer without examples checkout install exact graph/frozen where applicable, config/setup scope/model/embedding/runtime/Memory discovered, no special code access.
+
+- [ ] Run actual TUI conversation/follow-up, ordinary headless isolated and explicit resume/machine learning, Node/Python hosted claimed paths with real model appropriate budget; behavior correct and useful actual artifacts.
+
+- [ ] Verify Learn/Build/Maintain and local delivery plus optional authorized guarded publication, degraded provider/auth/missing runtime/denial and no unexpected mutation; capture exact graph/trace/result.
 
-- [ ] Publish official Agent and Template through ordinary dependency/signing process after gate, clean consumer exact install/frozen as applicable; no source checkout or Agent privilege.
+- [ ] Check old package/standard/SDK/CLI support and actual versions/compatibility release min, exact source/digest/clean evidence or unverified caveat; owner signoff.
 
-- [ ] Run actual TUI, headless isolated/resume and SDK claimed surfaces, missing providers/credential/denial and local deliver; verify exact graph/provenance.
+**Verification and handoff**
 
-- [ ] Confirm legacy release/reader compatibility and official docs/config entrypoints.
+- [ ] Run focused automated and manual checks from T-32, T-33, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] **Verification / exit gate:** Fresh released artifacts and real workflow results with evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-32, R-33, R-18. Address blockers before completion.
 
+- [ ] **Exit gate:** Fresh released artifacts and real workflow results with evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M17C: Developer proof and onboarding release
 
-> Scope note: Recorded workflows, verified current docs/handoff, normal install/launch discovery and owner/Claude/CI signoff; Stage 5-ready evidence.
+#### M17C: Developer proof and onboarding release
+
+> **Scope note:** Recorded workflows, verified current docs/handoff, normal install/launch discovery and owner/Claude/CI signoff; Stage 5-ready evidence. Developer official proof and intentional onboarding editorial; optional Explore/share enhancements only approved.
 >
-> Dependencies: M17B,M10F. Binding requirements: D33 / S3-AC-33 / T-33 / R-33, D34 / S3-AC-34 / T-34 / R-34, D02 / S3-AC-02 / T-02 / R-02.
+> **Dependencies:** M17B,M10F. **Binding requirements:** D33 / S3-AC-33 / T-33 / R-33, D34 / S3-AC-34 / T-34 / R-34, D02 / S3-AC-02 / T-02 / R-02.
+
+**Implementation checklist**
+
+- [ ] Record actual released Learn/Build/Maintain useful workflows, late optional publish and normal setup/time/cost, sanitized actual results and exact versions with proof SKU records; no PMF claim.
+
+- [ ] Verify normal CLI help/install/entrypoint/current docs and Template selections, correct source version and no featured/ranked substitution; owner/Planner decide limited approved user-facing copy.
+
+- [ ] If approved Explore zero/after results editable/manual prompt/guidance, preserve paging/filters/mobile and privacy, no autolaunch/private prompt/hidden recommendation claim, test current entrypoint. Otherwise document omission.
+
+- [ ] If approved share after real publication, reuse existing public Card/snippet routes consistent exact/latest links, current public eligibility incl owner/warm cache, separate consent README edit; test private/denied. No auto-post.
+
+- [ ] Claude review actual proof/claim/docs/entrypoint, existing web/CLI/SDK regressions, owner approval and consumer smoke; copy evidence source, not marketing assertion.
+
+- [ ] Deliver Stage 5 version-linked proof, list remaining friction/limits; Band 8 release signoff.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-33, T-34, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-33, R-34, R-02. Address blockers before completion.
+
+- [ ] **Exit gate:** Band 8 gate with independent review, CI, owner acceptance and clean production smoke. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Release Band 8 — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Normal complete Agent graph with exact selected version and phase Tool scopes, generic template/config/discovery, no special Harness feature.
+
+- [ ] Real evaluation rubric Learn/Build/Maintain, actual work/test/useful source-grounded results, negative attempts and cost, late optional publish current validation/approval.
+
+- [ ] Reviewed dependencies and official Agent/Template published normally, fresh consumer TUI/headless/SDK surfaces and current docs/embeddings fallback, old compatibility/negative cases.
+
+- [ ] Zack/Planner editorial and approved limited entry/share changes only, actual proof record and Stage 5 handoff, real released smoke.
 
-- [ ] Capture real Developer journey proofs (Learn/Build/Maintain/late optional publish) and verified entrypoints/help; editorial review of limited discovery/share only if approved with private/public and exact/latest tests.
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
-- [ ] Provide Stage 5 proof records/cost/setup and owner review; not claim customer demand.
 
-- [ ] **Verification / exit gate:** Band 8 gate with independent review, CI, owner acceptance and clean production smoke. Run applicable T checks and independent review per common rules; link actual evidence.
+## Closeout: Ongoing handoffs and final acceptance
 
+Finish measurement/operational/doc handoffs and finite closeout. Approved instrumentation can be advanced into relevant bands. Ongoing opportunities do not hold Stage 3 open.
 
-## Milestone 18: Ongoing ecosystem process, measurement and evidence
+### Milestone 18: Ongoing ecosystem process, measurement and evidence
 
-### M18A: Intentional journey instrumentation
+#### M18A: Intentional journey instrumentation
 
-> Scope note: Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection.
+> **Scope note:** Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection. Implement only approved journey measurements and internal classification; can move relevant small changes into bands, no analytics platform.
 >
-> Dependencies: M1E. Binding requirements: D04 / S3-AC-04 / T-04 / R-04.
+> **Dependencies:** M1E. **Binding requirements:** D04 / S3-AC-04 / T-04 / R-04.
 
-- [ ] Implement only agreed instrumentation where relevant bands touched; stable classification joins, local opt-in/consent and documented retention, no private payloads/secrets or forced login.
+**Implementation checklist**
 
-- [ ] Test events only on intended transitions and failure paths, duplicates, privacy/off and existing analytics compatibility; distinguish blind spots.
+- [ ] Use M1E approved measurement dictionary and privacy decisions, map signals to actual existing telemetry paths and stable internal package IDs/version cohorts.
 
-- [ ] **Verification / exit gate:** Approved measurement dictionary, tested signals and no public APDS/ranking effect. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Implement explicit event triggers and dedup: successful install vs readiness vs actual terminal status, Template generation, safe Developer journey/reuse/publish where observable; no invented user intent from prompts.
 
+- [ ] Implement private package purpose tags/storage/joins under internal scope, no APDS, public health/ranking badges or synthetic popularity.
 
-### M18B: Initial demand-informed work cycle (conditional)
+- [ ] Verify opt-out/consent and local-only blind spots, no private payload/source/code/Tool inputs/credential leakage, retention and error behavior.
 
-> Scope note: Apply M1D process to qualified Stage 5 evidence if available; improve/reuse/introduce author/build as appropriate, verify and reconnect with source, track response/outcome honestly. If no qualified opportunity, record process validation with internal example, not external demand proof.
+- [ ] Test deterministic events success/failure/cancel/duplicate/off/privacy, old analytics compatibility and actual reported denominator; don't collect unauthorized fields.
+
+- [ ] Document actual coverage and limitations plus Stage 5 handoff; owner approval and no mandatory account or capture.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-04 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-04. Address blockers before completion.
+
+- [ ] **Exit gate:** Approved measurement dictionary, tested signals and no public APDS/ranking effect. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M18B: Initial demand-informed work cycle (conditional)
+
+> **Scope note:** Apply M1D process to qualified Stage 5 evidence if available; improve/reuse/introduce author/build as appropriate, verify and reconnect with source, track response/outcome honestly. If no qualified opportunity, record process validation with internal example, not external demand proof. Conditional qualified demand cycle, no quota or market response required; process ownership beyond Stage 3.
 >
-> Dependencies: M1D,M1C. Binding requirements: D03 / S3-AC-03 / T-03 / R-03, D34 / S3-AC-34 / T-34 / R-34.
+> **Dependencies:** M1D,M1C. **Binding requirements:** D03 / S3-AC-03 / T-03 / R-03, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Review actual Stage 5 qualified source evidence and cluster if available, distinguish observed from hypothesis, source permissions and intended job/outcome.
 
-- [ ] If qualified Stage 5 evidence exists, use opportunity record; prefer reuse/connect/improve before build, review/test/publish if appropriate, source reconnect with human approval and outcome assessment.
+- [ ] Use approved Markdown record and alternatives/reuse/connect/improve/build decision, smallest useful contribution, no forced first-party package. If none exists execute clearly internal proof of process.
 
-- [ ] If no evidence, exercise process using internal example and explicitly mark not external validation; track pending/no response separate from negative outcomes.
+- [ ] For selected work maintain appropriate scoped tasks/tests/compat and independent review, publication/maintenance only where useful/authorized; actual proof record and source link/permission.
 
-- [ ] Hand ongoing ownership after Stage 3, no quota or fabricated demand.
+- [ ] With human approval reconnect outcome to original source (Reddit/GitHub/interview etc) per norms, request evaluation not spam; record exactly response/no response/declined/failed/success and pending outcome.
 
-- [ ] **Verification / exit gate:** One documented process cycle/disposition and follow-up status; stage not blocked by response. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Identify targeted broader Stage 5 proof opportunity based on job/audience, no private info or fabricated evidence. Allocate ongoing owner rather than await indefinite customer reply.
 
+- [ ] Record qualified cycle/disposition, owner review and ongoing work queued outside finite Stage 3.
 
-### M18C: Repeatable proof asset catalog and refresh
+**Verification and handoff**
 
-> Scope note: Maintained version-linked proof records; baseline comparison, sanitized/reproducible recordings and proof handoff; lightweight storage/script assessment, brand-format input to Stage 5.
+- [ ] Run focused automated and manual checks from T-03, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** One documented process cycle/disposition and follow-up status; stage not blocked by response. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M18C: Repeatable proof asset catalog and refresh
+
+> **Scope note:** Maintained version-linked proof records; baseline comparison, sanitized/reproducible recordings and proof handoff; lightweight storage/script assessment, brand-format input to Stage 5. Lightweight repeatable proof asset catalog/refresh, no costly media pipeline.
 >
-> Dependencies: M1B,M10F,M17C. Binding requirements: D34 / S3-AC-34 / T-34 / R-34, D02 / S3-AC-02 / T-02 / R-02.
+> **Dependencies:** M1B,M10F,M17C. **Binding requirements:** D34 / S3-AC-34 / T-34 / R-34, D02 / S3-AC-02 / T-02 / R-02.
+
+**Implementation checklist**
+
+- [ ] Aggregate actual M1B/M10F/M17C and other band proof records, exact artifact/APDS/model versions, evidence source/time/refresh and claims/limitations, keep failure attempts.
+
+- [ ] Design recognizable recording SKU patterns quick proof/short workflow/technical walkthrough with consistent brand feel within each, not identical content; owner/Stage 5 review audience/copy and channel later.
+
+- [ ] Assess free tools or minimal private repo/scripts/actions for repeatable capture/metadata, do not force giant raw media into git or speculative platform.
+
+- [ ] Create example reproducible capture or sanitized record for each useful SKU as feasible; verify version links/steps/results, no fake output or misleading edits hiding failure.
 
-- [ ] Consolidate reusable proof records with exact versions/refresh/claims and sanitized assets; compare baseline and current friction.
+- [ ] Catalog owner and refresh trigger on release/docs/config drift; obsolete claims clearly mark and preserve evidence history.
 
-- [ ] Define recording SKUs/patterns and lightweight storage/scripts/free tools if useful; no obligatory raw video in git or full platform.
+- [ ] Deliver Stage 5 proof records/assets and limits, differentiate observed product proof from actual market response.
 
-- [ ] Give Stage 5 proof catalog and audience/claim limitations.
+**Verification and handoff**
 
-- [ ] **Verification / exit gate:** Reusable reproducible proof assets and refresh owner/trigger, actual evidence not market fit. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Run focused automated and manual checks from T-34, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-34, R-02. Address blockers before completion.
 
-## Milestone 19: Editorial and Stage 4/5 handoffs
+- [ ] **Exit gate:** Reusable reproducible proof assets and refresh owner/trigger, actual evidence not market fit. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-### M19A: Editorial reconciliation and Developer Knowledge refresh
 
-> Scope note: Zack/Planner editorial gate per band; Codex implements approved edits, Claude reviews. Final docs/README/status/site and versioned Knowledge snapshot/current reference alignment, not a wholesale rewrite.
+### Milestone 19: Editorial and Stage 4/5 handoffs
+
+#### M19A: Editorial reconciliation and Developer Knowledge refresh
+
+> **Scope note:** Zack/Planner editorial gate per band; Codex implements approved edits, Claude reviews. Final docs/README/status/site and versioned Knowledge snapshot/current reference alignment, not a wholesale rewrite. Owner/Planner intentional editorial reconciliation and current Knowledge refresh; no wholesale rewrite/changelog dump.
 >
-> Dependencies: M17C,M18C. Binding requirements: D34 / S3-AC-34 / T-34 / R-34, D26 / S3-AC-26 / T-26 / R-26, D30 / S3-AC-30 / T-30 / R-30.
+> **Dependencies:** M17C,M18C. **Binding requirements:** D34 / S3-AC-34 / T-34 / R-34, D26 / S3-AC-26 / T-26 / R-26, D30 / S3-AC-30 / T-30 / R-30.
+
+**Implementation checklist**
+
+- [ ] Review all band technical docs/standard/CLI help, versioned consumer docs and README/Examples/status changes, actual published supported versions and source links; list proposed edits by goal, not change log.
+
+- [ ] Obtain Zack/Planner editorial decisions on placement/wording/visuals/menu/entrypoint, preserve Stage 2 structure; Codex implement approved changes only, Claude reviews fact/version/eligibility/style.
+
+- [ ] Ensure APDS canonical normative docs frozen, legacy versions accessible, public links correct, exact latest/reference release and actual prereqs/unsupported features honest.
+
+- [ ] After actual release docs correct, build versioned docs vector/reference Knowledge from canonical intended source(s), preserve prior immutable versions; provider/build metadata and citations verified.
+
+- [ ] Replay original/recreated explicit docs probes incl first-run and SDK load vs execute, exact standard/docs source, degraded fallback; compare old/actual quality and limits.
+
+- [ ] Record final docs/Knowledge version/source/digests and editorial decisions/owner approval, note deferred/unverified docs cases.
 
-- [ ] Reconcile band editorial decisions with Zack/Planner, approved changes to versioned docs/README/site/Examples and accurate compatibility/source details; avoid changelog clutter.
+**Verification and handoff**
 
-- [ ] Build/verify final docs vector corpus/current reference after release source settled, preserve old versions; re-run probes incl prior misses.
+- [ ] Run focused automated and manual checks from T-34, T-26, T-30 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Claude checks docs source/content/release parity and public/private copy; record what could not verify.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-34, R-26, R-30. Address blockers before completion.
 
-- [ ] **Verification / exit gate:** Owner-approved final docs and exact Knowledge version/probe evidence. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] **Exit gate:** Owner-approved final docs and exact Knowledge version/probe evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### M19B: Stage 4 interoperability handoff
+#### M19B: Stage 4 interoperability handoff
 
-> Scope note: Semantics/fidelity/provenance/compatibility matrix, unsupported/lossy cases, portable vs adaptable/exportable, APDS version ownership and external runtime distinction; no premature adapters.
+> **Scope note:** Semantics/fidelity/provenance/compatibility matrix, unsupported/lossy cases, portable vs adaptable/exportable, APDS version ownership and external runtime distinction; no premature adapters. Stage 4 interoperability handoff only, no new adapters or external MCP server.
 >
-> Dependencies: M6A,M9E,M17B. Binding requirements: D34 / S3-AC-34 / T-34 / R-34, D18 / S3-AC-18 / T-18 / R-18.
+> **Dependencies:** M6A,M9E,M17B. **Binding requirements:** D34 / S3-AC-34 / T-34 / R-34, D18 / S3-AC-18 / T-18 / R-18.
 
-- [ ] Write Stage 4 interoperability handoff: ownership/semantics per version, exact identity, graph/provenance, portable/lossless vs adaptable/lossy vs unsupported cases, external MCP and Runner boundaries.
+**Implementation checklist**
 
-- [ ] Include evidence, newly discovered challenges and candidate future migration/export/MCP server work without implementing new adapters.
+- [ ] Summarize actual per-owning APDS fields/version semantics and multi-version composition/validation, exact graph/source/lock/provenance and unsupported Runner/readiness distinction from normative definitions.
 
-- [ ] **Verification / exit gate:** Self-contained Stage 4 handoff with concrete test scenarios/dispositions. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Create concrete fidelity matrix portable/lossless, adaptable with loss/external service, unsupported/unsafe, e.g. local graph vs distributable, native Memory/phase/approval/contracts, external MCP origin and provider context nonportable.
 
+- [ ] Include exact actual tests/fixtures and behavior, unresolved issues and required semantics for future import/export/migration and other APDS/Runner/registry support; no pretend lossless if runtime-specific.
 
-### M19C: Stage 5 operational and proof handoff
+- [ ] Capture candidate decisions/conditional exclusions/trust constraints/credentials/consent; proposals for external AgentPM MCP integration as future work, not implement here.
 
-> Scope note: Demand process format/cluster criteria/internal tags, source follow-up, analytics + privacy, proof catalog/recording SKU guidance and dependencies; document ongoing work unblocked from Stage 3.
+- [ ] Provide bounded Stage 4 suggestions with ownership, evidence/links and open questions for Planner/Zack; Codex/Claude can use without chat.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-34, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-34, R-18. Address blockers before completion.
+
+- [ ] **Exit gate:** Self-contained Stage 4 handoff with concrete test scenarios/dispositions. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+#### M19C: Stage 5 operational and proof handoff
+
+> **Scope note:** Demand process format/cluster criteria/internal tags, source follow-up, analytics + privacy, proof catalog/recording SKU guidance and dependencies; document ongoing work unblocked from Stage 3. Stage 5 handoff finalizes early outputs, not implementing prospecting or automated outreach here.
 >
-> Dependencies: M1D,M1E,M18B,M18C,M19A. Binding requirements: D34 / S3-AC-34 / T-34 / R-34, D03 / S3-AC-03 / T-03 / R-03, D04 / S3-AC-04 / T-04 / R-04.
+> **Dependencies:** M1D,M1E,M18B,M18C,M19A. **Binding requirements:** D34 / S3-AC-34 / T-34 / R-34, D03 / S3-AC-03 / T-03 / R-03, D04 / S3-AC-04 / T-04 / R-04.
+
+**Implementation checklist**
+
+- [ ] Consolidate approved opportunity Markdown format/lifecycle and examples (including pending/no reply vs actual outcome), cluster qualification/supply alternatives, first-party quality/classification, human approvals and independent review.
+
+- [ ] Include actual internal tag/event dictionary, coverage/privacy/no captured content and hypotheses stage5 can evaluate; evidence source and outcome follow-up/reconnection guidance.
 
-- [ ] Update early Stage 5 record/template/proof handoffs: human-approved research-to-supply, clusters, internal tags/measurement/privacy, source reconnection outcomes, assets/brand SKU/dependencies.
+- [ ] Link exact version proof records, reusable SKU/asset catalog, current setup constraints, claims/limits and audience/jobs where appropriate.
 
-- [ ] Make clear ongoing cycle/owner and sequencing, verified vs hypothesis, usable as Stage 5 planning input without chat.
+- [ ] Identify which work needs Stage 5 planning early, completed bands available, unblocked ongoing owner/scope and genuine dependencies; no reliance on this chat.
 
-- [ ] **Verification / exit gate:** Self-contained actionable Stage 5 handoff plus links to evidence/process docs. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Provide usable input for Stage 5 draft generation human-in-loop and marketing pathways, original source feedback vs broader distribution; no automated outreach/claims.
 
+- [ ] Claude review actual facts, Zack owner acceptance and ongoing process independently of Stage 3 end.
 
-## Milestone 20: Stage 3 closeout
+**Verification and handoff**
 
-### M20A: Final Stage 3 acceptance and release closeout
+- [ ] Run focused automated and manual checks from T-34, T-03, T-04 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-> Scope note: Consolidated evidence/decision/AC matrix, all committed bands/dependencies and controlled live proof, explicit nonblocking deferrals, owner signoff. No market-adoption quota; never mark unperformed tests pass.
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-34, R-03, R-04. Address blockers before completion.
+
+- [ ] **Exit gate:** Self-contained actionable Stage 5 handoff plus links to evidence/process docs. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Milestone 20: Stage 3 closeout
+
+#### M20A: Final Stage 3 acceptance and release closeout
+
+> **Scope note:** Consolidated evidence/decision/AC matrix, all committed bands/dependencies and controlled live proof, explicit nonblocking deferrals, owner signoff. No market-adoption quota; never mark unperformed tests pass. Finite Stage 3 closure, no demand quota or never-ending improvement backlog.
 >
-> Dependencies: M19A,M19B,M19C,M17B,M18A. Binding requirements: D35 / S3-AC-35 / T-35 / R-35, D01 / S3-AC-01 / T-01 / R-01, D18 / S3-AC-18 / T-18 / R-18, D34 / S3-AC-34 / T-34 / R-34.
+> **Dependencies:** M19A,M19B,M19C,M17B,M18A. **Binding requirements:** D35 / S3-AC-35 / T-35 / R-35, D01 / S3-AC-01 / T-01 / R-01, D18 / S3-AC-18 / T-18 / R-18, D34 / S3-AC-34 / T-34 / R-34.
+
+**Implementation checklist**
+
+- [ ] Inventory all 101 slice statuses and evidence links, D/S3-AC/T/R mapping, tests exact versions/commands/CI/source PR and independent review/owner signoff; explicitly unresolved and not run.
+
+- [ ] Check each band actual release/reader/dependency order and clean consumer evidence, APDS candidate freeze approved before official publication and immutable tags/old versions intact.
+
+- [ ] Verify actual published GitHub/Developer proof, normal graph/install/claimed surfaces, final docs/Knowledge and maintenance/measurements, Stage 4/5 handoffs and proof catalog.
+
+- [ ] Review conditional decisions actual evidence, genuine blocker vs explicit owner-approved scope change vs nonblocking follow-up; no fabricated success or market-fit quota.
+
+- [ ] Confirm ongoing ecosystem process responsibilities and source assessments pending allowed, operational work independent of closeout.
+
+- [ ] Produce final Stage 2-style signoff and evidence index, Claude review findings disposition and Zack acceptance; no unapproved production promotion.
+
+**Verification and handoff**
+
+- [ ] Run focused automated and manual checks from T-35, T-01, T-18, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-35, R-01, R-18, R-34. Address blockers before completion.
+
+- [ ] **Exit gate:** Final signoff report, evidence index and finite Stage 3 closure. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+
+### Closeout — integration and signoff gate
+
+Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+
+- [ ] Approved internal classification and measured signals with privacy/coverage, qualified demand cycle or explicitly internal process exercise; original source feedback/pending honest.
 
-- [ ] Reconcile all AC/D/T/R and 101 milestone outcomes with source/PR/CI/review, owner approvals, release digests and consumer smoke; record actual current versions and confirmed immutable standard.
+- [ ] Reusable proof records/catalog and owner editorial final docs/Knowledge refresh with exact source/version probes, no changelog sprawl.
 
-- [ ] Close conditional items, genuine blockers or approved scope changes, explicitly nonblocking deferred risks, no fake pass or demand quota.
+- [ ] Stage 4 fidelity/version/provenance/interop handoff and complete Stage 5 process/metric/proof source-follow-up handoff, ongoing owner identified.
 
-- [ ] Zack final acceptance and ongoing operational ownership; no production action without consent.
+- [ ] All committed AC/T/R and milestones evidence and Claude findings, actual published versions/standard gate and clean consumer outcome, explicit not-run/conditional/blocking vs nonblocking scope changes; Zack final acceptance.
 
-- [ ] **Verification / exit gate:** Final signoff report, evidence index and finite Stage 3 closure. Run applicable T checks and independent review per common rules; link actual evidence.
+- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
