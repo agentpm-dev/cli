@@ -43,11 +43,15 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Challenge planning vs source truth: inspect main anchors, actual deployed versions distinct; check before-case report includes observed missing/blocked/ambiguous behavior instead of assuming all current example capabilities.
 - [ ] Review milestone boundaries and release-band inline checklists; candidate implementation probe can precede public release, no dependency circularity; scope changes and later-stage items explicitly decided.
 
+- [ ] Review the independently useful incremental release and actual readiness/implementation/publication distinction. Do not require synchronous band completion or skip verification for cadence. Check spec authority and affected D/AC/T/R, slices, release dependencies, reason, evidence and Zack approval of material changes in all four companions.
+
 ### R-02 — Proof (D02 / S3-AC-02 / T-02)
 - [ ] Reproducible claim, audience, environment, exact versions/config and expected/actual results; separate technical/product/category/market evidence.
 - [ ] Actual-model quality, costs and failure attempts retained; no valid schema or polished recording treated as useful workflow/customer demand without evidence.
 - [ ] Reproduce at least representative proof from exact package/model/config/commands; check failures and denominator/attempts retained, actual tests and output can be linked to claim.
 - [ ] Reject rubric that treats nonempty response, schema validation, unsupported claim or founder recording as successful customer or actual task completion; owner thresholds/cost/limits.
+
+- [ ] Before accepting M1B, inspect the actual versioned plan and Zack approval: measurable scenario thresholds, required failure conditions, concrete model/provider/config and attempt bounds, per-scenario/total spend ceiling, relevant time/usage, refinement/stop rules and H1–H8 expectations. No open TBDs for required proof. Recheck M10F/M17A–C against that plan, including all failed attempts; unauthorized action or fabricated evidence cannot be averaged away. Challenge retroactive threshold relaxation.
 
 ### R-03 — Ongoing supply process (D03 / S3-AC-03 / T-03)
 - [ ] First-party official quality and namespace maintenance documented, @zack experiments honestly marked, existing examples repo and historical versions retained.
@@ -129,6 +133,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Owner holds actual terminal check: idle blocked status, long response and composer, resizes/keys, queue/stop/wait, no debug noise by default. Generic brand/config accessible to other Agent authors.
 - [ ] Inspect previous Run/event/report/phase/Memory/context and exact source via UI; no lost debug or redaction breach, no screenshot-only evidence.
 
+- [ ] Check the eight D02 H scenarios against their exact M1B expectations and baseline, not a subjective demo. Verify H2 distinct authored-entry Runs and useful follow-up without restating context; H3 explicit restart/new Session and no leakage. Independently inspect actual output, queue/failure/recovery, context budget and debug evidence for the other scenarios; record pass/fail/not-run. Require complete cumulative Band 2C evidence and separate Zack UX acceptance.
+
 ### R-18 — APDS freeze and compatibility (D18 / S3-AC-18 / T-18)
 - [ ] Normative 1.0 unchanged, 1.1 candidate separately versioned, independent Rust/Python fixture parity across versions, Registry validates actual artifact rather than trusts client; CLI/Registry/Harness/SDKs/site both versions and accurate legacy/unknown behavior.
 - [ ] Review ownership of each authored field per package standard, mixed graphs (1.0 Agent + 1.1 Loop and inverse/Skill/Tool) and unsupported cases. Cross-version assembly is implementation, not a blanket standard requirement; Health/evidence/Runner distinction truthful.
@@ -137,6 +143,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Challenge frozen ledger before official tag: actual normative field/owning version/corpus IDs, source SHA and candidate vs released status; downstream candidate work has real engine/Registry/SDK probes not merely manifest plans.
 - [ ] Specifically require local unpublished lock/source and distributable graph, provided root actual render/validation, external import vs export, native Memory trigger, representative Developer candidate phase edge/Tool scope/late publish/presentation/approval and actual GitHub candidate generation before freeze. No unresolved authored need left knowingly.
 - [ ] Verify immutable 1.0 old/new reader tests, old Agent+new Loop/inverse mixed owner semantics, Registry/website distinct evidence, pipeline order and Zack signoff. Delay official standard if unresolved; no planned follow-up patch or mutating canonical file.
+
+- [ ] Review the explicit cross-band ledger groups and individual field/exclusion rows with candidate and consumer revisions, positive/negative fixture results, evidence, state and reviewer/owner disposition. Verify changes reopen stale rows and actual dependent probe work can run before its official release. M6–7 implementation-ready is not freeze approval. Require all later authored needs exercised before official 1.1 publication, not all later polished products; check readers are available before official emitting defaults/packages, released smoke is separate.
 
 ### R-19 — Transition / presentation contract (D19 / S3-AC-19 / T-19)
 - [ ] Normative owner is from/on/to transition, outcome-specific schema; actual result validated and passed unchanged/identifiable; added context separate; optional phase default justified, no redundant input schema. Text/JSON and terminals, old no-contract semantics.
@@ -239,6 +247,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Zack accepts, independent review findings resolved or accepted risk, APDS immutable and old consumers supported; ongoing demand process and Stage 4/5 handoffs complete, no waiting for customer adoption quota or indefinite Stage 3.
 - [ ] Audit each inline band signoff and representative underlying evidence: exact published/version/CLI-SDK compatibility, old APDS untouched, real GitHub/Developer clean consumer proof, all conditional dispositions and unverified items with consequence.
 - [ ] Final review decision distinct from CI and Zack acceptance; genuine blocker cannot simply label future improvement, owner formally decides any change. Ongoing supply owner and Stage 4/5 handoff complete, no external adoption quota or indefinite work.
+
+- [ ] Check every planned release opportunity's actual status, approved split/combination and corresponding verification. Review any deferral against D01 stage-critical/committed/conditional categories; no automatic scope reduction for duration/cadence. Confirm requirement-change ledger and all affected companion requirements, proof claims and checks reconcile.
 
 ## Notes for reviewer
 

@@ -1,6 +1,6 @@
 # Tasks
 
-Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the source of binding decisions D01–D35 and acceptance criteria S3-AC-01–35; [test-plan.md](test-plan.md) and [review-checklist.md](review-checklist.md) define corresponding T-01–35 and R-01–35. IDs M1A–M20A preserve the approved implementation map (101 independently reviewable slices). This expanded second planning draft replaces the condensed first draft with implementation checklists, explicit boundaries, source anchors, edge cases and release bands inline. This follows the Stage 2 Category-Enabling Hardening handoff structure on cli/main, with smaller slices for this larger cross-repo effort. Codex implements; Claude Code reviews independently; Zack accepts and authorizes releases. No planning-chat access required.
+Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the source of binding decisions D01–D35 and acceptance criteria S3-AC-01–35; [test-plan.md](test-plan.md) and [review-checklist.md](review-checklist.md) define corresponding T-01–35 and R-01–35. IDs M1A–M20A preserve the approved implementation map (101 independently reviewable slices). This targeted third planning revision preserves scope, detailed implementation checklists and the 101 slice IDs, and refines release sequencing, experience acceptance and cross-document change control following Codex/Claude review. This follows the Stage 2 Category-Enabling Hardening handoff structure on cli/main, with smaller slices for this larger cross-repo effort. Codex implements; Claude Code reviews independently; Zack accepts and authorizes releases. No planning-chat access required.
 
 ## Execution rules and sequencing
 
@@ -11,20 +11,40 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - Conditional milestones (M3C, M7E/F/G, M18B and optional aspects described in spec) close with actual investigation evidence, decision and owner review or appropriately implemented/tested scope. Required underlying behavior cannot be silently made conditional. Other open interface decisions must be resolved and recorded in named slices.
 - Freeze gate below supersedes literal numerical release ordering. M1G/M6A identify all contract-sensitive work, not merely schema drafting. Candidate use before freeze is local/test/staging, **never official published package requiring unreleased APDS**. Within M10–M16, first make *candidate* dependencies/Tools/Skills/Agent graphs locally available; independently validate and use them, then finish publication-specific tasks after freeze. If an implementation prerequisite references a milestone with publication exit gate (e.g. M13F, M15B/C, M16A), the candidate portion of that milestone is sufficient for pre-freeze probes, not completion of its release checklist. Candidate probe for M16A uses representative Agent composition during M15A/B; final M16A integration follows M15B, avoiding a circular dependency. Actual final journey refinement and product proof may occur later, but every authored contract is exercised before freezing.
 
+- **Incremental delivery:** maintain separate implementation status and release status. A band can be implementation-complete/reviewed but awaiting compatible readers, published dependencies, freeze or owner authorization. Candidate readiness does not make an official dependency available. If a small component is genuinely useful/complete earlier, release independently with its own recorded compatibility/quality gate; if a larger integration needs another slice, postpone that claim, not all other delivery. Do not ship incomplete or unsafe work to meet a date.
+- **Priorities if tradeoffs arise:** stage-critical outcomes (see spec D01) protect the thesis, committed improvements may only be deferred with Zack's explicit scope decision, and conditional enhancements require evaluated evidence. Finding a long stage or new parallel demand is not an automatic reason to cut scope. Escalate genuine blockers; smaller release gates reduce the need to compromise.
+- **Requirement-change reconciliation:** spec.md controls intended requirements. For material change, Codex records affected D/S3-AC, reason, alternatives, compatibility and impact on current/later release gates; Zack decides and Claude independently checks. Update spec/tasks/test-plan/review-checklist together where affected and re-run relevant consistency/tests (APDS ledger if applicable); no contradictory prose or requirement drift. Keep implementation discoveries, detailed commands, reports and review findings in linked milestone evidence rather than copying mutable reports into all four documents. Candidate freeze revisions require re-opening impacted ledger rows.
+
 ## Release band overview
 
-| Gate | Milestone scope | Incremental deliverable |
-|---|---|---|
-| Early enablement | M1A–G | Baseline, operating process, Stage 5 inputs, trust / APDS preflight. Not a product release. |
-| Band 1 | M2A–M3H | Generic Harness/provider/exact identity/readiness/configuration improvements; safe existing standards. |
-| Band 2 | M4A–M5E | Conversational Harness, context and output, interaction-first TUI. |
-| Band 3 | M6A–M7H plus APDS freeze probes | Versioned standards, structured execution. Candidate may be written/tested early; official 1.1.0 release only after hard gate. |
-| Band 4 | M8A–M9E | Local unpublished Composition, fully authored Templates, MCP imports. Implement contract-sensitive work early; compatible improvements can ship ahead of dependent releases. |
-| Band 5 | M10A–F | GitHub MCP proof, first released flagship. |
-| Band 6 | M11A–M13G | Independent reusable Tools and API improvements. Safe API releases may move earlier. |
-| Band 7 | M14A–M15C | Reusable behavior Components and tested authored Developer Loop. |
-| Band 8 | M16A–M17C | Official Developer: Learn, Build, Maintain, optional publish, real proof. |
-| Closeout | M18A–M20A | Measurement (can be implemented earlier), ongoing process, proof catalog, editorial/Stage 4/5 handoffs and finite acceptance. |
+**Two separate sequences.** Implementation order follows the milestone dependency graph and the candidate probe plan. Release order follows independently usable, verified increments and actual compatible readers/standard/dependency availability. The numbered families remain recognizable from draft two; lettered release bands are smaller release/owner-acceptance boundaries, not new milestone IDs. There are 20 planned public release opportunities (including the single APDS freeze/publication release); early enablement and closeout are additional non-product gates. Aim to ship useful work every few days or roughly each week where readiness permits; this is a cadence preference, not a fixed schedule, quota or a reason to skip verification. Multiple compatible releases may be combined intentionally or a ready package may ship as a smaller sub-release. Stage 5 and other post-MMP work operate in parallel; the overall Stage 3 duration is not a reason to cut required scope. Record which ready release is next on each stream, including API or reusable packages that need not wait for flagship completion.
+
+**APDS sequencing at a glance:** write candidate M6–7 privately → advance actual contract-sensitive portions of M8/M9/M10/M14/M15/representative M16A and any necessary Tool/Skill candidates → close reviewed freeze ledger → freeze immutable 1.1.0 and prepare/roll out readers before official 1.1.0-emitting writers/packages → complete dependent official releases and full Developer evaluation. This is not "wait until Band 8 completes." Candidate implementations are not public releases. A 1.0-compatible improvement may ship before APDS freeze if the public version/contract is supported; no default 1.1 emission, canonical publication or public claimed support prior to formal freeze and consumer readiness. Released GitHub (5) precedes released Developer (8), not necessarily all intermediate Tool improvements.
+
+| Gate | Milestone scope | Incremental deliverable | Release prerequisite / sequencing |
+|---|---|---|---|
+| Early enablement | M1A–M1G | Baselines, decision records, proof plan, operating process; early Stage 5 inputs | Non-product gate; M1B thresholds/budget approved now. |
+| Band 1A | M2A–M2C | Correct exact-version Tool selection and compatible execution trust fixes. | Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and trust fixes pass. No new authored policy. |
+| Band 1B | M3A–M3E | Supported modern provider lifecycle, built-in embeddings and meaningful progress/cancellation. | Requires affected 1A implementation. Keep old provider configurations and expose only support actually verified. Built-in embeddings may ship as a further small independently complete release before the remaining provider work if tests and readiness permit. |
+| Band 1C | M3F–M3H | Coherent preflight, configuration generation and simpler normal-Agent first launch. | After provider/readiness prerequisites for supported configurations. This is cumulative Band 1 integration; 1A/1B need not wait for it. |
+| Band 2A | M4A–M4D | Discrete Runs in continuous threads, durable explicit resume and context budgeting. | Release only if continuation is usable on ordinary Agents with correct privacy/settings and actual working selectors; advanced TUI improvements follow. If UI is not yet usable, retain candidate/internal state or ship explicitly supported headless/host controls separately without advertising final TUI. |
+| Band 2B | M5A–M5B | Useful human output and structured machine result, safe next-Run queue and waiting state. | Existing standard behavior only; authored presentation/clarification policy remains candidate M7. Release when generic consumer paths actually work, not pending UI-only wire changes. |
+| Band 2C | M5C–M5E | Polished interaction with inspectable execution and context, real generic Harness experience acceptance. | Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Complete all applicable Harness Experience Acceptance Scenarios (H1–H8) before signoff; no final Magic Moment claim before owner review. |
+| Band 3 | M6A–M7H | Independent multi-version readers and authored structured execution. | M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 release. Official Band 3 publication is cross-band: after actual contract probes from M8, M9, M10C/D, M14, M15 and representative M16A (see freeze ledger). It does NOT wait for final Band 8 release/marketing or published candidate dependencies. Safe non-emitting compatible reader preparations/1.0 runtime fixes may release sooner; no 1.1.0 public tag/canonical files/artifacts/claims until freeze. |
+| Band 4A | M8A–M8F | Author, resolve, test and package a multi-kind unpublished local graph without forced publish. | Advance candidate probes before freeze. Release 1.0-compatible Manager/Runner/SDK local development when independently verified; any behavior requiring new authored 1.1 must wait for Band 3 freeze/release. Do not advertise unsupported mixtures. |
+| Band 4B | M9A–M9B | Generic existing-runtime MCP imports, scoped discovery, authorization and readiness. | Advance candidate import probes early; config-based 1.0-compatible hardening can release independently. Authored import emission only after applicable 1.1 freeze; no package provenance claim for external tools. |
+| Band 4C | M9C–M9E | Renderable supplied root, legacy fallback and usable generic setup. | Advance real generation/validation candidate probe before Band 3. Release compatible Template/Manager behavior once consumer, artifact and validators supported; if new authored contract required wait for its frozen standard/readers. Cumulative Band 4 integration. |
+| Band 5 | M10A–M10F | First released approachable read-only ordinary Template. | Representative candidate GitHub composition precedes freeze, official released proof requires applicable frozen standard and actual published deps. First released flagship before AgentPM Developer (8), not a blocker for compatible independent Tools/API releases. |
+| Band 6A | M11A–M11D | Secure reusable discovery/inspection/docs API capabilities at current measured operating envelope. | May move earlier after actual auth/trust/appropriate Registry reader prerequisites; use existing compatible endpoints and readers, no Developer-specific API. |
+| Band 6B | M11E–M11F | Independent installable discovery, exact manifest/health/docs/standard Tools. | Publish only reviewed independently useful Tools, correct applicable standard/readers and safe actual auth/API from 6A; no need for Developer or Knowledge package. |
+| Band 6C | M12A–M12D | Narrow generic reusable read/search/write/process/conversion/chunking packages. | Review and publish independent ready package clusters in 1.0-compatible form when appropriate; do not hold read-only Tools behind unrelated write/process fixes or frozen 1.1 declarations. Each mutation capability needs actual enforcement claims and tests before its release. |
+| Band 6D | M13A–M13C | Reused Manager lifecycle Tools with guarded optional publication. | Release local author/inspect/install/lint/package Tools when complete; publisher Tool may be independently withheld until actual applicable approval/auth/distributability prerequisites pass. No unreleased authored policy claims. |
+| Band 6E | M13D–M13G | Actual run/headless/SDK tests and Knowledge/Memory lifecycle/inspection capabilities; verified inventory. | Cumulative Band 6 integration. Publish independently ready packages with supported standard; use candidate local dependencies for freeze probe, do not wait for Developer. Final inventory and release-specific proofs trace exact versions. |
+| Band 7A | M14A–M14E | Reusable scoped procedure and domain behavior separate from Developer. | Author with candidate graph as needed. Independently useful version-compatible Skills/Profile may publish after their own deps and review, never globally grant mutation or emit unreleased standards. |
+| Band 7B | M14F–M14G | Authoritative doc/reference retrieval and ordinary native Memory Blueprint lifecycle components. | Native operation and reference candidate probes must precede freeze, official artifacts only after their applicable standard ready. Independently verified compatible Knowledge updates can release earlier; final corpus refresh remains M19A. |
+| Band 7C | M15A–M15C | New scoped Loop with proved transitions and reusable behavior package release. | M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze evidence; no need for M15C published dependencies first. After Band 3 where required, release verified reusable Loop and supporting packages. Cumulative Band 7 signoff. |
+| Band 8 | M16A–M17C | Normal official Agent and Template, balanced Learn/Build/Maintain and actual clean proof. | M16 representative candidate work is early freeze input; final public Agent waits for actual compatible dependencies, first GitHub flagship, approved evaluation and clean proof. Do not release an incomplete Developer with only one of the three core journeys. |
+| Closeout | M18A–M20A | Intentional measurement, proof catalog, editorial/Knowledge, Stage 4/5 handoffs and finite acceptance | M18A and early handoffs may be advanced into relevant releases; closeout not a product release. |
 
 **Common release invariants** (apply in addition to the inline band-specific checkboxes below; do not mark one global checklist complete):
 - [ ] Confirm exact source commits, scoped changes, supported standards and compatibility matrix, artifact version bumps, dependency order, consumer minimums, migrations/rollback plan, and tests incl old supported versions. Distinguish candidate from released contract.
@@ -33,14 +53,13 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - [ ] Clean consumer install/run or appropriate real workflow on released versions, exact signed/digest evidence, appropriate cross-platform coverage, docs/Knowledge alignment, screenshots/outputs redacted; record blockers/unverified and roll back or delay when necessary.
 - [ ] Provide Stage 5 version-linked proof or explicit not-a-proof status and handoff; owner signoff. Do not wait for all future bands when independent valuable work is safe.
 
-
 ## Early enablement: baselines, proof and operating processes
 
 Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operational formats, baseline, trust/contract decision inputs before expensive work.
 
-### Milestone 1: Early enablement and operating foundations
+## Milestone 1: Early enablement and operating foundations
 
-#### M1A: Current-source and contract baseline
+### M1A: Current-source and contract baseline
 
 > **Scope note:** Audit actual main across affected repos, Stage 2 handoffs, shipped versions, source/behavior gaps; capture baseline first-run/friction/output scenarios and representative timing/cost. Reconcile work with Stage 1/2; record rather than assume support. Baseline and implementation anchors only; no broad changes to Stage 1/2 or new runtime work.
 >
@@ -64,6 +83,8 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] Publish baseline report with exact commands/versions/source links, gaps, negative attempts and unresolved risks; identify issue owners and affected milestones.
 
+- [ ] Record comparable current behavior for H1–H8 in spec D02 using ordinary Agents. Show actual currently supported behavior, missing capabilities, prerequisites, steps, observed results and unperformed checks. Do not invent continuity or spend beyond owner authorization.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-01, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -73,7 +94,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Dated baseline report with commands, exact revisions, before evidence and explicit not-run checks. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1B: Product proof and behavioral evaluation conventions
+### M1B: Product proof and behavioral evaluation conventions
 
 > **Scope note:** Canonical scenarios, reproducible proof record, deterministic versus real-model rubrics, capture/refresh/privacy conventions, honest outcome and evidence thresholds; Stage 5 receives usable formats. Define proof method and usable records, not a marketing launch or paid automated model suite.
 >
@@ -95,16 +116,22 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] Deliver template/rubric, stage-5 proof distinctions and cost/privacy limits to early Stage 5 planning.
 
+- [ ] Choose concrete H1–H8 fixtures/ordinary Agents, prompts, observable expected outcomes, baseline comparisons, required evidence and relevant surfaces; attach scenario IDs to incremental Band 1/2 gates and full M5E acceptance.
+
+- [ ] Write the versioned evaluation plan with specific rubric scales and pass thresholds, required failure conditions, model/provider/config combinations, repeat/attempt count, per-scenario and aggregate cost ceiling (including retries), meaningful time/usage criteria and stop/refinement rules. Cover M10F and M17A–C. Ask Zack to resolve missing decisions; do not close this slice with TBD values or spend without approval.
+
+- [ ] Record Zack's approval of actual thresholds/limits/test plan now. Subsequent revisions must be approved before use and preserve prior results and comparison context; do not adjust the bar merely to turn a failed attempt into a pass.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-02, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-34. Address blockers before completion.
 
-- [ ] **Exit gate:** Owner-reviewed examples of a proof record, rubric and classification of technical/product/category/market proof. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Owner-approved evaluation plan with actual numerical or categorical thresholds, model/attempt/spend limits and H1–H8 scenario expectations; worked proof record and technical/product/category/market classification. No unresolved required evaluation setup. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1C: First-party inventory and quality conventions
+### M1C: First-party inventory and quality conventions
 
 > **Scope note:** Audit examples, classify maintained vs experimental/educational, namespace and ownership conventions (@agentpm, @integrations when integration-focused, @zack personal), keep agentpm-examples; discoverability, quality and release baseline. First-party source/status/quality conventions; no package migration or new catalog build quota.
 >
@@ -135,7 +162,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Inventory with stable identifiers, owners, status and explicit quality criteria. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1D: Continuous ecosystem work process
+### M1D: Continuous ecosystem work process
 
 > **Scope note:** Opportunity record, lightweight Markdown implementation/review work item, lifecycle, evaluation/publish/maintain gates, demand clusters, reconnection with source and outcome assessment; early Stage 5 handoff. Establish ongoing supply process that outlives stage; not building indefinite opportunity platform or contacting users automatically.
 >
@@ -166,7 +193,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Walk one internal example through process and show handoff can be used before Stage 5 product research. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1E: Internal inventory classification and measurement plan
+### M1E: Internal inventory classification and measurement plan
 
 > **Scope note:** Stable package identity/cohort linkage; purpose tags are internal only; existing analytics audit, event/consent/redaction/coverage decisions, no fabricated trending/health. Plan first-party internal classification and actionable analytics, not new public APDS field or data platform.
 >
@@ -197,7 +224,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Measurement dictionary and privacy/coverage decisions; owner signoff before collecting new events. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1F: Third-party execution trust review
+### M1F: Third-party execution trust review
 
 > **Scope note:** Threat/boundary assessment of Tool/process/MCP execution, inherited environment, credential scopes, workspace confinement, declared/granted/enforced capabilities and approval limits; define bounded fixes and APDS candidates. No OS-level sandbox promise. Explicit third-party execution trust review; do not promise OS sandbox or rewrite APDS 1.0.
 >
@@ -228,7 +255,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Threat/test matrix with actual isolation evidence, prioritized fixes and explicit remaining limitations. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M1G: APDS/local development contract preflight
+### M1G: APDS/local development contract preflight
 
 > **Scope note:** Audit local roots/dependencies, locks, authored Template root generation, MCP bindings, mixed-version graphs, native operations and phase/result contracts; identify potential authored 1.1.0 additions early. Record open decisions before freezing. Cross-band authored contract discovery and pre-freeze probe plan; do not freeze APDS or implement entire later bands here.
 >
@@ -250,6 +277,8 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] Record freeze ledger format, review decisions needing Zack in M6A; no new APDS public claim.
 
+- [ ] Create the living freeze ledger from D18. For every proposed normative field or exclusion, map owning kind/version, downstream consuming requirement/slice, case IDs, expected affected consumers and release dependencies. Create separate statuses for candidate readiness and official publication; assign an evidence owner.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-21, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -259,7 +288,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 - [ ] **Exit gate:** Cross-band contract inventory, test cases and freeze blockers, not merely a planned schema. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### Early enablement — integration and signoff gate
+## Early enablement — integration and signoff gate
 
 Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
@@ -273,14 +302,9 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
+## Milestone 2: Exact capability identity and trust foundations
 
-## Release Band 1: Harness foundations
-
-Ship independent generic resolution/trust/provider/readiness/config improvements without waiting for conversation or 1.1.0.
-
-### Milestone 2: Exact capability identity and trust foundations
-
-#### M2A: Resolved capability identity in Harness
+### M2A: Resolved capability identity in Harness
 
 > **Scope note:** Use exact resolved identity when available; preserve legacy unambiguous fallback and reject actual ambiguity; phase visibility and traces. Selected graph authoritative; no aliases required. Exact Runner selection/dispatch; Manager/SDK parity M2B, no new aliases or change requiring existing authors rewrite.
 >
@@ -292,7 +316,9 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] Create fixture Agent direct X@1 and Skill→X@2, only respective phase, same phase exact overlap, versionless unique/ambiguous, wrong kind/missing and isolated Agent.
 
-- [ ] Preserve selected node and owner edge identity (kind/name/version/source), compute effective scoped capabilities rather than global installed name map.
+- [ ] Preserve the exact selected node identity (kind, name, version and source) through resolution and execution.
+
+- [ ] Keep the owning dependency edge attached to the selected node. Compute effective capability availability from that edge and its scope; do not use a global installed-name map.
 
 - [ ] Use exact identity through provider action aliases/catalog mapping and action dispatcher; stable collision-resistant readable names, no alias requirement.
 
@@ -312,8 +338,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Exact Tool invocations/trace identity verified; legacy fixtures unchanged except intended ambiguity. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M2B: Exact composition visibility in SDKs/Manager
+### M2B: Exact composition visibility in SDKs/Manager
 
 > **Scope note:** Consistent lookup/inspection and multiple-version behavior, including native/shared contracts and locked-graph evidence. Depends on M2A contract coordination. Consistent exact inspection/metadata; not replacing SDK loader or making loadAgent execute.
 >
@@ -341,8 +366,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Inspect and invoke correct versions via CLI/SDK without new aliases; no loading-as-execution claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M2C: Execution trust and credential-boundary improvements
+### M2C: Execution trust and credential-boundary improvements
 
 > **Scope note:** Bounded improvements from M1F: first-party confinement prerequisites, scoped credentials, subprocess/env handling, secure error/trace treatment; preserve 1.0.0 semantics; additional authored policies reserved for Band 3. Implement compatible fixes prioritized by trust review, not complete OS isolation or new normative declarations.
 >
@@ -372,10 +396,20 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Adversarial fixtures and no leaked secret across argv/stdout/trace/reports; release note on residual trust. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 1A: Exact capability identity and trust
 
-### Milestone 3: Provider and configuration foundations
+Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and trust fixes pass. No new authored policy.
 
-#### M3A: Provider capability audit
+
+- [ ] Exact direct/inherited and scoped two-version calls, unique legacy fallback, wrong/ambiguous rejection; Manager and SDK inspection match actual invocation.
+
+- [ ] M1F-compatible credential/env/path/dispatch fixes, canary and residual evidence, no false sandbox; old published artifacts/clients preserved.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 3: Provider and configuration foundations
+
+### M3A: Provider capability audit
 
 > **Scope note:** Current built-ins, model capability advertisements, reasoning/tool/streaming behavior and fallback boundaries. Establish model test matrix. Provider audit and capability matrix, no speculative model or provider implementations.
 >
@@ -405,8 +439,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Versioned provider capability and regression matrix. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3B: OpenAI Responses provider support
+### M3B: OpenAI Responses provider support
 
 > **Scope note:** Relevant reasoning-capable behavior and response lifecycle, preserving supported existing provider behavior. OpenAI Responses transport support, not replacing existing Chat Completions or granting hosted tools.
 >
@@ -436,8 +469,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Actual supported model round-trip with Tool/usage plus legacy regression. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3C: Other built-in provider parity/hardening
+### M3C: Other built-in provider parity/hardening
 
 > **Scope note:** Implement justified improvements from M3A, not speculative provider proliferation; split by provider if substantive. Conditional provider parity fixes based on M3A; not implementing all features across every model.
 >
@@ -465,8 +497,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Per-provider test/evidence or owner-reviewed no-change disposition. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3D: Built-in OpenAI embedding provider
+### M3D: Built-in OpenAI embedding provider
 
 > **Scope note:** Compatible embeddings for established vector packages, correct dimensions/identity, existing process/host alternatives remain. Generic built-in OpenAI embedding provider, not automatic re-embedding or Developer-private implementation.
 >
@@ -496,8 +527,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** No external Node process for supported case; compatible query and explicit degraded readiness. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3E: Streaming, cancellation and bounded execution
+### M3E: Streaming, cancellation and bounded execution
 
 > **Scope note:** Normalized observable work, stop/interrupt, provider/Tool failure, no false success; preserve run semantics. Coordinate M3B/C. Generic streaming/control lifecycle; queue interaction M5B, no live prompt steering.
 >
@@ -527,8 +557,20 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Observable terminal state, cancellation evidence, existing machine protocol regressions. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 1B: Modern model/embedding services and execution control
 
-#### M3F: Preflight and runtime readiness consistency
+Requires affected 1A implementation. Keep old provider configurations and expose only support actually verified. Built-in embeddings may ship as a further small independently complete release before the remaining provider work if tests and readiness permit.
+
+
+- [ ] Approved provider matrix; OpenAI Responses real Tool round-trip where claimed, Chat Completions legacy, justified Anthropic/Ollama and process/host service behavior.
+
+- [ ] Compatible actual embedding corpus query, mismatch/missing service and safe progress/interrupt, no hidden fallback or duplicate external action.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 3 (continued): Provider and configuration foundations
+
+### M3F: Preflight and runtime readiness consistency
 
 > **Scope note:** Accurate readiness across panels/surfaces, clear unresolved credentials/runtime/config/diagnostics plus remediation, no misleading Ready. Shared readiness and truthful UI state; no redesign of TUI composer yet.
 >
@@ -556,8 +598,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** No “Ready” while hard blocked, no false Run success from preflight. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3G: General Harness configuration authoring
+### M3G: General Harness configuration authoring
 
 > **Scope note:** Investigate init or separate Manager command; usable generic config from selected Agent, discoverable defaults/provider requirements and optional branding, no privileged Developer launch path. Generic Manager config creation/help; no special launch path or auto install/execution.
 >
@@ -587,8 +628,7 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] **Exit gate:** Fresh config for more than one ordinary Agent; no Developer special path. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M3H: Baseline integration / provider and readiness proof
+### M3H: Baseline integration / provider and readiness proof
 
 > **Scope note:** Fresh normal-Agent install and real runnable config; regression/compatibility and early measurement validation. Band 1 proof, not final conversational or candidate APDS release.
 >
@@ -614,31 +654,22 @@ Ship independent generic resolution/trust/provider/readiness/config improvements
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-01, R-07, R-08, R-09, R-10. Address blockers before completion.
 
-- [ ] **Exit gate:** Band 1 signoff with clean consumer proof, support caveats and owner acceptance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Cumulative Band 1C signoff with clean consumer proof, support caveats and owner acceptance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+## Release Band 1C: Generic readiness and configuration
+
+After provider/readiness prerequisites for supported configurations. This is cumulative Band 1 integration; 1A/1B need not wait for it.
 
 
-### Release Band 1 — integration and signoff gate
+- [ ] Normal Agent fresh config/preflight/actual Run, correct blocked vs optional degraded state across CLI/SDK/TUI; no overwrite or hidden execution.
 
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+- [ ] Compare source baseline and real setup effort, positive/failure/cancel evidence, matching CLI/SDK and prior version support.
 
-- [ ] Actual selected exact Tool tests including two versions/inherited scope and compatible old references; CLI+SDK metadata/host consistent.
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-- [ ] Reviewed compatible trust fixes with canary and residual evidence, provider matrix and actual Responses/embedding where claimed; Chat Completions/other existing services regression.
+## Milestone 4: Conversation continuity and context
 
-- [ ] Clean ordinary Agent install/config/preflight/Run and truthful TUI readiness, failure and cancel checks; baseline comparison.
-
-- [ ] Affected CLI/SDK CI/build and distribution reader ordering/minima, approved docs editorial, actual release versions and clean smoke.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
-
-
-## Release Band 2: Conversational Harness
-
-Deliver generic ongoing context, context controls, readable outputs, interaction-first TUI and debug accessibility as independent release.
-
-### Milestone 4: Conversation continuity and context
-
-#### M4A: Conversation model and Run boundary
+### M4A: Conversation model and Run boundary
 
 > **Scope note:** Define context continuity layer upstream of Runs (isolated vs continuous), IDs/order, run inputs/context, no silent phase resumption; align reports and traces with conversation navigation. Conversation model upstream of Runs only. Persistence M4B, context budget M4C, surface defaults/control M4D, TUI interaction M5C/D and authored contract M7 remain separate.
 >
@@ -676,8 +707,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Multi-turn Runs independently traceable with unchanged phase lifecycle. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M4B: Conversation persistence, restart and privacy
+### M4B: Conversation persistence, restart and privacy
 
 > **Scope note:** Choose justified versioned store (evaluate SQLite vs files), restore independent of possibly redacted traces, retention/deletion and content policy; migration and crash handling. Durable conversation store and privacy/restart, not Memory Blueprint replacement or reconstructing trace.
 >
@@ -689,9 +719,13 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] Design versioned scoped Conversation metadata, allowed retained turn contents/semantic/presentation refs, sequence/run/session/terminal links and summary metadata placeholder; independent from redacted traces and native Memory spaces.
 
-- [ ] Implement durable commit/locking/order and create/read/select/reopen/delete/reset/opt-out safe policies; preserve existing old reports and path overrides; no auto reconstruct from trace.
+- [ ] Implement durable commit, locking and deterministic turn order.
 
-- [ ] Handle workspace/Agent/config graph change, corrupt/unsupported store, missing artifact, crash before/after terminal commit and uncertain side effect; new Session, don't restart old Run or repeat authorization.
+- [ ] Implement create/read/select/reopen/delete/reset and persistence opt-out with safe policies. Preserve old report paths and existing overrides; do not reconstruct conversation from trace.
+
+- [ ] Handle workspace, Agent or configuration graph changes by verifying current identity and applicability. Handle corrupt or unsupported store and missing artifacts explicitly.
+
+- [ ] Test crash before versus after terminal commit and represent uncertain side effects honestly. Restart creates a new Session; it must not restart an old Run or repeat authorization.
 
 - [ ] Test persisted records with secret sentinels and redacted/no trace, actual restart, concurrency/duplicate ordering, user deletion/reset and scope isolation; no raw provider thinking/credentials/hidden telemetry.
 
@@ -707,8 +741,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Restart restores allowed context without retriggering previous operations; privacy evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M4C: Context budgeting and compaction
+### M4C: Context budgeting and compaction
 
 > **Scope note:** Explicit limits, prioritized context/retrieval, safe summarization/compaction, visibility into what was included/omitted; bounded costs. Context budget/compaction and visibility; not defaulting full transcript transfer or building unrelated retrieval platform.
 >
@@ -738,8 +771,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Deterministic bounded context, user-visible budget and exact protected payload. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M4D: Cross-surface continuity
+### M4D: Cross-surface continuity
 
 > **Scope note:** TUI conversational default, headless explicit continuation with isolated default, SDK host control; compatible lifecycle/config, parity tests. Cross-surface selection/resume/config and compatibility; no overloading machine protocol or TUI-only state.
 >
@@ -767,10 +799,20 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Same intended conversation can be explicitly restored; default headless independent. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 2A: Conversation continuity across surfaces
 
-### Milestone 5: Interaction, output and conversational proof
+Release only if continuation is usable on ordinary Agents with correct privacy/settings and actual working selectors; advanced TUI improvements follow. If UI is not yet usable, retain candidate/internal state or ship explicitly supported headless/host controls separately without advertising final TUI.
 
-#### M5A: Human and machine output surfaces
+
+- [ ] Conversation above authored entry Runs, isolated vs continuous, explicit restart/resume and context budget, preserved phase scopes, no prior action replay.
+
+- [ ] Redacted traces, store privacy/opt out/corruption/scope/current graph, actual TUI/headless/SDK support and old clients/protocol compatibility.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 5: Interaction, output and conversational proof
+
+### M5A: Human and machine output surfaces
 
 > **Scope note:** Separate canonical semantic payload from display, preserve useful assistant detail, machine-readable headless/SDK reports and stdout contract; preserve existing preflight behavior; authored presentation policies in Band 3. Generic canonical vs presentation/output contract; authored terminal policy M7B. No repurposing preflight or host flags.
 >
@@ -800,8 +842,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Human and machine consumers read intended outputs; CLI conflicts and SDK backward compatibility. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M5B: Clarification and queued user input foundations
+### M5B: Clarification and queued user input foundations
 
 > **Scope note:** Distinguish waiting/completed/failed, safe default queue into next Run, no arbitrary injection mid-operation; extensible safe-boundary model. Authored clarification semantics in M7C. Waiting-for-info and queue foundations; no complex suspension, advanced live prompt steering or approval workaround.
 >
@@ -831,8 +872,20 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Explicit waiting and queued follow-up behavior all claimed surfaces. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 2B: Readable results, clarification and queued follow-ups
 
-#### M5C: Interaction-first TUI
+Existing standard behavior only; authored presentation/clarification policy remains candidate M7. Release when generic consumer paths actually work, not pending UI-only wire changes.
+
+
+- [ ] Canonical vs human output, one-shot vs preflight --json vs bidirectional --machine and old clients verified.
+
+- [ ] Clarification distinct from approval and completed, pending queue visible/clearable on supported surface and safe no duplicate effects.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 5 (continued): Interaction, output and conversational proof
+
+### M5C: Interaction-first TUI
 
 > **Scope note:** Generic branding and conversational focus; useful input/composer/streaming/status/cancellation, responsive layout; no special Developer-only behavior. Interaction-first generic TUI, inspection depth M5D; no coding-agent clone or Agent-specific special screen.
 >
@@ -862,8 +915,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Zack manual walkthrough and baseline comparison screen captures (sanitized). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M5D: Execution and context inspection
+### M5D: Execution and context inspection
 
 > **Scope note:** Accessible workspace/preflight, trace, memory and report panels; phase and run navigation, context/compaction visibility, debug mode without forcing noise on typical users. Execution/context inspection and debug navigation; preserve existing visibility rather than replace trace tooling.
 >
@@ -891,8 +943,7 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] **Exit gate:** Manual inspection walkthrough from one Run to linked report and context with blocked/ready cases. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M5E: Conversational experience integration proof
+### M5E: Conversational experience integration proof
 
 > **Scope note:** Real multi-turn/restore/interrupt/failure workflows, all three execution surfaces, privacy/compatibility, before/after evidence. Conversational integration proof, not APDS standard publication.
 >
@@ -912,37 +963,32 @@ Deliver generic ongoing context, context controls, readable outputs, interaction
 
 - [ ] Prepare band release/docs editorial and consumer smoke, capture Stage 5 appropriate proof; no candidate APDS claims.
 
+- [ ] Execute and record all H1–H8 using the M1B-approved scenario plan, actual representative ordinary Agent and relevant execution surfaces. Include concrete pass/fail/not-run by scenario, exact graph/versions/config, transcripts, traces, reports and before/after evidence. H2 must show distinct Runs entering the authored Loop with useful correct follow-up without restating context; H3 must show explicit restart and continuity without leakage. Do not substitute scripted UI or Developer-only success.
+
+- [ ] Resolve required failing scenario results or get explicit owner scope change and revised claim. Claude independently verifies observed behavior; Zack separately assesses actual terminal usability/comfort before Band 2C signoff.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-02, T-11, T-12, T-13, T-14, T-15, T-16, T-17 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-11, R-12, R-13, R-14, R-15, R-16, R-17. Address blockers before completion.
 
-- [ ] **Exit gate:** Band 2 release gate, meaningful incremental conversational experience. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Band 2C cumulative release gate: H1–H8 results, independent verification and separate owner terminal UX acceptance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+
+## Release Band 2C: Interaction-first TUI and conversational experience proof
+
+Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Complete all applicable Harness Experience Acceptance Scenarios (H1–H8) before signoff; no final Magic Moment claim before owner review.
 
 
-### Release Band 2 — integration and signoff gate
+- [ ] Actual interaction/inspection in normal non-Developer Agents, keyboard/narrow/wide terminal, readiness and context/Run navigation, failure/recovery and output.
 
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
+- [ ] M1B-approved H1–H8 scenario results against M1A baseline, complete multi-Run task and explicit restart without restating relevant context; privacy and cross-surface regression.
 
-- [ ] Actual conversation above discrete Runs, restart/opt-out/privacy/redacted trace and long context/compaction, actual exact current graph/phase authorization; no replay.
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-- [ ] TUI conversational default and inspection, headless isolated default and explicit resume, both SDK host supported controls; old protocol/preflight/stdout regression.
+## Milestone 6: APDS 1.1.0 candidate and multi-version consumers
 
-- [ ] Clarification vs approval, queue/interrupt/failure, human and machine outcomes; Zack verifies real TUI across sizes and screenshots sanitized.
-
-- [ ] Approved compatibility/migration and release/docs/consumer proof under existing supported APDS; no 1.1 claim yet.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
-
-
-## Release Band 3: APDS 1.1.0 and structured execution
-
-Implement candidate and compatible readers. Official immutable release only after full downstream authored-contract freeze gate; compatible incremental features may ship earlier.
-
-### Milestone 6: APDS 1.1.0 candidate and multi-version consumers
-
-#### M6A: Versioned normative decision record
+### M6A: Versioned normative decision record
 
 > **Scope note:** Agree transition handoff/result formats, presentation, clarification, approvals; decide enumerated capability declarations, authored MCP imports, fully authored root Template contract as warranted. Distinguish APDS rules from Runner/Manager implementation; no 2.0.0 or in-place 1.0 edits. Normative decision record, not public standard release; distinguish authored/implementation concerns.
 >
@@ -952,17 +998,31 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Read M1G ledger, actual APDS 1.0 normative files and manifest/engine validation; inventory each candidate field owning kind/version and downstream required scenario.
 
-- [ ] Decide transition from/on/to owning handoff contract, text/JSON dialect/schema/description, terminals, default/implicit legacy, repair and presentation optional/required semantics; no redundant target input.
+- [ ] Decide whether the from/on/to transition owns the handoff contract, including text/JSON format, schema dialect and description. Do not require a redundant target input definition.
 
-- [ ] Decide clarification authored vs Runner behavior, checkpoint descriptions/request context; evaluate enum/grants/action approvals and credentials from M1F, document enforceability/1.0 env.
+- [ ] Specify semantics for explicit and implicit legacy transitions and terminal outcomes; decide how result repair applies.
 
-- [ ] Resolve whether authored MCP import requirement and provided Template root need normative changes; portable vs consumer config, actual generation/conformance; native Blueprint needs and exact ref compatibility.
+- [ ] Decide when presentation is optional or required, separately from canonical transition payload.
 
-- [ ] Write mixed-version ownership compatibility model (old Agent+new Loop, inverse, Skill/Tool owner, unsupported), artifact vs graph/Runner/Health evidence; 1.0 remains immutable.
+- [ ] Distinguish authored clarification requirements from generic Runner waiting behavior; specify checkpoint descriptions and required request context.
+
+- [ ] Evaluate capability enums, grants, per-action approvals and credential policy using M1F trust evidence. Document enforceability and effect on existing 1.0 environment behavior.
+
+- [ ] Determine whether MCP import requirements belong in an authored package or ordinary consumer configuration, and prove the required import workflow.
+
+- [ ] Determine whether provided Template roots require normative changes, based on actual generation and conformance cases.
+
+- [ ] Check native Memory Blueprint operations and exact-reference needs against the current owner contract.
+
+- [ ] Write the compatibility model for an old Agent selecting a new Loop, the inverse, and mixed Skill/Tool owners; include an unsupported case. Each package retains its own standard.
+
+- [ ] Separate artifact validation from selected-graph and Runner compatibility and Health evidence. Keep 1.0 immutable.
 
 - [ ] Define concrete candidate schema/prose/examples and independent fixture cases, exact fields or evidence-backed conditional exclusions, mark open interface and freeze probes.
 
 - [ ] List cross-band probes and dependencies incl candidate real Developer composition/Loop/Memory/Template/MCP/local graph; get Zack approval before changing authored interfaces, no planned patch.
+
+- [ ] For each candidate field or proposed exclusion, record actual consumer and downstream requirement in the ledger, positive/negative fixture IDs, candidate revision, proof owner and blocked releases. Choose conditional authored dispositions with actual probe evidence, not a prediction alone.
 
 **Verification and handoff**
 
@@ -972,8 +1032,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Candidate contract record reviewed; every downstream authored need has a probe and owner. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M6B: 1.1.0 candidate schema, semantics and shared fixtures
+### M6B: 1.1.0 candidate schema, semantics and shared fixtures
 
 > **Scope note:** Human-first normative bundle, independent validator cases and mixed-version interoperability examples. Freeze/tag only after integration evidence. Create separate candidate 1.1 bundle, never freeze merely after schema edit.
 >
@@ -983,15 +1042,23 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Copy/derive starting canonical schema/semantics in separate candidate version location; preserve exact published APDS 1.0 tag/digest and editor path behavior.
 
-- [ ] Author human-readable normative rules, version identity/selection, compatibility and illustrative examples for agreed 1.1 fields, optional defaults and legacy behavior; not just JSON Schema diff.
+- [ ] Author human-readable normative rules for agreed 1.1 fields, version identity/selection and compatibility, not just a JSON Schema diff.
 
-- [ ] Assign shared stable positive/negative fixture IDs for edges/output/schema/approval/conditional fields/mixed references; fixture for invalid combination/unknown standard/legacy inferred.
+- [ ] Include illustrative examples explaining optional defaults and existing legacy behavior.
+
+- [ ] Assign stable shared positive and negative fixture IDs for transitions, outputs, schemas, approvals, adopted conditional fields and mixed references.
+
+- [ ] Include invalid combinations, unknown standard and legacy inference cases, with expected outcomes.
 
 - [ ] Create actual candidate packages and representative selected graph test material (local), examples for 1.0 Agent+1.1 Loop and reverse; no fake published digest.
 
-- [ ] Set independent Rust/Python corpus interface and report format, fixture data version and exact before/after diff; make consumer tests consume same bundle with no mutable duplicate schema.
+- [ ] Set the interface and report format for independent Rust and Python validation against the shared fixture data version.
+
+- [ ] Record exact before/after diff and make consumer tests use the same bundle revision, not a mutable duplicate schema.
 
 - [ ] Mark candidate not published/supported and track exact revision/probe ledger. Allow iteration and rerun parity until freeze review.
+
+- [ ] Track exact candidate bundle and consumer source revisions in ledger rows; record actual results/evidence and Claude/owner disposition as available. Every candidate or relevant consumer revision reopens affected rows as stale until rerun.
 
 **Verification and handoff**
 
@@ -1001,8 +1068,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Candidate bundle and comparison against immutable 1.0 with fixture IDs; no publication. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M6C: Manager/CLI multi-standard validation and compatibility
+### M6C: Manager/CLI multi-standard validation and compatibility
 
 > **Scope note:** Reader tolerance first; init/lint/package/lock/resolve/inspect understand supported versions, legacy behavior unchanged; upgrade path and errors honest. Manager/CLI validate/read supported APDS identities/versions; no default 1.1 emission before freeze.
 >
@@ -1012,7 +1078,9 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Inspect current manifest/lint/semver init/install/package/lock/inspect standard dispatch and legacy inference, old schema URL path and supported rules; map writer/reader consumers.
 
-- [ ] Implement independent Rust version-selected validation, explicit new authoring standard, no in-place changes to 1.0 schema/semantics or legacy read behavior.
+- [ ] Implement independent Rust validation selected by authored standard identity and version.
+
+- [ ] Preserve 1.0 schema/semantics and legacy read behavior. Require explicit standard on new authoring; do not switch default emission to 1.1 before the release gate.
 
 - [ ] Update init/lint levels/package/resolve/lock/inspect for both, owner-specific fields/selected graph and unsupported version/domain diagnostics; do not silently downgrade.
 
@@ -1032,8 +1100,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Independent Rust results and compatibility matrix against frozen 1.0 and candidate. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M6D: Independent Registry multi-standard validation
+### M6D: Independent Registry multi-standard validation
 
 > **Scope note:** Publish enforcement, metadata/provenance, per-artifact/selected-graph Health & Security, compatibility evidence and old version immutability. Independent Registry version-aware validation and evidence; no trusting CLI, no candidate official publication.
 >
@@ -1043,9 +1110,13 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Inspect current app/apds validator/publishing/finalize/resolve/Health metadata and migrations/source schema; plan version selection and reader-first compatible rollout.
 
-- [ ] Implement independent Python conformance for owning APDS with shared corpus and actual uploaded bytes/dependency identity validation; reject metadata/manifest standard mismatch and known invalid artifact.
+- [ ] Implement independent Python conformance by owning APDS; consume the shared corpus and validate the actual uploaded artifact bytes and its dependency identity.
 
-- [ ] Persist exact standard identity/version per artifact, selected graph evidence by actual owner and runtime support as separate, historical legacy inference only where intended.
+- [ ] Reject metadata/manifest standard mismatch and known invalid artifacts, regardless of CLI-side validation.
+
+- [ ] Persist the exact standard identity/version per artifact; allow historical legacy inference only where intended.
+
+- [ ] Record selected graph evidence by actual owner. Keep runtime support distinct from package conformance and provenance evidence.
 
 - [ ] Support compatible mixed graph, invalid/unknown/unsupported differences, private/public exact visibility and old versions unchanged; do not claim local readiness from Registry.
 
@@ -1063,8 +1134,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Python parity results and actual Registry artifact acceptance/rejection fixtures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M6E: SDK multi-standard loading/hosting contracts
+### M6E: SDK multi-standard loading/hosting contracts
 
 > **Scope note:** Node/Python typed metadata, exact identity and structured result compatibility; verification against matching CLI and released old versions. Both SDKs typed metadata/host contract for owning standards and exact graph; metadata inspection not execution.
 >
@@ -1092,8 +1162,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Both SDK suites with matching and legacy version matrix. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M6F: Website and evidence presentation for standards
+### M6F: Website and evidence presentation for standards
 
 > **Scope note:** Registry detail/Health & Security/compatibility and versioned docs reflect capabilities, no false readiness or support claims. Website evidence/standard display and consumer-reader prep; no broad category redesign.
 >
@@ -1121,10 +1190,9 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Website build/standards:check and visible truthful evidence on representative detail pages. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Milestone 7: Authored execution contracts and APDS closure
 
-### Milestone 7: Authored execution contracts and APDS closure
-
-#### M7A: Transition-level semantic handoffs
+### M7A: Transition-level semantic handoffs
 
 > **Scope note:** Optional text/JSON/JSON Schema and descriptions on transitions (including terminal), validate/repair bounded by configured policy; pass validated payload unchanged and identifiable. Outcome-specific semantics, no duplicative input contract. Portable edge-specific handoff/repair semantics; no redundant target input or arbitrary phase override.
 >
@@ -1134,13 +1202,17 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Inspect LoopTransition from/on/to, explicit/implicit outcomes and terminal targets/PhaseResult existing validation/structured repair; finalize candidate fields per M6A.
 
-- [ ] Add optional edge handoff format text/JSON and schema/description, static author/Registry validation invalid edge/outcome/format/schema/dialect; preserve old uncontracted/default implicit complete.
+- [ ] Support the selected transition's optional text or JSON handoff format and its schema/description.
+
+- [ ] Statically validate invalid edge, outcome, format, schema or dialect in author and Registry paths. Preserve the old uncontracted/default implicit-complete path.
 
 - [ ] Resolve chosen edge from actual phase/outcome, validate candidate output's format/schema; record metadata and pass exact unchanged semantic payload to target, separate context and identified edge owner.
 
 - [ ] Handle divergent outcome contracts and multiple incoming shapes, shared phase default only if justified and unambiguous; $end/$handoff/$abort applicability explicit.
 
-- [ ] For malformed result/outcome/JSON/schema errors, request bounded repair with field diagnostics, no repeated side-effect Tool; reuse prior repair config if fit or separate documented limit, usage and failure terminal.
+- [ ] For malformed result, wrong outcome, invalid JSON or schema mismatch, request bounded repair with field diagnostics. Do not repeat a side-effect Tool to repair a result.
+
+- [ ] Reuse prior repair configuration if appropriate; otherwise document a separate limit. Record usage and a truthful failure terminal when exhausted.
 
 - [ ] Test repair success/exhaustion/prior Tool output, limit and wrong edge, canonical payload equality at target, legacy and mixed 1.0 Agent/candidate Loop actual execution.
 
@@ -1154,8 +1226,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Actual selected edge trace proves canonical matching payload; fixture parity. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7B: Authored terminal/presentation policy
+### M7B: Authored terminal/presentation policy
 
 > **Scope note:** Optional vs required human presentation and semantic output (text/JSON), distinct machine envelopes, repair/validation behavior; avoid mandatory extra call if unnecessary. Authored terminal presentation policy on canonical result; no mandatory extra model call.
 >
@@ -1183,8 +1254,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Readability and structured stdout/host/report compliance with tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7C: Authored clarification and continuation behavior
+### M7C: Authored clarification and continuation behavior
 
 > **Scope note:** Generic waiting/clarification/handoff semantics distinguish approval, failure and completion; reconnect safely through context and current state. Authored clarification semantics if justified, ordinary waiting/continuation required; avoid complex interactive suspension by default.
 >
@@ -1212,8 +1282,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Question and status compatible across surfaces; conditional scope documented. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7D: Checkpoint descriptions and approval evidence
+### M7D: Checkpoint descriptions and approval evidence
 
 > **Scope note:** Authored description and appropriate structured request context; actual scope/action/recipient/data, reviewable reason, decision returned and respected; denial and retry. Authored checkpoint description and actual approval evidence, preserve existing approval semantics/MFA.
 >
@@ -1223,7 +1292,9 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Inspect Loop checkpoints and current evaluation before target phase/ApprovalController/pending resolution; add description per candidate and assess structured required context fields.
 
-- [ ] Define actual request snapshot (identity/version/args/action/target/scope/change/evidence and known risk) from real state; validate required evidence where authored, not model fiction.
+- [ ] Build the approval request snapshot from actual selected capability identity/version, validated args, action, target, scope and change/evidence.
+
+- [ ] Show the known risk and validate any required authored approval evidence. Do not treat model-generated descriptions as proof of actual state.
 
 - [ ] Display request description and known concrete details in TUI/headless/host; return explicit approval/deny/pending reason, existing MFA and missing-controller behavior.
 
@@ -1241,8 +1312,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Test approval accept/deny/changed input/cancel, readable request and machine result. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7E: Capability declarations / grants (conditional)
+### M7E: Capability declarations / grants (conditional)
 
 > **Scope note:** If justified by trust review, portable enumerated declarations incl. Tool action variability and credential needs; declare vs grant vs enforced explicit. Conditional enum/declaration/grant semantics; first-party trust mitigations required regardless. No full entitlement enforcement promise.
 >
@@ -1270,8 +1340,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Owner-reviewed decision and evidence; no free-text entitlement or overclaim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7F: Action-level approvals (conditional)
+### M7F: Action-level approvals (conditional)
 
 > **Scope note:** Assess per-input action policies vs phase-level approval; implement only enforceable bounded mechanism, never infer safety solely from description. Conditional actual invocation approvals beyond phase gates, not infer safety from model or enforce impossible general code effects.
 >
@@ -1281,7 +1350,9 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] Assess Tool op variability (read/write input enum) and separate first-party read/write best practice vs arbitrary third-party Tool; pick deterministic action mapping only if feasible.
 
-- [ ] Define conservative unknown/absent declaration/blanket per-invocation approval policy; actual validated args and selected identity/material fingerprint at decision+dispatch, tie to M7D.
+- [ ] Specify a conservative policy for unknown/absent declarations and blanket per-invocation approvals.
+
+- [ ] Use actual validated arguments, exact selected identity and material fingerprint at decision and dispatch. Tie changed values to M7D's fresh-decision behavior.
 
 - [ ] If adopted implement candidate contract/Runner enforcement and host/TUI request, denial/stale grant and blocked dispatch; preserve ordinary phase checkpoint mechanism.
 
@@ -1297,8 +1368,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Conditional disposition or tested bounded action policy; first-party separate read/write preferred. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7G: Authored MCP imports (conditional)
+### M7G: Authored MCP imports (conditional)
 
 > **Scope note:** If adopted in 1.1.0, portable authored requirement/default import semantics, consumer overrides/auth/permission, effective phase/allowlist; do not overload 1.0 export semantics. Conditional portable authored MCP imports distinct from existing exports; runtime import hardening M9 regardless.
 >
@@ -1310,7 +1380,9 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] If adopted specify required/optional external capability IDs/default vs consumer connection/override/auth/permission, scope phase allowlist and discovery compatibility; no embedded secret or auto-server execution.
 
-- [ ] Implement candidate schema/semantics and independent validation/reader cases, no overload old export fields or fake package lock identity.
+- [ ] Implement the adopted candidate MCP declaration schema and semantics and positive/negative independent validation and reader cases.
+
+- [ ] Do not overload old export fields or assign an external MCP capability a fake package lock identity.
 
 - [ ] Probe actual runtime with M9 fixture before freeze: optional vs required missing, expected/new discovery, consumer override and credentials/permissions, scope and old exports.
 
@@ -1326,8 +1398,7 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Candidate contract and runtime probe or evidence-backed exclusion before freeze. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M7H: Fully authored Template root contract
+### M7H: Fully authored Template root contract
 
 > **Scope note:** Required outcome: support provided renderable agent.json, dependency agreement, variable/conformance checks before publish and after generation. If authored contract changes, include here in 1.1; otherwise implementation in M9C. Required fully authored Template root outcome; candidate contract only if necessary; actual generation M9C before freeze.
 >
@@ -1355,10 +1426,25 @@ Implement candidate and compatible readers. Official immutable release only afte
 
 - [ ] **Exit gate:** Actual rendered candidate + validators with invalid dependency/path/variable tests; freeze ledger updated. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-### Hard gate — APDS 1.1.0 freeze/publication (D18; S3-AC-18; T-18; R-18)
+## Band 3 candidate implementation gate — NOT public release
+- [ ] M6 and M7 scoped implementations, normative decisions, reader/validator fixtures and compatibility paths reviewed; 1.0 untouched. Record candidate revision, passed/failed checks, remaining ledger rows, links to actual implementation and Claude findings.
+- [ ] Mark candidate readiness separately from official Band 3 publication. Advance the relevant downstream candidate slices without waiting on official published 1.1.0 references. Any compatible already supported 1.0 reader fixes may ship independently with ordinary gate; no early canonical publication or default new-version emission.
+## Hard gate — APDS 1.1.0 freeze/publication (D18; S3-AC-18; T-18; R-18)
 
 This is a cross-band release checklist, not a huge new implementation milestone. Assign work to smallest existing slice; maintain candidate freeze ledger from M1G/M6A/M6B. Zack and Claude must explicitly approve closure before official tag/versioned normative publication or artifacts/consumer claims using 1.1.0. Candidate can be written privately and implemented against; **not** publish and fix later.
+
+Maintain the following cross-band probe groups (individual field rows belong in the ledger; these groups are minimum coverage, not replacements for them). Start candidate work as soon as dependencies are implementable. A later band's actual publication is never a prerequisite to its candidate probe.
+
+| Probe group | Implementation checkpoint / minimum actual evidence |
+|---|---|
+| Owner/validator/reader | M1G, M6A–F: actual independent positive/negative corpus, ownership and mixed owner-version resolution/evidence, unchanged 1.0 digest, affected consumer revisions. |
+| Transition/approval | M7A–F: actual selected transition contracts, repair bounds, presentation/clarification, checkpoint and adopted policy/credential behavior. |
+| Local graph and Template | M8A–E, M7H/M9C: unpublished mixed graph and lock/source mutation, generated supplied root and real validation/rejection; distribution boundaries. |
+| MCP and GitHub | M7G, M9A/B, M10C/D: actual import/export capability/permission and representative generated ordinary candidate Agent execution. |
+| Portable behavior | M14A–G, M15A/B: scoped Skill/Profile, representative Knowledge and native Memory lifecycle, ordinary Loop transitions tested with actual consumer. |
+| Developer candidate composition | Representative candidate M16A work during M15A/B with locally available Tool/Skill candidates: direct Learn, Build/test/deliver, later publish after fresh verification and approval, denial/clarification/limits and human/machine output. No requirement to publish or finish product polish first. |
+
+Every row carries exact candidate and consumer revision, owner/version, requirement and fixture ID, tested command/actual result/evidence, status (open/ready/failed/stale/approved exclusion), dependent release and review/owner decision. Revisions invalidate affected rows. Before formal freeze, compare all later requirements against the ledger and independently review actual evidence. After freeze, record artifact/reader rollout and production smoke separately, rather than retroactively marking a candidate test a released proof.
 
 - [ ] Verify 1.0.0 unchanged; 1.1.0 candidate normative text, schema, semantics, compatibility, examples, shared valid/invalid corpus and exact hashes; version ownership/evidence matrix for mixed graphs, all independent readers/validators. Close every normative open question in M6A and each conditional D20/D23/D22 disposition.
 - [ ] Execute actual candidate handoff/presentation/clarification/checkpoint schema paths (M7A–F), including invalid repair/exhaustion, terminal, exact identity and approval changes; if adopted, deterministic action/grant cases; verify intended environment/credential semantics. Test existing 1.0 mixed with candidate in both directions.
@@ -1367,29 +1453,22 @@ This is a cross-band release checklist, not a huge new implementation milestone.
 - [ ] Compare contract inventory against **all** later Stage 3 requirements, verify all probes and accepted dispositions, no known later work needing 1.1 change. Review with Claude/Zack and record exact candidate revisions plus residual risk. If candidate changes, rerun affected corpus/readers/probes; if incomplete, defer freeze, release only independent backwards-compatible work; no planned 1.1.1.
 - [ ] Once approved freeze exact schema/semantics/examples, immutable tag/canonical URLs and reader-consumer rollout, then allow standard-emitting default/official artifacts; production smoke with 1.0/1.1/mixed evidence and actual support. Escalate new normative bugs, do not mutate frozen version.
 
+## Release Band 3: APDS 1.1.0 candidate and frozen publication
 
-### Release Band 3 — integration and signoff gate
-
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
-
-- [ ] Candidate separate, immutable 1.0 diff and independent validator corpus parity, both readers and owner-version mixed graphs; exact metadata/evidence.
-
-- [ ] Transition handoff/presentation/clarification/approval semantics actual code, repair/terminal cases, conditional declarations/action/import/Template decisions reviewed.
-
-- [ ] Complete hard freeze ledger below incl pre-freeze implementation probes from later milestones; delay official publication if any known authored gap. Candidate development not release.
-
-- [ ] Once approved freeze exact tag/canonical normative files, prepare reader deployments before any official new writers/artifacts, verify actual production smoke both standards/mixed and owner/editorial signoff.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 release. Official Band 3 publication is cross-band: after actual contract probes from M8, M9, M10C/D, M14, M15 and representative M16A (see freeze ledger). It does NOT wait for final Band 8 release/marketing or published candidate dependencies. Safe non-emitting compatible reader preparations/1.0 runtime fixes may release sooner; no 1.1.0 public tag/canonical files/artifacts/claims until freeze.
 
 
-## Release Band 4: Local development and external capabilities
+- [ ] Candidate 1.0 immutable diff, actual independent validation corpus/readers and owner-version mixed graphs; authoring/transition/presentation/clarification/checkpoints and conditional declarations proven.
 
-Ship first-class unpublished local dev, provided-root generation and reliable generic MCP imports. Contract-sensitive probes start earlier than freeze, product release follows readiness.
+- [ ] Cross-band APDS ledger closed against exact candidate revision, every later authored requirement initially pressure-tested; Claude and Zack approve before official publication.
 
-### Milestone 8: Unpublished local composition
+- [ ] After freeze, reader-first rollout and actual 1.0/1.1/mixed smoke, no known future normative gap or planned 1.1.1.
 
-#### M8A: Local source resolution and workspace dependency graph
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 8: Unpublished local composition
+
+### M8A: Local source resolution and workspace dependency graph
 
 > **Scope note:** Explicit local-vs-Registry selection, exact version/identity, transitive composition across applicable kinds; Manager-controlled local source mapping, no false registry provenance. Clarify lock/frozen/source-change semantics and mixed standards. Manager explicit unpublished local composition across applicable kinds; runtime prep M8B and publish M8E. No new package manager.
 >
@@ -1399,9 +1478,15 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] Audit semver/types lock v4/packages/roots and actual local Tool/Agent/Skill behavior, resolver/update/install/frozen/inspect and SDK source selection; record current limits.
 
-- [ ] Design explicit local source declaration/mapping (path/config/command as appropriate), exact kind/name/version/source identity and owning dependency edges; no arbitrary fallback to cache/Registry.
+- [ ] Design an explicit local-source declaration/mapping using a path, configuration or command where appropriate.
 
-- [ ] Define relative workspace clone vs absolute user-local mapping, source fingerprint/stale/frozen/refresh semantics and lock migration/older reader behavior; do not fabricate Registry digest, signature or provenance.
+- [ ] Preserve exact kind/name/version/source identity and its owning dependency edges. Never fall back arbitrarily from selected local source to cached or Registry artifacts.
+
+- [ ] Specify how relative workspace paths behave on clone and how explicitly absolute user-local mappings behave.
+
+- [ ] Define source fingerprint, stale detection, frozen install and refresh semantics. Document lock migration and older-reader behavior.
+
+- [ ] Do not fabricate Registry digest, signature or provenance for a local artifact.
 
 - [ ] Extend Manager source selection/transitive dependencies across applicable Agent/Tool/Skill/Loop/Profile/Knowledge/Memory; handle actual local manifests and mixed published nodes, standard owner selection.
 
@@ -1421,8 +1506,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Resolve+inspect deterministic exact local/mixed graph and negative fixtures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M8B: Local Component readiness and runtime preparation
+### M8B: Local Component readiness and runtime preparation
 
 > **Scope note:** Tool Python/Node runtime and dependency preparation, Knowledge builds and other generated artifacts; appropriate validation, install/build semantics. Split executable vs generated artifact work if necessary. Prepare local runtime/generated artifacts using existing services; not assume manifest valid means executable.
 >
@@ -1450,8 +1534,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Local components usable without publish, readiness distinguishes failures. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M8C: Harness local composition support
+### M8C: Harness local composition support
 
 > **Scope note:** Resolve and execute local + published Components, inherited bindings, edits/restart, correct graph/readiness, not registry-only assumptions. Harness exact local+published execution/readiness using same authored package contracts; no local privileged policy.
 >
@@ -1479,8 +1562,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Actual local multi-kind Agent Run, correct graph and traces. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M8D: SDK local composition support
+### M8D: SDK local composition support
 
 > **Scope note:** Consistent local inspection/resolution and execution through Node and Python host surfaces; clear unsupported state. Node/Python SDK local metadata and actual host parity; no automatic execution from load.
 >
@@ -1508,8 +1590,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Node/Python local fixture and actual machine protocol compatibility. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M8E: Local-to-publish lifecycle
+### M8E: Local-to-publish lifecycle
 
 > **Scope note:** Local lint/package/dry run without required Registry auth; ordered publication of dependencies, validation against actual distributable graph; preserve original local files & immutable published versions. Auth-free local preparation separate from real publication, not bypassing Registry authority.
 >
@@ -1519,7 +1600,9 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] Trace package/lint/publish --dry-run and existing login/Registry dependency checks; distinguish local validation/distributability vs remote action and identify auth coupling.
 
-- [ ] Implement ordinary local lint/packaging/dry-run without login when all necessary artifacts/contracts local/public available, network/auth only for actual remote access; no Developer conditional bypass.
+- [ ] Implement ordinary local lint, packaging and dry-run without login when required artifacts/contracts are available locally or publicly.
+
+- [ ] Require network/auth only for actual remote access. Use normal Manager behavior, never a Developer-specific bypass.
 
 - [ ] Distributable graph validation rejects local path-only/unpublished/missing dependencies for publish, requires actual exact identities/version and dependency order; preserve source files and explicit local repo mapping.
 
@@ -1539,8 +1622,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Local package artifact and proof of publication eligibility vs real publication, no false provenance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M8F: Local iterative development proof
+### M8F: Local iterative development proof
 
 > **Scope note:** Create/edit/add/remove/version/dependency/restore/clone, multiple unpublished Components, clean repro; no publish prerequisite. End-to-end local dev proof, not forcing actual publish or user account.
 >
@@ -1568,10 +1650,20 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Clean consumer local proof, no mandatory login/publish. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 4A: Local unpublished composition and packaging
 
-### Milestone 9: MCP and generated workspace experience
+Advance candidate probes before freeze. Release 1.0-compatible Manager/Runner/SDK local development when independently verified; any behavior requiring new authored 1.1 must wait for Band 3 freeze/release. Do not advertise unsupported mixtures.
 
-#### M9A: Real MCP compatibility audit
+
+- [ ] Actual local+published transitive graph, Python/Node/generated artifact prep, edit/frozen/source/clone and SDK normal host proof; exact source vs Registry provenance.
+
+- [ ] Local auth-free packaging/dry-run when possible, blocked invalid/unpublished distributable deps, actual owner version/old-reader check.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 9: MCP and generated workspace experience
+
+### M9A: Real MCP compatibility audit
 
 > **Scope note:** Real HTTP/stdio transport and authentication, lifecycle/discovery/schema translation, require no GitHub-specific Runner hacks. Keep exported AgentPM surfaces distinct. Current MCP compatibility audit not a wrapper catalog or GitHub-specific engine.
 >
@@ -1599,8 +1691,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Transport/auth/capability matrix and scoped fixes. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M9B: MCP import readiness and trust hardening
+### M9B: MCP import readiness and trust hardening
 
 > **Scope note:** Credentials, missing expected Tools, unexpected additions, phase allowlists, identity collision, timeout/cancel/large result and failure reporting; expose origin/provenance accurately. Implement conditional authored imports under M7G if adopted. Generic external import hardening; actual exports unchanged; no automatic broad access or remote hosting platform.
 >
@@ -1608,7 +1699,9 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 **Implementation checklist**
 
-- [ ] Implement/verify current supported transport/auth headers/env value resolution and lifecycle cleanup, no credential in model params/logs/trace; user/consumer connection permission.
+- [ ] Implement and verify current supported MCP transport, auth headers and environment-value resolution; clean up the connection lifecycle.
+
+- [ ] Keep credentials out of model parameters, logs and traces. Honor user/consumer connection permission.
 
 - [ ] Discovery verifies expected required/optional capabilities and allowlist/phase scopes; missing/unexpected new Tool explicit, never automatically expose writes. Stable external identity vs package Tool collision.
 
@@ -1630,8 +1723,20 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** MCP import success+failure evidence and explicit external provenance. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 4B: Reliable external MCP consumption
 
-#### M9C: Fully authored Template generation and conformance
+Advance candidate import probes early; config-based 1.0-compatible hardening can release independently. Authored import emission only after applicable 1.1 freeze; no package provenance claim for external tools.
+
+
+- [ ] Controlled HTTP/stdio, expected/optional/missing/new tool and scope, auth/limits/cancel, denied writes and actual origin; old exports.
+
+- [ ] Actual authorized external read where supported and verified failure/recovery; clear compatibility and residual trust.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 9 (continued): MCP and generated workspace experience
+
+### M9C: Fully authored Template generation and conformance
 
 > **Scope note:** Implement/complete M7H outcome; render root, reconcile deps and variables, validate publishable scaffold, consumer output and lock; preserve current synthesized root default. Optional supplied renderable Template root and legacy fallback; no arbitrary scaffold execution.
 >
@@ -1641,9 +1746,15 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] Inspect commands/new.rs actual root synthesis/variable rendering/dependency request/selected refs and Registry packaged Template validation; create baseline synth fixture.
 
-- [ ] Implement root selection when included scaffold has renderable Agent manifest, parse/render with declared variable policy, validate actual kind/standard/name and dependencies/bindings against Template metadata and selected graph.
+- [ ] Select a provided Agent manifest when the included scaffold has a renderable root. Parse and render only under the declared variable policy.
 
-- [ ] Define validation author/package/Registry with representative values/known invalid root, missing/invalid variables, undeclared/range/kind/version deps, path escaping/overwrite; use independent actual artifact validators and candidate semantics if normative.
+- [ ] Validate actual generated kind, standard and name. Check dependencies and bindings against Template metadata and the selected graph, not just the scaffold source.
+
+- [ ] Define author/package/Registry validation using representative variable values and a known invalid generated root.
+
+- [ ] Reject missing or invalid variables, undeclared or incompatible dependency ranges/kinds/versions, path escape and unauthorized overwrite.
+
+- [ ] Use independent actual artifact validators and candidate semantics where the root requires a normative contract.
 
 - [ ] Consumer render checks actual root manifest standalone lint and actual packaged/resolved graph+lock, correct chosen refs and normal config; no duplicate generated root or silent alteration.
 
@@ -1661,8 +1772,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Both Template paths work, invalid scaffold fails before publish and negative render is safe. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M9D: Template and local Harness lifecycle
+### M9D: Template and local Harness lifecycle
 
 > **Scope note:** Discovery of generated config and selected local Agent, entrypoints for runtime credentials, scopes and provider setup, no undeclared execution; retire unnecessary setup scripts in selected examples. Generic generated project setup and local Harness selection; no privileged Template script or automatic execution.
 >
@@ -1690,8 +1800,7 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Fresh generated workspace reaches truthful preflight with minimal documented steps. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M9E: Cross-surface generated workspace proof
+### M9E: Cross-surface generated workspace proof
 
 > **Scope note:** TUI/headless/SDK-hosted clean workflow, local+published graph and controlled MCP fixture, negative cases; close remaining prerequisites for GitHub proof. Integration proof for Band 4 and candidate freeze ledger; no GitHub external proof substituted with fake fixture.
 >
@@ -1719,29 +1828,20 @@ Ship first-class unpublished local dev, provided-root generation and reliable ge
 
 - [ ] **Exit gate:** Band 4 proof and updated freeze ledger; candidate consumer readiness evident. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 4C: Fully authored Templates and generated-workspace proof
 
-### Release Band 4 — integration and signoff gate
-
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
-
-- [ ] Actual local unpublished multi-kind/transitive mixed graph, Python/Node prep, clone/edit/frozen/source staleness and exact inspection/SDK host; no mandatory login for local package.
-
-- [ ] Actual generated provided-root plus synth fallback and invalid scaffold/variables/dep/path tests, independent validation, ordinary config/entrypoints/preflight.
-
-- [ ] Controlled HTTP/stdio MCP import/export/auth/phase/allowlist/origin and actual authorized read where supported; untrusted/denied/errors safe.
-
-- [ ] Candidate-related probes feed Band 3 freeze, release only supported standards; docs owner editorial and clean consumer integration proof.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+Advance real generation/validation candidate probe before Band 3. Release compatible Template/Manager behavior once consumer, artifact and validators supported; if new authored contract required wait for its frozen standard/readers. Cumulative Band 4 integration.
 
 
-## Release Band 5: GitHub MCP-backed flagship proof
+- [ ] Provided and synthesized root consumer generation, actual dependency/variable/conformance and local graph/lock/SDK, invalid scaffold rejected.
 
-Release first useful read-only external maintainer experience and evidence before full Developer flagship. Candidate local graph may be exercised ahead of freeze.
+- [ ] Normal config/scope/entrypoint, MCP fixture and old Template regression; candidate/frozen evidence separate and actual user setup compared.
 
-### Milestone 10: GitHub MCP-backed flagship proof
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-#### M10A: GitHub workflow scope and Component inventory
+## Milestone 10: GitHub MCP-backed flagship proof
+
+### M10A: GitHub workflow scope and Component inventory
 
 > **Scope note:** Useful maintainer/triage workflow and integration contract; audit existing devwork Components, avoid duplicate GitHub capabilities; choose reusable dependencies. Define useful read-only GitHub maintainer job and reused inventory, not broad integration catalog or automated write agent.
 >
@@ -1769,8 +1869,7 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Workflow specification, real source/credential setup and exact inventory. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M10B: Reusable triage Skill/Tool improvements
+### M10B: Reusable triage Skill/Tool improvements
 
 > **Scope note:** Separate procedure from source-specific access as appropriate; robust data/formatting Tool where useful; test and publish reviewed dependencies in order. Reuse/improve narrow triage procedure/data-format Tools, not duplicate MCP GitHub access.
 >
@@ -1798,8 +1897,7 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Independent reuse and scenario fixtures; no duplicate network or write capability. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M10C: Maintainer guidance and composition
+### M10C: Maintainer guidance and composition
 
 > **Scope note:** Profile, Knowledge/Context if useful, Loop, phase bindings and read-only capability decisions; publish valid reusable Components; no need to use every kind. Authored maintainer behavior via normal Component packages; no GitHub-specific Runner special logic.
 >
@@ -1809,7 +1907,9 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] Choose authored Profile and Loop phases (understand scope, inspect, analyze, deliver), optional Context/Knowledge only useful; exact package versions/standard candidate.
 
-- [ ] Define declared outcome/edge contracts for question/inspect fact/analyze result/deliver, actual source/links, bounded error/clarification, useful human presentation separate from semantic report.
+- [ ] Define declared outcome and edge contracts for question, inspect fact, analyze result and deliver. Preserve actual source references and links in the payload.
+
+- [ ] Specify bounded error/clarification behavior and useful human presentation separate from the semantic report.
 
 - [ ] Bind reusable procedure/Tool and actual read-only MCP capability only to appropriate phases, no inherited direct Github/write or publication Tool; verify actual effective catalog.
 
@@ -1827,8 +1927,7 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Actual authored role/loop, deterministic tests, correct scope and approvals. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M10D: GitHub MCP-backed Template
+### M10D: GitHub MCP-backed Template
 
 > **Scope note:** Generated local authored Agent, runtime-ready config, credential entrypoints, minimal setup, README customization guidance; namespace @integrations if maintained integration purpose. Maintained external-integration Template, not privileged preinstalled Agent or broad MCP catalog.
 >
@@ -1856,8 +1955,7 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Generated local Agent from candidate then released artifact, no special Runner. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M10E: Clean published Template verification
+### M10E: Clean published Template verification
 
 > **Scope note:** Actual external GitHub read-only run on authorized repo, safe context/follow-up, deterministic fixtures for CI, failure cases, applicable TUI/headless/SDK; record real evidence. Clean published real proof, not source screenshot/mock as release evidence.
 >
@@ -1885,8 +1983,7 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Real external read evidence and clean released artifacts, no mocked claims. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M10F: GitHub product proof/handoff
+### M10F: GitHub product proof/handoff
 
 > **Scope note:** Record reproducible workflow and measured setup/time, sanitized recordings, documentation/editorial signoff, Stage 5-ready proof record and learnings fed to later Developer work. Ship first flagship proof; no PMF claim or production distribution campaign.
 >
@@ -1906,6 +2003,8 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] Complete Band 5 signoff after controlled production smoke and actual supported release.
 
+- [ ] Apply the M1B-approved real-model rubric, expected outcomes, attempt ceilings and costs. Record each attempt, including failures, and meaningful H1–H8 checks relevant to actual released GitHub use; report against the approved values, not a new weaker threshold.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-24, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1914,29 +2013,20 @@ Release first useful read-only external maintainer experience and evidence befor
 
 - [ ] **Exit gate:** Band 5 proof record and Stage 5 handoff; GitHub first official flagship. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 5: GitHub MCP-backed flagship proof
 
-### Release Band 5 — integration and signoff gate
-
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
-
-- [ ] Reviewed independently useful triage Components and provided root/Template; actual read-only phase visibility, ordinary consumer requirements and permission.
-
-- [ ] Exact reviewed dependencies and standard support published before Template, fresh install/new without source checkout; actual authorized read repo triage and denied write/credential/error.
-
-- [ ] Actual scoped trace/result and useful outcome on supported surfaces, setup/time/cost and test/unsupported evidence. No external mutation or fake protected Tool.
-
-- [ ] Zack/Planner editorial signoff and Stage 5 proof record/learned friction, released consumer smoke.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+Representative candidate GitHub composition precedes freeze, official released proof requires applicable frozen standard and actual published deps. First released flagship before AgentPM Developer (8), not a blocker for compatible independent Tools/API releases.
 
 
-## Release Band 6: Developer reusable Tool foundation
+- [ ] Reviewed exact dependency/ordinary Template publication order and actual authorized read-only repo triage, clean consumer no examples checkout, source/origin/denied write.
 
-Reusable independent capabilities, API safety and development Tools. Safe compatible API improvements may release earlier; use local candidate dependencies for later freeze probes.
+- [ ] Real meaningful outcome, prerequisite/time/limits evidence, supported surfaces and editorial+Stage 5 proof handoff.
 
-### Milestone 11: Registry/docs API and discovery Tools
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-#### M11A: API authentication and credential design
+## Milestone 11: Registry/docs API and discovery Tools
+
+### M11A: API authentication and credential design
 
 > **Scope note:** Confirm current website/internal key and PAT/permissions, public/private namespace discovery; resolve credentials outside model-visible arguments, no reuse of website secret. Generic supported mechanism based on M1F/M2C. Generic auth/credential contract for Registry Tools; no website internal key distribution, model PAT or parallel auth service.
 >
@@ -1964,8 +2054,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Auth/credential contract with negative tests and public/private examples. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M11B: Registry discovery and inspection API hardening
+### M11B: Registry discovery and inspection API hardening
 
 > **Scope note:** Reuse current search/detail/health endpoints, extend justified contracts, auth/visibility/filter/source semantics; selected exact identity and evidence; independently test API. Harden existing discovery/inspection APIs only as necessary; no dedicated Developer API or reshaping search UI unnecessarily.
 >
@@ -1993,8 +2082,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** API tests on disposable DB and independently useful contract. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M11C: Documentation search/read and standard inspection APIs
+### M11C: Documentation search/read and standard inspection APIs
 
 > **Scope note:** Reuse current docs infrastructure or add precise raw/documented endpoints if necessary, current version links and normativity; not a separate Developer API. Version-aware docs/standard search/read endpoints from existing infrastructure, not parallel Developer docs store.
 >
@@ -2022,8 +2110,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Exact source retrieval API independently usable and source precedence documented. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M11D: API operating envelope and cache/rate limits
+### M11D: API operating envelope and cache/rate limits
 
 > **Scope note:** Measure existing Render 0.5 CPU/512 MB instance, Gunicorn concurrency, caching and request/latency/resource/failure limits; optimize or explicitly justify capacity change; no assumed paid upgrade. Bound resource envelope on current low-cost hosting; no paid scaling or unapproved production stress.
 >
@@ -2055,8 +2142,20 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Reproducible measurements, cost tradeoff and no invented capacity claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 6A: Registry/docs API and out-of-band auth
 
-#### M11E: Registry discovery Tool packages
+May move earlier after actual auth/trust/appropriate Registry reader prerequisites; use existing compatible endpoints and readers, no Developer-specific API.
+
+
+- [ ] Actual public/private auth and per-principal/cache isolation, exact versions/docs source and structured errors/rate; no model PAT/internal key.
+
+- [ ] Safe measured operating envelope on current resource constraints, no paid upgrade without Zack; old API/website consumers and docs compatibility.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 11 (continued): Registry/docs API and discovery Tools
+
+### M11E: Registry discovery Tool packages
 
 > **Scope note:** Separate search, inspect/detail, health and relevant identity/version capabilities with structured contracts and credentials handled out-of-band. Test independent consumption. Independently installable narrow Registry retrieval Tools; no model credential param or combined do-everything API Tool.
 >
@@ -2084,8 +2183,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Standalone CLI/SDK use of discovery Tools without Developer. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M11F: Docs retrieval Tool packages
+### M11F: Docs retrieval Tool packages
 
 > **Scope note:** Separate docs-search/read and standard-inspect capabilities; precise source/citation/output, no embedding-provider prerequisite, independently consumable. Separate precise docs-search, docs-read, standard-inspect Tool packages; not vector-only retrieval or ordinary web fetch.
 >
@@ -2113,10 +2211,20 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Grounded retrieval from exact source and reusable Tool tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 6B: Registry and precise docs retrieval Tools
 
-### Milestone 12: Reusable workspace and document Tools
+Publish only reviewed independently useful Tools, correct applicable standard/readers and safe actual auth/API from 6A; no need for Developer or Knowledge package.
 
-#### M12A: Workspace read/search/list Tool packages
+
+- [ ] Standalone actual CLI/SDK discovery/read evidence, exact references, no auth leak, missing docs/vector fallback and private access/limits.
+
+- [ ] Package conformance, actual deps and clean consumer independent of Developer, maintained metadata/version.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 12: Reusable workspace and document Tools
+
+### M12A: Workspace read/search/list Tool packages
 
 > **Scope note:** Separate bounded file read/list/search capabilities, generic contracts, path/symlink/size errors enforced; no unbounded access promise. Separate generic read/list/search workspace capabilities; no unrestricted filesystem or writes.
 >
@@ -2144,8 +2252,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Standalone valid/invalid Tool results and confinement evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M12B: Workspace write/edit Tool packages
+### M12B: Workspace write/edit Tool packages
 
 > **Scope note:** Separate create/edit/patch operations, safe workspace boundary and clear structured diff/failure, approval-aware mutation, no model-secret leakage. Independent generic create/write/edit/patch; bounded scoped mutation, not global Skill write or arbitrary overwrite.
 >
@@ -2173,8 +2280,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Real temp-workspace mutations and unchanged prohibited targets. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M12C: Structured process execution Tool
+### M12C: Structured process execution Tool
 
 > **Scope note:** Executable + args with bounded scope, cwd/env/time/outputs, no unrestricted shell Tool; authorization and cancellation. Structured bounded process Tool; no unbounded shell or claim that argv gives OS sandbox.
 >
@@ -2202,8 +2308,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Controlled process tests, cancellation and safe failure. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M12D: Document conversion/chunking Tool packages
+### M12D: Document conversion/chunking Tool packages
 
 > **Scope note:** Audit/reuse/improve existing document-convert and markdown-chunk or replace where justified; robust contracts, reproducible chunk/provenance, platform/error cases. Robust document conversion and chunking, not large arbitrary ingestion platform.
 >
@@ -2231,10 +2336,20 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Conversion/chunk correctness and reusable published-ready artifacts. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 6C: Workspace, process and document Tools
 
-### Milestone 13: CLI-backed development lifecycle Tools
+Review and publish independent ready package clusters in 1.0-compatible form when appropriate; do not hold read-only Tools behind unrelated write/process fixes or frozen 1.1 declarations. Each mutation capability needs actual enforcement claims and tests before its release.
 
-#### M13A: CLI-backed authoring/install Tool packages
+
+- [ ] Actual path/size/encoding/patch conflict and forbidden sentinel tests, separate read/write/structured process and bounds/credential checks; no generic sandbox claim.
+
+- [ ] Actual conversion/chunk provenance and negative tests, review/package versions and standalone consumption.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 13: CLI-backed development lifecycle Tools
+
+### M13A: CLI-backed authoring/install Tool packages
 
 > **Scope note:** Scaffold/init/new/install/update/inspect through existing supported CLI contracts, structured output and local/published identity; no duplicate resolver. CLI-backed authoring/install/inspection Tools; no duplicate resolver or assumed flags.
 >
@@ -2262,8 +2377,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Standalone fixture author/install/inspect with actual CLI and lock evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M13B: CLI-backed lint/validation Tool packages
+### M13B: CLI-backed lint/validation Tool packages
 
 > **Scope note:** Author/packaged/conformance levels and useful diagnostics/repair information; supports local development and valid non-executable definitions. CLI-backed validation; preflight/test/execute remain distinct.
 >
@@ -2291,8 +2405,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Real CLI diagnostic results and correct distinction validation/readiness. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M13C: CLI-backed package preparation and publication Tools
+### M13C: CLI-backed package preparation and publication Tools
 
 > **Scope note:** Local package/dry-run without login; optional guarded real publication, exact namespace/version/authorization, no silent re-publish. Separate read-only and mutation capabilities. Separate local packaging/dry-run vs actual authenticated publication; no model PAT, forced publish or automatic version bump.
 >
@@ -2320,8 +2433,20 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Packaged artifact and guarded real publication interface/negative tests. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 6D: CLI-backed local authoring, validation and package preparation
 
-#### M13D: Tool and Agent verification Tool packages
+Release local author/inspect/install/lint/package Tools when complete; publisher Tool may be independently withheld until actual applicable approval/auth/distributability prerequisites pass. No unreleased authored policy claims.
+
+
+- [ ] Actual Manager commands/graph/source/diagnostics and logged-out appropriate local package artifact, no duplicate resolver or fake success.
+
+- [ ] Publisher separate guarded actual auth/version/deps/approval/receipt or explicitly withheld while local work ships; no auto-publish.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 13 (continued): CLI-backed development lifecycle Tools
+
+### M13D: Tool and Agent verification Tool packages
 
 > **Scope note:** CLI run and headless Harness checks, report interpretation, SDK Node/Python tests as appropriate; actual execution vs readiness. Actual Tool/Agent execution verification and SDK tests; no fake result from lint, preflight or load metadata.
 >
@@ -2349,8 +2474,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Independent Tool and Agent tested via CLI and SDK. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M13E: Knowledge and Memory lifecycle Tool packages
+### M13E: Knowledge and Memory lifecycle Tool packages
 
 > **Scope note:** Build/inspect/query/validate Knowledge and inspect Memory contracts/lifecycle surfaces, existing CLI capabilities; no new general memory runtime. Knowledge/Memory authoring and inspection via supported CLI/native surfaces, no custom separate runtime or invented CRUD.
 >
@@ -2378,8 +2502,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Actual build/query/inspect output and native lifecycle evidence where applicable. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M13F: Independent contract and security verification
+### M13F: Independent contract and security verification
 
 > **Scope note:** Publish/select exact versions of reusable Tools in dependency order; validate model-facing vs human-facing results, scope/permissions and SDK/headless reuse without Developer. Official independent Tool quality, contract/security verification and staged publication; candidate evidence sufficient for early downstream probing.
 >
@@ -2407,8 +2530,7 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Band 6 production-quality package inventory and standalone verification. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M13G: Developer Tool inventory integration
+### M13G: Developer Tool inventory integration
 
 > **Scope note:** Record mapping of required capabilities, appropriate scopes, dependencies, APIs and reusable Tool versions. No global binding of every capability. Inventory integration and phase map, not building all-tools globally bound Agent.
 >
@@ -2436,29 +2558,20 @@ Reusable independent capabilities, API safety and development Tools. Safe compat
 
 - [ ] **Exit gate:** Versioned inventory/binding matrix and candidate contract probe input. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 6E: Reusable execution and artifact verification Tools
 
-### Release Band 6 — integration and signoff gate
-
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
-
-- [ ] API auth/access/cache/limits tested, no website key or model credential, measured current 0.5 CPU/512 MB operating envelope; no unauthorized spend.
-
-- [ ] Independent discovery/docs/read/standard and bounded workspace/process/conversion Tools contract tests, actual CLI/SDK standalone use, no vector dependency or unbounded shell.
-
-- [ ] Actual CLI-backed local author/install/validate/package/test/Knowledge/Memory and separate publish authorization and receipts; real errors and no fake verification.
-
-- [ ] Signed/reviewed dependency-ordered maintained Tool versions after applicable freeze, fresh independent usage, exact phase capability inventory and editorial proof.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+Cumulative Band 6 integration. Publish independently ready packages with supported standard; use candidate local dependencies for freeze probe, do not wait for Developer. Final inventory and release-specific proofs trace exact versions.
 
 
-## Release Band 7: Developer behavior and reusable Components
+- [ ] Actual Tool/Agent/SDK test and Knowledge/Memory supported lifecycle contracts, failure/readiness distinct and standalone CLI/SDK consumer evidence.
 
-Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plus tested authored Loop. Actual candidate representative Agent/Loop/native operations are early freeze probes.
+- [ ] Independent security/quality review and dependency-order publications plus exact phase inventory; candidate vs official packages distinct.
 
-### Milestone 14: Reusable authoring and Developer Components
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-#### M14A: Artifact authoring Skills — Agent/Loop/Profile
+## Milestone 14: Reusable authoring and Developer Components
+
+### M14A: Artifact authoring Skills — Agent/Loop/Profile
 
 > **Scope note:** Reusable authoring procedures with APDS-specific checks, independent of Developer; split per kind if needed. Reusable artifact Skills for Agent/Loop/Profile, separate procedure from Developer-specific workflow; no special Runner.
 >
@@ -2488,8 +2601,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Valid packaged Skills and independent authoring scenario per kind. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M14B: Artifact authoring Skills — Tool/Skill/Template
+### M14B: Artifact authoring Skills — Tool/Skill/Template
 
 > **Scope note:** Contracts, scoped Tool inheritance, generated workspace and verification/publishable moment. Reusable Tool/Skill/Template author procedure Skills; not hidden codegen or a general-purpose coding agent.
 >
@@ -2519,8 +2631,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Valid reusable Skills with representative author/test fixture. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M14C: Artifact authoring Skills — Knowledge/Memory
+### M14C: Artifact authoring Skills — Knowledge/Memory
 
 > **Scope note:** Correct vector/context, embedding build and Memory Blueprint native lifecycle operations/trigger semantics; tests and constraints. Reusable Knowledge/Memory authoring procedural Skills incl native ops, not generic memory database implementation.
 >
@@ -2548,8 +2659,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Valid reusable Skills and correct native operation evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M14D: Development workflow Skills
+### M14D: Development workflow Skills
 
 > **Scope note:** Learn/discover/reuse and plan/build/maintain/check/deliver/publish procedures, proactive guidance and verification, no unauthorized actions. Scope write-capable inherited Tools narrowly. Developer workflow Skills separated from per-kind skills; collaborative action and proactive verify/publishable moment, no formal modes.
 >
@@ -2579,8 +2689,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Independent procedure tests and phase capability table. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M14E: Developer reference Profile
+### M14E: Developer reference Profile
 
 > **Scope note:** AgentPM-specialized identity, collaborative default and bounded autonomy, code support scoped to AgentPM; authority, escalation, citations, helpful non-advisory operation. Ordinary Instruction Profile, domain-specific behavior not special mode/coding agent.
 >
@@ -2608,8 +2717,20 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Valid Profile and rubric-ready behavior examples. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 7A: Artifact and workflow Skills and Profile
 
-#### M14F: Developer Knowledge packages
+Author with candidate graph as needed. Independently useful version-compatible Skills/Profile may publish after their own deps and review, never globally grant mutation or emit unreleased standards.
+
+
+- [ ] Per-kind and workflow Skills actually usable independently, Profile normal AgentPM scope and balanced Learn/Build/Maintain, actual source authority.
+
+- [ ] Exact inherited phase Tool visibility, negative cases and reviewed published package metadata/source.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 14 (continued): Reusable authoring and Developer Components
+
+### M14F: Developer Knowledge packages
 
 > **Scope note:** Evaluate vector agentpm-docs plus compact Context reference; version/source precedence, precise docs-query fallback, embedding compatibility and current APDS. Refresh at release boundaries as needed. Complementary current Knowledge/reference packages, no redundant stale corpus or embedding-only answers.
 >
@@ -2637,8 +2758,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Knowledge/reference conformance and relevance/fallback evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M14G: Developer Memory Blueprint
+### M14G: Developer Memory Blueprint
 
 > **Scope note:** Scoped persistent project/decision/artifact state and native lifecycle trigger/operation design; avoid redundant/stale content, privacy, distinguish conversation storage. New normal Memory Blueprint native lifecycle, not generic transcript or custom storage.
 >
@@ -2668,10 +2788,20 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Native operation traces and correct scope/state, no stale approval. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 7B: Knowledge and native project Memory
 
-### Milestone 15: Authored Developer Loop and publication
+Native operation and reference candidate probes must precede freeze, official artifacts only after their applicable standard ready. Independently verified compatible Knowledge updates can release earlier; final corpus refresh remains M19A.
 
-#### M15A: Authored Developer Loop contract
+
+- [ ] Actual source-version retrieval/embedding/fallback and focused reference size, old builds intact; native Blueprint trigger/ops and stale/secret tests, conversation separate.
+
+- [ ] Verify candidate actual lifecycle before freeze and normal reviewed exact packages after applicable release.
+
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
+
+## Milestone 15: Authored Developer Loop and publication
+
+### M15A: Authored Developer Loop contract
 
 > **Scope note:** New Loop package, transitions/outcomes with Understand routing through discovery/plan/build/verify/deliver/publish or clarify, bounded repair/retry and late publish route; use structured handoff. New authored Developer Loop package; not runtime hardcoded routing. Candidate local dependencies allowed for prefreeze.
 >
@@ -2703,8 +2833,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Executable Loop contract and candidate actual handoff evidence (M15B final matrix). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M15B: Loop and phase-binding contract tests
+### M15B: Loop and phase-binding contract tests
 
 > **Scope note:** Transition matrix incl. follow-up publish after prior delivery, no bypass approval or stale verification; exact result schemas and phase capability restrictions. Transition and phase-binding matrix tests, not judging solely a model's text or happy route.
 >
@@ -2734,8 +2863,7 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Transition/binding coverage report and explicit late-publish/denial negative proof. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M15C: Supporting package publication and provenance
+### M15C: Supporting package publication and provenance
 
 > **Scope note:** Conformance, docs, dependency-ordered publication and independent usable packages; preserve exact pins and trusted fresh verification. Independent supporting component package release after freeze, no hidden test fixture as official state.
 >
@@ -2763,29 +2891,20 @@ Ship reusable artifact/workflow Skills, Profile, Knowledge and native Memory plu
 
 - [ ] **Exit gate:** Band 7 reviewed released Components; standard gate honored. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 7C: Authored Developer Loop and supporting graph
 
-### Release Band 7 — integration and signoff gate
-
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
-
-- [ ] Independent Skills/Profile, correct scope inheritance and no global mutation, versioned docs/reference+fallback and actual native Memory lifecycle eligibility/privacy.
-
-- [ ] Actual candidate phase/transition/scope matrix and representative Agent graph, direct Learn, Build/Validate/Test/Deliver, late publish/deny/stale reverify, actual presentation/canonical data; freeze probes complete before 1.1 release.
-
-- [ ] Reviewed exact package versions and dependency-ordered official release after gate, clean independent consumption; no privileged behavior or mutation of historic artifacts.
-
-- [ ] Record tests, limits, approved public docs and proof; candidate evidence separate from released state.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze evidence; no need for M15C published dependencies first. After Band 3 where required, release verified reusable Loop and supporting packages. Cumulative Band 7 signoff.
 
 
-## Release Band 8: AgentPM Developer flagship
+- [ ] Actual transition/phase-binding matrix, direct Learn, Build/Validate/Test/Deliver, later publish from Understand via fresh evidence/approval and stale/denied/clarify/limit paths.
 
-Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ordinary install/headless and actual proof.
+- [ ] Candidate graph and actual frozen compatibility, exact reviewed dependency publication/clean independent package usage.
 
-### Milestone 16: Developer Agent and core journeys
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
-#### M16A: Compose Developer Agent and binding graph
+## Milestone 16: Developer Agent and core journeys
+
+### M16A: Compose Developer Agent and binding graph
 
 > **Scope note:** Normal authored Agent Package with exact resolved Loop/Tool/Skill/Knowledge/Profile/Memory bindings; conditional access by phase, no special Harness abilities. Normal AgentPM Developer Agent composition; candidate prototype earlier M15A/B, final graph integration here; no special Harness behavior.
 >
@@ -2813,8 +2932,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Ordinary graph exact scope and candidate/released evidence distinguished. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M16B: Learn journey
+### M16B: Learn journey
 
 > **Scope note:** Grounded help with citations and fallback docs/current Registry, headless machine consumption by external coding agents, honest unsupported/unknown. Learn one of equal journeys, not wizard or obligatory authoring; ordinary headless for external Agents.
 >
@@ -2842,8 +2960,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Actual useful Learn result and source/version citations. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M16C: Build journey
+### M16C: Build journey
 
 > **Scope note:** Discover/reuse before create; clarify, plan, implement and edit AgentPM code, local install/validate/execute and deliver tested artifact, bounded failures. Build AgentPM artifacts with real action and tests; no general-purpose coding scope or forced publish.
 >
@@ -2873,8 +2990,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Usable locally authored and executed artifact, exact dependency/reuse evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M16D: Maintain journey
+### M16D: Maintain journey
 
 > **Scope note:** Inspect existing workspace, diagnose/fix bindings/dependencies/trust/runtime/config, propose/manage changes and actually reverify, protect unrelated code. Maintain real existing package project, not wholesale rewrite or generic coding task.
 >
@@ -2902,8 +3018,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Before/after actual workspace evidence and correct verification. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M16E: Optional publish and follow-up journey
+### M16E: Optional publish and follow-up journey
 
 > **Scope note:** Proactive publishable-moment advice, consent/namespace/approval and fresh validation of prior work; no mandatory publish or indiscriminate actions. Optional publish follow-up, local delivery remains fully successful; no default upload or automatic version/share.
 >
@@ -2933,8 +3048,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Late publish route and guard evidence, no mandatory publish or secret/model prompt. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M16F: Developer Template and first-run configuration
+### M16F: Developer Template and first-run configuration
 
 > **Scope note:** Standard workspace selection/scopes, model/runtime, built-in embedding provider where suitable, memory/knowledge defaults, generic branding; config with credential names/entrypoints and discoverable help/install. Ordinary Developer Template/config/setup/discoverability, no privileged run path or required full Developer wizard.
 >
@@ -2962,10 +3076,9 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Normal install/config/generate with minimal setup and explicit missing prerequisites. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Milestone 17: Flagship evaluation and released proof
 
-### Milestone 17: Flagship evaluation and released proof
-
-#### M17A: Real-model evaluation and refinement
+### M17A: Real-model evaluation and refinement
 
 > **Scope note:** Learn/Build/Maintain equal emphasis; code/Tool and authored result quality, multiple attempts as warranted, honest cost/limits, safe failures. Bound test/fix scope; new ideas move to follow-on. Bounded real-model evaluation and refinement, not unlimited tuning or new normative change after freeze.
 >
@@ -2985,6 +3098,8 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] Report per-case outcomes and unverified limits, owner acceptance thresholds and follow-up candidate vs genuine blocker.
 
+- [ ] Report each Learn, Build and Maintain scenario against the M1B plan, required failure conditions and per-dimension thresholds, including actual tests/artifacts and every attempt. Stop within approved limits; authorize any refinement budget change before further real-model calls.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-02, T-32, T-33 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2993,8 +3108,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Rubric results incl negative attempts; actual artifacts/tests and limits. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M17B: Published clean-consumer and cross-surface verification
+### M17B: Published clean-consumer and cross-surface verification
 
 > **Scope note:** Official @agentpm Developer plus supporting artifacts, exact clean install/frozen where applicable, TUI/continuity/headless/SDK as supported, no examples source/privileged runtime required. Official normal Developer publication and clean-consumer proof, no using source checkout as released proof.
 >
@@ -3022,8 +3136,7 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Fresh released artifacts and real workflow results with evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
-
-#### M17C: Developer proof and onboarding release
+### M17C: Developer proof and onboarding release
 
 > **Scope note:** Recorded workflows, verified current docs/handoff, normal install/launch discovery and owner/Claude/CI signoff; Stage 5-ready evidence. Developer official proof and intentional onboarding editorial; optional Explore/share enhancements only approved.
 >
@@ -3043,6 +3156,8 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] Deliver Stage 5 version-linked proof, list remaining friction/limits; Band 8 release signoff.
 
+- [ ] Record final outcome against the same approved M1B rubric, relevant Harness acceptance evidence, failed or unavailable attempts and any approved change to thresholds or claim. All three journeys retain equal acceptance weight.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-33, T-34, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3051,29 +3166,24 @@ Ship normal official Agent, Learn/Build/Maintain balanced, optional publish, ord
 
 - [ ] **Exit gate:** Band 8 gate with independent review, CI, owner acceptance and clean production smoke. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+## Release Band 8: AgentPM Developer flagship
 
-### Release Band 8 — integration and signoff gate
+M16 representative candidate work is early freeze input; final public Agent waits for actual compatible dependencies, first GitHub flagship, approved evaluation and clean proof. Do not release an incomplete Developer with only one of the three core journeys.
 
-Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
-- [ ] Normal complete Agent graph with exact selected version and phase Tool scopes, generic template/config/discovery, no special Harness feature.
+- [ ] Actual ordinary install/graph/config/phase capabilities, balanced real-model evaluation and failure attempts under M1B rubric, late optional publication with fresh approval.
 
-- [ ] Real evaluation rubric Learn/Build/Maintain, actual work/test/useful source-grounded results, negative attempts and cost, late optional publish current validation/approval.
+- [ ] Released consumer TUI/headless/SDK paths claimed, fallback and privacy/errors; owner editorial/approved entry/share scope and actual Stage 5 proof.
 
-- [ ] Reviewed dependencies and official Agent/Template published normally, fresh consumer TUI/headless/SDK surfaces and current docs/embeddings fallback, old compatibility/negative cases.
-
-- [ ] Zack/Planner editorial and approved limited entry/share changes only, actual proof record and Stage 5 handoff, real released smoke.
-
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
-
+- [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
 ## Closeout: Ongoing handoffs and final acceptance
 
 Finish measurement/operational/doc handoffs and finite closeout. Approved instrumentation can be advanced into relevant bands. Ongoing opportunities do not hold Stage 3 open.
 
-### Milestone 18: Ongoing ecosystem process, measurement and evidence
+## Milestone 18: Ongoing ecosystem process, measurement and evidence
 
-#### M18A: Intentional journey instrumentation
+### M18A: Intentional journey instrumentation
 
 > **Scope note:** Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection. Implement only approved journey measurements and internal classification; can move relevant small changes into bands, no analytics platform.
 >
@@ -3102,7 +3212,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Approved measurement dictionary, tested signals and no public APDS/ranking effect. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M18B: Initial demand-informed work cycle (conditional)
+### M18B: Initial demand-informed work cycle (conditional)
 
 > **Scope note:** Apply M1D process to qualified Stage 5 evidence if available; improve/reuse/introduce author/build as appropriate, verify and reconnect with source, track response/outcome honestly. If no qualified opportunity, record process validation with internal example, not external demand proof. Conditional qualified demand cycle, no quota or market response required; process ownership beyond Stage 3.
 >
@@ -3131,7 +3241,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** One documented process cycle/disposition and follow-up status; stage not blocked by response. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M18C: Repeatable proof asset catalog and refresh
+### M18C: Repeatable proof asset catalog and refresh
 
 > **Scope note:** Maintained version-linked proof records; baseline comparison, sanitized/reproducible recordings and proof handoff; lightweight storage/script assessment, brand-format input to Stage 5. Lightweight repeatable proof asset catalog/refresh, no costly media pipeline.
 >
@@ -3160,9 +3270,9 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Reusable reproducible proof assets and refresh owner/trigger, actual evidence not market fit. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### Milestone 19: Editorial and Stage 4/5 handoffs
+## Milestone 19: Editorial and Stage 4/5 handoffs
 
-#### M19A: Editorial reconciliation and Developer Knowledge refresh
+### M19A: Editorial reconciliation and Developer Knowledge refresh
 
 > **Scope note:** Zack/Planner editorial gate per band; Codex implements approved edits, Claude reviews. Final docs/README/status/site and versioned Knowledge snapshot/current reference alignment, not a wholesale rewrite. Owner/Planner intentional editorial reconciliation and current Knowledge refresh; no wholesale rewrite/changelog dump.
 >
@@ -3191,7 +3301,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Owner-approved final docs and exact Knowledge version/probe evidence. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M19B: Stage 4 interoperability handoff
+### M19B: Stage 4 interoperability handoff
 
 > **Scope note:** Semantics/fidelity/provenance/compatibility matrix, unsupported/lossy cases, portable vs adaptable/exportable, APDS version ownership and external runtime distinction; no premature adapters. Stage 4 interoperability handoff only, no new adapters or external MCP server.
 >
@@ -3218,7 +3328,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Self-contained Stage 4 handoff with concrete test scenarios/dispositions. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-#### M19C: Stage 5 operational and proof handoff
+### M19C: Stage 5 operational and proof handoff
 
 > **Scope note:** Demand process format/cluster criteria/internal tags, source follow-up, analytics + privacy, proof catalog/recording SKU guidance and dependencies; document ongoing work unblocked from Stage 3. Stage 5 handoff finalizes early outputs, not implementing prospecting or automated outreach here.
 >
@@ -3247,9 +3357,9 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Self-contained actionable Stage 5 handoff plus links to evidence/process docs. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### Milestone 20: Stage 3 closeout
+## Milestone 20: Stage 3 closeout
 
-#### M20A: Final Stage 3 acceptance and release closeout
+### M20A: Final Stage 3 acceptance and release closeout
 
 > **Scope note:** Consolidated evidence/decision/AC matrix, all committed bands/dependencies and controlled live proof, explicit nonblocking deferrals, owner signoff. No market-adoption quota; never mark unperformed tests pass. Finite Stage 3 closure, no demand quota or never-ending improvement backlog.
 >
@@ -3269,6 +3379,8 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 - [ ] Produce final Stage 2-style signoff and evidence index, Claude review findings disposition and Zack acceptance; no unapproved production promotion.
 
+- [ ] Reconcile each of the 20 planned release opportunities (including any owner-approved subdivisions/combinations) with actual readiness, release, dependent standard/readers, smoke and blocked/deferred status. Reconcile changed D/AC/T/R and acceptance with linked change decisions; preserve the 101 parent slice IDs and any child checkpoints. Confirm no required work silently deferred for cadence or length.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-35, T-01, T-18, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3278,7 +3390,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] **Exit gate:** Final signoff report, evidence index and finite Stage 3 closure. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
-### Closeout — integration and signoff gate
+## Closeout — integration and signoff gate
 
 Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
@@ -3291,4 +3403,3 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 - [ ] All committed AC/T/R and milestones evidence and Claude findings, actual published versions/standard gate and clean consumer outcome, explicit not-run/conditional/blocking vs nonblocking scope changes; Zack final acceptance.
 
 - [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
-
