@@ -20,7 +20,7 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 
 ## Default cross-stage execution guide — Stage 3, Stage 5 and entry into Stage 4
 
-This is the starting operating sequence, **not** a new dependency graph or a fixed calendar. Use actual dependencies and offered value; let Zack change order. A handoff is not permission to execute another stage. The corresponding Stage 3-side prompts will need a separately approved Stage 3 amendment; this file governs Stage 5 selection now.
+This is the starting operating sequence, **not** a new dependency graph or a fixed calendar. Use actual dependencies and offered value; let Zack change order. A handoff is not permission to execute another stage. The corresponding Stage 3-side prompts are included in [Stage 3 tasks.md](../2026-12-24-proof-and-flagship/tasks.md); the coordinated changes remain subject to Zack's review and approval.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|
