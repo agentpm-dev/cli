@@ -74,33 +74,33 @@ Begin immediately; raw research and manual artifacts are part of real operations
 
 **Implementation checklist**
 
-- [ ] Review the current Stage Breakdown, Marketing Research & Interview Framework/Network Development Strategy/positioning, final Stage 5 checkpoint, proposed 3↔5 sequencing, actual four Stage 3 planning files and source commit/release evidence; identify changed assumptions/actual product gaps.
+- [x] Review the current Stage Breakdown, Marketing Research & Interview Framework/Network Development Strategy/positioning, final Stage 5 checkpoint, proposed 3↔5 sequencing, actual four Stage 3 planning files and source commit/release evidence; identify changed assumptions/actual product gaps.
 
-- [ ] Confirm initial audience hypotheses (experienced builders, creators/consumers, organizations/FDE, independent ecosystem builders), alternatives including existing successful solutions/on-demand generation, what we can currently honestly explain/demo.
+- [x] Confirm initial audience hypotheses (experienced builders, creators/consumers, organizations/FDE, independent ecosystem builders), alternatives including existing successful solutions/on-demand generation, what we can currently honestly explain/demo.
 
-- [ ] **Create or verify `agentpm-dev/intelligence` as a private GitHub repository before M1B.** Verify actual org/private visibility, Zack and approved Codex/Claude access, branch/worktree/remote and collaborator/CI permissions; no public forks, public CI artifacts, public issues or accidental public remote. If creation/access needs Zack, stop and ask him; no real research output in cli while blocked. Initialize private README/AGENTS.md with data classification/storage rules, secret exclusion, retention and safe public handoff rules; establish a private workspace for approved research and decision files. Do not commit tokens, unrestricted personal transcripts, or raw data whose retention/deletion cannot be honored merely because repo is private.
+- [x] **Create or verify `agentpm-dev/intelligence` as a private GitHub repository before M1B.** Verify actual org/private visibility, Zack and approved Codex/Claude access, branch/worktree/remote and collaborator/CI permissions; no public forks, public CI artifacts, public issues or accidental public remote. If creation/access needs Zack, stop and ask him; no real research output in cli while blocked. Initialize private README/AGENTS.md with data classification/storage rules, secret exclusion, retention and safe public handoff rules; establish a private workspace for approved research and decision files. Do not commit tokens, unrestricted personal transcripts, or raw data whose retention/deletion cannot be honored merely because repo is private.
 
-- [ ] Establish a private source/input index and owner-approved copies or authorized pointers per [planning-inputs.md](planning-inputs.md); record actual revision/hash and access to each source. Use stable IDs and private paths for missions, findings, decisions, and handoffs. Later M4B extends this same repo with application source; no parallel public intelligence project.
+- [x] Establish a private source/input index and owner-approved copies or authorized pointers per [planning-inputs.md](planning-inputs.md); record actual revision/hash and access to each source. Use stable IDs and private paths for missions, findings, decisions, and handoffs. Later M4B extends this same repo with application source; no parallel public intelligence project.
 
-- [ ] Build seed source catalog: candidate platform/account/community/segment, purpose/domain affinities, source-only/channel-only/both, hypothesized utility, accessible public/authorized account/API data, current access mechanism and credential reference only, quota/rate/terms/cost/visibility, depth/freshness/limits, priority and fallback. Include GitHub; Reddit's permitted APIs and relevant subreddits; Zack's and AgentPM's own socials (e.g. X/Bluesky; approved read-only account context and public conversations where relevant); specialist forums/blogs/MCP directories, agency/company sites/jobs, and authorized internal AgentPM records. Not all are mandatory or equally useful; no automatic DMs, account access, scraping or requests for all tokens.
+- [x] Build seed source catalog: candidate platform/account/community/segment, purpose/domain affinities, source-only/channel-only/both, hypothesized utility, accessible public/authorized account/API data, current access mechanism and credential reference only, quota/rate/terms/cost/visibility, depth/freshness/limits, priority and fallback. Include GitHub; Reddit's permitted APIs and relevant subreddits; Zack's and AgentPM's own socials (e.g. X/Bluesky; approved read-only account context and public conversations where relevant); specialist forums/blogs/MCP directories, agency/company sites/jobs, and authorized internal AgentPM records. Not all are mandatory or equally useful; no automatic DMs, account access, scraping or requests for all tokens.
 
-- [ ] Establish a mission × source-family coverage matrix for the initial sample: which actual signals each source can reveal and what is missing. Test representative real read-only access using approved APIs/CLI/MCP or current research tooling, not just enumerate URLs; record successful/blocked/limited probes and safe substitutions. Ask Zack for necessary specific new credentials/access when justified, with cost/terms and alternatives; keep credentials out of artifacts/model context. Do not treat denied access as zero evidence or silently label a single-source sample representative.
+- [x] Establish a mission × source-family coverage matrix for the initial sample: which actual signals each source can reveal and what is missing. Test representative real read-only access using approved APIs/CLI/MCP or current research tooling, not just enumerate URLs; record successful/blocked/limited probes and safe substitutions. Ask Zack for necessary specific new credentials/access when justified, with cost/terms and alternatives; keep credentials out of artifacts/model context. Do not treat denied access as zero evidence or silently label a single-source sample representative.
 
-- [ ] Prepare initial privacy/retention and evidence access/consent constraints; set approved research spend, profile choices and target questions with Zack.
+- [x] Prepare initial privacy/retention and evidence access/consent constraints; set approved research spend, profile choices and target questions with Zack.
 
-- [ ] Check billing announcement/lead-time and current owner-reported zero subscribers; record schedule risk and date to start M3A. Flag if no buffer.
+- [x] Check billing announcement/lead-time and current owner-reported zero subscribers; record schedule risk and date to start M3A. Flag if no buffer.
 
-- [ ] Record actual initial state and source links; coordinate Stage 3 M1A baseline as it becomes available; no need to wait for completed M1B/C for early exploratory research.
+- [x] Record actual initial state and source links; coordinate Stage 3 M1A baseline as it becomes available; no need to wait for completed M1B/C for early exploratory research.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Private repo/access verified, input index, actual source access/coverage plan and approved first research scope; actual billing lane schedule highlighted. G1 owner prompt before next selection.
+- [x] **Exit gate:** Private repo/access verified, input index, actual source access/coverage plan and approved first research scope; actual billing lane schedule highlighted. G1 owner prompt before next selection.
 
 ### M1B: Representative research missions and structured evidence sample
 
