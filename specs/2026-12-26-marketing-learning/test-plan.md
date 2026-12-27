@@ -49,6 +49,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Prove a blocked product opportunity can remain pending while independent Stage 5 work proceeds and billing not delayed. Record an actual portfolio handoff with scope/constraints and next choice.
 
+- At G1–G7 inspect actual next-work prompts and Zack decision/rationale/next checkpoint (continue/switch/parallel/defer or Stage 4 planning). Verify distinct stage IDs, real handoff back from S3 M1D/E, independent lane status and no automatic stage switching.
+
 ### T-02 — Early real research and sample (S5-AC-02)
 
 **Automated / contract checks (where applicable)**
@@ -64,6 +66,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Review actual cross-mission trace, non-actionable or inconclusive evidence and plausible match or explicit not found, both exploratory and focused; agent feedback on source/search/data friction and potential AgentPM value.
 
 - Zack reviews sample and impact on first UI/schema, M1D/E questions and immediate safe activity. Do not count imaginary data or hit totals.
+
+- Verify M1A private `agentpm-dev/intelligence` visibility, authorized collaborator/agent access and actual output workdir/remote before real data. Inspect private planning-input index and hash/revision; inspect actual mission × source coverage and read-only access probes, including relevant Reddit APIs, owned/public socials and non-social/internal source families where available and authorized. Demonstrate distinct source types and actual directed/cross-source research; document unavailable/denied paths, substitute decision and missing coverage without claiming zero. Inspect retained real artifacts only in approved private storage, no real samples in public cli fixtures/commits/logs.
 
 ### T-03 — Private cloud control plane, DB and recovery (S5-AC-03)
 
@@ -81,6 +85,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Record actual revisions/config and test restore/rollback/redeploy routine, recovery limitations; confirm no dedicated paid Render or production DB shared by assumption. Check unauthorized browsing/exports denied.
 
+- Verify M4B extends the M1A private repository, with isolated private CI, source/layout and synthetic fixtures, not a duplicate project or public CLI application. Inspect repository visibility and deployment/DB separation.
+
 ### T-04 — Authorization, privacy and untrusted inputs (S5-AC-04)
 
 **Automated / contract checks (where applicable)**
@@ -96,6 +102,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Inspect real auth provider roles and least privilege (not rely on prompt instructions), configured agent execution/workspace/sandbox limitations, source access/terms; actual denied attempt in isolated test, no destructive external action.
 
 - Review actual redacted logs/artefacts including private notes and profile invocation, access and expiry/rotation runbook, allowed manual recording consent. Document limitations and supervisor-only profiles if cannot safely bound.
+
+- Verify public-handoff redaction and explicit approval; test destination/worktree/remote guard including public destination rejection without actual public write. Check private Git retention restrictions, no secrets or restricted/deletion-sensitive raw data in history/CI/attachments; protected live data and deletion handled in permitted stores.
 
 ### T-05 — Bank evidence, living entities and provenance (S5-AC-05)
 
@@ -126,6 +134,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Use actual source strategy spanning permitted platforms/domain priorities, evidence leads to plausible candidate new source; Zack approves or declines and documents why/access/cost; do not require new API token if not justified.
 
 - Show config-driven extension and bounded adapter, source not misclassified as distribution channel by default. Research outside initial vocabulary with actual evidence/limits.
+
+- Review M1 source catalog/probes against M6D configuration, permissions and actual mission-specific source use. Verify relevant Reddit/social access or explicitly documented gap/owner decision, authorized new-source addition and source/channel independence. Never fabricate API success.
 
 ### T-07 — Mission approval, scope and recurring lifecycle (S5-AC-07)
 
@@ -373,6 +383,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Verify category piece can teach without AgentPM pitch, technical vs product vs external outcome differentiated, no unshipped claims.
 
+- When blog work is chosen, trace approved brief through actual existing PIPELINE.md sequence: Claude outline, Codex draft, Claude polish, factual/proof/rights assertions and Zack final publication authorization; no skipping outline. Record actual pipeline source version or ask Zack if unavailable.
+
 ### T-24 — Channels, authentic participation and mini-campaigns (S5-AC-24)
 
 **Automated / contract checks (where applicable)**
@@ -422,6 +434,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Use actual permissioned data to analyze at least one path toward meaningful product or network Magic Moment, distinguish first-party/proof/test/independent and activation vs meaningful use. Note multi-path hypotheses, actual outcome attribution vs unknown.
 
 - Report minimal implementation, not a data lake, explicit privacy/overhead results and proposed further measurement only when justified.
+
+- Inspect G3 early M16A checkpoint immediately following shared dictionary acceptance: actual owner, calendar date, target affected band, justified S3 M18A scope, verification before exposure or explicit owner-approved blind spot. Check M2B handoff and repeated status at affected gates; absent events are unknown, not reconstructed or represented as zero.
 
 ### T-27 — Internal hidden relationships and qualified zeroes (S5-AC-27)
 

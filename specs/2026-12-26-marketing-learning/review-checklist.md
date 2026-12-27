@@ -49,11 +49,15 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 
 - [ ] Check shared M1B/C/D/E and M18A/B responsibilities, evidence-based Stage 4 trigger and Zack decision. Deadline lane explicit. No plan to cut stage scope merely to accommodate new opportunities.
 
+- [ ] Verify G1–G7 and inline gates give Codex explicit prompts before selecting next work, actual Zack decision and handoff, including early M16A owner/date/target band and Stage 4 planning; review default order vs real prerequisites, no forced serial work or unapproved S3/4 changes.
+
 ### R-02 — Early real research and sample (D02 / S5-AC-02 / T-02)
 
 - [ ] Review source permissions and concrete scope, actual not fabricated sample, independent facts vs inference; source diversity and behavior-focused search not only AgentPM keywords.
 
 - [ ] Check early learning fed architecture and actual shared formats, not an app that stalls useful research or requires demand claim for every observation.
+
+- [ ] M1A created or verified private `agentpm-dev/intelligence` before M1B; review real access/visibility, private input index and artifact destination. Inspect actual mission × source-family matrix, useful read-only checks and representative multi-source sample (Reddit API and Zack/AgentPM socials if relevant, permitted and available, plus other families); evidence-backed limitations or approved substitutes, not GitHub-only presented as comprehensive.
 
 ### R-03 — Private cloud control plane, DB and recovery (D03 / S5-AC-03 / T-03)
 
@@ -61,11 +65,15 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 
 - [ ] Check portability and low-cost selection, migration/backup and restore evidence; static UI availability independent of worker, no generic platform or silent high-cost infrastructure.
 
+- [ ] Confirm M4B extends existing M1A private repo with code/fixtures separated from real research, private CI, no duplicate repository or public CLI app. Check DB authority vs early approved artifacts.
+
 ### R-04 — Authorization, privacy and untrusted inputs (D04 / S5-AC-04 / T-04)
 
 - [ ] Review threat model and code, real authentication/authorization at API and worker; strings from source/model cannot grant permission or execute. Check secret handling, SSRF, escaping and cross-role data visibility, least privilege and actual rights/terms.
 
 - [ ] No auto posts/outreach/publish/payment, unsupported scope expansion or private user data/relationship scraping; explicit authorization, retention/deletion and consent. Check safe profile fallback and no unsafe OS setting.
+
+- [ ] Verify actual private repo/remote and explicit no-real-data public policy, redaction and approved safe work/proof handoffs. No private research records, contacts, artifacts, inputs, secrets, or real-data fixtures in public commits/issues/PRs/logs; retention-sensitive records not committed to Git merely because private.
 
 ### R-05 — Bank evidence, living entities and provenance (D05 / S5-AC-05 / T-05)
 
@@ -78,6 +86,8 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 - [ ] Check configurability versioned and validated, no generalized control language or broad arbitrary fetch, no credentials embedded nor unapproved native source.
 
 - [ ] Different missions may prioritize socials vs technical sources; exploratory and new-domain evidence valid, disabled access visible with permitted workaround only.
+
+- [ ] Verify M6D operationalizes representative usable approved source configurations based on M1A/B actual tests and coverage, tracks unavailable paths and owner-approved substitutions; source/channel roles independent and priority mission-specific.
 
 ### R-07 — Mission approval, scope and recurring lifecycle (D07 / S5-AC-07 / T-07)
 
@@ -181,6 +191,8 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 
 - [ ] Private notes not public, no false endorsement/speed claims, refresh ownership and authentic founder POV; no generic CMS or broad redesign.
 
+- [ ] For blog work, review existing PIPELINE.md and artifacts showing Claude outline → Codex draft → Claude polish → Zack final approval; factual proof/rights verified independently. Do not omit outline.
+
 ### R-24 — Channels, authentic participation and mini-campaigns (D24 / S5-AC-24 / T-24)
 
 - [ ] Source need not equal channel; authenticity and relevance first, no automated posts/DMs, broad email, spam, mass paid program or forced campaign. Verify actual release version in proof.
@@ -198,6 +210,8 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 - [ ] Check no competing analytics contract; actual Stage 3 M1E and M18A approvals. Local execution not slowed/blocked, no forced telemetry/account or private content, low scope and record coverage.
 
 - [ ] No invented funnel or person linkage, HVA/LVA contextual and first-party not independent, unknown denominators and blind spots explicit. Metrics not public ranking or APDS changes.
+
+- [ ] Review G3/M2B actual M16A advance into relevant early S3 M18A work, dated review/due checkpoint, owner and target band, verification before relevant exposure or authorized coverage gap. No retroactive fabrication, unrelated work not blocked.
 
 ### R-27 — Internal hidden relationships and qualified zeroes (D27 / S5-AC-27 / T-27)
 
