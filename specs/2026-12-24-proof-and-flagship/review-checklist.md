@@ -45,6 +45,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 
 - [ ] Review the independently useful incremental release and actual readiness/implementation/publication distinction. Do not require synchronous band completion or skip verification for cadence. Check spec authority and affected D/AC/T/R, slices, release dependencies, reason, evidence and Zack approval of material changes in all four companions.
 
+- [ ] Check matching G1–G7 default execution guides and actual explicit Zack prompts/decisions before selecting new work, including early S5 handoffs, M1G/Band 1C and 2C, pre-M6A/M7/freeze, M2C/relevant M11A–D and proof band reviews. No artificial serial stage dependency, no automatic unapproved Stage 4 work, no delay to independent S5 M3 billing.
+
 ### R-02 — Proof (D02 / S3-AC-02 / T-02)
 - [ ] Reproducible claim, audience, environment, exact versions/config and expected/actual results; separate technical/product/category/market evidence.
 - [ ] Actual-model quality, costs and failure attempts retained; no valid schema or polished recording treated as useful workflow/customer demand without evidence.
@@ -59,10 +61,14 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Read actual opportunity Markdown schema and lifecycle; is it usable by Stage 5 draft generator and humans with source permission, proof record and independent review? Does it choose smallest useful reuse/connect response?
 - [ ] Assess catalog namespace/status/version/maintenance quality; no retroactive immutable package mutation or fake status/response, ongoing follow-up independent of Stage 3.
 
+- [ ] Review real S5 input/qualifying and nonqualifying cases or Zack-approved explicit gaps/revisit before M1D contract finalization, exact approved record mapping to S5 M2B and advance M18B when qualified; broader opportunity/action stays in Stage 5. Check private intelligence ownership and sanitized approved public artifacts/fixtures: never raw participant, research, source context or internal strategy in public repos or logs.
+
 ### R-04 — Measurement (D04 / S3-AC-04 / T-04)
 - [ ] Check internal package classification only; actual measured event semantics and denominators, observable vs blind spots and consent/retention; no prompt/code/private/secret payload collection or public ranking signal. Approved Stage 5 handoff and implementation limited to justified events.
 - [ ] Inspect actual collector event fields rather than labels: verify successful install vs click vs Run outcome, dedup and purpose tags internal-only, no prompt-derived unsafe telemetry or private identifiers exposed.
 - [ ] Challenge coverage/consent/retention and unsupported attribution; opt-out/offline tested and no mandatory account. Stage 5 receives definitions and true blind spots.
+
+- [ ] Inspect G3/M1E/S5 M2B actual dated M18A/S5 M16A early collection checkpoint, owner, concrete relevant product band/sub-slices, verification before affected exposure or owner-approved unknowns, no fabricated backfill. Optional/nonblocking with disabled/offline/failure and measured overhead vs approved threshold; no public raw/private content, no unrelated-work or billing gate.
 
 ### R-05 — Trust boundary (D05 / S3-AC-05 / T-05)
 - [ ] Inspect actual enforcement (paths/symlinks/TOCTOU, subprocess env/credential resolution and leaked logs, scopes, untrusted contents, cancellation). Normative 1.0 env semantics preserved.
@@ -145,6 +151,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Verify immutable 1.0 old/new reader tests, old Agent+new Loop/inverse mixed owner semantics, Registry/website distinct evidence, pipeline order and Zack signoff. Delay official standard if unresolved; no planned follow-up patch or mutating canonical file.
 
 - [ ] Review the explicit cross-band ledger groups and individual field/exclusion rows with candidate and consumer revisions, positive/negative fixture results, evidence, state and reviewer/owner disposition. Verify changes reopen stale rows and actual dependent probe work can run before its official release. M6–7 implementation-ready is not freeze approval. Require all later authored needs exercised before official 1.1 publication, not all later polished products; check readers are available before official emitting defaults/packages, released smoke is separate.
+
+- [ ] Check actual G5 evidence/owner decision before candidate work and official freeze; assess Stage 5/4 inputs without adding speculative authored fields or weakening the original proof/readers/freeze gate. Reopen affected ledger rows only for approved candidate changes, immutable published standards remain unchanged.
 
 ### R-19 — Transition / presentation contract (D19 / S3-AC-19 / T-19)
 - [ ] Normative owner is from/on/to transition, outcome-specific schema; actual result validated and passed unchanged/identifiable; added context separate; optional phase default justified, no redundant input schema. Text/JSON and terminals, old no-contract semantics.
@@ -241,6 +249,8 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Sample actual proof-record/asset reproduction, exact release and environment, source/permission/sanitization, owner refresh trigger; SKU pattern not fabricated effects or market inference.
 - [ ] Review early/final Stage 5 editable opportunity format, internal tags/event dictionary and qualification/follow-up with actual outcome/pending, Stage 4 fidelity cases/owner version and external runtime, usable without chat.
 - [ ] Zack/Planner public editorial gates per band and actual version docs/corpus refresh/probes, no automatic random new pages or stale source.
+
+- [ ] Review earlier G4/G5/G6 decisions and proof handoffs with actual S5 use constraints, possible scoped Stage 4 planning and actual dependencies, private record storage/authorized sanitized public scope; final M19B/C is not first actionable handoff. For chosen blog content verify existing Claude outline → Codex draft → Claude polish → Zack authorization and factual proof/rights.
 
 ### R-35 — Closeout (D35 / S3-AC-35 / T-35)
 - [ ] All committed ACs with concrete actual evidence, conditional dispositions reviewed, genuine blockers resolved or owner formally changed scope, deferred future work explicitly nonblocking. All bands release status and clean-consumer results accurately recorded.
