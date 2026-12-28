@@ -131,37 +131,39 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** M1A. **Binding requirements:** D02 / S3-AC-02 / T-02 / R-02, D34 / S3-AC-34 / T-34 / R-34.
 
+**Evidence (2026-12-28):** [M1B implementation and proof conventions](m1b-proof-conventions.md). V1 numerical rules and the shared-cycle budget are owner-approved. The review amendment explicitly assigns interactive TUI checks to Zack and automated evidence to Codex. Claude review passed with no new findings; Zack approved v2 and final M1B acceptance. All fourteen items are complete; detailed acceptance is recorded privately at `records/2026-12-24-proof-and-flagship/m1b/review-status.md`. Detailed evidence follows the private Stage 3 record convention.
+
 **Implementation checklist**
 
-- [ ] Write technical/product/category/market proof definitions and examples; ensure founder proof distinct from outside evaluation.
+- [x] Write technical/product/category/market proof definitions and examples; ensure founder proof distinct from outside evaluation.
 
-- [ ] Create reusable proof Markdown format including scenario/claim/audience/source, exact package/graph/model/config, prereqs, prompts/commands, expected and actual outcomes, limits, usage/time and refresh trigger.
+- [x] Create reusable proof Markdown format including scenario/claim/audience/source, exact package/graph/model/config, prereqs, prompts/commands, expected and actual outcomes, limits, usage/time and refresh trigger.
 
-- [ ] Choose scenario set including ordinary Agent/Tool, cross-context Component reuse, exact versions, continuity, local graph, provided Template/GitHub, Developer Learn/Build/Maintain/late publish.
+- [x] Choose scenario set including ordinary Agent/Tool, cross-context Component reuse, exact versions, continuity, local graph, provided Template/GitHub, Developer Learn/Build/Maintain/late publish.
 
-- [ ] Define independent deterministic fixtures for contract correctness versus opt-in actual-model evaluation of task quality/source/reuse/authorization/real execution.
+- [x] Define independent deterministic fixtures for contract correctness versus opt-in actual-model evaluation of task quality/source/reuse/authorization/real execution.
 
-- [ ] Establish grading dimensions and owner-approved thresholds/attempt/cost budget after baseline; retain negative runs and not-run reasons.
+- [x] Establish grading dimensions and owner-approved thresholds/attempt/cost budget after baseline; retain negative runs and not-run reasons.
 
-- [ ] Show worked internal proof record on existing package, sanitize output and identify gaps; do not call ready or nonempty output a successful Run.
+- [x] Show worked internal proof record on existing package, sanitize output and identify gaps; do not call ready or nonempty output a successful Run.
 
-- [ ] Deliver template/rubric, stage-5 proof distinctions and cost/privacy limits to early Stage 5 planning.
+- [x] Deliver template/rubric, stage-5 proof distinctions and cost/privacy limits to early Stage 5 planning.
 
-- [ ] Choose concrete H1–H8 fixtures/ordinary Agents, prompts, observable expected outcomes, baseline comparisons, required evidence and relevant surfaces; attach scenario IDs to incremental Band 1/2 gates and full M5E acceptance.
+- [x] Choose concrete H1–H8 fixtures/ordinary Agents, prompts, observable expected outcomes, baseline comparisons, required evidence and relevant surfaces; attach scenario IDs to incremental Band 1/2 gates and full M5E acceptance.
 
-- [ ] Write the versioned evaluation plan with specific rubric scales and pass thresholds, required failure conditions, model/provider/config combinations, repeat/attempt count, per-scenario and aggregate cost ceiling (including retries), meaningful time/usage criteria and stop/refinement rules. Cover M10F and M17A–C. Ask Zack to resolve missing decisions; do not close this slice with TBD values or spend without approval.
+- [x] Write the versioned evaluation plan with specific rubric scales and pass thresholds, required failure conditions, model/provider/config combinations, repeat/attempt count, per-scenario and aggregate cost ceiling (including retries), meaningful time/usage criteria and stop/refinement rules. Cover M10F and M17A–C. Ask Zack to resolve missing decisions; do not close this slice with TBD values or spend without approval.
 
-- [ ] Record Zack's approval of actual thresholds/limits/test plan now. Subsequent revisions must be approved before use and preserve prior results and comparison context; do not adjust the bar merely to turn a failed attempt into a pass.
+- [x] Record Zack's approval of actual thresholds/limits/test plan now. Subsequent revisions must be approved before use and preserve prior results and comparison context; do not adjust the bar merely to turn a failed attempt into a pass. V1 is preserved and approved; Zack approved v2 interactive-executor ownership with numerical rules unchanged.
 
-- [ ] Exchange the actual proof conventions and baseline as they become available with S5 M1C/D/M2A. Ask for real evidence-backed candidate jobs, current alternatives and measurement questions, not hypothetical success; distinguish proof from market response and founder use. No dependency on full Stage 5 app.
+- [x] Exchange the actual proof conventions and baseline as they become available with S5 M1C/D/M2A. Ask for real evidence-backed candidate jobs, current alternatives and measurement questions, not hypothetical success; distinguish proof from market response and founder use. No dependency on full Stage 5 app.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-02, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-02, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-34. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-02, R-34. Address blockers before completion.
 
-- [ ] **Exit gate:** Owner-approved evaluation plan with actual numerical or categorical thresholds, model/attempt/spend limits and H1–H8 scenario expectations; worked proof record and technical/product/category/market classification. No unresolved required evaluation setup. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Owner-approved evaluation plan with actual numerical or categorical thresholds, model/attempt/spend limits and H1–H8 scenario expectations; worked proof record and technical/product/category/market classification. No unresolved required evaluation setup. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
 ### M1C: First-party inventory and quality conventions
@@ -1031,6 +1033,8 @@ Existing standard behavior only; authored presentation/clarification policy rema
 ## Release Band 2C: Interaction-first TUI and conversational experience proof
 
 Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Complete all applicable Harness Experience Acceptance Scenarios (H1–H8) before signoff; no final Magic Moment claim before owner review.
+
+**Execution ownership (M1B review amendment):** Codex prepares fixtures/commands and collects automated contract/headless/SDK evidence. Zack performs the required H1/H4/H5/H7 TUI portions in an actual interactive terminal and supplies scenario/candidate/date/outcome evidence before acceptance. Other claimed TUI coverage follows the same rule. Missing interactive evidence is blocked, never replaced by automated-only results or generic owner signoff. This clarifies the future gate; no Band 2C work is started here.
 
 
 - [ ] Actual interaction/inspection in normal non-Developer Agents, keyboard/narrow/wide terminal, readiness and context/Run navigation, failure/recovery and output.
