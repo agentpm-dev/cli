@@ -144,25 +144,25 @@ Begin immediately; raw research and manual artifacts are part of real operations
 
 **Implementation checklist**
 
-- [ ] Classify meaningful findings across all domains (multi-label), distinct evidence/entity/hypothesis/opportunity; preserve nonqualifiers, alternate solutions and gaps. Note selected opportunity and reason not to act on others.
+- [x] Classify meaningful findings across all domains (multi-label), distinct evidence/entity/hypothesis/opportunity; preserve nonqualifiers, alternate solutions and gaps. Note selected opportunity and reason not to act on others.
 
-- [ ] Draft qualified consumer jobs and possible demand/supply clusters from actual sample, candidate creator/interview/relationship/organization/ecosystem and product opportunities; verify recency and alternatives with actual Stage 3 inventory when available.
+- [x] Draft qualified consumer jobs and possible demand/supply clusters from actual sample, candidate creator/interview/relationship/organization/ecosystem and product opportunities; verify recency and alternatives with actual Stage 3 inventory when available.
 
-- [ ] Propose initial role-specific interview prep and low-risk helpful conversation(s) using actual context, not AgentPM pitch; Zack approves whether/how to act and proper contact permissions. Record attempts or reason not suitable, actual responses/unknown.
+- [x] Propose initial role-specific interview prep and low-risk helpful conversation(s) using actual context, not AgentPM pitch; Zack approves whether/how to act and proper contact permissions. Record attempts or reason not suitable, actual responses/unknown.
 
-- [ ] Identify possible known channels/source differences and specific relevant segments, initial candidate mini-challenges/pilots/affinity if justified; not commit launch.
+- [x] Identify possible known channels/source differences and specific relevant segments, initial candidate mini-challenges/pilots/affinity if justified; not commit launch.
 
-- [ ] Record concrete research questions and measurement gaps (observed and unknown), opportunities that can be addressed today vs actual product/interop/adoption blockers. Handoff to M2 and S3 M1D/E; continue research while shared contracts drafted.
+- [x] Record concrete research questions and measurement gaps (observed and unknown), opportunities that can be addressed today vs actual product/interop/adoption blockers. Handoff to M2 and S3 M1D/E; continue research while shared contracts drafted.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Vetted qualifying/nonqualifying records, initial useful activity/decision, actual handoff questions for shared contracts.
+- [x] **Exit gate:** Vetted qualifying/nonqualifying records, initial useful activity/decision, actual handoff questions for shared contracts.
 
 ### M1D: Sample review, operational UX input and design checkpoint preparation
 

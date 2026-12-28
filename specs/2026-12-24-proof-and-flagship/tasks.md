@@ -185,6 +185,8 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] G2: return actual inventory/status/maintenance and candidate supply/limitations to S5 M1C/D/M2A. Before choosing M1D/E, explicitly ask Zack whether to return to Stage 5 to review the real samples, proceed with approved draft assumptions or work in parallel; capture actual gaps and revisit. Stage 3 M1F/G may advance independently.
 
+> **Stage 5 M1C refresh:** Once the actual S3 M1A baseline, M1B proof method and M1C inventory are available, use this G2 handoff to revisit the existing S5 M1C qualification. Recheck consumer jobs, candidate priorities, existing supply/alternatives, compatibility assumptions and proposed experiments against those deliverables and any new owner-reported outcomes. Append a dated reconciliation and owner disposition in private intelligence records, preserving original evidence and decisions. This is a targeted refresh, not a rerun of the research missions; complete it before deeper product/supply recommendations or final shared-contract decisions. It authorizes no outreach or implementation.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-03 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
