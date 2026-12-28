@@ -7,6 +7,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - Work one independently reviewable slice at a time; split further (e.g. M14A-1) if a slice contains independently verifiable changes. Preserve parent ID, dependencies, ACs, output and gate; record split in progress/evidence rather than collapsing into a large PR. Do not mark a parent complete until its required children pass.
 - Dependencies below mean implementation/evidence prerequisites, not that all related artifacts must have been published. Use local/candidate fixtures and compatible development branches for contract probes and integration. Reconcile actual main revisions and contracts before work. Some source discovery, design and fixtures may proceed earlier; do not release a dependent package until its actual dependencies, standard and consumers are available.
 - For every milestone: read linked D/AC/T/R, inspect relevant main and prior evidence, record decisions and scoped repo changes, add positive/negative regression tests, run applicable commands and manual verification, report explicit unverified cases, open small PR(s), get independent Claude review, resolve findings, Zack acceptance when needed. Track evidence by milestone and repository commit/PR, not only a prose assertion. Each slice's checkbox group is implementation work, then its named exit gate includes these common requirements.
+- **Stage 3 evidence convention:** Keep detailed verification records, sanitized Run/event captures, preflight/usage/cost evidence and private cross-stage handoffs in private `agentpm-dev/intelligence`, under `records/2026-12-24-proof-and-flagship/<milestone>/` (access required); keep sanitized public engineering summaries and progress links in this CLI spec directory, while product code and synthetic fixtures remain in their owning repositories. Secrets and retention-restricted raw content remain outside Git, including private Git.
 - Do not blanket require every repo test for a narrow slice; test affected surfaces and adjacent contracts; integration gates require cross-repo checks. Never mark a test pass based on a mock when a real run is required. Production deployment, real publish, paid capacity, external mutations, disclosure or outreach require owner approval. Real model spend bounded by M1B.
 - Conditional milestones (M3C, M7E/F/G, M18B and optional aspects described in spec) close with actual investigation evidence, decision and owner review or appropriately implemented/tested scope. Required underlying behavior cannot be silently made conditional. Other open interface decisions must be resolved and recorded in named slices.
 - Freeze gate below supersedes literal numerical release ordering. M1G/M6A identify all contract-sensitive work, not merely schema drafting. Candidate use before freeze is local/test/staging, **never official published package requiring unreleased APDS**. Within M10–M16, first make *candidate* dependencies/Tools/Skills/Agent graphs locally available; independently validate and use them, then finish publication-specific tasks after freeze. If an implementation prerequisite references a milestone with publication exit gate (e.g. M13F, M15B/C, M16A), the candidate portion of that milestone is sufficient for pre-freeze probes, not completion of its release checklist. Candidate probe for M16A uses representative Agent composition during M15A/B; final M16A integration follows M15B, avoiding a circular dependency. Actual final journey refinement and product proof may occur later, but every authored contract is exercised before freezing.
@@ -91,35 +92,37 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** —. **Binding requirements:** D01 / S3-AC-01 / T-01 / R-01, D18 / S3-AC-18 / T-18 / R-18.
 
+**Accepted baseline (2026-12-28):** [Source, contract and before-state report](m1a-baseline.md). Zack reports Claude review passed with no other findings after the evidence-storage convention note was added, and separately approves M1A. All thirteen tasks are complete; detailed acceptance is recorded in the private M1A evidence folder. Builder-time statuses in the baseline captures are historical; documented limitations remain unchanged.
+
 **Implementation checklist**
 
-- [ ] Audit cli, registry, website, both SDKs, agentpm-examples, distribution repos and .github main revisions and relevant released tags; note actual ready/deployed versions, not inferred.
+- [x] Audit cli, registry, website, both SDKs, agentpm-examples, distribution repos and .github main revisions and relevant released tags; note actual ready/deployed versions, not inferred.
 
-- [ ] Read Category Hardening original/final specs and signoff, earlier native runtime/APDS handoffs and current docs corpus; reconcile deferred checks and unrelated completed work.
+- [x] Read Category Hardening original/final specs and signoff, earlier native runtime/APDS handoffs and current docs corpus; reconcile deferred checks and unrelated completed work.
 
-- [ ] Trace current APDS standard identity/version, schema/validators and artifact publish/resolve metadata; capture shared corpus and lock v4/selected graph interfaces.
+- [x] Trace current APDS standard identity/version, schema/validators and artifact publish/resolve metadata; capture shared corpus and lock v4/selected graph interfaces.
 
-- [ ] Trace Harness config, plan/readiness, engine Session→Run→phase, provider/service calls, phase transcript, terminal outputs, machine transport and trace/report layout; list source files/functions and current config/help flags.
+- [x] Trace Harness config, plan/readiness, engine Session→Run→phase, provider/service calls, phase transcript, terminal outputs, machine transport and trace/report layout; list source files/functions and current config/help flags.
 
-- [ ] Trace SDK loaders/host execution and supported CLI prerequisites, Template generation/scaffold/root behavior, existing unpublished local root and MCP import/export behavior.
+- [x] Trace SDK loaders/host execution and supported CLI prerequisites, Template generation/scaffold/root behavior, existing unpublished local root and MCP import/export behavior.
 
-- [ ] Fresh ordinary install/config/preflight/run representative Agents; capture actual number of prerequisites, time and usage/cost when available, readiness conflict and current final output.
+- [x] Fresh ordinary install/config/preflight/run representative Agents; capture actual number of prerequisites, time and usage/cost when available, readiness conflict and current final output.
 
-- [ ] Reproduce version collision, isolated follow-up and local unpublished composition limitation; classify validity/resolve/readiness/Run/evidence separately.
+- [x] Reproduce version collision, isolated follow-up and local unpublished composition limitation; classify validity/resolve/readiness/Run/evidence separately.
 
-- [ ] Publish baseline report with exact commands/versions/source links, gaps, negative attempts and unresolved risks; identify issue owners and affected milestones.
+- [x] Publish baseline report with exact commands/versions/source links, gaps, negative attempts and unresolved risks; identify issue owners and affected milestones.
 
-- [ ] Record comparable current behavior for H1–H8 in spec D02 using ordinary Agents. Show actual currently supported behavior, missing capabilities, prerequisites, steps, observed results and unperformed checks. Do not invent continuity or spend beyond owner authorization.
+- [x] Record comparable current behavior for H1–H8 in spec D02 using ordinary Agents. Show actual currently supported behavior, missing capabilities, prerequisites, steps, observed results and unperformed checks. Do not invent continuity or spend beyond owner authorization.
 
-- [ ] G1: start in parallel/as capacity permits with S5 M1A/M1B rather than wait for product proof. Give Stage 5 actual shipped version/gap and baseline constraints as available; ask Zack whether to prioritize S5 private-repo/source access/real sample or continue/parallelize S3 M1B/C. Record decision and independent early S5 M3 schedule/lead time; no startup dependency on completed S5 research.
+- [x] G1: start in parallel/as capacity permits with S5 M1A/M1B rather than wait for product proof. Give Stage 5 actual shipped version/gap and baseline constraints as available; ask Zack whether to prioritize S5 private-repo/source access/real sample or continue/parallelize S3 M1B/C. Record decision and independent early S5 M3 schedule/lead time; no startup dependency on completed S5 research.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-01, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-01, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-01, R-18. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-01, R-18. Address blockers before completion.
 
-- [ ] **Exit gate:** Dated baseline report with commands, exact revisions, before evidence and explicit not-run checks. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Dated baseline report with commands, exact revisions, before evidence and explicit not-run checks. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
 ### M1B: Product proof and behavioral evaluation conventions
