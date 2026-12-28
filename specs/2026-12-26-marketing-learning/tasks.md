@@ -110,31 +110,31 @@ Begin immediately; raw research and manual artifacts are part of real operations
 
 **Implementation checklist**
 
-- [ ] Draft specific hypothesis-driven, exploratory and follow-up objectives; include workflow/alternative behavior, demand and existing/latent supply, organizational or ecosystem/relationships, adjacent discovery. Select permitted scope, sources/depth/time/cost, query earlier records; Zack approves.
+- [x] Draft specific hypothesis-driven, exploratory and follow-up objectives; include workflow/alternative behavior, demand and existing/latent supply, organizational or ecosystem/relationships, adjacent discovery. Select permitted scope, sources/depth/time/cost, query earlier records; Zack approves.
 
-- [ ] Execute bounded real missions, not simply hypothetical examples or manually ask Zack to traverse sites. Capture source locator/time/retrieved, claim/context vs inference, candidate entities/aliases and relationships, contrary evidence, limitations; distinguish no access and no result.
+- [x] Execute bounded real missions, not simply hypothetical examples or manually ask Zack to traverse sites. Capture source locator/time/retrieved, claim/context vs inference, candidate entities/aliases and relationships, contrary evidence, limitations; distinguish no access and no result.
 
-- [ ] Investigate beyond own words, including generation-on-demand showcase, actual repeated work/alternative success and across-platform evidence. One mission may produce only useful evidence. Preserve independent observations.
+- [x] Investigate beyond own words, including generation-on-demand showcase, actual repeated work/alternative success and across-platform evidence. One mission may produce only useful evidence. Preserve independent observations.
 
-- [ ] Use prior sample record in a later research/synthesis effort; try a genuine match or record why evidence insufficient/current relevance unclear. Include evidence-only/inconclusive example; propose justified follow-up missions.
+- [x] Use prior sample record in a later research/synthesis effort; try a genuine match or record why evidence insufficient/current relevance unclear. Include evidence-only/inconclusive example; propose justified follow-up missions.
 
-- [ ] Have agent(s) report what source access, retrieval, structured fields/config and tool improvements would make research better; record actual invocation/profile/data constraints/usage and selected comparison if useful.
+- [x] Have agent(s) report what source access, retrieval, structured fields/config and tool improvements would make research better; record actual invocation/profile/data constraints/usage and selected comparison if useful.
 
-- [ ] Independently review material source claims, privacy, scope and evidence quality; identify any incorrect/duplicate claims and correction. Store vetted provisional artifacts, schema-version and stable IDs suitable for later import.
+- [x] Independently review material source claims, privacy, scope and evidence quality; identify any incorrect/duplicate claims and correction. Store vetted provisional artifacts, schema-version and stable IDs suitable for later import.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
-- [ ] Run actual representative missions across material source families in the approved M1A matrix—not four differently worded GitHub-only missions. Use Reddit API and owned-social/public-social context where relevant, available and specifically authorized, together with technical, company/community and internal sources as appropriate. Follow permissible cross-source links and seek independent corroboration. If a material source is unavailable/limited, report the gap, actual attempted access, permitted substitute or decision to defer with Zack; do not imply inaccessible evidence was searched.
+- [x] Run actual representative missions across material source families in the approved M1A matrix—not four differently worded GitHub-only missions. Use Reddit API and owned-social/public-social context where relevant, available and specifically authorized, together with technical, company/community and internal sources as appropriate. Follow permissible cross-source links and seek independent corroboration. If a material source is unavailable/limited, report the gap, actual attempted access, permitted substitute or decision to defer with Zack; do not imply inaccessible evidence was searched.
 
-- [ ] Keep all vetted early findings, structured observations, cross-mission synthesis, proposals, outcome and reviewer notes in the verified private intelligence workspace/repo, using stable IDs and data minimization. Do not put real sample records into public CLI tests, issues, commits, PRs or CI output. Use sanitized engineering handoff or synthetic fixtures only after approval.
+- [x] Keep all vetted early findings, structured observations, cross-mission synthesis, proposals, outcome and reviewer notes in the verified private intelligence workspace/repo, using stable IDs and data minimization. Do not put real sample records into public CLI tests, issues, commits, PRs or CI output. Use sanitized engineering handoff or synthetic fixtures only after approval.
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Actual attributable sample and reviewed findings/unknowns, not hit-count quota, with implementation feedback.
+- [x] **Exit gate:** Actual attributable sample and reviewed findings/unknowns, not hit-count quota, with implementation feedback.
 
 ### M1C: First qualification and humane early operation
 
@@ -1517,6 +1517,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 **Implementation checklist**
 
 - [ ] Catalog distinct source vs channel roles and overlap, seed personal/brand channels, GitHub/Reddit niches, relevant X/Bluesky, blogs/forums, TikTok/YouTube/Instagram for distribution where useful, community/partners/events; record audience/job/segment, allowed access/norms and evidence.
+
+- [ ] Add owner-approved social/community links to the global footer on `agentpackagemanager.com` in `agentpm-web`. Confirm canonical destinations and which brand or founder accounts are appropriate; include only channels that exist and are ready to link. Reuse the established footer styling with accessible link labels and responsive spacing; verify destinations and keyboard/mobile behavior. This is a website navigation update, not social posting or API integration.
 
 - [ ] Run actual targeted channel/participation mission, timely developments/trending X if accessible filtered for AgentPM relevance, useful discussion and founder connections, multiple candidate channels; no trend chasing or competitor attacks.
 
