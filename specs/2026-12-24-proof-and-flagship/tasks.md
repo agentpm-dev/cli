@@ -277,7 +277,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 ### M1F: Third-party execution trust review
 
-> **Scope note:** Threat/boundary assessment of Tool/process/MCP execution, inherited environment, credential scopes, workspace confinement, declared/granted/enforced capabilities and approval limits; define bounded fixes and APDS candidates. No OS-level sandbox promise. Explicit third-party execution trust review; do not promise OS sandbox or rewrite APDS 1.0.
+> **Scope note:** Threat/boundary assessment of Tool/process/MCP execution, inherited environment, credential scopes, workspace confinement, declared/granted/enforced capabilities and approval limits; required bounded per-Tool OS isolation feasibility study and owner disposition, with implementation conditional. Define compatible fixes and APDS candidates; no commitment to a full Agent Package/Harness or guaranteed cross-platform sandbox and no APDS 1.0 rewrite.
 >
 > **Dependencies:** M1A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
 
@@ -291,11 +291,19 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] Audit approvals/grants and distinction between declaration, grant and enforcement; assess variable action based on input and enum candidates; no free-text entitlement guarantee.
 
+- [ ] Map actual untrusted Tool launch paths (including interpreter startup/imports and descendants): standalone CLI run, Harness TUI/headless/host, both SDK Tool execution paths, and serving packaged Tools via MCP. Determine shared boundary and reusable policy/launcher feasibility; identify unmanaged/remote paths and installation-time, hook or provider risks separately.
+
+- [ ] Investigate existing Rust/OS sandbox mechanisms and Codex's implementation per D05: Linux Landlock ABI/namespace/Bubblewrap/seccomp, macOS Seatbelt or supported helper alternatives, Windows AppContainer/restricted process mechanisms, relevant container options. Verify upstream support/licensing, OS/runtime minimums, privileges, distribution/signing, startup costs and failure diagnostics; no predetermined backend or parity commitment.
+
+- [ ] Prototype bounded real per-Tool isolation with Python and Node subprocesses on available relevant platform(s). Prioritize deny external network, ungranted user-data reads/writes, additional process execution and environment/credential/handle/IPC isolation; preserve runtime/dependency reads, controlled scratch and ordinary legitimate I/O. Verify actual allowed operation and adversarial canaries (ungranted network/protocol/IPC/connection, file read/write and symlink/path escape, child/shell/descendants, inherited secrets/handles), setup failure/unavailable backend and cancellation/cleanup. Measure representative legitimate runtime compatibility/overhead; record exact commands/revisions/results, unavailable platform/probe blockers and unsupported cases. No real secret or remote side effect. Do not equate network connectivity controls with remote read-only authorization.
+
+- [ ] Deliver per-platform/backend/version and execution-surface enforceability matrix: requested vs granted vs actually enforced/unknown controls, deployment and runtime requirements, residual privileges, strict policy refusal on setup/unsupported required control, any separately explicit compatibility mode, feasible M2C slice vs later work and candidate portable declaration/grant semantics for M6A/M7E.
+
 - [ ] Identify bounded backwards-compatible mitigation candidates M2C and authored policy candidates M7D–F; determine generic credential prerequisites M11A.
 
 - [ ] Assess needed safety for first-party Tools and third-party users, residual OS privilege/limits; write actionable trust matrix and consumer messaging.
 
-- [ ] Claude/Zack review priorities/dispositions, no open-ended full sandbox build.
+- [ ] Claude independently reviews feasibility evidence, including actual subprocess tests, bypass/residual cases and compatibility matrix; Zack approves the smallest justified M2C implementation or explicit deferral, M6A/M7E candidates and follow-up. No automatic full/cross-platform sandbox build or unrelated release dependency.
 
 **Verification and handoff**
 
@@ -303,7 +311,7 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
 
-- [ ] **Exit gate:** Threat/test matrix with actual isolation evidence, prioritized fixes and explicit remaining limitations. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Threat/test matrix plus bounded per-Tool feasibility evidence (actual positive/negative Python/Node probe results or explicit blocked/unavailable evidence), platform and invocation-path matrix, prioritized fixes and explicit residual limitations. Link scoped evidence; Zack accepts material product/contract/conditional implementation or deferral decisions.
 
 
 ### M1G: APDS/local development contract preflight
@@ -423,7 +431,7 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 ### M2C: Execution trust and credential-boundary improvements
 
-> **Scope note:** Bounded improvements from M1F: first-party confinement prerequisites, scoped credentials, subprocess/env handling, secure error/trace treatment; preserve 1.0.0 semantics; additional authored policies reserved for Band 3. Implement compatible fixes prioritized by trust review, not complete OS isolation or new normative declarations.
+> **Scope note:** Bounded improvements from M1F: first-party confinement prerequisites, scoped credentials, subprocess/env handling, secure error/trace treatment and, only if M1F evidence and Zack approve, a narrow per-Tool runtime isolation slice. Preserve 1.0.0 semantics; additional authored policies reserved for Band 3. No complete OS isolation, mandatory cross-platform parity or new normative declarations.
 >
 > **Dependencies:** M1F,M2A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
 
@@ -437,9 +445,13 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [ ] Enforce known first-party workspace access prerequisites or safe runtime policy where promised; do not claim generic path restriction for arbitrary code.
 
+- [ ] If approved, implement the smallest evidenced per-Tool restriction(s) from M1F at the shared launch boundary where practical, before interpreter/package code executes, covering descendants and actual supported invocation surfaces. Retain needed runtime/dependency resources and controlled scratch; scope environment, credentials and inherited handles. Explicit runtime/consumer policy only in this band; no normative 1.0 changes or auto-grants. Verify supported strict policy refuses execution if any required control cannot be applied; never silently fall back to unrestricted mode. Any separately explicit legacy/weaker mode retains accurate residuals.
+
+- [ ] If adopted, repeat actual positive/negative Python/Node fixtures from M1F across claimed OS/backend/CLI/SDK/Harness/serve paths and relevant failure/cancellation/cleanup/compatibility cases; measure actual overhead and report which controls and surfaces remain unsupported or unknown. Surface active enforcement, grants and meaningful refusal diagnostics in appropriate readiness/trace/report/host surfaces without leaking secrets. If not adopted, record owner-approved evidence, residuals and follow-up; do not block independent compatible mitigations.
+
 - [ ] Bound untrusted result handling/cleanup and unknown external side effects; scope checks at actual dispatch not description.
 
-- [ ] Document residual OS/network capabilities and visible trust posture, proposed generic out-of-band credential interface for M11A.
+- [ ] Document residual OS/network capabilities and visible trust posture, including declared vs granted vs enforced controls, platform and surface limits and any explicit weaker mode; proposed generic out-of-band credential interface for M11A.
 
 - [ ] Route any authored entitlement/action/env changes to M6A/M7; don't mutate standard or broad auth redesign.
 
@@ -451,7 +463,7 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
 
-- [ ] **Exit gate:** Adversarial fixtures and no leaked secret across argv/stdout/trace/reports; release note on residual trust. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Adversarial fixtures and no leaked secret across argv/stdout/trace/reports; for any approved isolation slice actual allowed/denied/fail-closed tests, platform/surface coverage, supported policy and residuals or explicit approved deferral. Release note on residual trust and evidence for Stage 5 only for verified released capabilities. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 ## Release Band 1A: Exact capability identity and trust
 
@@ -460,7 +472,7 @@ Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and 
 
 - [ ] Exact direct/inherited and scoped two-version calls, unique legacy fallback, wrong/ambiguous rejection; Manager and SDK inspection match actual invocation.
 
-- [ ] M1F-compatible credential/env/path/dispatch fixes, canary and residual evidence, no false sandbox; old published artifacts/clients preserved.
+- [ ] M1F-compatible credential/env/path/dispatch fixes, canary and residual evidence, old published artifacts/clients preserved; if an approved per-Tool isolation slice is included verify active enforcement, strict refusal and released coverage before any claims. Independently approved fixes may release without deferred sandbox work.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
@@ -1071,7 +1083,7 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Distinguish authored clarification requirements from generic Runner waiting behavior; specify checkpoint descriptions and required request context.
 
-- [ ] Evaluate capability enums, grants, per-action approvals and credential policy using M1F trust evidence. Document enforceability and effect on existing 1.0 environment behavior.
+- [ ] Evaluate capability enums, grants, per-action approvals and credential policy using M1F trust evidence and M2C actual enforcement/deferral findings. Document portable intent vs OS-specific execution controls, supported and unknown capabilities, runtime resource vs user-data scope, strict failure vs explicit legacy/weaker policy, version-change grant review and effect on existing 1.0 environment behavior. Do not freeze normative declarations based on unverified enforcement assumptions.
 
 - [ ] Determine whether MCP import requirements belong in an authored package or ordinary consumer configuration, and prove the required import workflow.
 
@@ -1381,7 +1393,7 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 ### M7E: Capability declarations / grants (conditional)
 
-> **Scope note:** If justified by trust review, portable enumerated declarations incl. Tool action variability and credential needs; declare vs grant vs enforced explicit. Conditional enum/declaration/grant semantics; first-party trust mitigations required regardless. No full entitlement enforcement promise.
+> **Scope note:** If justified by trust and per-Tool feasibility review, portable enumerated declarations incl. Tool action variability and credential needs; declare vs grant vs enforced/unknown explicit, and evaluate capability changes across exact versions. Conditional enum/declaration/grant semantics; first-party trust mitigations required regardless. No full entitlement enforcement promise or OS-specific normative fields.
 >
 > **Dependencies:** M1F,M6A,M7D. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05, D18 / S3-AC-18 / T-18 / R-18.
 
@@ -1389,15 +1401,17 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Use M1F/M6A threat and owner record to decide portable capability enum(s), scopes, credential use/inheritance and unknown semantics; enumerate precisely, not free text only.
 
-- [ ] Separate package declared possible effects from user/Runner granted subset and actually enforced controls, what remains unknown/advertised; verify no break to normative 1.0 env and mixed versions.
+- [ ] Separate package declared possible effects from user/Runner granted subset and actually enforced controls, what remains unknown/advertised; verify no break to normative 1.0 env and mixed versions. Absent legacy declaration is unknown, not no privileges. Specify strict refusal if a required control cannot be enforced; explicit compatibility modes never imply isolation. Keep OS-specific policy/launcher/resource mapping outside normative APDS, distinguish runtime/dependency access from user-data access and network permissions from remote read/write authorization.
+
+- [ ] Evaluate version-aware capability comparison with exact resolved Tool identity (including inherited/direct bindings), requested scope increases, version update/re-pin and fresh consumer authorization when a new release requests additional access; no silent expansion of a previous grant. If adopted, expose declaration and change evidence via appropriate Registry/website detail/Health and Manager/install/update/readiness/SDK inspection surfaces, distinguish author declaration, provenance, grant and actual enforcement rather than using an unconditional security badge.
 
 - [ ] If adopted write candidate normative schema/semantics/fixtures and validators, Registry/website evidence and Runner checks where actually enforceable; no false security indicator.
 
-- [ ] Test recognized/unknown enum, absent legacy declaration, credential grant denied, scope excess, exact component owner and actual dispatch/environment; test residual where no OS restriction.
+- [ ] Test recognized/unknown enum, absent legacy declaration, credential grant denied, scope excess, exact component owner and actual dispatch/environment. Where adopted test unchanged vs expanded requested capability on actual version update, denied/re-granted subset, strict unsupported policy/refusal and actual allowed/blocked operation on claimed backend(s); test residual where no OS restriction and preserve mixed-version behavior.
 
 - [ ] If no normative declaration justified, document why, actual scope/credential policy and residual risk with Zack/Claude; no stalled gate.
 
-- [ ] Close candidate ledger before freeze with evidence and public wording.
+- [ ] Close candidate ledger before freeze with evidence, public wording, supported/unsupported backend and surface distinctions, and approved conditional dispositions. Hand off released verified security scenarios and limits to Stage 5 per D34; no public claim from a candidate/prototype.
 
 **Verification and handoff**
 
@@ -1405,7 +1419,7 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-20, R-05, R-18. Address blockers before completion.
 
-- [ ] **Exit gate:** Owner-reviewed decision and evidence; no free-text entitlement or overclaim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [ ] **Exit gate:** Owner-reviewed portable declaration/grant decision and evidence, adopted actual enforcement or explicit limitations/disposition, legacy/mixed-version and expanded-capability checks where relevant; no free-text entitlement or overclaim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 ### M7F: Action-level approvals (conditional)
 
