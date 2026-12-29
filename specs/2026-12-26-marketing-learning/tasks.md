@@ -226,27 +226,29 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 
 **Implementation checklist**
 
-- [ ] Receive released versions/current limits, proof/evaluation convention, concrete cost/privacy/rubric, inventory and namespace/quality/maintenance policies.
+- [x] Receive released versions/current limits, proof/evaluation convention, concrete cost/privacy/rubric, inventory and namespace/quality/maintenance policies.
 
-- [ ] Re-evaluate sample qualified jobs/supply, actual package and alternatives, installed/declared vs verified readiness/use, concrete work needed. Reconcile source/date/confidence and evidence against actual proof format.
+- [x] Re-evaluate sample qualified jobs/supply, actual package and alternatives, installed/declared vs verified readiness/use, concrete work needed. Reconcile source/date/confidence and evidence against actual proof format.
 
-- [ ] Map sample opportunity/work/outcome to actual shared M1D draft; hand Stage 3 meaningful nonqualifying and qualifying case incl pure connection and non-engineering. Note Stage 5 parent opportunity ID distinct from engineering work item.
+- [x] Map sample opportunity/work/outcome to actual shared M1D draft; hand Stage 3 meaningful nonqualifying and qualifying case incl pure connection and non-engineering. Note Stage 5 parent opportunity ID distinct from engineering work item.
 
-- [ ] Send prioritized event/coverage needs, cohort/actor/privacy limitations and actual evidence questions to M1E. Identify what existing telemetry suffices, collect minimally justified early gaps.
+- [x] Send prioritized event/coverage needs, cohort/actor/privacy limitations and actual evidence questions to M1E. Identify what existing telemetry suffices, collect minimally justified early gaps.
 
-- [ ] Return candidate proof links/constraints and handoff timing to Stage 3; confirm owner-reviewed M1B proof limits and actual claims.
+- [x] Return candidate proof links/constraints and handoff timing to Stage 3; confirm owner-reviewed M1B proof limits and actual claims.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
-- [ ] Explicit G2 handoff: before selecting next work prompt Zack about revisiting S3 M1D/E using sample cases and coverage questions; record decision and planned return to S5 M2B/C.
+- [x] Explicit G2 handoff: before selecting next work prompt Zack about revisiting S3 M1D/E using sample cases and coverage questions; record decision and planned return to S5 M2B/C.
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Actual shared baseline/inventory/proof references with sample revision and design feedback; no duplicated formats.
+- [x] **Exit gate:** Actual shared baseline/inventory/proof references with sample revision and design feedback; no duplicated formats.
+
+**Complete (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2a/README.md` indexes the exact baseline/proof/inventory exchange, twelve selected released-package references, three jobs, seven unchanged candidate dispositions, accepted S3-WORK-1 routing and six prioritized source-audited measurement questions. Original accepted records and the separately pending refresh remain unchanged. Zack approved the packet and G2 recommendation: S3 M1E next, then S5 M2B/C; S3 M1D needs no amendment from this sample. No next milestone, instrumentation, external action, new mission or package/model evaluation starts here. January 4 retains finish-current-work-then-billing priority. Local checks are recorded in the private verification handoff. Claude review passed with no findings and Zack gave final milestone sign-off; all M2A items and its exit gate are complete. S3 M1E remains selected but unstarted.
 
 ### M2B: M1D/M1E contract approval and early instrumentation planning
 
