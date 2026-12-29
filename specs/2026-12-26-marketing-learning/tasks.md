@@ -1500,6 +1500,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 
 - [ ] Create appropriate quick visual/recording, short complete workflow and deeper tutorial/explanation from useful actual proof where relevant; preserve linked versions/permissions/limits, optional creator consented spotlight.
 
+- [ ] When available, evaluate verified Stage 3 D05/D20/D34 per-Tool security evidence for concise standardized before/after or terminal/diagram proof (network, file access, subprocess, credential restrictions, expanded-capability version review if actually adopted). Use only equivalent verified workflows, exact platform/backend/released configuration, actual policy and allowed/denied result; clearly distinguish package declaration, consumer grant, runtime enforcement and residual risk, plus trust in the CLI itself. Candidate-only or deferred work is not a public benefit claim; record explicit gap and proceed with other useful released proofs. No extra campaign requirement.
+
 - [ ] Review with Zack/Planner and Claude for factual/version alignment; link existing proofs not duplicate Stage 3 corpus. Capture artifact references and refresh triggers; do not market every release.
 
 - [ ] Send actionable proof packet to targeted campaign queue; actual delivery/relevance feedback later. Proof of first-party demo not user adoption.
