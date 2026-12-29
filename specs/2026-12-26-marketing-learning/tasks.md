@@ -172,43 +172,47 @@ Begin immediately; raw research and manual artifacts are part of real operations
 >
 > **Dependencies:** M1B,M1C initial results. **Binding requirements:** D02 / S5-AC-02 / T-02 / R-02, D03 / S5-AC-03 / T-03 / R-03, D05 / S5-AC-05 / T-05 / R-05, D15 / S5-AC-15 / T-15 / R-15, D29 / S5-AC-29 / T-29 / R-29.
 
+**Preparation (2026-12-28):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m1d/README.md` contains the owner/Planner packet, actual-sample review, provisional logical bank/import requirements, unchanged synthetic mock review, source coverage and dogfood assessment. The owner selected a short briefing with decisions first and evidence on demand, and requested Planner feedback. Six retained real cases and three labeled synthetic workflow examples are indexed against frozen inputs. Stage 3 M1D is accepted; M1E remains open. The owner-supplied Planner handoff is incorporated: six planning directions agreed, M7C question ownership corrected, B1 genuine subsequent use/outcome retrieval preserved and explicit Stage 4 planning prompts prepared for existing G gates. Claude review passed with no findings and Zack gave final M1D acceptance; next-lane instruction remains separate; M4A still owns final implementation design and budget. The owner confirmed January 4: finish work already underway then, followed by billing as the next workstream. No UI/app, new mission, source expansion or external action is implemented.
+
 **Implementation checklist**
 
-- [ ] Review actual sample with Zack and Planner: useful vs noise, decision load, need for entity merge/drilldown, questions, source review, missing context and long-running missions.
+- [x] Review actual sample with Zack and Planner: useful vs noise, decision load, need for entity merge/drilldown, questions, source review, missing context and long-running missions.
 
-- [ ] Map provisional fields into logical bank contracts and record import needs, duplicates/aliases/times/access; identify minimal first real loop and defer rich pages/playbooks until evidence supports.
+- [x] Map provisional fields into logical bank contracts and record import needs, duplicates/aliases/times/access; identify minimal first real loop and defer rich pages/playbooks until evidence supports.
 
-- [ ] Prepare examples of owner decisions, recurring/partial execution, action/outcome and bank question; use synthetic examples only clearly labeled when not available from real permissioned data.
+- [x] Prepare examples of owner decisions, recurring/partial execution, action/outcome and bank question; use synthetic examples only clearly labeled when not available from real permissioned data.
 
-- [ ] Bring preliminary workflow and HTML mock(s) from planning package, real sample and limitations to M4A design gate; record top changes, uncertainty and first cost/quality limits. Do not lock visual layout or require all features in B1.
+- [x] Bring preliminary workflow and HTML mock(s) from planning package, real sample and limitations to M4A design gate; record top changes, uncertainty and first cost/quality limits. Do not lock visual layout or require all features in B1.
 
-- [ ] Identify earliest actual AgentPM reusable capability candidate and compare how manual agents performed; link potential product blocker to portfolio.
+- [x] Identify earliest actual AgentPM reusable capability candidate and compare how manual agents performed; link potential product blocker to portfolio.
 
-- [ ] Explicit Zack check: initial Stage 3/5 footing, billing start readiness and possible Stage 4 planning based on sample; do not defer hard billing date.
+- [x] Explicit Zack check: initial Stage 3/5 footing, billing start readiness and possible Stage 4 planning based on sample; do not defer hard billing date.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
-- [ ] Review mission × source coverage, actual access costs/limits, missing source families and required connector/profile/config capabilities. Carry demonstrated needs into M4A/M6D, distinguish a prototype access method from a supported adapter, and record disposition of gaps.
+- [x] Review mission × source coverage, actual access costs/limits, missing source families and required connector/profile/config capabilities. Carry demonstrated needs into M4A/M6D, distinguish a prototype access method from a supported adapter, and record disposition of gaps.
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Reviewed sample/workflow requirements and owner choices to M4A/M2; research continues.
+- [x] **Exit gate:** Reviewed sample/workflow requirements and owner choices to M4A/M2; research continues.
 
 ## Early Enablement A1: Real research and private evidence
 
 M1A–D; operational enablement, not a public release.
 
-- [ ] Verify private intelligence repository visibility, approved access, output routing and source-input index before actual sample; inspect representative actual source access, including documented unknowns and approved substitutions.
+**Complete (2026-12-28):** M1A–D are reviewed and accepted. Private band evidence and common-gate dispositions are consolidated in `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/a1-band-closeout.md`. The owner selected S5 M2A next. January 4 remains the billing priority checkpoint: finish work already underway then, followed by billing next. Accepted source gaps and later implementation gates remain explicit; no M2A work or public release is claimed by this closeout.
 
-- [ ] Review multiple real bounded sample missions, independent provenance/counterevidence, qualified/nonqualified cases and early founder-safe learning; record actual implementation feedback.
+- [x] Verify private intelligence repository visibility, approved access, output routing and source-input index before actual sample; inspect representative actual source access, including documented unknowns and approved substitutions.
 
-- [ ] G1/G2: ask Zack whether to continue sample research, hand cases to S3 M1D/E, or parallelize; confirm early billing schedule.
+- [x] Review multiple real bounded sample missions, independent provenance/counterevidence, qualified/nonqualified cases and early founder-safe learning; record actual implementation feedback.
 
-- [ ] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
+- [x] G1/G2: ask Zack whether to continue sample research, hand cases to S3 M1D/E, or parallelize; confirm early billing schedule.
+
+- [x] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
 
 ## Milestone 2: Shared Stage 3 foundations and evidence-responsive portfolio
 
