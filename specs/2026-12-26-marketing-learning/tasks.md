@@ -293,41 +293,45 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 
 **Implementation checklist**
 
-- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: carry unresolved work, manual alternatives, accepted blind spots, accountable owners and dated/triggered revisits into the actual portfolio handoff; GAP-06 outcomes and GAP-07 selected experiments stay visible.
+- [x] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: carry unresolved work, manual alternatives, accepted blind spots, accountable owners and dated/triggered revisits into the actual portfolio handoff; GAP-06 outcomes and GAP-07 selected experiments stay visible.
 
-- [ ] Produce actual combined backlog/handoff format: hard obligations, prerequisite/committed scope, qualified/blocked, exploratory; current verified source/band/release status, evidence/decision links, dependencies/impact, WIP, next choice, risk/proof and deadline. Identify owner/review cadence.
+- [x] Produce actual combined backlog/handoff format: hard obligations, prerequisite/committed scope, qualified/blocked, exploratory; current verified source/band/release status, evidence/decision links, dependencies/impact, WIP, next choice, risk/proof and deadline. Identify owner/review cadence.
 
-- [ ] Reconcile Stage 3 early M1A–E gates and planned advance M18A/B with actual Stage 5 artifacts. Verify the separately planned Stage 3 amendment against G1–G7; where not yet made, prepare targeted counterpart prompts/edits to the Stage 3 four-file set preserving 101 slices, existing work and APDS freeze; confirm Zack approval before merging repository edits.
+- [x] Reconcile Stage 3 early M1A–E gates and planned advance M18A/B with actual Stage 5 artifacts. Verify the separately planned Stage 3 amendment against G1–G7; where not yet made, prepare targeted counterpart prompts/edits to the Stage 3 four-file set preserving 101 slices, existing work and APDS freeze; confirm Zack approval before merging repository edits.
 
-- [ ] Specify nonblocking gates after Stage 3 Band 1C or earlier concrete opportunity, M1G/pre-M6A/M7/freeze (counter candidate evidence), Band 2C, actual M2C+relevant M11A–D auth/API, Bands 4A/4B/4C/5, subsequent proofs. Ask Zack explicitly whether to start Stage 4 planning/approve narrow spec, accelerate a Stage 3 slice, remain with 3/5 or defer; record rationale and next review.
+- [x] Specify nonblocking gates after Stage 3 Band 1C or earlier concrete opportunity, M1G/pre-M6A/M7/freeze (counter candidate evidence), Band 2C, actual M2C+relevant M11A–D auth/API, Bands 4A/4B/4C/5, subsequent proofs. Ask Zack explicitly whether to start Stage 4 planning/approve narrow spec, accelerate a Stage 3 slice, remain with 3/5 or defer; record rationale and next review.
 
-- [ ] Prepare a tracked **Stage 4 planning handoff document for Zack and ChatGPT/Planner**, stored privately at `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2c/stage-4-planning-handoff.md`. Consolidate candidate early Stage 4 public then authorized discovery MCP, Skills/easy setup, hybrid FTS+pgvector relevance, independent consumption/mobility/handoff, import/bridge and interop. Include actual evidence/current capabilities, remaining questions, options/tradeoffs and linked source plans so ChatGPT can use it without this conversation; distinguish actual dependencies vs preferred order, APDS 1.0/local candidate vs official 1.1 after freeze. Expect the planning conversation around or after **S3 M1G and S5 M2C**, revisiting with Zack as those outputs become available; retain the option to plan earlier if concrete evidence warrants it. Creating the handoff does not approve Stage 4 scope or start its implementation.
+- [x] Prepare a tracked **Stage 4 planning handoff document for Zack and ChatGPT/Planner**, stored privately at `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2c/stage-4-planning-handoff.md`. Consolidate candidate early Stage 4 public then authorized discovery MCP, Skills/easy setup, hybrid FTS+pgvector relevance, independent consumption/mobility/handoff, import/bridge and interop. Include actual evidence/current capabilities, remaining questions, options/tradeoffs and linked source plans so ChatGPT can use it without this conversation; distinguish actual dependencies vs preferred order, APDS 1.0/local candidate vs official 1.1 after freeze. Expect the planning conversation around or after **S3 M1G and S5 M2C**, revisiting with Zack as those outputs become available; retain the option to plan earlier if concrete evidence warrants it. Creating the handoff does not approve Stage 4 scope or start its implementation.
 
-- [ ] Define urgent Adoption Blocker fast-track mechanism (one evidence-qualified valuable adoption can warrant action) and decision/authorization, not abandon existing committed work. Coordinate billing hard lane across portfolio.
+- [x] Define urgent Adoption Blocker fast-track mechanism (one evidence-qualified valuable adoption can warrant action) and decision/authorization, not abandon existing committed work. Coordinate billing hard lane across portfolio.
 
-- [ ] Run first review with generated handoff, Zack decisions/next options/risks, review frequency adjustable (weekly/biweekly plus events); record no dependency on model conversation memory.
+- [x] Run first review with generated handoff, Zack decisions/next options/risks, review frequency adjustable (weekly/biweekly plus events); record no dependency on model conversation memory.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Documented cross-stage handoff and explicit Zack gate; actual Stage 3 reconciliation separately approved, no loss of prior work.
+- [x] **Exit gate:** Documented cross-stage handoff and explicit Zack gate; actual Stage 3 reconciliation separately approved, no loss of prior work.
+
+**Complete (2026-12-29):** The private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2c/README.md` indexes the combined portfolio, all eight retained gap dispositions, exact accepted contract references and `stage-4-planning-handoff.md` for Zack/ChatGPT. Zack approved S3 M1F then M1G, updating the same handoff with actual findings, retained January 2 or earlier-exposure coverage and January 4 finish-current-work-then-billing rules, and selected weekly/event-driven reviews. The existing Stage 3 four-file amendment is already aligned; Zack approved no further amendment. All 101 slices and freeze/readers gates remain intact. No new mission, contact, paid execution, platform/telemetry or Stage 4 implementation. Builder checks are recorded privately; Zack reported Claude review passed and gave final M2C acceptance. All eleven items and the exit gate are complete. No next milestone started.
 
 ## Early Enablement A2: Shared foundations and portfolio handoff
 
 M2A–C; Stage 3 and Stage 5 use the same approved contracts.
 
-- [ ] Link actual S3 M1A–E outputs and demonstrate sample interchange, private-safe engineering record, shared proof/inventory and event dictionary; record deferred dependency if any.
+- [x] Link actual S3 M1A–E outputs and demonstrate sample interchange, private-safe engineering record, shared proof/inventory and event dictionary; record deferred dependency if any.
 
-- [ ] G3: advance M16A as soon as M2B accepted; Zack approves actual dated collection/coverage checkpoint, earliest affected band and S3 M18A scope or blind spot. Review relevant S3 M18B work.
+- [x] G3: advance M16A as soon as M2B accepted; Zack approves actual dated collection/coverage checkpoint, earliest affected band and S3 M18A scope or blind spot. Review relevant S3 M18B work.
 
-- [ ] Zack explicitly decides next 3/5 work and whether to start bounded Stage 4 planning from evidence.
+- [x] Zack explicitly decides next 3/5 work and whether to start bounded Stage 4 planning from evidence.
 
-- [ ] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
+- [x] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
+
+**Complete (2026-12-29):** Accepted M2A–C satisfy all four A2 handoff gates; private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/a2-band-closeout.md` records the source/contract exchange, applicable common band checks, Claude/owner acceptance and explicit next-work decisions. No additional A2 implementation remains. Actual M16A/M18A coverage verification remains due at January 2 or earlier relevant exposure, before affected Band 1A; January 4 still means finish work underway, then S5 M3A billing next. S3 M1F then M1G remains the selected direction, updating the same Stage 4 handoff before Planner discussion; no next milestone or Stage 4 implementation started.
 
 ## Milestone 3: Mandatory Managed Payments migration — independent early lane
 
