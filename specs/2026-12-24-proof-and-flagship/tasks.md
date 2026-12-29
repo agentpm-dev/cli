@@ -3298,6 +3298,8 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 ### M18A: Intentional journey instrumentation
 
+**Stage 5 M2B applied handoff (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2b/coverage-work.md` makes the existing M1E M18A-1 scope selectable: actual existing delivery/retention/coverage and bounded private aggregate interpretation before relevant Band 1A exposure, with exact shared-contract hashes and gap states in `adoption.json`. The owner retained January 2 or earlier-exposure G3 review while selecting S5 M2C next. No new events or M18A implementation/production access are authorized merely by that handoff; use the existing scoped verification/owner gates below.
+
 **M1E planning input (2026-12-29):** Use [M1E measurement plan](m1e-measurement-plan.md) and its exact private dictionary/gap dispositions. Initial planned M18A-1 verifies existing coverage, retention/controls and minimal private aggregate interpretation before Band 1A relevant exposure; readiness/generation/Developer measurements have explicit later revisits, not automatic collection. The owner-approved G3 review is January 2, 2027 or earlier relevant exposure, with concrete scope reconfirmed after S5 M2B. This note records planning only; no M18A item is implemented or checked off.
 
 > **Scope note:** Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection. Implement only approved journey measurements and internal classification; can move relevant small changes into bands, no analytics platform.

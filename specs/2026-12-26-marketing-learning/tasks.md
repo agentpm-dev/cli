@@ -258,29 +258,32 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 
 **Implementation checklist**
 
-- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: adopt the exact table/dictionary, confirm each disposition and owner/revisit, and carry current coverage/retention decisions into G3/M16A. Do not enable collection merely by approving the dictionary.
+- [x] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: adopt the exact table/dictionary, confirm each disposition and owner/revisit, and carry current coverage/retention decisions into G3/M16A. Do not enable collection merely by approving the dictionary.
 
-- [ ] Receive actual M1D Markdown schema/example lifecycle, review/publish/maintenance and outcome; map broad Stage 5 decisions to one or more approved actions incl engineering, preserve non-engineering. Determine safe redacted interchange and exact stable link/version.
+- [x] Receive actual M1D Markdown schema/example lifecycle, review/publish/maintenance and outcome; map broad Stage 5 decisions to one or more approved actions incl engineering, preserve non-engineering. Determine safe redacted interchange and exact stable link/version.
 
-- [ ] Receive approved M1E internal purpose/cohort tags, event sources, triggers/dedup/denominator, consent/retention/unknown and coverage. Review Stage 5 measurement questions incl HVA/Magic Moments, isolated network/first-party vs independent, actual zero vs blind spot.
+- [x] Receive approved M1E internal purpose/cohort tags, event sources, triggers/dedup/denominator, consent/retention/unknown and coverage. Review Stage 5 measurement questions incl HVA/Magic Moments, isolated network/first-party vs independent, actual zero vs blind spot.
 
-- [ ] Identify concrete minimal missing signals, source repo/contract affected, earliest band needed and existing telemetry pattern; schedule justified S3 M18A slices before relevant public exposure where safe. Do not require new local critical-path network calls, raw content collection or new public fields.
+- [x] Identify concrete minimal missing signals, source repo/contract affected, earliest band needed and existing telemetry pattern; schedule justified S3 M18A slices before relevant public exposure where safe. Do not require new local critical-path network calls, raw content collection or new public fields.
 
-- [ ] Agree authorized internal export/API vs aggregate/manual artifact approach; no wholesale production DB access. Preserve event dictionary version/visibility/audit links and coverage boundary.
+- [x] Agree authorized internal export/API vs aggregate/manual artifact approach; no wholesale production DB access. Preserve event dictionary version/visibility/audit links and coverage boundary.
 
-- [ ] Walk actual sample (or labeled internal process case) through M1D mapping; document handoff and authorization boundaries. Review with Zack and Claude including independent future engineering review.
+- [x] Walk actual sample (or labeled internal process case) through M1D mapping; document handoff and authorization boundaries. Review with Zack and Claude including independent future engineering review.
 
-- [ ] **G3 / advance M16A now**, not at E1: select relevant S3 M18A slices or smallest appropriate sub-slices, actual target band before exposure, owner, real calendar due/review date approved by Zack and coverage/explicit blind spots. Review at every affected gate until implemented or explicitly deferred; missing observations cannot be retroactively collected. Verify billing/date risk and whether Stage 3 sequencing amendment is needed.
+- [x] **G3 / advance M16A now**, not at E1: select relevant S3 M18A slices or smallest appropriate sub-slices, actual target band before exposure, owner, real calendar due/review date approved by Zack and coverage/explicit blind spots. Review at every affected gate until implemented or explicitly deferred; missing observations cannot be retroactively collected. Verify billing/date risk and whether Stage 3 sequencing amendment is needed.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Owner accepted shared formats/event plan and explicit early instrument tasks (not claimed implementation).
+- [x] **Exit gate:** Owner accepted shared formats/event plan and explicit early instrument tasks (not claimed implementation).
+
+
+**Complete (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2b/README.md` receives exact final accepted S3-WORK-1 and S3-MEASURE-1/S3-PURPOSE-1 v1 revision 2, applies three actual retained/internal walkthroughs, preserves seven routes and all eight canonical gap dispositions, and prepares a selectable early coverage work handoff. The owner approved the applied mapping/private-artifact approach and selected S5 M2C next, retaining January 2 or earlier-exposure G3 review and the separate January 4 billing rule. No new dictionary, data-export API, production access, new mission, contact, package trial or platform/telemetry implementation. S5 M16A planning is advanced through a concrete scoped handoff; M16A/M18A implementation remains unstarted. Local verification is recorded privately. Claude review passed with no findings and Zack gave final M2B acceptance; all eleven items and its exit gate are complete. S5 M2C and future collection work remain unstarted.
 
 ### M2C: Combined portfolio/gates and reconciliation handoff
 
@@ -298,7 +301,7 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 
 - [ ] Specify nonblocking gates after Stage 3 Band 1C or earlier concrete opportunity, M1G/pre-M6A/M7/freeze (counter candidate evidence), Band 2C, actual M2C+relevant M11A–D auth/API, Bands 4A/4B/4C/5, subsequent proofs. Ask Zack explicitly whether to start Stage 4 planning/approve narrow spec, accelerate a Stage 3 slice, remain with 3/5 or defer; record rationale and next review.
 
-- [ ] Candidate early Stage 4 public then authorized discovery MCP, Skills/easy setup, hybrid FTS+pgvector relevance, independent consumption/mobility/handoff, import/bridge and interop; distinguish actual dependencies vs preferred order, APDS 1.0/local candidate vs official 1.1 after freeze. No Stage 4 scope silently approved.
+- [ ] Prepare a tracked **Stage 4 planning handoff document for Zack and ChatGPT/Planner**, stored privately at `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2c/stage-4-planning-handoff.md`. Consolidate candidate early Stage 4 public then authorized discovery MCP, Skills/easy setup, hybrid FTS+pgvector relevance, independent consumption/mobility/handoff, import/bridge and interop. Include actual evidence/current capabilities, remaining questions, options/tradeoffs and linked source plans so ChatGPT can use it without this conversation; distinguish actual dependencies vs preferred order, APDS 1.0/local candidate vs official 1.1 after freeze. Expect the planning conversation around or after **S3 M1G and S5 M2C**, revisiting with Zack as those outputs become available; retain the option to plan earlier if concrete evidence warrants it. Creating the handoff does not approve Stage 4 scope or start its implementation.
 
 - [ ] Define urgent Adoption Blocker fast-track mechanism (one evidence-qualified valuable adoption can warrant action) and decision/authorization, not abandon existing committed work. Coordinate billing hard lane across portfolio.
 
@@ -1661,6 +1664,8 @@ M14A–D and M15A–B; use actual released product proof.
 M16A advances immediately after M2B; data collection earlier than deep analysis. Follow actual Stage 3 instrumentation, do not build separate analytics contract.
 
 ### M16A: Early intentional event collection and coverage gate
+
+**M2B handoff (2026-12-29):** The private M2B `coverage-work.md` and `adoption.json` carry the exact accepted dictionary/gap sources, owner/date/target band, bounded M18A-1 steps and explicit source/privacy/performance/verification limits. Apply that handoff when this slice is selected; existing unverified delivery/retention stays unknown, and no collection/API or M16A implementation is claimed by M2B planning. The owner retained the early coverage checkpoint while selecting M2C next.
 
 > **Scope note:** Start early prior to relevant exposure; implement/coordinate only M1E-approved necessary instrumentation through Stage 3 M18A actual affected bands.
 >
