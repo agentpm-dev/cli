@@ -258,6 +258,8 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 
 **Implementation checklist**
 
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: adopt the exact table/dictionary, confirm each disposition and owner/revisit, and carry current coverage/retention decisions into G3/M16A. Do not enable collection merely by approving the dictionary.
+
 - [ ] Receive actual M1D Markdown schema/example lifecycle, review/publish/maintenance and outcome; map broad Stage 5 decisions to one or more approved actions incl engineering, preserve non-engineering. Determine safe redacted interchange and exact stable link/version.
 
 - [ ] Receive approved M1E internal purpose/cohort tags, event sources, triggers/dedup/denominator, consent/retention/unknown and coverage. Review Stage 5 measurement questions incl HVA/Magic Moments, isolated network/first-party vs independent, actual zero vs blind spot.
@@ -287,6 +289,8 @@ A small exchange, not lockstep. Align exact current Stage 3 M1B/C/D/E outcomes b
 > **Dependencies:** M1C,D; M2A/B as available. **Binding requirements:** D01 / S5-AC-01 / T-01 / R-01, D21 / S5-AC-21 / T-21 / R-21, D22 / S5-AC-22 / T-22 / R-22, D25 / S5-AC-25 / T-25 / R-25, D28 / S5-AC-28 / T-28 / R-28, D29 / S5-AC-29 / T-29 / R-29, D30 / S5-AC-30 / T-30 / R-30.
 
 **Implementation checklist**
+
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: carry unresolved work, manual alternatives, accepted blind spots, accountable owners and dated/triggered revisits into the actual portfolio handoff; GAP-06 outcomes and GAP-07 selected experiments stay visible.
 
 - [ ] Produce actual combined backlog/handoff format: hard obligations, prerequisite/committed scope, qualified/blocked, exploratory; current verified source/band/release status, evidence/decision links, dependencies/impact, WIP, next choice, risk/proof and deadline. Identify owner/review cadence.
 
@@ -655,6 +659,8 @@ Critical early usable release. Minimal actual features across all layers. Do not
 > **Dependencies:** M5A–C; M2B for final M1D interchange, minimal link provisional if pending. **Binding requirements:** D11 / S5-AC-11 / T-11 / R-11, D12 / S5-AC-12 / T-12 / R-12, D13 / S5-AC-13 / T-13 / R-13, D14 / S5-AC-14 / T-14 / R-14, D15 / S5-AC-15 / T-15 / R-15, D28 / S5-AC-28 / T-28 / R-28, D29 / S5-AC-29 / T-29 / R-29.
 
 **Implementation checklist**
+
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-05/GAP-06/GAP-08: distinguish verified/observed/reported usefulness, strict/broader reuse and test/demo versus recurring operational use; demonstrate actual later outcome retrieval while keeping unknown coverage explicit.
 
 - [ ] Implement separate synthesis job/approved bounded invocation reading actual bank records from initial sample and new mission; form reasoned insight and candidate(s) or evidence-only with source links/uncertainty/alternatives; do not map each mission directly to opportunity.
 
@@ -1662,6 +1668,8 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 
 **Implementation checklist**
 
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: use the canonical per-gap table as the coverage register; verify approved M18A outcomes or explicitly carry manual/deferred/not-collected status and the next owner/date/trigger. Revisit before each affected exposure.
+
 - [ ] Use actual M1E versioned dictionary and current telemetry/audit; map factual events and stable private actor/purpose tags, explicit source/coverage/denominator. Distinguish install/readiness/actual execution/reuse/publication/generation/unknown.
 
 - [ ] Coordinate M18A relevant small changes in affected repos before campaign where feasible: nonblocking optional collection, no critical path network, optout/consent/retention, errors/dedup/version; no raw prompts/queries/code/tool inputs/secret/private contents by default.
@@ -1796,6 +1804,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 
 **Implementation checklist**
 
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-05: use the accepted M1B proof method for exact selected-job correctness; retain broader observed/reported outcome and reuse signals separately, and distinguish a trial/demo from recurring operational dogfooding.
+
 - [ ] Audit actual current local/released inventory and Stage 3 useful Tools as ready; identify small suitable research/retrieval/normalization/document or preparation function. Use actual Manager and supported Package/Component semantics, not forced Harness or unreleased official APDS.
 
 - [ ] Evaluate available alternative Codex/Claude/normal tool workflow for same task, define comparable bounded real inputs/job and quality/security/cost/effort criteria, approved spend and private data restrictions.
@@ -1823,6 +1833,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 > **Dependencies:** M17A; actual relevant S3 released/local capabilities; M6D or app integration as needed. **Binding requirements:** D09 / S5-AC-09 / T-09 / R-09, D13 / S5-AC-13 / T-13 / R-13, D25 / S5-AC-25 / T-25 / R-25, D28 / S5-AC-28 / T-28 / R-28, D29 / S5-AC-29 / T-29 / R-29.
 
 **Implementation checklist**
+
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-05/GAP-08: revisit actual useful outcomes and same-project/cross-project/cross-version/cross-author signals without claiming strict unchanged-capability proof or independent adoption from weaker evidence.
 
 - [ ] Assess actual candidate AgentPM capabilities from each relevant band (bank queries/retrieval, source adapters, Skill workflow, Knowledge of allowed docs, Profile, synthesis Loop/Agent or ordinary tool) and current limitations.
 
@@ -1853,6 +1865,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 > **Dependencies:** M17A/B,M16D. **Binding requirements:** D01 / S5-AC-01 / T-01 / R-01, D23 / S5-AC-23 / T-23 / R-23, D25 / S5-AC-25 / T-25 / R-25, D28 / S5-AC-28 / T-28 / R-28, D29 / S5-AC-29 / T-29 / R-29, D31 / S5-AC-31 / T-31 / R-31.
 
 **Implementation checklist**
+
+- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-05/GAP-08: retain actual recurring internal operational use and its outcomes distinctly from repeated tests/demos; record exact evidence strength, reuse form, blind spots and next review, without implying independent adoption.
 
 - [ ] Catalog actual AgentPM-supported workflows retained/attempted and reasons, exact artifact versions, costs/results/limits and observed benefit; record fallback and missed expectations honestly.
 

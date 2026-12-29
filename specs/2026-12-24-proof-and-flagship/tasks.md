@@ -248,32 +248,35 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 **Implementation checklist**
 
-- [ ] Inventory current web/CLI telemetry and install counters, privacy settings, IDs and coverage; distinguish observable vs missing local-only stages.
+- [x] Inventory current web/CLI telemetry and install counters, privacy settings, IDs and coverage; distinguish observable vs missing local-only stages.
 
-- [ ] Propose stable internal package ID/version tags/cohort categories and history; select minimal existing private storage, not consumer badge/search weighting.
+- [x] Propose stable internal package ID/version tags/cohort categories and history; select minimal existing private storage, not consumer badge/search weighting.
 
-- [ ] Write event dictionary: discovery/CTA vs install, generated Template, preflight, Run started/status, Learn/Build/Maintain where safe, reuse/creation/publish; denominators and dedup explicit.
+- [x] Write event dictionary: discovery/CTA vs install, generated Template, preflight, Run started/status, Learn/Build/Maintain where safe, reuse/creation/publish; denominators and dedup explicit.
 
-- [ ] Map actual event source, consent/offline behavior, allowed fields/retention and correlation limitations; no prompts, Tool args/results/code/secrets/private content.
+- [x] Map actual event source, consent/offline behavior, allowed fields/retention and correlation limitations; no prompts, Tool args/results/code/secrets/private content.
 
-- [ ] Assess which events would genuinely guide Stage 5 and fix falloff; no forced telemetry/account or speculative dashboard.
+- [x] Assess which events would genuinely guide Stage 5 and fix falloff; no forced telemetry/account or speculative dashboard.
 
-- [ ] Present proposed collection and retention to Zack; approve bounded M18A work or explicit not collected.
+- [x] Present proposed collection and retention to Zack; approve bounded M18A work or explicit not collected.
 
-- [ ] Send stable tag/measurement dictionary and blind spots to Stage 5 planning.
+- [x] Send stable tag/measurement dictionary and blind spots to Stage 5 planning.
 
-- [ ] Before finalizing M1E, exchange real S5 M1C/D/M2A measurement needs and source-coverage questions (including Magic Moments, qualified zeroes, founder/test vs independent, observable actor and purpose); if unavailable prompt Zack to approve provisional assumption or targeted follow-up. Send approved exact dictionary, coverage and private-safe export implications to S5 M2B, not a competing format.
+- [x] Before finalizing M1E, exchange real S5 M1C/D/M2A measurement needs and source-coverage questions (including Magic Moments, qualified zeroes, founder/test vs independent, observable actor and purpose); if unavailable prompt Zack to approve provisional assumption or targeted follow-up. Send approved exact dictionary, coverage and private-safe export implications to S5 M2B, not a competing format.
 
-- [ ] **G3 early collection gate:** When M1D/E are accepted, explicitly ask Zack whether to switch to S5 M2B/C and advance S5 M16A now. Choose smallest justified S3 M18A sub-slices (e.g. M18A-1) at actual affected early product bands/contract prerequisites rather than saving event collection for closeout. Record exact scope, responsible owner, target band before relevant exposure, Zack-approved calendar due/review date, approved event/retention/nonblocking/privacy requirements and known/accepted blind spots. Recheck date at every affected gate; if not feasible before exposure, ask for explicit not-collected disposition, never backfill fabricated observations. Independent research, billing and unrelated bands must not wait.
+- [x] **G3 early collection gate:** When M1D/E are accepted, explicitly ask Zack whether to switch to S5 M2B/C and advance S5 M16A now. Choose smallest justified S3 M18A sub-slices (e.g. M18A-1) at actual affected early product bands/contract prerequisites rather than saving event collection for closeout. Record exact scope, responsible owner, target band before relevant exposure, Zack-approved calendar due/review date, approved event/retention/nonblocking/privacy requirements and known/accepted blind spots. Recheck date at every affected gate; if not feasible before exposure, ask for explicit not-collected disposition, never backfill fabricated observations. Independent research, billing and unrelated bands must not wait.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-04, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-04, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-04, R-34. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-04, R-34. Address blockers before completion.
 
-- [ ] **Exit gate:** Measurement dictionary and privacy/coverage decisions; owner signoff before collecting new events and recorded G3 early M18A/S5 M16A schedule, target release and coverage decision (or explicit revisit after S5 M2B). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Measurement dictionary and privacy/coverage decisions; owner signoff before collecting new events and recorded G3 early M18A/S5 M16A schedule, target release and coverage decision (or explicit revisit after S5 M2B). Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
+
+
+**Complete (2026-12-29):** [Engineering summary](m1e-measurement-plan.md); detailed source/decision/test evidence remains in private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m1e/`. S3-PURPOSE-1 and S3-MEASURE-1 v1 revision 2 incorporate the owner's refinements: evolving nonexclusive purpose history and overlap-aware comparisons, verified/observed/reported useful outcomes, strict versus broader reuse, and test/demo versus recurring operational use. The accepted S5 M2A six-question sample is reconciled; eight gaps have explicit dispositions. Owner separately approved proposed retention/performance limits and January 2 (or earlier relevant exposure) G3 planning, with initial M18A-1 before Band 1A and after-M2B revisit. Actual retention/provider/collection and G3 implementation verification remain open in their scoped work; dictionary approval enables no collection. No next milestone started. Local verification is recorded privately. Claude review passed with no findings and Zack gave final milestone acceptance; all twelve M1E items and its exit gate are complete. S5 M2B/C and later collection work remain unstarted.
 
 ### M1F: Third-party execution trust review
 
@@ -470,6 +473,8 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and trust fixes pass. No new authored policy.
 
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-01–03/GAP-08: check the actual G3/M18A-1 coverage, retention and private-interpretation result before relevant exposure, or record the owner-approved gap and revisit.
+
 - [ ] Exact direct/inherited and scoped two-version calls, unique legacy fallback, wrong/ambiguous rejection; Manager and SDK inspection match actual invocation.
 
 - [ ] M1F-compatible credential/env/path/dispatch fixes, canary and residual evidence, old published artifacts/clients preserved; if an approved per-Tool isolation slice is included verify active enforcement, strict refusal and released coverage before any claims. Independently approved fixes may release without deferred sandbox work.
@@ -647,6 +652,8 @@ Requires affected 1A implementation. Keep old provider configurations and expose
 
 **Implementation checklist**
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-08: record actual readiness observability and the before-Band-1C M18A-2 revisit; keep readiness separate from execution/usefulness.
+
 - [ ] Inspect preflight statuses and diagnostics in harness_plan/config and TUI Run/status rendering, current --json and machine preflight outputs.
 
 - [ ] Define common blocking vs warning/degraded vs unknown/ready classification from actual Agent/Loop/graph/model/runtime/credentials/services/scopes/approval/MCP.
@@ -729,6 +736,8 @@ Requires affected 1A implementation. Keep old provider configurations and expose
 
 After provider/readiness prerequisites for supported configurations. This is cumulative Band 1 integration; 1A/1B need not wait for it.
 
+
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-08: explicitly revisit readiness measurement/M18A-2 before relevant exposure and record verified collection or the accepted uncollected gap.
 
 - [ ] Normal Agent fresh config/preflight/actual Run, correct blocked vs optional degraded state across CLI/SDK/TUI; no overwrite or hidden execution.
 
@@ -1830,6 +1839,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 
 **Implementation checklist**
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-08: retain the true completed-generation boundary and the before-Band-4C M18A-3 revisit; Template download/finalization is not generation.
+
 - [ ] Inspect commands/new.rs actual root synthesis/variable rendering/dependency request/selected refs and Registry packaged Template validation; create baseline synth fixture.
 
 - [ ] Select a provided Agent manifest when the included scaffold has a renderable root. Parse and render only under the declared variable policy.
@@ -1894,6 +1905,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 
 **Implementation checklist**
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-05/GAP-08: separate generation, readiness, terminal state and useful result; record actual proof and the unresolved/approved coverage disposition before Band 4C.
+
 - [ ] Generate clean local workspace from ordinary Template (given root and legacy fallback), resolve multiple local/published Components and controlled MCP import.
 
 - [ ] Run actual TUI/headless/host both SDKs where claimed with allowed read; verify selected exact graph, standard owner/candidate handoff, trace/report origin and ready state.
@@ -1918,6 +1931,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 
 Advance real generation/validation candidate probe before Band 3. Release compatible Template/Manager behavior once consumer, artifact and validators supported; if new authored contract required wait for its frozen standard/readers. Cumulative Band 4 integration.
 
+
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-08: explicitly revisit generation measurement/M18A-3 before relevant exposure; verify a true generation boundary or retain an approved uncollected gap.
 
 - [ ] Provided and synthesized root consumer generation, actual dependency/variable/conformance and local graph/lock/SDK, invalid scaffold rejected.
 
@@ -3180,6 +3195,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 
 **Implementation checklist**
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-05/GAP-07/GAP-08: retain independent proof versus observed/reported outcomes, strict versus broader reuse and actual journey/coverage limitations; revisit any justified Developer measurement before Band 8.
+
 - [ ] Use M1B approved rubric, model/provider/attempt/cost/latency constraints and real representative Learn/Build/Maintain equally important plus clarification/late optional publish; explicit expected artifact/test evidence.
 
 - [ ] Run multiple opt-in attempts as justified, retain all attempts incl malformed source/scope/test failure/limit and actual changed artifacts/test commands and source citations, no screenshot-only.
@@ -3265,6 +3282,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 M16 representative candidate work is early freeze input; final public Agent waits for actual compatible dependencies, first GitHub flagship, approved evaluation and clean proof. Do not release an incomplete Developer with only one of the three core journeys.
 
 
+- [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-05/GAP-07/GAP-08: revisit Developer entry/journey/creation measurement before exposure, with real proof distinctions and explicit accepted blind spots; no inferred intent from prompts.
+
 - [ ] Actual ordinary install/graph/config/phase capabilities, balanced real-model evaluation and failure attempts under M1B rubric, late optional publication with fresh approval.
 
 - [ ] Released consumer TUI/headless/SDK paths claimed, fallback and privacy/errors; owner editorial/approved entry/share scope and actual Stage 5 proof.
@@ -3279,11 +3298,23 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 ### M18A: Intentional journey instrumentation
 
+**M1E planning input (2026-12-29):** Use [M1E measurement plan](m1e-measurement-plan.md) and its exact private dictionary/gap dispositions. Initial planned M18A-1 verifies existing coverage, retention/controls and minimal private aggregate interpretation before Band 1A relevant exposure; readiness/generation/Developer measurements have explicit later revisits, not automatic collection. The owner-approved G3 review is January 2, 2027 or earlier relevant exposure, with concrete scope reconfirmed after S5 M2B. This note records planning only; no M18A item is implemented or checked off.
+
 > **Scope note:** Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection. Implement only approved journey measurements and internal classification; can move relevant small changes into bands, no analytics platform.
 >
 > **Dependencies:** M1E. **Binding requirements:** D04 / S3-AC-04 / T-04 / R-04.
 
 **Implementation checklist**
+
+- [ ] Reopen the authoritative [M1E gap routing](m1e-measurement-plan.md#gap-routing) table (GAP-01–08) before choosing or closing a slice. Record exact gap ID, approved disposition, actual implementation/verification or explicit manual/deferred/not-collected result, responsible owner and next review trigger; carry unresolved gaps into the affected release handoff.
+
+- [ ] M18A-1: resolve or explicitly disposition GAP-01–03 (current collection coverage, retention/deletion controls and bounded private purpose/aggregate interpretation) before relevant Band 1A exposure; preserve GAP-08 limitations.
+
+- [ ] Before Band 1C, revisit GAP-04 readiness as conditional M18A-2; before Band 4C, revisit GAP-04 generation as conditional M18A-3. Approve exact scope or record an explicit continued gap; installation cannot substitute for either stage.
+
+- [ ] Revisit GAP-07 Developer/CTA measurement at the actual selected experiment or before Band 8 exposure; no prompt-derived intent or automatic new collection. GAP-05/06 continue through permissioned proof/manual Stage 5 outcomes, not output capture.
+
+- [ ] Recheck GAP-08 for every changed collector/release: disabled/offline/failure/dropped/anonymous behavior, truthful coverage and owner-approved incremental overhead; no retrospective reconstruction.
 
 - [ ] Use M1E approved measurement dictionary and privacy decisions, map signals to actual existing telemetry paths and stable internal package IDs/version cohorts.
 
