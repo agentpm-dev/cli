@@ -142,6 +142,8 @@ Begin immediately; raw research and manual artifacts are part of real operations
 >
 > **Dependencies:** M1B sample (can begin as individual samples arrive); S3 M1A/B/C when available. **Binding requirements:** D02 / S5-AC-02 / T-02 / R-02, D11 / S5-AC-11 / T-11 / R-11, D16 / S5-AC-16 / T-16 / R-16, D17 / S5-AC-17 / T-17 / R-17, D21 / S5-AC-21 / T-21 / R-21, D22 / S5-AC-22 / T-22 / R-22, D24 / S5-AC-24 / T-24 / R-24.
 
+**Post-Stage-3 follow-up (2026-12-28):** The owner-requested targeted qualification refresh is prepared against accepted Stage 3 M1A–C. Findings, verification and decisions remain in private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m1c/refresh-2026-12-28/`. Original M1C remains accepted; separate refresh review/owner disposition are pending. This does not complete or start M1D/M2A or Stage 3 M1D/E.
+
 **Implementation checklist**
 
 - [x] Classify meaningful findings across all domains (multi-label), distinct evidence/entity/hypothesis/opportunity; preserve nonqualifiers, alternate solutions and gaps. Note selected opportunity and reason not to act on others.

@@ -172,33 +172,35 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** M1A. **Binding requirements:** D03 / S3-AC-03 / T-03 / R-03.
 
+**Evidence (2026-12-28):** [M1C first-party inventory and quality conventions](m1c-first-party-inventory.md). Quality/namespace conventions and maintenance posture/priority set are owner-approved. Saved-evidence reconciliation is complete for all 52 intended package roots: eight have known failed checks, 40 need specific verification and four satisfy the technical bar at their recorded scope. Existing evidence is credited; no unfinished receipt curation is counted as a missing test. Zack reports Claude's independent review passed with no findings and also approves final M1C acceptance; all eleven checklist items are complete. Zack confirmed the targeted Stage 5 qualification refresh next at G2; it has not started. Detailed records follow the private Stage 3 evidence convention.
+
 **Implementation checklist**
 
-- [ ] Inventory actual examples repo package dirs/kinds and published identity/version, current README/status/dependencies/runtime/maintenance; find relevant high-reuse candidates.
+- [x] Inventory actual examples repo package dirs/kinds and published identity/version, current README/status/dependencies/runtime/maintenance; find relevant high-reuse candidates.
 
-- [ ] Classify maintained official vs educational/personal/experimental, distinguish namespace ownership and package purpose.
+- [x] Classify maintained official vs educational/personal/experimental, distinguish namespace ownership and package purpose.
 
-- [ ] Agree @agentpm official general/flagship/reusable, @integrations maintained external-focused, @zack personal; no @tools, preserve historical immutable names/versions.
+- [x] Agree @agentpm official general/flagship/reusable, @integrations maintained external-focused, @zack personal; no @tools, preserve historical immutable names/versions.
 
-- [ ] Define production-quality gate for official package: independently useful typed contract, positive/negative tests, conformance, platform/runtime, README/license, safe credential, maintenance and exact publish/sign/provenance.
+- [x] Define production-quality gate for official package: independently useful typed contract, positive/negative tests, conformance, platform/runtime, README/license, safe credential, maintenance and exact publish/sign/provenance.
 
-- [ ] Identify example READMEs/docs Examples discoverability and status mismatch; propose focused editorial changes at band gate rather than move repo.
+- [x] Identify example READMEs/docs Examples discoverability and status mismatch; propose focused editorial changes at band gate rather than move repo.
 
-- [ ] Create internal inventory file stable identity and owner, classify selected example status with evidence and maintenance trigger.
+- [x] Create internal inventory file stable identity and owner, classify selected example status with evidence and maintenance trigger.
 
-- [ ] Review how new official packages will fit existing example tag/release pipeline; no autopromotion or fake trending.
+- [x] Review how new official packages will fit existing example tag/release pipeline; no autopromotion or fake trending.
 
-- [ ] G2: return actual inventory/status/maintenance and candidate supply/limitations to S5 M1C/D/M2A. Before choosing M1D/E, explicitly ask Zack whether to return to Stage 5 to review the real samples, proceed with approved draft assumptions or work in parallel; capture actual gaps and revisit. Stage 3 M1F/G may advance independently.
+- [x] G2: return actual inventory/status/maintenance and candidate supply/limitations to S5 M1C/D/M2A. Before choosing M1D/E, explicitly ask Zack whether to return to Stage 5 to review the real samples, proceed with approved draft assumptions or work in parallel; capture actual gaps and revisit. Stage 3 M1F/G may advance independently.
 
 > **Stage 5 M1C refresh:** Once the actual S3 M1A baseline, M1B proof method and M1C inventory are available, use this G2 handoff to revisit the existing S5 M1C qualification. Recheck consumer jobs, candidate priorities, existing supply/alternatives, compatibility assumptions and proposed experiments against those deliverables and any new owner-reported outcomes. Append a dated reconciliation and owner disposition in private intelligence records, preserving original evidence and decisions. This is a targeted refresh, not a rerun of the research missions; complete it before deeper product/supply recommendations or final shared-contract decisions. It authorizes no outreach or implementation.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-03 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-03 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03. Address blockers before completion.
 
-- [ ] **Exit gate:** Inventory with stable identifiers, owners, status and explicit quality criteria. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Inventory with stable identifiers, owners, status and explicit quality criteria. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
 ### M1D: Continuous ecosystem work process
@@ -207,33 +209,35 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** M1B,M1C. **Binding requirements:** D03 / S3-AC-03 / T-03 / R-03, D34 / S3-AC-34 / T-34 / R-34.
 
+**Evidence (2026-12-28):** [M1D accepted work-record format and process](m1d-work-process.md). The single-Markdown format, lifecycle/gates, synthetic regressions, private real-case routing and internal reuse walkthrough are prepared. The owner explicitly selected Stage 3 M1D before Stage 5 M1D; Planner workflow/UX discussion is deferred to Stage 5 and a contribution to that shared packet is prepared. Available Stage 5 cases and pending follow-up inputs are distinguished. The owner approved the exact format/continuing responsibilities. Independent Claude review passed after the leak-detector wiring correction, with no new findings. Zack gave final M1D acceptance on 2026-12-28; no next milestone or external action starts automatically.
+
 **Implementation checklist**
 
-- [ ] Design actual single Markdown record format for routine work and example; include source/date/evidence vs hypothesis/outcome, consumer job, cluster, existing alternatives, response decision, scoped implementation, test/independent review, publish/maintenance and follow-up.
+- [x] Design actual single Markdown record format for routine work and example; include source/date/evidence vs hypothesis/outcome, consumer job, cluster, existing alternatives, response decision, scoped implementation, test/independent review, publish/maintenance and follow-up.
 
-- [ ] Define lifecycle states intake/qualify/defer, reuse/connect/improve/compose/build, verify/approve, release if useful, reconnect and outcome assessed/pending.
+- [x] Define lifecycle states intake/qualify/defer, reuse/connect/improve/compose/build, verify/approve, release if useful, reconnect and outcome assessed/pending.
 
-- [ ] Define qualification/depth cluster criteria and how to investigate Registry/current examples/alternative supply before Flintstoning new package; mature network favors authentic maintainers.
+- [x] Define qualification/depth cluster criteria and how to investigate Registry/current examples/alternative supply before Flintstoning new package; mature network favors authentic maintainers.
 
-- [ ] Set quality gates same as official inventory, full four-file escalation for risky normative/API/security/multi-repo changes; owner and independent review handoff.
+- [x] Set quality gates same as official inventory, full four-file escalation for risky normative/API/security/multi-repo changes; owner and independent review handoff.
 
-- [ ] Specify human-approved Stage 5 intake draft generation, source privacy/contact norms and follow-up to original source; track no response vs rejection/failure/success explicitly.
+- [x] Specify human-approved Stage 5 intake draft generation, source privacy/contact norms and follow-up to original source; track no response vs rejection/failure/success explicitly.
 
-- [ ] Walk one internal record through process (label not external validation); record where proof record and private metrics link.
+- [x] Walk one internal record through process (label not external validation); record where proof record and private metrics link.
 
-- [ ] Hand exact format, examples/status semantics and ongoing responsibility to Stage 5 early so tooling can draft without chat.
+- [x] Hand exact format, examples/status semantics and ongoing responsibility to Stage 5 early so tooling can draft without chat.
 
-- [ ] Before finalizing M1D, review actual qualifying/nonqualifying S5 M1B/C/D/M2A examples and questions (including evidence-only or nonengineering action, external alternatives, smallest useful fulfillment and source reconnection). G2 requires a recorded Zack decision if material cases are unavailable: specific sample follow-up, provisional draft plus revisit, or approved assumption/gap; do not require a positive lead. Coordinate with M1E handoff.
+- [x] Before finalizing M1D, review actual qualifying/nonqualifying S5 M1B/C/D/M2A examples and questions (including evidence-only or nonengineering action, external alternatives, smallest useful fulfillment and source reconnection). G2 requires a recorded Zack decision if material cases are unavailable: specific sample follow-up, provisional draft plus revisit, or approved assumption/gap; do not require a positive lead. Coordinate with M1E handoff.
 
-- [ ] Stage 5 holds the broad opportunity/action/outcome record and approved private intelligence; Stage 3 owns the implementation work-record format. Preserve distinct IDs and permission-safe versioned interchange, not duplicate the bank or convert every opportunity into a code task. Real source details stay in private intelligence, sanitized engineering scope or labeled synthetic case only in public work artifacts. Never auto-create public issues or contact sources.
+- [x] Stage 5 holds the broad opportunity/action/outcome record and approved private intelligence; Stage 3 owns the implementation work-record format. Preserve distinct IDs and permission-safe versioned interchange, not duplicate the bank or convert every opportunity into a code task. Real source details stay in private intelligence, sanitized engineering scope or labeled synthetic case only in public work artifacts. Never auto-create public issues or contact sources.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-03, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-03, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03, R-34. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-03, R-34. Address blockers before completion.
 
-- [ ] **Exit gate:** Walk one internal example through process, use actual Stage 5 sample inputs where available or approved gaps, and show handoff can be used early before downstream engineering work; research already proceeds independently. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Walk one internal example through process, use actual Stage 5 sample inputs where available or approved gaps, and show handoff can be used early before downstream engineering work; research already proceeds independently. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
 ### M1E: Internal inventory classification and measurement plan

@@ -38,6 +38,11 @@ jobs:
           python3 scripts/check_payload_formats.py --check
           python3 -m unittest discover -s scripts -p test_payload_formats.py -v
 
+      - name: Engineering work-record contract
+        run: |
+          python3 -m unittest discover -s scripts -p test_work_record.py -v
+          python3 scripts/check_work_record.py --forbidden-refs-file scripts/fixtures/work-records/forbidden-refs.fixture.json scripts/fixtures/work-records/internal-reuse.md
+
       - name: APDS corpus, schema, semantic reference and bundle drift checks
         run: |
           python3 -m pip install -r standards/agentpm/1.0.0/conformance/requirements.txt
