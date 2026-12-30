@@ -353,6 +353,16 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 - [ ] G4/G5: compare current Stage 5 actual evidence and possible Adoption Blockers/interop/discovery needs with the candidate inventory. Prompt Zack whether to start narrow Stage 4 planning now (or before M6A/M7), advance a true prerequisite, or defer; record scoped rationale/owner/checkpoint and potential APDS evidence implications. Stage 4 planning need not wait for Band 1C or full Stage 3; unapproved future scope is not a normative requirement.
 
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-01 (TR-02, TR-07, TR-10):** Produce owner-reviewed permission-lifecycle design questions covering Manager-owned installation review, deferred configuration, independently trusted persistent scoped/exact-identity grants, upgrade permission expansion and consistent CLI/SDK/Harness/AgentPM-served MCP behavior. Distinguish portable declarations from consumer policy, runtime enforcement and host action approval; record decisions or explicit unresolved options in the candidate ledger.
+
+- [ ] **M1F-FU-02 (TR-07):** Evaluate required versus optional capability declarations and pre-execution compatibility. Record expected cases for denied required access, optional denial with reduced functionality, undeclared access where enforcement exists and absent legacy declarations. Distinguish package capability requirements from consumer-required restrictions; no schema, default or changed APDS 1.0 behavior is adopted by this investigation.
+
+- [ ] **M1F-FU-03 (TR-08, TR-09, TR-10):** Add exact backend/runtime/read-confinement limitations and proposed alternatives to the existing Stage 4 planning packet. Identify which future contract decisions require M2C evidence, with owner and revisit before M6A/M7 freeze. A Stage 4 extension requires separate scope approval; do not treat a pending runtime investigation as completed support.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-21, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -473,6 +483,24 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 - [ ] Route any authored entitlement/action/env changes to M6A/M7; don't mutate standard or broad auth redesign.
 
 - [ ] Provide actual reusable auth/credential/third-party trust scope and remaining limits to S5, and G5 discovery/interop readiness. If evidence supports early scoped Stage 4 discovery, identify which relevant M11A–D prerequisites can be advanced under actual contracts; ask Zack whether to plan that work now, not automatically build the Stage 4 MCP service.
+
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-04 (TR-04):** Fix credential-bearing raw failure artifacts independently of strict isolation work. Verify synthetic secret absence across persisted failure input/stdout/stderr and applicable errors/events/reports/host diagnostics, preserving useful nonsecret diagnostics and supported behavior; retain exact failing-before/passing-after evidence.
+
+- [ ] **M1F-FU-05 (TR-05):** Close ungranted inherited files, sockets and platform handles at the shared Tool launch boundary before untrusted startup. Preserve documented stdio/explicit resources and verify both an inherited file and an already-connected socket reach the launcher but not the Tool, on every claimed platform/surface.
+
+- [ ] **M1F-FU-06 (TR-06):** Investigate operation-time containment in the Skill resource reader, including canonicalize/open races and replaced parent paths. Preserve static traversal rejection; add an actual concurrent-path regression and fix a demonstrated or established containment defect within promised first-party boundaries, or record an owner-reviewed investigation result and bounded revisit. OS prototype results cannot substitute for this reader-specific evidence.
+
+- [ ] **M1F-FU-07 (TR-02, TR-03):** Verify actual environment inheritance for ordinary Tools, process services and stdio MCP separately. Preserve APDS 1.0 ambient/default-if-absent/entrypoint/caller ordering, present-empty and protected interpreter variables. Decide a compatible least-privilege helper policy or explicit unresolved disposition; keep any stricter consumer-selected environment explicit and return credential-policy requirements to M11A.
+
+- [ ] **M1F-FU-08 (TR-08, TR-09):** At scope entry, prioritize filesystem read-confinement investigation: separate essential interpreter/system/package reads from consumer-granted data and unauthorized user data. Test actual read boundaries and runtime compatibility, document broad prefix exceptions, compare alternative backends if native controls are unsuitable, and obtain an explicit next checkpoint before claims/freeze. Take any proposed Stage 4 extension to its existing planning handoff for separate approval.
+
+- [ ] **M1F-FU-09 (TR-01, TR-08, TR-09):** Select the bounded per-Tool enforcement scope using backend longevity, supported APIs, licensing/distribution/signing, privileges and startup evidence. Explicitly assess deprecated macOS sandbox-exec/custom-profile viability. Evaluate useful independently supported control subsets; refuse any unsupported required consumer control and never ship the broad-read diagnostic profile as production isolation. Record approved implementation scope or evidence-backed deferral.
+
+- [ ] **M1F-FU-10 (TR-01, TR-05, TR-08, TR-09):** For the selected implementation or deferral, publish an exact private platform/runtime/backend/control and CLI/SDK/Harness/packaged-Tool-serving coverage matrix with actual positive/negative/setup-failure/cancellation evidence and measured overhead. Carry Linux broad read exceptions and unverified Linux Node/Windows forward until tested. Identify install/build, remote/imported MCP, provider/hook and host authority separately; stopping an operation is not rollback or safe permission to retry.
 
 **Verification and handoff**
 
@@ -1126,6 +1154,14 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] For each candidate field or proposed exclusion, record actual consumer and downstream requirement in the ledger, positive/negative fixture IDs, candidate revision, proof owner and blocked releases. Choose conditional authored dispositions with actual probe evidence, not a prediction alone.
 
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-11 (TR-02, TR-07, TR-10):** Resolve the M1G permission-lifecycle questions against actual M2C results: owning kind/version for declarations versus Manager/host grant policy, required/optional compatibility, legacy/mixed-version behavior, credential authority and additional requests on upgrades. Record each adopted candidate or evidence-backed exclusion, owner and test oracle in the freeze ledger; preserve immutable APDS 1.0 semantics.
+
+- [ ] **M1F-FU-12 (TR-08, TR-09):** Before freezing any permission-related contract, reconcile every assumed control with exact tested backend/runtime support and read-confinement exceptions. Keep OS implementation details outside APDS; assign a decision/revisit for unsupported assumptions and obtain owner approval of limitations rather than treating metadata as enforcement.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1410,6 +1446,12 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Record example publish request/evidence and candidate independent validation/actual engine probe.
 
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-13 (TR-07):** Verify approval requests and dispatch refer to the same selected capability/version, validated arguments, target/scope and material fingerprint where adopted. Exercise deny/pending/stale or changed material without unauthorized dispatch; report interrupted or uncertain effects distinctly from rollback. Record any bounded candidate exclusion and owner decision.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1444,6 +1486,16 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Close candidate ledger before freeze with evidence, public wording, supported/unsupported backend and surface distinctions, and approved conditional dispositions. Hand off released verified security scenarios and limits to Stage 5 per D34; no public claim from a candidate/prototype.
 
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-14 (TR-02, TR-07):** Decide Manager-level consumer grant ownership and lifecycle: installation review may defer configuration, trusted automation may supply scoped grants, persistent grants bind exact identities/operations, and upgrades/transitive Tools cannot silently expand consent. Specify consistent consumption across CLI/SDK/Harness/AgentPM-served MCP; neither publisher metadata nor a lockfile grants authority. Record adopted storage/API/UX scope or an approved exclusion.
+
+- [ ] **M1F-FU-15 (TR-07):** Decide required versus optional declaration semantics through the candidate gates. If adopted, verify pre-execution refusal for denied required capabilities, documented reduced functionality for optional denial, supported restrictions on undeclared access and explicit legacy/unknown behavior. An optional publisher request cannot weaken a consumer-required restriction; preserve mixed APDS 1.0 compatibility.
+
+- [ ] **M1F-FU-16 (TR-08, TR-09, TR-10):** Verify each adopted declaration/grant/control mapping against actual backend capabilities, including read-grant separation, network denial versus remote read/write authorization, and unsupported required-control refusal. Expose supported/unsupported/unknown enforcement accurately and keep narrower deliberately selected policies distinct. Reconcile remaining read-confinement work with the high-priority M2C investigation and dated/triggered revisit.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-20, T-05, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1475,6 +1527,12 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 - [ ] Test op=read vs op=write, malicious/missing action, arg changes after consent, old Tool and inherited scope, no authorization from description; real controlled mutation denial.
 
 - [ ] If not adopted record evidence and limitations/phase approval approach, owner review. Update freeze ledger; no universal sandbox claim.
+
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-17 (TR-07, TR-10):** Evaluate deterministic input-dependent action approval against the selected Manager/consumer grants: read/write or unknown actions, changed arguments/material and optional-capability denial. If adopted, prove blocked unauthorized effects and fresh decisions on changed inputs; otherwise record the evidence-backed conditional exclusion. Socket permission and a model description do not establish remote authorization, and uncertain interruption must not trigger blind retries.
 
 **Verification and handoff**
 
@@ -2180,6 +2238,14 @@ Representative candidate GitHub composition precedes freeze, official released p
 - [ ] Record implementation paths, actual response/permission examples and negative fixture for M11B/E.
 
 - [ ] G5: review actual credential/auth readiness from S3 M2C and S5 discovery/organization/interop evidence; identify smallest compatible public/scoped-auth API prerequisites useful to Stage 4 planning. Prompt Zack about advancing relevant M11A–D work ahead of other bands if appropriate, subject to each actual dependency. No external MCP server implementation in Stage 3.
+
+**Approved M1F follow-up tasks**
+
+These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
+
+- [ ] **M1F-FU-18 (TR-03, TR-10):** Use actual M2C helper/environment findings to select generic out-of-model credential resolution for Registry Tools and consuming hosts. Verify public/private and read-versus-publish authority using controlled credentials, without distributing the website internal proxy key or placing PATs in model inputs/command arguments; document separate process/MCP trust assumptions.
+
+- [ ] **M1F-FU-19 (TR-04, TR-10):** Integrate the M2C credential-safe diagnostic contract with controlled missing/wrong/revoked/rotated credential failures and least-grant cases. Verify secrets do not reach applicable Tool/service errors, logs, failure artifacts, reports or host output; preserve authorized useful diagnostics and hand concrete authentication/cache/operating-envelope test requirements to the owning M11 slices.
 
 **Verification and handoff**
 
