@@ -331,62 +331,66 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 
 > **Planning input from M1F:** Investigate Manager-level install/review/persistent grants, deferred configuration, upgrade permission changes and consistent CLI/SDK/Harness/AgentPM-served MCP enforcement. Evaluate required versus optional capability declarations and pre-execution compatibility: denied required capabilities would prevent execution, optional denial may allow reduced functionality, and undeclared access should be restricted where supported. Keep consumer-required restrictions separate, legacy handling explicit and all APDS semantics undecided. Carry high-priority read-confinement evidence and backend alternatives from M2C into the existing Stage 4 packet and contract/freeze decisions. These are investigations for this owning slice, not expanded M1F implementation.
 
+**Builder evidence (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m1g/README.md` links current-source audit, actual 18-case CLI/Python baseline, a 22-row contract/exclusion ledger, 44 planned future consumer cases and the same updated Stage 4 packet. Checks passed: 252 private tests (nineteen integrity tests), 385 targeted Rust tests, 212 Registry tests, current CLI fixture checks and 195 tagged APDS 1.0 files unchanged. No 1.1 candidate, schema/product runtime change or future consumer pass is claimed. Zack approved all four preflight directions with the recorded result/repair, readiness, mutable-local, Template/MCP and freeze-scope clarifications. The execution-state review finding is addressed with enumerated probe states, required result references/digests, actual artifact checks and readiness consistency; all 44 candidate probes remain planned, with zero passes claimed. Zack reported Claude re-review passed with no additional findings and gave final M1G acceptance on 2026-12-29; no conditional feature or precise APDS semantics are frozen. Zack selected Stage 4 planning next after M1G acceptance and early-enablement band closeout, retaining the January 2 coverage and January 4 billing overrides.
+
 **Implementation checklist**
 
-- [ ] Trace current Loop transition/outcomes/PhaseResult/checkpoint/presentation/repair, prompt boundaries and validators, existing 1.0 contract semantics.
+- [x] Trace current Loop transition/outcomes/PhaseResult/checkpoint/presentation/repair, prompt boundaries and validators, existing 1.0 contract semantics.
 
-- [ ] Read the [M1F findings register](#m1f-third-party-execution-trust-review); link relevant finding IDs to authored contract candidates, exclusions and the freeze ledger. Preserve owner-approved deferrals, evidence owners and revisit triggers; distinguish runtime-only fixes from proposed APDS changes. Include the approved M1F permission-lifecycle questions: Manager-owned install/inspect/upgrade review and separately trusted consumer grants independent of Harness; deferred runtime grants, transitive/indirect Tools, expanded requests, scoped/exact-identity persistence, legacy behavior and capability-specific unsupported controls. A lockfile identifies artifacts but cannot authorize them; no fields or storage format are committed by this handoff.
+- [x] Read the [M1F findings register](#m1f-third-party-execution-trust-review); link relevant finding IDs to authored contract candidates, exclusions and the freeze ledger. Preserve owner-approved deferrals, evidence owners and revisit triggers; distinguish runtime-only fixes from proposed APDS changes. Include the approved M1F permission-lifecycle questions: Manager-owned install/inspect/upgrade review and separately trusted consumer grants independent of Harness; deferred runtime grants, transitive/indirect Tools, expanded requests, scoped/exact-identity persistence, legacy behavior and capability-specific unsupported controls. A lockfile identifies artifacts but cannot authorize them; no fields or storage format are committed by this handoff.
 
-- [ ] Inspect actual local graph/roots/lock, Template synthetic-root rendering and dependencies, MCP import/export config and native Memory ops/trigger ownership.
+- [x] Inspect actual local graph/roots/lock, Template synthetic-root rendering and dependencies, MCP import/export config and native Memory ops/trigger ownership.
 
-- [ ] List potential authored fields with owning kind/version vs pure Runner/Manager policy; note required outcomes and optional decisions.
+- [x] List potential authored fields with owning kind/version vs pure Runner/Manager policy; note required outcomes and optional decisions.
 
-- [ ] Create expected mixed-version cases (1.0 Agent+candidate Loop, candidate Agent+1.0 Component, inherited exact identity, unsupported) and evidence/readiness distinctions.
+- [x] Create expected mixed-version cases (1.0 Agent+candidate Loop, candidate Agent+1.0 Component, inherited exact identity, unsupported) and evidence/readiness distinctions.
 
-- [ ] Design proposed candidate local multi-kind graph, generated GitHub workspace and representative Developer Loop+Agent+native ops; include late publish, clarify/deny and handoff/terminal.
+- [x] Design proposed candidate local multi-kind graph, generated GitHub workspace and representative Developer Loop+Agent+native ops; include late publish, clarify/deny and handoff/terminal.
 
-- [ ] Set actual code/validator/consumer probes and named later milestones, distinguish prototype vs clean published proof; no circular publication dependency.
+- [x] Set actual code/validator/consumer probes and named later milestones, distinguish prototype vs clean published proof; no circular publication dependency.
 
-- [ ] Record freeze ledger format, review decisions needing Zack in M6A; no new APDS public claim.
+- [x] Record freeze ledger format, review decisions needing Zack in M6A; no new APDS public claim.
 
-- [ ] Create the living freeze ledger from D18. For every proposed normative field or exclusion, map owning kind/version, downstream consuming requirement/slice, case IDs, expected affected consumers and release dependencies. Create separate statuses for candidate readiness and official publication; assign an evidence owner.
+- [x] Create the living freeze ledger from D18. For every proposed normative field or exclusion, map owning kind/version, downstream consuming requirement/slice, case IDs, expected affected consumers and release dependencies. Create separate statuses for candidate readiness and official publication; assign an evidence owner.
 
-- [ ] G4/G5: compare current Stage 5 actual evidence and possible Adoption Blockers/interop/discovery needs with the candidate inventory. Prompt Zack whether to start narrow Stage 4 planning now (or before M6A/M7), advance a true prerequisite, or defer; record scoped rationale/owner/checkpoint and potential APDS evidence implications. Stage 4 planning need not wait for Band 1C or full Stage 3; unapproved future scope is not a normative requirement.
+- [x] G4/G5: compare current Stage 5 actual evidence and possible Adoption Blockers/interop/discovery needs with the candidate inventory. Prompt Zack whether to start narrow Stage 4 planning now (or before M6A/M7), advance a true prerequisite, or defer; record scoped rationale/owner/checkpoint and potential APDS evidence implications. Stage 4 planning need not wait for Band 1C or full Stage 3; unapproved future scope is not a normative requirement.
 
 **Approved M1F follow-up tasks**
 
 These unchecked tasks make the accepted findings actionable in this owning slice. Complete them with scoped evidence or the explicitly permitted owner-reviewed disposition; M1F acceptance does not complete their implementation. Detailed private evidence remains in the findings register linked above.
 
-- [ ] **M1F-FU-01 (TR-02, TR-07, TR-10):** Produce owner-reviewed permission-lifecycle design questions covering Manager-owned installation review, deferred configuration, independently trusted persistent scoped/exact-identity grants, upgrade permission expansion and consistent CLI/SDK/Harness/AgentPM-served MCP behavior. Distinguish portable declarations from consumer policy, runtime enforcement and host action approval; record decisions or explicit unresolved options in the candidate ledger.
+- [x] **M1F-FU-01 (TR-02, TR-07, TR-10):** Produce owner-reviewed permission-lifecycle design questions covering Manager-owned installation review, deferred configuration, independently trusted persistent scoped/exact-identity grants, upgrade permission expansion and consistent CLI/SDK/Harness/AgentPM-served MCP behavior. Distinguish portable declarations from consumer policy, runtime enforcement and host action approval; record decisions or explicit unresolved options in the candidate ledger.
 
-- [ ] **M1F-FU-02 (TR-07):** Evaluate required versus optional capability declarations and pre-execution compatibility. Record expected cases for denied required access, optional denial with reduced functionality, undeclared access where enforcement exists and absent legacy declarations. Distinguish package capability requirements from consumer-required restrictions; no schema, default or changed APDS 1.0 behavior is adopted by this investigation.
+- [x] **M1F-FU-02 (TR-07):** Evaluate required versus optional capability declarations and pre-execution compatibility. Record expected cases for denied required access, optional denial with reduced functionality, undeclared access where enforcement exists and absent legacy declarations. Distinguish package capability requirements from consumer-required restrictions; no schema, default or changed APDS 1.0 behavior is adopted by this investigation.
 
-- [ ] **M1F-FU-03 (TR-08, TR-09, TR-10):** Add exact backend/runtime/read-confinement limitations and proposed alternatives to the existing Stage 4 planning packet. Identify which future contract decisions require M2C evidence, with owner and revisit before M6A/M7 freeze. A Stage 4 extension requires separate scope approval; do not treat a pending runtime investigation as completed support.
+- [x] **M1F-FU-03 (TR-08, TR-09, TR-10):** Add exact backend/runtime/read-confinement limitations and proposed alternatives to the existing Stage 4 planning packet. Identify which future contract decisions require M2C evidence, with owner and revisit before M6A/M7 freeze. A Stage 4 extension requires separate scope approval; do not treat a pending runtime investigation as completed support.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-21, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-18, T-19, T-20, T-21, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-19, R-20, R-21, R-22, R-23, R-30, R-31. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-18, R-19, R-20, R-21, R-22, R-23, R-30, R-31. Address blockers before completion.
 
-- [ ] **Exit gate:** Cross-band contract inventory, test cases and freeze blockers, not merely a planned schema. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] **Exit gate:** Cross-band contract inventory, test cases and freeze blockers, not merely a planned schema. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 
 ## Early enablement — integration and signoff gate
 
+**Closed (2026-12-29):** M1A–G accepted, 93/93 milestone items and 6/6 integration checks complete. Evidence: private `records/2026-12-24-proof-and-flagship/m1g/band-closeout.md`. Claude M1G re-review passed without additional findings; Zack gave final acceptance. No public artifact release/hosted CI/deployment is claimed for this planning band. Next: owner/ChatGPT Stage 4 planning before another implementation slice, with January 2 coverage and January 4 billing overrides preserved.
+
 Complete after scoped milestones and applicable earlier gates; actual publication/production actions only with Zack approval. Candidate implementation/probe work can proceed without this public release.
 
-- [ ] Baseline exact main, released versions, before scenarios and gaps available to implementers and reviewer.
+- [x] Baseline exact main, released versions, before scenarios and gaps available to implementers and reviewer.
 
-- [ ] Proof/evaluation, first-party catalog, opportunity Markdown and internal metric/privacy decisions approved and Stage 5 receives usable drafts/templates now.
+- [x] Proof/evaluation, first-party catalog, opportunity Markdown and internal metric/privacy decisions approved and Stage 5 receives usable drafts/templates now.
 
-- [ ] Third-party execution trust matrix and candidate APDS downstream probe ledger reviewed, owner decisions outstanding explicitly; no public candidate release.
+- [x] Third-party execution trust matrix and candidate APDS downstream probe ledger reviewed, owner decisions outstanding explicitly; no public candidate release.
 
-- [ ] Stage 5 research can begin/continue under human controls; ongoing process does not block finite Stage 3.
+- [x] Stage 5 research can begin/continue under human controls; ongoing process does not block finite Stage 3.
 
-- [ ] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
+- [x] Record PRs, actual CI/independent Claude review, explicit limitations/conditional dispositions and Zack acceptance. For release bands record exact deployed/released versions/dependency order, appropriate reader preparation and clean consumer confirmation or blocker.
 
-- [ ] G1–G4: verify S5 real representative research and qualification inputs (or explicit Zack-approved gap/revisit), return approved M1D/E work-record and event dictionary to S5 M2B/C and record early M18A/M16A coverage/date. Prompt Zack before selecting M2 or related new work: continue S3, switch/parallel S5 B1, begin bounded S4 planning, or defer; M1F/G and separately approved early work retain dependencies. Confirm independent S5 billing timeline.
+- [x] G1–G4: verify S5 real representative research and qualification inputs (or explicit Zack-approved gap/revisit), return approved M1D/E work-record and event dictionary to S5 M2B/C and record early M18A/M16A coverage/date. Prompt Zack before selecting M2 or related new work: continue S3, switch/parallel S5 B1, begin bounded S4 planning, or defer; M1F/G and separately approved early work retain dependencies. Confirm independent S5 billing timeline.
 
 ## Milestone 2: Exact capability identity and trust foundations
 
@@ -1162,6 +1166,10 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] **M1F-FU-12 (TR-08, TR-09):** Before freezing any permission-related contract, reconcile every assumed control with exact tested backend/runtime support and read-confinement exceptions. Keep OS implementation details outside APDS; assign a decision/revisit for unsupported assumptions and obtain owner approval of limitations rather than treating metadata as enforcement.
 
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-08 (CF-01–22):** Classify each ledger row as an approved required authored need, a conditional adoption/exclusion decision, or an implementation-boundary proof, with consumer-specific verification responsibilities. Website inspection and Registry validation are not runtime execution. Keep separately unapproved future enhancements out of automatic freeze blockers, while resolving all approved normative needs and conditional decisions before freeze; a later adopted normative change reopens affected evidence through change-control.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-18, T-19, T-20, T-22, T-23, T-30, T-31 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1358,6 +1366,10 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] Extend shared fixtures/readers and report results; candidate freeze probe real engine, not only manifest validation.
 
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-01 (CF-02/03/04):** Keep portable authored result/handoff validity separate from reference-Runner repair algorithms, counters and scheduling. Test exact canonical payload propagation and bounded invalid-result handling without requiring an independent Runner to reproduce the internal repair implementation; preserve separate Tool-effect retry semantics.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-19, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1385,6 +1397,10 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 - [ ] Exercise no-policy, optional empty, required valid, missing/malformed exhausted, failure/terminal handoff; assert model call count not unnecessarily increased.
 
 - [ ] Update candidate corpus and SDK/CLI readers, actual Run proof with differing human vs machine result and known limitations.
+
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-02 (CF-05):** Exercise canonical result, selected handoff contract and human presentation as three distinct concepts across SDK/headless/TUI/report consumers. Preserve authoritative machine data, required presentation presence/format and useful human output without unnecessary extra model calls; do not equate natural-language fidelity with schema validity.
 
 **Verification and handoff**
 
@@ -1496,6 +1512,12 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] **M1F-FU-16 (TR-08, TR-09, TR-10):** Verify each adopted declaration/grant/control mapping against actual backend capabilities, including read-grant separation, network denial versus remote read/write authorization, and unsupported required-control refusal. Expose supported/unsupported/unknown enforcement accurately and keep narrower deliberately selected policies distinct. Reconcile remaining read-confinement work with the high-priority M2C investigation and dated/triggered revisit.
 
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-03 (CF-09/10):** For any adopted permission compatibility model, distinguish required access granted, explicitly denied and not yet configured. Denied and pending required access cannot execute; granted access still requires enforceability and other policy. Optional denial may permit reduced functionality. Acquisition/inspection-only success must not falsely advertise execution readiness; settle exact install/deferred UX here.
+
+- [ ] **M1G-FU-05 (CF-10/13):** Define and test how mutable local source/content changes re-evaluate or invalidate affected scoped persistent grants and contextual authorization even when manifest name/version is unchanged. An unchanged version or lock identity cannot authorize materially changed local behavior; coordinate fingerprints and stale evidence with M8A and the actual execution boundary.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-20, T-05, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1564,6 +1586,10 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] Close candidate ledger with owner signoff and probe evidence (pre-freeze M9 parts may move early).
 
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-07 (CF-15/16):** If portable MCP requirements are adopted, verify different consumer-approved connections can satisfy the same declared capability need. Package requirements must not force server selection, launch commands, credentials, extra Tool exposure or read/write authority; preserve independent consumer configuration/authorization and config-only alternatives.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-23, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1591,6 +1617,10 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 - [ ] Coordinate actual M9C prototype render and candidate graph before standard freeze incl invalid dependency/root/variable/path tests and historical synth template.
 
 - [ ] Record owner decision on normative vs Manager implementation and freeze probe evidence, no official publication yet.
+
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-06 (CF-14):** Before choosing supplied-root semantics, compare independent consumers of the same immutable APDS 1.0 Template. Demonstrate whether accepting the existing scaffold is a compatible Manager implementation correction. If new portable meaning is required, use a justified reviewed 1.1 declaration; never introduce incompatible interpretations of 1.0. Carry the decision and fixtures into M9C generation/Registry validation.
 
 **Verification and handoff**
 
@@ -1672,6 +1702,10 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 - [ ] Edit/add/remove/version, frozen stale/change and relative clone/repro; test prior published graph/lock and frozen untouched, update only intentional selection.
 
 - [ ] Document source mapping/graph shape and provenance, candidate freeze probe (do not require published unpublished deps).
+
+**Approved M1G clarification tasks**
+
+- [ ] **M1G-FU-04 (CF-12/13):** Change a local Tool implementation without changing its manifest version and test content/source-based lock freshness and verification invalidation. Make the changed state visible to Manager/SDK/Runner and subsequent Developer Runs; return affected grant/approval requirements to M7E. Distinguish unchanged version from unchanged artifact without inventing normative APDS fingerprint fields.
 
 **Verification and handoff**
 
@@ -1922,6 +1956,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 > **Dependencies:** M7H,M8A,M8E. **Binding requirements:** D22 / S3-AC-22 / T-22 / R-22, D18 / S3-AC-18 / T-18 / R-18.
 
 **Implementation checklist**
+
+- [ ] Apply the M7H decision and **M1G-FU-06 / CF-14** fixtures to real supplied-root generation and independent Registry validation. Keep existing 1.0 Templates portable and reject a strategy that assigns incompatible meaning to immutable artifacts; use a reviewed new-version declaration if the semantics require one.
 
 - [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-04/GAP-08: retain the true completed-generation boundary and the before-Band-4C M18A-3 revisit; Template download/finalization is not generation.
 
