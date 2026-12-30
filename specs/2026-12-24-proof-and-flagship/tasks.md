@@ -284,37 +284,43 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** M1A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
 
+**Findings register:** Prepared `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m1f/findings-and-dispositions.md` during M1F. This is the shared private source for the downstream review tasks linked back here; Zack approved dispositions/routing with refinements; Claude review passed with no findings and Zack gave final M1F acceptance on 2026-12-29. Keep detailed evidence private and use sanitized implementation references in public repositories. Tool isolation feasibility/prototypes belong to M1F; approved runtime enforcement belongs to S3 M2C; any adopted authored declaration/grant mapping to that enforcement belongs to M6A/M7E, with approval context/action behavior in M7D/F.
+
+**Builder evidence (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m1f/README.md` links the source audit, actual controlled CLI/SDK and OS feasibility results, findings/dispositions and verification receipt. Builder checks passed: 233 private tests, 155 relevant existing Rust tests, twenty CLI/SDK checks, macOS 34 operation/six refusal probes and native Linux Python seventeen operation/two refusal probes. macOS results use an explicitly partial diagnostic read policy; full read allowlisting remains startup-blocked, and Linux Node/Windows are unverified. No product isolation, APDS change or production access implemented. Zack approved all four future-scope recommendations and TR-01–10 routes with refinements in private `m1f/owner-decision.md`: prioritize compatible hardening, evaluate independently enforceable controls with strict refusal, review backend viability, and carry Manager-owned permission review/grants into M1G/M7E. No comprehensive sandbox or current macOS diagnostic policy is approved for production. Zack reported Claude review passed with no findings and gave final M1F acceptance on 2026-12-29. Explicit Linux runtime read exceptions, unperformed cases and downstream investigations remain retained; acceptance is not a production isolation claim. No subsequent slice starts automatically.
+
 **Implementation checklist**
 
-- [ ] Inventory actual Tool Python/Node process, MCP/process/host services/hooks, local code, env/credentials and filesystem/network privileges; document enforcement source paths.
+- [x] Create and maintain the findings register above with stable finding IDs, source/probe evidence, affected platforms/execution surfaces, risk, recommended fix/investigate/defer disposition, accountable owner, destination milestone(s), owner decision/status, expected verification and dated/triggered revisit for unresolved or deferred findings. Map each adopted declaration/grant to the actual enforced control or explicit unsupported/unknown limitation; do not infer enforcement from metadata. Carry findings through their owning milestones and update dispositions with actual results rather than closing them merely because a handoff was written.
 
-- [ ] Trace current APDS Tool env precedence (ambient/default absent only/entrypoint/caller/protected), actual runtime behavior and credential leakage surfaces; distinguish normative vs implementation.
+- [x] Inventory actual Tool Python/Node process, MCP/process/host services/hooks, local code, env/credentials and filesystem/network privileges; document enforcement source paths.
 
-- [ ] Construct temp adversarial fixtures for path traversal, symlink/concurrent access, untrusted Tool/MCP output, hidden phase/version, env sentinel and interrupted side effect; observe actual behavior without real secret.
+- [x] Trace current APDS Tool env precedence (ambient/default absent only/entrypoint/caller/protected), actual runtime behavior and credential leakage surfaces; distinguish normative vs implementation.
 
-- [ ] Audit approvals/grants and distinction between declaration, grant and enforcement; assess variable action based on input and enum candidates; no free-text entitlement guarantee.
+- [x] Construct temp adversarial fixtures for path traversal, symlink/concurrent access, untrusted Tool/MCP output, hidden phase/version, env sentinel and interrupted side effect; observe actual behavior without real secret.
 
-- [ ] Map actual untrusted Tool launch paths (including interpreter startup/imports and descendants): standalone CLI run, Harness TUI/headless/host, both SDK Tool execution paths, and serving packaged Tools via MCP. Determine shared boundary and reusable policy/launcher feasibility; identify unmanaged/remote paths and installation-time, hook or provider risks separately.
+- [x] Audit approvals/grants and distinction between declaration, grant and enforcement; assess variable action based on input and enum candidates; no free-text entitlement guarantee.
 
-- [ ] Investigate existing Rust/OS sandbox mechanisms and Codex's implementation per D05: Linux Landlock ABI/namespace/Bubblewrap/seccomp, macOS Seatbelt or supported helper alternatives, Windows AppContainer/restricted process mechanisms, relevant container options. Verify upstream support/licensing, OS/runtime minimums, privileges, distribution/signing, startup costs and failure diagnostics; no predetermined backend or parity commitment.
+- [x] Map actual untrusted Tool launch paths (including interpreter startup/imports and descendants): standalone CLI run, Harness TUI/headless/host, both SDK Tool execution paths, and serving packaged Tools via MCP. Determine shared boundary and reusable policy/launcher feasibility; identify unmanaged/remote paths and installation-time, hook or provider risks separately.
 
-- [ ] Prototype bounded real per-Tool isolation with Python and Node subprocesses on available relevant platform(s). Prioritize deny external network, ungranted user-data reads/writes, additional process execution and environment/credential/handle/IPC isolation; preserve runtime/dependency reads, controlled scratch and ordinary legitimate I/O. Verify actual allowed operation and adversarial canaries (ungranted network/protocol/IPC/connection, file read/write and symlink/path escape, child/shell/descendants, inherited secrets/handles), setup failure/unavailable backend and cancellation/cleanup. Measure representative legitimate runtime compatibility/overhead; record exact commands/revisions/results, unavailable platform/probe blockers and unsupported cases. No real secret or remote side effect. Do not equate network connectivity controls with remote read-only authorization.
+- [x] Investigate existing Rust/OS sandbox mechanisms and Codex's implementation per D05: Linux Landlock ABI/namespace/Bubblewrap/seccomp, macOS Seatbelt or supported helper alternatives, Windows AppContainer/restricted process mechanisms, relevant container options. Verify upstream support/licensing, OS/runtime minimums, privileges, distribution/signing, startup costs and failure diagnostics; no predetermined backend or parity commitment.
 
-- [ ] Deliver per-platform/backend/version and execution-surface enforceability matrix: requested vs granted vs actually enforced/unknown controls, deployment and runtime requirements, residual privileges, strict policy refusal on setup/unsupported required control, any separately explicit compatibility mode, feasible M2C slice vs later work and candidate portable declaration/grant semantics for M6A/M7E.
+- [x] Prototype bounded real per-Tool isolation with Python and Node subprocesses on available relevant platform(s). Prioritize deny external network, ungranted user-data reads/writes, additional process execution and environment/credential/handle/IPC isolation; preserve runtime/dependency reads, controlled scratch and ordinary legitimate I/O. Verify actual allowed operation and adversarial canaries (ungranted network/protocol/IPC/connection, file read/write and symlink/path escape, child/shell/descendants, inherited secrets/handles), setup failure/unavailable backend and cancellation/cleanup. Measure representative legitimate runtime compatibility/overhead; record exact commands/revisions/results, unavailable platform/probe blockers and unsupported cases. No real secret or remote side effect. Do not equate network connectivity controls with remote read-only authorization.
 
-- [ ] Identify bounded backwards-compatible mitigation candidates M2C and authored policy candidates M7D–F; determine generic credential prerequisites M11A.
+- [x] Deliver per-platform/backend/version and execution-surface enforceability matrix: requested vs granted vs actually enforced/unknown controls, deployment and runtime requirements, residual privileges, strict policy refusal on setup/unsupported required control, any separately explicit compatibility mode, feasible M2C slice vs later work and candidate portable declaration/grant semantics for M6A/M7E.
 
-- [ ] Assess needed safety for first-party Tools and third-party users, residual OS privilege/limits; write actionable trust matrix and consumer messaging.
+- [x] Identify bounded backwards-compatible mitigation candidates M2C and authored policy candidates M7D–F; determine generic credential prerequisites M11A.
 
-- [ ] Claude independently reviews feasibility evidence, including actual subprocess tests, bypass/residual cases and compatibility matrix; Zack approves the smallest justified M2C implementation or explicit deferral, M6A/M7E candidates and follow-up. No automatic full/cross-platform sandbox build or unrelated release dependency.
+- [x] Assess needed safety for first-party Tools and third-party users, residual OS privilege/limits; write actionable trust matrix and consumer messaging.
+
+- [x] Claude independently reviews feasibility evidence, including actual subprocess tests, bypass/residual cases and compatibility matrix; Zack approves the smallest justified M2C implementation or explicit deferral, M6A/M7E candidates and follow-up. No automatic full/cross-platform sandbox build or unrelated release dependency.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-05, T-20, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-05, T-20, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-05, R-20, R-25. Address blockers before completion.
 
-- [ ] **Exit gate:** Threat/test matrix plus bounded per-Tool feasibility evidence (actual positive/negative Python/Node probe results or explicit blocked/unavailable evidence), platform and invocation-path matrix, prioritized fixes and explicit residual limitations. Link scoped evidence; Zack accepts material product/contract/conditional implementation or deferral decisions.
+- [x] **Exit gate:** Threat/test matrix plus bounded per-Tool feasibility evidence (actual positive/negative Python/Node probe results or explicit blocked/unavailable evidence), platform and invocation-path matrix, prioritized fixes and explicit residual limitations. Link scoped evidence; Zack accepts material product/contract/conditional implementation or deferral decisions.
 
 
 ### M1G: APDS/local development contract preflight
@@ -323,9 +329,13 @@ Enable Stage 3 and Stage 5 in parallel. Not a product release: approve operation
 >
 > **Dependencies:** M1A,M1F. **Binding requirements:** D18 / S3-AC-18 / T-18 / R-18, D19 / S3-AC-19 / T-19 / R-19, D20 / S3-AC-20 / T-20 / R-20, D21 / S3-AC-21 / T-21 / R-21, D22 / S3-AC-22 / T-22 / R-22, D23 / S3-AC-23 / T-23 / R-23, D30 / S3-AC-30 / T-30 / R-30, D31 / S3-AC-31 / T-31 / R-31.
 
+> **Planning input from M1F:** Investigate Manager-level install/review/persistent grants, deferred configuration, upgrade permission changes and consistent CLI/SDK/Harness/AgentPM-served MCP enforcement. Evaluate required versus optional capability declarations and pre-execution compatibility: denied required capabilities would prevent execution, optional denial may allow reduced functionality, and undeclared access should be restricted where supported. Keep consumer-required restrictions separate, legacy handling explicit and all APDS semantics undecided. Carry high-priority read-confinement evidence and backend alternatives from M2C into the existing Stage 4 packet and contract/freeze decisions. These are investigations for this owning slice, not expanded M1F implementation.
+
 **Implementation checklist**
 
 - [ ] Trace current Loop transition/outcomes/PhaseResult/checkpoint/presentation/repair, prompt boundaries and validators, existing 1.0 contract semantics.
+
+- [ ] Read the [M1F findings register](#m1f-third-party-execution-trust-review); link relevant finding IDs to authored contract candidates, exclusions and the freeze ledger. Preserve owner-approved deferrals, evidence owners and revisit triggers; distinguish runtime-only fixes from proposed APDS changes. Include the approved M1F permission-lifecycle questions: Manager-owned install/inspect/upgrade review and separately trusted consumer grants independent of Harness; deferred runtime grants, transitive/indirect Tools, expanded requests, scoped/exact-identity persistence, legacy behavior and capability-specific unsupported controls. A lockfile identifies artifacts but cannot authorize them; no fields or storage format are committed by this handoff.
 
 - [ ] Inspect actual local graph/roots/lock, Template synthetic-root rendering and dependencies, MCP import/export config and native Memory ops/trigger ownership.
 
@@ -438,9 +448,13 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 >
 > **Dependencies:** M1F,M2A. **Binding requirements:** D05 / S3-AC-05 / T-05 / R-05, D20 / S3-AC-20 / T-20 / R-20, D25 / S3-AC-25 / T-25 / R-25.
 
+> **Planning input from M1F:** Keep filesystem read confinement a high-priority investigation at scope entry, separating essential interpreter/system/package reads from consumer-granted data and unauthorized user-data access. Return scoped evidence/limits before support claims and M6A/M7E freeze decisions; compare alternative backends if native mechanisms are unsuitable. Any potential Stage 4 extension goes to the existing planning handoff for separate scope approval. Consider Manager-owned consumer policy and required/optional pre-execution compatibility as planning constraints without introducing normative APDS behavior here. These are investigations for this owning slice, not expanded M1F implementation.
+
 **Implementation checklist**
 
 - [ ] Use M1F threat findings to choose small actual mitigations, map scope/credentials/environment and redaction promises; no change to 1.0 normative env semantics.
+
+- [ ] Review assigned entries in the [M1F findings register](#m1f-third-party-execution-trust-review) before implementation and exit. Record the approved compatible fix or explicit deferral against each relevant ID, including actual isolation coverage, denied-network behavior where supported, verification evidence, residual limits and the next owner/checkpoint. Return actual launcher/policy controls to M6A/M7E so declarations and grants can be mapped to enforcement without changing APDS 1.0 here.
 
 - [ ] Inspect actual child/process env construction and protected variables, credential resolver/grant and trace/report sanitizer; enforce narrower compatible access where appropriate.
 
@@ -1084,6 +1098,8 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Read M1G ledger, actual APDS 1.0 normative files and manifest/engine validation; inventory each candidate field owning kind/version and downstream required scenario.
 
+- [ ] Reconcile the [M1F findings register](#m1f-third-party-execution-trust-review), M1G ledger and actual S3 M2C enforcement/deferral evidence before deciding authored policy. Link finding IDs and declaration/grant/control mappings to candidate decisions or evidence-backed exclusions, preserving owners and revisits before freeze.
+
 - [ ] Decide whether the from/on/to transition owns the handoff contract, including text/JSON format, schema dialect and description. Do not require a redundant target input definition.
 
 - [ ] Specify semantics for explicit and implicit legacy transitions and terminal outcomes; decide how result repair applies.
@@ -1380,6 +1396,8 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Inspect Loop checkpoints and current evaluation before target phase/ApprovalController/pending resolution; add description per candidate and assess structured required context fields.
 
+- [ ] Read approval-related entries in the [M1F findings register](#m1f-third-party-execution-trust-review). Link their IDs to request context, reviewed scope and decision-binding checks, or record owner-approved deferral/limitations and revisit; approval of a request is not proof that the process is isolated.
+
 - [ ] Build the approval request snapshot from actual selected capability identity/version, validated args, action, target, scope and change/evidence.
 
 - [ ] Show the known risk and validate any required authored approval evidence. Do not treat model-generated descriptions as proof of actual state.
@@ -1406,9 +1424,13 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 >
 > **Dependencies:** M1F,M6A,M7D. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05, D18 / S3-AC-18 / T-18 / R-18.
 
+> **Planning input from M1F:** Evaluate required versus optional declarations and a pre-execution compatibility gate. Denied required capabilities would prevent execution; optional denial may permit explicit reduced functionality. Restrict undeclared access where enforcement supports it, preserve legacy decisions and distinguish publisher capability requirements from consumer-required controls. Reconcile Manager-owned install/inspect/upgrade review, persistent trusted consumer grants and deferred configuration across CLI/SDK/Harness/AgentPM-served MCP. No required/optional fields, defaults or compatibility semantics are frozen by this reminder. These are investigations for this owning slice, not expanded M1F implementation.
+
 **Implementation checklist**
 
 - [ ] Use M1F/M6A threat and owner record to decide portable capability enum(s), scopes, credential use/inheritance and unknown semantics; enumerate precisely, not free text only.
+
+- [ ] Consume the [M1F findings register](#m1f-third-party-execution-trust-review) and S3 M2C's actual launcher/policy results. Where declarations/grants are adopted, trace each supported mapping from authored request through consumer grant to enforced control, including a Tool denied external network access. Reuse the real allowed/blocked isolation probes on claimed backends; an ungranted request must be blocked, and a required control that cannot be enforced must cause strict refusal. Keep unsupported/unknown controls and any explicit weaker mode visible. Update relevant finding IDs with verification or owner-approved deferral/revisit; metadata alone never establishes isolation. Carry the approved M1F Manager-owned permission-planning direction: installation/inspection/upgrade review may defer grants until execution; independently trusted version-aware/scoped consumer grants serve all Tool consumers. Review added permissions, transitive Tools and legacy packages; publisher metadata and lockfiles are not authorization. Evaluate supported control subsets independently while refusing any unsupported required restriction. Storage/API/consent details remain candidate decisions.
 
 - [ ] Separate package declared possible effects from user/Runner granted subset and actually enforced controls, what remains unknown/advertised; verify no break to normative 1.0 env and mixed versions. Absent legacy declaration is unknown, not no privileges. Specify strict refusal if a required control cannot be enforced; explicit compatibility modes never imply isolation. Keep OS-specific policy/launcher/resource mapping outside normative APDS, distinguish runtime/dependency access from user-data access and network permissions from remote read/write authorization.
 
@@ -1436,9 +1458,13 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 >
 > **Dependencies:** M7D,M7E. **Binding requirements:** D20 / S3-AC-20 / T-20 / R-20, D05 / S3-AC-05 / T-05 / R-05.
 
+> **Planning input from M1F:** Reconcile action-level approvals with the proposed required/optional capability compatibility check and independently trusted Manager/consumer grants. Optional capability denial must not bypass a consumer-required restriction or authorize undeclared effects; actual reduced-functionality and enforcement behavior needs evidence. Keep conditional semantics undecided and consume the high-priority read-confinement limits/alternatives from M2C and the existing Stage 4 planning packet. These are investigations for this owning slice, not expanded M1F implementation.
+
 **Implementation checklist**
 
 - [ ] Assess Tool op variability (read/write input enum) and separate first-party read/write best practice vs arbitrary third-party Tool; pick deterministic action mapping only if feasible.
+
+- [ ] Review action-variability entries in the [M1F findings register](#m1f-third-party-execution-trust-review). Tie relevant finding IDs to actual dispatch/approval controls and outcomes, or owner-approved deferral/revisit. Distinguish OS-level network denial from application-level authority to read or write through an allowed connection; neither declaration nor approval alone proves those effects are restricted.
 
 - [ ] Specify a conservative policy for unknown/absent declarations and blanket per-invocation approvals.
 
@@ -2140,6 +2166,8 @@ Representative candidate GitHub composition precedes freeze, official released p
 **Implementation checklist**
 
 - [ ] Trace current website Next.js calls/auth headers or internal key, Registry public/private endpoints and PAT/permissions/Clerk/current device/login, CLI existing credential storage/resolution.
+
+- [ ] Read credential/API entries in the [M1F findings register](#m1f-third-party-execution-trust-review) and their S3 M2C outcomes. Link finding IDs to the chosen credential boundary, least-grant and leakage tests, or an owner-approved deferral with residual limits and revisit; return implementation evidence to the same register.
 
 - [ ] Define which endpoints can be public unauthenticated, private namespace scope and required identity/version behavior, no namespace enumeration.
 
