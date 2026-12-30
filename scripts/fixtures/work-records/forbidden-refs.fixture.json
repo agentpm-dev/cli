@@ -1,0 +1,10 @@
+{
+  "id": "SYN-WORK-FORBIDDEN-REFS-001",
+  "classification": "public-derived",
+  "actual_or_fixture": "fixture",
+  "forbidden_refs": [
+    "SYN-PRIVATE-CANDIDATE",
+    "PRIVATE-SENTINEL",
+    "https://private-fixture.invalid/source"
+  ]
+}
