@@ -39,7 +39,7 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Confirm current actual revisions/checkmarks and accepted S3/S5 records, no conflicting scope/owner or reopened finished baseline. One native owner and consuming slice links, no extra work/evidence tracking.
 - Verify G3 coverage and G4 billing actual decision/unknown, freeze and release independence, work selection/activation and deadline preserved. Private handoff and actual review/cost records, no automatic outreach/work.
 - Check finite M1–11 and dormant M12–20, explicit experiment acceptance vs verified feature, real evidence/limits and stage closeout criteria; no uptake quota or all-stage completion.
-- Confirm all eight current main companion docs are re-pinned/reconciled after approved amendments (or affected prerequisites explicitly pending); preserve historical snapshot and checked progress, review actual delta rather than compare hashes as hard failures.
+- Confirm all eight companion docs are re-pinned/reconciled from actual approved planning branch or merged main, separate historical main snapshot and post-amendment planning pins from owning source/actual release evidence. Preserve checked progress, record affected prerequisite conflict/unknown; hash drift alone is not failure or M1A acceptance.
 
 ### R-02 — Canonical lifecycle and APDS compatibility (T-02 / S4-AC-02)
 - From actual call graph verify Registry/Manager/SDK/Harness authorities, no duplicated resolution/lock/publish/runtime, exact canonical package/ref/version and declared vs resolved, old frozen/SDK/reader path.
@@ -182,7 +182,7 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Check badge placement itself is low-friction submission, no compulsory form/account; evidence of actual intended repository placement and reviewed scope, no approval from image request alone, correction/removal and privacy-aware detection.
 
 ### R-28 — Scenario portfolio and audience fit (T-28 / S4-AC-28)
-- Initial bounded selection covers approachable broader agent users and ordinary software users, not only engineers; outcome-first standalone/progressive and actual category understanding, no full site overhaul.
+- Initial bounded selection starts with verified current-product evidence without waiting for S5 D3/M14, covers approachable broader agent users and ordinary software users, not only engineers; outcome-first standalone/progressive and actual category understanding, no full site overhaul.
 - Recognizable matched before/after actual job with honest evidence/versions/setup/cost/permissions, clear concept vs shipped, readable CLI GIF/static/accessibility and redacted data. No fake benchmarks, paid/managed/share future claims.
 - Real scenario-based research observations/unknown and links to S5/S3 proof, owner/maintenance and distribution. No every-scene quota or conversion claims.
 - Review recognizable standalone/progressive scenario assets, accessible alternative and relatable nontraditional audiences; canonical technical proof, conceptual vs actual/verified/released versus observed adoption; neutral feedback and honest timing/cost claims.
