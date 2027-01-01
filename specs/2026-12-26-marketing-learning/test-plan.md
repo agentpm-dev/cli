@@ -45,7 +45,7 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review baseline of relevant current repos and actual released versions, proof inventory and stage handoff with Zack/Planner. Bring Stage 5 qualifying/nonqualifying samples to S3 M1D/E; record what was received/approved vs pending and independent steps.
 
-- At each named gate run actual owner check (including pre-freeze, Band 1C/2C, auth/API readiness, local/MCP proofs, monthly or event check); cite exact relevant band/milestone and decisions to proceed/defer/plan with reason. No new Stage 4 implementation selection, dormant activation or external actions without explicit appropriate approval.
+- At each named gate run actual owner check (including pre-freeze, Band 1C/2C, auth/API readiness, local/MCP proofs, weekly and significant event portfolio check per G7); cite exact relevant band/milestone and decisions to proceed/defer/plan with reason. No new Stage 4 implementation selection, dormant activation or external actions without explicit appropriate approval.
 
 - Prove a blocked product opportunity can remain pending while independent Stage 5 work proceeds and billing not delayed. Record an actual portfolio handoff with scope/constraints and next choice.
 
