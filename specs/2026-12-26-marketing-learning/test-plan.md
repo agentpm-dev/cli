@@ -8,7 +8,7 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 - Classify evidence as deterministic fixture, controlled local/integration, staging, actual provider, production, real external research/conversation/action, response/outcome, or unknown/unperformed. Label synthetic mock content. Fixture/stub can validate a failure condition but cannot substitute actual approved research, real Mac wake, actual dogfood, real billing sandbox/live or evidence of founder action.
 - Require all applicable AC/T/R and independent review, resolve required technical blockers or Zack explicitly decides material scope change and documents impact. Conditional product/partner/event scope may close with evidence and decision; no arbitrary guarantee of external conversions. Show real meaningful bounded research and appropriate attempted actions or permission/relevance-based defer. No invented responses/market fit or completed based on draft.
 - Use approved cost/time/model/tool/source scope and private isolation, disposable DB/test accounts/repos, explicit authorization for real external action, publishing/deploying, paid API calls, recordings and payments. Do not circumvent access terms, operate on important production database from reset scripts, or leak secrets/personal/private evidence in logs/artifacts.
-- Re-run cumulative changed surfaces at band gates. APDS 1.1.0 candidate is not public support; Stage 3 freeze/readers and actual ordinary CLI/SDK/security gates remain authoritative. Stage 4 candidate not required unless separately scoped. Billing actual verified Managed Payments cutover before provider cessation is mandatory, not optional Stage 5 research.
+- Re-run cumulative changed surfaces at band gates. APDS 1.1.0 candidate is not public support; Stage 3 freeze/readers and actual ordinary CLI/SDK/security gates remain authoritative. Approved S4 core/experiments and dormant candidates have independent scope and acceptance; use actual available releases for S5 evidence. No dormant activation or duplicated product verification unless separately authorized. Billing actual verified Managed Payments cutover before provider cessation is mandatory, not optional Stage 5 research.
 - Reconcile D/AC/T/R on material changes; record exact tests/commands/exits vs not run, known failure, reasons and owner decision. Real quality: source verification, relevance, prior context, counterevidence, evidence-only and human review, not just JSON.
 
 ## Automated checks
@@ -45,11 +45,13 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review baseline of relevant current repos and actual released versions, proof inventory and stage handoff with Zack/Planner. Bring Stage 5 qualifying/nonqualifying samples to S3 M1D/E; record what was received/approved vs pending and independent steps.
 
-- At each named gate run actual owner check (including pre-freeze, Band 1C/2C, auth/API readiness, local/MCP proofs, monthly or event check); cite exact relevant band/milestone and decisions to proceed/defer/plan with reason. No committed Stage 4 work before approval.
+- At each named gate run actual owner check (including pre-freeze, Band 1C/2C, auth/API readiness, local/MCP proofs, weekly and significant event portfolio check per G7); cite exact relevant band/milestone and decisions to proceed/defer/plan with reason. No new Stage 4 implementation selection, dormant activation or external actions without explicit appropriate approval.
 
 - Prove a blocked product opportunity can remain pending while independent Stage 5 work proceeds and billing not delayed. Record an actual portfolio handoff with scope/constraints and next choice.
 
-- At G1–G7 inspect actual next-work prompts and Zack decision/rationale/next checkpoint (continue/switch/parallel/defer or Stage 4 planning). Verify distinct stage IDs, real handoff back from S3 M1D/E, independent lane status and no automatic stage switching.
+- At G1–G7 inspect actual next-work prompts and Zack decision/rationale/next checkpoint (continue/switch/parallel/defer or S4 slice selection/candidate qualification/activation). Verify distinct stage IDs, real handoff back from S3 M1D/E, independent lane status and no automatic stage switching.
+
+- Compare this coordination amendment with base: completed S5 M1–M2/A1/A2 exact content/checks, 59 slice IDs and original prerequisites, 31 D/AC/T/R remain. Reconcile same G1–G7 with S3/S4, Jan 2/earlier coverage and Jan 4 owner selection/independent billing; show R1 subset actual gating and flagship-dependent additional official Template work, no release/all-candidates serial dependency. Given qualified vs unqualified dormant case, record distinct owner decision and no automatic execution.
 
 ### T-02 — Early real research and sample (S5-AC-02)
 
@@ -137,6 +139,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review M1 source catalog/probes against M6D configuration, permissions and actual mission-specific source use. Verify relevant Reddit/social access or explicitly documented gap/owner decision, authorized new-source addition and source/channel independence. Never fabricate API success.
 
+- Load representative configured mission/source themes for OSS maintainers, diverse integration edges, scenario/trust friction and managed execution economics under existing validation/authorization; demonstrate no new engine or automatic expansion and preserve evidence-only cases.
+
 ### T-07 — Mission approval, scope and recurring lifecycle (S5-AC-07)
 
 **Automated / contract checks (where applicable)**
@@ -150,6 +154,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Approve actual real mission and show exact scope/config/profile, execute with separate attempt; continue over multiple executions, Zack accepts/declines suggested closure with feedback and then approves completion or bounded continuation.
 
 - Review recommendation mission from actual gap/contradiction/response/history; no automatically run unapproved suggestion. Show expired/paused/blocked UI and honest conclusion/unknowns.
+
+- Verify recurring/continuing approved opportunity research can pause/close with bounded budget/sources and review; no automatic outreach or activation from mission success.
 
 ### T-08 — Queue concurrency, validation and failure accounting (S5-AC-08)
 
@@ -211,6 +217,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Check relevant historical action outcome/context, new product/infra opportunity vs marketing not only leads, review output usefulness and false positives with Zack. Record no immediate opportunity if appropriate.
 
+- Show actual or labeled fixture for active S4 core, qualified dormant candidate, insufficient/no-fit and competing S3/5 response; evidence/alternative/counterevidence and explicit scope/permission; automatic conversion must not occur.
+
 ### T-12 — Opportunity approval, WIP and backlog (S5-AC-12)
 
 **Automated / contract checks (where applicable)**
@@ -225,6 +233,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review activity/decision history, drilldown, reconfirm permissions if changed. No require dispatch of all proposals.
 
+- Review founder record rejects/defer/approves opportunity separately from S4 dormant activation or new work. Saturated WIP and unapproved candidate do not execute; owner/date/revisit and separate publication/action permission.
+
 ### T-13 — Action, outcome and shared M1D work item (S5-AC-13)
 
 **Automated / contract checks (where applicable)**
@@ -238,6 +248,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Walk actual approved action or clear internal process example and capture artifact/outcome/time/source and attribution/permission; follow-up and next proposal using it, distinguish attempted from received/verified.
 
 - Review applicable actual M1D work draft, acceptance and owner authorization, actual version-linked proof and source reconnect if appropriate; scope separate engineering, no fabricated external demand.
+
+- Inspect M1D-format scoped work packet with S4 ID/status, rights/prerequisites, alternatives, evidence and next review; reject unsanitized or automatic repo action. Candidate may remain pending with unrelated work active.
 
 ### T-14 — Search and asynchronous questions (S5-AC-14)
 
@@ -281,6 +293,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review research cadence and repeated participant selection; aspiration not quota, question templates not sales pitch.
 
+- Review actual interview or permitted attempts for scenario comprehension, trust/CLI hesitancy, agent use beyond building agents and nontraditional audiences; compare same job/baseline, response vs unknown, no guaranteed conversion.
+
 ### T-17 — Demand/supply and fulfillment (S5-AC-17)
 
 **Automated / contract checks (where applicable)**
@@ -297,6 +311,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review meaningful demand/coverage and why response chosen, not catalog growth.
 
+- Provide realistic benchmark jobs and negative/composition/permission cases with actual source and rights; distinguish appropriate Tool/Agent/other kind, alternative or abstention, inaccessible/unknown from qualified zero; verify smallest useful response and S4 routing, not compulsory new supply.
+
 ### T-18 — Creators and Founding Publishers (S5-AC-18)
 
 **Automated / contract checks (where applicable)**
@@ -308,6 +324,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Review real creator candidate/work and proposed assistance tailored to actual need/motivation, invitation vs designation decision, rights, recognition permission, actual attempt/no response/feedback and follow-up.
 
 - Inspect public recognition if chosen for truthful description, no false contribution, show potential organic creator and case-by-case visionary exception. Actual independent reuse/creator magic moment counted only evidence.
+
+- Evidence from actual maintainer candidate/PR collaboration or reason not appropriate. Verify original code rights, explicit maintainer namespace and consent, deterministic/guided import evidence and ordinary version maintenance; mock claim-and-publish idea nonpublic pending exact artifact and express approval only, remains dormant without activation. Integration badge distinct from Founding Publisher.
 
 ### T-19 — Atomic network evidence (S5-AC-19)
 
@@ -353,6 +371,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - If pilot occurs inspect real reuse/handoff, repeated economics/ownership/permission, failed or unknown outcome not paid adoption; private vs public clear.
 
+- Exercise qualification using real evidence or labeled cases: agency shares 1.0.0 to two active Team clients, agency retains, later 1.0.1 unseen; independently authorized public/private dependency closure, inaccessible required dependency install fails (verify actual native M1C audit rather than assume); client/agency derived 1.0.1 identities differ with source rights, consumer vs publisher lapse and revocation/resumption only future acquisition, not local recall. Research commercial need and delivery vs client-composed private hosted Tools; M12/M19/M20 are dormant. Validate proposals do not claim implementation; actual access/security tests belong to S4 if activated.
+
 ### T-22 — Ecosystem relationships and interoperability (S5-AC-22)
 
 **Automated / contract checks (where applicable)**
@@ -368,6 +388,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Present narrow experiment and Stage 4 decision to Zack with actual Stage 3 trust/auth/reader constraints. If pilot approved execute bounded useful proof and review, no partner claim until observed/permission.
 
 - Record category credibility vs product use vs distribution/infrastructure distinct; genuine contribution may be non-AgentPM.
+
+- Check representative directory edge and badge-as-submission candidate with actual authorized README placement, identity/role/version evidence, stale/spoofed/duplicate/unverified moderation and rejection, no account/form mandatory and no badge as proof/partnership. Include a distinct ecosystem candidate (not necessarily Runner); actual independent bridge or supported proof labeled.
 
 ### T-23 — Category insight, editorial and proof assets (S5-AC-23)
 
@@ -385,6 +407,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - When blog work is chosen, trace approved brief through actual existing PIPELINE.md sequence: Claude outline, Codex draft, Claude polish, factual/proof/rights assertions and Zack final publication authorization; no skipping outline. Record actual pipeline source version or ask Zack if unavailable.
 
+- Review scenario assets with equivalent inputs/job, verified release refs/limits/reproduction, conceptual label where not tested, quick/short/deep linkage, recognizable visual language and static/reduced-motion alternative to terminal GIF. Check comprehension and audience beyond developers, CLI trust and honest costs/requirements, evidence vs guarantee.
+
 ### T-24 — Channels, authentic participation and mini-campaigns (S5-AC-24)
 
 **Automated / contract checks (where applicable)**
@@ -401,6 +425,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Review follow-up and channel learning, personalized relationship retention, durable assets and proof references. No guaranteed reach/engagement.
 
+- Review real approved proof distribution and early founder participation; if external MCP+Skill listing/tutorial used check actual supported setup, package and channel claim, genuine audience relevance and actual action/response/unknown. Verify additional official Template proof follows actual flagship/follow-up evidence; no auto posts or launch quota.
+
 ### T-25 — Agent-mediated discovery and capability routing (S5-AC-25)
 
 **Automated / contract checks (where applicable)**
@@ -413,9 +439,11 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Use actual coding-agent workflow/authorized tools to see if task warrants reuse, inspect current supported package, evaluate fit vs generate incl no match/partial; record actual setup friction and limitations of current discovery.
 
-- Verify candidate Stage 4 MCP/hybrid/Skill/consumption proposals and prerequisites; current pgvector/host support and relevance/cost if scoped, no unverified claims.
+- Verify approved Stage 4 MCP/hybrid/Skill/consumption scope and actual prerequisites; current pgvector/host support and relevance/cost if scoped, no unverified claims.
 
 - For routing comparison if undertaken use equivalent workflow and record search/adaptation/quality/time/total costs incl token unknown and negative result. Review actual providers, affinity and possible founder conversation; no claim of established routing or universal savings.
+
+- Evaluate actual available R1 MCP-only discovery with independent Skill and no CLI/account, then if R3 ready native authorized consumption; no DIY install/lock/publish, private scope only if authorized, Codex/Claude actual setup, agent relevance/follow-up/no-fit. Consult corresponding S4 T sections, e.g. adversarial content, benchmark and access; record actual supported versions or limitation rather than duplicate Stage 4 integration suites. Optional distinct-model delegation cost only if measured; do not gate S5 on unfinished R2/R3.
 
 ### T-26 — Measurement, coverage and Magic Moments (S5-AC-26)
 
@@ -437,6 +465,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Inspect G3 early M16A checkpoint immediately following shared dictionary acceptance: actual owner, calendar date, target affected band, justified S3 M18A scope, verification before exposure or explicit owner-approved blind spot. Check M2B handoff and repeated status at affected gates; absent events are unknown, not reconstructed or represented as zero.
 
+- Check exact Jan 2 or earlier coverage decision for GAP-01–03 and later GAP-04/07, GAP-08 unknown. For optional journey ID/outcomes, test record-level permission/coverage/consent/retention/deletion/opt-out and actual authorized fields only, no raw private query/prompt or silent inference; absent follow-up unknown, explicit abstention and failure distinct.
+
 ### T-27 — Internal hidden relationships and qualified zeroes (S5-AC-27)
 
 **Automated / contract checks (where applicable)**
@@ -450,6 +480,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Use actual permitted sparse internal inventory/signal and external specific job evidence, investigate real apparent gap/zero or coverage unknown, inspect alternatives and classify, suggest match/challenge or follow-up. Label first-party/test and actual independent behavior only when observed.
 
 - Review combined synthesis usefulness, potential complementary or redundant supply and no fabricated dependency-to-network value, honest limits.
+
+- Use permitted case both composition directions; hidden/private dependency not inferable from root grants; distinguish unavailable/search coverage/no-fit/true qualified gap. Evidence does not require public graph or rank mutation.
 
 ### T-28 — Hypotheses, experiments and learning (S5-AC-28)
 
@@ -467,6 +499,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Demonstrate daily briefing and periodic handoff from bank, source/agent and action quality/time/cost, next decision incl scope/deadline. No arbitrary daily mission or success goal.
 
+- Check actual comparable adoption experiment with predeclared observation, alternative, quality/cost/trust, exact version and contrary or inconclusive evidence; show owner choice/no activation and revisit.
+
 ### T-29 — AgentPM dogfooding and comparative evaluation (S5-AC-29)
 
 **Automated / contract checks (where applicable)**
@@ -482,6 +516,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Iterate/evaluate another appropriate opportunity/actual gap during stage, candidate package may be independently useful even if not pipeline fit. Record actual continued use/fallback and version-linked proof, no forced harness choice.
 
 - Review early-band assessments and explicit blocker if cannot run safe real capability; no conceptual example as acceptance.
+
+- Inspect actual beneficial S4 reuse/delegation/import/bridge if available, compare total effort/quality/cost/model constraints with ordinary approach; record no fit and current limitations; distinguish internal evidence from external market proof.
 
 ### T-30 — Managed Payments migration and pricing (S5-AC-30)
 
@@ -501,6 +537,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 
 - Evidence exact revisions/actual dates, provider-mode test vs live configuration and verified continuity, remaining blind spots/customer renewal unobserved if none. Billing not gated by other stage.
 
+- Review provider evaluation includes future usage-based and active Team billing status as considerations only; audit actual customer/trial status and Jan 4 selection/provider start/cutover buffer. Check no new metering/hosting/share entitlement or unapproved prices; existing actual sandbox/live continuity remains mandatory.
+
 ### T-31 — Integrated closure and ownership (S5-AC-31)
 
 **Automated / contract checks (where applicable)**
@@ -518,6 +556,8 @@ Apply each corresponding section where changed, at relevant integration gate and
 - Run actual portfolio closeout with owner/Claude: receipts, known limitations/unverified cases/permissions/costs, ongoing source/profile/schedule/restore and backlog, Stage 3/4 status and later hypotheses, no requirement full Stage 3/4 or market fit.
 
 - Zack explicitly accepts or reopens required checks, no auto acceptance from elapsed time. Evidence actual billing migration complete, next support/maintenance ownership and future reviews.
+
+- Verify closeout packet includes actual operating evidence, mandatory cutover, continuing S4 core/candidate status/owner/revisit; simulate unresolved dormant candidate not blocking S5 and explicit limitation for missing concrete capability. No required market adoption.
 
 ## Manual checks / release integration matrix
 

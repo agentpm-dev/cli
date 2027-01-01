@@ -9,30 +9,37 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 - For every slice: demonstrate linked AC/T/R as applicable, relevant CI/automated positive/negative checks and meaningful manual/real evidence, specific source revision/PR or research artifact, actual cost/version/limits, explicit unverified cases; Claude reviews changes/evidence independently, fix and reverify, Zack approves material decisions/releases. Operational tasks need actual attempts appropriately authorized, honest outcomes and evidence; no required external conversions. A documented decision not to contact when inappropriate is valid; never invent successful customer participation. 
 - Do not do remote mutations, automatic outreach/posts, publishing, integrations, real payments, pricing, new paid infrastructure, access to restricted sources, recording, disclosure or consent-sensitive data without specific authorization. Research mission approval is separate from opportunity action approval, implementation/review, and external action permission. Worker/agents cannot create approval. 
 - Use budgets and low-cost architecture approval, no additional dedicated paid Render baseline. Protected data minimized, secrets out of model context, logs and frontends. Evidence public/private and terms handled. Respect current APDS, compatible readers, lockfile, product/auth and Stage 3 freeze. Never market unsupported capability.
-- Required vs conditional: conditional scope closes with evidence, actual decision and owner disposition or reviewed implementation. Required basic capability cannot silently become conditional. Record triggered Stage 4 companion planning separately; no spec for all of Stage 4 here. 
+- Required vs conditional: conditional scope closes with evidence, actual decision and owner disposition or reviewed implementation. Required basic capability cannot silently become conditional. Use approved Stage 4 finite core/experiments (M1–11) and dormant candidates (M12–20); qualified activation and real action authorization remain separate. Stage 5 does not implement Stage 4 product contracts. 
 - Maintain implementation-ready vs release-ready vs released/operational/blocked status and next decision. Do not force a large combined release; deploy smaller usable increments after appropriate approval. When actual contracts, cost, deadline, compatibility or new evidence changes intended scope, record reason/options/affected D/AC/T/R and cross-stage gates; Zack decides, Claude checks, update all affected planning files. 
 - **Dogfooding gate at each relevant implementation/operational slice:** inspect existing AgentPM supply/Stage 3 actual released or local compatible capability; consider whether ordinary Component, Skill, Knowledge, Profile, Loop, Tool, SDK, CLI or Harness helps the actual work. Record selected/not selected and rationale, comparison opportunity/constraint, follow-up; don't force new package or use unfinished runtime. D29/M17 requires actual usage, not only this assessment. 
-- **Shared dependency notation:** S3 Mx refers to the current [Stage 3 tasks](../2026-12-24-proof-and-flagship/tasks.md) at the working branch/revision (reconcile with main and actual releases). S4 candidates not approved; author separate specs after owner gate. Stage 5 IDs below are local to this directory; use S5 prefix in cross-stage records. 
-- **Billing override:** no dependency on intelligence release or full Stage 3. Start planning/scoping promptly after first 3/5 footing, targeted by mid-Jan 2027 (or earlier if necessary), provider-reported cessation March 31, 2027; verify dates/lead time now. M3 is independent mandatory lane. Do not defer due to missed other bands. 
+- **Shared dependency notation:** S3 Mx refers to the current [Stage 3 tasks](../2026-12-24-proof-and-flagship/tasks.md) at the working branch/revision (reconcile with main and actual releases). S4 Mx refers to [approved Stage 4 tasks](../2026-12-31-interoperability/tasks.md); use actual core/experiment/release status and dormant activation contract. Core plan approval is not permission to start all work. Stage 5 IDs below are local to this directory; use S5 prefix in cross-stage records. 
+- **Billing override:** no dependency on intelligence release or full Stage 3. Finish current authorized work; January 4, 2027 owner selection for M3A, retain provider-recommended mid-January start or earlier for lead time, provider-reported cessation March 31; verify dates/lead time and cutover buffer now. M3 is independent mandatory lane. Do not defer due to missed other bands. 
 - **Operations throughout:** research/learning, positive-sum founder conversations and useful manual actions do not stop during engineering. After initial knowledge-gathering, progressively enable appropriate AgentPM-focused actions with actual evidence/proof; no automatic outreach. B/C operational exercises below establish repeatable workflows, not isolated marketing projects or gates to start talking to people. 
 - **Private repository boundary from M1A:** create or verify private `agentpm-dev/intelligence` before collecting real findings. Never default to the public CLI repository for mission outputs, evidence, contact notes, strategy inputs, private handoffs, or application source. Use approved private repo artifacts and later authenticated DB records; only sanitized, explicitly approved product work/claims and synthetic fixtures may cross to public repos. Read [planning-inputs.md](planning-inputs.md).
-- **Explicit owner checkpoint:** when encountering a named switch gate below or a material dependency/blocker, stop selecting new work and ask Zack which lane to pursue. Provide a concise handoff (actual results, dependencies, risks, expected next value, recommended switch/continue/parallel/defer and optional S4 planning); record his choice, rationale and next checkpoint in the private decision log. Do not automatically start the next milestone just because of ordering. Already-approved independent work may continue; an unanswered checkpoint blocks new dependent work, not billing or an independently approved mission.
+- **Explicit owner checkpoint:** when encountering a named switch gate below or a material dependency/blocker, stop selecting new work and ask Zack which lane to pursue. Provide a concise handoff (actual results, dependencies, risks, expected next value, recommended switch/continue/parallel/defer and specific S4 core selection or candidate qualification/activation); record his choice, rationale and next checkpoint in the private decision log. Do not automatically start the next milestone just because of ordering. Already-approved independent work may continue; an unanswered checkpoint blocks new dependent work, not billing or an independently approved mission.
 
-## Default cross-stage execution guide — Stage 3, Stage 5 and entry into Stage 4
+## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
-This is the starting operating sequence, **not** a new dependency graph or a fixed calendar. Use actual dependencies and offered value; let Zack change order. A handoff is not permission to execute another stage. The corresponding Stage 3-side prompts are included in [Stage 3 tasks.md](../2026-12-24-proof-and-flagship/tasks.md); the coordinated changes remain subject to Zack's review and approval.
+This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md), aligned with [Stage 3 tasks](../2026-12-24-proof-and-flagship/tasks.md); **not a new dependency graph or fixed calendar**. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–D, M2A–C and A1/A2 remain closed; the records in those sections are historical, not instructions to reopen planning. The Stage 3 coordination amendment and Stage 4 plan are approved; actual work selection, dormant activation, and real actions retain their own gates. Practical next-work sequencing context: [Stage 3/4/5 sequencing companion](../stage-3-4-5-sequencing.md); **planning companion only — binding requirements, tasks, verification and review remain in each stage's four-file set**.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|
-| G1 — start | S3 M1A–C (baseline, proof, inventory) and S5 M1A–B (private repo, approved sources, real research) begin together/as capacity permits. Don't wait for all S3 foundations to research. | After S5 M1A, confirm S5 M3A schedule/lead time and first sources; after actual M1B sample ask whether to switch to S5 M1C/D + M2A or unblock S3 foundations. |
-| G2 — evidence before shared contracts | S5 M1C/D and M2A use the actual sample and available S3 M1A–C; give qualifying/nonqualifying cases, privacy, measurement questions to S3 M1D/E **before finalizing** shared contracts. S3 M1F/G may advance independently where prerequisites hold. | Ask Zack whether to hand back to S3 M1D/E now, continue sample collection for a specific gap, or parallelize. Once accepted return to S5 M2B/C. |
-| G3 — contract and coverage gate | S5 M2B reconciles actual S3 M1D/E. **Advance S5 M16A immediately**: select justified S3 M18A event-collection work before first affected releases/exposure; record actual owner, target band and calendar review/due date chosen with Zack. M18B may advance once a qualified case exists. | Ask Zack to approve the early event/coverage plan, specific scope or explicit blind spots, and early S4 planning if evidence merits it. Review the date before each affected release. Do not wait until E1 to start collection. |
-| G4 — initial operational release and initial Stage 3 product bands | S5 M4/M5 and S3 M2/M3 / Bands 1A–1C may advance independently after their own prerequisites; S5 M17A begins by B1 or earlier. M3 billing is a separate deadline lane (start after initial footing or earlier, not after B1). | At B1/M5D, review founder usefulness, authorize next expansion only after actual loop; at S3 M1G/Band 1C or earlier genuine blocker, explicitly ask about beginning S4 planning. |
-| G5 — interaction/contract/discovery gates | S3 Band 2C and pre-M6A/M7/freeze; S5 B2/C1 and meaningful adoption/interop findings. Consider scoped read-only discovery MCP/Skills, scoped auth/API and hybrid search as evidence warrants; actual S3 M2C + relevant M11A–D capabilities/readiness may be advanced independently, not all required to start planning. | Ask Zack before candidate authored-contract/freeze work when relevant evidence exists; ask whether to plan/authorize a bounded S4 spec now, advance actual prerequisites, or defer; preserve APDS freeze/readers and public claims. |
-| G6 — local/Template/flagship proof and operational learning | At actual S3 Bands 4A, 4B/4C, 5 and subsequent proof releases, revisit local/import/bridge and verified MCP/Template evidence. S5 C2/D1–D3 exercise existing opportunities; E1/E2 deepen analytics/dogfood (already started). | At each actual proof/operating gate or urgent Adoption Blocker, review next best 3/4/5 slice. Don't require full S3/5 completion to start S4; choose independent scoped spec/owner only. |
-| G7 — continuing portfolio | Weekly/biweekly or significant discovery, deadline, failed experiment or released proof; after F continue operating and initiating approved companion work. | Codex produces private handoff for Planner + Zack, with scope/versions, evidence, deadlines, current WIP, and a direct choice to switch/continue/parallelize/defer. |
+| G1 — start | Historical S3 M1A–C and S5 M1A–B fulfilled; preserve source/proof/inventory and initial real evidence. | Use accepted record, do not reopen or claim new product capability. |
+| G2 — shared evidence | Historical S3 M1D/E/M1F/G and S5 M1C/D/M2A–C accepted; preserve M1D/E work and measurement formats and actual handoff. | Confirm any changed input through owner, not a fresh baseline reset. |
+| G3 — measurement before exposure | January 2, 2027 or earlier affected exposure: S5 M16A / S3 M18A-1 exact GAP-01–03 coverage/owner/target band, privacy/retention/deletion and blind spots. Preserve GAP-08 unknown and later 04/07 reviews; optional S4 trace not automatic collection approval. | Ask Zack to approve specific scope/verification or explicit not-collected; no retrospective construction or unrelated release/research block. |
+| G4 — first operational / product bands | Finish currently authorized work; January 4 owner selection for S5 M3A mandatory billing, M3A–D independent lane with buffer before provider-reported March 31 cessation (verify terms/lead time). S3 1A M2A/B/C then 1B/1C and S5 B1 M4/M5 independent prerequisites, S5 M17A by B1 or earlier useful dogfood. S4 plan reviewed; early baseline/search/trust/scenarios may progress safely. | Ask which approved next slice/owner to select, preserve billing and manual learning before B1/B2. |
+| G5 — shared API and freeze seam | Review actual S3 M2C/M11A and proposed B/D split; S4 M1/M2/M3 public/eval, R1 public MCP + Skill independent of full Developer/1.1/private/hybrid if verified. S3 Band 2C, review actual authored needs before M6A/M7/freeze. | Approve proven public subset/owner or retain current dependencies; never bypass actual auth/readers/freeze. |
+| G6 — flagship, local and real learning | Actual S3 Bands 4A, 4B/4C/5 and later proof; S5 B2/C/D/E research/opportunities. S4 selected import/bridge on actual native prerequisites, additional official Template only after GitHub gate, directory existing edges or qualified new blocker. | Select independently useful release slice; S4 official MCP expansion after actual M10F/Band 5 proven gate. |
+| G7 — continuing portfolio | Weekly and on significant evidence/deadline/failed experiment/release (or urgent Adoption Blocker); cadence changes require Zack’s decision. After S3/S5 closeout continue approved ongoing work. | Give private handoff with actual evidence/versions/WIP/deps/cost/risk and recommendation; Zack decides continue/switch/parallelize/defer/activate. |
 
-For M16A, the date is a real portfolio checkpoint chosen once M2B/M1E and affected band dates are known, not an invented release deadline. Earlier research and unrelated releases need not wait; document an explicit not-collected decision and coverage limits if instrumentation cannot safely precede exposure. No retrospective reconstruction of missing signals.
+G3 is a real decision/coverage checkpoint, not a release date: preserve the accepted January 2 or earlier relevant exposure choice. Only affected collection-dependent claims/exposure gated; no retrospective reconstruction and no automatic new search event approval.
+
+**How to execute this guide from Stage 5:**
+
+- S3 owns native product/flagship and shared M1B–E contracts; S4 owns adoption-specific product infrastructure. S5 researches and qualifies real jobs/friction, selects smallest useful responses with Zack, and distributes verified proof and learns from outcomes. Refer to actual S4 release bands R0–R6 and exact S4 decision/milestone; M1–11 finite core and bounded experiments, M12–20 dormant. No duplicated product implementation, score-to-code automation or new task tracker.
+- At each gate prompt Zack with recommendation and options, actual evidence/version/dependencies/WIP/permission/cost/deadline, next checkpoint and specific owner. Separate opportunity approval from activated candidate, implementation selection, release and external-action authorization; private decision record. Negative/no-fit/unknown may be valuable, not a completed feature. Already-approved independently scoped work continues.
+- R1 public MCP + shared Skill can proceed only on actual verified public subset (S3 M2C/M11A and proposed M11B-1/D-1 plus relevant M11C public docs endpoints as applicable, not blanket removal of actual full M6D and parent gates), released auth/operating/setup-doc requirements; no need for full Developer, APDS 1.1, private or hybrid. R2/R3 and native import/bridge require actual applicable prerequisites. Additional official MCP Template implementation/publish only after S3 M10F/Band 5 done, tested, proven and owner selection; S5 research and directory existing edges can precede that.
+- Treat Jan 2/G3 and Jan 4/G4 as accepted dated decision checkpoints, not retroactively completed collection or billing. Maintain independent provider deadline and current subscription/trial audit. Review at every affected release, not just E1.
 
 ## Release band overview
 
@@ -42,15 +49,15 @@ Two sequences: build/evidence dependencies versus deployment/operating readiness
 |---|---|---|
 | Early enablement A1 | M1A–D | Private intelligence repo first; actual representative source access and tech-assisted data, initial research and integration questions. Start now; no wait for Stage 3. |
 | Early enablement A2 | M2A–C | Shared M1A/B/C→M1D/E exchange, proof/measurement/engineering contract and combined portfolio cadence. Baseline discovery and architecture can overlap; adopt exact shared contracts before implementing adapter. |
-| **Independent Billing lane P** | M3A–D | Audit, scoped migration plan, sandbox and authorized live Managed Payments cutover/monitoring. Start by recommended mid-January or before; never wait for B–E. Explicit Team plan decision. |
+| **Independent Billing lane P** | M3A–D | Audit, scoped migration plan, sandbox and authorized live Managed Payments cutover/monitoring. Jan 4 selection; provider-recommended mid-January start or earlier, preserve buffer; never wait for B–E. Explicit Team plan decision. |
 | Band B1 | M4A–D, M5A–D | First operational thin loop: protected hosted data/API/minimal UI, approved actual bounded job, bank, separate synthesis across prior records, founder decision/action and outcome. Actual sample import and early dogfood. Real usable private deployment; not full app. Mock review before representative UI. |
 | Band B2 | M6A–D | Scheduled locked-session Mac worker, leases/recovery, recurring/continuation and source/profile evolution. Host offline control plane, actual scheduled run; question queue is completed in C1. May release immediate queue/search before deeper UX. |
 | Band C1 | M7A–C, M8A–C | Living entity/evidence/relationship review, direct search/ask and briefing/opportunity/action management with configurable WIP/feedback. Layer onto B without replacing foundation; run founder UI revisit. |
 | Band C2 | M9A–B, M10A–C | Repeatable interview and demand/supply operations with actual research/attempt, Stage 3 engineering work record and outcome. Can exercise manually much earlier. |
 | Band D1 | M11A–D | Creator enablement, selective Founding Publishers, cross-community candidate networks, small Discord/challenge operations. Conditional external formats; meaningful attempts, no participant quotas. |
-| Band D2 | M12A–C, M13A–B | Organizational/FDE and ecosystem relationships, adoption blockers, scoped pilots, actual Stage 4 choice where justified. Knowledge-gathering begins at A1. |
+| Band D2 | M12A–C, M13A–B | Organizational/FDE and ecosystem relationships, adoption blockers, scoped pilots, actual active S4 scope/candidate disposition where justified. Knowledge-gathering begins at A1. |
 | Band D3 | M14A–D, M15A–B | Category insights, version-linked proof, channel participation and mini-campaigns, agent-mediated research & actual current-product workflow. Use available earlier Stage 3 band evidence; don't wait for flagship. |
-| Band E1 | M16A–D | Measurement collection (M16A advance immediately after M2B / G3; target band + dated owner checkpoint), safe internal intelligence, qualified zeroes/graph analysis, hypotheses/experiments/learning and portfolio handoff. Initial event collection starts early, not after marketing. |
+| Band E1 | M16A–D | Measurement collection (M16A advance immediately after M2B / G3; Jan 2 or earlier affected exposure, exact coverage/target band), safe internal intelligence, qualified zeroes/graph analysis, hypotheses/experiments/learning and portfolio handoff. Initial event collection starts early, not after marketing. |
 | Band E2 | M17A–C | Actual AgentPM dogfood comparison and iteration/release disposition (M17A starts at B1 or earlier, not late-only). Refine integration and quality; actual use/fallbacks. |
 | Closeout F | M18A–C | Integrated verification, operational acceptance and durable continued ownership. Billing complete independently; no wait for unrealized business result or full Stage 3/4. |
 
@@ -58,7 +65,7 @@ Two sequences: build/evidence dependencies versus deployment/operating readiness
 - [ ] Confirm exact changed source/repos/versions/configs, approved decisions and scope, actual applicable D/AC/T/R, tests/manual verification, evidence kind (fixture/local/staging/real provider/production/external), independent Claude review and follow-ups. Resolve blockers, or owner explicitly decides allowed conditional disposition. 
 - [ ] Verify change's own permission/security/data migration compatibility, actual dependency versions and release readiness, no unsupported claims, no secret/private disclosure. Deployment/release/external action approval as appropriate. Validate actual intended workflow on authorized environment. 
 - [ ] Show incremental value in daily research/decision or operating exercise (where applicable), known limitations/blocked/unknown, actual cost/capacity, dogfooding assessment/next. Summarize real evidence, not merely number of hits. 
-- [ ] Produce portable handoff with IDs/links, relevant Stage 3/4 dependency/inventory/proof/measurement/outcome and next owner decision. Update plan when actual findings warrant; Zack determines next band or separate scope, esp Stage 4 planning and billing. 
+- [ ] Produce portable handoff with IDs/links, relevant Stage 3/4 dependency/inventory/proof/measurement/outcome and next owner decision. Update plan when actual findings warrant; Zack determines next band or separate scope, including real S4 selection/activation and billing. 
 - [ ] Verify billing deadline status at every gate until cutover; progress elsewhere cannot block required migration.
 
 
@@ -335,7 +342,7 @@ M2A–C; Stage 3 and Stage 5 use the same approved contracts.
 
 ## Milestone 3: Mandatory Managed Payments migration — independent early lane
 
-Start as soon as early 3/5 footing achieved, provider recommends by mid-January 2027; earlier if actual lead time. Finish safely before March 31, 2027 with buffer. No dependency on the app. Verify current provider documentation and actual account/subscriptions; price decision distinct.
+Finish currently authorized work; January 4, 2027 owner selection. Provider recommends starting by mid-January; earlier if actual lead time requires. Finish safely before March 31, 2027 with buffer. No dependency on the app. Verify current provider documentation and actual account/subscriptions; price decision distinct.
 
 ### M3A: Billing current-source, timeline and technical migration spec
 
@@ -347,13 +354,15 @@ Start as soon as early 3/5 footing achieved, provider recommends by mid-January 
 
 - [ ] Verify current official provider docs and account eligibility/countries/MoR/payment methods, actual lead time/cutoff, promotional Managed Payments and standard processing fee terms, migration steps and actual security constraints with owner.
 
-- [ ] Audit registry/web/auth/billing repos and actual environment paths, product/discount/price/checkout links, customer/entitlement/subscription state (Zack reports none; confirm), callbacks/webhooks, persistent mapping/IDs, admin/receipt/support/license/download workflow if any.
+- [ ] Audit registry/web/auth/billing repos and actual environment paths, product/discount/price/checkout links, actual customer/entitlement/subscription/trial state (historical zero report; recheck now), callbacks/webhooks, persistent mapping/IDs, admin/receipt/support/license/download workflow if any.
 
 - [ ] Identify safe sandbox and test accounts, exact product/access contracts and event lifecycle, duplicate/out of order/failed payment/cancel/refund/renewal, current Team/Pro/free handling, customer notices/migration and PayPal caveat if actually relevant.
 
 - [ ] Prepare companion spec/tasks/test-plan/review-checklist for actual multi-repo/security changes (including migration/rollback/forward contingency), date checkpoints, affected revisions/releases, owners, authorization/test plan; risk escalation and reserve buffer.
 
 - [ ] Discuss with Zack timeline and any capacity tradeoff, record binding deadline even if stage 5 other bands slip. Verify no claim current fees or no subscriptions without actual evidence.
+
+- [ ] Record provider support/limitations for potential future subscription + usage-based paid hosting and Team eligibility/lapse (S4 M12/M19/M20) as selection awareness only. Do not add metering, shared entitlement or hosting implementation, delay migration or assume historical zero subscriptions/trials; preserve Jan 4 selection and provider lead-time buffer.
 
 **Verification and handoff**
 
@@ -380,6 +389,8 @@ Start as soon as early 3/5 footing achieved, provider recommends by mid-January 
 - [ ] If proposed pricing adds excessive risk or time, preserve approved existing pricing/entitlement behavior for migration and create separate approved opportunity/companion spec. Don't redesign Pro/free or enterprise billing.
 
 - [ ] Update M3A companion contract, verification, UI/entitlement docs scope as applicable and independent review.
+
+- [ ] Evaluate whether current/planned billing status can serve as a reliable future active paid Team eligibility source for S4 M12 both ends and prospective paid hosting economics. No pricing/seat/entitlement changes beyond exact separate owner decision; no implementation of sharing or usage billing in M3.
 
 **Verification and handoff**
 
@@ -478,6 +489,8 @@ Architecture discovery can overlap early sample. Confirm design before represent
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
 - [ ] Use M1A/B actual source matrix, access tests and review feedback to select the initial adapters/profile and first-loop coverage. Prefer demonstrated tools before adding infrastructure; preserve unsupported source visibility.
+
+- [ ] Review with Zack how existing opportunity and decision records refer to S4 core/experiment/dormant ID, evidence, smallest alternative, actual prerequisite and next decision/revisit; reuse M1D and private workflow rather than new tracker or duplicate PM. No implied implementation authorization.
 
 **Verification and handoff**
 
@@ -683,6 +696,8 @@ Critical early usable release. Minimal actual features across all layers. Do not
 
 - [ ] Before approving richer workflows, verify Zack can repeatedly use the thin loop for a genuine subsequent mission/synthesis/decision (manual execution acceptable here). Record what is useful and missing, distinguish actual learning vs demo and ask Zack to continue B2, iterate B1, switch/parallelize Stage 3, or plan bounded Stage 4. No need for M6 scheduling to prove B1 usefulness.
 
+- [ ] In actual first loop route an adoption/integration opportunity (or labeled evidence-only/no-fit case) to actual S4 milestone/candidate or no work, retain rationale, owner and separate gate-two versus engineering activation decision; use existing record.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -699,7 +714,7 @@ M4A–D and M5A–D; release the smallest real operational loop before rich UI.
 
 - [ ] Demonstrate real approved mission, persisted evidence, separate across-record synthesis, distinct founder approval, action/outcome feedback and explicit unknowns; actual second use proves usefulness beyond a fixture or one-off demo.
 
-- [ ] G4: Zack decides whether to iterate B1, advance B2, switch/parallelize S3, or open justified Stage 4 planning; start actual M17A trial by B1 or earlier.
+- [ ] G4/G7: Zack decides whether to iterate B1, advance B2, switch/parallelize S3 or select a justified S4 core slice/qualify a dormant candidate; start actual M17A trial by B1 or earlier.
 
 - [ ] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
 
@@ -782,6 +797,8 @@ Progress B1 into genuine bounded recurring operation and mobile queued questions
 - [ ] Verify no authorization without approval and next time/scope visible; template changes require approval before future run, old job version readable.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Seed configurable bounded recurring OSS/import/maintainer, ecosystem integration and adoption-friction/scenario job missions, plus managed execution demand/economics where approved; document actual continuation/stop conditions and source/permission/cost scope, not mandatory ongoing outreach.
 
 **Verification and handoff**
 
@@ -945,6 +962,8 @@ General shared operational machinery, reuse for all lanes. Early manual playbook
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Preserve active S4 core/experiment, dormant M12–20 or no-fit classifications with exact milestone, demonstrated job, alternative, dependencies and counterevidence; show qualifying/not qualifying examples without automatic product work.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -973,6 +992,8 @@ General shared operational machinery, reuse for all lanes. Early manual playbook
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Use common G7 owner gate with budget/WIP, active vs dormant, smallest supported/manual response, scope/expected evidence and actual revisit; separate accepted opportunity from approved candidate activation and external action.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1000,6 +1021,8 @@ General shared operational machinery, reuse for all lanes. Early manual playbook
 - [ ] Apply C1 gate using actual founder decision/action workflow and manageable WIP; record product/Stage 4 blocking thought, no mandate start work.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Record no-fit, owner defer, blocked, actual proof, attempted action and independent reuse/outcome separately; link S4 release/decision and counterevidence in subsequent synthesis, not an automatic work trigger.
 
 **Verification and handoff**
 
@@ -1045,6 +1068,8 @@ Early outreach from M1C continues; tasks formalize and exercise common records/p
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Prepare task-first interview variants for CLI trust and scenario comprehension, nontechnical enterprise/business/vibe coder as well as developers, and coding-agent relevance even when not building agents. Use recognizable equivalent job/alternatives rather than teach whole category first.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1072,6 +1097,8 @@ Early outreach from M1C continues; tasks formalize and exercise common records/p
 - [ ] Establish ongoing loop review criteria and founder feedback, allow future conversations with visionary but avoid repeatedly bothering participants. No forced interview count.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Capture actual before/after comprehension, trust/setup concerns, next step and observed reuse/no-fit/unknown with permission. Report response/decline or explicit lack of coverage; no inferred successful adoption.
 
 **Verification and handoff**
 
@@ -1105,6 +1132,8 @@ Recurring synthesis and actual supply response, not an arbitrary catalog build; 
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Collect authorized real job/capability/composition cases across all eight kinds, Agent/Skill dependency and Tool-to-Agent hypotheses, existing alternative, no-fit vs coverage/permission gap; offer benchmark judgments/hard negatives to S4 M1B/M3.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1133,6 +1162,8 @@ Recurring synthesis and actual supply response, not an arbitrary catalog build; 
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Choose smallest useful response (existing component/Agent/Template, guidance, deterministic import/bridge, new supporting supply or no work); reconnect only if relevant and permitted. New official MCP Template implementation/publish only after actual S3 M10F/Band 5 proven and S4 owner scope; research existing edges may precede it.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1151,7 +1182,7 @@ Recurring synthesis and actual supply response, not an arbitrary catalog build; 
 
 - [ ] Implement safe draft/export/link using exact approved M1D Markdown format/version, evidence/date/source permission, job/cluster, alternatives, response rationale, scoped task/testing/review, publication/maintenance if relevant, proof and reconnect/outcome.
 
-- [ ] Owner approves response and draft, safe shared context; for API/APDS/security/cross-repo scope or billing route to separate four-file pipeline/Planner, Stage 4 candidate to portfolio gate. No repo writes/commit or auto issue.
+- [ ] Owner approves response and draft, safe shared context; for API/APDS/security/cross-repo scope or billing route to separate four-file pipeline/Planner, S4 active slice or dormant candidate to portfolio gate; cite actual scope and activation contract. No repo writes/commit or auto issue.
 
 - [ ] Exercise first qualified real work cycle with S3 M18B as appropriate; if none valid use clearly internal process example under M18B condition, don't fabricate demand. Record branch/PR/spec links/status if actually exist, not duplicating implementation state.
 
@@ -1160,6 +1191,8 @@ Recurring synthesis and actual supply response, not an arbitrary catalog build; 
 - [ ] Send C2 integration/portfolio handoff, owner review whether early S4 work or adoption blocker warrants separate plan, billing status. Explicitly preserve Stage 3 finite closure.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Route qualified actual proposal to S3 native foundations or S4 exact core/experiment/dormant milestone, with M1D owner/dependencies/alternatives/expected outcome; dormant activation or material contract scope uses Planner and explicit Zack review, not an auto-issued work item.
 
 **Verification and handoff**
 
@@ -1204,6 +1237,8 @@ Build on real matching and ongoing operations. Select small complementary groups
 - [ ] Execute actual approved reasonable enablement attempt or reason not suitable, document rights, response/unknown, actual package/use if verified and follow-up; prepare proof/spotlight only with consent. Investigate creator Magic Moment and value beyond publishing.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Qualify OSS/MCP maintainer opportunity and offer rights-aware small import-assisted PR explaining deterministic/guided/native path, actual verification and maintenance. Prefer maintainer namespace/license/consent; prepare claim-and-publish research/playbook only (S4 M14 dormant, exact nonpublic artifact, review then maintainer explicit publish). No auto publication or implied Founding Publisher recognition.
 
 **Verification and handoff**
 
@@ -1333,6 +1368,8 @@ Research FDEs/agencies and existing successful systems; private reuse and system
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Research concrete multi-client professional handover, internal curated discovery and exact release sharing between active paid Teams; independent private dependency access and client-specific source/derivation, publisher retention/recipient and publisher lapse constraints. Audit role/rights/ownership actual baseline via S4 M1C. Separate agency endpoint delivery from client composition of eligible shared Tools and from full remote Agents; qualify demand and paid willingness, not feature commitment.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1361,6 +1398,8 @@ Research FDEs/agencies and existing successful systems; private reuse and system
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Compare current legal/access/workflow alternatives and scope one real supported pilot: consume-only exact version vs rights-authorized new independent client package; no whole-namespace or later version access. For managed endpoint hypothesis record credential/data ownership, target eligibility, actual deployment/support economics, consent and client use; M12/M19/M20 dormant until separately activated.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1381,13 +1420,15 @@ Research FDEs/agencies and existing successful systems; private reuse and system
 
 - [ ] Evaluate actual candidate (or labeled internal mechanics example if none qualifies), distinguish annoyance/request from true blocker; ask focused research and compare other entities where practical, avoid invented stakeholder.
 
-- [ ] Prepare combined portfolio choice: advance existing Stage 3 slice, start narrow Stage 4 planning or work after actual dependencies, Stage 5 adjustment, defer/no build. Preserve other commitments; full four-file escalation for security/APDS/billing/cross-repo.
+- [ ] Prepare combined portfolio choice: advance existing Stage 3 slice, select scoped S4 core work, qualify/approve a dormant candidate after actual dependencies, Stage 5 adjustment, defer/no build. Preserve other commitments; full four-file escalation for security/APDS/billing/cross-repo.
 
 - [ ] Ask Zack explicitly before moving on; record decision, follow-up expectations, and actual change only after companion scope/review. No promise to external party before authorization.
 
 - [ ] Update maturity/visibility constraints and next version-linked proof needs, monitor billing independent deadline.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Present precise blocker/evidence, real alternative, smallest scoped native fix or S4 dormant candidate (both active Teams, independent required dependencies, source rights/lapse boundaries or managed hosting as applicable), owner/cost/security/verification and revisit; no broad transfer/hosting promise or activation by this qualification.
 
 **Verification and handoff**
 
@@ -1421,6 +1462,8 @@ Partner/category-building even without pain, including competitors. Bound help t
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Research distinct ecosystem profiles including maintainers of MCP servers, independent readers, visualization/documentation and non-runner infrastructure. Compare real role/versions/evidence and mutual value, first Claude bridge vs genuinely distinct qualified M16 pilot; no assumption native APDS adoption or partnership.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1441,13 +1484,15 @@ Partner/category-building even without pain, including competitors. Bound help t
 
 - [ ] Check exact current Stage 3 product and actual standard/reader/auth/trust constraints, 1.0-compatible or private local candidate only until necessary freeze. Don't repurpose external code without rights or claim native support from concept.
 
-- [ ] Explicitly present option to Zack: begin Stage 4 planning or narrow scoped pilot now vs defer, actual dependencies and existing plan implications; approved separate spec gates; don't wait for full Stage 3 nor precommit all Stage 4.
+- [ ] Explicitly present option to Zack: select approved S4 core slice or qualify/activate narrow dormant pilot vs defer, actual dependencies and existing plan implications; separate activation and companion spec gates; don't wait for full Stage 3 nor precommit all Stage 4.
 
 - [ ] Where feasible execute bounded supported experiment with actual proof/review and external consent; if unavailable demonstrate supported internal workflow separately and note partner unconfirmed, or record no worthwhile test.
 
 - [ ] Apply D2 gate with actual opportunity and next action, package/mobility/infra constraints, billing date and proof handoff. Preserve emerging/category collaboration even without immediate AgentPM adoption.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Test integration discovery/curation opportunity against actual edge (Template, guide, bridge, independent exporter/reader etc.). Badge deliberately added to authorized README/repo itself candidate submission; verify identity, supported operation/version, evidence and human moderation/removal/spoof/duplicate handling before listing, no separate required form/account, no execution of untrusted code or endorsement. Route S4 M9 or dormant M16 scope; distinguish Founding Publisher.
 
 **Verification and handoff**
 
@@ -1465,7 +1510,7 @@ M12A–C and M13A–B; no unapproved integration work.
 
 - [ ] Review ecosystem affinity and scoped mutual value/compatibility experiment or justified defer, including actual version limits.
 
-- [ ] G5/G6: explicitly ask Zack to initiate bounded Stage 4 planning, advance a prerequisite, or defer; no Stage 4 scope implicitly authorized.
+- [ ] G5/G6: explicitly ask Zack to select a verified S4 core slice or consider qualified dormant candidate, advance prerequisite, or defer; no implementation or activation implicitly authorized.
 
 - [ ] Apply the common band gate checklist above; link actual evidence and Claude review, record Zack’s next-work decision and any independent approved work continuing. Verify billing status until cutover.
 
@@ -1492,6 +1537,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 - [ ] Record editorial feedback and candidate revised language, evidence-only if not publishable.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Use outcome-first audience and scenario brief with comparable job/inputs/alternatives, comprehension and CLI-specific trust for nondeveloper as well as developer users. Identify real current claims vs conceptual illustration; targeted message/site updates, not redesign.
 
 **Verification and handoff**
 
@@ -1523,6 +1570,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Seed reusable recognizable before/after family from verified existing product now; side-by-side terminal GIF/clip and static/reduced-motion equivalent where helpful, standalone and progressive quick/short/deep proof linked to actual releases, requirements/permissions/cost/trust limits. Reuse S3 M1B and S4 M10; do not market planned behavior as proof.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1553,6 +1602,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Include external public discovery MCP + shared bootstrap Skill as distribution channel: Codex/Claude first-class setup, relevant MCP directories and education/proof-led outreach when verified. Founder participation early; record channel/permission and real audience relevance, not quotas.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1580,6 +1631,8 @@ Operate founder-first and proof-led while Stage 3 publishes useful incremental a
 - [ ] Apply D3 handoff (with M15 research as available), share durable asset/feedback, next opportunity, Stage 3/4 candidates and billing deadline/cutover status.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Select actual relatable job proof (business/operations, nontechnical enterprise or vibe coding as appropriate), link quick/short/deep and independent versus conceptual evidence; measure comprehension/next action/unknown. Existing proof may ship early; additional official Template claims require proven flagship plus follow-on release.
 
 **Verification and handoff**
 
@@ -1613,13 +1666,15 @@ Test hypotheses inside actual existing workflows. Stage 4 implementation approva
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Evaluate first-class R1 MCP + shared independently obtainable Skill (no account/CLI initially); observe agent recognition, follow-up/abstention and progressive native CLI/auth when relevant. Verify actual host setup, all-kind relevance, dependency/composition and no DIY install/lock/publish; record R2/R3 supported paths and real consumption/delegation with optional different provider/model only if verified. Developer reuse is optional and shared guidance, not bootstrap dependency.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
 - [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Actual workflow evidence with meaningful constraints and owner Stage 4 planning decision, publishing hypothesis not authorization.
+- [ ] **Exit gate:** Actual workflow evidence with meaningful constraints and owner S4 scope/selection decision, publishing hypothesis not authorization.
 
 ### M15B: Reuse-aware orchestration/capability routing hypothesis
 
@@ -1642,6 +1697,8 @@ Test hypotheses inside actual existing workflows. Stage 4 implementation approva
 - [ ] Apply D3 supplemental owner review and update portfolio (M2C).
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Compare actual job fit and total effort/cost/quality/rights incl search/inspection/adaptation/setup against generation/manual; external complete-Agent delegation may use another model/provider but never claim savings without evidence. Capture no match or unknown as useful; no forced search/router or candidate activation.
 
 **Verification and handoff**
 
@@ -1695,6 +1752,8 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 
 - [ ] Execute the G3 early coverage checkpoint as soon as M2B/S3 M1E are accepted; do not wait for M15 or E1. Confirm dated checkpoint and target S3 release/band with Zack, record actual instrumentation status and approve any explicit blind spot before relevant exposure. Use S3 M18A scoped work with its contracts/verification; do not duplicate implementation in the intelligence repo.
 
+- [ ] Apply Jan 2 or earlier affected exposure G3 exact GAP-01–03 owner/target band, privacy/retention/deletion and explicit blind spots; GAP-08 unknown, later GAP-04/07 reviews. Optional S4 M2D search journey/outcome is not approved by M1E alone; no raw private prompts/search queries or retrospective reconstruction. Coordinate S4 M1D and S3 M18A-1 only under explicit permission.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1723,6 +1782,8 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Ingest only authorized S4 search/outcome evidence if actually collected; purpose/visibility/retention/deletion and known denominators, observed success/partial/no-fit/failure vs unreported follow-up unknown, no abandonment inferred from missing event. Reuse existing data contracts, no tracking by default.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1750,6 +1811,8 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 - [ ] Owner decides next proposed mission/challenge/response or evidence-only; no automated network recommendations to users, document incremental improvement that helped.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Assess permission-aware composition both directions, qualified zero/no-fit vs inaccessible/unknown/stale supply and actual task; use permitted evidence, no unauthorized dependency/namespace relationship leakage or hidden ranking changes. Route smallest response or explicit no work.
 
 **Verification and handoff**
 
@@ -1780,6 +1843,8 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 - [ ] Apply E1 gate and produce combined portfolio review handoff with actual stage readiness, blockers, dogfood/measurement and billing; Zack explicitly selects next scope/Stage 4 decision.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Run comparable S4 evidence-based experiment (scenario comprehension, relevant discovery/reuse/interop or qualified adoption/paid hosting case), record actual baseline/alternatives, confidence/negative/unknown, exact scope/owner/cost/revisit. G7 founder decision, candidate dormant unless explicitly activated.
 
 **Verification and handoff**
 
@@ -1827,6 +1892,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] Consider verified available S4 MCP+Skill/native reuse/import/bridge when useful for actual work, not mandatory AgentPM use; document not selected vs real use and comparison with current manual/SDK/coding-agent approach.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1859,6 +1926,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
+- [ ] When actually useful, compare native complete Agent delegation possibly using distinct provider/model, Skill/wider component or import/bridge; include real total setup/cost/quality/reliability and rights, no inferred savings or external adoption.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -1888,6 +1957,8 @@ M17A should begin during early sample or B1, not after all other milestones. Con
 - [ ] Apply E2 gate only with required actual real usage or explicit material scope change/reopened blocker, not just review checkboxes.
 
 - [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+
+- [ ] Record exact tested S4 release/limits and actual internal improvement or counterevidence; link scoped proposal/defer and next measurement to M1D/E, distinguish dogfood from independent proof.
 
 **Verification and handoff**
 
@@ -1953,7 +2024,7 @@ Finite acceptance without guaranteed network or business outcomes. Operational s
 
 - [ ] Confirm real appropriate proof versions and privacy/rights, actual observed data coverage and magic moment/zeroe/experiment learnings, not claim growth or guaranteed savings.
 
-- [ ] Confirm Stage 3 M1B/C/D/E and M18A/B, M18C/M19C handoffs as actually available, explicit owner gates/outstanding Stage 4 planning candidates and scope decisions, no requirement final Stage 3 release for unrelated capabilities.
+- [ ] Confirm Stage 3 M1B/C/D/E and M18A/B, M18C/M19C handoffs as actually available, explicit owner gates/outstanding Stage 4 core/experiment/candidate scope decisions, no requirement final Stage 3 release for unrelated capabilities.
 
 - [ ] Verify actual Managed Payments cutover status/continuity before cessation date, approved pricing semantics or preserved plans, current live monitoring/support and residual risk; no unverified mandatory billing claim.
 
@@ -1987,6 +2058,8 @@ Finite acceptance without guaranteed network or business outcomes. Operational s
 
 - [ ] Claude independently reviews final change surfaces, tests and evidence/limitations; fix required blockers or approved scope change in all documents. Zack signs off finite Stage 5 stage and authorizes next steps.
 
+- [ ] Carry current S3/S4 core/experiment/blocked dependencies and dormant candidates with evidence, decision/owner/revisit into ongoing private operating cadence; no requirement to activate or finish S4 for S5 closeout except actual dependency of specific claimed capability. Continue approval → scope → proof/distribution → learning and independent billing acceptance.
+
 **Verification and handoff**
 
 - [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
@@ -2009,14 +2082,14 @@ M18A–C; Stage 5 is an enabler, not a one-and-done campaign.
 
 ## Integration / owner checkpoints (in addition to the band overview)
 
-- [ ] **After A1/A2 (G1–G3, before next selection)**: show actual evidence and early Stage 3 M1B/C/D/E exchange or what remains; Zack chooses early priority including billing start and whether a narrow Stage 4 planning discussion is warranted. Technical baseline required before promoting actual product claims, not before research.
-- [ ] **Mandatory early measurement gate (G3, immediately after M2B / S3 M1E)**: choose the calendar due/review date, responsible owner, target release band and justified S3 M18A scope with Zack. Recheck before first relevant product exposure/release, repeat status in all affected handoffs until verified or explicit blind spot. No postponement to E1; missing data cannot be backfilled.
-- [ ] **Mandatory M3 gate**: Date check by mid-January 2027 (provider recommendation, verify) or sooner as required for buffer. Zack decides Team pricing, scopes cutover; complete M3D before March 31. Status escalated at all gates.
+- [ ] **After A1/A2 (G1–G3, before next selection)**: show actual evidence and early Stage 3 M1B/C/D/E exchange or what remains; preserve historical accepted G1/G2, choose early priorities at remaining G3/G4 and specific approved S4 scope as warranted. Technical baseline required before promoting actual product claims, not before research.
+- [ ] **Mandatory early measurement gate (G3, immediately after M2B / S3 M1E)**: retain January 2 or earlier exposure, actual responsible owner, target release band and justified S3 M18A-1 GAP-01–03 scope with Zack; explicit verified coverage or blind spot. Recheck before first relevant product exposure/release, repeat status in all affected handoffs until verified or explicit blind spot. No postponement to E1; missing data cannot be backfilled.
+- [ ] **Mandatory M3 gate**: January 4 owner selection after currently authorized work; verify provider-recommended mid-January migration start and earlier if required for buffer. Zack decides Team pricing, scopes cutover; complete M3D before March 31. Status escalated at all gates.
 - [ ] **After M4A**: explicit Zack + Planner mock/workflow design acceptance based on actual sample; record decisions; actual UI implementation not bound to illustrative mock.
-- [ ] **After B1**: owner sees real tech-assisted loop, source quality and approval separation; decide next improvements, not wait for all features. Review actual Stage 3 readiness and Stage 4 timing.
-- [ ] **After B2/C1**: demonstrate locked Mac scheduled run at B2 and offline cloud questions and reviewed actual UI/decision load at C1. Review Stage 3 Band 1C/2C and M2C/relevant M11A–D readiness given actual progress; Zack chooses whether plan early discovery MCP/Skills, scoped auth/APIs, product blockers or defer. No unapproved Stage 4 work.
+- [ ] **After B1**: owner sees real tech-assisted loop, source quality and approval separation; decide next improvements, not wait for all features. Review actual Stage 3 readiness and specific Stage 4 core selection or candidate qualification.
+- [ ] **After B2/C1**: demonstrate locked Mac scheduled run at B2 and offline cloud questions and reviewed actual UI/decision load at C1. Review Stage 3 Band 1C/2C and M2C/relevant M11A–D readiness given actual progress; Zack chooses verified independent R1 public discovery MCP + Skill subset, R2 private/hybrid work when ready, scoped auth/APIs/product blockers or defer. No unapproved Stage 4 work.
 - [ ] **Before S3 M6A/M7/freeze decisions:** supply actual discovery/interop/author evidence and potential contract impacts; owner decides if changes need S3/4 spec. Preserve actual freeze downstream probes, 1.0 compatibility, public version gates. If evidence arrives late, separate future standard work, no frozen mutation.
-- [ ] **After S3 Bands 4A/B/C and 5 as actual releases occur:** offer local/import or migration pilot viability; real MCP-backed Template proof and audience; decide actual Stage 4 early work based on owner scope and prerequisites. No dependency on full S3 closeout.
-- [ ] **After C2/D1/D2/D3 and E bands:** actual qualitative/operational outcomes and WIP, product/network hypotheses, evidence-responsive choices, actual M18A/B event/engineering handoffs, proof release claims, AgentPM comparisons, portfolio and deadline. Ask Zack explicitly before selecting new work at these gates, major reprioritization or Stage 4 planning/start; record the choice, not just a suggestion. Can run asynchronous to other bands.
-- [ ] **Recurring weekly/biweekly or significant event/urgent Adoption Blocker:** Codex generates handoff with exact revisions, actual evidence, pending approvals/dependencies, scope impact, WIP and hard-date status; Zack/Planner decide next steps. No arbitrary gate on all work.
+- [ ] **After S3 Bands 4A/B/C and 5 as actual releases occur:** offer local/import or migration pilot viability; real MCP-backed Template proof and audience; decide actual Stage 4 early work based on owner scope and prerequisites; additional official Template implementation/publish only after actual M10F/Band 5 tested/proven. No dependency on full S3 closeout.
+- [ ] **After C2/D1/D2/D3 and E bands:** actual qualitative/operational outcomes and WIP, product/network hypotheses, evidence-responsive choices, actual M18A/B event/engineering handoffs, proof release claims, AgentPM comparisons, portfolio and deadline. Ask Zack explicitly before selecting new work at these gates, major reprioritization or S4 scoped selection/candidate activation; record the choice, not just a suggestion. Can run asynchronous to other bands.
+- [ ] **Recurring weekly and significant event/urgent Adoption Blocker:** Codex generates handoff with exact revisions, actual evidence, pending approvals/dependencies, scope impact, WIP and hard-date status; Zack/Planner decide next steps. No arbitrary gate on all work.
 - [ ] **F closeout:** cumulative actual capabilities, verified mandatory billing, explicit unknowns/operating ownership and no guaranteed external outcome; owner signoff. Post-stage ongoing research/distribution and approved new specs continue.

@@ -16,29 +16,29 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - **Priorities if tradeoffs arise:** stage-critical outcomes (see spec D01) protect the thesis, committed improvements may only be deferred with Zack's explicit scope decision, and conditional enhancements require evaluated evidence. Finding a long stage or new parallel demand is not an automatic reason to cut scope. Escalate genuine blockers; smaller release gates reduce the need to compromise.
 - **Requirement-change reconciliation:** spec.md controls intended requirements. For material change, Codex records affected D/S3-AC, reason, alternatives, compatibility and impact on current/later release gates; Zack decides and Claude independently checks. Update spec/tasks/test-plan/review-checklist together where affected and re-run relevant consistency/tests (APDS ledger if applicable); no contradictory prose or requirement drift. Keep implementation discoveries, detailed commands, reports and review findings in linked milestone evidence rather than copying mutable reports into all four documents. Candidate freeze revisions require re-opening impacted ledger rows.
 
-## Default cross-stage execution guide — Stage 3, Stage 5 and entry into Stage 4
+## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
-This is the starting operating sequence, **not** a new dependency graph or a fixed calendar. Use actual dependencies and offered value; let Zack change order. A handoff is not permission to execute another stage. This is the same starting guide as [Stage 5 tasks.md](../2026-12-26-marketing-learning/tasks.md); the explicit Stage 3-side insertion points below make it actionable while implementing either stage. Prefix stage-specific IDs (S3/S5).
+This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md) in Stage 3 terms; **not a new dependency graph or fixed calendar**. [Stage 5 tasks](../2026-12-26-marketing-learning/tasks.md) and Stage 4 use the same approved guide after companion amendments #156 and #157; verify actual working revisions before selection. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–G and early enablement remain closed. Practical next-work sequencing context: [Stage 3/4/5 sequencing companion](../stage-3-4-5-sequencing.md); **planning companion only — binding requirements, tasks, verification and review remain in each stage's four-file set**.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|
-| G1 — start | S3 M1A–C (baseline, proof, inventory) and S5 M1A–B (private repo, approved sources, real research) begin together/as capacity permits. Don't wait for all S3 foundations to research. | After S5 M1A, confirm S5 M3A schedule/lead time and first sources; after actual M1B sample ask whether to switch to S5 M1C/D + M2A or unblock S3 foundations. |
-| G2 — evidence before shared contracts | S5 M1C/D and M2A use the actual sample and available S3 M1A–C; give qualifying/nonqualifying cases, privacy, measurement questions to S3 M1D/E **before finalizing** shared contracts. S3 M1F/G may advance independently where prerequisites hold. | Ask Zack whether to hand back to S3 M1D/E now, continue sample collection for a specific gap, or parallelize. Once accepted return to S5 M2B/C. |
-| G3 — contract and coverage gate | S5 M2B reconciles actual S3 M1D/E. **Advance S5 M16A immediately**: select justified S3 M18A event-collection work before first affected releases/exposure; record actual owner, target band and calendar review/due date chosen with Zack. M18B may advance once a qualified case exists. | Ask Zack to approve the early event/coverage plan, specific scope or explicit blind spots, and early S4 planning if evidence merits it. Review the date before each affected release. Do not wait until E1 to start collection. |
-| G4 — initial operational release and initial Stage 3 product bands | S5 M4/M5 and S3 M2/M3 / Bands 1A–1C may advance independently after their own prerequisites; S5 M17A begins by B1 or earlier. S5 M3 billing is a separate deadline lane (start after initial footing or earlier, not after B1). | At B1/M5D, review founder usefulness, authorize next expansion only after actual loop; at S3 M1G/Band 1C or earlier genuine blocker, explicitly ask about beginning S4 planning. |
-| G5 — interaction/contract/discovery gates | S3 Band 2C and pre-M6A/M7/freeze; S5 B2/C1 and meaningful adoption/interop findings. Consider scoped read-only discovery MCP/Skills, scoped auth/API and hybrid search as evidence warrants; actual S3 M2C + relevant M11A–D capabilities/readiness may be advanced independently, not all required to start planning. | Ask Zack before candidate authored-contract/freeze work when relevant evidence exists; ask whether to plan/authorize a bounded S4 spec now, advance actual prerequisites, or defer; preserve APDS freeze/readers and public claims. |
-| G6 — local/Template/flagship proof and operational learning | At actual S3 Bands 4A, 4B/4C, 5 and subsequent proof releases, revisit local/import/bridge and verified MCP/Template evidence. S5 C2/D1–D3 exercise existing opportunities; E1/E2 deepen analytics/dogfood (already started). | At each actual proof/operating gate or urgent Adoption Blocker, review next best 3/4/5 slice. Don't require full S3/5 completion to start S4; choose independent scoped spec/owner only. |
-| G7 — continuing portfolio | Weekly/biweekly or significant discovery, deadline, failed experiment or released proof; after S5 F/Stage 3 closeout continue operating and initiating approved companion work. | Codex produces private handoff for Planner + Zack, with scope/versions, evidence, deadlines, current WIP, and a direct choice to switch/continue/parallelize/defer. |
+| G1 — start | Historical S3 M1A–C and S5 M1A–B fulfilled; preserve source/proof/inventory and initial real evidence. | Use accepted record, do not reopen or claim new product capability. |
+| G2 — shared evidence | Historical S3 M1D/E/M1F/G and S5 M1C/D/M2A–C accepted; preserve M1D/E work and measurement formats and actual handoff. | Confirm any changed input through owner, not a fresh baseline reset. |
+| G3 — measurement before exposure | January 2, 2027 or earlier affected exposure: S5 M16A / S3 M18A-1 exact GAP-01–03 coverage/owner/target band, privacy/retention/deletion and blind spots. Preserve GAP-08 unknown and later 04/07 reviews; optional S4 trace not automatic collection approval. | Ask Zack to approve specific scope/verification or explicit not-collected; no retrospective construction or unrelated release/research block. |
+| G4 — first operational / product bands | Finish currently authorized work; January 4 owner selection for S5 M3A mandatory billing, M3A–D independent lane with buffer before provider-reported March 31 cessation (verify terms/lead time). S3 1A M2A/B/C then 1B/1C and S5 B1 M4/M5 independent prerequisites, S5 M17A by B1 or earlier useful dogfood. S4 plan reviewed; early baseline/search/trust/scenarios may progress safely. | Ask which approved next slice/owner to select, preserve billing and manual learning before B1/B2. |
+| G5 — shared API and freeze seam | Review actual S3 M2C/M11A and proposed B/D split; S4 M1/M2/M3 public/eval, R1 public MCP + Skill independent of full Developer/1.1/private/hybrid if verified. S3 Band 2C, review actual authored needs before M6A/M7/freeze. | Approve proven public subset/owner or retain current dependencies; never bypass actual auth/readers/freeze. |
+| G6 — flagship, local and real learning | Actual S3 Bands 4A, 4B/4C/5 and later proof; S5 B2/C/D/E research/opportunities. S4 selected import/bridge on actual native prerequisites, additional official Template only after GitHub gate, directory existing edges or qualified new blocker. | Select independently useful release slice; S4 official MCP expansion after actual M10F/Band 5 proven gate. |
+| G7 — continuing portfolio | Weekly and on significant evidence/deadline/failed experiment/release (or urgent Adoption Blocker); cadence changes require Zack’s decision. After S3/S5 closeout continue approved ongoing work. | Give private handoff with actual evidence/versions/WIP/deps/cost/risk and recommendation; Zack decides continue/switch/parallelize/defer/activate. |
 
-For S5 M16A, the date is a real portfolio checkpoint chosen once S5 M2B/S3 M1E and affected band dates are known, not an invented release deadline. Earlier research and unrelated releases need not wait; document an explicit not-collected decision and coverage limits if instrumentation cannot safely precede exposure. No retrospective reconstruction of missing signals.
+G3 is a real decision/coverage checkpoint, not a release date: preserve the accepted January 2 or earlier relevant exposure choice. Only affected collection-dependent claims/exposure gated; no retrospective reconstruction and no automatic new search event approval.
 
 **How to execute this guide from Stage 3:**
 
-- Stage 3 milestone numbers refer to the slices below, not Stage 5. The two plans are a shared evidence-responsive portfolio, not a single renumbered roadmap. Read the current Stage 5 files and exact actual product progress, including its independent billing lane, before setting priorities. Stage 4 planning/implementation is separate owner-approved scope; no default Stage 4 tasks are authorized here.
-- At each relevant G1–G7 checkpoint, before selecting new work, Codex must actively prompt Zack with a recommended choice and alternatives: continue Stage 3, switch to or parallelize Stage 5, begin bounded Stage 4 planning (or review a separate approved spec), advance a concrete prerequisite, or defer with rationale. Record his answer, impact, responsible owner, next checkpoint/date and remaining approved independent work. Do not treat silence or a written suggestion as permission to cross the gate. An unanswered decision blocks newly selected dependent work, not already-approved independent work, Stage 5 research or its mandatory billing lane.
+- Stage 3 milestone numbers refer to the slices below, not Stage 5. The three plans are a shared evidence-responsive portfolio, not a single renumbered roadmap. Read the current Stage 5 files and exact actual product progress, including its independent billing lane, before setting priorities. Stage 4 now has an agreed companion plan; select actual approved core/evidence-led experiment slice separately. Dormant candidate activation and actual paid/deploy/publish/external action require separate authorization; no Stage 4 coding is authorized by this Stage 3 coordination amendment.
+- At each relevant G1–G7 checkpoint, before selecting new work, Codex must actively prompt Zack with a recommended choice and alternatives: continue Stage 3, switch to or parallelize Stage 4/5, select a scoped approved Stage 4 slice or qualify a specific dormant candidate, advance a concrete prerequisite, or defer with rationale. Record his answer, impact, responsible owner, next checkpoint/date and remaining approved independent work. Do not treat silence or a written suggestion as permission to cross the gate. An unanswered decision blocks newly selected dependent work, not already-approved independent work, Stage 5 research or its mandatory billing lane.
 - If S5 M1 evidence is not ready when S3 M1D/E formats are drafted, prompt Zack and choose wait for particular evidence, parallel draft/probe and revise, or approve the contract with explicit provisional assumptions/gaps and a dated revisit. Do not fabricate external evidence or require all M1A–D research/Stage 5 app completion. M1F/G can proceed on actual prerequisites. After accepted M1D/E, hand formats and evidence back to S5 M2B/C and explicitly bring up S5 M16A/S3 M18A early; do not quietly proceed to M2 assuming measurement is a closeout-only task.
 - Stage 5 M1A creates/verifies private `agentpm-dev/intelligence` before real research. Raw research, participant/contact records, opportunity details, source strategy documents and internal portfolio/decision handoffs remain in that authorized private workspace or private live store; no raw findings, private test data, attachments or private URLs in public cli commits/issues/PRs/logs. Stage 3 receives approved sanitized engineering records, proof/measurement contracts and synthetic fixtures. If the private repo or access is not yet ready, request Zack's help or use approved private local handling; never fall back to public GitHub for real intelligence. Do not move Stage 3 ordinary package/source work out of its existing repos.
-- Review S5 M3 billing timeline (provider-reported March 31, 2027 cessation and suggested mid-Jan start, verify actual provider guidance/current status) at each portfolio checkpoint until verified cutover. M3 is Stage 5's independent responsibility, not a new Stage 3 product milestone and not gated on APDS or flagship releases.
+- Review S5 M3 billing timeline (provider-reported March 31, 2027 cessation and January 4 owner selection for M3A after current authorized work, verify actual provider guidance/current status) at each portfolio checkpoint until verified cutover. M3 is Stage 5's independent responsibility, not a new Stage 3 product milestone and not gated on APDS or flagship releases.
 - For each relevant Stage 3 release ask whether available AgentPM packages/Tools/Skills/SDK/CLI/Runner can immediately provide practical value for S5 real research or enable a meaningful comparison. Provide exact supported version, setup, proof, trust limits and candidate vs released status; Stage 5 M17A–C owns actual dogfooding, not a requirement to force AgentPM use or release a candidate.
 
 ## Release band overview
@@ -61,7 +61,7 @@ For S5 M16A, the date is a real portfolio checkpoint chosen once S5 M2B/S3 M1E a
 | Band 4B | M9A–M9B | Generic existing-runtime MCP imports, scoped discovery, authorization and readiness. | Advance candidate import probes early; config-based 1.0-compatible hardening can release independently. Authored import emission only after applicable 1.1 freeze; no package provenance claim for external tools. |
 | Band 4C | M9C–M9E | Renderable supplied root, legacy fallback and usable generic setup. | Advance real generation/validation candidate probe before Band 3. Release compatible Template/Manager behavior once consumer, artifact and validators supported; if new authored contract required wait for its frozen standard/readers. Cumulative Band 4 integration. |
 | Band 5 | M10A–M10F | First released approachable read-only ordinary Template. | Representative candidate GitHub composition precedes freeze, official released proof requires applicable frozen standard and actual published deps. First released flagship before AgentPM Developer (8), not a blocker for compatible independent Tools/API releases. |
-| Band 6A | M11A–M11D | Secure reusable discovery/inspection/docs API capabilities at current measured operating envelope. | May move earlier after actual auth/trust/appropriate Registry reader prerequisites; use existing compatible endpoints and readers, no Developer-specific API. |
+| Band 6A | M11A–M11D | Secure reusable discovery/inspection/docs API capabilities at current measured operating envelope. | May move earlier after actual auth/trust/appropriate Registry reader prerequisites. Public subset separately releasable only after M11A, proven B-1 and applicable C/D-1 evidence; full Band 6A retains B-2/D-2 and full parent gates. No Developer-specific API. |
 | Band 6B | M11E–M11F | Independent installable discovery, exact manifest/health/docs/standard Tools. | Publish only reviewed independently useful Tools, correct applicable standard/readers and safe actual auth/API from 6A; no need for Developer or Knowledge package. |
 | Band 6C | M12A–M12D | Narrow generic reusable read/search/write/process/conversion/chunking packages. | Review and publish independent ready package clusters in 1.0-compatible form when appropriate; do not hold read-only Tools behind unrelated write/process fixes or frozen 1.1 declarations. Each mutation capability needs actual enforcement claims and tests before its release. |
 | Band 6D | M13A–M13C | Reused Manager lifecycle Tools with guarded optional publication. | Release local author/inspect/install/lint/package Tools when complete; publisher Tool may be independently withheld until actual applicable approval/auth/distributability prerequisites pass. No unreleased authored policy claims. |
@@ -78,7 +78,7 @@ For S5 M16A, the date is a real portfolio checkpoint chosen once S5 M2B/S3 M1E a
 - [ ] Prepare compatible Registry/website/readers first when new writes/manifests would otherwise break; coordinate CLI binary/package manager release, then SDK tags/tests with matching CLI, publish Components in dependency order then Agent/Template. Verify actual pipeline/env and release procedures (no unapproved production). Preserve immutable packages and APDS.
 - [ ] Clean consumer install/run or appropriate real workflow on released versions, exact signed/digest evidence, appropriate cross-platform coverage, docs/Knowledge alignment, screenshots/outputs redacted; record blockers/unverified and roll back or delay when necessary.
 - [ ] Provide Stage 5 version-linked proof or explicit not-a-proof status and handoff; owner signoff. Include reusable AgentPM capability/setup and dogfooding suitability where relevant, strictly distinguish candidate and actually released support; no invented claims. Do not wait for all future bands when independent valuable work is safe.
-- [ ] **Cross-stage selection/coverage (G1–G7):** before selecting the next band/slice prompt Zack to continue/switch/parallelize/defer or plan bounded Stage 4 as evidence warrants (do not just report a recommendation); record decision and private handoff, actual versions, dependencies, owners and next check. Review M18A/S5 M16A dated coverage checkpoint before any relevant exposure, owner-approved unknowns/limitations and S5 M3 billing status until cutover. Already-approved independent work may continue; do not gate unrelated releases or waive any original release/freeze criteria.
+- [ ] **Cross-stage selection/coverage (G1–G7):** before selecting the next band/slice prompt Zack to continue/switch/parallelize/defer or select/qualify bounded Stage 4 work as evidence warrants (do not just report a recommendation); record decision and private handoff, actual versions, dependencies, owners and next check. Review M18A/S5 M16A dated coverage checkpoint before any relevant exposure, owner-approved unknowns/limitations and S5 M3 billing status until cutover. Already-approved independent work may continue; do not gate unrelated releases or waive any original release/freeze criteria.
 
 ## Early enablement: baselines, proof and operating processes
 
@@ -420,6 +420,8 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [ ] Regress old 1.0 and existing fixtures; document contract changes for M2B.
 
+- [ ] **Stage 4 coordination:** Use exact direct/inherited selected Tool graph in native external callers and S4 delegation; verify same-name/multi-version and unsupported cases without host-side re-resolution. Hand supported exact-identity/error evidence to S4 M5E/F.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -447,6 +449,8 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 - [ ] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
 
 - [ ] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
+
+- [ ] **Stage 4 coordination:** Expose actual declared-versus-resolved identity/constraints and supported inspection in Manager/SDK; preserve authorized graph semantics for S4 M2/M5/M7, not a second resolver.
 
 **Verification and handoff**
 
@@ -486,7 +490,7 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [ ] Route any authored entitlement/action/env changes to M6A/M7; don't mutate standard or broad auth redesign.
 
-- [ ] Provide actual reusable auth/credential/third-party trust scope and remaining limits to S5, and G5 discovery/interop readiness. If evidence supports early scoped Stage 4 discovery, identify which relevant M11A–D prerequisites can be advanced under actual contracts; ask Zack whether to plan that work now, not automatically build the Stage 4 MCP service.
+- [ ] Provide actual reusable auth/credential/third-party trust scope and remaining limits to S5, and G5 discovery/interop readiness. If evidence supports early scoped Stage 4 discovery, identify which relevant M11A–D prerequisites can be advanced under actual contracts; ask Zack whether to advance the actual approved prerequisite and S4 receiving slice now, not automatically build the Stage 4 MCP service.
 
 **Approved M1F follow-up tasks**
 
@@ -505,6 +509,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 - [ ] **M1F-FU-09 (TR-01, TR-08, TR-09):** Select the bounded per-Tool enforcement scope using backend longevity, supported APIs, licensing/distribution/signing, privileges and startup evidence. Explicitly assess deprecated macOS sandbox-exec/custom-profile viability. Evaluate useful independently supported control subsets; refuse any unsupported required consumer control and never ship the broad-read diagnostic profile as production isolation. Record approved implementation scope or evidence-backed deferral.
 
 - [ ] **M1F-FU-10 (TR-01, TR-05, TR-08, TR-09):** For the selected implementation or deferral, publish an exact private platform/runtime/backend/control and CLI/SDK/Harness/packaged-Tool-serving coverage matrix with actual positive/negative/setup-failure/cancellation evidence and measured overhead. Carry Linux broad read exceptions and unverified Linux Node/Windows forward until tested. Identify install/build, remote/imported MCP, provider/hook and host authority separately; stopping an operation is not rollback or safe permission to retry.
+
+- [ ] **Stage 4 coordination:** Coordinate S4 M1C dependency acquisition audit with Registry/Manager owner; reproduce root-authorized but denied private direct/transitive dependency (normal/frozen/cache/direct asset where applicable). Fix any actual native bypass in owning slice, verify denial/no successful inconsistent state and authorized regression, or record affected-release blocker; already retained local bytes distinct. Handoff actual host/helper/credential constraints, no future Team sharing or hosted isolation here.
 
 **Verification and handoff**
 
@@ -669,6 +675,8 @@ Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and 
 
 - [ ] Coordinate future input queue safe boundary without injecting current Run.
 
+- [ ] **Stage 4 coordination:** Verify supported external native machine/headless/SDK cancellation/timeout, partial vs terminal actual result and uncertain downstream effects; hand contracts to S4 M5E/F. Refuse unsupported required interaction, never bypass approval.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-07, T-10 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -712,6 +720,8 @@ Requires affected 1A implementation. Keep old provider configurations and expose
 
 - [ ] Test invalid/legacy/no Loop, missing key/model/runtimes, optional vs required, all surfaces and existing preflight JSON; capture before/after.
 
+- [ ] **Stage 4 coordination:** Verify generic exact-package preflight/readiness usable by an external native caller with missing provider/runtime/approval/permission and separate configured provider; no fake Ready or CLI/account gating of public discovery.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-09 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -741,6 +751,8 @@ Requires affected 1A implementation. Keep old provider configurations and expose
 - [ ] Test fresh non-Developer packages/local scope, invalid reference, existing config refusal, user overrides and missing credentials, TUI/headless/SDK selection.
 
 - [ ] Record command/flags, docs editorial decision and evidence normal consumption.
+
+- [ ] **Stage 4 coordination:** Record supported native configuration authoring and explicit workspace/provider/model selection for external delegation, preserving unrelated app/global config and credentials; S4 owns host setup and separate capability workspace UX.
 
 **Verification and handoff**
 
@@ -789,7 +801,7 @@ After provider/readiness prerequisites for supported configurations. This is cum
 
 - [ ] Compare source baseline and real setup effort, positive/failure/cancel evidence, matching CLI/SDK and prior version support.
 
-- [ ] G4: before selecting next stage work, bring actual configuration/readiness proof, Stage 5 B1 progress and useful AgentPM dogfood candidates to Zack. Explicitly ask whether this is the right point to begin bounded Stage 4 planning (or earlier blocker already prompted), advance a dependency or stay in 3/5; record reason and revisit. Review early collection coverage/date for affected exposure.
+- [ ] G4: before selecting next stage work, bring actual configuration/readiness proof, Stage 5 B1 progress and useful AgentPM dogfood candidates to Zack. Explicitly ask which approved Stage 4 slice is warranted now by evidence and dependencies (or whether to defer), advance a dependency or stay in 3/5; record reason and revisit. Review early collection coverage/date for affected exposure.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
@@ -917,6 +929,8 @@ After provider/readiness prerequisites for supported configurations. This is cum
 
 - [ ] Test config/CLI precedence, unique stable IDs/status and report/trace references; update parity docs and limitations. Human vs machine output M5A.
 
+- [ ] **Stage 4 coordination:** Record isolated external machine/headless/SDK caller context and explicit resume scope for S4 delegation; no unapproved host conversation or Memory transfer.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-14 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -960,6 +974,8 @@ Release only if continuation is usable on ordinary Agents with correct privacy/s
 
 - [ ] Record candidate authored presentation needs for M6A and M7B; demonstrate human vs machine same Run semantics.
 
+- [ ] **Stage 4 coordination:** Use existing canonical machine terminal/partial/failed/canceled/approval-required output for S4 native delegation rather than process exit or human prose; share version/limitations.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-15 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -989,6 +1005,8 @@ Release only if continuation is usable on ordinary Agents with correct privacy/s
 - [ ] Test queue order/duplicate/clear, active cancellation/error, restart/missing reply, wrong Conversation, clarification then answer and denial; no side effect twice.
 
 - [ ] Document extension point for future safe-boundary injection without implementing live steering.
+
+- [ ] **Stage 4 coordination:** Verify external callers preserve human approval/clarification and safe queue/cancellation boundaries; refuse unsupported required interaction, no synthetic user approval.
 
 **Verification and handoff**
 
@@ -1112,13 +1130,13 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] M1B-approved H1–H8 scenario results against M1A baseline, complete multi-Run task and explicit restart without restating relevant context; privacy and cross-surface regression.
 
-- [ ] G5: prompt Zack based on actual interaction/bridge usability, S5 B2/C1 evidence and current Adoption Blockers; ask whether to start/refine bounded Stage 4 planning, advance needed S3 capability, continue Stage 3 candidate work or defer. Reconcile relevant evidence before M6A/M7 without diluting H1–H8 or APDS freeze.
+- [ ] G5: prompt Zack based on actual interaction/bridge usability, S5 B2/C1 evidence and current Adoption Blockers; ask which approved Stage 4 slice or dependency to advance/refine, advance needed S3 capability, continue Stage 3 candidate work or defer. Reconcile relevant evidence before M6A/M7 without diluting H1–H8 or APDS freeze.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
 ## Milestone 6: APDS 1.1.0 candidate and multi-version consumers
 
-**G5 — before starting M6A / M7 authored-contract work:** inspect actual Stage 5 discovery/interop/authoring evidence and previous portfolio decisions, prompt Zack whether to start/continue Stage 4 planning, refine approved Stage 3 candidate scope, or defer with rationale. Distinguish proven needed authored behavior, pure Runner/Manager concerns and speculative Stage 4 work; preserve the existing freeze requirements. This is not a dependency on Stage 4 planning completion.
+**G5 — before starting M6A / M7 authored-contract work:** inspect actual Stage 5 discovery/interop/authoring evidence and previous portfolio decisions, prompt Zack to review actual authored needs from approved Stage 4 scope, choose an evidenced candidate refinement or defer with rationale. Distinguish proven needed authored behavior, pure Runner/Manager concerns and speculative Stage 4 work; preserve the existing freeze requirements. This is not a dependency on Stage 4 planning completion.
 
 ### M6A: Versioned normative decision record
 
@@ -1169,6 +1187,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 **Approved M1G clarification tasks**
 
 - [ ] **M1G-FU-08 (CF-01–22):** Classify each ledger row as an approved required authored need, a conditional adoption/exclusion decision, or an implementation-boundary proof, with consumer-specific verification responsibilities. Website inspection and Registry validation are not runtime execution. Keep separately unapproved future enhancements out of automatic freeze blockers, while resolving all approved normative needs and conditional decisions before freeze; a later adopted normative change reopens affected evidence through change-control.
+
+- [ ] **Stage 4 coordination:** Review actual S4 M1/M2/M5–7 authored-contract needs with the native owner before candidate selection/ledger closure; record existing 1.0-compatible alternatives and any actual affected authoring/readers. No new kind or speculative export/import contract; full M6D still needed where multi-standard.
 
 **Verification and handoff**
 
@@ -1518,6 +1538,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] **M1G-FU-05 (CF-10/13):** Define and test how mutable local source/content changes re-evaluate or invalidate affected scoped persistent grants and contextual authorization even when manifest name/version is unchanged. An unchanged version or lock identity cannot authorize materially changed local behavior; coordinate fingerprints and stale evidence with M8A and the actual execution boundary.
 
+- [ ] **Stage 4 coordination:** Check actual external-call/bridge protection needs before conditional declaration/grant decision; if required controls cannot be enforced, refuse instead of exporting weaker semantics. No speculative S4 candidate triggers APDS expansion.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-20, T-05, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1556,6 +1578,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] **M1F-FU-17 (TR-07, TR-10):** Evaluate deterministic input-dependent action approval against the selected Manager/consumer grants: read/write or unknown actions, changed arguments/material and optional-capability denial. If adopted, prove blocked unauthorized effects and fresh decisions on changed inputs; otherwise record the evidence-backed conditional exclusion. Socket permission and a model description do not establish remote authorization, and uncertain interruption must not trigger blind retries.
 
+- [ ] **Stage 4 coordination:** Reconcile actual external delegation approval/interaction requirements with existing conditional action-policy decision, preserve native safeguards and freeze ledger.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-20, T-05 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1589,6 +1613,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 **Approved M1G clarification tasks**
 
 - [ ] **M1G-FU-07 (CF-15/16):** If portable MCP requirements are adopted, verify different consumer-approved connections can satisfy the same declared capability need. Package requirements must not force server selection, launch commands, credentials, extra Tool exposure or read/write authority; preserve independent consumer configuration/authorization and config-only alternatives.
+
+- [ ] **Stage 4 coordination:** Separate real authored MCP capability need from consumer Harness config/hosted read-only discovery and local whole-Agent invocation; no automatic external server software provisioning.
 
 **Verification and handoff**
 
@@ -1707,6 +1733,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 
 - [ ] **M1G-FU-04 (CF-12/13):** Change a local Tool implementation without changing its manifest version and test content/source-based lock freshness and verification invalidation. Make the changed state visible to Manager/SDK/Runner and subsequent Developer Runs; return affected grant/approval requirements to M7E. Distinguish unchanged version from unchanged artifact without inventing normative APDS fingerprint fields.
 
+- [ ] **Stage 4 coordination:** Record ordinary local/root/manifest/lock graph constraints reusable by S4 import planning; explicitly distinguish supported multi-manifest selection from unknown full lifecycle, no second resolver.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-21, T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1734,6 +1762,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 - [ ] Verify failed dependency prep and wrong platform/provider do not silently report ready, no unnecessary login for all-local graph; remote deps may need actual network/auth.
 
 - [ ] Record generated file/build contracts and how clean clone prepares, split executable vs generated artifact PRs if warranted.
+
+- [ ] **Stage 4 coordination:** Hand native preparation/target/permission and source/runtime failure contract to S4 guided import; no executing untrusted input merely to analyze it.
 
 **Verification and handoff**
 
@@ -1763,6 +1793,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 
 - [ ] Run real local multi-kind representative Agent incl metadata/services appropriate, not fake Registry publish, trace/report exact source; update freeze ledger.
 
+- [ ] **Stage 4 coordination:** Prove native unpublished graph execution and exact identity useful for S4 import/delegation; supported current-standard simple import can be independently verified without new local composition features.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-21, T-06, T-09 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1790,6 +1822,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 - [ ] Test older reader/CLI compatibility or explicit minimum-level errors, local path relocation/lock and no fake Registry digest/provenance.
 
 - [ ] Record supported surface limitations and SDK release ordering with CLI.
+
+- [ ] **Stage 4 coordination:** Document native SDK loading/inspection vs actual execution on local supported graph for S4 bridge; no framework-specific SDK path.
 
 **Verification and handoff**
 
@@ -1823,6 +1857,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 
 - [ ] Document local-to-publish flow and actual CLI flags/results for lifecycle Tools, candidate probe before freeze.
 
+- [ ] **Stage 4 coordination:** Expose ordinary local-to-publish ordering, source/ref/rights and validation evidence to S4 M6; local preparation not consent to publish.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-21, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1850,6 +1886,8 @@ M6–7 are candidate implementation/readiness checkpoints, not public 1.1.0 rele
 - [ ] Compare setup complexity against baseline and stage claims, actual code/output/tests and explicit unsupported cases.
 
 - [ ] Provide reproducible local test fixture, candidate freeze evidence and Band 4 proof; no proof from files merely present.
+
+- [ ] **Stage 4 coordination:** Hand reproducible local proof, actual supported root/graph constraints and immutable publish path to S4 importer/pilot; no mandatory full repository conversion.
 
 **Verification and handoff**
 
@@ -1894,6 +1932,8 @@ Advance candidate probes before freeze. Release 1.0-compatible Manager/Runner/SD
 
 - [ ] Record supported compatibility matrix, exact proposed fixes/readiness and real authorized read probe for M9B/M10; evaluate conditional inputs before freeze.
 
+- [ ] **Stage 4 coordination:** Capture compatible MCP transport/endpoint substitution, exact origin and trust/credential constraints for S4 external ingress; distinguish existing Tool MCP from selected complete-Agent adapter and hosted public discovery.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-23 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1926,6 +1966,8 @@ Advance candidate probes before freeze. Release 1.0-compatible Manager/Runner/SD
 
 - [ ] Smoke real authorized read current server within permission where available; candidate authored import probe and supported limitations.
 
+- [ ] **Stage 4 coordination:** Verify actual manual external server provisioning, missing/denied/incompatible credential/config/transport failure and existing Tool export regression; share native trust evidence with S4, do not auto-download/run external server software.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-23, T-05, T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -1943,7 +1985,7 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 
 - [ ] Actual authorized external read where supported and verified failure/recovery; clear compatibility and residual trust.
 
-- [ ] G6: share verified external MCP consumption and permission/credential limits to Stage 5 and candidate Stage 4 planning. Ask Zack whether to prioritize any scoped interop/discovery follow-up or independent proof; do not imply consumption proves an AgentPM discovery MCP service exists.
+- [ ] G6: share verified external MCP consumption and permission/credential limits to Stage 5 and the approved Stage 4 plan. Ask Zack whether to prioritize any scoped interop/discovery follow-up or independent proof; do not imply consumption proves an AgentPM discovery MCP service exists.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
@@ -1981,6 +2023,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 
 - [ ] Exercise real candidate generated workspace before APDS freeze and record actual validation/consumer proof; after tag verify frozen released artifact.
 
+- [ ] **Stage 4 coordination:** Verify generated ordinary Template has expected rendered files/graph and does not automatically download/install/execute external MCP server code or provision paid infrastructure; note manual requirements and deliberate consumer setup.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-22, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2008,6 +2052,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 - [ ] Test new provided-root and synth templates with model/credential missing and correct service, normal install/preflight/Run separately, no silent overwrite existing config.
 
 - [ ] Measure minimal real steps and record exact paths/commands, GitHub/Developer prerequisite handoff.
+
+- [ ] **Stage 4 coordination:** Prove manual supported external provision and consumer-selected compatible endpoint/credentials with native Harness after generation; test missing/denied config and no unsafe automatic setup, share actual readiness with S4.
 
 **Verification and handoff**
 
@@ -2038,6 +2084,8 @@ Advance candidate import probes early; config-based 1.0-compatible hardening can
 - [ ] Complete candidate probes for local/Template/MCP and update freeze ledger, rerun independent validators/readers if candidate changed.
 
 - [ ] Run band integration checks and owner editorial/clean consumer smoke when released.
+
+- [ ] **Stage 4 coordination:** Return actual generated workspace/role/consumer configuration, compatibility/negative and useful native outcome evidence to S4 import and Template handoffs; no extra format.
 
 **Verification and handoff**
 
@@ -2170,6 +2218,8 @@ Advance real generation/validation candidate probe before Band 3. Release compat
 
 - [ ] Prepare reviewed official @integrations identity and version, publish after Component deps and freeze; record exact rendered/packaged graph.
 
+- [ ] **Stage 4 coordination:** Use ordinary Template with explicit manual external MCP server requirements, appropriate substitutable consumer Harness config and actual Components; never auto-provision external software.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-24, T-22, T-23 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2197,6 +2247,8 @@ Advance real generation/validation candidate probe before Band 3. Release compat
 - [ ] Attempt denied write/capability absent/unknown server/error in controlled fixture, validate failure/clarification and actual result/presentation status.
 
 - [ ] Capture sanitized exact package versions/APDS/API model and usage, real result/limits, owner check; if unavailable explicit blocked or approved narrowed claim.
+
+- [ ] **Stage 4 coordination:** Verify clean generation does not autoinstall/execute external server; actual authorized manual provision, compatible alternative endpoint where supported, failure/denial and useful job proof.
 
 **Verification and handoff**
 
@@ -2228,6 +2280,8 @@ Advance real generation/validation candidate probe before Band 3. Release compat
 
 - [ ] Apply the M1B-approved real-model rubric, expected outcomes, attempt ceilings and costs. Record each attempt, including failures, and meaningful H1–H8 checks relevant to actual released GitHub use; report against the approved values, not a new weaker threshold.
 
+- [ ] **Stage 4 coordination:** Record explicit M10F/Band 5 done/tested/proven and Zack-approved gate before any additional official S4 MCP Template implementation/publication. Provide real job/outcome, dependency/ordinary Template, manual provisioning, consumer endpoint choice, failure/maintenance proof. S4 owns additional useful job and proof; prior research/existing verified curation is allowed.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-24, T-34 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2237,6 +2291,8 @@ Advance real generation/validation candidate probe before Band 3. Release compat
 - [ ] **Exit gate:** Band 5 proof record and Stage 5 handoff; GitHub first official flagship. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 ## Release Band 5: GitHub MCP-backed flagship proof
+
+This actual done/tested/proven and Zack-approved M10F/Band 5 gate is the prerequisite for any additional official S4 MCP integration implementation/publication. Existing verified integration curation and research can precede it; do not gate unrelated S4 work.
 
 Representative candidate GitHub composition precedes freeze, official released proof requires applicable frozen standard and actual published deps. First released flagship before AgentPM Developer (8), not a blocker for compatible independent Tools/API releases.
 
@@ -2273,7 +2329,7 @@ Representative candidate GitHub composition precedes freeze, official released p
 
 - [ ] Record implementation paths, actual response/permission examples and negative fixture for M11B/E.
 
-- [ ] G5: review actual credential/auth readiness from S3 M2C and S5 discovery/organization/interop evidence; identify smallest compatible public/scoped-auth API prerequisites useful to Stage 4 planning. Prompt Zack about advancing relevant M11A–D work ahead of other bands if appropriate, subject to each actual dependency. No external MCP server implementation in Stage 3.
+- [ ] G5: review actual credential/auth readiness from S3 M2C and S5 discovery/organization/interop evidence; identify smallest compatible public/scoped-auth API prerequisites useful to the approved Stage 4 path. Prompt Zack about advancing relevant M11A–D work ahead of other bands if appropriate, subject to each actual dependency. No external MCP server implementation in Stage 3.
 
 **Approved M1F follow-up tasks**
 
@@ -2282,6 +2338,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 - [ ] **M1F-FU-18 (TR-03, TR-10):** Use actual M2C helper/environment findings to select generic out-of-model credential resolution for Registry Tools and consuming hosts. Verify public/private and read-versus-publish authority using controlled credentials, without distributing the website internal proxy key or placing PATs in model inputs/command arguments; document separate process/MCP trust assumptions.
 
 - [ ] **M1F-FU-19 (TR-04, TR-10):** Integrate the M2C credential-safe diagnostic contract with controlled missing/wrong/revoked/rotated credential failures and least-grant cases. Verify secrets do not reach applicable Tool/service errors, logs, failure artifacts, reports or host output; preserve authorized useful diagnostics and hand concrete authentication/cache/operating-envelope test requirements to the owning M11 slices.
+
+- [ ] **Stage 4 coordination:** With S4 M1D/M2A, confirm actual M1F/M2C trust/auth, current anonymous public and explicitly invalid/expired/revoked credential rejection for the new shared surface; private scoped auth/namespace, read/publish separation, no host/website secret. CLI device auth not remote MCP auth. Review proposed B-1/D-1 independence and owner before advancing, or retain original prerequisites.
 
 **Verification and handoff**
 
@@ -2296,6 +2354,17 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 > **Scope note:** Reuse current search/detail/health endpoints, extend justified contracts, auth/visibility/filter/source semantics; selected exact identity and evidence; independently test API. Harden existing discovery/inspection APIs only as necessary; no dedicated Developer API or reshaping search UI unnecessarily.
 >
 > **Dependencies:** M11A,M6D. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25, D06 / S3-AC-06 / T-06 / R-06.
+
+**Proposed independently reviewable sub-slices (D25; S3-AC-25; T-25; R-25):** The dependency line above is the full parent gate. At actual M11A/S4 M1D source review, Zack and Claude must verify the following split, native owner and evidence before relying on it; if existing released endpoints suffice, record the approved verified path instead of duplicating them. Otherwise retain M6D.
+
+| Sub-slice | Actual prerequisites | Scoped deliverable |
+|---|---|---|
+| M11B-1 (public current-standard subset) | M11A (including actual M1F/M2C); demonstrable independence from M6D based on actual 1.0 readers/route/metadata semantics, not assumed | Existing or minimally hardened public discovery and exact inspection, permitted identity/declared dependencies and provenance, bounds/errors, strict invalid supplied auth and old client regression; no private or multi-standard claim. |
+| M11B-2 (full remaining API scope) | M11A and M6D (plus actual B-1 evidence if split approved) | Remaining original required multi-standard/authorized public/private API and graph/cache/compatibility tests. |
+
+- [ ] Record actual B-1 source/DTO/reader independence or explicit no-split decision, scope/owner and linked review. Test no unpublished reader or M6D dependence; retain full M6D obligation and all original tasks.
+- [ ] If approved, prove actual public B-1 API/permission/identity and legacy website/consumer cases on supported released standard; hand scoped evidence to M11D-1/S4 M2A. Do not mark M11B complete or private/multi-standard ready merely from B-1.
+- [ ] Complete B-2 under original M6D prerequisite and review both children/full parent integration, or complete original unsplit M11B. Record readiness/releases independently.
 
 **Implementation checklist**
 
@@ -2339,6 +2408,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 - [ ] Record actual versioned endpoints/DTOs and example citations, prior probe gaps and rate limits M11D.
 
+- [ ] **Stage 4 coordination:** Identify exact independently supported public docs/standard source, version/link/error and bounded retrieval needed by S4 bootstrap; label retrieved content untrusted, test misleading README/docs control without privileged authority. Actual relevant C evidence required for D-1; full C retained, no new separate docs store or full Developer prerequisite.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-26, T-25 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2352,6 +2423,17 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 > **Scope note:** Measure existing Render 0.5 CPU/512 MB instance, Gunicorn concurrency, caching and request/latency/resource/failure limits; optimize or explicitly justify capacity change; no assumed paid upgrade. Bound resource envelope on current low-cost hosting; no paid scaling or unapproved production stress.
 >
 > **Dependencies:** M11B,M11C. **Binding requirements:** D25 / S3-AC-25 / T-25 / R-25.
+
+**Proposed sub-slices (D25; S3-AC-25; T-25; R-25):** The dependency line above remains the full parent. Actual early public operating envelope is not just a plan or schema.
+
+| Sub-slice | Actual prerequisites | Scoped deliverable |
+|---|---|---|
+| M11D-1 (public envelope) | M11A actual authorization, approved verified M11B-1 or supported equivalent, actual M11C public docs endpoints used by released path | Real current-standard endpoint/docs calls, bounded payload/cache/timeout/rate/error and measured approved operating envelope, actual compatible clients and read-only auth proof; no private or full 6A claim. |
+| M11D-2 (full envelope) | Full M11B/C and relevant D-1 evidence if split approved | Original representative full authorized Registry/docs Tool fanout and private cache/revocation/error/resource envelope. |
+
+- [ ] Measure actual D-1 public endpoint/docs workload, auth and invalid-token/no-private-leak cases, bounded limits and old-client compatibility. Document exact supported 1.0 scope, tested resource constraints and approval; no paid scale or release from unverified prerequisites.
+- [ ] Hand actual released-compatible B-1/D-1 plus relevant C/A proof to S4 M2A/M4A; require review/owner actual release authorization, not just intended existence. Withhold affected R1 scope if prerequisites unmet; S4 private/hybrid/full Developer not required for independent public scope.
+- [ ] Complete full D-2/B/C envelope and original checks (or unsplit M11D). Full M11D/Band 6A cannot be marked complete on D-1 alone.
 
 **Implementation checklist**
 
@@ -2381,14 +2463,16 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 ## Release Band 6A: Registry/docs API and out-of-band auth
 
-May move earlier after actual auth/trust/appropriate Registry reader prerequisites; use existing compatible endpoints and readers, no Developer-specific API.
+**Optional public sub-release, not full 6A:** reviewed independent M11A + M11B-1 + relevant M11C + M11D-1, actual released-contract evidence and owner approval. S4 R1 can use only the verified current-standard public scope, not private/hybrid or full multi-standard claims. Full 6A still requires all original parent gates and required children; no added public release quota.
+
+May move earlier after actual auth/trust/appropriate Registry reader prerequisites. Public subset separately releasable only after M11A, proven B-1 and applicable C/D-1 evidence; full Band 6A retains B-2/D-2 and full parent gates. No Developer-specific API.
 
 
 - [ ] Actual public/private auth and per-principal/cache isolation, exact versions/docs source and structured errors/rate; no model PAT/internal key.
 
 - [ ] Safe measured operating envelope on current resource constraints, no paid upgrade without Zack; old API/website consumers and docs compatibility.
 
-- [ ] G5: report actual M2C and relevant M11A–D auth/API interfaces, reader/security/operating envelope to Zack and Stage 5. Ask whether to approve narrow Stage 4 discovery MCP/Skills or hybrid-search planning (or defer); Stage 4 planning may be earlier than full 6A, but implementation/use requires the actual needed prerequisites. No blanket requirement for all M11 work or Stage 3 completion.
+- [ ] G5: report actual M2C and relevant M11A–D auth/API interfaces, reader/security/operating envelope to Zack and Stage 5. Ask which approved Stage 4 receiving slice to select or defer, including independently verified public R1 prerequisite; Stage 4 R1 may precede full 6A if current-standard public seam is actually verified/released; other paths need their actual prerequisites. No blanket requirement for all M11 work or Stage 3 completion.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
@@ -2413,6 +2497,8 @@ May move earlier after actual auth/trust/appropriate Registry reader prerequisit
 - [ ] Use actual allowed Registry endpoints in independent CLI/SDK exercise without Developer/Knowledge, exact selected result and limitation.
 
 - [ ] Validate/package/review README/license/runtime and prepare official version/order, no synthetic published refs.
+
+- [ ] **Stage 4 coordination:** Reuse actual approved native search/inspection API and identity/auth contract from B/D; coordinate S4 compact projection/permission/ranking and journey interfaces once, no separate indexes or server install recommendation. Early R1 need not wait for packaged Tools/full 6B; retain full S3 Tool work and dependencies.
 
 **Verification and handoff**
 
@@ -2441,6 +2527,8 @@ May move earlier after actual auth/trust/appropriate Registry reader prerequisit
 - [ ] Package/review exact versions and independently useful README/runtime/source links; actual retrieved content verified rather than mere related hit.
 
 - [ ] Deliver precise contracts and retrieval usage evidence for M14F and Developer Skill design.
+
+- [ ] **Stage 4 coordination:** Reuse actual exact docs/standard APIs and D envelope; shared versioned sources for S4 bootstrap and M14, retrieved source untrusted; no vector or CLI prerequisite for external MCP's public discovery. Retain S3 full Tool publication gate.
 
 **Verification and handoff**
 
@@ -2832,6 +2920,8 @@ Cumulative Band 6 integration. Publish independently ready packages with support
 
 - [ ] Validate packaged artifacts/README/test evidence, reviewed dependencies and publication after gate.
 
+- [ ] **Stage 4 coordination:** Use a shared versioned canonical authoring procedure source with S4; preserve current-standard independent usage and actual Agent/Loop/Profile semantics; no duplicate host instructions.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-29, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2862,6 +2952,8 @@ Cumulative Band 6 integration. Publish independently ready packages with support
 
 - [ ] Package/test and prepare exact reusable identities, independent use by other authoring Agents.
 
+- [ ] **Stage 4 coordination:** Share Tool/Skill/Template ordinary source and authoring guidance for S4 on-demand/native projections and import; distinct author instructions vs retrieved untrusted package content.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-29, T-22, T-27 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -2889,6 +2981,8 @@ Cumulative Band 6 integration. Publish independently ready packages with support
 - [ ] Use actual CLI/Tool contracts M13E and test authored Knowledge build/query and native Memory fixture valid/invalid, matching vs mismatch/missing provider.
 
 - [ ] Keep read/procedure from write-capable tools by appropriate binding, independently usable outside Developer; verify exact version/reference links and package conformance.
+
+- [ ] **Stage 4 coordination:** Share Knowledge/Memory procedures and real Context/Vector limitations with S4; no runtime-state migration or assumed vector setup.
 
 **Verification and handoff**
 
@@ -2919,6 +3013,8 @@ Cumulative Band 6 integration. Publish independently ready packages with support
 - [ ] Map expected stage/phase/capability and inherited write scope, split broadly helpful instructions from actions if needed; never global mutation Tool just for instruction.
 
 - [ ] Verify independently from Developer with representative workflows and contrary request/denied scope, package and exact tested source references.
+
+- [ ] **Stage 4 coordination:** Share recognition, bounded discover/refine/inspect/no-fit, native readiness/app vs capability scope, optional local/private/public contribution and separate publish consent with S4 M4B. M14 owns ordinary Skills and shared source; S4 owns independently obtainable no-CLI bootstrap/host adapters, verification/distribution. Release a verified compatible subset early if useful; no dependency on full Developer or all host integrations.
 
 **Verification and handoff**
 
@@ -3191,6 +3287,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 
 - [ ] Evaluate source/answer correctness and usefulness via rubric, actual records of attempts/failures/cost; prepare repeat evaluation M17A.
 
+- [ ] **Stage 4 coordination:** Use same current authoritative source and appropriate discovery/no-fit guidance as external bootstrap; Developer optional for deeper specialized help; test ordinary native machine/headless and no forced installation/publish.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-32, T-26 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3221,6 +3319,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 
 - [ ] Record verification paths and graph/exact source, repeat rubric M17A, no fake archive/publish claims.
 
+- [ ] **Stage 4 coordination:** Teach actual native scoped authoring and package/install/verify, recognize useful reuse, no DIY locks/API publish; S4 external bootstrap and import paths reuse these procedures rather than reinvent lifecycle.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-32, T-21, T-28 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3248,6 +3348,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 - [ ] Test stale prior context, missing dependency/secret/unknown source, wrong package version, denial/no change and interrupt; no unintended publish.
 
 - [ ] Deliver before/after exact evidence, maintenance advice and next action, actual model attempts/cost and rubric for M17A.
+
+- [ ] **Stage 4 coordination:** Identify permitted incremental native maintenance/bridge vs unsupported migration, actual local source and exact graph; hand off external use limits to S4, not a new migration engine.
 
 **Verification and handoff**
 
@@ -3279,6 +3381,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 
 - [ ] Capture actual later request route/edge payload and phase visibility, engine trace/Memory current-state proof and user-facing result, candidate probe before freeze where necessary.
 
+- [ ] **Stage 4 coordination:** Share ordinary explicit reviewed publishable moment and rights/version/namespace/visibility consent with S4; decline/no auth = valid local outcome. No dormant claim or sharing shortcut.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-33, T-31, T-20 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3306,6 +3410,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 - [ ] Test clean workspace install graph and generated config, no overwrite existing, wrong model/key/unready runtime and missing embedding fallback Learn, TUI/headless/host as applicable.
 
 - [ ] Zack product check setup effort compared to ordinary other Agents, approve exact package namespace/names and entrypoint copy, no automatic website launch.
+
+- [ ] **Stage 4 coordination:** Share exact released official install/device-auth/readiness and config evidence with S4 setup/education; public discovery does not require Developer/CLI/account and no auto download/config/upgrade.
 
 **Verification and handoff**
 
@@ -3399,6 +3505,8 @@ M15A/B plus representative M16A candidate actual ordinary Agent graph are freeze
 
 - [ ] Record final outcome against the same approved M1B rubric, relevant Harness acceptance evidence, failed or unavailable attempts and any approved change to thresholds or claim. All three journeys retain equal acceptance weight.
 
+- [ ] **Stage 4 coordination:** Hand S4/S5 evidence-backed entry paths, source/setup requirements, current release scope, useful no-result next steps and exact proof assets; optional Developer invocation rather than prerequisite to R1. Reuse S4 scenarios, no duplicate visual portfolio.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-33, T-34, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3464,6 +3572,8 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 - [ ] Verify optional/nonblocking collection does not add a critical-path network dependency or slow local execution beyond owner-agreed measured tolerance. Exercise collection disabled, offline/unavailable and failure scenarios, with relevant baseline comparison and existing event counts unchanged unless explicitly approved. Hand only authorized minimal aggregates/events and versioned dictionary/coverage to Stage 5; no production DB dump or private payloads into public repo.
 
+- [ ] **Stage 4 coordination:** At the already-agreed Jan 2, 2027 or earlier affected exposure G3 review, coordinate S5 M16A and S4 M1D/D06: GAP-01–03 actual coverage/retention/purpose, GAP-08 unknown and GAP-04/07 later reviews unchanged. Approve optional minimal search journey/outcome collection separately or keep local proof/not-collected; absent event is unknown, not forced abandonment, and no raw/private query or prompt.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-04 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3524,6 +3634,8 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 - [ ] Deliver Stage 5 proof records/assets and limits, differentiate observed product proof from actual market response.
 
+- [ ] **Stage 4 coordination:** Reuse actual version-linked S3 proof/SKU/refresh catalog for S4 before/after standalone/progressive scenario assets and S5 neutral learning. Distinguish illustrative, actual verified/released, founder and external use; no bogus comparative timing or security claim. S4 owns scenario selection/assets.
+
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-34, T-02 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
@@ -3578,11 +3690,13 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 - [ ] Include exact actual tests/fixtures and behavior, unresolved issues and required semantics for future import/export/migration and other APDS/Runner/registry support; no pretend lossless if runtime-specific.
 
-- [ ] Capture candidate decisions/conditional exclusions/trust constraints/credentials/consent; proposals for external AgentPM MCP integration as future work, not implement here.
+- [ ] Capture candidate decisions/conditional exclusions/trust constraints/credentials/consent; actual approved Stage 4 hosted discovery/Skill and native bridge interfaces/limitations, not implement here.
 
 - [ ] Provide bounded Stage 4 suggestions with ownership, evidence/links and open questions for Planner/Zack; Codex/Claude can use without chat.
 
-- [ ] Consolidate prior G4/G5/G6 Stage 4 planning decisions and actual evidence, including approved earlier companion specs/work if any. M19B is the final handoff, not the earliest permissible time to plan or implement owner-approved scoped Stage 4; do not force waiting for M17B to begin planning. Record actual dependencies, proof limits and remaining questions, no implicit new work.
+- [ ] Consolidate prior G4/G5/G6 Stage 4 planning decisions and actual evidence, including approved earlier companion specs/work if any. M19B is the final handoff, not a prerequisite to already-approved scoped Stage 4 use; do not force waiting for M17B to begin implementation. Record actual dependencies, proof limits and remaining questions, no implicit new work.
+
+- [ ] **Stage 4 coordination:** Link current S4 approved core/candidate IDs and R0–R6, actual native contracts with owner/dependencies and independently usable prior evidence, semantic loss and unresolved blockers. Distinguish real role (reader/bridge/export/Runner), no full S4 or 1.1 prerequisite to already qualified supported current-standard work, no dormant activation or adapter code.
 
 **Verification and handoff**
 
@@ -3614,6 +3728,8 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 - [ ] Claude review actual facts, Zack owner acceptance and ongoing process independently of Stage 3 end.
 
 - [ ] Consolidate early version-linked proof, M1D/E/M18A/M18B handoffs and decisions already exchanged at G1–G7; demonstrate usable private-to-public sanitization, actual source status and measurement unknowns, reusable capability dogfood evidence/limitations and next priority. Verify private intelligence repo/storage ownership and access for ongoing records, not public research dumps.
+
+- [ ] **Stage 4 coordination:** Reconcile actual shared G1–G7, S5 research/coverage/billing lane and S4 scope/owner handoffs. Record proof versions, privacy/unknowns, released versus candidate, qualified next choice; no duplicate work routing, all-stage wait or automatic outreach.
 
 **Verification and handoff**
 
