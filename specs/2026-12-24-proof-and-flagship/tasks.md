@@ -18,7 +18,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 
 ## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
-This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md) in Stage 3 terms; **not a new dependency graph or fixed calendar**. [Stage 5 tasks](../2026-12-26-marketing-learning/tasks.md) and Stage 4 use the same approved guide after companion amendments #156 and #157; verify actual working revisions before selection. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–G and early enablement remain closed.
+This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md) in Stage 3 terms; **not a new dependency graph or fixed calendar**. [Stage 5 tasks](../2026-12-26-marketing-learning/tasks.md) and Stage 4 use the same approved guide after companion amendments #156 and #157; verify actual working revisions before selection. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–G and early enablement remain closed. Practical next-work sequencing context: [Stage 3/4/5 sequencing companion](../stage-3-4-5-sequencing.md); **planning companion only — binding requirements, tasks, verification and review remain in each stage's four-file set**.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|

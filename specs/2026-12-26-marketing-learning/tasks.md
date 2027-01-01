@@ -20,7 +20,7 @@ Stage 5: Category Marketing, User Learning, Early Channel Building & Atomic-Netw
 
 ## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
-This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md), aligned with [Stage 3 tasks](../2026-12-24-proof-and-flagship/tasks.md); **not a new dependency graph or fixed calendar**. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–D, M2A–C and A1/A2 remain closed; the records in those sections are historical, not instructions to reopen planning. The Stage 3 coordination amendment and Stage 4 plan are approved; actual work selection, dormant activation, and real actions retain their own gates.
+This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md), aligned with [Stage 3 tasks](../2026-12-24-proof-and-flagship/tasks.md); **not a new dependency graph or fixed calendar**. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–D, M2A–C and A1/A2 remain closed; the records in those sections are historical, not instructions to reopen planning. The Stage 3 coordination amendment and Stage 4 plan are approved; actual work selection, dormant activation, and real actions retain their own gates. Practical next-work sequencing context: [Stage 3/4/5 sequencing companion](../stage-3-4-5-sequencing.md); **planning companion only — binding requirements, tasks, verification and review remain in each stage's four-file set**.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|
