@@ -55,11 +55,11 @@ The binding scope is this spec and mapped AC/T/R, with progress in tasks. The St
 | test-plan.md | 9fa51b3fbe209d9b49bc126687be56c5e507e573 | 90e8b15c6f5f5b38f58e346dd738813618d872b1 |
 | review-checklist.md | 0f56d7851fed93ed22d484f6ad2f1a75aceb36a7 | 9673f9f53d2699f2844188d679bc4582d2eefa0a |
 
-**Post-amendment planning pins — final coordination review (2026-12-31, America/Denver).** The approved planning source is `agentpm-dev/cli:feature/marketing-learning`; reviewed merged base [070fd6cb60fc1eab33ceaf1a87cf642bba922ebe](https://github.com/agentpm-dev/cli/commit/070fd6cb60fc1eab33ceaf1a87cf642bba922ebe) contains #156 and #157. The table below identifies the companion blobs in the final coordination amendment (weekly/event cadence reconciliation included). At review, main still contained the historical S3/S5 planning generation and not the S4 four-file set. Do not read that stale planning generation as the newly approved scope. This is planning evidence, not native implementation or production verification.
+**Post-amendment planning pins — final coordination review (2026-12-31, America/Denver).** The approved planning source is `agentpm-dev/cli:feature/marketing-learning`; reviewed merged base [070fd6cb60fc1eab33ceaf1a87cf642bba922ebe](https://github.com/agentpm-dev/cli/commit/070fd6cb60fc1eab33ceaf1a87cf642bba922ebe) contains #156 and #157; follow-up [f1e2e9925ef5852e5b1d5990d513f268a0ec3a02](https://github.com/agentpm-dev/cli/commit/f1e2e9925ef5852e5b1d5990d513f268a0ec3a02) clarifies dormant S4 M16 in S5 D22, preserved here. The table below identifies the companion blobs in the final coordination amendment (weekly/event cadence reconciliation included). At review, main still contained the historical S3/S5 planning generation and not the S4 four-file set. Do not read that stale planning generation as the newly approved scope. This is planning evidence, not native implementation or production verification.
 
 | File | Stage 3 post-amendment planning blob | Stage 5 post-amendment planning blob |
 | --- | --- | --- |
-| spec.md | e7104ef744c8ceced9358d94e34eeeb854607da1 | a9f156835614c5d89ff95e9b431abe36e5baafcc |
+| spec.md | e7104ef744c8ceced9358d94e34eeeb854607da1 | c86db1f23f5182b167e7632cc7a694da0ec7c453 |
 | tasks.md | ce68279362392f7670c084b95390ad01f9039411 | 705a0a6ed80299959f77d69c142dcdc1451dfe69 |
 | test-plan.md | 6e7cdfb9d7deb99430ea4beeb42d4152d0cf1a40 | 4e68afd6ec345ef746ec4d96d9bcd3200263d560 |
 | review-checklist.md | 81da334f96d73397352b8c5c0dc8f29972605f80 | 3f7ea0d6fc6e301bf75eb2a0ee19c7bf0ae6086d |
