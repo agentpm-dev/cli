@@ -18,7 +18,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 
 ## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
-This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md) in Stage 3 terms; **not a new dependency graph or fixed calendar**. Synchronize [Stage 5 tasks](../2026-12-26-marketing-learning/tasks.md) through its separately reviewed amendment. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–G and early enablement remain closed.
+This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/tasks.md) in Stage 3 terms; **not a new dependency graph or fixed calendar**. [Stage 5 tasks](../2026-12-26-marketing-learning/tasks.md) and Stage 4 use the same approved guide after companion amendments #156 and #157; verify actual working revisions before selection. Prefix cross-stage IDs S3/S4/S5; choose actual next work with Zack, not milestone-number order. Accepted M1A–G and early enablement remain closed.
 
 | Checkpoint | Default next move | Prompt before next selection |
 |---|---|---|
@@ -28,7 +28,7 @@ This is the shared [Stage 4 execution guide](../2026-12-31-interoperability/task
 | G4 — first operational / product bands | Finish currently authorized work; January 4 owner selection for S5 M3A mandatory billing, M3A–D independent lane with buffer before provider-reported March 31 cessation (verify terms/lead time). S3 1A M2A/B/C then 1B/1C and S5 B1 M4/M5 independent prerequisites, S5 M17A by B1 or earlier useful dogfood. S4 plan reviewed; early baseline/search/trust/scenarios may progress safely. | Ask which approved next slice/owner to select, preserve billing and manual learning before B1/B2. |
 | G5 — shared API and freeze seam | Review actual S3 M2C/M11A and proposed B/D split; S4 M1/M2/M3 public/eval, R1 public MCP + Skill independent of full Developer/1.1/private/hybrid if verified. S3 Band 2C, review actual authored needs before M6A/M7/freeze. | Approve proven public subset/owner or retain current dependencies; never bypass actual auth/readers/freeze. |
 | G6 — flagship, local and real learning | Actual S3 Bands 4A, 4B/4C/5 and later proof; S5 B2/C/D/E research/opportunities. S4 selected import/bridge on actual native prerequisites, additional official Template only after GitHub gate, directory existing edges or qualified new blocker. | Select independently useful release slice; S4 official MCP expansion after actual M10F/Band 5 proven gate. |
-| G7 — continuing portfolio | Weekly/biweekly or significant evidence/deadline/failed experiment/release. After S3/S5 closeout continue approved ongoing work. | Give private handoff with actual evidence/versions/WIP/deps/cost/risk and recommendation; Zack decides continue/switch/parallelize/defer/activate. |
+| G7 — continuing portfolio | Weekly and on significant evidence/deadline/failed experiment/release (or urgent Adoption Blocker); cadence changes require Zack’s decision. After S3/S5 closeout continue approved ongoing work. | Give private handoff with actual evidence/versions/WIP/deps/cost/risk and recommendation; Zack decides continue/switch/parallelize/defer/activate. |
 
 G3 is a real decision/coverage checkpoint, not a release date: preserve the accepted January 2 or earlier relevant exposure choice. Only affected collection-dependent claims/exposure gated; no retrospective reconstruction and no automatic new search event approval.
 
