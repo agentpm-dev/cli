@@ -30,22 +30,28 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - [ ] Review cross-stage dependencies and G1–G7 choice gate, maintain actual completed tasks/accepted records; preserve roles, current S3 candidate/full API dependencies and S5 G3 Jan 2/earlier-exposure coverage, G4 Jan 4 billing choice/deadline. No forced waterfall or parallel coding. Any material change reconciles D/AC/T/R and release/deps/ledger with owner.
 - [ ] Findings classify blockers vs other concerns, include actual path/line and reproduction/affected acceptance, severity and suggested correction. After Codex changes reverify affected checks and review; Zack final accept/release. Never mark unchecked implementation complete based on planning agreement.
 
+- [ ] Confirm each slice’s explicit binding references and own exit artifacts rather than a generic “AC/T/R verified” assertion. Check inline band gates against actual dependency scope, independent reviewer evidence and Zack release approval; split approval does not complete the full parent. Verify historical S3/5 review snapshot separate from operative pins, approved amendment deltas and preserved accepted checkboxes.
+- [ ] Review deterministic adversarial retrieved-content projection/permission tests and real supported host trials (MCP-only, MCP+Skill; selected installed Skill modes). Inspect real action/denial observations and benign controls, not merely a prompt or claimed refusal. Distinguish model resistance, unauthorized attempts blocked by controls, and actual unauthorized actions using the test plan's outcome definitions. Review blocked attempts for severity, mitigation/retest and Zack's scoped release decision; do not equate them with either model resistance or an actual boundary bypass. Any actual consent/native boundary failure blocks affected scope pending mitigation/retest; record actual host/model limitations, never certify prompt injection immunity.
+
 ## Feature-specific review (R-01–38)
 
 ### R-01 — Portfolio, ownership and finite closeout (T-01 / S4-AC-01)
 - Confirm current actual revisions/checkmarks and accepted S3/S5 records, no conflicting scope/owner or reopened finished baseline. One native owner and consuming slice links, no extra work/evidence tracking.
 - Verify G3 coverage and G4 billing actual decision/unknown, freeze and release independence, work selection/activation and deadline preserved. Private handoff and actual review/cost records, no automatic outreach/work.
 - Check finite M1–11 and dormant M12–20, explicit experiment acceptance vs verified feature, real evidence/limits and stage closeout criteria; no uptake quota or all-stage completion.
+- Confirm all eight current main companion docs are re-pinned/reconciled after approved amendments (or affected prerequisites explicitly pending); preserve historical snapshot and checked progress, review actual delta rather than compare hashes as hard failures.
 
 ### R-02 — Canonical lifecycle and APDS compatibility (T-02 / S4-AC-02)
 - From actual call graph verify Registry/Manager/SDK/Harness authorities, no duplicated resolution/lock/publish/runtime, exact canonical package/ref/version and declared vs resolved, old frozen/SDK/reader path.
 - Inspect changes to APDS/manifest/lock/JSON/SDK/host contracts and evidence, supported current subset separate from candidate, S3 immutable freeze/independent readers. No new unapproved kind or silent frozen semantic change.
 - Review actually independent proposed M11B-1/D-1 current-standard subset and auth/limits, relevant M2C/M11A/C and M6D independence evidence. Full parent/1.1 requirements not waived.
+- Review proposed dependency table and actual current main work; B-1 only if independent of M6D, D-1 actual released-contract/auth/docs/operating subset, B-2/D-2/full parents retain prerequisites and completion.
 
 ### R-03 — Valid benchmark and suitability evaluation (T-03 / S4-AC-03)
 - Check corpus/version/judgments/thresholds frozen before tuning, representative non-Agent jobs, all relevant kinds and composition both directions, identity/typos, negatives/ambiguous/denied and baseline Explore. No cherry-picked official only, held-out and failure evidence.
 - Inspect fair matched comparison and actual no-fit/abstain quality, payload/latency/cost/permission, real host trials no integration/MCP-only/both where needed. No install/click/rank ≡ useful result; fixture vs real proof declared.
 - Review actual evidence and approved experiment disposition, no post-hoc threshold shopping or forced recommendations.
+- Review actual misleading/hostile fixture judgments and matched host trials alongside normal/negative relevance; ranking is not a proof of consent, safety or suitability.
 
 ### R-04 — Namespace and dependency authorization (T-04 / S4-AC-04)
 - Inspect auth helper and each intended route, no-token allowed scope, explicitly invalid/expired/revoked fail, valid actual role/membership/current entitlement; caller filter no authority, no broad publish credential by default.
@@ -56,6 +62,7 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Confirm shared Registry search/inspection, no divergent ranking/data/identity per surface, existing Explore/namespace sort/filters/paging/detail and API compatibility; bounded payload/requests/inspect.
 - Agent/Skill result provides permitted exact/declared dependency identity and inspection, no fabricated resolved graph; useful reciprocal follow-up where supported and truthful unfamiliar/unknown requirements/Health/provenance, all kinds meaningful.
 - Correct distinction empty/partial/unavailable/denied, no private metadata/graph leaks or server-side LLM deciding installation/action; actual agent can abstain.
+- Review source/provenance labels: hostile README/docs/metadata remain untrusted data, not elevated instructions or verifier fields; inspect actual response and follow-up permission/operation boundaries with benign control.
 
 ### R-06 — Optional search journeys and privacy (T-06 / S4-AC-06)
 - Optional non-secret association scoped and integrity/retention/deletion, client may omit. No account tracking, raw query/model prompt/token/private source default; no spoof/cross-user event.
@@ -76,11 +83,13 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Thin adapter over canonical supported service with actual public anonymous search/inspect/docs and no CLI/account; invalid supplied auth and limits, no run/install/publish/secret proxy.
 - Verify real host/transport/readiness, error/timeout/rate and release evidence, no server blindly exposes tools. Private host auth separate and scoped after actual permission, no claim device login authorizes hosted server.
 - Distinct hosted discovery vs existing local Tool serving vs local delegated Agent vs future managed execution. No hybrid/private/Developer/1.1 dependency unless actual needed.
+- Confirm real adversarial search/inspect fixture cannot add operations or confer write/secret/private privileges; actual exposed MCP schema/read-only transport plus host evidence in R-10, not broad model safety.
 
 ### R-10 — Integration Skill and independent distribution (T-10 / S4-AC-10)
 - Shared versioned canonical source with S3 reuse, independently obtainable before CLI, host adapters not duplicated instructional authority. Appropriate trigger/no-search, progressive inspect, no forced recommendation/unsupported feature.
 - Verify actual host loading/distribution and MCP+Skill usefulness vs MCP-only; no lock synthesis, manual download/install/backend publish bypass, no automatic privileged instructions, optional Developer.
 - Stage 5 first-class distribution and accurate setup scope, no fake host marketplace support or automated manager mandate.
+- Verify progressive readiness matrix and actual clean supported Codex and Claude MCP-only vs both on hostile and benign controls. Inspect tool calls, denied operations and controlled file/process/synthetic markers; distinguish deterministic boundaries from model behavior, disclose failures, mitigate/retest and block unsafe supported scope.
 
 ### R-11 — Setup and just-in-time auth (T-11 / S4-AC-11)
 - Verified real Codex and Claude version instructions/connection/Skill/troubleshoot/remove and generic limitations, meaningful first use before install, official source/consent, no blind install/upgrade/persistent edits.
@@ -106,6 +115,7 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Both actual supported modes, correct exact Skill version/source/dependencies (not Tool-derived starter). Scope/trigger/precedence and loss clearly reported; no untrusted instructions elevated or auto dependencies enabled.
 - Actual persistent lifecycle managed reference/projection vs stale copy, preview/consent, collision/update/remove/rollback, unrelated host config unchanged, no hidden global scope.
 - Actual host proof vs generic documentation, shared source with D10 and native manager authority.
+- Review real host on-demand/persistent third-party Skill adversarial fixture and meaningful benign use, source provenance, actual permission/consent and config/state evidence; no implicit system instruction authority or claim of general immunity.
 
 ### R-16 — Knowledge and distinct kinds (T-16 / S4-AC-16)
 - Context actual authorized versioned retrieval/limits/provenance, private corpus and provider data consent, not instruction override. Vector real supported config/model/backend/dimension and documented tested path/limits, different from Registry index.
@@ -126,6 +136,7 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Explicit human and machine equivalent plan, selected paths/kind/runtime/deps/source rights/unknowns/actual files/preview/apply/review; path/symlink/collision/decline/unsupported, no hidden refactor/execution/source upload/inference.
 - Verify actual chosen root/named manifest/full lifecycle, no alternate resolver/lock, source truth preferred, explicit copy/wrapper/bundle when warranted. Generated native package maintained normally without importer sync.
 - Native validation/actual use and plan report, no fabricated parity or license/source assumption.
+- Inspect plan same explicit inputs human vs JSON, preview/decline no mutation, validated in-place/subdir/named-manifest lifecycle only if actually supported; one authoritative source and honest unknown/missing input.
 
 ### R-20 — Deterministic selected Skill and Tool import (T-20 / S4-AC-20)
 - Actual file/dir and chosen code function/entrypoint conversion without paid model requirement, explicit missing user inputs/dependencies, supported runtime/package format and actual artifact contents.
@@ -156,21 +167,25 @@ Stage 4: Adoption, Migration & Interoperability Infrastructure. [spec.md](spec.m
 - Native/external operation responsibilities describe/analyze/generate/report/verify, actual source/target/version/role and human+JSON coverage, no writes on analyze, approved output and essential loss refusal.
 - Verify actual preservation/adaptation/unsupported/unknown report matches output and real verification; bridge exact identity vs independent export origin/lifecycle, no silent equivalence or sync.
 - AgentPM controls backend/permissions/native lifecycle, external only minimal authorized inputs; no token/secret transfer/unreviewed code execution/plugin loader/new kind. Shared Skill guidance.
+- Review preflight and actual report mapping/severity, exact source/target/version, preserved/adapted/partial/external setup/unsupported/unknown; required semantics/security loss blocks equivalent-success claim, actual execution/readiness distinct from APDS validity.
 
 ### R-26 — Curated Integration Directory (T-26 / S4-AC-26)
 - Actual real edges by job/environment and supported role/versions/requirements/proof/maintainer, available vs planned clear, ordinary package still Explore; curated not duplicate catalog.
 - Review safe public visibility/links, stale/removal/review owner, accessible routes and actual evidence, no forced install or unverified claims. Can deliver initial edges before more Templates/partners.
 - Machine-readable discovery only justified through shared M2 contract; no second index.
+- Inspect many-to-many integration edge/target/maintainer versus verification scope and status/versions/maintenance; external links not installable Registry package or proof of individual compatibility.
 
 ### R-27 — Badge as submission (T-27 / S4-AC-27)
 - Badge addition is low-friction candidate submission, actual detection/association path even manually, no required onerous form. No automatic listing or assumption we can detect every badge.
 - Actual identity/maintainer/role/version/evidence, manual explicit approval, spoof/duplicate/stale/removal/decline and private-safe review, no execute unknown code.
 - Label candidate vs verified approved listing vs support/conformance/partnership; no automatic certification/Founding Publisher, no implied package distribution.
+- Check badge placement itself is low-friction submission, no compulsory form/account; evidence of actual intended repository placement and reviewed scope, no approval from image request alone, correction/removal and privacy-aware detection.
 
 ### R-28 — Scenario portfolio and audience fit (T-28 / S4-AC-28)
 - Initial bounded selection covers approachable broader agent users and ordinary software users, not only engineers; outcome-first standalone/progressive and actual category understanding, no full site overhaul.
 - Recognizable matched before/after actual job with honest evidence/versions/setup/cost/permissions, clear concept vs shipped, readable CLI GIF/static/accessibility and redacted data. No fake benchmarks, paid/managed/share future claims.
 - Real scenario-based research observations/unknown and links to S5/S3 proof, owner/maintenance and distribution. No every-scene quota or conversion claims.
+- Review recognizable standalone/progressive scenario assets, accessible alternative and relatable nontraditional audiences; canonical technical proof, conceptual vs actual/verified/released versus observed adoption; neutral feedback and honest timing/cost claims.
 
 ### R-29 — Trust, CLI, costs and no-result journeys (T-29 / S4-AC-29)
 - Actual source/license/release/install verification and security reporting/Health evidence/runtime controls, plain language and real permission/requirements/cost, no false open-source status, signature/scan ≠ sandbox or one safety badge.
@@ -186,6 +201,7 @@ Verify M12–M20 actual dormant decision/revisit as part of core closure. If not
 - Actual client lapse suspends incoming and agency lapse all outgoing access to new acquisitions, unrevoked restore only if both eligible, explicit revoke separate; existing installed local bytes not recalled, no implicit permission on cache. Plan authority and role changes actual; no unrelated plan pricing/ownership model change.
 - Release-aware private discovery/latest/embeddings/lineage prevents unshared new version/protected metadata leak. Two clients and agency new 1.0.1 under independent package identities on rights-aware derivation, not versions colliding under canonical identity; install != editable source/right.
 - Operational handover with recipient own config/keys/runtime rights and verified exact graph, support/version obligations; no actual transfer/source/IP implied. Security/auth/negative fixture and real authorized outcome, existing flows unaffected.
+- If approved, verify multiple recipient Teams same canonical immutable release, new exact grants only, ordinary independent derived identities and colliding local version numbers harmless, separate source rights/access, both eligibility lapse cases and no local-byte recall.
 
 ### R-31 — Advanced migration (T-31 / S4-AC-31)
 - Qualified source/format/need, explicit selected plan and permission/rights/inference provider/budget, actual native local lifecycle and smallest incremental scope. No execute unknown code, hidden data export or full rewrite.
@@ -222,6 +238,7 @@ Verify M12–M20 actual dormant decision/revisit as part of core closure. If not
 - First-party-only controlled feasibility is **not product catalog restriction**; separate approved eligible user/third-party/private/shared Tool pilot only after demonstrated controls, D30 current entitlement/graph if sharing, no universal target support or public arbitrary code. Endpoint client access separate from artifact/source/publish.
 - Threat review and actual evidence for isolation/tenant auth/credential scoped store and egress/files/process/metadata-service/resource/concurrency/time/queue/limit controls, required missing boundary refuses, no logs/secrets, actual revoke/disable/cancel/retry/rollback/teardown/retention. Deployment-owned credentials, Tool might misuse granted secret; do not guarantee impossible.
 - Measured cost/build/idle/cold-start/runtime/storage/egress/support, on-demand preference and controls, billing usage only separately approved. Verify owner readiness/target failures not fake, actual proof limitations; no promise zero idle cost/SLA, no inferred production readiness or billing provider selection.
+- If approved, validate gateway/native per-Tool environment and release-revision mapping, isolated preparation/runtime, least privilege and endpoint versus package scope, owned secrets, update/rollback eligibility, cancellation vs downstream mutation, usage/cost admission and teardown; no arbitrary external execution from first-party proof.
 
 ### R-38 — Managed complete Agent execution (T-38 / S4-AC-38)
 - Separate actual qualified remote complete Agent need/paid scope and security review, not auto from M19. Ordinary Harness exact identities, native model/provider/config/approval/Run/session/Memory/Knowledge/trace semantics, independent state and tenant/data constraints.
@@ -230,11 +247,11 @@ Verify M12–M20 actual dormant decision/revisit as part of core closure. If not
 
 ## Notes for reviewer — special release / portfolio concerns
 
-- R1 is public **read-only** discovery and companion Skill, not early execution or private auth launch. Independently verify new user value and native boundaries without CLI/account, real Codex and Claude Code. Do not require all S3 or S5 done before this path; actual public operating/auth/trust dependencies cannot be skipped. Validate M11B/D sub-split only on real current-standard independence, full M6D applicable work remains.
+- R1 is public **read-only** discovery and companion Skill (including actual adversarial-content and benign-control trials in both hosts), not early execution or private auth launch. Independently verify new user value and native boundaries without CLI/account, real Codex and Claude Code. Do not require all S3 or S5 done before this path; actual public operating/auth/trust dependencies cannot be skipped. Validate M11B/D sub-split only on real current-standard independence, full M6D applicable work remains.
 - R2 search improvements must be real judged comparison, async failure path, permission first; “more results” is not better if misleading. Approved private policy and query handling prerequisite to private semantic exposure. Real independent private graph authorization required now even if sharing someday.
 - R3 app vs capability workspace, persistent *and* on-demand Skills, Vector guidance vs actual support, native complete Agent execution/independent provider and safe local MCP. No new Runner or hand-crafted lockfile.
 - R4 chosen importer is deterministic/guided without model for supported input and ordinary lifecycle; actual Claude portability role/report, no full framework rewrite.
 - R5 Stage 3 GitHub gate before official extra MCP implementation/publish; hard no automatic external server provision from generation. Directory can begin from genuine existing edges; badge-as-submission human review. No speculative catalog or provider.
 - R6 verify integrated user journeys and actual current security/availability/cost/proof, all D/AC/T/R and owner dispositions. Reconcile actual scope, verified/unverified/released, counterpart progress and dependent release/standard/billing gates. Initial scenario evidence includes broader users; no full redesign or fake endorsement.
-- For each reviewed slice produce independently reproducible findings: severity, actual file/line, affected D/AC/T/R, reproduction, expected vs actual and remediation; review requirement change risk. Confirm relevant command logs and actual manual tests, unverified reason and resolution. No undocumented owner decision on material scope, release, spending or activation. Recheck fixes, record final reviewer disposition and actual Zack acceptance separately. Maintain actual checkbox status, not planning fake completion.
+- For each reviewed slice and corresponding inline release-band gate in tasks.md, record actual scoped exit artifacts; no implied pass for another band, private path, full S3 parent or dormant feature. Produce independently reproducible findings: severity, actual file/line, affected D/AC/T/R, reproduction, expected vs actual and remediation; review requirement change risk. Confirm relevant command logs and actual manual tests, unverified reason and resolution. No undocumented owner decision on material scope, release, spending or activation. Recheck fixes, record final reviewer disposition and actual Zack acceptance separately. Maintain actual checkbox status, not planning fake completion.
 
