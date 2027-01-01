@@ -3536,9 +3536,11 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 ### M18A: Intentional journey instrumentation
 
+**M18A-1 complete (2027-01-01):** [Early measurement closeout](m18a-1-measurement-closeout.md) maps the accepted S5 M16A evidence to D04 / S3-AC-04 / T-04 / R-04. The named M18A-1 item below is complete: the owner reports all scoped reviews passed and gives final acceptance of the reconciled GAP-01–03 dispositions and evidence limits. Parent M18A and its later collector/release obligations remain open. Detailed mapping, source pins, evidence reuse and future verification limits are private at `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m18a-1/`.
+
 **Stage 5 M2B applied handoff (2026-12-29):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m2b/coverage-work.md` makes the existing M1E M18A-1 scope selectable: actual existing delivery/retention/coverage and bounded private aggregate interpretation before relevant Band 1A exposure, with exact shared-contract hashes and gap states in `adoption.json`. The owner retained January 2 or earlier-exposure G3 review while selecting S5 M2C next. No new events or M18A implementation/production access are authorized merely by that handoff; use the existing scoped verification/owner gates below.
 
-**M1E planning input (2026-12-29):** Use [M1E measurement plan](m1e-measurement-plan.md) and its exact private dictionary/gap dispositions. Initial planned M18A-1 verifies existing coverage, retention/controls and minimal private aggregate interpretation before Band 1A relevant exposure; readiness/generation/Developer measurements have explicit later revisits, not automatic collection. The owner-approved G3 review is January 2, 2027 or earlier relevant exposure, with concrete scope reconfirmed after S5 M2B. This note records planning only; no M18A item is implemented or checked off.
+**M1E planning input (2026-12-29):** Use [M1E measurement plan](m1e-measurement-plan.md) and its exact private dictionary/gap dispositions. Initial planned M18A-1 verifies existing coverage, retention/controls and minimal private aggregate interpretation before Band 1A relevant exposure; readiness/generation/Developer measurements have explicit later revisits, not automatic collection. The owner-approved G3 review is January 2, 2027 or earlier relevant exposure, with concrete scope reconfirmed after S5 M2B. At that planning checkpoint no M18A item was implemented or checked off; the current scoped reconciliation status is recorded above.
 
 > **Scope note:** Implement justified signals from M1E in relevant bands, clear privacy/user control and differentiation of install/run/reuse; internal package cohorts; no hidden prompt, source, private content or credential collection. Implement only approved journey measurements and internal classification; can move relevant small changes into bands, no analytics platform.
 >
@@ -3548,7 +3550,7 @@ Finish measurement/operational/doc handoffs and finite closeout. Approved instru
 
 - [ ] Reopen the authoritative [M1E gap routing](m1e-measurement-plan.md#gap-routing) table (GAP-01–08) before choosing or closing a slice. Record exact gap ID, approved disposition, actual implementation/verification or explicit manual/deferred/not-collected result, responsible owner and next review trigger; carry unresolved gaps into the affected release handoff.
 
-- [ ] M18A-1: resolve or explicitly disposition GAP-01–03 (current collection coverage, retention/deletion controls and bounded private purpose/aggregate interpretation) before relevant Band 1A exposure; preserve GAP-08 limitations.
+- [x] M18A-1: resolve or explicitly disposition GAP-01–03 (current collection coverage, retention/deletion controls and bounded private purpose/aggregate interpretation) before relevant Band 1A exposure; preserve GAP-08 limitations. **Complete for this slice; scoped reviews and owner acceptance passed.**
 
 - [ ] Before Band 1C, revisit GAP-04 readiness as conditional M18A-2; before Band 4C, revisit GAP-04 generation as conditional M18A-3. Approve exact scope or record an explicit continued gap; installation cannot substitute for either stage.
 

@@ -1728,39 +1728,41 @@ M16A advances immediately after M2B; data collection earlier than deep analysis.
 
 **M2B handoff (2026-12-29):** The private M2B `coverage-work.md` and `adoption.json` carry the exact accepted dictionary/gap sources, owner/date/target band, bounded M18A-1 steps and explicit source/privacy/performance/verification limits. Apply that handoff when this slice is selected; existing unverified delivery/retention stays unknown, and no collection/API or M16A implementation is claimed by M2B planning. The owner retained the early coverage checkpoint while selecting M2C next.
 
+**Complete (2027-01-01):** Private `agentpm-dev/intelligence/records/2026-12-26-marketing-learning/m16a/README.md` records the accepted source/deployment/settings audit, bounded owner-run live receipt, canonical metric/gap dispositions, approved retention handling/maintenance and exact evidence limits. Three guard findings were fixed; the owner reports passed Claude re-review with no additional findings and gives final acceptance. All thirteen checklist items and G3's January 2 coverage checkpoint are closed early. Future profile review and event-cleanup verification remain tracked for January 31 and February 3; acceptance does not assert future expiry or deletion. No new collector, identity join, public metric/rank/Health or APDS change, completed S3 M18A or later milestone is claimed. January 4's finish-current-work-then-billing rule remains in force.
+
 > **Scope note:** Start early prior to relevant exposure; implement/coordinate only M1E-approved necessary instrumentation through Stage 3 M18A actual affected bands.
 >
 > **Dependencies:** M2B (advance as early as justified). **Binding requirements:** D01 / S5-AC-01 / T-01 / R-01, D04 / S5-AC-04 / T-04 / R-04, D26 / S5-AC-26 / T-26 / R-26, D27 / S5-AC-27 / T-27 / R-27.
 
 **Implementation checklist**
 
-- [ ] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: use the canonical per-gap table as the coverage register; verify approved M18A outcomes or explicitly carry manual/deferred/not-collected status and the next owner/date/trigger. Revisit before each affected exposure.
+- [x] Revisit [S3 M1E gap routing](../2026-12-24-proof-and-flagship/m1e-measurement-plan.md#gap-routing) — GAP-01–08: use the canonical per-gap table as the coverage register; verify approved M18A outcomes or explicitly carry manual/deferred/not-collected status and the next owner/date/trigger. Revisit before each affected exposure.
 
-- [ ] Use actual M1E versioned dictionary and current telemetry/audit; map factual events and stable private actor/purpose tags, explicit source/coverage/denominator. Distinguish install/readiness/actual execution/reuse/publication/generation/unknown.
+- [x] Use actual M1E versioned dictionary and current telemetry/audit; map factual events and stable private actor/purpose tags, explicit source/coverage/denominator. Distinguish install/readiness/actual execution/reuse/publication/generation/unknown.
 
-- [ ] Coordinate M18A relevant small changes in affected repos before campaign where feasible: nonblocking optional collection, no critical path network, optout/consent/retention, errors/dedup/version; no raw prompts/queries/code/tool inputs/secret/private contents by default.
+- [x] Coordinate M18A relevant small changes in affected repos before campaign where feasible: nonblocking optional collection, no critical path network, optout/consent/retention, errors/dedup/version; no raw prompts/queries/code/tool inputs/secret/private contents by default. **Current disposition:** audit existing behavior; no collector change needed for this slice. Pre-existing bounded after-commit Registry delivery latency and actual hosted retention remain explicit limitations; actual settings and owner gap dispositions are accepted; future expiry/deletion remains unverified.
 
-- [ ] Inspect possible optional voluntary contextual fields at creation/namespace, usefulness vs friction and scope, request Zack approval if justified; never require or silently link private/external identities.
+- [x] Inspect possible optional voluntary contextual fields at creation/namespace, usefulness vs friction and scope, request Zack approval if justified; never require or silently link private/external identities. **Disposition:** not justified for this coverage question; no new field or identity link.
 
-- [ ] Test actual affected commands/current CI, privacy/zero collection when disabled, network unavailable, local execution behavior/overhead benchmark with threshold agreed, dedup and coverage. Existing counts/health/rank and older versions unchanged unless intentional.
+- [x] Test actual affected commands/current CI, privacy/zero collection when disabled, network unavailable, local execution behavior/overhead benchmark with threshold agreed, dedup and coverage. Existing counts/health/rank and older versions unchanged unless intentional. **Evidence:** existing native analytics suites and new offline coverage guards pass locally; exact commands and initial environment failures/reruns are private. No product code or collector changed, so no new-instrumentation overhead benchmark applies or is claimed; hosted CI and production latency are not inferred from local tests.
 
-- [ ] Capture authorized export/API or aggregate/fixture plus dictionary source, actual supported coverage/unknowns; expose only permitted minimal fields, no direct production DB dump. Stage 5 consumes measured observations not made-up denominators.
+- [x] Capture authorized export/API or aggregate/fixture plus dictionary source, actual supported coverage/unknowns; expose only permitted minimal fields, no direct production DB dump. Stage 5 consumes measured observations not made-up denominators.
 
-- [ ] Owner review actual coverage before relevant product campaign, decide missing signal or accepted blind spot; not blanket gate for early research or unrelated release.
+- [x] Owner review actual coverage before relevant product campaign, decide missing signal or accepted blind spot; not blanket gate for early research or unrelated release.
 
-- [ ] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
+- [x] Record relevant AgentPM dogfooding assessment or link to actual M17 trial; note available supported capability, tradeoff and any new opportunity (or reason no useful fit).
 
-- [ ] Execute the G3 early coverage checkpoint as soon as M2B/S3 M1E are accepted; do not wait for M15 or E1. Confirm dated checkpoint and target S3 release/band with Zack, record actual instrumentation status and approve any explicit blind spot before relevant exposure. Use S3 M18A scoped work with its contracts/verification; do not duplicate implementation in the intelligence repo.
+- [x] Execute the G3 early coverage checkpoint as soon as M2B/S3 M1E are accepted; do not wait for M15 or E1. Confirm dated checkpoint and target S3 release/band with Zack, record actual instrumentation status and approve any explicit blind spot before relevant exposure. Use S3 M18A scoped work with its contracts/verification; do not duplicate implementation in the intelligence repo.
 
-- [ ] Apply Jan 2 or earlier affected exposure G3 exact GAP-01–03 owner/target band, privacy/retention/deletion and explicit blind spots; GAP-08 unknown, later GAP-04/07 reviews. Optional S4 M2D search journey/outcome is not approved by M1E alone; no raw private prompts/search queries or retrospective reconstruction. Coordinate S4 M1D and S3 M18A-1 only under explicit permission.
+- [x] Apply Jan 2 or earlier affected exposure G3 exact GAP-01–03 owner/target band, privacy/retention/deletion and explicit blind spots; GAP-08 unknown, later GAP-04/07 reviews. Optional S4 M2D search journey/outcome is not approved by M1E alone; no raw private prompts/search queries or retrospective reconstruction. Coordinate S4 M1D and S3 M18A-1 only under explicit permission.
 
 **Verification and handoff**
 
-- [ ] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
+- [x] Run applicable T checks and positive/negative cases above; record actual commands/revisions, output or source/attempt artifact, context and coverage, fixture vs actual, and unverified cases. For operational activity record actual approved action or justified disposition, not assumed external result.
 
-- [ ] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
+- [x] Record changed contract surfaces/repo/permissions, related decision and independent Claude findings per linked R checks. Resolve blockers; material changes and external/production decisions require Zack.
 
-- [ ] **Exit gate:** Measured/approved event contract and verified early collection coverage or explicit not-collected choice; product-code scope reviewed.
+- [x] **Exit gate:** Measured/approved event contract and verified early collection coverage or explicit not-collected choice; product-code scope reviewed.
 
 ### M16B: Authorized internal intelligence ingest and Magic Moment learning
 
