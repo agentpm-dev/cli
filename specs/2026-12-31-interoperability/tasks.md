@@ -34,17 +34,17 @@ The goal is not to build everything below as quickly as possible. We want to mak
 
 ## Cross-stage execution guide — actual next choices
 
-The Stage 3/5 spec/tasks review snapshot fetched on main matches the checkpoint. The operative generation must be refreshed and reconciled at M1A after approved companion amendments land; the historical snapshot is not a requirement that main remain unchanged. S3 M1A–G + early integration gate accepted (99 boxes); S5 M1A–D/A1/M2A–C/A2 (85 boxes). Later implementation unchecked at read. Refresh actual status before work. This guide is the Stage 4 view of the same G1–G7 shared guide; eventual targeted amendments synchronize the other two, not replace the dependency graph. Gates are decisions, not new technical prerequisites for unrelated work.
+S3/S5 companion amendments #156/#157 landed on the planning branch feature/marketing-learning. See the post-amendment planning pins in spec.md, separate from the historical main snapshot; M1A must refresh actual planning/owning source revisions and released capability evidence before affected implementation. S3 M1A–G + early integration gate accepted (99 boxes); S5 M1A–D/A1/M2A–C/A2 (85 boxes); S4 unchecked. This is the same G1–G7 guide as the other two plans. Gates are decisions, not new technical prerequisites for unrelated work. Jan 2 is a coverage checkpoint, not a release date; missing signals cannot be reconstructed. Weekly plus significant events is the accepted M2C cadence.
 
-| Gate | Default next move and founder decision |
-| --- | --- |
-| G1 — start | Historical S3 M1A–C/S5 M1A–B fulfilled; preserve source/proof/inventory and initial real research evidence. |
-| G2 — shared evidence | Historical M1D/E, S5 M1C/D/M2A and M1F/G trust/preflight; accepted M2B/C evidence and handoff. Do not reopen completed work just for S4. |
-| G3 — measurement before exposure | Jan 2, 2027 or earlier affected exposure: S5 M16A / S3 M18A-1 exact GAP-01–03 coverage/owner/target band, privacy/retention/deletion and blind spot decision; keep GAP-08 unknown and later 04/07 review. Ask Zack for specific scope/actual verification or explicit not-collected, no reconstruction. No unrelated release/research block. S4 optional trace is not automatic event approval. |
-| G4 — first operational / product bands | Finish current authorized work; Jan 4 owner selection S5 M3A mandatory billing (M3A–D separate deadline lane; verify provider-reported Mar 31, 2027 cutoff and lead time, preserve buffer). S3 Band 1A M2A/B/C, then 1B/1C and S5 B1 M4/M5 independent prerequisites; S5 M17A by B1 or earlier genuine reuse. S4 plan reviewed now; ask next actual slice, baseline/search/trust/scenarios may progress safely. Manual learning before B1/B2. |
-| G5 — shared API and freeze seam | Review relevant S3 M2C/M11A and proposed B/D sub-split, S4 M1/M2/M3 public/eval, S4-R1 independently useful before 1.1/Developer/full hybrid. Revisit actual new authored needs before S3 M6A/M7/freeze; preserve actual reader/trust/authorization gates. Ask approve split and owner or alternative, not bypass. |
-| G6 — flagship, local and real learning | S3 Bands 4A, 4B/4C/5 and actual later proof; S5 B2/C/D/E opportunities/research. Select real S4 import/interop/official Template after GitHub gate, directory edges, or qualified new blocker. Review useful release slices rather than all stages synchronized. |
-| G7 — continuing portfolio | Weekly/biweekly or evidence/deadline/failed experiment/release, private handoff: evidence, revisions, current WIP, actual dependencies, cost/risk and next recommendation. Zack choose switch/continue/parallelize/defer/activate, preserve independent scope and actual completion. |
+| Checkpoint | Default next move | Prompt before next selection |
+|---|---|---|
+| G1 — start | Historical S3 M1A–C and S5 M1A–B fulfilled; preserve source/proof/inventory and initial real evidence. | Use accepted record, do not reopen or claim new product capability. |
+| G2 — shared evidence | Historical S3 M1D/E/M1F/G and S5 M1C/D/M2A–C accepted; preserve M1D/E work and measurement formats and actual handoff. | Confirm any changed input through owner, not a fresh baseline reset. |
+| G3 — measurement before exposure | January 2, 2027 or earlier affected exposure: S5 M16A / S3 M18A-1 exact GAP-01–03 coverage/owner/target band, privacy/retention/deletion and blind spots. Preserve GAP-08 unknown and later 04/07 reviews; optional S4 trace not automatic collection approval. | Ask Zack to approve specific scope/verification or explicit not-collected; no retrospective construction or unrelated release/research block. |
+| G4 — first operational / product bands | Finish currently authorized work; January 4 owner selection for S5 M3A mandatory billing, M3A–D independent lane with buffer before provider-reported March 31 cessation (verify terms/lead time). S3 1A M2A/B/C then 1B/1C and S5 B1 M4/M5 independent prerequisites, S5 M17A by B1 or earlier useful dogfood. S4 plan reviewed; early baseline/search/trust/scenarios may progress safely. | Ask which approved next slice/owner to select, preserve billing and manual learning before B1/B2. |
+| G5 — shared API and freeze seam | Review actual S3 M2C/M11A and proposed B/D split; S4 M1/M2/M3 public/eval, R1 public MCP + Skill independent of full Developer/1.1/private/hybrid if verified. S3 Band 2C, review actual authored needs before M6A/M7/freeze. | Approve proven public subset/owner or retain current dependencies; never bypass actual auth/readers/freeze. |
+| G6 — flagship, local and real learning | Actual S3 Bands 4A, 4B/4C/5 and later proof; S5 B2/C/D/E research/opportunities. S4 selected import/bridge on actual native prerequisites, additional official Template only after GitHub gate, directory existing edges or qualified new blocker. | Select independently useful release slice; S4 official MCP expansion after actual M10F/Band 5 proven gate. |
+| G7 — continuing portfolio | Weekly and on significant evidence/deadline/failed experiment/release (or urgent Adoption Blocker); cadence changes require Zack’s decision. After S3/S5 closeout continue approved ongoing work. | Give private handoff with actual evidence/versions/WIP/deps/cost/risk and recommendation; Zack decides continue/switch/parallelize/defer/activate. |
 
 ### S3 shared dependency seam — don't accidentally wait for all of 1.1
 
@@ -56,7 +56,7 @@ The Stage 3/5 spec/tasks review snapshot fetched on main matches the checkpoint.
 | M11D (operating envelope) | M11B and M11C | Proposed D-1: actual independently supported public endpoints/docs, auth and measured limits/operating envelope; D-2: full B/C envelope including remaining requirements. |
 | M11E / M11F (packaged shared operations / consumers) | Consume B/C/D as applicable | Reuse implemented shared service and evidence. No separate S4 service or mandatory wait for full downstream Developer to ship a demonstrably independent public path. |
 
-These are proposed sub-splits, not already-approved changes to Stage 3. M1D/M2A must review current source and actual independence, name native owner and reconcile companion specs/tasks/tests/review with Zack and Claude; do not mark a parent complete until all required children actually accepted.
+Stage 3 now explicitly records these proposed sub-slices in M11B and M11D, with matching requirements/tests/review (amendment #156). No split is accepted for execution merely because it appears in the plan: M1D/M2A and S3 M11A must confirm actual code-level independence, native owner and Zack/Claude review (or keep original dependencies). Preserve full M6D and parent obligations; do not mark a parent complete before all required children pass.
 
 Actual generic shared API implemented once in owning repo by assigned S3/S4 slice, M2 adoption-specific projections/ranking/namespace/trace are S4. Existing supported endpoints may suffice after actual verification. M4 bootstrap shares source with S3 M14 but compatible current-standard guidance can ship before full Developer. D04 transitive private gap core even if sharing never activated. S3 M8 local and M9 compatibility actual dependencies only; M10F/Band 5 done/tested/proven absolute gate for new *official* MCP integration build/publish, not research or directory listing existing edges. S3 1.1 ledger/freeze/reader gates and GitHub-before-Developer proof stay intact.
 
@@ -100,11 +100,11 @@ Protect G3 coverage and independent billing. Default after product/operational g
 
 **Concrete verification and evidence:**
 
-- [ ] Record the eight S3/S5 review-snapshot blobs separately from the operative main revisions; after approved companion amendments land, fetch all eight current blobs and checked counts, reconcile changed requirements/owners/gates and link amendment review. Update the operative pin table in spec.md or exact reviewed reference (or explicitly record pending amendments, then refresh before affected work).
+- [ ] Record the eight historical S3/S5 blobs separately from the post-amendment planning pins in spec.md. Recheck all eight current operative planning blobs and checked counts against the approved branch or merged main, and owning repos/main and actual releases separately. Reconcile any delta, review and approved scope before affected work; if main still lacks the approved planning generation, preserve it from the working branch and make the branch/release distinction explicit. Refresh the pin table or exact reviewed reference; this planning audit does not complete M1A.
 - [ ] Build a released-versus-main matrix for discovery, CLI flags/standards, hosted versus local MCP, Skill projection and Harness execution; link actual source and test/deploy evidence for each row.
 - [ ] Identify what is absent, unsupported or not independently verified; record the native owner and which concrete release it blocks, if any.
 
-**M1A exit:** Dated source/contract delta, eight operative companion pins and status (or pending refresh gate), released capability matrix and accepted-record links; each changed dependency has an owner or explicit unresolved blocker. Apply the common slice review gate above.
+**M1A exit:** Dated source/contract delta, eight refreshed operative companion pins and checked status (or explicit affected-work refresh blocker), released capability matrix and accepted-record links; each changed dependency has an owner or explicit unresolved blocker. Apply the common slice review gate above.
 
 ### M1B — Build the relevance benchmark before changing search
 
@@ -129,7 +129,7 @@ Protect G3 coverage and independent billing. Default after product/operational g
 
 ### M1C — Audit namespace roles and every private dependency acquisition path
 
-> **Requires:** M1A; S3 M1F/M2A–C appropriate native owner. **Contracts:** D02,D04,D29,D30.
+> **Requires:** M1A; coordinate audit with S3 M1F/M2A–C native owner. Audit may precede M2C completion; native fixes and affected release acceptance retain actual prerequisites. **Contracts:** D02,D04,D29,D30.
 > **Binding references:** D02 / S4-AC-02 / T-02 / R-02; D04 / S4-AC-04 / T-04 / R-04; D29 / S4-AC-29 / T-29 / R-29; D30 / S4-AC-30 / T-30 / R-30.
 > D30 reference is for the baseline dependency/role audit only; no sharing implementation.
 > **Deliverable:** Audit of current authorization graph; any real bypass has a native fix/blocker disposition.
@@ -814,7 +814,7 @@ M5 paths can ship individually as native current version/graph, D04, permission/
 
 ### M6E — Prove manual and coding-agent assisted import; prepare maintainer opportunity
 
-> **Requires:** M6D; M4 guidance; Developer only as available; S5 qualified opportunities. **Contracts:** D12,D19–21,D28.
+> **Requires:** M6D; M4 guidance; Developer only as available; S5 qualified maintainer opportunity evidence (manual or app-assisted; no whole S5 milestone/release dependency). **Contracts:** D12,D19–21,D28.
 > **Binding references:** D12 / S4-AC-12 / T-12 / R-12; D19 / S4-AC-19 / T-19 / R-19; D20 / S4-AC-20 / T-20 / R-20; D21 / S4-AC-21 / T-21 / R-21; D28 / S4-AC-28 / T-28 / R-28.
 > **Deliverable:** Real repeatable import proof, honest maintenance and a high-touch OSS collaboration opportunity.
 
@@ -956,7 +956,7 @@ M6/M7 scopes independent: simple released-standard import can ship earlier, real
 
 ### M8B — Select one genuinely recurring job
 
-> **Requires:** M1E and S5 qualified research; M8A before build, not research. **Contracts:** D21,D23,D28.
+> **Requires:** M1E and actual S5 qualified research (manual or app-assisted; no whole S5 band prerequisite); M8A before build, not research. **Contracts:** D21,D23,D28.
 > **Binding references:** D21 / S4-AC-21 / T-21 / R-21; D23 / S4-AC-23 / T-23 / R-23; D28 / S4-AC-28 / T-28 / R-28.
 > **Deliverable:** Scoped additional experience motivated by concrete user job, not server logo.
 
@@ -1180,7 +1180,7 @@ Directory can launch from genuine existing edges ahead of additional official Te
 
 ### M10B — Create recognizable before/after scenarios tied to proof
 
-> **Requires:** M10A; actual released S2/S3/S4 evidence; S3 M1B proof and S5 M14. **Contracts:** D03,D21–24,D28–29.
+> **Requires:** M10A; actual released evidence for the selected claim from S2/S3/S4; accepted S3 M1B proof. Coordinate S5 M14 using available approved manual/operating evidence; do not wait for M14 completion or D3 to seed verified current-product scenarios. **Contracts:** D03,D21–24,D28–29.
 > **Binding references:** D03 / S4-AC-03 / T-03 / R-03; D21 / S4-AC-21 / T-21 / R-21; D22 / S4-AC-22 / T-22 / R-22; D23 / S4-AC-23 / T-23 / R-23; D24 / S4-AC-24 / T-24 / R-24;
 > D28 / S4-AC-28 / T-28 / R-28; D29 / S4-AC-29 / T-29 / R-29.
 > **Deliverable:** An initial standalone/progressive portfolio with matched job and evidence; recognizable terminal visual or equivalent.
@@ -1201,7 +1201,7 @@ Directory can launch from genuine existing edges ahead of additional official Te
 
 ### M10C — Improve CLI trust and honest requirements/cost disclosure
 
-> **Requires:** M1A/C and S3 M1F/M2C actual evidence; M10A. **Contracts:** D04,D11,D14,D17,D29.
+> **Requires:** M1A/C, M10A; accepted S3 M1F and actual relevant source/releases. Start disclosure of verified current install/source/cost/limits early; M2C actual enforcement evidence required before claims relying on M2C, not for early design or existing supported evidence. **Contracts:** D04,D11,D14,D17,D29.
 > **Binding references:** D04 / S4-AC-04 / T-04 / R-04; D11 / S4-AC-11 / T-11 / R-11; D14 / S4-AC-14 / T-14 / R-14; D17 / S4-AC-17 / T-17 / R-17; D29 / S4-AC-29 / T-29 / R-29.
 > **Deliverable:** Approachable source/release/Health/limits/cost and verification instructions for actual product.
 
@@ -1242,7 +1242,7 @@ Directory can launch from genuine existing edges ahead of additional official Te
 
 ### M10E — Learn from scenarios and sharpen the initial experience
 
-> **Requires:** M10A–D as relevant to available features; S5 M9/M14/M15 learning owner. **Contracts:** D03,D06,D28–29.
+> **Requires:** M10A–D as relevant to available features; coordinate S5 M9/M14/M15 learning owner with actual manual/operating evidence, no whole-band wait. **Contracts:** D03,D06,D28–29.
 > **Binding references:** D03 / S4-AC-03 / T-03 / R-03; D06 / S4-AC-06 / T-06 / R-06; D28 / S4-AC-28 / T-28 / R-28; D29 / S4-AC-29 / T-29 / R-29.
 > **Deliverable:** Evidence of whether people understand real value, trust and prerequisites; actual revisions or remaining blockers.
 
@@ -1295,7 +1295,7 @@ Directory can launch from genuine existing edges ahead of additional official Te
 
 ### M11B — Review demand-triggered candidates and ongoing ownership
 
-> **Requires:** M11A evidence, S5 qualification; applicable actual changes. **Contracts:** D01,D06,D21–22,D26–38.
+> **Requires:** M11A evidence and available S5 qualification records (including evidence-limited/not-qualified cases); applicable actual changes. No required S5 band completion or new candidate activation. **Contracts:** D01,D06,D21–22,D26–38.
 > **Binding references:** D01 / S4-AC-01 / T-01 / R-01; D06 / S4-AC-06 / T-06 / R-06; D21 / S4-AC-21 / T-21 / R-21; D22 / S4-AC-22 / T-22 / R-22; D26 / S4-AC-26 / T-26 / R-26;
 > D27 / S4-AC-27 / T-27 / R-27; D28 / S4-AC-28 / T-28 / R-28; D29 / S4-AC-29 / T-29 / R-29; D30 / S4-AC-30 / T-30 / R-30; D31 / S4-AC-31 / T-31 / R-31;
 > D32 / S4-AC-32 / T-32 / R-32; D33 / S4-AC-33 / T-33 / R-33; D34 / S4-AC-34 / T-34 / R-34; D35 / S4-AC-35 / T-35 / R-35; D36 / S4-AC-36 / T-36 / R-36;
@@ -1703,9 +1703,9 @@ Integrated closeout, not a requirement to bundle all releases or implement any d
 
 **M20B exit:** If activated, required evidence: actual native remote complete Run in approved scoped environment with terminal/partial/approval/cancel/secret isolation and measured resources/cost; no public service or universal Agent hosting claim. Apply the common slice review gate and actual scoped approval; otherwise retain unchecked with disposition.
 
-## Planned cross-stage amendments (follow-up planning step, not Stage 4 implementation)
+## Approved cross-stage amendments (coordination reference, not Stage 4 implementation)
 
-Zack approved explicitly coordinating both planning sets, not overwriting completed milestones or silently expanding other stages. Do after Stage 4 four-file review and explicit authorization; verify latest main and exact D/AC/T/R/help/records before edits. Preserve S3's 101 existing slice IDs (sub-splits under parents), S5 accepted M2C, current completed task boxes, gates, accepted M1 records/release requirements and scope; add later handoff links rather than retroactively reaccept. One implementation per shared service. Amend applicable test/review and actual AC definitions only when scope/contract affected; shared portfolio prompts synchronize the three guides, not create additional independent gates.
+Zack approved and merged the targeted coordination of both planning sets on feature/marketing-learning (#156 and #157); map below preserves the agreed scope of those amendments. Before affected implementation verify current approved planning and native source/release revisions and exact D/AC/T/R/help/records, not a stale historical snapshot. Preserve S3's 101 existing slice IDs (sub-splits under parents), S5 accepted M2C, current completed task boxes, gates, accepted M1 records/release requirements and scope; add later handoff links rather than retroactively reaccept. One implementation per shared service. Amend applicable test/review and actual AC definitions only when scope/contract affected; shared portfolio prompts synchronize the three guides, not create additional independent gates.
 
 | Stage 3 decision targets | Agreed amendment direction |
 | --- | --- |
@@ -1740,10 +1740,10 @@ S3 upcoming tasks map: M2A–C exact identity/trust/native private dep fix owner
 | D30 | Mandatory billing continuity unchanged; provider suitability for possible future usage and Team sharing eligibility design awareness only. |
 | D31 | Finite closure, ongoing qualification/useful response, no dormant dependency. |
 
-S5 upcoming tasks map: M3A/B future provider/entitlement awareness only; M4A/M5 actual work routing links; M6C recurring allowed missions; M9A/B scenario/interview; M10A–C actual demand/zero/supply routing; M11A maintainer PR/fast-track hypothesis; M12A–C agency/organization/mobility and managed endpoint demand/urgent choice; M13A/B ecosystem/directory/badge/distinct pilot; M14A–D early creative proof/scenario and distribution; M15A/B first-class external MCP+Skill and independent capability-routing hypothesis; M16A–D approved coverage/trace/outcomes/gaps; M17A–C actual dogfood; M18C handoff. Preserve two approval gates, real source/rights/cost/permissions, no automatic outreach/collection/publication. Actual B1 operating loop remains key strategic priority, not technical launch prerequisite to R1. S5 M3A–D independent deadline lane. Update mapped T/R and owner guide; do not reopen accepted M2C merely to link these files.
+S5 upcoming tasks map: M3A/B future provider/entitlement awareness only; M4A/M5 actual work routing links; M6C recurring allowed missions; M9A/B scenario/interview; M10A–C actual demand/zero/supply routing; M11A maintainer PR/fast-track hypothesis; M12A–C agency/organization/mobility and managed endpoint demand/urgent choice; M13A/B ecosystem/directory/badge/distinct pilot; M14A–D early creative proof/scenario and distribution; M15A/B first-class external MCP+Skill and independent capability-routing hypothesis; M16A–D approved coverage/trace/outcomes/gaps; M17A–C actual dogfood; M18C handoff. Preserve two approval gates, real source/rights/cost/permissions, no automatic outreach/collection/publication. Actual B1 operating loop remains key strategic priority, not technical launch prerequisite to R1. S5 M3A–D independent deadline lane. Mapped T/R and owner guide are updated; do not reopen accepted M2C merely to link these files.
 
 ### Stage 5 mission / learning seeds (configuration of existing system, not new subsystems)
 
 Ongoing OSS opportunities: selected reusable functions/Skills, maintainer-controlled publication, recurring barriers and consented PR/proof. External agents: ordinary development work, relevant discovery/abstention/repeated rebuilding, specialized independent model delegation, actual setup/trust/privacy and provider costs. MCP Templates: repeated job across broader business, enterprise, startups, research and technical users, creative combinations and actual new-component gap after flagship gate. Organization: agency multi-client private access, exact updates, rights-aware derivation, real operational handoff and vendor-independent source. Ecosystem: visualization/docs/authoring/inspection/Runner and maintainer affinity, actual independent integration and badge. Managed: concrete paid private remote Tool use, agency clients, need for separate hosted Agent and actual alternatives; no cloud cost to research. Scenario studies: independently understandable before/after, broad audience comprehension and choice, trust/security/cost and no-result. Reuse missions/evidence/two gates, configure recurring research when M6C ready; manual safe approach first. Actual qualification record links relevant ID and approved owner or deferral, no automatic feature/tracking.
 
-**Planning artifact handoff:** four files here are repo-ready proposal. Select repository directory and branch with Zack; then targeted S3/5 amendments, shared sequencing companion (extends current Stage 3→5 guide), final cross-document reconciliation and owner approval. Actual source changes only in their authorized implementation PRs.
+**Planning artifact handoff:** these four files are the approved Stage 4 plan in specs/2026-12-31-interoperability; companion amendments merged on feature/marketing-learning. Use the combined Stage 3–4–5 sequencing companion as a navigation/decision aid, not a new dependency authority. The final alignment is planning only; M1A and all implementation still await their actual selection, evidence and review. Actual source changes only in their authorized implementation PRs.
