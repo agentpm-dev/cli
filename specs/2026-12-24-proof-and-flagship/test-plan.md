@@ -54,6 +54,8 @@ Run in the relevant repository from its root (agentpm-dev names below). These fo
 - Check supported target release channels (CLI Linux x64, macOS Intel/ARM, Windows x64 as current CI; recheck actual support). Validate Homebrew/Scoop manifest URLs/version/checksums and binaries when touched, wheels/sdist portability, SDK packages and versioned docs consistency, shared .github policy only if changed. Preserve published packages and standards. No out-of-scope mass migrations.
 - In release evidence include actual hashes/tags/source revisions and clean consumer paths; record explicit unavailable OS/runtime or external service coverage. Use APDS independent validation parity and immutable 1.0 tag diff checks before new version release.
 
+**Parallel Stage 4 boundary:** [Stage 4 test plan](../2026-12-31-interoperability/test-plan.md) owns adoption-specific search/relevance, actual external MCP/Skill trials, imports, bridges and candidate verifications. The additions below only verify Stage 3 native/shared prerequisites and handoff. Reuse actual reviewed tests once, not duplicate execution or test all Stage 4 as a Stage 3 release gate. The optional public M11 subset is not full parent completion; actual released 1.0 compatibility/auth/docs/operating evidence required. Preserve existing accepted M1 evidence and freeze/reader gates.
+
 ## Feature-specific verification (T-01–35)
 
 Each section names the corresponding AC and includes both automated where appropriate and manual/evidence checks. Prefer real existing contract data, no fabricated outputs. Milestones map to relevant sections in tasks.md.
@@ -69,6 +71,8 @@ Each section names the corresponding AC and includes both automated where approp
 
 - Compare actual G1–G7 cross-stage handoffs to both tasks guides: verify explicit prompts before new work at early sample/contract gates, M1G/Band 1C, pre-M6A/M7/freeze, Band 2C, actual M2C/relevant M11A–D, Bands 4A–5 and further release/portfolio gates. Inspect Zack's recorded choice, tradeoffs, next checkpoint and owner; maintain actual dependencies, independent approved work and S5 M3 deadline status. No unapproved Stage 4 implementation or automatic stage switch.
 
+- **Stage 4 coordination:** Check signed-off S4 core/experiment vs dormant scope, actual S3/S4/S5 owners and independent release statuses at G1–G7. Reconcile actual sources/approved changes; retain M1 accepted evidence and all original parents, no new implementation or release authority from a handoff.
+
 ### T-02 — Proof and evaluation (S3-AC-02)
 - Define canonical reproducible scenario and proof record, rubric threshold approved by Zack after baseline. Technical validity, product usefulness, category proof and market response separately labeled.
 - Deterministic fixture tests: actual Tool calls/outputs, selected graph, transitions, negative results. Real opt-in evaluation on approved models and exact artifacts: multiple attempts as justified, collect failure cases, time/cost/limits, source correctness and actual run usefulness; reject plausible text that fails execution.
@@ -79,6 +83,8 @@ Each section names the corresponding AC and includes both automated where approp
 - At M1B verify the written evaluation plan contains concrete owner-approved expected outcomes, scales and thresholds, required failure conditions, attempts/model/provider/config combinations, spend ceilings (per scenario and overall), meaningful setup/time/usage criteria, repeat/stop and refinement rules. A plan with unresolved thresholds or unapproved spend cannot pass M1B. Record which tests are fixtures vs actual model vs clean released consumer, and evidence requirements for the H1–H8 scenarios. Verify future changes preserve prior failures and must be approved before use.
 - At M10F and M17A–C compare every actual attempt with the approved plan. Verify equal Learn/Build/Maintain acceptance; unauthorized action, invented evidence or incorrect actual output cannot pass by aggregate scoring. Track spent vs authorized budget and explicitly record stopped/failed/not-run, no retroactively selected best attempt.
 
+- **Stage 4 coordination:** Use version-linked actual job/input/outcome and failure evidence in S4/S5 handoff; distinguish conceptual before/after, verified/actual released, founder use and independent external outcome. S4 host/relevance tests are not duplicated S3 proof.
+
 ### T-03 — First-party catalog and opportunity process (S3-AC-03)
 - Inspect sample of current exact packages under @zack and proposed official namespaces; classify maintained/experimental, license/README/test/runtime/provenance, discoverability; check no historical mutation or fake trending.
 - Walk opportunity Markdown through source qualification, cluster, alternatives/reuse/connect, owner-scoped implementation or defer, review/publish/outcome; verify Stage 5 could produce draft without chat. If external qualified evidence exists, document consent and source reconnect/response; otherwise label internal process test. Pending != negative.
@@ -87,6 +93,8 @@ Each section names the corresponding AC and includes both automated where approp
 **Record walkthrough:** input observed request (real source only if qualified, otherwise label internal); reproduce existing Registry inventory search and alternatives, cluster job with remaining missing capability, choose reuse/connect/improve/build/defer and rationale. Produce reviewable work record and actual proof if built, or explain defer. Ensure state "pending follow-up" is accepted and different from "outcome assessed failed"; owner approves reconnect and no private source copied/public contact auto triggered. Verify tags/status show maintained vs teaching examples, actual immutable versions, independent test evidence.
 
 - At M1D verify real S5 qualifying/nonqualifying and nonengineering sample cases where available (or actual approved gap/revisit), distinct opportunity vs engineering item and exact approved S5 M2B mapping. Inspect private-intelligence destination and authorized sanitized public handoff; no participant records/real research in public repo/CI fixtures. Verify M18B is eligible to advance on qualified owner-approved evidence without waiting for closeout.
+
+- **Stage 4 coordination:** Check additional integration inventory is driven by real job/qualification and ordinary useful Components, not wrapping logo/experimental demo. Official S4 expansion only after M10F/Band 5 actual proof and approval; research and curation existing edges may precede.
 
 ### T-04 — Internal tagging and measurement (S3-AC-04)
 - For approved instrumentation, assert event triggers at intended stage, dedup, missing/offline cases, distinct install/run success/failed/preflight/actual reuse/publish, stable internal package IDs and cohort joins; no event from a mock claiming real user activity.
@@ -97,12 +105,16 @@ Each section names the corresponding AC and includes both automated where approp
 
 - Check actual G3 after M1E/S5 M2B: owner-approved S3 M18A scope/sub-slices, responsible owner, target affected band and calendar due/review date; verify before relevant exposure, evidence of collection or explicitly approved blind spot. Confirm actual exports/coverage and failures/disabled/offline tests with owner-agreed local execution overhead threshold; no new critical-path network call, no retroactive fabricated events, unrelated work or S5 billing not held.
 
+- **Stage 4 coordination:** Check accepted M1E/G3 Jan 2 or earlier relevant exposure GAP-01–03, GAP-08 unknown and GAP-04/07 later review with S5 M16A/S4 M1D. For any approved S4 trace/outcome reuse minimal scope/retention/unknown and disabled/failure paths; absent signal is not zero, install is not actual job, no raw prompt/private query or unauthorized collection. Record not-collected where required.
+
 ### T-05 — Third-party trust (S3-AC-05)
 - Controlled temp fixtures exercise path traversal and absolute/symlink escapes, concurrent path change, child process/env inheritance including empty vars and protected fields, prompted exfiltration request, oversized untrusted outputs, malformed Tool description and inherited scope.
 - Use canary secrets; assert absence in model-visible inputs/prompts, logs/stdout/errors/reports/persistence and telemetry (where contract promises); validate legitimate APDS 1.0 precedence remains. Verify actual enforced boundaries vs declared/granted only.
 - Interrupt side-effectful fixture, test no blind repeat; document residual arbitrary third-party code/process/network access. Run proof with authorized fixture only; no universal sandbox assertion.
 
 **Adversarial fixture matrix:** temp allowed root and forbidden sentinel, symlink inside→outside, newly created target through escaping parent, malformed relative/absolute and Windows case if platform available; operate read/write and assert forbidden sentinel unchanged. Process canary ambient/default/entrypoint/caller including present-empty and protected key; compare old APDS behavior and actual allowed grants, inspect child, Tool params and trace/report/host output for forbidden values. Attempt model action not in effective phase; dispatch never called. Interrupt controlled side effect after action accepted, verify not reissued; unknown results stated. Distinguish actual filesystem controls of first-party Tool from third-party OS process (no global guarantee).
+
+- **Stage 4 coordination:** In actual native Registry/Manager acquisition owner tests with synthetic root-authorized but inaccessible required direct/transitive private dep, exercise supported normal/frozen/cache/asset and revoked paths; assert whole new acquisition fails with no successful inconsistent lock/active state, authorized public/private graph still works, retained local/offline bytes separately documented. Reuse S4 M1C evidence/fix once; unresolved bypass blocks affected releases, no dormant Team-sharing prerequisite or cloud isolation claim. Verify native host/SDK consent and credential boundary, not conflate read-only discovery.
 
 ### T-06 — Exact capability identity (S3-AC-06)
 - Fixtures: Tool X@v1 direct vs X@v2 inherited via Skill in other phase; same phase overlap, unique versionless scoped fallback, true ambiguity, wrong kind, locked graph with two versions but only one visible, explicit exact identity, two Agents isolated.
@@ -117,6 +129,8 @@ Each section names the corresponding AC and includes both automated where approp
 | ambiguous versionless with no owner/phase uniqueness | explicit diagnostic and no dispatcher call |
 | other package/kind/Agent hidden in graph or prior context | rejected actual invocation, not resolution guess |
 Check both SDK inspections selected graph and real host invocation, old versioned artifacts. Distinct actual sentinel implementation makes false lookup observable.
+
+- **Stage 4 coordination:** Compare same exact graph in Manager/SDK/native Harness across direct/inherited selection; track declared range vs resolved release, exact identity and missing/denied scope; no host-side resolution or private metadata leak in shared seam.
 
 ### T-07 — Provider modernization (S3-AC-07)
 - Mock protocol golden request/response fixtures for OpenAI Responses instruction/input/Tool call/result IDs, multiple/parallel calls, opaque continuation items, streaming, reasoning option, usage, refusal/incomplete/malformed/errors, cancellation. Retain Chat Completions legacy tests. No unsolicited hosted tool or secret reasoning dump.
@@ -136,11 +150,15 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Readiness table test:** valid definition no Loop (valid, unready), selected Agent+Loop and valid model/runtime (ready), missing required Tool runtime or credential (blocked), optional Knowledge embedding unavailable (only executable if truly optional), missing required MCP import/approval controller (blocked per mode), unknown standard (unsupported), ready followed by failed actual Run (not successful). Assert center TUI and workspace vs JSON/SDK classification. Generate config for two ordinary Agents, inspect file and correct project/source/model fields, attempt overwrite pre-existing sentinel; disabled key values never written. Config generated does not itself execute/install.
 
+- **Stage 4 coordination:** Use actual supported machine/headless/SDK caller for selection/config/preflight with independent approved provider/model, missing config/runtime/permissions and separate workspace; verify no unrelated app/global writes or fake Ready. Link S4 native consumer proof.
+
 ### T-10 — Streaming, cancellation (S3-AC-10)
 - Fixture stream partial/final/error, usage, progress ordering, process timeout/large output, host disconnect; cancel mid-model/Tool/MCP with bounded cleanup. Assert terminal stopped/failed/uncertain, never success or automatic repeat; no provider-private reasoning.
 - Manually interrupt active TUI and supported headless/host surface, record status and cleanup/known external effect. Queued follow-up only after safe boundary T-16.
 
 **Lifecycle fixture:** stream event sequence model start→chunk(s)→function call→Tool progress/result→phase completion. Assert counters reflect logical calls not chunks. Cancel while streaming and while child process/MCP fixture running, stop further dispatch, bounded return and process cleanup. Simulate remote action accepted just before disconnect, uncertain effect not "cancel means no changes"; prove no retry. Host disconnect and approval pending stop yield appropriate status with previous evidence, not truncated stdout success. Actual terminal smoke where supported, record best-effort rather than guarantee remote undo.
+
+- **Stage 4 coordination:** Exercise native caller cancellation/timeout/failure and partial vs terminal statuses with actual supported external machine/headless/SDK; required interaction/approval cannot be silently skipped. Report uncertain downstream effect, no claim cancellation rolls back.
 
 ### T-11 — Conversation model (S3-AC-11)
 - Multiple prompts create separate Runs in same conversation starting at entry; isolated default unaffected. Verify ordered turns/selected context, exact report/trace links, no replay or reused prior approval. Multiple projects/Agents, same user and parallel sessions isolation.
@@ -166,17 +184,23 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Surface e2e:** TUI R1 then save/restart; explicit headless continuation chooses C and creates R2 in new Session. SDK hosts in both languages explicitly select C under same scope for R3 as supported, observe typed IDs and status; a separate headless R4 with no continuation sees no context. Use two workspaces/Agents, wrong ID/disabled persistence/unsupported CLI clear errors. Compare config precedence overrides and legacy isolated CLI/SDK behavior using actual commands after chosen flags. No TUI file state required for host; model/provider selection remains ordinary.
 
+- **Stage 4 coordination:** Test actual selected external native call without sending unrelated host conversation/Memory/credentials; explicit isolated or supported resumed scope, exact native identity, no second Runner. S4 performs host adapter proof separately.
+
 ### T-15 — Human and machine outputs (S3-AC-15)
 - Text-only/JSON canonical result, meaningful presentation, missing optional output, failure/abort/handoff/clarification/limit. Verify canonical machine payload unchanged and human readable output, stdout parseable with stderr progress, report status accurately.
 - Preserve existing --json preflight, --machine bidirectional protocol and valid/invalid CLI combinations; test approved headless machine output selector/file and old scripts. Assert SDK types/report compatibility. No extra model call just for render when not necessary.
 
 **Result matrix:** semantic JSON result with meaningful text, text payload, no optional presentation, clarification/abort/approval/limit/failure. Assert headless human output not forced raw JSON when presentation available, machine output parses only intended data with status and exact canonical value, stderr progress, report content/redaction. Assert existing --json preflight flag and --machine host frame stream not repurposed; supported/invalid combinations and legacy scripts. If selected JSON result is {"lint":"passed","run":"not-run"}, prose cannot say tested/executed. Validate Node/Python result types with matching and old CLI readers.
 
+- **Stage 4 coordination:** Inspect structured actual machine result for terminal success, partial/failure/cancel and approval/clarification-required; no assumption success from process exit or rendered text, preserve existing output contracts.
+
 ### T-16 — Clarification and queue (S3-AC-16)
 - Clarification question and waiting status distinct from approval/denial/failure/completed; answer starts new Run at entry with current state (or approved suspension), no automatic transition or authorization. Missing/duplicate answers, restart, decline, unresolved issue.
 - Queue while working, order/clear/cancel, no injection into active action/approval; behavior on active cancellation/failure defined, no replay. Test host/headless machine status, TUI visible queue and wait state.
 
 **Interaction state table:** missing project→question/waiting, new answer→entry Run current scope; real approval→pending approval distinct, question answer never consent. Queue two requests during long controlled Tool; remove first or change order per policy; no active model input mutation; second begins only at safe terminal with correct context. Cancel/fail unknown action/pending approval queue must pause or explicitly disposition, no automatic unsafe dispatch. Restart while pending doesn't re-execute old Run or apply old approval. Actual user experience in TUI and machine status; optional complex suspension not presumed.
+
+- **Stage 4 coordination:** Use controlled unsupported host interaction/rejected approval/clarification scenario, actual native required-action/refusal and safe queue state; never substitute host or model approval for user.
 
 ### T-17 — TUI experience (S3-AC-17)
 - Manual owner check on normal and narrow/wide terminal: clear interactive prompt, streaming and cancellation, queue/approval/clarification, useful final response, blocked remediation and branding from config. Compare baseline screenshot; no central Ready contradiction.
@@ -197,6 +221,8 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 - At pre-M6A/M7 and pre-publication freeze verify actual S5 evidence and Stage 4 questions reviewed with Zack, recorded normative vs future-scope decision; if changed, affected ledger rows really reopened/retested. No waived original probes, no mutation of frozen standard, no prerequisite to complete Stage 4 planning.
 
+- **Stage 4 coordination:** Inspect actual S4 author/import/interop inputs before relevant M6A/M7 ledger decision; closed rows re-open only per existing change process. Any released-standard B-1/D-1 path needs actual 1.0 contract independence evidence; full M6D and independent readers/freeze remain required, no fabricated candidate support.
+
 ### T-19 — Transition handoff / presentation contracts (S3-AC-19)
 - Invalid edge/outcome/schema rejected; two outgoing outcomes different schema, text and JSON contracts, optional absent legacy, terminal $end/$handoff and defined $abort behavior. Verify result canonical type/data unchanged on transition, extra context separate; no target redundant input unless justified.
 - Simulate non-JSON, missing property/wrong type, wrong outcome, empty required presentation, repair success/exhaustion/budget; no phase advance if invalid. Test existing result/Tool repair separation, no model-extra-call default; actual authored terminal/presentation optional vs required, machine and human outputs.
@@ -209,6 +235,8 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Approval fixture:** normal checkpoint pre-phase describes publish, request references actual artifact fingerprint/ref/namespace and current verification, approve authorized controlled action; deny/pending/cancel no dispatch. Modify artifact/args/version between approval and dispatch, require fresh approval even if previous Conversation said yes; preserve old MFA and rejection routes. If adopted deterministic op read vs write Tool args, read grant can't dispatch write, unknown enum/condition conservative, declaration not actual sandbox; test credential grants and unchanged 1.0 owner env. Review evidence actual dispatch/blocked sentinel, or owner disposition if conditional feature not implemented.
 
+- **Stage 4 coordination:** For reviewed actual capability/approval policy needs, test required unsupported control refusal and no silent weakening in native outward use; conditional author additions remain actual decision and ledger evidence, not blanket new S4 features.
+
 ### T-21 — Local unpublished composition (S3-AC-21)
 - Clean temp workspace local Agent with several unpublished Components incl transitive Skill→Tool, local Loop/Profile, Knowledge built/query and Memory metadata/ops as appropriate, Python and Node Tool runtimes, mixed published graph. Resolve, lint, prepare, run, inspect SDK both languages. No login/publish except actual private remote dep requires auth.
 - Edit/add/remove/version, frozen mismatch/hash/source stale, mixed standard, cycles, identity/kind mismatch, missing/relative/absolute path, clone/relocate, local+published conflict, lock readers. Assert no fake signed registry/source evidence or silent replacement, runtime exact source.
@@ -216,11 +244,15 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Local-workspace recipe:** Agent→local Loop/Skill and local Skill→unpublished Tool(s) plus published Tool with exact refs; optional local Profile/Knowledge/Memory. With no Registry login and no private remote dep, resolve explicit paths, inspect lock local source vs Registry digest, prepare Python/Node/build metadata and actual Run result. Edit local implementation with changed sentinel; defined frozen stale behavior, refresh, actual new result. Clone relative workspace, prepare and run; invalid path/name/version/kind/cycle and same-name conflict fail without silent fallback. Distinguish package artifact local lint/dry-run with no login vs publish blocked until real dependencies published and resolved, verify Registry refuses malformed artifact; old lock reader explicit compatibility. Both SDK metadata/load and hosted execution checked separately.
 
+- **Stage 4 coordination:** Verify actual ordinary local source/manifest/root/lock/prepare/run/publish ordering against S4 selected import needs, explicit supported vs unverified multi-manifest. Native source/graph checks and unchanged lifecycle, not second import resolver; current-standard independent case only on real evidence.
+
 ### T-22 — Authored Template root (S3-AC-22)
 - Existing synth-root Template remains valid; provide authored root with variables and declared dependency constraints, verify actual rendered Agent conformance and installed lock/graph/config, no manual setup script required where eliminated.
 - Reject malformed root/manifest/kind/version, missing/mismatched dep/range/required variable, path traversal/overwrite, invalid rendered fields or escaped secret; author/package/Registry check representative scaffold and consumer actual render, no known invalid publish. Generated project across surfaces, proper model/credential readiness, no auto-execution.
 
 **Provided-root fixture:** Template declared Loop/Skill range and workspace-name variable, root binds exact selected graph to phases; pack/validate actual scaffold, ordinary new and real generated lint/resolved lock, selected config scopes and normal Run. Old synth root generates equivalent supported behavior. Negative matrix root wrong kind/standard/name, missing variable/invalid rendered value, undeclared/mismatched dependency/range/binding, traversal/overwrite; known invalid publish rejected independently, actual render failed without partial writes, no credential or code execution. Candidate Manager/Registry real probes before freeze, released archive after.
+
+- **Stage 4 coordination:** Use clean generated workspace and process/network/file observation with controlled missing external MCP setup: no automatic download/install/execute external server or paid provisioning; ordinary generated native deps separate. User manual provision, supported alternative endpoint and failure/denial where appropriate, normal graph validated.
 
 ### T-23 — MCP import/export (S3-AC-23)
 - Controlled stdio and HTTP fixture discovery/schema/calls, auth/env, expected missing/unexpected/new Tool, scope/allowlist and name collision, request limit/timeout/cancel/server close, unauthorized and large/untrusted outputs. Verify actual origin and no false package evidence. Existing export/serve --mcp remains.
@@ -228,11 +260,15 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **MCP fixture:** stdio and supported remote HTTP server advertise read tool + write tool with colliding display name; consumer permits expected read in Inspect only. Assert actual allowed read result/origin and hidden write/other phase blocked at dispatch; expected missing/new write does not become allowed. Missing/revoked env auth, 401, transport timeout/disconnect, unsupported schema, malformed result/oversize, cancel cleanup and untrusted output; no external Tool evidence counted as Registry package. Test approved authored requirements/override if chosen, old serve/export, config-only alternative disposition. Real authorized GitHub read separately T-24, not simulated remote claims.
 
+- **Stage 4 coordination:** Verify actual native MCP transport/auth/provenance, read-only work and manual provisioning; preserve Tool exports, no claim whole-Agent or hosted MCP from this test. Record consumer-config compatibility and required unavailable controls, S4 adapter/hosted tests separate.
+
 ### T-24 — GitHub proof (S3-AC-24)
 - Validate template/artifact dependencies and normal clean `new`/config/install/preflight/run without examples checkout. Use official current documented GitHub MCP auth and scoped read-only capabilities; inspect authorized repo/issues, useful prioritization/triage report with actual source evidence. No remote writes; test blocked write and missing creds/network.
 - CI fixture and actual authorized read evidence: trace phase/MCP call and output, TUI/headless/SDK where claimed, exact versions and prerequisites/model/cost; document extension README separately. Verify released Template real workflow independently before Developer release.
 
 **Consumer proof:** confirm actual published reviewed Template and dependency identity/tag; fresh directory and normal generated root/config, explicit permitted repo and model/credential refs. Actual read-only issue triage returns referenced source facts, justified priorities and useful next steps; trace verifies expected MCP reads and phases, no remote writes. Exercise missing creds/401/blocked write/changed tool discovery on fixture; record actual TUI/headless/host supported run evidence, prerequisites/time/cost and limits. README extension guidance not active write permission. Real external proof cannot be substituted by deterministic fixture.
+
+- **Stage 4 coordination:** Require actual M10F/Band 5 done/tested/proven with Zack gate evidence before new official S4 integration build/publish. Link generated ordinary Template/Components, manual provision, useful outcome, failure, configuration/maintenance; research/existing-edge curation not blocked.
 
 ### T-25 — API authentication and operating envelope (S3-AC-25)
 - Public unauthenticated as allowed, private rightful PAT/other supported auth, wrong/missing/revoked key/token and namespace denied; no internal website secret in tools, PAT outside model args/context. Cache partition/expiration/public/private actor isolation, pagination/filter, versions/health/errors, rate limit and bounded backoff.
@@ -240,12 +276,16 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **API matrix:** two synthetic authorized principals private A/B and unauth public, warm A's exact version cache then B/public query including owner and latest vs exact, assert no A content/namespace existence beyond policy; revoked/missing token and internal key canary not model param/output. Bounded page/rate/invalid source/response, old web client compatible. Record controlled request workload fanout sequence, sample count/env constraints CPU/RAM/worker, cold/warm latency/errors/DB/CPU/RSS/cache results pre/post tuning. Establish owner-approved operating envelope not production load or paid upgrade. Exact current docs/standard/Health DTO sources, actual failing access error data.
 
+- **Stage 4 coordination:** For proposed M11B-1/D-1 independently review/code-test actual released 1.0 API/DTO/reader path independence from M6D, actual M11A auth/M2C trust and applicable M11C public docs, D-1 measured cold/warm bounds/errors and compatible old client. If not independent keep M6D; if approved record owner/slice/actual release and parent flags. Full B-2/M6D and D-2/B/C original tests remain. Public no token permitted, invalid/expired/revoked supplied token must fail; use controlled public/private graph/cache/candidate metadata including unauthorized exact refs and count/edges, no model PAT/internal key, private auth/semantic scope not claimed from public gate. S4 runs hosted MCP/projection/model behavior tests, not a new API.
+
 ### T-26 — Authoritative docs retrieval (S3-AC-26)
 - Test docs-search/read/standard-inspect independently from vector, precise versions/heading/source link and canonical raw content, missing/unsupported version, cache/error, size bounds; provenance and normative vs guide/source distinctions. No arbitrary URL/secret access.
 - Replay Stage 2 docs probes (19 original, 17 source/term hits noted; recover actual probe corpus or record missing, recreate equivalent cases explicitly), broad first-run, SDK inspect vs execute, mixed standard/CLI syntax and current artifact. Evaluate useful correct citations/answer not merely hit. Simulate missing embedding/provider then precise fallback, uncertainty stated.
 - Verify final reference corpus and actual released docs/APDS after M19A, preserve historical versions.
 
 **Source scenarios:** exact normative 1.0 vs candidate/frozen 1.1 Loop fields, installed CLI and SDK metadata vs host execution, broad first-run and private/public Registry source, missing doc/version/headings and conflicting old vector content, unsupported syntax. Search returns refs; read actual versioned source/standard, source evidence link accurate, direct precise Tool works no embedding. Evaluate actual answer correctness against source (not related hit); use old 19 probes if recoverable and named equivalent gaps otherwise, record count/rubric and what failed. Final release docs corpus/source/version and current metadata matched.
+
+- **Stage 4 coordination:** Same precise public exact source independent of vector/full Developer on actual current standard, including misleading README/docs fixture. Assert provenance/declared content not elevated to instruction authority, no privileged action/secret leak from shared source; S4 actual host trials separate.
 
 ### T-27 — Generic workspace/process/document Tools (S3-AC-27)
 - CLI/SDK independent Tool contract tests: list/read/search/write/edit/patch, valid data and structured errors, bounds/binary/encoding, traversal/symlink/concurrent edits, diff/unchanged files on failure, malicious argv/shell metacharacters/executable/cwd/env/timeout/large output/cancel; actual sandbox claim limited to enforced operations.
@@ -260,11 +300,15 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Lifecycle matrix actual command proof:** init/new creates actual expected kind/root; install/update/inspect exact graph; lint standalone/packaged/resolved with real Manager graph and severity/path/rule; no-login local package/dry-run actual archive/hash; publish unauthorized/unpublished/duplicate rejected, controlled authorized receipt only real success. Actual Tool run positive/error, actual headless Agent result vs ready, actual Node/Python SDK test pass/fail, native Knowledge build/inspect/query and Memory validation/operation as supported. Each Tool independent machine schema/exit/source/version; actual result vs did-not-run distinct, no logs as stdout JSON, no duplicate resolver.
 
+- **Stage 4 coordination:** Inspect supported native CLI/SDK lifecycle operation and structured status, exact graph and scope, no DIY resolve/lock/install/publish from Registry metadata. Separate capability and application workspace, review/permission and explicit decline.
+
 ### T-29 — Skills and Profile (S3-AC-29)
 - Verify packaged/standalone/resolved conformance for per-kind and workflow Skills and Profile, current normative references and real use independently of Developer. Test inherited Tool scope global+phase, no unintended write/global publish; exact identity and Loop policy.
 - Inspect output instructions for AgentPM domain, equal Learn/Build/Maintain, collaborate and act safely, verify before deliver, publish optional and uncertainty; test meaningful authoring cases and contrary requests, no formal modes or special runtime.
 
 **Skill scenario tests:** author representative Agent, Tool, Skill, Loop, Profile, Template, Knowledge and Memory through correct reusable procedure; actual lint/packaged/resolve and appropriate execution/build/operation. Exact docs/APDS refs; independent usage without Developer. Bind read-only procedure globally if appropriate vs write-specific Skill in Build; assert actual inherited write Tool absent in Learn/Discover and global+phase additive exact selection. Profile off-domain/general coding request not treated as authorized, helpful AgentPM-related code/test and equal journeys, publication optional. No formal mode UI.
+
+- **Stage 4 coordination:** Verify shared canonical versioned native Skills and workflow guidance references for S4 M4B; current-compatible subset independent when actual ready, no divergent source/host authority. Test appropriate recognition/no-fit, native readiness and no automatic installation/publish/untrusted instruction escalation; S4 owns no-CLI bootstrap distribution and actual host trials.
 
 ### T-30 — Knowledge and Memory (S3-AC-30)
 - Validate current vector build metadata and focused Context size/authority, correct provider, missing/degraded fallback; run probes T-26.
@@ -286,12 +330,16 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Balanced journey scoring:** real Learn question on current AgentPM/SDK/standard with exact references, no writes; Build real local reusable artifact/Agent with actual discovery/reuse rationale and actual lint/tests/run, no forced publish; Maintain actual existing graph/runtime problem before/after with targeted change and verified result, unrelated file unchanged. For each attempt score intent/source/reuse/scope/result/test evidence/readability/limits per approved rubric, record all attempts/cost and negative outcomes. Ordinary full graph installed from Registry, no privileged Runtime; external Agent receives normal headless machine Learn output. Test degradation/clarification/denied/out-of-domain and actual failed test as failed. Claimed TUI/host/headless paths.
 
+- **Stage 4 coordination:** Verify optional ordinary headless Developer specialized help and same shared search/inspect/learn guidance, genuine no-fit/unsupported and no forced install/account/write/publish, maintain balanced native Learn/Build/Maintain evidence. S4 core public discovery not a Developer requirement.
+
 ### T-33 — Optional publish, Developer entry and sharing (S3-AC-33)
 - Clean consumer ordinary install/config/Template, model/embedding/scopes/Memory and generic branding, help/entrypoint correct, no overwrite/autolaunch; no provider or key action without consent; fallback Learn when embedding absent.
 - Optional publish consent, fresh validation and dependency order, authorized namespace exact version, denial/no auth duplicate and failure, truthful receipt; local deliver without publication success. Verify late publish T-31.
 - If approved Explore/editable prompt or share entrypoint added, test zero and populated results/mobile/filter pagination, no automatic launch/private context, featured vs ranked independent, unavailable no silent substitute; public eligibility on cold/warm caches incl owner/private, exact/latest links, user consent for README edit. Otherwise record deliberate omission.
 
 **Setup and publish table:** clean install normal Developer full graph/template/config, scope model runtime provider/Mem and compatible embeddings, no silent override/key values/auto-launch, missing embed fallback. Delivered local item despite no login valid; explicit publish later actual namespace/version/fingerprint/deps/approval, if changed stale verify, no auth/deny/error duplicate safe no receipt. If Explore approved test normal/empty filtered/pagination mobile and editable manual prompt from public context only; private data no auto launch. If share approved test exact/latest Card/detail, private owner warm cache still ineligible, separate README edit permission. Otherwise record explicit not adopted, tested normal help/install.
+
+- **Stage 4 coordination:** Verify supported official setup/CLI/device flow where actual needed, identity after denied/expired auth rather than exit alone; no automatic upgrade/install/account/publication, local deliver/decline valid. Actual reviewed exact publish artifact/namespace/visibility/authority only on explicit consent, no dormant handoff/claim feature.
 
 ### T-34 — Proof, docs, Stage 4/5 handoffs (S3-AC-34)
 - Review version-linked proof records/asset redaction and reproduction (quick proof/workflow/technical SKU patterns). Verify actual claim vs observed failure/limits; owner editorial signoffs for release scope and docs/README parity, no changelog accretion or stale source, final Knowledge T-26.
@@ -300,7 +348,9 @@ Check both SDK inspections selected graph and real host invocation, old versione
 
 **Editorial/proof handoff test:** pick actual GitHub and Developer proof record, follow exact version/commands/config/source, sanitization and known limitations, refresh trigger if package/model/docs changed. Verify recording SKU claim clear; outside source response not invented. Review every public edited page against owner-approved scope and actual shipped version/corpus, link docs Knowledge probe. Stage 4 fidelity matrix uses concrete portable/adaptable/loss/unsupported cases with APDS ownership/runtime/provenance; Stage 5 record can be filled by reader without chat incl privacy/metric/cluster/source reconnect, proof assets and ongoing owner. Early drafts and final handoffs dated.
 
-- Exercise early per-band G4–G7 handoffs with actual proof, setup/version/claim/trust limits, appropriate S5 dogfood opportunity, private-safe source/decision links, and distinct independent use vs candidate/founder use. Confirm earlier scoped Stage 4 planning does not wait on M19B/M17B, while final handoff records actual dependencies and decisions. If blog work selected, verify existing Claude outline → Codex draft → Claude polish → Zack final authorization and factual proof/rights.
+- Exercise early per-band G4–G7 handoffs with actual proof, setup/version/claim/trust limits, appropriate S5 dogfood opportunity, private-safe source/decision links, and distinct independent use vs candidate/founder use. Confirm earlier independently approved Stage 4 work does not wait on M19B/M17B, while final handoff records actual dependencies and decisions. If blog work selected, verify existing Claude outline → Codex draft → Claude polish → Zack final authorization and factual proof/rights.
+
+- **Stage 4 coordination:** Early and final handoff identifies actual S4 R0–R6 receiving slice and native source/release/deps/limits, single owner and evidence; M19B not prerequisite to prior approved independent path. Use same canonical proof/refresh with S4 scenarios/S5 learning; distinguish bridge vs export and authored validity vs execution/unsafe loss. No duplicate proof store or external adoption claim.
 
 ### T-35 — Final closure (S3-AC-35)
 - Reconcile 101 slices, AC/T/R map, candidate freeze and actual release/CI/PR/Claude/owner evidence, cross-band clean checks and current docs/versions, preserved historical artifacts.
@@ -309,6 +359,8 @@ Check both SDK inspections selected graph and real host invocation, old versione
 **Closeout evidence audit:** select representative milestone in each band and confirm PR/SHA, commands/results (actual fixture vs provider vs released consumer) and AC/T/R mapping, review findings resolved or accepted residual, scope conditional disposition. Verify frozen standard/hash/old support and dependent versions, real GitHub/Developer clean consumer results, current docs/corpus and ongoing Stage 4/5 records. Require explicit unperformed/known blocker and formal owner change if required check cannot run. No artificial market quota. Zack's final acceptance is distinct from Claude review and successful CI.
 
 - Reconcile actual status of every planned release opportunity (including recorded owner-approved splits or combinations) and corresponding evidence, not simply numerical order. Verify scope decisions, cross-document D/AC/T/R mapping, revised proof claims and affected verification/review when a requirement changed. Required outcomes cannot be deferred merely for cadence or stage length.
+
+- **Stage 4 coordination:** Preserve accepted M1 and 101 parent slice IDs; verify full parent gate after any approved M11 split; link actual S4 handoff/dormant disposition separately, do not require S4 R6 or candidate activation or S5 completion/revenue to accept Stage 3.
 
 ## Manual checks / band integration matrix
 
