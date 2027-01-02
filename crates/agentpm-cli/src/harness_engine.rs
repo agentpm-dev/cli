@@ -1660,7 +1660,7 @@ impl HarnessEngine {
                 HarnessEventType::SkillActivated,
                 HarnessEventPayload::Action {
                     action_kind: "skill_resource_read".into(),
-                    identity: skill.name.clone(),
+                    identity: skill.action_identity().to_owned(),
                     status: "available".into(),
                     fields: BTreeMap::from([
                         ("source".into(), json!(skill.source.clone())),

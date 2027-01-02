@@ -22,7 +22,7 @@ pub(super) fn validate_semantic_action(
             let Some(tool_snapshot) = phase
                 .active_tools
                 .iter()
-                .find(|candidate| candidate.name == *tool)
+                .find(|candidate| candidate.action_identity() == *tool)
             else {
                 return Err(format!(
                     "Tool `{tool}` is not available in the current EffectivePhase."
@@ -55,7 +55,7 @@ pub(super) fn validate_semantic_action(
             let Some(skill_snapshot) = phase
                 .active_skills
                 .iter()
-                .find(|candidate| candidate.name == *skill)
+                .find(|candidate| candidate.action_identity() == *skill)
             else {
                 return Err(format!(
                     "Skill `{skill}` is not available in the current EffectivePhase."

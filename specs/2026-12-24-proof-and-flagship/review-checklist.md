@@ -8,6 +8,7 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Immutable APDS 1.0.0 and published artifact/tag versions untouched; parallel 1.0.0/1.1.0 support and independent validation/metadata integrity. Operational Runner features do not silently become normative APDS. Candidate standard freeze is a hard gate, see R-18 and tasks.md.
 - [ ] Check normative source ownership per artifact/version, compatible mixed graph and exact selected identities, provenance, legacy support and health/readiness distinctions. No silent fallback, invented digest, alias mandate, fake evidence or blanket compatibility.
 - [ ] Check human and machine consumers separately; no accidental preflight or host protocol change, hidden auto-execution, secret exposure, or user-facing copy implying unsupported actions. Technical docs match contracts; intentional public docs changes approved by Zack/Planner at band gate.
+- [ ] From M2A onward, keep builder verification, passed Claude review, Zack-requested manual-test setup, owner testing and final acceptance distinct. Do not report owner testing passed or prepare his setup automatically before his request; use the Stage 2 setup patterns when requested.
 
 ## Correctness
 
@@ -93,6 +94,10 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 - [ ] Multi-version applicable vs unavailable distinction, kind/source and other Agent isolation; no wrong global inheritance.
 - [ ] Run same-name two-version direct/inherited fixture with distinct return markers, inspect actual aliased catalog+dispatcher and exact trace result. Test second graph node not visible and true ambiguity fails without action.
 - [ ] Confirm exact owner edge/source includes local distinct bytes, SDK metadata matches live Runner and old 1.0 versionless unique fallback; no mandatory alias or newest selection.
+
+- [ ] Verify both M2A outcomes: existing owner/phase edges distinguish multiple versions without author rewrites, and a publisher-authored candidate binding explicitly chooses each intended version. Require schema/semantics evidence and actual distinct outputs in separate/shared phases; generated runtime aliases and ambiguity rejection alone are insufficient.
+- [ ] Review selector dependency membership, duplicate identities, inherited Skill edges, additive global/phase scope and source ambiguity. Missing/undeclared/wrong-kind/unavailable targets must fail before dispatch; selectors cannot grant authority or silently remove inherited grants.
+- [ ] Confirm exact selectors are optional: candidate and legacy unambiguous versionless bindings still work without new pins/aliases. Confirm immutable 1.0 schema/meaning unchanged, unsupported new syntax/readers reject rather than strip selectors, and M2A evidence feeds the same CF-19/M6A/B candidate. Distinguish release-ready compatible fixes from candidate-only authoring support; require D18 freeze/consumer readiness before public claims.
 
 - [ ] **Stage 4 coordination:** Compare same exact graph in Manager/SDK/native Harness across direct/inherited selection; track declared range vs resolved release, exact identity and missing/denied scope; no host-side resolution or private metadata leak in shared seam.
 

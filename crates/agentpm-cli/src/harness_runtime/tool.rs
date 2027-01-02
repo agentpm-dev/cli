@@ -40,21 +40,31 @@ impl AgentPmActionDispatcher {
     }
 
     pub fn with_agentpm_binary(runtime: &RuntimeSnapshot, agentpm_binary: PathBuf) -> Result<Self> {
+        let tools = runtime
+            .tools
+            .iter()
+            .cloned()
+            .map(|tool| (tool.action_identity().to_owned(), tool))
+            .collect::<BTreeMap<_, _>>();
+        let skills = runtime
+            .skills
+            .iter()
+            .cloned()
+            .map(|skill| (skill.action_identity().to_owned(), skill))
+            .collect::<BTreeMap<_, _>>();
+        anyhow::ensure!(
+            tools.len() == runtime.tools.len(),
+            "Conflicting Tool action identities; refusing arbitrary dispatch selection"
+        );
+        anyhow::ensure!(
+            skills.len() == runtime.skills.len(),
+            "Conflicting Skill action identities; refusing arbitrary resource selection"
+        );
         Ok(Self {
             workspace_root: runtime.workspace_root.clone(),
             agentpm_binary,
-            tools: runtime
-                .tools
-                .iter()
-                .cloned()
-                .map(|tool| (tool.name.clone(), tool))
-                .collect(),
-            skills: runtime
-                .skills
-                .iter()
-                .cloned()
-                .map(|skill| (skill.name.clone(), skill))
-                .collect(),
+            tools,
+            skills,
             mcp_imports: None,
             cancellation_requested: None,
         })
@@ -117,7 +127,14 @@ impl AgentPmActionDispatcher {
                 );
             }
         };
-        interpret_machine_run_output(tool_name, &output.stdout, &output.stderr)
+        let mut result = interpret_machine_run_output(tool_name, &output.stdout, &output.stderr);
+        result.resolved_package = Some(super::model::PackageSnapshot {
+            kind: "tool".into(),
+            name: tool.name.clone(),
+            version: tool.version.clone(),
+            root: tool.root.clone(),
+        });
+        result
     }
 
     fn dispatch_skill_resource(&self, skill_name: &str, resource_id: &str) -> ActionDispatchResult {
@@ -365,6 +382,7 @@ mod tests {
         let mut runtime = RuntimeSnapshot::empty("session".into());
         runtime.workspace_root = temp.clone();
         runtime.skills.push(SkillRuntimeSnapshot {
+            identity: None,
             name: "@zack/support-style".into(),
             version: "0.1.0".into(),
             description: "Support style".into(),
@@ -429,6 +447,7 @@ mod tests {
         let mut runtime = RuntimeSnapshot::empty("session".into());
         runtime.workspace_root = temp.clone();
         runtime.tools.push(ToolRuntimeSnapshot {
+            identity: None,
             name: "@zack/harness-echo".into(),
             version: "0.1.0".into(),
             description: "Harness echo fixture.".into(),
@@ -481,6 +500,7 @@ printf '%s\n' '{{"schema_version":1,"status":"success","output":{{"ok":false,"re
         let mut runtime = RuntimeSnapshot::empty("session".into());
         runtime.workspace_root = temp.clone();
         runtime.tools.push(ToolRuntimeSnapshot {
+            identity: None,
             name: "@zack/domain-check".into(),
             version: "0.1.0".into(),
             description: "Check a domain condition.".into(),

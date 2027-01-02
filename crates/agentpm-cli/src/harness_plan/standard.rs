@@ -5,10 +5,17 @@ use agentpm_sdk::apds::{Standard, StandardOrigin};
 use serde_json::json;
 
 pub fn supported_standards() -> Vec<Standard> {
-    vec![Standard {
+    let mut standards = vec![Standard {
         id: "agentpm".into(),
         version: "1.0.0".into(),
-    }]
+    }];
+    if cfg!(feature = "apds-1-1-candidate") {
+        standards.push(Standard {
+            id: "agentpm".into(),
+            version: "1.1.0".into(),
+        });
+    }
+    standards
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -30,6 +37,8 @@ pub struct DefinitionReport {
     pub artifacts: Vec<ArtifactStandard>,
     /// Only definition checks are performed here, never execution conformance.
     pub runner_evaluated: bool,
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub selected_edges: BTreeMap<String, Vec<String>>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -185,7 +194,10 @@ pub(super) fn check_definition(
                 let unsupported = value.get("standard").is_some_and(|s| {
                     s["id"].as_str().is_some_and(|s| !s.is_empty())
                         && s["version"].as_str().is_some_and(|s| !s.is_empty())
-                        && (s["id"] != "agentpm" || s["version"] != "1.0.0")
+                        && !agentpm_sdk::apds::supports(&Standard {
+                            id: s["id"].as_str().unwrap_or("").into(),
+                            version: s["version"].as_str().unwrap_or("").into(),
+                        })
                 });
                 report.status = if unsupported {
                     DefinitionStatus::Unsupported
@@ -202,7 +214,12 @@ pub(super) fn check_definition(
                         "apds_invalid_standard"
                     },
                     format!(
-                        "{reported_path}: {error}. Harness supports agentpm / 1.0.0; no substitute standard was applied."
+                        "{reported_path}: {error}. Harness supports {}; no substitute standard was applied.",
+                        supported_standards()
+                            .iter()
+                            .map(|s| format!("{} / {}", s.id, s.version))
+                            .collect::<Vec<_>>()
+                            .join(", ")
                     ),
                     Some(reported_path.clone()),
                 );
@@ -296,8 +313,15 @@ pub(super) fn check_definition(
                             && root_keys
                                 .as_ref()
                                 .is_none_or(|keys| keys.contains(&p.key.as_str()))
-                            && crate::semver::types::locked_version_matches(&p.version, &selector)
-                                .unwrap_or(false)
+                            && if legacy {
+                                crate::semver::types::locked_version_matches(&p.version, &selector)
+                                    .unwrap_or(false)
+                            } else {
+                                apds::dependency_version_matches(
+                                    (selector != "*").then_some(selector.as_str()),
+                                    &p.version,
+                                )
+                            }
                     })
                     .collect();
                 if matches.len() != 1 {
@@ -315,6 +339,11 @@ pub(super) fn check_definition(
                 }
                 let selected = matches[0];
                 selected_keys.insert(selected.key.as_str());
+                report
+                    .selected_edges
+                    .entry(key.clone())
+                    .or_default()
+                    .push(selected.key.clone());
                 // The APDS graph adapter takes concrete selections, after checking the original selector.
                 *value.pointer_mut(&pointer).expect("existing declaration") =
                     json!(format!("{}@{}", selected.name, selected.version));

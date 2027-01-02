@@ -206,6 +206,8 @@ impl SemanticAction {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ActionDispatchResult {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub resolved_package: Option<super::model::PackageSnapshot>,
     pub ok: bool,
     pub output: Value,
     pub error: Option<String>,
@@ -229,6 +231,7 @@ impl ActionDispatchResult {
             terminal_status: None,
             usage: RunUsage::default(),
             embedding_request_duration_ms: None,
+            resolved_package: None,
         }
     }
 
@@ -241,6 +244,7 @@ impl ActionDispatchResult {
             terminal_status: None,
             usage: RunUsage::default(),
             embedding_request_duration_ms: None,
+            resolved_package: None,
         }
     }
 
@@ -256,6 +260,7 @@ impl ActionDispatchResult {
             terminal_status: None,
             usage: RunUsage::default(),
             embedding_request_duration_ms: None,
+            resolved_package: None,
         }
     }
 
@@ -268,6 +273,7 @@ impl ActionDispatchResult {
             terminal_status: Some(status),
             usage: RunUsage::default(),
             embedding_request_duration_ms: None,
+            resolved_package: None,
         }
     }
 

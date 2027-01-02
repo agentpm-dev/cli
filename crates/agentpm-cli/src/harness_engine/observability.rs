@@ -129,6 +129,9 @@ pub(super) fn action_result_trace_fields(
         fields.insert("source".into(), json!(source));
     }
     fields.insert("result".into(), result.output.clone());
+    if let Some(package) = &result.resolved_package {
+        fields.insert("resolved_package".into(), json!(package));
+    }
     if let Some(error) = &result.error {
         fields.insert("error".into(), json!(error));
     }

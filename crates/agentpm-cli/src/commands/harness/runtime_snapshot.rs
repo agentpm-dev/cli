@@ -100,12 +100,21 @@ fn tool_snapshots_from_plan(plan: &ResolvedHarnessPlan) -> Vec<ToolRuntimeSnapsh
         .values()
         .filter(|package| package.kind == PackageKind::Tool)
         .filter_map(|package| {
-            let (state, source) = bound_tools.get(&package.name)?;
+            let (state, source) = bound_tools.get(
+                &crate::harness_plan::identity::runtime_identity(package, &plan.package_graph),
+            )?;
             let path = package.root.join("agent.json");
             let manifest = load_manifest_value(&path)
                 .and_then(|(value, _)| parse_tool_manifest(&value))
                 .ok()?;
             Some(ToolRuntimeSnapshot {
+                identity: {
+                    let identity = crate::harness_plan::identity::runtime_identity(
+                        package,
+                        &plan.package_graph,
+                    );
+                    (identity != package.name).then_some(identity)
+                },
                 name: package.name.clone(),
                 version: package.version.clone(),
                 description: manifest
@@ -139,7 +148,9 @@ fn skill_snapshots_from_plan(plan: &ResolvedHarnessPlan) -> Vec<SkillRuntimeSnap
         .values()
         .filter(|package| package.kind == PackageKind::Skill)
         .filter_map(|package| {
-            let (state, source) = bound_skills.get(&package.name)?;
+            let (state, source) = bound_skills.get(
+                &crate::harness_plan::identity::runtime_identity(package, &plan.package_graph),
+            )?;
             let path = package.root.join("agent.json");
             let manifest = load_manifest_value(&path)
                 .and_then(|(value, _)| parse_skill_manifest(&value))
@@ -157,6 +168,13 @@ fn skill_snapshots_from_plan(plan: &ResolvedHarnessPlan) -> Vec<SkillRuntimeSnap
                 }
             }));
             Some(SkillRuntimeSnapshot {
+                identity: {
+                    let identity = crate::harness_plan::identity::runtime_identity(
+                        package,
+                        &plan.package_graph,
+                    );
+                    (identity != package.name).then_some(identity)
+                },
                 name: package.name.clone(),
                 version: package.version.clone(),
                 description: manifest
@@ -192,7 +210,9 @@ pub(super) fn knowledge_snapshots_from_plan(
         .values()
         .filter(|package| package.kind == PackageKind::Knowledge)
         .filter_map(|package| {
-            let (candidate_state, source) = bound_knowledge.get(&package.name)?;
+            let (candidate_state, source) = bound_knowledge.get(
+                &crate::harness_plan::identity::runtime_identity(package, &plan.package_graph),
+            )?;
             let path = package.root.join("agent.json");
             let manifest = load_manifest_value(&path)
                 .and_then(|(value, _)| parse_knowledge_manifest(&value))
@@ -207,7 +227,8 @@ pub(super) fn knowledge_snapshots_from_plan(
                 state,
                 readiness_reason,
             );
-            snapshot.name = package.name.clone();
+            snapshot.name =
+                crate::harness_plan::identity::runtime_identity(package, &plan.package_graph);
             Some(snapshot)
         })
         .collect()
@@ -222,10 +243,18 @@ pub(super) fn memory_snapshots_from_plan(
     let agent_manifest = load_manifest_value(&agent.manifest_path)
         .and_then(|(value, _)| serde_json::from_value::<AgentManifest>(value).map_err(Into::into))
         .ok();
-    let Some(agent_manifest) = agent_manifest else {
+    let Some(mut agent_manifest) = agent_manifest else {
         return Vec::new();
     };
 
+    if let Some(bindings) = agent_manifest.bindings.as_ref() {
+        agent_manifest.bindings = Some(crate::harness_plan::identity::resolve_bindings(
+            agent,
+            bindings,
+            &plan.package_graph,
+            &mut Vec::new(),
+        ));
+    }
     let mut snapshots = Vec::new();
     if let Some(bindings) = agent_manifest.bindings.as_ref() {
         if let Some(global) = bindings.global.as_ref() {
@@ -257,10 +286,18 @@ pub(super) fn memory_operation_snapshots_from_plan(
     let agent_manifest = load_manifest_value(&agent.manifest_path)
         .and_then(|(value, _)| serde_json::from_value::<AgentManifest>(value).map_err(Into::into))
         .ok();
-    let Some(agent_manifest) = agent_manifest else {
+    let Some(mut agent_manifest) = agent_manifest else {
         return Vec::new();
     };
 
+    if let Some(bindings) = agent_manifest.bindings.as_ref() {
+        agent_manifest.bindings = Some(crate::harness_plan::identity::resolve_bindings(
+            agent,
+            bindings,
+            &plan.package_graph,
+            &mut Vec::new(),
+        ));
+    }
     let mut snapshots = Vec::new();
     if let Some(bindings) = agent_manifest.bindings.as_ref() {
         if let Some(global) = bindings.global.as_ref() {
@@ -291,13 +328,15 @@ fn memory_operation_binding_snapshots_from_plan(
     let mut snapshots = Vec::new();
     for binding in bindings {
         let package_name = package_identity_for_harness_runtime(&binding.package);
-        let Some(package) = plan
-            .package_graph
-            .values()
-            .find(|package| package.kind == PackageKind::Memory && package.name == package_name)
-        else {
+        let Some(package) = crate::harness_plan::package_by_name(
+            &plan.package_graph,
+            PackageKind::Memory,
+            &package_name,
+        ) else {
             continue;
         };
+        let package_name =
+            crate::harness_plan::identity::runtime_identity(package, &plan.package_graph);
         let manifest_path = package.root.join("agent.json");
         let manifest = load_manifest_value(&manifest_path)
             .and_then(|(value, _)| parse_memory_manifest(&value))
@@ -568,13 +607,15 @@ fn memory_binding_snapshots_from_plan(
     let mut snapshots = Vec::new();
     for binding in bindings {
         let package_name = package_identity_for_harness_runtime(&binding.package);
-        let Some(package) = plan
-            .package_graph
-            .values()
-            .find(|package| package.kind == PackageKind::Memory && package.name == package_name)
-        else {
+        let Some(package) = crate::harness_plan::package_by_name(
+            &plan.package_graph,
+            PackageKind::Memory,
+            &package_name,
+        ) else {
             continue;
         };
+        let package_name =
+            crate::harness_plan::identity::runtime_identity(package, &plan.package_graph);
         let manifest_path = package.root.join("agent.json");
         let manifest = load_manifest_value(&manifest_path)
             .and_then(|(value, _)| parse_memory_manifest(&value))
@@ -727,10 +768,7 @@ fn memory_semantic_snapshot_for_plan(
 }
 
 fn package_identity_for_harness_runtime(raw: &str) -> String {
-    raw.rsplit_once('@')
-        .filter(|(name, version)| !name.is_empty() && !version.is_empty())
-        .map(|(name, _)| name.to_string())
-        .unwrap_or_else(|| raw.to_string())
+    raw.to_string()
 }
 
 fn memory_runtime_readiness(

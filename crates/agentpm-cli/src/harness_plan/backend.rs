@@ -17,11 +17,9 @@ pub(super) fn check_knowledge_backends(plan: &mut ResolvedHarnessPlan) {
         .collect::<BTreeSet<_>>();
     let mut diagnostics = Vec::new();
     for key in &agent.knowledge {
-        let Some(package) = plan
-            .package_graph
-            .get(key)
-            .filter(|p| active.contains(p.name.as_str()))
-        else {
+        let Some(package) = plan.package_graph.get(key).filter(|p| {
+            active.contains(identity::runtime_identity(p, &plan.package_graph).as_str())
+        }) else {
             continue;
         };
         let Ok((value, _)) = load_manifest_value(&package.root.join("agent.json")) else {

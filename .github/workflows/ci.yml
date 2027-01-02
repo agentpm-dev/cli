@@ -74,6 +74,13 @@ jobs:
       - name: AgentPM positive APDS fixture acceptance
         run: python3 scripts/check_apds_cli_fixtures.py --cli target/debug/agentpm
 
+      - name: Unpublished exact-binding candidate probes
+        run: |
+          cargo test -p agentpm-cli --target-dir target/apds-1-1-candidate --features apds-1-1-candidate --bin agentpm binding_candidate
+          cargo test -p agentpm-cli --target-dir target/apds-1-1-candidate --features apds-1-1-candidate --test harness_standard exact_identity
+          cargo clippy -p agentpm-cli --target-dir target/apds-1-1-candidate --features apds-1-1-candidate --all-targets -- -D warnings
+          cargo test -p agentpm-cli --test harness_standard candidate_binding_support_requires_explicit_development_build
+
   platform-targets:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest

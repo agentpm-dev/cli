@@ -995,12 +995,12 @@ pub fn apply_before_tool_selection_decision(
     phase.active_tools.retain(|tool| {
         reordered_tools
             .iter()
-            .any(|descriptor| descriptor.identity == tool.name)
+            .any(|descriptor| descriptor.identity == tool.action_identity())
     });
     phase.active_tools.sort_by_key(|tool| {
         reordered_tools
             .iter()
-            .position(|descriptor| descriptor.identity == tool.name)
+            .position(|descriptor| descriptor.identity == tool.action_identity())
             .unwrap_or(usize::MAX)
     });
     phase.active_mcp_tools.retain(|tool| {
@@ -2189,6 +2189,39 @@ for line in sys.stdin:
         .unwrap();
         assert_eq!(phase.active_tools[0].name, "@zack/b");
         assert!(phase.active_tools.iter().all(|tool| tool.name != "@zack/a"));
+
+        // A hook may narrow exact versions sharing the same package display name.
+        phase.active_tools = ["1.0.0", "2.0.0"]
+            .into_iter()
+            .map(|version| {
+                let mut selected = tool("@fixture/shared");
+                selected.version = version.into();
+                selected.identity = Some(format!("@fixture/shared@{version}"));
+                selected
+            })
+            .collect();
+        phase.capability_catalog = vec![
+            descriptor("agentpm_tool", "@fixture/shared@1.0.0"),
+            descriptor("agentpm_tool", "@fixture/shared@2.0.0"),
+        ];
+        apply_before_tool_selection_decision(
+            &mut phase,
+            BeforeToolSelectionDecision {
+                candidate_ids: Some(vec!["@fixture/shared@2.0.0".into()]),
+            },
+        )
+        .unwrap();
+        assert_eq!(phase.active_tools.len(), 1);
+        assert_eq!(phase.active_tools[0].version, "2.0.0");
+        assert!(
+            apply_before_tool_selection_decision(
+                &mut phase,
+                BeforeToolSelectionDecision {
+                    candidate_ids: Some(vec!["@fixture/shared@1.0.0".into()])
+                }
+            )
+            .is_err()
+        );
     }
 
     #[test]
@@ -2243,6 +2276,7 @@ for line in sys.stdin:
 
     fn tool(name: &str) -> super::super::model::ToolRuntimeSnapshot {
         super::super::model::ToolRuntimeSnapshot {
+            identity: None,
             name: name.into(),
             version: "0.1.0".into(),
             description: "desc".into(),

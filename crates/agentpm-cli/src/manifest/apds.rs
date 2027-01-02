@@ -3,10 +3,11 @@ use super::*;
 use clap::ValueEnum;
 use std::collections::BTreeSet;
 
+mod candidate;
 mod content;
 mod graph;
 
-pub(crate) use graph::ResolvedGraph;
+pub(crate) use graph::{ResolvedGraph, version_matches as dependency_version_matches};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, ValueEnum)]
 #[serde(rename_all = "lowercase")]
@@ -72,13 +73,22 @@ pub(crate) fn evaluate(
             .get("version")
             .and_then(Value::as_str)
             .is_some_and(|s| !s.is_empty())
-        && (selector["id"] != "agentpm" || selector["version"] != "1.0.0")
+        && !agentpm_sdk::apds::supports(&agentpm_sdk::apds::Standard {
+            id: selector["id"].as_str().unwrap_or("").into(),
+            version: selector["version"].as_str().unwrap_or("").into(),
+        })
     {
         result.status = Status::Unsupported;
         result
             .notes
             .push("Unsupported declared standard; no substitute contract was applied.".into());
         return Ok(result);
+    }
+    if is_candidate_manifest(value) {
+        result.supported_standard = value["standard"].clone();
+        result
+            .notes
+            .push("Unpublished APDS 1.1 candidate build; no frozen/public support claim.".into());
     }
     intrinsic(value, file, &mut result)?;
     match level {
@@ -207,7 +217,7 @@ fn rule_for(value: &Value, path: &str) -> &'static str {
 }
 
 fn intrinsic(value: &Value, file: &str, result: &mut Evaluation) -> Result<()> {
-    let schema: Value = serde_json::from_str(EMBEDDED_MANIFEST_SCHEMA_JSON)?;
+    let schema = contract_schema(value)?;
     result.checked(&[
         "APDS-ID-001",
         "APDS-ID-002",
@@ -311,7 +321,11 @@ fn intrinsic(value: &Value, file: &str, result: &mut Evaluation) -> Result<()> {
         }
         Some("agent") => {
             if let Ok(m) = serde_json::from_value::<AgentManifest>(value.clone()) {
-                local.extend(validate_agent_bindings_semantics(file, &m));
+                local.extend(validate_agent_bindings_semantics(
+                    file,
+                    &m,
+                    is_candidate_manifest(value),
+                ));
                 result.checked(&["APDS-BIND-001", "APDS-BIND-002", "APDS-BIND-005"]);
             }
         }
@@ -408,6 +422,7 @@ fn intrinsic(value: &Value, file: &str, result: &mut Evaluation) -> Result<()> {
         }
     }
     graph::local_dependencies(value, file, result);
+    candidate::check(value, file, result);
     if value["kind"] == "tool" {
         result.checked(&["APDS-TOOL-002"]);
         if value.pointer("/runtime/type").and_then(Value::as_str) == Some("python")
