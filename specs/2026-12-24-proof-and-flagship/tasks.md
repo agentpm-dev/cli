@@ -450,27 +450,33 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 >
 > **Dependencies:** M2A. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
 
+**Builder status:** Implementation and local verification complete; [engineering handoff](m2b-sdk-identity.md) and private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m2b/` retain exact source/evidence and compatibility limits. Node: 247 passed / one existing opt-in skip; Python: 275 passed / one existing opt-in skip. Both native-dependency tests ran; twenty source-bound SDK execution captures, four old/new source/binary compatibility probes and eight evidence-checker regressions are retained. No schema/public API/return-shape change. Claude review passed, as reported by Zack. Hosted CI, explicit owner-requested manual SDK setup/results and final acceptance remain pending. M2C is not started; January 4 billing priority remains unchanged.
+
+**Owner manual verification requirement:** After Claude review passes and Zack explicitly requests setup, provide readable Python and Node programs importing the local SDK builds. Zack runs the programs to inspect exact direct/inherited dependencies and execute actual SDK-hosted Runs, with expected success/ambiguity results. Do not substitute CLI-only commands or mocks for the SDK samples, and do not prepare the owner environment before his request.
+
 **Implementation checklist**
 
-- [ ] Trace current CLI inspect/resolved graph and both SDK graph/load interfaces, lock and machine result metadata; identify bare-name fallback paths.
+- [x] Trace current CLI inspect/resolved graph and both SDK graph/load interfaces, lock and machine result metadata; identify bare-name fallback paths.
 
-- [ ] Align exact selected identities, owner edges and source/provenance fields, additive/versioned readers as needed; do not collapse same-name distinct versions.
+- [x] Align exact selected identities, owner edges and source/provenance fields, additive/versioned readers as needed; do not collapse same-name distinct versions.
 
-- [ ] Implement unambiguous legacy lookup, wrong kind/ambiguous explicit diagnostics and selected scope compatibility where relevant.
+- [x] Implement unambiguous legacy lookup, wrong kind/ambiguous explicit diagnostics and selected scope compatibility where relevant.
 
-- [ ] Verify CLI graph/SDK metadata cross-repo same fixture from M2A; independent old SDK/CLI release compatibility or clear minimum-version error.
+- [x] Verify CLI graph/SDK metadata cross-repo same fixture from M2A; independent old SDK/CLI release compatibility or clear minimum-version error.
 
-- [ ] Include M2A's explicit publisher-binding candidate in parity checks alongside existing-edge/scope fixtures. Preserve exact selectors rather than stripping them to names; distinguish candidate reader support from released support under D18.
+- [x] Include M2A's explicit publisher-binding candidate in parity checks alongside existing-edge/scope fixtures. Preserve exact selectors rather than stripping them to names; distinguish candidate reader support from released support under D18.
 
-- [ ] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
+- [x] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
 
-- [ ] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
+- [x] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
 
-- [ ] **Stage 4 coordination:** Expose actual declared-versus-resolved identity/constraints and supported inspection in Manager/SDK; preserve authorized graph semantics for S4 M2/M5/M7, not a second resolver.
+- [x] **Stage 4 coordination:** Expose actual declared-versus-resolved identity/constraints and supported inspection in Manager/SDK; preserve authorized graph semantics for S4 M2/M5/M7, not a second resolver.
 
 **Verification and handoff**
 
 - [ ] Run focused automated and manual checks from T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+
+  Automated source-build checks are complete, including real SDK-hosted execution and callable invocation. Owner manual verification is intentionally pending: after Claude review and Zack's request, use readable local Node/Python SDK programs. Full hosted CI/review/owner results are not inferred from builder checks. The packet checker validates exact source, immutable inputs and current execution receipts; finalize only after all edits. Documentation proposals are appended to the existing private editorial handoff for Zack/Planner review.
 
 - [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06, R-18. Address blockers before completion.
 
