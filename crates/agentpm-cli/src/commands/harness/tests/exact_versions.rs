@@ -192,7 +192,7 @@ fn selected_agent_runtime_uses_exact_versions_for_every_component_kind() {
 }
 
 #[test]
-fn distinct_owner_edges_allow_versions_but_ambiguous_legacy_memory_is_blocked() {
+fn unpinned_skill_collision_and_ambiguous_legacy_memory_are_blocked() {
     let root = versioned_workspace("m6b-ambiguous-components");
     let skill = root.join(".agentpm/skills/fixture/skill/1.0.0/agent.json");
     let mut value: Value = serde_json::from_slice(&fs::read(&skill).unwrap()).unwrap();
@@ -210,21 +210,20 @@ fn distinct_owner_edges_allow_versions_but_ambiguous_legacy_memory_is_blocked() 
         plan.report.apds.status,
         crate::harness_plan::DefinitionStatus::Conformant
     );
-    assert_ne!(
+    assert_eq!(
         plan.report.status,
         PreflightStatus::Failed,
         "{:?}",
         plan.report.diagnostics
     );
-    let runtime = runtime_snapshot_from_plan(&plan);
-    assert_eq!(runtime.tools.len(), 2);
-    assert_eq!(
-        runtime
-            .tools
+    assert!(
+        plan.report
+            .diagnostics
             .iter()
-            .map(|t| t.action_identity())
-            .collect::<BTreeSet<_>>(),
-        BTreeSet::from(["@fixture/tool@1.0.0", "@fixture/tool@2.0.0"])
+            .any(|d| d.code == "ambiguous_locked_component"
+                && d.message.contains("work")
+                && d.message.contains("1.0.0")
+                && d.message.contains("2.0.0"))
     );
     assert_eq!(
         plan.package_graph["skill:@fixture/skill@1.0.0"].dependencies,

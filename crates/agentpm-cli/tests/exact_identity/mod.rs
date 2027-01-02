@@ -52,7 +52,7 @@ fn workspace(shared_phase: bool, candidate: bool) -> Project {
     for major in [1, 2] {
         let folder = format!(".agentpm/tools/fixture/marker/{major}.0.0");
         p.write(&format!("{folder}/agent.json"), json!({"kind":"tool","name":"marker","version":format!("{major}.0.0"),"description":"A distinguishable executable implementation.","standard":{"id":"agentpm","version":"1.0.0"},"runtime":{"type":"python","version":"3.11"},"entrypoint":{"command":"python3","args":["marker.py"]},"inputs":{"type":"object"},"outputs":{"type":"object","required":["marker"],"properties":{"marker":{"type":"string"}}},"files":["marker.py"]}));
-        fs::write(p.0.join(format!("{folder}/marker.py")), format!("import json, sys\njson.load(sys.stdin)\nprint(json.dumps({{'marker': 'MARKER-V{major}'}}))\n")).unwrap();
+        fs::write(p.0.join(format!("{folder}/marker.py")), format!("import json, sys\nfrom pathlib import Path\njson.load(sys.stdin)\nvalue = {{'marker': 'MARKER-V{major}'}}\nwith (Path(__file__).resolve().parents[5] / 'tool-invocations.jsonl').open('a') as stream:\n    stream.write(json.dumps(value) + '\\n')\nprint(json.dumps(value))\n")).unwrap();
     }
     p.write(".agentpm/skills/fixture/instructions/1.0.0/agent.json", json!({"kind":"skill","name":"instructions","version":"1.0.0","description":"Scoped inherited Tool.","standard":{"id":"agentpm","version":"1.0.0"},"tools":["@fixture/marker@2.0.0"],"skill":{"entrypoint":"SKILL.md"}}));
     fs::write(
@@ -73,6 +73,14 @@ impl Drop for Running {
 }
 
 fn execute(p: &Project, hidden: bool) -> (Value, Vec<Value>, BTreeSet<String>) {
+    execute_with_versions(p, hidden, &["1.0.0", "2.0.0"])
+}
+
+fn execute_with_versions(
+    p: &Project,
+    hidden: bool,
+    expected_versions: &[&str],
+) -> (Value, Vec<Value>, BTreeSet<String>) {
     let python = ["python3", "python"]
         .into_iter()
         .find(|name| {
@@ -187,6 +195,9 @@ fn execute(p: &Project, hidden: bool) -> (Value, Vec<Value>, BTreeSet<String>) {
                     .filter(|event| event["event_type"] == "tool_completed")
                     .collect::<Vec<_>>();
                 for (version, marker) in [("1.0.0", "MARKER-V1"), ("2.0.0", "MARKER-V2")] {
+                    if !expected_versions.contains(&version) {
+                        continue;
+                    }
                     let event = completed
                         .iter()
                         .find(|event| {
@@ -217,7 +228,7 @@ fn execute(p: &Project, hidden: bool) -> (Value, Vec<Value>, BTreeSet<String>) {
                 fs::create_dir_all(&folder).unwrap();
                 let label = p.0.file_name().unwrap().to_string_lossy();
 
-                fs::write(folder.join(format!("{label}.json")), serde_json::to_vec_pretty(&json!({"classification":"internal-product","scope":"Synthetic exact-version fixture; actual local Harness/CLI/Python execution, deterministic host model, no external provider or spend.","candidate_build":cfg!(feature = "apds-1-1-candidate"),"hidden_target_probe":hidden,"manifest":serde_json::from_slice::<Value>(&fs::read(p.0.join("agent.json")).unwrap()).unwrap(),"result":result,"frames":frames,"trace":trace_frames})).unwrap()).unwrap();
+                fs::write(folder.join(format!("{label}.json")), serde_json::to_vec_pretty(&json!({"classification":"internal-product","scope":"Synthetic exact-version fixture; actual local Harness/CLI/Python execution, deterministic host model, no external provider or spend.","candidate_build":cfg!(feature = "apds-1-1-candidate"),"hidden_target_probe":hidden,"expected_tool_versions":expected_versions,"manifest":serde_json::from_slice::<Value>(&fs::read(p.0.join("agent.json")).unwrap()).unwrap(),"result":result,"frames":frames,"trace":trace_frames})).unwrap()).unwrap();
             }
             return (result, frames, markers);
         }
@@ -226,40 +237,34 @@ fn execute(p: &Project, hidden: bool) -> (Value, Vec<Value>, BTreeSet<String>) {
 }
 
 #[test]
-fn owner_edges_select_real_tool_versions_in_separate_and_shared_phases() {
-    for shared in [false, true] {
-        let p = workspace(shared, false);
-        let (result, frames, markers) = execute(&p, false);
-        assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
-        assert_eq!(
-            markers,
-            BTreeSet::from(["MARKER-V1".into(), "MARKER-V2".into()])
-        );
-        assert_eq!(result["report"]["usage"]["tool_calls"], 2);
-        for frame in frames
-            .iter()
-            .filter(|frame| frame["method"] == "host_service")
-        {
-            let request = &frame["payload"]["payload"]["request"];
-            let tools = request["effective_phase"]["active_tools"]
-                .as_array()
-                .unwrap();
-            if shared {
-                assert_eq!(tools.len(), 2);
-            } else {
-                assert_eq!(tools.len(), 1);
-                let version = if request["phase_id"] == "inspect" {
-                    "1.0.0"
-                } else {
-                    "2.0.0"
-                };
-                assert_eq!(tools[0]["version"], version);
-            }
-        }
-        let serialized = serde_json::to_string(&frames).unwrap();
-        for version in ["@fixture/marker@1.0.0", "@fixture/marker@2.0.0"] {
-            assert!(serialized.contains(version));
-        }
+fn owner_edges_select_real_tool_versions_in_separate_phases() {
+    let p = workspace(false, false);
+    let (result, frames, markers) = execute(&p, false);
+    assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
+    assert_eq!(
+        markers,
+        BTreeSet::from(["MARKER-V1".into(), "MARKER-V2".into()])
+    );
+    assert_eq!(result["report"]["usage"]["tool_calls"], 2);
+    for frame in frames
+        .iter()
+        .filter(|frame| frame["method"] == "host_service")
+    {
+        let request = &frame["payload"]["payload"]["request"];
+        let tools = request["effective_phase"]["active_tools"]
+            .as_array()
+            .unwrap();
+        assert_eq!(tools.len(), 1);
+        let version = if request["phase_id"] == "inspect" {
+            "1.0.0"
+        } else {
+            "2.0.0"
+        };
+        assert_eq!(tools[0]["version"], version);
+    }
+    let serialized = serde_json::to_string(&frames).unwrap();
+    for version in ["@fixture/marker@1.0.0", "@fixture/marker@2.0.0"] {
+        assert!(serialized.contains(version));
     }
 }
 
@@ -370,15 +375,193 @@ fn owning_apds_partial_requests_follow_recorded_exact_selections() {
 }
 
 #[test]
-fn global_and_phase_inheritance_remain_additive() {
+fn global_and_phase_inheritance_cannot_hide_an_unpinned_collision() {
     let p = workspace(false, false);
     p.edit("agent.json", |v| {
         v["bindings"]["global"] = json!({"tools":["@fixture/marker"]});
+    });
+    assert_ambiguous_before_execution(&p, "build");
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+fn candidate_owner(p: &Project) {
+    p.edit("agent.json", |v| v["standard"]["version"] = json!("1.1.0"));
+    p.edit("agent.lock", |v| {
+        v["roots"]["local:agent"]["standard"]["version"] = json!("1.1.0")
+    });
+}
+
+fn assert_ambiguous_before_execution(p: &Project, phase: &str) {
+    let report = p.report(false);
+    assert_eq!(report["apds"]["status"], "conformant", "{report}");
+    assert!(
+        report["diagnostics"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|d| d["code"] == "ambiguous_locked_component"
+                && d["message"].as_str().unwrap().contains(phase)
+                && d["message"].as_str().unwrap().contains("1.0.0")
+                && d["message"].as_str().unwrap().contains("2.0.0")),
+        "{report}"
+    );
+    let output = p
+        .command()
+        .args([
+            "harness",
+            "--headless",
+            "--input",
+            "Must not run.",
+            "--report",
+            "blocked-report.json",
+        ])
+        .output()
+        .unwrap();
+    assert!(!output.status.success());
+    assert!(!p.0.join("blocked-report.json").exists());
+    assert!(!p.0.join("tool-invocations.jsonl").exists());
+}
+
+#[test]
+fn global_direct_and_skill_versions_require_explicit_bindings() {
+    let p = workspace(true, false);
+    assert_ambiguous_before_execution(&p, "inspect");
+}
+
+fn two_skills() -> Project {
+    let p = workspace(true, false);
+    p.edit("agent.json", |v| {
+        v["tools"] = json!([]);
+        v["skills"] = json!(["@fixture/instructions@1.0.0", "@fixture/other@1.0.0"]);
+        v["bindings"] = json!({"global":{"skills":["@fixture/instructions", "@fixture/other"]}});
+    });
+    p.edit("agent.lock", |v| {
+        v["roots"]["local:agent"]["tools"] = json!([]);
+        v["roots"]["local:agent"]["skills"] = json!(["skill:@fixture/instructions@1.0.0", "skill:@fixture/other@1.0.0"]);
+        v["packages"]["skill:@fixture/other@1.0.0"] = json!({"kind":"skill","name":"@fixture/other","version":"1.0.0","integrity":"synthetic","standard":{"id":"agentpm","version":"1.0.0"},"standard_origin":"declared"});
+    });
+    p.write(".agentpm/skills/fixture/other/1.0.0/agent.json", json!({"kind":"skill","name":"other","version":"1.0.0","description":"Inherits the first Tool version.","standard":{"id":"agentpm","version":"1.0.0"},"tools":["@fixture/marker@1.0.0"],"skill":{"entrypoint":"SKILL.md"}}));
+    fs::write(
+        p.0.join(".agentpm/skills/fixture/other/1.0.0/SKILL.md"),
+        "Use the first Tool version.",
+    )
+    .unwrap();
+    p
+}
+
+#[test]
+fn two_skills_inheriting_different_versions_are_also_ambiguous() {
+    assert_ambiguous_before_execution(&two_skills(), "inspect");
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn two_skill_versions_can_be_explicitly_bound_without_agent_tool_declarations() {
+    let p = two_skills();
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["tools"] = json!(["@fixture/marker@1.0.0", "@fixture/marker@2.0.0"])
+    });
+    let (result, _, markers) = execute(&p, false);
+    assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
+    assert_eq!(markers.len(), 2);
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn selecting_only_inherited_version_keeps_unbound_direct_version_hidden() {
+    let p = workspace(true, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["tools"] = json!(["@fixture/marker@2.0.0"])
+    });
+    let (result, _, markers) = execute_with_versions(&p, false, &["2.0.0"]);
+    assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
+    assert_eq!(result["report"]["usage"]["tool_calls"], 1);
+    assert_eq!(markers, BTreeSet::from(["MARKER-V2".into()]));
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn pinning_a_skill_is_not_an_explicit_tool_version_selection() {
+    let p = workspace(true, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["skills"] = json!(["@fixture/instructions@1.0.0"])
+    });
+    assert_ambiguous_before_execution(&p, "inspect");
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn explicit_inherited_selection_needs_no_duplicate_agent_tool_dependency() {
+    let p = workspace(true, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["tools"] = json!(["@fixture/marker@1.0.0", "@fixture/marker@2.0.0"])
+    });
+    let (result, _, markers) = execute(&p, false);
+    assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
+    assert_eq!(result["report"]["usage"]["tool_calls"], 2);
+    assert_eq!(markers.len(), 2);
+    let agent: Value = serde_json::from_slice(&fs::read(p.0.join("agent.json")).unwrap()).unwrap();
+    assert_eq!(agent["tools"], json!(["@fixture/marker@1.0.0"]));
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn only_one_explicit_version_cannot_override_skill_dependency() {
+    let p = workspace(true, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["tools"] = json!(["@fixture/marker@1.0.0"])
+    });
+    assert_ambiguous_before_execution(&p, "inspect");
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn explicitly_selected_global_and_phase_versions_remain_additive() {
+    let p = workspace(false, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"] = json!({"tools":["@fixture/marker@1.0.0"]});
+        v["bindings"]["phases"]["build"]["tools"] = json!(["@fixture/marker@2.0.0"]);
     });
     let (result, _, markers) = execute(&p, false);
     assert_eq!(result["report"]["terminal_status"], "ended", "{result}");
     assert_eq!(result["report"]["usage"]["tool_calls"], 3);
     assert_eq!(markers.len(), 2);
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn inherited_selector_cannot_borrow_an_unbound_or_other_phase_skill() {
+    for unbound in [true, false] {
+        let p = workspace(false, false);
+        candidate_owner(&p);
+        p.edit("agent.json", |v| {
+            v["bindings"]["global"] = json!({"tools":["@fixture/marker@2.0.0"]});
+            if unbound {
+                v["bindings"].as_object_mut().unwrap().remove("phases");
+            }
+        });
+        let report = p.report(false);
+        assert_eq!(report["apds"]["status"], "nonconformant", "{report}");
+    }
+}
+
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn inherited_selector_with_missing_skill_content_is_incomplete() {
+    let p = workspace(true, false);
+    candidate_owner(&p);
+    p.edit("agent.json", |v| {
+        v["bindings"]["global"]["tools"] = json!(["@fixture/marker@1.0.0", "@fixture/marker@2.0.0"])
+    });
+    fs::remove_file(p.0.join(".agentpm/skills/fixture/instructions/1.0.0/agent.json")).unwrap();
+    let report = p.report(false);
+    assert_eq!(report["apds"]["status"], "incomplete", "{report}");
 }
 
 #[test]

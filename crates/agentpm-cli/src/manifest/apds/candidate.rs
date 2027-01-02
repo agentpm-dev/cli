@@ -1,6 +1,24 @@
 //! Only the reviewed M2A delta; this is not a complete APDS 1.1 implementation.
 use super::*;
 
+/// Only global Skills and Skills in this exact phase can supply Tool selectors.
+/// MCP export membership remains a direct-dependency contract.
+pub(super) fn scoped_skills<'a>(value: &'a Value, path: &str) -> Vec<&'a Value> {
+    if path != "/bindings/global" && !path.starts_with("/bindings/phases/") {
+        return Vec::new();
+    }
+    array(value.pointer("/bindings/global/skills"))
+        .iter()
+        .chain(
+            (path != "/bindings/global")
+                .then(|| value.pointer(path).and_then(|s| s.get("skills")))
+                .flatten()
+                .into_iter()
+                .flat_map(|v| array(Some(v))),
+        )
+        .collect()
+}
+
 pub(super) fn check(value: &Value, file: &str, result: &mut Evaluation) {
     if !is_candidate_manifest(value) {
         return;
@@ -18,7 +36,7 @@ pub(super) fn check(value: &Value, file: &str, result: &mut Evaluation) {
                 .and_then(Value::as_object)
                 .into_iter()
                 .flatten()
-                .map(|(k, v)| (format!("/bindings/phases/{k}"), v)),
+                .map(|(k, v)| (json_pointer_child("/bindings/phases", k), v)),
         )
         .chain(
             array(bindings.get("mcp"))
@@ -63,6 +81,16 @@ pub(super) fn check(value: &Value, file: &str, result: &mut Evaluation) {
                     })
                     .count();
                 if matching != 1 {
+                    if collection == "tools"
+                        && matching == 0
+                        && version.is_some()
+                        && !scoped_skills(value, &path).is_empty()
+                    {
+                        result
+                            .pending_inherited_bindings
+                            .insert((file.into(), format!("{path}/{collection}/{i}")));
+                        continue;
+                    }
                     result.error(file, &format!("{path}/{collection}/{i}"), rule, "Binding must match one declared dependency; an ambiguous bare identity needs an optional exact selector.");
                 }
             }

@@ -38,6 +38,8 @@ pub(crate) struct Evaluation {
     #[serde(skip)]
     pub issues: Vec<LintIssue>,
     pub notes: Vec<String>,
+    #[serde(skip)]
+    pending_inherited_bindings: BTreeSet<(String, String)>,
 }
 
 #[derive(Default)]
@@ -63,6 +65,7 @@ pub(crate) fn evaluate(
         runner_evaluated: false,
         issues: Vec::new(),
         notes: Vec::new(),
+        pending_inherited_bindings: BTreeSet::new(),
     };
     if let Some(selector) = value.get("standard")
         && selector
@@ -122,6 +125,9 @@ impl Evaluation {
         });
     }
     fn finish(&mut self) {
+        if !self.pending_inherited_bindings.is_empty() {
+            self.missing(&["APDS-BIND-001"]);
+        }
         self.issues.sort_by(|a, b| {
             (&a.file, &a.instance_path, &a.rule_id, &a.message).cmp(&(
                 &b.file,

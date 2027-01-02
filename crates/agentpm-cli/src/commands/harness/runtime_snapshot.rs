@@ -252,6 +252,7 @@ pub(super) fn memory_snapshots_from_plan(
             agent,
             bindings,
             &plan.package_graph,
+            agent_manifest.uses_candidate_bindings(),
             &mut Vec::new(),
         ));
     }
@@ -295,6 +296,7 @@ pub(super) fn memory_operation_snapshots_from_plan(
             agent,
             bindings,
             &plan.package_graph,
+            agent_manifest.uses_candidate_bindings(),
             &mut Vec::new(),
         ));
     }

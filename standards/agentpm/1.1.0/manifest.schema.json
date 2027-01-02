@@ -35,7 +35,7 @@
       "type": "string",
       "minLength": 1,
       "pattern": "^@[a-z][a-z0-9-]{0,63}/[a-z][a-z0-9-]{0,63}(?:@(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?)?$",
-      "description": "A namespaced package identity (@namespace/name), optionally qualified by an exact version (@namespace/name@1.2.3). Agent bindings use it to select a matching declared dependency. Versionless bindings remain valid when unambiguous; dependency ranges are not binding selectors."
+      "description": "A namespaced package identity (@namespace/name), optionally qualified by an exact version (@namespace/name@1.2.3). A Tool selector may also name an exact dependency supplied by a Skill bound in that scope; the selected graph must verify membership. Versionless bindings remain valid when the effective phase is unambiguous; dependency ranges are not binding selectors."
     },
     "promptExample": {
       "type": "object",
@@ -1587,7 +1587,7 @@
       "properties": {
         "tools": {
           "$ref": "#/$defs/agentBindingPackageIdentities",
-          "description": "Optional Tool package selectors (versionless or exact-versioned) associated with this binding scope."
+          "description": "Optional Tool package selectors. Exact selectors may select direct dependencies or Tools inherited from applicable bound Skills, verified against the selected graph. Explicitly bind every version intentionally exposed together in one phase."
         },
         "skills": {
           "$ref": "#/$defs/agentBindingPackageIdentities",

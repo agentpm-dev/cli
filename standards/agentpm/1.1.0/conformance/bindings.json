@@ -520,6 +520,134 @@
           }
         }
       }
+    },
+    {
+      "id": "inherited-exact-needs-resolved-context",
+      "expected_status": "incomplete",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ],
+            "skills": [
+              "@fixture/instructions"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill-only-exact-needs-resolved-context",
+      "expected_status": "incomplete",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ],
+            "skills": [
+              "@fixture/instructions"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "unbound-skill-cannot-authorize-selector",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "phase-skill-cannot-authorize-global-selector",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ]
+          },
+          "phases": {
+            "build": {
+              "skills": [
+                "@fixture/instructions"
+              ]
+            }
+          }
+        },
+        "loop": "@fixture/workflow@1.0.0"
+      }
     }
   ]
 }

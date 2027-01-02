@@ -91,7 +91,7 @@ Stage 3: Proof & Flagship Experiences. Independent reviewer: Claude Code. Implem
 
 ### R-06 — Exact identity (D06 / S3-AC-06 / T-06)
 - [ ] Follow exact graph identity through scope selection, Skill dependency, name mapping, dispatch, trace/report and SDK/Registry inspection; prove fixture calls actual correct version. Only unambiguous legacy fallback; explicit error if truly ambiguous, no highest/first/alias mandatory.
-- [ ] Multi-version applicable vs unavailable distinction, kind/source and other Agent isolation; no wrong global inheritance.
+- [ ] Combine actual global/phase/direct/Skill-inherited candidates before checking Tool version collisions. Same-phase versions require authored exact Tool bindings covering all intended versions; selected dependency edges, pinned Skills and generated identities are insufficient. Preserve separate-phase versionless behavior, kind/source and other-Agent isolation; no wrong global inheritance.
 - [ ] Run same-name two-version direct/inherited fixture with distinct return markers, inspect actual aliased catalog+dispatcher and exact trace result. Test second graph node not visible and true ambiguity fails without action.
 - [ ] Confirm exact owner edge/source includes local distinct bytes, SDK metadata matches live Runner and old 1.0 versionless unique fallback; no mandatory alias or newest selection.
 

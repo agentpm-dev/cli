@@ -518,6 +518,7 @@ fn build_plan(parts: PlanParts) -> ResolvedHarnessPlan {
             d.code.as_str(),
             "unrealizable_memory_space"
                 | "unresolved_capability_binding"
+                | "ambiguous_locked_component"
                 | "unsupported_versioned_runtime_mapping"
                 | "host_implementation_unavailable"
                 | "knowledge_backend_unavailable"
@@ -1038,7 +1039,9 @@ fn validate_selected_agent(
         return Ok(());
     };
 
-    let resolved_bindings = identity::resolve_bindings(agent, bindings, package_graph, diagnostics);
+    let candidate = manifest.uses_candidate_bindings();
+    let resolved_bindings =
+        identity::resolve_bindings(agent, bindings, package_graph, candidate, diagnostics);
     let bindings = &resolved_bindings;
     let mut tool_readiness = BTreeMap::new();
     validate_consumer_context(workspace_root, bindings, consumer_context, diagnostics);
@@ -1055,6 +1058,15 @@ fn validate_selected_agent(
         capabilities,
         diagnostics,
     )?;
+    identity::validate_phase_tool_collisions(
+        agent,
+        manifest.bindings.as_ref().unwrap(),
+        candidate,
+        &loop_manifest,
+        package_graph,
+        capabilities,
+        diagnostics,
+    );
     *profiles = load_active_profiles(
         workspace_root,
         agent,
@@ -1253,11 +1265,13 @@ fn validate_bound_scopes(
     diagnostics: &mut Vec<PreflightDiagnostic>,
 ) -> Result<()> {
     if let Some(global) = &bindings.global {
+        let eligible_tools = identity::eligible_tool_keys(agent, bindings, None, package_graph);
         validate_binding_scope(
             workspace_root,
             agent,
             "global",
             global,
+            &eligible_tools,
             package_graph,
             config,
             tool_readiness,
@@ -1271,11 +1285,14 @@ fn validate_bound_scopes(
         if !loop_phase_ids.contains(phase) {
             continue;
         }
+        let eligible_tools =
+            identity::eligible_tool_keys(agent, bindings, Some(phase), package_graph);
         validate_binding_scope(
             workspace_root,
             agent,
             &format!("phase:{phase}"),
             scope,
+            &eligible_tools,
             package_graph,
             config,
             tool_readiness,
@@ -1512,13 +1529,14 @@ fn validate_binding_scope(
     agent: &ResolvedAgentRoot,
     scope_label: &str,
     scope: &AgentBindingScope,
+    eligible_tools: &[String],
     package_graph: &BTreeMap<String, ResolvedPackageInfo>,
     config: &ResolvedHarnessConfig,
     tool_readiness: &mut BTreeMap<String, CapabilityState>,
     capabilities: &mut Vec<StaticCapabilityCandidate>,
     diagnostics: &mut Vec<PreflightDiagnostic>,
 ) -> Result<()> {
-    let declared_tools = package_names(package_graph, &agent.tools);
+    let declared_tools = package_names(package_graph, eligible_tools);
     let declared_skills = package_names(package_graph, &agent.skills);
     let declared_knowledge = package_names(package_graph, &agent.knowledge);
     let declared_memory = package_names(package_graph, &agent.memory);

@@ -383,18 +383,84 @@ pub(super) fn check(
                                 binding
                             };
                             if let Some((name, version)) = reference(binding) {
-                                let matches = declarations(value)
+                                let mut eligible = declarations(value)
                                     .into_iter()
                                     .filter(|(_, k, _)| *k == kind)
                                     .filter_map(|(path, _, _)| {
                                         selections.get(&(owner, path.as_str())).copied()
                                     })
+                                    .collect::<BTreeSet<_>>();
+                                let mut inherited_context_available = true;
+                                if kind == "tool" && version.is_some() {
+                                    for skill_binding in
+                                        super::candidate::scoped_skills(value, &scope_path)
+                                    {
+                                        let Some((skill_name, skill_version)) =
+                                            reference(skill_binding)
+                                        else {
+                                            continue;
+                                        };
+                                        let skill_targets = declarations(value)
+                                            .into_iter()
+                                            .filter(|(_, k, _)| *k == "skill")
+                                            .filter_map(|(path, _, _)| {
+                                                selections.get(&(owner, path.as_str())).copied()
+                                            })
+                                            .filter(|id| {
+                                                nodes.get(id).is_some_and(|n| {
+                                                    n.kind == "skill"
+                                                        && n.identity == skill_name
+                                                        && skill_version
+                                                            .as_ref()
+                                                            .is_none_or(|v| *v == n.version)
+                                                })
+                                            })
+                                            .collect::<BTreeSet<_>>();
+                                        if skill_targets.len() != 1 {
+                                            inherited_context_available = false;
+                                            continue;
+                                        }
+                                        let skill_id = *skill_targets.first().unwrap();
+                                        let Some(skill_value) = loaded
+                                            .get(skill_id)
+                                            .filter(|_| !unsupported_nodes.contains(skill_id))
+                                        else {
+                                            inherited_context_available = false;
+                                            continue;
+                                        };
+                                        for (path, target_kind, _) in declarations(skill_value) {
+                                            if target_kind != "tool" {
+                                                continue;
+                                            }
+                                            if let Some(id) =
+                                                selections.get(&(skill_id, path.as_str()))
+                                            {
+                                                if nodes.get(id).is_some_and(|n| n.kind == "tool") {
+                                                    eligible.insert(*id);
+                                                }
+                                            } else {
+                                                inherited_context_available = false;
+                                            }
+                                        }
+                                    }
+                                }
+                                let matches = eligible
+                                    .into_iter()
                                     .filter_map(|id| nodes.get(id))
                                     .filter(|n| {
-                                        n.identity == name
+                                        n.kind == kind
+                                            && n.identity == name
                                             && version.as_ref().is_none_or(|v| *v == n.version)
                                     })
                                     .count();
+                                if !inherited_context_available {
+                                    result.missing(&["APDS-BIND-001"]);
+                                    continue;
+                                }
+                                result.pending_inherited_bindings.remove(&(
+                                    file.to_string(),
+                                    format!("{scope_path}/{collection}/{i}"),
+                                ));
                                 if matches != 1 {
                                     if graph.complete {
                                         result.error(file, &format!("{scope_path}/{collection}/{i}"), "APDS-BIND-001", "Binding must identify exactly one matching declared selected dependency; use an exact selector when supported.");

@@ -106,6 +106,8 @@ pub struct AgentManifest {
     pub kind: String,
     pub name: String,
     pub version: String,
+    #[serde(default)]
+    pub standard: Option<Value>,
     #[allow(dead_code)]
     pub description: Option<String>,
     #[serde(default)]
@@ -121,6 +123,16 @@ pub struct AgentManifest {
     #[serde(rename = "loop")]
     pub loop_ref: Option<PackageReference>,
     pub bindings: Option<AgentBindings>,
+}
+
+impl AgentManifest {
+    pub(crate) fn uses_candidate_bindings(&self) -> bool {
+        cfg!(feature = "apds-1-1-candidate")
+            && self
+                .standard
+                .as_ref()
+                .is_some_and(|s| s["id"] == "agentpm" && s["version"] == "1.1.0")
+    }
 }
 
 #[derive(Debug, Deserialize)]
@@ -1888,6 +1900,7 @@ fn validate_agent_bindings_semantics(
             "/bindings/global",
             global,
             &allowed,
+            allow_exact && !global.skills.is_empty(),
             &mut issues,
         );
     }
@@ -1898,6 +1911,12 @@ fn validate_agent_bindings_semantics(
             &format!("/bindings/phases/{phase_name}"),
             scope,
             &allowed,
+            allow_exact
+                && (!scope.skills.is_empty()
+                    || bindings
+                        .global
+                        .as_ref()
+                        .is_some_and(|g| !g.skills.is_empty())),
             &mut issues,
         );
     }
@@ -2095,13 +2114,28 @@ fn validate_agent_binding_scope(
     pointer: &str,
     scope: &AgentBindingScope,
     allowed: &AgentBindingAllowedSets,
+    allow_inherited_exact_tools: bool,
     issues: &mut Vec<LintIssue>,
 ) {
+    // Exact candidate Tool selectors can name an applicable bound Skill's
+    // declared dependency. Actual membership needs the selected graph.
+    let tool_bindings = scope
+        .tools
+        .iter()
+        .filter(|reference| {
+            !(allow_inherited_exact_tools
+                && graph_exact_binding(reference)
+                && !allowed
+                    .tools
+                    .contains(&binding_membership_identity(reference, true)))
+        })
+        .cloned()
+        .collect::<Vec<_>>();
     validate_bound_package_strings(
         file_label,
         &json_pointer_child(pointer, "tools"),
         "tool",
-        &scope.tools,
+        &tool_bindings,
         &allowed.tools,
         allowed.allow_exact,
         issues,
@@ -2162,6 +2196,12 @@ fn validate_agent_binding_scope(
             );
         }
     }
+}
+
+pub(crate) fn graph_exact_binding(reference: &str) -> bool {
+    reference
+        .rsplit_once('@')
+        .is_some_and(|(name, version)| !name.is_empty() && semver::Version::parse(version).is_ok())
 }
 
 fn validate_bound_package_strings(

@@ -400,7 +400,7 @@ pub(super) fn check_definition(
             Context::default(),
         )?;
         if document.origin != Some(StandardOrigin::LegacyInferred)
-            && own.status != Status::Conformant
+            && matches!(own.status, Status::Nonconformant | Status::Unsupported)
         {
             report.status = DefinitionStatus::Nonconformant;
         }
@@ -519,8 +519,10 @@ pub(super) fn check_definition(
             standard_origin: document.origin,
             status: if legacy {
                 DefinitionStatus::LegacyInferred
-            } else if own.status == Status::Conformant && issues.is_empty() {
+            } else if coverage.status == Status::Conformant && issues.is_empty() {
                 DefinitionStatus::Conformant
+            } else if coverage.status == Status::Incomplete && issues.is_empty() {
+                DefinitionStatus::Incomplete
             } else {
                 DefinitionStatus::Nonconformant
             },

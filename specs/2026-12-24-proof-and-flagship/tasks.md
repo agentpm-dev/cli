@@ -402,7 +402,9 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 >
 > **Dependencies:** M1A,M1F. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06.
 
-**Builder status:** Implementation and builder verification prepared; [engineering summary](m2a-exact-capability-identity.md) and private `records/2026-12-24-proof-and-flagship/m2a/` retain the decisions, actual execution/trace evidence and remaining limits. Zack reports Claude's independent review passed with no new findings after the corrections. Zack-requested manual-test setup/testing and final acceptance remain pending. M2B is not started.
+**Builder status:** The owner-directed Test 3 correction is implemented and locally verified. [Engineering summary](m2a-exact-capability-identity.md), [manual walkthrough](manual-tests/M2A_MANUAL_TESTS.md) and private `records/2026-12-24-proof-and-flagship/m2a/` retain the decisions, actual execution/trace evidence and limits. Earlier Claude review/full CI/acceptance apply to the previous revision; corrected review, hosted CI and fresh owner manual results remain pending. M2B is not started.
+
+**Owner-directed manual correction:** Zack directed that direct/Skill-inherited versions in one effective phase remain ambiguous unless applicable authored Tool bindings explicitly identify every version intentionally exposed. Exact owner edges, pinned Skills and generated action names are not opt-in. Preserve separate-phase bare selection, global/phase additivity and each Skill's actual dependency; candidate selectors may identify same-scope inherited dependencies without duplicate Agent Tool declarations. Preserve old operator runs and use a fresh setup after correction review. Detailed decision/evidence: private `m2a/collision-policy-correction.md`.
 
 **Implementation checklist**
 
@@ -422,7 +424,7 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 - [x] Use exact identity through provider action aliases/catalog mapping and action dispatcher; stable collision-resistant readable names, no alias requirement.
 
-- [x] Allow versionless fallback only when selected owner/scope resolves unambiguously, diagnostic lists actual candidates/phase for ambiguity; no highest/first.
+- [x] Allow versionless fallback only when the effective phase (including global/direct/Skill inheritance) resolves one version per Tool identity. Require applicable authored exact Tool bindings for every intentionally coexisting version; otherwise report ambiguity with phase/candidates before model/Tool execution. No highest/first, direct-wins, inferred opt-in or substitution of a Skill's dependency.
 
 - [x] Ensure blocked phase/other Agent version cannot dispatch even if prior conversation named it; preserve global+phase additive policy and inherited scope.
 
@@ -434,13 +436,13 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-  Builder evidence is prepared: full default workspace 1,392 passed / seven existing ignored; focused candidate execution nine passed, with schema/semantic, alias, lint, formatting and Clippy evidence in the private M2A packet. Claude review passed, as reported by Zack. This item remains open for the required manual gate; wait for Zack to request preparation of his setup.
+  Corrected builder evidence: full default workspace 1,394 passed / seven existing ignored; candidate integration 19 passed; shared candidate corpus 24 cases; Python APDS 21 test methods; five manual-fixture tests replay the actual 16 shell commands. Previous passes and operator runs are preserved. Zack reports the corrected manual walkthrough and optional TUI passed; the exact TUI report/trace confirm both phase-specific Tool versions. Zack reports Claude review passed with no new findings for the correction; corrected hosted CI and final owner acceptance remain pending. The private evidence checker and 12 regressions enforce final source/record hashes and current receipt paths; finalize the packet after all edits.
 
 - [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06. Address blockers before completion.
 
-- [ ] **Exit gate:** Both existing-edge/scope runtime selection and publisher-authored candidate disambiguation validate and execute with exact Tool outputs/trace identity; legacy fixtures preserved except intended ambiguity handling. Link scoped evidence and candidate revision/remaining release gates; Zack accepts material product/contract decisions. Runtime-only fixes or rejecting ambiguity alone do not complete M2A; candidate completion does not authorize public 1.1 support.
+- [ ] **Exit gate:** Both existing-edge/scope runtime selection and publisher-authored candidate disambiguation validate and execute with exact Tool outputs/trace identity; legacy fixtures preserved except intended ambiguity handling. Link scoped evidence and candidate revision/remaining release gates; Zack accepts material product/contract decisions. Runtime-only fixes or rejecting ambiguity alone do not complete M2A; candidate completion does not authorize public 1.1 support. Prior implementation acceptance is retained historically; the owner-directed correction has passed corrected Claude review and owner manual walkthrough/TUI checks; corrected CI and final owner acceptance remain pending.
 
 ### M2B: Exact composition visibility in SDKs/Manager
 

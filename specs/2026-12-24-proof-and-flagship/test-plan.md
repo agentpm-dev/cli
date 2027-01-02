@@ -118,6 +118,9 @@ Each section names the corresponding AC and includes both automated where approp
 - **Stage 4 coordination:** In actual native Registry/Manager acquisition owner tests with synthetic root-authorized but inaccessible required direct/transitive private dep, exercise supported normal/frozen/cache/asset and revoked paths; assert whole new acquisition fails with no successful inconsistent lock/active state, authorized public/private graph still works, retained local/offline bytes separately documented. Reuse S4 M1C evidence/fix once; unresolved bypass blocks affected releases, no dormant Team-sharing prerequisite or cloud isolation claim. Verify native host/SDK consent and credential boundary, not conflate read-only discovery.
 
 ### T-06 — Exact capability identity (S3-AC-06)
+
+M2A owner walkthrough: [16 visible command checks and optional TUI Run](manual-tests/M2A_MANUAL_TESTS.md), with the Stage 2 fixture-generation/command-capture pattern. Setup starts no Agent Runs. Its automated rehearsal runs only in a separate builder directory and is selected by CI after both binaries are built; actual owner results remain distinct. The rest of T-06 also covers receiving M2B/SDK work and is not implied complete by this manual sample.
+
 - Fixtures: Tool X@v1 direct vs X@v2 inherited via Skill in other phase; same phase overlap, unique versionless scoped fallback, true ambiguity, wrong kind, locked graph with two versions but only one visible, explicit exact identity, two Agents isolated.
 - Assert chosen Tool implementation and returned value, no dispatch of hidden version, stable model-facing names, trace/report exact identity and SDK/Manager inspection. Ambiguous fails actionable, not first/highest. Validate legacy installed artifacts and global+phase additive scope policy.
 - Review resolved graph and actual CLI/SDK calls; no alias prerequisite.
@@ -128,10 +131,13 @@ Each section names the corresponding AC and includes both automated where approp
 |---|---|
 | X1 returns marker A, X2 returns B, direct vs inherited phase | first phase A, second B, trace exact versions, neither calls opposite |
 | both locked, only one binding visible | one catalog target, legacy unique works |
-| two same display names legitimately exact in one phase | stable distinct identifiers and actual outputs |
+| direct Tool v1 and bound Skill inheriting v2 in one phase, bare bindings | ambiguity error naming phase/versions before any model or Tool execution; no first/latest or direct-wins |
+| two bound Skills inheriting different versions of one Tool | same ambiguity error unless all versions are explicitly Tool-bound |
+| all same-phase versions intentionally exact-bound | stable distinct identifiers and actual outputs, including inherited selectors without duplicate Agent Tool declarations |
 | publisher explicitly binds X1 and X2 in separate phases and together in one phase | authored candidate validates; actual outputs A/B and trace match the requested version/owning edge, not merely generated aliases |
 | explicit selector is undeclared, missing, wrong-kind, unavailable or still source-ambiguous | actionable rejection before dispatch; no implicit dependency, scope expansion or first/latest fallback |
-| explicit selection interacts with direct/Skill inheritance and global+phase bindings | dependency membership/duplicate rules checked under owning standard; additive grants and Loop access preserved |
+| explicit selection interacts with direct/Skill inheritance and global+phase bindings | require every still-applicable version explicitly Tool-bound, using raw authored selectors rather than normalized runtime names; one pin or pinned Skill cannot suppress the other version; additive grants and Loop access preserved |
+| inherited selector without selected graph, or borrowing an unbound/other-phase Skill | standalone incomplete when context is needed; resolved proof required; out-of-scope membership rejected, never a new dependency |
 | unambiguous versionless bindings under both 1.0 and candidate | valid without new pins/aliases; same intended Tool runs |
 | new selector under 1.0, or candidate loaded by unsupported reader | reject explicitly; published 1.0 meaning unchanged and no stripping to bare name |
 | ambiguous versionless with no owner/phase uniqueness | explicit diagnostic and no dispatcher call |
