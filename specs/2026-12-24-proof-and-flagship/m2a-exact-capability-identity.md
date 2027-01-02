@@ -1,6 +1,6 @@
 # M2A — Exact capability identity and deliberate same-phase selection
 
-Status: the owner-directed Test 3 correction is implemented and locally verified. Previous Claude review, CI and acceptance cover the earlier revision; Claude review passed with no new findings as reported by Zack; corrected hosted CI and final owner acceptance remain pending. Zack reports the corrected manual walkthrough and optional TUI passed. This is an engineering handoff, not product documentation or a release announcement.
+Status: accepted. Zack reports corrected Claude review passed with no new findings, full CI passed, and the manual walkthrough/optional TUI passed, and gives final M2A acceptance. Earlier revision receipts remain historical. This is an engineering handoff, not product documentation or a release announcement.
 
 Harness retains selected owner dependency edges and checks the effective Tool set after combining global, phase and bound-Skill inheritance. Multiple versions in a phase require authored exact Tool bindings covering every version intentionally exposed. Dependency constraints, pinned Skills and generated callable names do not constitute opt-in. Otherwise preflight reports `ambiguous_locked_component` with the phase and competing versions before model or Tool execution. Separate-phase versionless selection and same-version de-duplication remain supported.
 
