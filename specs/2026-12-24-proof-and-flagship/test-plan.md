@@ -121,6 +121,8 @@ Each section names the corresponding AC and includes both automated where approp
 
 M2A owner walkthrough: [16 visible command checks and optional TUI Run](manual-tests/M2A_MANUAL_TESTS.md), with the Stage 2 fixture-generation/command-capture pattern. Setup starts no Agent Runs. Its automated rehearsal runs only in a separate builder directory and is selected by CI after both binaries are built; actual owner results remain distinct. The rest of T-06 also covers receiving M2B/SDK work and is not implied complete by this manual sample.
 
+M2B owner walkthrough: [eight checks in each local SDK](manual-tests/M2B_MANUAL_TESTS.md). Real Node/Python programs inspect owner dependencies and execute Harness/callable paths, including ambiguity and candidate-reader rejection. Setup starts no Runs. `scripts/test_s3_m2b_manual.py` replays the documented commands in a separate builder directory when both SDK checkouts/development environments are present; this workspace integration replay is locally selected, not added to the CLI-only CI job. Owner results remain separate.
+
 - Fixtures: Tool X@v1 direct vs X@v2 inherited via Skill in other phase; same phase overlap, unique versionless scoped fallback, true ambiguity, wrong kind, locked graph with two versions but only one visible, explicit exact identity, two Agents isolated.
 - Assert chosen Tool implementation and returned value, no dispatch of hidden version, stable model-facing names, trace/report exact identity and SDK/Manager inspection. Ambiguous fails actionable, not first/highest. Validate legacy installed artifacts and global+phase additive scope policy.
 - Review resolved graph and actual CLI/SDK calls; no alias prerequisite.
