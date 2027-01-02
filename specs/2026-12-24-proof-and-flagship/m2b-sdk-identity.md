@@ -1,6 +1,6 @@
 # M2B — Exact dependency inspection and SDK execution
 
-Builder implementation and local verification are complete. Claude review passed, as reported by Zack. All CI passed and Zack gave acceptance, as reported by Zack. The requested manual SDK suite is prepared; owner execution/results remain pending, and acceptance does not imply those checks ran. M2C is not started.
+Builder implementation and local verification are complete. Claude review passed, as reported by Zack. All CI passed and Zack gave acceptance, as reported by Zack. The owner completed the requested manual SDK suite; all 16 saved checks passed read-only verification of the exact operator run. M2C is not started.
 
 Node and Python SDKs retain their existing methods and return shapes. Agent loading returns authored definitions and direct resolved dependencies; Skill loading exposes that Skill's selected Tool dependencies. Loading does not evaluate phase bindings, run Skill scripts or execute Tools. Authored candidate binding strings are preserved unchanged.
 
@@ -14,6 +14,6 @@ Detailed proof, commands, exact revisions/hashes, twenty execution captures, com
 
 Published APDS 1.0, the candidate schema and existing SDK signatures are unchanged. New selector support remains candidate-only under M6/D18. No package version bump, publication, new Health signal is included. Public product wording is unchanged; review cleanup includes one equivalent README code-quote normalization. Proposed documentation changes are in the existing private editorial handoff for owner/Planner review.
 
-After Claude review, CI and implementation acceptance, Zack explicitly requested the [manual SDK suite](manual-tests/M2B_MANUAL_TESTS.md). It is prepared with readable Node and Python programs using local SDK builds; the separate builder rehearsal verifies its commands without implying owner execution or acceptance of manual results. Preserve the January 4 finish-current-work-then-billing priority; later milestones and release authorization remain separate.
+After Claude review, CI and implementation acceptance, Zack explicitly requested the [manual SDK suite](manual-tests/M2B_MANUAL_TESTS.md). It is prepared with readable Node and Python programs using local SDK builds; the separate builder rehearsal verifies its commands. Zack subsequently completed the operator run, and all 16 saved checks passed read-only audit. Exact results are retained privately under `m2b/manual-testing/owner-result.json`; the audit does not infer additional acceptance. Preserve the January 4 finish-current-work-then-billing priority; later milestones and release authorization remain separate.
 
 Python review follow-up: existing tracked dev tools are enforced with `--locked` in CI; all four newer-Ruff regex warnings and the pre-existing formatting-only differences are fixed. Filesystem-error and lock-state regressions are added. Exact tool versions and attribution are retained privately; no broad checker refactor was introduced.
