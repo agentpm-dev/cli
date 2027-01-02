@@ -46,7 +46,7 @@ impl ResolvedGraph {
     }
 }
 
-fn reference(value: &Value) -> Option<(String, Option<String>)> {
+pub(super) fn reference(value: &Value) -> Option<(String, Option<String>)> {
     if let Some(text) = value.as_str() {
         if let Some((name, version)) = text.rsplit_once('@')
             && !name.is_empty()
@@ -97,23 +97,29 @@ fn declarations(value: &Value) -> Vec<(String, &'static str, &Value)> {
 }
 
 pub(super) fn local_dependencies(value: &Value, file: &str, result: &mut Evaluation) {
-    let mut seen = BTreeSet::new();
+    let mut seen: BTreeMap<(String, String), Vec<Option<String>>> = BTreeMap::new();
     for (path, _, item) in declarations(value) {
-        if let Some((identity, _)) = reference(item) {
+        if let Some((identity, selector)) = reference(item) {
             let collection = path.rsplit_once('/').map(|x| x.0).unwrap_or("");
-            if !seen.insert((collection.to_owned(), identity)) {
-                result.error(
-                    file,
-                    &path,
-                    "APDS-GRAPH-003",
-                    "Duplicate identity in one dependency collection.",
-                );
+            let previous = seen.entry((collection.to_owned(), identity)).or_default();
+            let distinct_exact = is_candidate_manifest(value)
+                && selector
+                    .as_deref()
+                    .is_some_and(|v| semver::Version::parse(v).is_ok())
+                && previous.iter().all(|p| {
+                    p != &selector
+                        && p.as_deref()
+                            .is_some_and(|v| semver::Version::parse(v).is_ok())
+                });
+            if !previous.is_empty() && !distinct_exact {
+                result.error(file, &path, "APDS-GRAPH-003", "Duplicate dependency identity requires distinct exact versions under a supporting contract.");
             }
+            previous.push(selector);
         }
     }
     result.checked(&["APDS-GRAPH-003"]);
 }
-fn version_matches(selector: Option<&str>, version: &str) -> bool {
+pub(crate) fn version_matches(selector: Option<&str>, version: &str) -> bool {
     let Some(selector) = selector else {
         return true;
     };
@@ -354,15 +360,132 @@ pub(super) fn check(
                         .into_iter()
                         .flatten()
                         .map(|(k, v)| (json_pointer_child("/bindings/phases", k), v)),
+                )
+                .chain(
+                    array(bindings.get("mcp"))
+                        .iter()
+                        .enumerate()
+                        .map(|(i, v)| (format!("/bindings/mcp/{i}"), v)),
                 );
             for (scope_path, scope) in scopes {
+                if is_candidate_manifest(value) {
+                    for (collection, kind) in [
+                        ("tools", "tool"),
+                        ("skills", "skill"),
+                        ("knowledge", "knowledge"),
+                        ("profiles", "profile"),
+                        ("memory", "memory"),
+                    ] {
+                        for (i, binding) in array(scope.get(collection)).iter().enumerate() {
+                            let binding = if collection == "memory" {
+                                &binding["package"]
+                            } else {
+                                binding
+                            };
+                            if let Some((name, version)) = reference(binding) {
+                                let mut eligible = declarations(value)
+                                    .into_iter()
+                                    .filter(|(_, k, _)| *k == kind)
+                                    .filter_map(|(path, _, _)| {
+                                        selections.get(&(owner, path.as_str())).copied()
+                                    })
+                                    .collect::<BTreeSet<_>>();
+                                let mut inherited_context_available = true;
+                                if kind == "tool" && version.is_some() {
+                                    for skill_binding in
+                                        super::candidate::scoped_skills(value, &scope_path)
+                                    {
+                                        let Some((skill_name, skill_version)) =
+                                            reference(skill_binding)
+                                        else {
+                                            continue;
+                                        };
+                                        let skill_targets = declarations(value)
+                                            .into_iter()
+                                            .filter(|(_, k, _)| *k == "skill")
+                                            .filter_map(|(path, _, _)| {
+                                                selections.get(&(owner, path.as_str())).copied()
+                                            })
+                                            .filter(|id| {
+                                                nodes.get(id).is_some_and(|n| {
+                                                    n.kind == "skill"
+                                                        && n.identity == skill_name
+                                                        && skill_version
+                                                            .as_ref()
+                                                            .is_none_or(|v| *v == n.version)
+                                                })
+                                            })
+                                            .collect::<BTreeSet<_>>();
+                                        if skill_targets.len() != 1 {
+                                            inherited_context_available = false;
+                                            continue;
+                                        }
+                                        let skill_id = *skill_targets.first().unwrap();
+                                        let Some(skill_value) = loaded
+                                            .get(skill_id)
+                                            .filter(|_| !unsupported_nodes.contains(skill_id))
+                                        else {
+                                            inherited_context_available = false;
+                                            continue;
+                                        };
+                                        for (path, target_kind, _) in declarations(skill_value) {
+                                            if target_kind != "tool" {
+                                                continue;
+                                            }
+                                            if let Some(id) =
+                                                selections.get(&(skill_id, path.as_str()))
+                                            {
+                                                if nodes.get(id).is_some_and(|n| n.kind == "tool") {
+                                                    eligible.insert(*id);
+                                                }
+                                            } else {
+                                                inherited_context_available = false;
+                                            }
+                                        }
+                                    }
+                                }
+                                let matches = eligible
+                                    .into_iter()
+                                    .filter_map(|id| nodes.get(id))
+                                    .filter(|n| {
+                                        n.kind == kind
+                                            && n.identity == name
+                                            && version.as_ref().is_none_or(|v| *v == n.version)
+                                    })
+                                    .count();
+                                if !inherited_context_available {
+                                    result.missing(&["APDS-BIND-001"]);
+                                    continue;
+                                }
+                                result.pending_inherited_bindings.remove(&(
+                                    file.to_string(),
+                                    format!("{scope_path}/{collection}/{i}"),
+                                ));
+                                if matches != 1 {
+                                    if graph.complete {
+                                        result.error(file, &format!("{scope_path}/{collection}/{i}"), "APDS-BIND-001", "Binding must identify exactly one matching declared selected dependency; use an exact selector when supported.");
+                                    } else {
+                                        result.missing(&["APDS-BIND-001"]);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
                 for (i, binding) in array(scope.get("memory")).iter().enumerate() {
-                    let identity = binding["package"].as_str().unwrap_or("");
+                    let (identity, bound_version) =
+                        reference(&binding["package"]).unwrap_or_default();
                     let selected = declarations(value)
                         .into_iter()
-                        .find(|(_, kind, item)| {
+                        .find(|(path, kind, item)| {
                             *kind == "memory"
                                 && reference(item).is_some_and(|(name, _)| name == identity)
+                                && selections
+                                    .get(&(owner, path.as_str()))
+                                    .and_then(|id| nodes.get(id))
+                                    .is_some_and(|node| {
+                                        bound_version.as_ref().is_none_or(|v| *v == node.version)
+                                    })
                         })
                         .and_then(|(path, _, _)| selections.get(&(owner, path.as_str())).copied());
                     if selected.is_some_and(|id| {

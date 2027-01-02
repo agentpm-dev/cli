@@ -402,6 +402,7 @@ fn dispatch_through_harness(workspace: &Workspace) -> Value {
     let mut runtime = RuntimeSnapshot::empty("m11c-fixture".into());
     runtime.workspace_root = workspace.0.clone();
     runtime.tools.push(ToolRuntimeSnapshot {
+        identity: None,
         name: "@fixture/tool".into(),
         version: "1.0.0".into(),
         description: "M11C dependency Tool".into(),

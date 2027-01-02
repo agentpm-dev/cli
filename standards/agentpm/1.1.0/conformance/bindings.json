@@ -1,0 +1,653 @@
+{
+  "scope": "Unpublished M2A candidate binding corpus; semantic expectations are separate from schema_valid.",
+  "cases": [
+    {
+      "id": "bare-unambiguous",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "exact-unambiguous",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "old-bare",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "old-rejects-new-binding",
+      "expected_status": "nonconformant",
+      "schema_valid": false,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.0.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "invalid-selector-4",
+      "expected_status": "nonconformant",
+      "schema_valid": false,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "invalid-selector-5",
+      "expected_status": "nonconformant",
+      "schema_valid": false,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@^1.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "invalid-selector-6",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0-.."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "exact-version-not-declared",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@2.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "missing-dependency",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "two-exact-versions",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0",
+          "@fixture/marker@2.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "two-bare-ambiguous",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0",
+          "@fixture/marker@2.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "duplicate-exact",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0",
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "duplicate-object-string",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0",
+          {
+            "name": "@fixture/marker",
+            "version": "1.0.0"
+          }
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "repeated-partial",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0",
+          "@fixture/marker@1.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "optional-exact-skills",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "bindings": {
+          "global": {
+            "skills": [
+              "@fixture/component@1.0.0"
+            ]
+          }
+        },
+        "skills": [
+          "@fixture/component@1.0.0"
+        ]
+      }
+    },
+    {
+      "id": "optional-exact-knowledge",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "bindings": {
+          "global": {
+            "knowledge": [
+              "@fixture/component@1.0.0"
+            ]
+          }
+        },
+        "knowledge": [
+          "@fixture/component@1.0.0"
+        ]
+      }
+    },
+    {
+      "id": "optional-exact-profiles",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "bindings": {
+          "global": {
+            "profiles": [
+              "@fixture/component@1.0.0"
+            ]
+          }
+        },
+        "profiles": [
+          "@fixture/component@1.0.0"
+        ]
+      }
+    },
+    {
+      "id": "optional-exact-memory",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "bindings": {
+          "global": {
+            "memory": [
+              {
+                "package": "@fixture/component@1.0.0",
+                "spaces": [
+                  "records"
+                ]
+              }
+            ]
+          }
+        },
+        "memory": [
+          "@fixture/component@1.0.0"
+        ]
+      }
+    },
+    {
+      "id": "mcp-exact",
+      "expected_status": "conformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          },
+          "mcp": [
+            {
+              "id": "selected",
+              "tools": [
+                "@fixture/marker@1.0.0"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "unknown-standard",
+      "expected_status": "unsupported",
+      "schema_valid": false,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "9.0.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate binding fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "inherited-exact-needs-resolved-context",
+      "expected_status": "incomplete",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ],
+            "skills": [
+              "@fixture/instructions"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill-only-exact-needs-resolved-context",
+      "expected_status": "incomplete",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ],
+            "skills": [
+              "@fixture/instructions"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "unbound-skill-cannot-authorize-selector",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "phase-skill-cannot-authorize-global-selector",
+      "expected_status": "nonconformant",
+      "schema_valid": true,
+      "manifest": {
+        "standard": {
+          "id": "agentpm",
+          "version": "1.1.0"
+        },
+        "kind": "agent",
+        "name": "binding-example",
+        "version": "1.0.0",
+        "description": "Candidate inherited selector fixture.",
+        "tools": [
+          "@fixture/marker@1.0.0"
+        ],
+        "skills": [
+          "@fixture/instructions@1.0.0"
+        ],
+        "bindings": {
+          "global": {
+            "tools": [
+              "@fixture/marker@1.0.0",
+              "@fixture/marker@2.0.0"
+            ]
+          },
+          "phases": {
+            "build": {
+              "skills": [
+                "@fixture/instructions"
+              ]
+            }
+          }
+        },
+        "loop": "@fixture/workflow@1.0.0"
+      }
+    }
+  ]
+}

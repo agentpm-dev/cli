@@ -1478,6 +1478,7 @@ pub(super) mod test_support {
                 loop_key: "loop:@zack/loop@0.1.0".into(),
             }),
             loop_package: Some(crate::harness_plan::ResolvedPackageInfo {
+                dependencies: Vec::new(),
                 key: "loop:@zack/loop@0.1.0".into(),
                 kind: crate::semver::types::PackageKind::Loop,
                 name: "@zack/loop".into(),

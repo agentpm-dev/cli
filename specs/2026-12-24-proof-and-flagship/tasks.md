@@ -7,6 +7,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - Work one independently reviewable slice at a time; split further (e.g. M14A-1) if a slice contains independently verifiable changes. Preserve parent ID, dependencies, ACs, output and gate; record split in progress/evidence rather than collapsing into a large PR. Do not mark a parent complete until its required children pass.
 - Dependencies below mean implementation/evidence prerequisites, not that all related artifacts must have been published. Use local/candidate fixtures and compatible development branches for contract probes and integration. Reconcile actual main revisions and contracts before work. Some source discovery, design and fixtures may proceed earlier; do not release a dependent package until its actual dependencies, standard and consumers are available.
 - For every milestone: read linked D/AC/T/R, inspect relevant main and prior evidence, record decisions and scoped repo changes, add positive/negative regression tests, run applicable commands and manual verification, report explicit unverified cases, open small PR(s), get independent Claude review, resolve findings, Zack acceptance when needed. Track evidence by milestone and repository commit/PR, not only a prose assertion. Each slice's checkbox group is implementation work, then its named exit gate includes these common requirements.
+- **Owner manual testing from M2A onward:** Complete builder verification and resolve Claude review first. After Claude review passes, wait for Zack to request preparation of his manual-test setup; do not create or start that setup automatically. When requested, consult the Stage 2 Category-Enabling Hardening setups for the appropriate format and prepare the scoped environment/instructions, then retain Zack's results and acceptance separately from builder/Claude checks. This ordering does not waive required builder tests or assign owner-only interactive checks to automation.
 - **Stage 3 evidence convention:** Keep detailed verification records, sanitized Run/event captures, preflight/usage/cost evidence and private cross-stage handoffs in private `agentpm-dev/intelligence`, under `records/2026-12-24-proof-and-flagship/<milestone>/` (access required); keep sanitized public engineering summaries and progress links in this CLI spec directory, while product code and synthetic fixtures remain in their owning repositories. Secrets and retention-restricted raw content remain outside Git, including private Git.
 - Do not blanket require every repo test for a narrow slice; test affected surfaces and adjacent contracts; integration gates require cross-repo checks. Never mark a test pass based on a mock when a real run is required. Production deployment, real publish, paid capacity, external mutations, disclosure or outreach require owner approval. Real model spend bounded by M1B.
 - Conditional milestones (M3C, M7E/F/G, M18B and optional aspects described in spec) close with actual investigation evidence, decision and owner review or appropriately implemented/tested scope. Required underlying behavior cannot be silently made conditional. Other open interface decisions must be resolved and recorded in named slices.
@@ -15,6 +16,7 @@ Stage 3: Proof & Flagship Experiences. Companion [spec.md](spec.md) is the sourc
 - **Incremental delivery:** maintain separate implementation status and release status. A band can be implementation-complete/reviewed but awaiting compatible readers, published dependencies, freeze or owner authorization. Candidate readiness does not make an official dependency available. If a small component is genuinely useful/complete earlier, release independently with its own recorded compatibility/quality gate; if a larger integration needs another slice, postpone that claim, not all other delivery. Do not ship incomplete or unsafe work to meet a date.
 - **Priorities if tradeoffs arise:** stage-critical outcomes (see spec D01) protect the thesis, committed improvements may only be deferred with Zack's explicit scope decision, and conditional enhancements require evaluated evidence. Finding a long stage or new parallel demand is not an automatic reason to cut scope. Escalate genuine blockers; smaller release gates reduce the need to compromise.
 - **Requirement-change reconciliation:** spec.md controls intended requirements. For material change, Codex records affected D/S3-AC, reason, alternatives, compatibility and impact on current/later release gates; Zack decides and Claude independently checks. Update spec/tasks/test-plan/review-checklist together where affected and re-run relevant consistency/tests (APDS ledger if applicable); no contradictory prose or requirement drift. Keep implementation discoveries, detailed commands, reports and review findings in linked milestone evidence rather than copying mutable reports into all four documents. Candidate freeze revisions require re-opening impacted ledger rows.
+- **Documentation proposals during implementation:** Maintain private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/docs-editorial-handoff.md` with proposed additions/updates, existing page targets, exact evidence, release prerequisites and receiving band. Bring it to Zack + Planner under D34 before editing public docs/READMEs; implementation or candidate verification alone is not editorial approval. Technical candidate schema/semantics remain part of their approved implementation scope.
 
 ## Default cross-stage execution guide — parallel Stages 3, 4 and 5
 
@@ -45,12 +47,12 @@ G3 is a real decision/coverage checkpoint, not a release date: preserve the acce
 
 **Two separate sequences.** Implementation order follows the milestone dependency graph and the candidate probe plan. Release order follows independently usable, verified increments and actual compatible readers/standard/dependency availability. The numbered families remain recognizable from draft two; lettered release bands are smaller release/owner-acceptance boundaries, not new milestone IDs. There are 20 planned public release opportunities (including the single APDS freeze/publication release); early enablement and closeout are additional non-product gates. Aim to ship useful work every few days or roughly each week where readiness permits; this is a cadence preference, not a fixed schedule, quota or a reason to skip verification. Multiple compatible releases may be combined intentionally or a ready package may ship as a smaller sub-release. Stage 5 and separately authorized Stage 4 work operate in parallel; follow the G1–G7 default cross-stage execution guide and explicit owner prompts below. The overall Stage 3 duration is not a reason to cut required scope. Record which ready release is next on each stream, including API or reusable packages that need not wait for flagship completion.
 
-**APDS sequencing at a glance:** write candidate M6–7 privately → advance actual contract-sensitive portions of M8/M9/M10/M14/M15/representative M16A and any necessary Tool/Skill candidates → close reviewed freeze ledger → freeze immutable 1.1.0 and prepare/roll out readers before official 1.1.0-emitting writers/packages → complete dependent official releases and full Developer evaluation. This is not "wait until Band 8 completes." Candidate implementations are not public releases. A 1.0-compatible improvement may ship before APDS freeze if the public version/contract is supported; no default 1.1 emission, canonical publication or public claimed support prior to formal freeze and consumer readiness. Released GitHub (5) precedes released Developer (8), not necessarily all intermediate Tool improvements.
+**APDS sequencing at a glance:** M2A first proves its bounded candidate for optional explicit bindings; consolidate that same contract in private M6–7 candidate work → advance actual contract-sensitive portions of M8/M9/M10/M14/M15/representative M16A and any necessary Tool/Skill candidates → close reviewed freeze ledger → freeze immutable 1.1.0 and prepare/roll out readers before official 1.1.0-emitting writers/packages → complete dependent official releases and full Developer evaluation. This is not "wait until Band 8 completes." Candidate implementations are not public releases. A 1.0-compatible improvement may ship before APDS freeze if the public version/contract is supported; no default 1.1 emission, canonical publication or public claimed support prior to formal freeze and consumer readiness. Released GitHub (5) precedes released Developer (8), not necessarily all intermediate Tool improvements.
 
 | Gate | Milestone scope | Incremental deliverable | Release prerequisite / sequencing |
 |---|---|---|---|
 | Early enablement | M1A–M1G | Baselines, decision records, proof plan, operating process; actual early Stage 5 inputs | Non-product gate; M1B thresholds/budget approved now; G1–G4 exchange and early measurement decision. |
-| Band 1A | M2A–M2C | Correct exact-version Tool selection and compatible execution trust fixes. | Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and trust fixes pass. No new authored policy. |
+| Band 1A | M2A–M2C | Correct exact-version Tool selection, prove explicit publisher bindings as an early versioned candidate, and compatible execution trust fixes. | Release 1.0-compatible fixes independently after actual CLI/SDK dispatch and trust checks. New binding syntax remains candidate-only until D18 freeze/readers; no new authored permission policy. |
 | Band 1B | M3A–M3E | Supported modern provider lifecycle, built-in embeddings and meaningful progress/cancellation. | Requires affected 1A implementation. Keep old provider configurations and expose only support actually verified. Built-in embeddings may ship as a further small independently complete release before the remaining provider work if tests and readiness permit. |
 | Band 1C | M3F–M3H | Coherent preflight, configuration generation and simpler normal-Agent first launch. | After provider/readiness prerequisites for supported configurations. This is cumulative Band 1 integration; 1A/1B need not wait for it. |
 | Band 2A | M4A–M4D | Discrete Runs in continuous threads, durable explicit resume and context budgeting. | Release only if continuation is usable on ordinary Agents with correct privacy/settings and actual working selectors; advanced TUI improvements follow. If UI is not yet usable, retain candidate/internal state or ship explicitly supported headless/host controls separately without advertising final TUI. |
@@ -394,41 +396,53 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 
 ## Milestone 2: Exact capability identity and trust foundations
 
-### M2A: Resolved capability identity in Harness
+### M2A: Resolved capability identity and explicit publisher bindings
 
-> **Scope note:** Use exact resolved identity when available; preserve legacy unambiguous fallback and reject actual ambiguity; phase visibility and traces. Selected graph authoritative; no aliases required. Exact Runner selection/dispatch; Manager/SDK parity M2B, no new aliases or change requiring existing authors rewrite.
+> **Scope note:** Two required outcomes: (1) exact Runner selection/dispatch where existing owner edges and phase scopes already distinguish multiple versions; (2) publisher-authored explicit disambiguation where existing versionless bindings cannot express the intended target. Exact selectors are optional for publishers: retain versionless bindings whenever owner/graph/scope resolves one target, including under the candidate. Preserve phase visibility and traces without requiring existing authors to rewrite or pin every binding. Prove the second outcome through a bounded early APDS 1.1 candidate schema/semantics and actual execution, not just runtime aliases or ambiguity errors. Feed the same M6A/B candidate and CF-19 obligation; Manager/SDK parity remains M2B. New syntax is candidate-only until D18 freeze and consumer readiness; published 1.0 stays unchanged.
 >
 > **Dependencies:** M1A,M1F. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06.
 
+**Status: accepted.** Zack reports corrected Claude review passed with no new findings, full CI passed and the manual walkthrough/optional TUI passed, and gives final M2A acceptance. [Engineering summary](m2a-exact-capability-identity.md), [manual walkthrough](manual-tests/M2A_MANUAL_TESTS.md) and private `records/2026-12-24-proof-and-flagship/m2a/acceptance-and-ci.json` retain the decision, scoped evidence and remaining release limits. M2B is not started.
+
+**Owner-directed manual correction:** Zack directed that direct/Skill-inherited versions in one effective phase remain ambiguous unless applicable authored Tool bindings explicitly identify every version intentionally exposed. Exact owner edges, pinned Skills and generated action names are not opt-in. Preserve separate-phase bare selection, global/phase additivity and each Skill's actual dependency; candidate selectors may identify same-scope inherited dependencies without duplicate Agent Tool declarations. Preserve old operator runs; affected future source changes require a fresh setup. Detailed decision/evidence: private `m2a/collision-policy-correction.md`.
+
 **Implementation checklist**
 
-- [ ] Inspect harness_plan resolution and harness_engine/effective_phase, inherited Skill/catalog, dispatch and trace/report actual reference paths.
+- [x] Inspect harness_plan resolution and harness_engine/effective_phase, inherited Skill/catalog, dispatch and trace/report actual reference paths.
 
-- [ ] Create fixture Agent direct X@1 and Skill→X@2, only respective phase, same phase exact overlap, versionless unique/ambiguous, wrong kind/missing and isolated Agent.
+- [x] Create fixture Agent direct X@1 and Skill→X@2, only respective phase, same phase exact overlap, versionless unique/ambiguous, wrong kind/missing and isolated Agent.
 
-- [ ] Preserve the exact selected node identity (kind, name, version and source) through resolution and execution.
+- [x] Agree the explicit publisher binding design with Zack before implementation: version-qualified reference or another exact selector, owning kind/standard and eligible dependency/owner/source rules. Reconcile versionless `packageIdentity`, top-level dependency membership, duplicate identities and inherited Skill edges. Do not choose first/latest, introduce undeclared dependencies or silently subtract additive grants.
 
-- [ ] Keep the owning dependency edge attached to the selected node. Compute effective capability availability from that edge and its scope; do not use a global installed-name map.
+- [x] Implement and validate the bounded early versioned candidate binding contract and necessary Harness reader/dispatch support. Preserve immutable APDS 1.0 bytes and meaning. Reuse the canonical candidate location/shared fixtures for later M6A/B consolidation; do not pull all M6 prerequisites into M2A or create a parallel standard. Carry the CF-19 amendment in private `records/2026-12-24-proof-and-flagship/m2a-planning/README.md` alongside the accepted M1G ledger.
 
-- [ ] Use exact identity through provider action aliases/catalog mapping and action dispatcher; stable collision-resistant readable names, no alias requirement.
+- [x] Prove publisher-authored selection of each intended version with actual distinct Tool outputs in separate phases and both applicable in one phase. Cover missing/undeclared/wrong-kind/unavailable selectors, source ambiguity, legacy true ambiguity and unsupported standard readers. Generated action aliases alone cannot satisfy this task.
 
-- [ ] Allow versionless fallback only when selected owner/scope resolves unambiguously, diagnostic lists actual candidates/phase for ambiguity; no highest/first.
+- [x] Preserve the exact selected node identity (kind, name, version and source) through resolution and execution.
 
-- [ ] Ensure blocked phase/other Agent version cannot dispatch even if prior conversation named it; preserve global+phase additive policy and inherited scope.
+- [x] Keep the owning dependency edge attached to the selected node. Compute effective capability availability from that edge and its scope; do not use a global installed-name map.
 
-- [ ] Emit exact identities in actual result/events/reports; verify correct implementation returns distinct sentinel versions.
+- [x] Use exact identity through provider action aliases/catalog mapping and action dispatcher; stable collision-resistant readable names, no alias requirement.
 
-- [ ] Regress old 1.0 and existing fixtures; document contract changes for M2B.
+- [x] Allow versionless fallback only when the effective phase (including global/direct/Skill inheritance) resolves one version per Tool identity. Require applicable authored exact Tool bindings for every intentionally coexisting version; otherwise report ambiguity with phase/candidates before model/Tool execution. No highest/first, direct-wins, inferred opt-in or substitution of a Skill's dependency.
 
-- [ ] **Stage 4 coordination:** Use exact direct/inherited selected Tool graph in native external callers and S4 delegation; verify same-name/multi-version and unsupported cases without host-side re-resolution. Hand supported exact-identity/error evidence to S4 M5E/F.
+- [x] Ensure blocked phase/other Agent version cannot dispatch even if prior conversation named it; preserve global+phase additive policy and inherited scope.
+
+- [x] Emit exact identities in actual result/events/reports; verify correct implementation returns distinct sentinel versions.
+
+- [x] Regress old 1.0 and existing fixtures plus candidate versionless bindings; demonstrate that exact selectors remain optional when owner/graph/scope is unambiguous. Document contract changes for M2B.
+
+- [x] **Stage 4 coordination:** Use exact direct/inherited selected Tool graph in native external callers and S4 delegation; verify same-name/multi-version and unsupported cases without host-side re-resolution. Hand supported exact-identity/error evidence to S4 M5E/F.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-06 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06. Address blockers before completion.
+  Corrected builder evidence: full default workspace 1,394 passed / seven existing ignored; candidate integration 19 passed; shared candidate corpus 24 cases; Python APDS 21 test methods; five manual-fixture tests replay the actual 16 shell commands. Previous passes and operator runs are preserved. Zack reports the corrected manual walkthrough and optional TUI passed; the exact TUI report/trace confirm both phase-specific Tool versions. Zack reports Claude review passed with no new findings and full corrected CI passed, and gives final M2A acceptance. The private evidence checker and 12 regressions enforce final source/record hashes and current receipt paths; finalize the packet after all edits.
 
-- [ ] **Exit gate:** Exact Tool invocations/trace identity verified; legacy fixtures unchanged except intended ambiguity. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06. Address blockers before completion.
+
+- [x] **Exit gate:** Both existing-edge/scope runtime selection and publisher-authored candidate disambiguation validate and execute with exact Tool outputs/trace identity; legacy fixtures preserved except intended ambiguity handling. Link scoped evidence and candidate revision/remaining release gates; Zack accepts material product/contract decisions. Runtime-only fixes or rejecting ambiguity alone do not complete M2A; candidate completion does not authorize public 1.1 support. Prior implementation acceptance is retained historically; the owner-directed correction has passed corrected Claude review, full CI and owner manual walkthrough/TUI checks, with final owner acceptance recorded.
 
 ### M2B: Exact composition visibility in SDKs/Manager
 
@@ -436,29 +450,37 @@ Complete after scoped milestones and applicable earlier gates; actual publicatio
 >
 > **Dependencies:** M2A. **Binding requirements:** D06 / S3-AC-06 / T-06 / R-06, D18 / S3-AC-18 / T-18 / R-18.
 
+**Builder status:** Implementation and local verification complete; [engineering handoff](m2b-sdk-identity.md) and private `agentpm-dev/intelligence/records/2026-12-24-proof-and-flagship/m2b/` retain exact source/evidence and compatibility limits. Node: 247 passed / one existing opt-in skip; Python: 275 passed / one existing opt-in skip. Both native-dependency tests ran; twenty source-bound SDK execution captures, four old/new source/binary compatibility probes and eight evidence-checker regressions are retained. No schema/public API/return-shape change. Claude review passed, as reported by Zack. All CI passed and Zack gave acceptance, as reported by Zack. Zack supplied the operator audit; all 16 manual SDK checks passed read-only verification of the actual saved results, Tool witnesses and traces. Manual proof is retained separately from the earlier explicit acceptance. M2C is not started; January 4 billing priority remains unchanged.
+
+**Owner manual verification:** Zack explicitly requested setup after review, CI and implementation acceptance. The [M2B SDK walkthrough](manual-tests/M2B_MANUAL_TESTS.md) provides eight checks per SDK using readable local Node/Python programs, script-generated synthetic fixtures, actual Tool processes and trace verification. Setup starts no Runs; builder rehearsal and owner results remain separate. Complete: Zack ran the suite and supplied the operator audit. The builder verified all 16 saved results read-only; the private `manual-testing/owner-result.json` and evidence archive retain the result.
+
 **Implementation checklist**
 
-- [ ] Trace current CLI inspect/resolved graph and both SDK graph/load interfaces, lock and machine result metadata; identify bare-name fallback paths.
+- [x] Trace current CLI inspect/resolved graph and both SDK graph/load interfaces, lock and machine result metadata; identify bare-name fallback paths.
 
-- [ ] Align exact selected identities, owner edges and source/provenance fields, additive/versioned readers as needed; do not collapse same-name distinct versions.
+- [x] Align exact selected identities, owner edges and source/provenance fields, additive/versioned readers as needed; do not collapse same-name distinct versions.
 
-- [ ] Implement unambiguous legacy lookup, wrong kind/ambiguous explicit diagnostics and selected scope compatibility where relevant.
+- [x] Implement unambiguous legacy lookup, wrong kind/ambiguous explicit diagnostics and selected scope compatibility where relevant.
 
-- [ ] Verify CLI graph/SDK metadata cross-repo same fixture from M2A; independent old SDK/CLI release compatibility or clear minimum-version error.
+- [x] Verify CLI graph/SDK metadata cross-repo same fixture from M2A; independent old SDK/CLI release compatibility or clear minimum-version error.
 
-- [ ] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
+- [x] Include M2A's explicit publisher-binding candidate in parity checks alongside existing-edge/scope fixtures. Preserve exact selectors rather than stripping them to names; distinguish candidate reader support from released support under D18.
 
-- [ ] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
+- [x] Test actual SDK-hosted Run using intended exact Tool (separate from metadata load).
 
-- [ ] **Stage 4 coordination:** Expose actual declared-versus-resolved identity/constraints and supported inspection in Manager/SDK; preserve authorized graph semantics for S4 M2/M5/M7, not a second resolver.
+- [x] Record relevant Health/evidence metadata alignment and local source readiness needs for M8; no fake Registry provenance.
+
+- [x] **Stage 4 coordination:** Expose actual declared-versus-resolved identity/constraints and supported inspection in Manager/SDK; preserve authorized graph semantics for S4 M2/M5/M7, not a second resolver.
 
 **Verification and handoff**
 
-- [ ] Run focused automated and manual checks from T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
+- [x] Run focused automated and manual checks from T-06, T-18 for this slice, including the explicit negative and integration cases above. Report actual commands, output or artifact/trace, selected source revision and unsupported/unverified coverage; do not substitute mock/preflight for actual proof.
 
-- [ ] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06, R-18. Address blockers before completion.
+  Automated source-build checks are complete, including real SDK-hosted execution and callable invocation. Owner manual verification is complete: all 16 actual Node/Python program results passed the read-only operator audit, separate from the six-test builder replay. Claude review, full hosted CI and owner acceptance are reported separately; no manual result is inferred from builder checks or acceptance. The packet checker validates exact source, immutable inputs and current execution receipts; finalize only after all edits. Documentation proposals are appended to the existing private editorial handoff for Zack/Planner review.
 
-- [ ] **Exit gate:** Inspect and invoke correct versions via CLI/SDK without new aliases; no loading-as-execution claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
+- [x] Record exact changed source/contract surfaces and dependencies, backwards compatibility/affected repo and migration notes (or state none), decision evidence and Claude findings per R-06, R-18. Address blockers before completion.
+
+- [x] **Exit gate:** Inspect and invoke correct versions via CLI/SDK without new aliases; no loading-as-execution claim. Link scoped evidence; Zack accepts material product/contract/conditional decisions.
 
 ### M2C: Execution trust and credential-boundary improvements
 
@@ -522,14 +544,18 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 
 ## Release Band 1A: Exact capability identity and trust
 
-Existing 1.0 contracts; release independently after actual CLI/SDK dispatch and trust fixes pass. No new authored policy.
+Release verified 1.0-compatible runtime/trust fixes independently. M2A also proves explicit publisher bindings as an early versioned candidate; consolidate under M6A/B and satisfy D18 freeze/readers before claiming or releasing new selector support. No new authored permission policy is introduced by this band.
 
 
 - [ ] Revisit [M1E gap routing](m1e-measurement-plan.md#gap-routing) — GAP-01–03/GAP-08: check the actual G3/M18A-1 coverage, retention and private-interpretation result before relevant exposure, or record the owner-approved gap and revisit.
 
 - [ ] Exact direct/inherited and scoped two-version calls, unique legacy fallback, wrong/ambiguous rejection; Manager and SDK inspection match actual invocation.
 
+- [ ] Verify M2A's publisher-authored explicit selectors through candidate validation and actual two-version dispatch, with M2B parity. Record candidate-only support and remaining M6/D18 gates separately from any released 1.0-compatible improvements; do not mark authored support released early.
+
 - [ ] M1F-compatible credential/env/path/dispatch fixes, canary and residual evidence, old published artifacts/clients preserved; if an approved per-Tool isolation slice is included verify active enforcement, strict refusal and released coverage before any claims. Independently approved fixes may release without deferred sandbox work.
+
+- [ ] **Remove temporary SDK CI development pin before Band 1A closeout:** Replace M2B CLI commit `a856ac59867d99ea0e738be9d9fc50649a810d14` in both Node and Python SDK CI workflows with the compatible released CLI tag/reference. Align their release-workflow CLI prerequisites and reconcile any `cli_ref` / `AGENTPM_CLI_REF` overrides so no temporary development reference remains active. Rerun both SDK CI matrices, including default/candidate builds and shared-fixture parity, against the replacement; record exact CLI/SDK revisions and results. Preserve candidate-only APDS support and D18 gates; removing this pin does not authorize publishing the candidate standard.
 
 - [ ] Apply common release invariants: linked PRs/SHAs, actual affected CI and Claude review, explicit limitations/conditional dispositions, approved scope/compatibility and docs editorial, owner release approval, exact released versions/dependencies/readers and clean-consumer evidence after authorized release. Record implementation-ready vs release-ready vs released/blocked, and known limitations. Do not block an independent ready increment solely on another pending release.
 
@@ -1148,6 +1174,8 @@ Cumulative Band 2 owner product gate; retain prior useful 2A/2B releases. Comple
 
 - [ ] Read M1G ledger, actual APDS 1.0 normative files and manifest/engine validation; inventory each candidate field owning kind/version and downstream required scenario.
 
+- [ ] Consolidate M2A's early explicit-binding candidate and CF-19 planning amendment into this same normative decision record. Reuse its exact schema/semantics/fixture revisions and actual M2A/M2B results; close remaining dependency-membership, inheritance, source and mixed-owner questions before freeze. M2A's bounded early work does not bypass this milestone's other dependencies or approve a separate standard.
+
 - [ ] Reconcile the [M1F findings register](#m1f-third-party-execution-trust-review), M1G ledger and actual S3 M2C enforcement/deferral evidence before deciding authored policy. Link finding IDs and declaration/grant/control mappings to candidate decisions or evidence-backed exclusions, preserving owners and revisits before freeze.
 
 - [ ] Decide whether the from/on/to transition owns the handoff contract, including text/JSON format, schema dialect and description. Do not require a redundant target input definition.
@@ -1207,6 +1235,8 @@ These unchecked tasks make the accepted findings actionable in this owning slice
 **Implementation checklist**
 
 - [ ] Copy/derive starting canonical schema/semantics in separate candidate version location; preserve exact published APDS 1.0 tag/digest and editor path behavior.
+
+- [ ] Incorporate the existing M2A explicit-binding candidate in that same canonical bundle and shared corpus; retain its provenance and regressions rather than inventing a second selector definition. Verify current independent validation and mixed-owner compatibility before freeze; early M2A results alone are not full consumer readiness.
 
 - [ ] Author human-readable normative rules for agreed 1.1 fields, version identity/selection and compatibility, not just a JSON Schema diff.
 

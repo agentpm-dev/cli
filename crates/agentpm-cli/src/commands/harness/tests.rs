@@ -139,6 +139,7 @@ fn mcp_export_surface_selection_suppresses_non_ready_tools() {
     plan.package_graph.insert(
         "tool:@zack/search@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "tool:@zack/search@0.1.0".into(),
             kind: PackageKind::Tool,
             name: "@zack/search".into(),
@@ -155,6 +156,7 @@ fn mcp_export_surface_selection_suppresses_non_ready_tools() {
     plan.package_graph.insert(
         "tool:@zack/node-only@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "tool:@zack/node-only@0.1.0".into(),
             kind: PackageKind::Tool,
             name: "@zack/node-only".into(),
@@ -267,6 +269,7 @@ fn mcp_export_start_marks_empty_ready_surface_unavailable() {
     plan.package_graph.insert(
         "tool:@zack/node-only@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "tool:@zack/node-only@0.1.0".into(),
             kind: PackageKind::Tool,
             name: "@zack/node-only".into(),
@@ -1678,6 +1681,7 @@ fn mapped_knowledge_runtime_readiness_requires_realizable_runtime() {
     plan.package_graph.insert(
         "knowledge:@zack/guide@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "knowledge:@zack/guide@0.1.0".into(),
             kind: PackageKind::Knowledge,
             name: "@zack/guide".into(),
@@ -1753,6 +1757,7 @@ fn custom_knowledge_activation_failure_suppresses_mapped_package() {
     plan.package_graph.insert(
         "knowledge:@zack/guide@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "knowledge:@zack/guide@0.1.0".into(),
             kind: PackageKind::Knowledge,
             name: "@zack/guide".into(),
@@ -1850,6 +1855,7 @@ fn custom_knowledge_activation_isolates_unhealthy_runtime() {
         plan.package_graph.insert(
             format!("knowledge:{name}@0.1.0"),
             ResolvedPackageInfo {
+                dependencies: Vec::new(),
                 key: format!("knowledge:{name}@0.1.0"),
                 kind: PackageKind::Knowledge,
                 name: name.into(),
@@ -2122,6 +2128,7 @@ fn knowledge_snapshot_uses_resolved_package_identity_for_scoped_installs() {
     plan.package_graph.insert(
         "knowledge:@zack/guide@0.1.0".into(),
         crate::harness_plan::ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "knowledge:@zack/guide@0.1.0".into(),
             kind: PackageKind::Knowledge,
             name: "@zack/guide".into(),
@@ -3344,6 +3351,7 @@ fn headless_execution_runs_one_engine_run_and_writes_report() {
         content: HarnessTraceContent::Full,
     };
     plan.loop_package = Some(ResolvedPackageInfo {
+        dependencies: Vec::new(),
         key: "loop:@zack/review-loop@0.1.0".into(),
         kind: PackageKind::Loop,
         name: "@zack/review-loop".into(),
@@ -3490,6 +3498,7 @@ fn headless_execution_runs_three_phase_loop_and_writes_report() {
         options: json!({}),
     });
     plan.loop_package = Some(ResolvedPackageInfo {
+        dependencies: Vec::new(),
         key: "loop:@zack/review-loop@0.1.0".into(),
         kind: PackageKind::Loop,
         name: "@zack/review-loop".into(),
@@ -3556,6 +3565,7 @@ fn headless_execution_reports_phase_completion_output_fallback() {
         content: HarnessTraceContent::Full,
     };
     plan.loop_package = Some(ResolvedPackageInfo {
+        dependencies: Vec::new(),
         key: "loop:@zack/review-loop@0.1.0".into(),
         kind: PackageKind::Loop,
         name: "@zack/review-loop".into(),
@@ -3649,6 +3659,7 @@ fn headless_execution_reports_approval_required_terminal_status() {
         options: json!({}),
     });
     plan.loop_package = Some(ResolvedPackageInfo {
+        dependencies: Vec::new(),
         key: "loop:@zack/review-loop@0.1.0".into(),
         kind: PackageKind::Loop,
         name: "@zack/review-loop".into(),
@@ -3872,6 +3883,7 @@ fn write_single_phase_loop_fixture(root: &Path, plan: &mut ResolvedHarnessPlan) 
         }),
     );
     plan.loop_package = Some(ResolvedPackageInfo {
+        dependencies: Vec::new(),
         key: "loop:@zack/review-loop@0.1.0".into(),
         kind: PackageKind::Loop,
         name: "@zack/review-loop".into(),
@@ -3961,6 +3973,7 @@ fn write_external_delete_memory_operation_fixture(root: &Path, plan: &mut Resolv
     plan.package_graph.insert(
         "memory:machine-memory-test@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "memory:machine-memory-test@0.1.0".into(),
             kind: PackageKind::Memory,
             name: "machine-memory-test".into(),
@@ -4025,6 +4038,7 @@ fn write_key_memory_package(root: &Path, plan: &mut ResolvedHarnessPlan, package
     plan.package_graph.insert(
         format!("memory:{package_name}@0.1.0"),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: format!("memory:{package_name}@0.1.0"),
             kind: PackageKind::Memory,
             name: package_name.into(),
@@ -4156,6 +4170,7 @@ fn write_trigger_scoped_memory_operation_fixture(root: &Path, plan: &mut Resolve
     plan.package_graph.insert(
         "memory:scope-memory-test@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "memory:scope-memory-test@0.1.0".into(),
             kind: PackageKind::Memory,
             name: "scope-memory-test".into(),
@@ -4240,6 +4255,7 @@ fn write_semantic_memory_fixture_with_modes(
     plan.package_graph.insert(
         "memory:semantic-memory-test@0.1.0".into(),
         ResolvedPackageInfo {
+            dependencies: Vec::new(),
             key: "memory:semantic-memory-test@0.1.0".into(),
             kind: PackageKind::Memory,
             name: "semantic-memory-test".into(),

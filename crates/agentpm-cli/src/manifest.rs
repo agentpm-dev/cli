@@ -18,6 +18,23 @@ const LEGACY_MANIFEST_SCHEMA_URL: &str = "https://raw.githubusercontent.com/agen
 const EMBEDDED_MANIFEST_SCHEMA_JSON: &str =
     include_str!("../../../standards/agentpm/1.0.0/manifest.schema.json");
 
+pub(crate) fn is_candidate_manifest(value: &Value) -> bool {
+    cfg!(feature = "apds-1-1-candidate")
+        && value.pointer("/standard/id").and_then(Value::as_str) == Some("agentpm")
+        && value.pointer("/standard/version").and_then(Value::as_str) == Some("1.1.0")
+}
+
+pub(crate) fn contract_schema(_value: &Value) -> Result<Value> {
+    // Exclude unpublished schema bytes from ordinary builds, not just their use.
+    #[cfg(feature = "apds-1-1-candidate")]
+    if is_candidate_manifest(_value) {
+        return Ok(serde_json::from_str(include_str!(
+            "../../../standards/agentpm/1.1.0/manifest.schema.json"
+        ))?);
+    }
+    Ok(serde_json::from_str(EMBEDDED_MANIFEST_SCHEMA_JSON)?)
+}
+
 #[derive(Serialize, Debug, Clone)]
 pub struct LintIssue {
     pub file: String,
@@ -89,6 +106,8 @@ pub struct AgentManifest {
     pub kind: String,
     pub name: String,
     pub version: String,
+    #[serde(default)]
+    pub standard: Option<Value>,
     #[allow(dead_code)]
     pub description: Option<String>,
     #[serde(default)]
@@ -104,6 +123,16 @@ pub struct AgentManifest {
     #[serde(rename = "loop")]
     pub loop_ref: Option<PackageReference>,
     pub bindings: Option<AgentBindings>,
+}
+
+impl AgentManifest {
+    pub(crate) fn uses_candidate_bindings(&self) -> bool {
+        cfg!(feature = "apds-1-1-candidate")
+            && self
+                .standard
+                .as_ref()
+                .is_some_and(|s| s["id"] == "agentpm" && s["version"] == "1.1.0")
+    }
 }
 
 #[derive(Debug, Deserialize)]
@@ -865,7 +894,7 @@ pub(crate) fn validate_manifest_value_with_manifest_path(
     // Compile schema (keep simple for now; we can cache later if needed)
     let mut schema_value = if value.get("standard").is_some() {
         // A declared package cannot substitute a developer's schema for APDS.
-        load_schema_value(DEFAULT_MANIFEST_SCHEMA_URL)?
+        contract_schema(value)?
     } else {
         load_schema_value(schema_source)?
     };
@@ -885,6 +914,15 @@ pub(crate) fn validate_manifest_value_with_manifest_path(
 
     // Semantic warnings (mirror what `lint` had)
     if value.get("$schema").is_none() {
+        let schema_hint = if is_candidate_manifest(value) {
+            schema_value
+                .get("$id")
+                .and_then(Value::as_str)
+                .unwrap_or(DEFAULT_MANIFEST_SCHEMA_URL)
+        } else {
+            DEFAULT_MANIFEST_SCHEMA_URL
+        }
+        .to_string();
         issues.push(LintIssue {
             file: file_label.to_string(),
             level: "warning",
@@ -896,10 +934,7 @@ pub(crate) fn validate_manifest_value_with_manifest_path(
             details: Vec::new(),
         });
         if fix && let Some(obj) = value.as_object_mut() {
-            obj.insert(
-                "$schema".into(),
-                Value::String(DEFAULT_MANIFEST_SCHEMA_URL.to_string()),
-            );
+            obj.insert("$schema".into(), Value::String(schema_hint));
         }
     }
 
@@ -1008,7 +1043,11 @@ pub(crate) fn validate_manifest_value_with_manifest_path(
     if value.get("kind").and_then(Value::as_str) == Some("agent")
         && let Ok(manifest) = serde_json::from_value::<AgentManifest>(value.clone())
     {
-        issues.extend(validate_agent_bindings_semantics(file_label, &manifest));
+        issues.extend(validate_agent_bindings_semantics(
+            file_label,
+            &manifest,
+            is_candidate_manifest(value),
+        ));
     }
 
     let has_error = issues.iter().any(|i| i.level == "error");
@@ -1826,7 +1865,11 @@ fn validate_loop_manifest_semantics(file_label: &str, manifest: &LoopManifest) -
     issues
 }
 
-fn validate_agent_bindings_semantics(file_label: &str, manifest: &AgentManifest) -> Vec<LintIssue> {
+fn validate_agent_bindings_semantics(
+    file_label: &str,
+    manifest: &AgentManifest,
+    allow_exact: bool,
+) -> Vec<LintIssue> {
     let mut issues = Vec::new();
     let Some(bindings) = &manifest.bindings else {
         return issues;
@@ -1843,6 +1886,7 @@ fn validate_agent_bindings_semantics(file_label: &str, manifest: &AgentManifest)
     }
 
     let allowed = AgentBindingAllowedSets {
+        allow_exact,
         tools: canonical_package_reference_set(&manifest.tools),
         skills: canonical_package_reference_set(&manifest.skills),
         knowledge: canonical_package_reference_set(&manifest.knowledge),
@@ -1856,6 +1900,7 @@ fn validate_agent_bindings_semantics(file_label: &str, manifest: &AgentManifest)
             "/bindings/global",
             global,
             &allowed,
+            allow_exact && !global.skills.is_empty(),
             &mut issues,
         );
     }
@@ -1866,6 +1911,12 @@ fn validate_agent_bindings_semantics(file_label: &str, manifest: &AgentManifest)
             &format!("/bindings/phases/{phase_name}"),
             scope,
             &allowed,
+            allow_exact
+                && (!scope.skills.is_empty()
+                    || bindings
+                        .global
+                        .as_ref()
+                        .is_some_and(|g| !g.skills.is_empty())),
             &mut issues,
         );
     }
@@ -1881,7 +1932,10 @@ fn validate_agent_bindings_semantics(file_label: &str, manifest: &AgentManifest)
             );
         }
         for (tool_idx, tool) in binding.tools.iter().enumerate() {
-            if !allowed.tools.contains(tool) {
+            if !allowed
+                .tools
+                .contains(&binding_membership_identity(tool, allowed.allow_exact))
+            {
                 push_manifest_error(
                     file_label,
                     &format!("/bindings/mcp/{binding_idx}/tools/{tool_idx}"),
@@ -2047,6 +2101,7 @@ fn validate_profile_constraints(
 }
 
 struct AgentBindingAllowedSets {
+    allow_exact: bool,
     tools: HashSet<String>,
     skills: HashSet<String>,
     knowledge: HashSet<String>,
@@ -2059,14 +2114,30 @@ fn validate_agent_binding_scope(
     pointer: &str,
     scope: &AgentBindingScope,
     allowed: &AgentBindingAllowedSets,
+    allow_inherited_exact_tools: bool,
     issues: &mut Vec<LintIssue>,
 ) {
+    // Exact candidate Tool selectors can name an applicable bound Skill's
+    // declared dependency. Actual membership needs the selected graph.
+    let tool_bindings = scope
+        .tools
+        .iter()
+        .filter(|reference| {
+            !(allow_inherited_exact_tools
+                && graph_exact_binding(reference)
+                && !allowed
+                    .tools
+                    .contains(&binding_membership_identity(reference, true)))
+        })
+        .cloned()
+        .collect::<Vec<_>>();
     validate_bound_package_strings(
         file_label,
         &json_pointer_child(pointer, "tools"),
         "tool",
-        &scope.tools,
+        &tool_bindings,
         &allowed.tools,
+        allowed.allow_exact,
         issues,
     );
     validate_bound_package_strings(
@@ -2075,6 +2146,7 @@ fn validate_agent_binding_scope(
         "skill",
         &scope.skills,
         &allowed.skills,
+        allowed.allow_exact,
         issues,
     );
     validate_bound_package_strings(
@@ -2083,6 +2155,7 @@ fn validate_agent_binding_scope(
         "knowledge package",
         &scope.knowledge,
         &allowed.knowledge,
+        allowed.allow_exact,
         issues,
     );
     validate_bound_package_strings(
@@ -2091,12 +2164,16 @@ fn validate_agent_binding_scope(
         "profile package",
         &scope.profiles,
         &allowed.profiles,
+        allowed.allow_exact,
         issues,
     );
 
     let mut seen_memory_packages = HashSet::new();
     for (memory_idx, binding) in scope.memory.iter().enumerate() {
-        if !allowed.memory.contains(&binding.package) {
+        if !allowed.memory.contains(&binding_membership_identity(
+            &binding.package,
+            allowed.allow_exact,
+        )) {
             push_manifest_error(
                 file_label,
                 &format!("{pointer}/memory/{memory_idx}/package"),
@@ -2121,16 +2198,23 @@ fn validate_agent_binding_scope(
     }
 }
 
+pub(crate) fn graph_exact_binding(reference: &str) -> bool {
+    reference
+        .rsplit_once('@')
+        .is_some_and(|(name, version)| !name.is_empty() && semver::Version::parse(version).is_ok())
+}
+
 fn validate_bound_package_strings(
     file_label: &str,
     pointer: &str,
     label: &str,
     values: &[String],
     allowed: &HashSet<String>,
+    allow_exact: bool,
     issues: &mut Vec<LintIssue>,
 ) {
     for (idx, value) in values.iter().enumerate() {
-        if !allowed.contains(value) {
+        if !allowed.contains(&binding_membership_identity(value, allow_exact)) {
             push_manifest_error(
                 file_label,
                 &json_pointer_child(pointer, &idx.to_string()),
@@ -2140,6 +2224,14 @@ fn validate_bound_package_strings(
                 issues,
             );
         }
+    }
+}
+
+fn binding_membership_identity(value: &str, allow_exact: bool) -> String {
+    if allow_exact {
+        package_identity(value)
+    } else {
+        value.to_string()
     }
 }
 

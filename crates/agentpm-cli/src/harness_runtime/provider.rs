@@ -461,7 +461,7 @@ fn provider_schema_fallback_diagnostics(request: &ModelRequest) -> Vec<String> {
                     .runtime
                     .tools
                     .iter()
-                    .any(|tool| tool.name == alias.identity)
+                    .any(|tool| tool.action_identity() == alias.identity)
                 {
                     diagnostics.insert(format!(
                         "provider-facing schema fallback for `{}`: Tool `{}` has no runtime input_schema metadata; arguments are advertised as an open object.",
@@ -1274,7 +1274,7 @@ fn agentpm_tool_parameters_schema(
         .runtime
         .tools
         .iter()
-        .find(|tool| tool.name == alias.identity)
+        .find(|tool| tool.action_identity() == alias.identity)
         .map(|tool| tool.input_schema.clone())
         .unwrap_or_else(|| {
             json!({
@@ -1411,7 +1411,7 @@ fn skill_resource_read_parameters_schema(
         .runtime
         .skills
         .iter()
-        .find(|skill| skill.name == alias.identity)
+        .find(|skill| skill.action_identity() == alias.identity)
         .map(|skill| {
             skill
                 .resources
@@ -2733,6 +2733,65 @@ mod tests {
             turn.actions[0].provider_arguments.as_ref().unwrap()["outcome"],
             json!("ready")
         );
+    }
+
+    #[test]
+    fn exact_version_aliases_keep_schemas_and_dispatch_targets_distinct() {
+        let mut request = model_request();
+        let template = request.runtime.tools[0].clone();
+        request.effective_phase.active_tools.clear();
+        request.effective_phase.capability_catalog.clear();
+        for version in ["1.0.0", "2.0.0"] {
+            let mut tool = template.clone();
+            tool.name = "@fixture/marker".into();
+            tool.version = version.into();
+            tool.identity = Some(format!("@fixture/marker@{version}"));
+            tool.input_schema = json!({"type":"object","properties":{"selected":{"const":version}},"required":["selected"]});
+            request
+                .effective_phase
+                .capability_catalog
+                .push(CapabilityDescriptor {
+                    action_kind: "agentpm_tool".into(),
+                    identity: tool.action_identity().into(),
+                    description: "Same display name.".into(),
+                    source: "agent_binding".into(),
+                });
+            request.effective_phase.active_tools.push(tool);
+        }
+        request.runtime.tools = request.effective_phase.active_tools.clone();
+        let aliases = super::super::model::provider_action_aliases(&request.effective_phase);
+        assert_eq!(aliases.len(), 2);
+        assert_ne!(aliases[0].alias, aliases[1].alias);
+        assert_eq!(
+            aliases,
+            super::super::model::provider_action_aliases(&request.effective_phase)
+        );
+        for alias in &aliases {
+            let version = alias.identity.rsplit('@').next().unwrap();
+            assert_eq!(
+                action_parameters_schema(alias, &request)["properties"]["arguments"]["properties"]
+                    ["selected"]["const"],
+                version
+            );
+            let turn = normalize_provider_response(
+                ProviderResponse {
+                    text: String::new(),
+                    action_calls: vec![ProviderActionCall {
+                        id: Some("versioned-call".into()),
+                        alias: alias.alias.clone(),
+                        arguments: json!({"arguments":{"selected":version}}),
+                    }],
+                    usage: RunUsage::default(),
+                    finish_reason: None,
+                    metadata: BTreeMap::new(),
+                },
+                &aliases,
+            )
+            .unwrap();
+            assert!(
+                matches!(&turn.actions[0].action, SemanticAction::AgentPmTool { tool, .. } if *tool == alias.identity)
+            );
+        }
     }
 
     #[test]
@@ -5371,6 +5430,7 @@ for line in sys.stdin:
         };
         let mut runtime = RuntimeSnapshot::empty("session-test".into());
         runtime.tools.push(ToolRuntimeSnapshot {
+            identity: None,
             name: "@zack/search".into(),
             version: "0.1.0".into(),
             description: "Search incidents.".into(),
@@ -5387,6 +5447,7 @@ for line in sys.stdin:
             source: "agent_binding".into(),
         });
         runtime.skills.push(SkillRuntimeSnapshot {
+            identity: None,
             name: "@zack/handoff-skill".into(),
             version: "0.1.0".into(),
             description: "Read handoff resources.".into(),

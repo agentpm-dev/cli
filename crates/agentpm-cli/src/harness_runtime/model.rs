@@ -87,6 +87,8 @@ pub struct ServiceReadinessSnapshot {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ToolRuntimeSnapshot {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub identity: Option<String>,
     pub name: String,
     pub version: String,
     pub description: String,
@@ -106,6 +108,8 @@ pub struct SkillResourceSnapshot {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SkillRuntimeSnapshot {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub identity: Option<String>,
     pub name: String,
     pub version: String,
     pub description: String,
@@ -2021,6 +2025,18 @@ impl ModelRuntime for ScriptedModelRuntime {
         self.turns
             .pop_front()
             .unwrap_or_else(|| Err(ModelRuntimeFailure::new("scripted model exhausted")))
+    }
+}
+
+impl ToolRuntimeSnapshot {
+    pub fn action_identity(&self) -> &str {
+        self.identity.as_deref().unwrap_or(&self.name)
+    }
+}
+
+impl SkillRuntimeSnapshot {
+    pub fn action_identity(&self) -> &str {
+        self.identity.as_deref().unwrap_or(&self.name)
     }
 }
 

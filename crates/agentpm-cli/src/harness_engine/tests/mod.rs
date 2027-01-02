@@ -306,6 +306,7 @@ fn temp_workspace_dir(label: &str) -> PathBuf {
 fn runtime_with_tool_and_skill() -> RuntimeSnapshot {
     let mut runtime = RuntimeSnapshot::empty("session-test".into());
     runtime.tools.push(ToolRuntimeSnapshot {
+        identity: None,
         name: "@zack/search".into(),
         version: "0.1.0".into(),
         description: "Search incident records.".into(),
@@ -322,6 +323,7 @@ fn runtime_with_tool_and_skill() -> RuntimeSnapshot {
         source: "agent_binding".into(),
     });
     runtime.skills.push(SkillRuntimeSnapshot {
+        identity: None,
         name: "@zack/skill".into(),
         version: "0.1.0".into(),
         description: "Use procedural guidance.".into(),
@@ -845,6 +847,7 @@ fn run_tool_failure_policy(
 fn runtime_with_two_tools_and_skill() -> RuntimeSnapshot {
     let mut runtime = runtime_with_tool_and_skill();
     runtime.tools.push(ToolRuntimeSnapshot {
+        identity: None,
         name: "@zack/comment".into(),
         version: "0.1.0".into(),
         description: "Draft a comment.".into(),

@@ -17,6 +17,12 @@ pub enum StandardOrigin {
     LegacyInferred,
 }
 
+pub fn supports(standard: &Standard) -> bool {
+    standard.id == "agentpm"
+        && (standard.version == "1.0.0"
+            || cfg!(feature = "apds-1-1-candidate") && standard.version == "1.1.0")
+}
+
 pub fn validate(standard: Option<&Standard>, origin: Option<StandardOrigin>) -> Result<()> {
     ensure!(
         standard.is_some() == origin.is_some(),
@@ -24,7 +30,7 @@ pub fn validate(standard: Option<&Standard>, origin: Option<StandardOrigin>) -> 
     );
     if let Some(standard) = standard {
         ensure!(
-            standard.id == "agentpm" && standard.version == "1.0.0",
+            supports(standard),
             "Unsupported APDS standard {}/{}; upgrade AgentPM to a release supporting this standard",
             standard.id,
             standard.version

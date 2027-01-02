@@ -1,5 +1,49 @@
 use super::*;
 
+#[cfg(feature = "apds-1-1-candidate")]
+#[test]
+fn binding_candidate_custom_memory_mapping_never_falls_back() {
+    let root = versioned_workspace("m2a-custom-memory-version-refusal");
+    let path = root.join("agents/agent-1.agent.json");
+    let mut value: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+    value["standard"]["version"] = json!("1.1.0");
+    value["memory"] = json!(["@fixture/memory@1.0.0", "@fixture/memory@2.0.0"]);
+    value["bindings"]["global"]["memory"] = json!([{"package":"@fixture/memory@1.0.0","operations":["prune"]},{"package":"@fixture/memory@2.0.0","operations":["prune"]}]);
+    write_json(&path, value);
+    let path = root.join("agent.lock");
+    let mut value: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+    value["roots"]["local:agent:agents/agent-1.agent.json"]["standard"]["version"] = json!("1.1.0");
+    value["roots"]["local:agent:agents/agent-1.agent.json"]["memory"] = json!([
+        "memory:@fixture/memory@1.0.0",
+        "memory:@fixture/memory@2.0.0"
+    ]);
+    write_json(&path, value);
+    let path = root.join("agentpm.harness.json");
+    let mut value: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+    value["memory"] = json!({"packages":{"@fixture/memory":{"runtime":"external"}},"runtimes":{"external":{"implementation":{"type":"host"}}}});
+    write_json(&path, value);
+    let plan = resolve_harness_plan(
+        &root,
+        &HarnessBootstrapOptions {
+            agent_selector: Some("consumer-1".into()),
+            ..Default::default()
+        },
+    )
+    .unwrap();
+    assert_eq!(
+        plan.report.apds.status,
+        crate::harness_plan::DefinitionStatus::Conformant
+    );
+    assert_eq!(plan.report.status, PreflightStatus::Failed);
+    assert!(
+        plan.report
+            .diagnostics
+            .iter()
+            .any(|d| d.code == "unsupported_versioned_runtime_mapping")
+    );
+    fs::remove_dir_all(root).unwrap();
+}
+
 fn versioned_workspace(label: &str) -> PathBuf {
     let root = temp_dir(label);
     let standard = json!({"id":"agentpm","version":"1.0.0"});
@@ -148,7 +192,7 @@ fn selected_agent_runtime_uses_exact_versions_for_every_component_kind() {
 }
 
 #[test]
-fn ambiguous_active_versions_are_a_runner_limitation_not_arbitrary_selection() {
+fn unpinned_skill_collision_and_ambiguous_legacy_memory_are_blocked() {
     let root = versioned_workspace("m6b-ambiguous-components");
     let skill = root.join(".agentpm/skills/fixture/skill/1.0.0/agent.json");
     let mut value: Value = serde_json::from_slice(&fs::read(&skill).unwrap()).unwrap();
@@ -166,33 +210,24 @@ fn ambiguous_active_versions_are_a_runner_limitation_not_arbitrary_selection() {
         plan.report.apds.status,
         crate::harness_plan::DefinitionStatus::Conformant
     );
-    assert_eq!(plan.report.status, PreflightStatus::Failed);
     assert_eq!(
-        plan.report.harness_support,
-        crate::harness_plan::HarnessSupport::Limited
-    );
-    assert_eq!(
-        plan.report.local_readiness,
-        crate::harness_plan::LocalReadiness::NotReady
-    );
-    let tool_candidates = plan
-        .capabilities
-        .iter()
-        .filter(|candidate| candidate.kind == "tool" && candidate.identity == "@fixture/tool")
-        .collect::<Vec<_>>();
-    assert!(!tool_candidates.is_empty());
-    assert!(
-        tool_candidates
-            .iter()
-            .all(|candidate| candidate.state == CapabilityState::Suppressed),
-        "Ambiguous Tool candidates must not advertise arbitrary installed metadata as ready: {tool_candidates:?}"
+        plan.report.status,
+        PreflightStatus::Failed,
+        "{:?}",
+        plan.report.diagnostics
     );
     assert!(
         plan.report
             .diagnostics
             .iter()
             .any(|d| d.code == "ambiguous_locked_component"
-                && d.severity == PreflightDiagnosticSeverity::Fatal)
+                && d.message.contains("work")
+                && d.message.contains("1.0.0")
+                && d.message.contains("2.0.0"))
+    );
+    assert_eq!(
+        plan.package_graph["skill:@fixture/skill@1.0.0"].dependencies,
+        vec!["tool:@fixture/tool@2.0.0"]
     );
     fs::remove_dir_all(root).unwrap();
 
@@ -226,30 +261,14 @@ fn ambiguous_active_versions_are_a_runner_limitation_not_arbitrary_selection() {
         crate::harness_plan::DefinitionStatus::LegacyInferred
     );
     assert_eq!(plan.report.status, PreflightStatus::Failed);
-    let memory_candidates = plan
-        .capabilities
-        .iter()
-        .filter(|candidate| candidate.kind == "memory" && candidate.identity == "@fixture/memory")
-        .collect::<Vec<_>>();
-    assert!(!memory_candidates.is_empty());
-    assert!(
-        memory_candidates
-            .iter()
-            .all(|candidate| candidate.state == CapabilityState::Suppressed),
-        "Ambiguous Memory candidates must not advertise an arbitrary installed version as pending/ready: {memory_candidates:?}"
-    );
     assert!(
         plan.report
             .diagnostics
             .iter()
-            .any(|d| d.code == "ambiguous_locked_component" && d.message.contains("memory"))
+            .any(|d| d.code == "unresolved_capability_binding"
+                && d.message.contains("memory")
+                && d.message.contains("ambiguous"))
     );
-    assert!(
-        !plan
-            .report
-            .diagnostics
-            .iter()
-            .any(|d| d.code == "missing_installed_memory")
-    );
+    assert!(runtime_snapshot_from_plan(&plan).memory.is_empty());
     fs::remove_dir_all(root).unwrap();
 }

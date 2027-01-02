@@ -8,6 +8,8 @@ use std::{
     sync::atomic::{AtomicU64, Ordering},
 };
 
+mod exact_identity;
+
 static NEXT: AtomicU64 = AtomicU64::new(0);
 const LOOP: &str = "loop:@fixture/workflow@1.0.0";
 

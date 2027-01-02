@@ -33,6 +33,7 @@ use std::path::{Component, Path, PathBuf};
 use std::process::{Command, Stdio};
 
 pub(crate) mod backend;
+pub(crate) mod identity;
 mod standard;
 pub use standard::{
     DefinitionReport, DefinitionStatus, HarnessSupport, LocalReadiness, status_lines,
@@ -127,6 +128,8 @@ pub enum PreflightStatus {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct ResolvedPackageInfo {
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub dependencies: Vec<String>,
     pub key: String,
     pub kind: PackageKind,
     pub name: String,
@@ -416,6 +419,13 @@ pub fn resolve_harness_plan_with_progress(
                 .map(|artifact| artifact.key.as_str())
                 .collect::<BTreeSet<_>>();
             package_graph.retain(|key, _| selected_keys.contains(key.as_str()));
+            for (key, package) in &mut package_graph {
+                package.dependencies = definition
+                    .selected_edges
+                    .get(key)
+                    .cloned()
+                    .unwrap_or_default();
+            }
             selected_manifest = candidates
                 .into_iter()
                 .find(|candidate| candidate.root.root_key == agent.root_key)
@@ -452,7 +462,6 @@ pub fn resolve_harness_plan_with_progress(
             &mut capabilities,
             &mut diagnostics,
         )?;
-        validate_runtime_binding_versions(&package_graph, &capabilities, &mut diagnostics);
     }
 
     progress(HarnessPlanProgress::new(
@@ -508,7 +517,9 @@ fn build_plan(parts: PlanParts) -> ResolvedHarnessPlan {
         matches!(
             d.code.as_str(),
             "unrealizable_memory_space"
+                | "unresolved_capability_binding"
                 | "ambiguous_locked_component"
+                | "unsupported_versioned_runtime_mapping"
                 | "host_implementation_unavailable"
                 | "knowledge_backend_unavailable"
         )
@@ -744,6 +755,7 @@ fn package_graph_from_lock(
         graph.insert(
             key.clone(),
             ResolvedPackageInfo {
+                dependencies: Vec::new(),
                 key: key.clone(),
                 kind: package.kind,
                 name: package.name.clone(),
@@ -1027,6 +1039,10 @@ fn validate_selected_agent(
         return Ok(());
     };
 
+    let candidate = manifest.uses_candidate_bindings();
+    let resolved_bindings =
+        identity::resolve_bindings(agent, bindings, package_graph, candidate, diagnostics);
+    let bindings = &resolved_bindings;
     let mut tool_readiness = BTreeMap::new();
     validate_consumer_context(workspace_root, bindings, consumer_context, diagnostics);
     validate_phase_bindings(bindings, &loop_phase_ids, diagnostics);
@@ -1042,6 +1058,15 @@ fn validate_selected_agent(
         capabilities,
         diagnostics,
     )?;
+    identity::validate_phase_tool_collisions(
+        agent,
+        manifest.bindings.as_ref().unwrap(),
+        candidate,
+        &loop_manifest,
+        package_graph,
+        capabilities,
+        diagnostics,
+    );
     *profiles = load_active_profiles(
         workspace_root,
         agent,
@@ -1240,11 +1265,13 @@ fn validate_bound_scopes(
     diagnostics: &mut Vec<PreflightDiagnostic>,
 ) -> Result<()> {
     if let Some(global) = &bindings.global {
+        let eligible_tools = identity::eligible_tool_keys(agent, bindings, None, package_graph);
         validate_binding_scope(
             workspace_root,
             agent,
             "global",
             global,
+            &eligible_tools,
             package_graph,
             config,
             tool_readiness,
@@ -1258,11 +1285,14 @@ fn validate_bound_scopes(
         if !loop_phase_ids.contains(phase) {
             continue;
         }
+        let eligible_tools =
+            identity::eligible_tool_keys(agent, bindings, Some(phase), package_graph);
         validate_binding_scope(
             workspace_root,
             agent,
             &format!("phase:{phase}"),
             scope,
+            &eligible_tools,
             package_graph,
             config,
             tool_readiness,
@@ -1280,28 +1310,13 @@ fn collect_profile_bindings(
     let global = bindings
         .global
         .as_ref()
-        .map(|scope| {
-            scope
-                .profiles
-                .iter()
-                .map(|profile| package_identity(profile))
-                .collect()
-        })
+        .map(|scope| scope.profiles.clone())
         .unwrap_or_default();
     let phases = bindings
         .phases
         .iter()
         .filter(|(phase, _)| loop_phase_ids.contains(*phase))
-        .map(|(phase, scope)| {
-            (
-                phase.clone(),
-                scope
-                    .profiles
-                    .iter()
-                    .map(|profile| package_identity(profile))
-                    .collect(),
-            )
-        })
+        .map(|(phase, scope)| (phase.clone(), scope.profiles.clone()))
         .collect();
     ProfileBindingSnapshot { global, phases }
 }
@@ -1336,9 +1351,9 @@ fn load_active_profiles(
                     diagnostics,
                 );
                 loaded.insert(
-                    package.name.clone(),
+                    identity.clone(),
                     ProfileSnapshot {
-                        name: package.name.clone(),
+                        name: identity.clone(),
                         version: package.version.clone(),
                         profile: manifest.profile,
                     },
@@ -1514,13 +1529,14 @@ fn validate_binding_scope(
     agent: &ResolvedAgentRoot,
     scope_label: &str,
     scope: &AgentBindingScope,
+    eligible_tools: &[String],
     package_graph: &BTreeMap<String, ResolvedPackageInfo>,
     config: &ResolvedHarnessConfig,
     tool_readiness: &mut BTreeMap<String, CapabilityState>,
     capabilities: &mut Vec<StaticCapabilityCandidate>,
     diagnostics: &mut Vec<PreflightDiagnostic>,
 ) -> Result<()> {
-    let declared_tools = package_names(package_graph, &agent.tools);
+    let declared_tools = package_names(package_graph, eligible_tools);
     let declared_skills = package_names(package_graph, &agent.skills);
     let declared_knowledge = package_names(package_graph, &agent.knowledge);
     let declared_memory = package_names(package_graph, &agent.memory);
@@ -1863,8 +1879,29 @@ fn validate_skill_inheritance(
         else {
             continue;
         };
-        for tool_ref in &skill_manifest.tools {
-            let (tool_name, _) = package_ref_parts(tool_ref);
+        for (index, tool_ref) in skill_manifest.tools.iter().enumerate() {
+            let (name, selector) = package_ref_parts(tool_ref);
+            // Definition evaluation has already reconciled each declaration in order.
+            // Follow that exact owner edge instead of resolving its constraint again.
+            let selected = skill_package
+                .dependencies
+                .get(index)
+                .and_then(|key| package_graph.get(key));
+            let Some(tool_package) =
+                selected.filter(|p| p.kind == PackageKind::Tool && p.name == name)
+            else {
+                push_diag(
+                    diagnostics,
+                    PreflightDiagnosticSeverity::Fatal,
+                    "unresolved_inherited_tool",
+                    format!(
+                        "Skill `{skill_name}` has no selected Tool edge for `{name}@{selector}` at /tools/{index} in {scope_label}."
+                    ),
+                    Some("agent.lock"),
+                );
+                continue;
+            };
+            let tool_name = identity::runtime_identity(tool_package, package_graph);
             if direct_tools.contains(&tool_name) {
                 push_diag(
                     diagnostics,
@@ -1978,7 +2015,7 @@ pub(crate) fn tool_readiness_state(
         {
             if let Err(error) = crate::python_environment::check_tool_ready(
                 workspace_root,
-                tool_name,
+                &package.name,
                 &package.version,
             ) {
                 push_diag(
@@ -2306,6 +2343,39 @@ fn validate_config_mappings(
     package_graph: &BTreeMap<String, ResolvedPackageInfo>,
     diagnostics: &mut Vec<PreflightDiagnostic>,
 ) {
+    for (kind, mappings, keys) in [
+        (
+            PackageKind::Knowledge,
+            &config.config.knowledge.packages,
+            &agent.knowledge,
+        ),
+        (
+            PackageKind::Memory,
+            &config.config.memory.packages,
+            &agent.memory,
+        ),
+    ] {
+        for reference in mappings.keys() {
+            let (name, _) = package_ref_string_parts(reference);
+            let selected = keys
+                .iter()
+                .filter_map(|key| package_graph.get(key))
+                .filter(|p| p.kind == kind && p.name == name)
+                .count();
+            if selected > 1 {
+                push_diag(
+                    diagnostics,
+                    PreflightDiagnosticSeverity::Fatal,
+                    "unsupported_versioned_runtime_mapping",
+                    format!(
+                        "Custom {} runtime mapping `{reference}` cannot yet realize multiple selected versions. Execution is refused rather than falling back to local storage or choosing a version.",
+                        kind.as_str()
+                    ),
+                    Some("agentpm.harness.json"),
+                );
+            }
+        }
+    }
     let agent_knowledge = package_names(package_graph, &agent.knowledge);
     for package in config.config.knowledge.packages.keys() {
         if !agent_knowledge.contains(package) {
@@ -2628,11 +2698,7 @@ fn validate_runtime_scopes(
             let Some(package) = package_by_name(package_graph, PackageKind::Memory, &name) else {
                 continue;
             };
-            if !agent.memory.iter().any(|key| {
-                package_graph
-                    .get(key)
-                    .is_some_and(|package| package.name == name)
-            }) {
+            if !agent.memory.contains(&package.key) {
                 continue;
             }
             let Some(manifest) = load_memory_manifest(workspace_root, package, diagnostics) else {
@@ -2941,54 +3007,24 @@ fn package_names(
 ) -> BTreeSet<String> {
     keys.iter()
         .filter_map(|key| package_graph.get(key))
-        .map(|package| package.name.clone())
+        .map(|package| identity::runtime_identity(package, package_graph))
         .collect()
 }
 
-fn package_by_name<'a>(
+pub(crate) fn package_by_name<'a>(
     package_graph: &'a BTreeMap<String, ResolvedPackageInfo>,
     kind: PackageKind,
     name: &str,
 ) -> Option<&'a ResolvedPackageInfo> {
-    let mut matches = package_graph
-        .values()
-        .filter(|package| package.kind == kind && package.name == name);
+    let mut matches = package_graph.values().filter(|package| {
+        package.kind == kind
+            && (identity::runtime_identity(package, package_graph) == name
+                || format!("{}@{}", package.name, package.version) == name)
+    });
     let package = matches.next()?;
     // A versionless runtime action cannot distinguish simultaneous versions.
     // Do not use BTreeMap order as an implicit dependency-selection policy.
     matches.next().is_none().then_some(package)
-}
-
-fn validate_runtime_binding_versions(
-    packages: &BTreeMap<String, ResolvedPackageInfo>,
-    capabilities: &[StaticCapabilityCandidate],
-    diagnostics: &mut Vec<PreflightDiagnostic>,
-) {
-    let active = capabilities
-        .iter()
-        .map(|candidate| (candidate.kind.as_str(), candidate.identity.as_str()))
-        .collect::<BTreeSet<_>>();
-    let mut versions: BTreeMap<(&str, &str), Vec<&str>> = BTreeMap::new();
-    for package in packages.values() {
-        let identity = (package.kind.as_str(), package.name.as_str());
-        if active.contains(&identity) {
-            versions.entry(identity).or_default().push(&package.version);
-        }
-    }
-    for ((kind, name), versions) in versions {
-        if versions.len() > 1 {
-            push_diag(
-                diagnostics,
-                PreflightDiagnosticSeverity::Fatal,
-                "ambiguous_locked_component",
-                format!(
-                    "The selected Agent graph binds {kind} `{name}` at multiple locked versions ({}). This Harness's versionless action interface cannot select between them; use an unambiguous binding graph. Other workspace Agents may use different versions. This is a Runner limitation, not APDS invalidity.",
-                    versions.join(", ")
-                ),
-                Some("agent.lock"),
-            );
-        }
-    }
 }
 
 fn package_ref_parts(reference: &PackageReference) -> (String, String) {
@@ -3011,7 +3047,7 @@ fn package_ref_string_parts(raw: &str) -> (String, String) {
 }
 
 fn package_identity(raw: &str) -> String {
-    package_ref_string_parts(raw).0
+    raw.to_string()
 }
 
 fn mcp_import_scope(import: &HarnessMcpImport) -> &HarnessMcpScope {
@@ -4161,6 +4197,37 @@ mod tests {
             "expected @zack/search to be unavailable, got: {:#?}",
             plan.capabilities
         );
+    }
+
+    #[test]
+    fn versioned_tool_readiness_uses_the_selected_package_name() {
+        let root = temp_dir("m2a-versioned-managed-readiness");
+        write_base_workspace(&root);
+        let path =
+            package_root(&root, PackageKind::Tool, "@zack/search", "0.1.0").join("agent.json");
+        let mut value: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        value["runtime"] =
+            json!({"type":"python","version":"3.11","dependencies":["fixture-dependency==1.0.0"]});
+        value["entrypoint"]["command"] = json!("python3");
+        write_json(&path, value);
+        let mut packages = base_packages();
+        insert_package(&mut packages, PackageKind::Tool, "@zack/search", "0.2.0");
+        lock_with_root(&root, base_root(), packages.clone());
+        let graph = package_graph_from_lock(&root, &packages).unwrap();
+        let mut diagnostics = Vec::new();
+        assert_eq!(
+            tool_readiness_state(&root, &graph, "@zack/search@0.1.0", &mut diagnostics),
+            CapabilityState::Unavailable
+        );
+        assert!(
+            diagnostics
+                .iter()
+                .any(|d| d.code == "tool_python_environment_unavailable"
+                    && d.message
+                        .contains(crate::python_environment::ERR_ENVIRONMENT)),
+            "{diagnostics:?}"
+        );
+        fs::remove_dir_all(root).unwrap();
     }
 
     #[test]

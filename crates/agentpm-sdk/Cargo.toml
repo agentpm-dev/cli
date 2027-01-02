@@ -3,6 +3,10 @@ name = "agentpm-sdk"
 version = "0.1.17"
 edition = "2024"
 
+[features]
+# Propagated only by explicitly opted-in candidate builds.
+apds-1-1-candidate = []
+
 [dependencies]
 anyhow = "1"
 serde = { version = "1", features = ["derive"] }

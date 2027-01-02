@@ -74,7 +74,7 @@ pub(super) fn runtime_capability_descriptors(
                 let Some(tool) = runtime
                     .tools
                     .iter()
-                    .find(|tool| tool.name == candidate.identity)
+                    .find(|tool| tool.action_identity() == candidate.identity)
                 else {
                     suppressed_capabilities.push(SuppressedCapability {
                         kind: "tool".into(),
@@ -87,7 +87,7 @@ pub(super) fn runtime_capability_descriptors(
                 active_tools.push(tool.clone());
                 descriptors.push(CapabilityDescriptor {
                     action_kind: "agentpm_tool".into(),
-                    identity: tool.name.clone(),
+                    identity: tool.action_identity().to_owned(),
                     description: tool.description.clone(),
                     source: candidate.source.clone(),
                 });
@@ -153,7 +153,7 @@ pub(super) fn runtime_capability_descriptors(
                 let Some(skill) = runtime
                     .skills
                     .iter()
-                    .find(|skill| skill.name == candidate.identity)
+                    .find(|skill| skill.action_identity() == candidate.identity)
                 else {
                     suppressed_capabilities.push(SuppressedCapability {
                         kind: "skill".into(),
@@ -166,7 +166,7 @@ pub(super) fn runtime_capability_descriptors(
                 active_skills.push(skill.clone());
                 descriptors.push(CapabilityDescriptor {
                     action_kind: "skill_resource_read".into(),
-                    identity: skill.name.clone(),
+                    identity: skill.action_identity().to_owned(),
                     description: skill_resource_descriptor_description(skill),
                     source: candidate.source.clone(),
                 });

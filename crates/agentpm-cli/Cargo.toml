@@ -7,6 +7,10 @@ edition = "2024"
 name = "agentpm"
 path = "src/main.rs"
 
+[features]
+# Unpublished contract probes only; never enabled by default or release CI.
+apds-1-1-candidate = ["agentpm-sdk/apds-1-1-candidate"]
+
 [dependencies]
 anyhow = "1"
 argon2 = "0.5"
