@@ -1,6 +1,6 @@
 # M2B — Exact dependency inspection and SDK execution
 
-Builder implementation and local verification are complete. Claude review passed, as reported by Zack. Hosted CI, owner-requested manual SDK setup/results and final acceptance remain pending. M2C is not started.
+Builder implementation and local verification are complete. Claude review passed, as reported by Zack. All CI passed and Zack gave acceptance, as reported by Zack. Owner-requested manual SDK setup/results remain pending; acceptance does not imply those checks ran. M2C is not started.
 
 Node and Python SDKs retain their existing methods and return shapes. Agent loading returns authored definitions and direct resolved dependencies; Skill loading exposes that Skill's selected Tool dependencies. Loading does not evaluate phase bindings, run Skill scripts or execute Tools. Authored candidate binding strings are preserved unchanged.
 
